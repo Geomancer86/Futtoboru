@@ -370,10 +370,20 @@ public class CommitteeScreenTable extends VisTable {
         row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                 LanguageModLoader.getValue(LimitedCompanies.supportKey(support)), LimitedCompanies.supportStars(support), null, false)).left();
         card.add(row).colspan(2).left().padLeft(indent).row();
-        leaseRow(card, "company_propose", LimitedCompanies.proposeWhyNot(club, now), wide, indent,
-                () -> LimitedCompanies.propose(club, currentGame.getGameDate()), LanguageModLoader.format("company_offer", GameFormat.integer(LimitedCompanies.SHARES_ISSUED),
-                Money.format(Shortlists.pounds(LimitedCompanies.SHARE_PENCE)),
-                GameFormat.integer(LimitedCompanies.expectedShares(club, now))));
+        if (LimitedCompanies.standing(club)) { // GRD-03c: on the agenda until the meeting
+            card.add(Cards.prose(LanguageModLoader.format("company_standing_line",
+                    GameFormat.mediumDate(LimitedCompanies.motionMeeting(club).toLocalDate())), "text.primary"))
+                    .colspan(2).left().width(wide).padLeft(indent).row();
+            leaseRow(card, "company_withdraw", null, wide, indent, () -> LimitedCompanies.withdraw(club),
+                    LanguageModLoader.getValue("company_withdraw_info"));
+        } else {
+            java.time.LocalDateTime meeting = LimitedCompanies.meetingDate(currentGame, club);
+            leaseRow(card, "company_propose", LimitedCompanies.tableWhyNot(club, now, meeting), wide, indent,
+                    () -> LimitedCompanies.table(club, currentGame.getGameDate(), LimitedCompanies.meetingDate(currentGame, club)),
+                    LanguageModLoader.format("company_offer", GameFormat.integer(LimitedCompanies.SHARES_ISSUED),
+                            Money.format(Shortlists.pounds(LimitedCompanies.SHARE_PENCE)),
+                            GameFormat.integer(LimitedCompanies.expectedShares(club, now))));
+        }
         com.rndmodgames.futtoboru.data.LimitedCompany tried = club.getCommittee().getCompany();
         if (tried != null && tried.getRefusedOn() != null) {
             card.add(Cards.prose(LanguageModLoader.format("company_refused", GameFormat.mediumDate(tried.getRefusedOn().toLocalDate())),

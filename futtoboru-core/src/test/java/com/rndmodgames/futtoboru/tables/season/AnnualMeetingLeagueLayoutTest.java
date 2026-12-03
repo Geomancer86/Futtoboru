@@ -106,6 +106,10 @@ class AnnualMeetingLeagueLayoutTest extends BaseTest {
     }
 
     private String screenText(String leagueName) {
+        return screenText(leagueName, null);
+    }
+
+    private String screenText(String leagueName, String motion) {
         application.setSeed(1889L);
         EngineTestWorld world = new EngineTestWorld(application, 4);
         Club mine = world.club(0);
@@ -126,6 +130,9 @@ class AnnualMeetingLeagueLayoutTest extends BaseTest {
         r.setVote(AnnualMeetingRecord.VOTE_REELECTED);
         r.setVotesFor(6);
         r.setLeagueName(leagueName);
+        if (motion != null) {
+            r.setCompanyMotion(motion, 56);
+        }
         world.game.getAnnualMeetings().add(r);
 
         AnnualMeetingScreenTable screen = new AnnualMeetingScreenTable(application);
@@ -147,5 +154,15 @@ class AnnualMeetingLeagueLayoutTest extends BaseTest {
         String text = screenText(null);
         assertTrue(text.contains("re-elected to the League"), text);
         assertFalse(text.contains("{") || text.contains("agm_"), text);
+    }
+
+    @Test
+    void theMinutesCarryTheLimitedCompanyMotionWithItsSupport() { // GRD-03c
+        String carried = screenText(null, AnnualMeetingRecord.MOTION_CARRIED);
+        assertTrue(carried.contains("limited company was carried (56 in 100 for)"), carried);
+        String lost = screenText(null, AnnualMeetingRecord.MOTION_LOST);
+        assertTrue(lost.contains("limited company was lost (56 in 100 for)"), lost);
+        assertFalse(lost.contains("{") || lost.contains("agm_"), lost);
+        assertFalse(screenText(null).contains("limited company"), "no motion, no line");
     }
 }

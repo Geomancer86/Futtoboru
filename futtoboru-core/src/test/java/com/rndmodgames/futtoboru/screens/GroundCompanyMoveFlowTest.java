@@ -11,7 +11,13 @@ import java.time.LocalDateTime;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.GroundLease;
 import com.rndmodgames.futtoboru.data.GroundMove;
@@ -58,9 +64,23 @@ class GroundCompanyMoveFlowTest extends SaveScreenHarness {
         return lease;
     }
 
+    /** the League's season is over: its annual meeting is called for a fortnight on */
+    private LocalDateTime callMeeting() {
+        LocalDateTime meeting = JUNE.plusDays(14);
+        League league = Leagues.of(game, game.getCurrentClub());
+        assertNotNull(league, "the player's league");
+        CompetitionEdition e = new CompetitionEdition();
+        ReElection vote = new ReElection();
+        vote.setMeeting(meeting);
+        e.setReElection(vote);
+        league.getEditions().add(e);
+        return meeting;
+    }
+
     @Test
-    void theCardShowsWhatTheMembersThinkInWordsAndStarsAndAProposalMakesTheClubACompany() {
+    void theCardShowsWhatTheMembersThinkPutsTheMotionOnTheAgendaAndTheMeetingMakesTheClubACompany() {
         prepare(70, 60, false);
+        LocalDateTime meeting = callMeeting();
         openScreen(SIZES[0][0], SIZES[0][1]);
         open(GameScreenId.COMMITTEE);
         String shown = text(stage().getRoot());
@@ -72,7 +92,21 @@ class GroundCompanyMoveFlowTest extends SaveScreenHarness {
         var propose = buttons(t("company_propose")).get(0);
         assertFalse(propose.isDisabled());
         pressAndFrame(propose);
-        assertTrue(LimitedCompanies.isCompany(game.getCurrentClub()));
+        assertFalse(LimitedCompanies.isCompany(game.getCurrentClub()), "only on the agenda until the meeting");
+        assertTrue(LimitedCompanies.standing(game.getCurrentClub()));
+        shown = text(stage().getRoot());
+        assertTrue(shown.contains(LanguageModLoader.format("company_standing_line", GameFormat.mediumDate(meeting.toLocalDate()))),
+                "the card says it stands for the meeting, with its date");
+        assertTrue(buttons(t("company_propose")).isEmpty());
+
+        pressAndFrame(buttons(t("company_withdraw")).get(0)); // withdrawn before the meeting
+        assertFalse(LimitedCompanies.standing(game.getCurrentClub()));
+        assertFalse(buttons(t("company_propose")).get(0).isDisabled(), "it may be put again");
+        pressAndFrame(buttons(t("company_propose")).get(0));
+
+        assertEquals(AnnualMeetingRecord.MOTION_CARRIED, LimitedCompanies.atMeeting(game.getCurrentClub(), meeting, null));
+        openScreen(SIZES[0][0], SIZES[0][1]);
+        open(GameScreenId.COMMITTEE);
         shown = text(stage().getRoot());
         assertTrue(shown.contains(t("company_liability")), "limited liability is explained");
         assertTrue(shown.contains("Ashworth"), "the big shareholder is named");
@@ -80,28 +114,33 @@ class GroundCompanyMoveFlowTest extends SaveScreenHarness {
     }
 
     @Test
-    void aLostVoteIsShownWithItsDateAndTheButtonSaysWhy() {
+    void aLostVoteAtTheMeetingIsShownWithItsDateAndTheButtonSaysWhy() {
         prepare(10, 10, false);
+        LocalDateTime meeting = callMeeting();
         double support = LimitedCompanies.support(game.getCurrentClub(), game.getGameDate());
         openScreen(SIZES[0][0], SIZES[0][1]);
         open(GameScreenId.COMMITTEE);
         pressAndFrame(buttons(t("company_propose")).get(0));
+        assertEquals(AnnualMeetingRecord.MOTION_LOST, LimitedCompanies.atMeeting(game.getCurrentClub(), meeting, null));
+        game.setGameDate(meeting);
+        openScreen(SIZES[0][0], SIZES[0][1]);
+        open(GameScreenId.COMMITTEE);
         assertFalse(LimitedCompanies.isCompany(game.getCurrentClub()));
         assertTrue(buttons(t("company_propose")).get(0).isDisabled());
         String shown = text(stage().getRoot());
-        assertTrue(shown.contains(t("company_recent")), "why it is off");
+        assertTrue(shown.contains(t("company_recent")) || shown.contains(t("company_nomeeting")), "why it is off");
         assertTrue(shown.contains(t(LimitedCompanies.supportKey(support))));
         assertTrue(shown.contains(t("company_refused").substring(0, 12)), "the refusal is on the card");
     }
 
     @Test
-    void outsideTheCloseSeasonTheProposalIsOffWithItsReason() {
+    void withoutAMeetingCalledTheMotionIsOffWithItsReason() {
         prepare(70, 60, false);
         game.setGameDate(LocalDateTime.of(1888, 11, 10, 4, 0));
         openScreen(SIZES[0][0], SIZES[0][1]);
         open(GameScreenId.COMMITTEE);
         assertTrue(buttons(t("company_propose")).get(0).isDisabled());
-        assertTrue(text(stage().getRoot()).contains(t("company_season")));
+        assertTrue(text(stage().getRoot()).contains(t("company_nomeeting")));
     }
 
     @Test

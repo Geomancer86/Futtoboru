@@ -27,6 +27,9 @@ public class LimitedCompany implements Serializable {
     private String lastElection;
     /** the day a vote to incorporate failed (or an AI club chose to stay a members' club), null when never */
     private LocalDateTime refusedOn;
+    /** GRD-03c: the motion on the agenda (put on this day, to be voted at the meeting on motionMeeting); null when none */
+    private LocalDateTime motionOn;
+    private LocalDateTime motionMeeting;
 
     public LimitedCompany() {
     }
@@ -106,5 +109,18 @@ public class LimitedCompany implements Serializable {
 
     public void setRefusedOn(LocalDateTime refusedOn) {
         this.refusedOn = refusedOn;
+    }
+
+    public LocalDateTime getMotionOn() {
+        return motionOn;
+    }
+
+    public LocalDateTime getMotionMeeting() {
+        return motionMeeting;
+    }
+
+    public void setMotion(LocalDateTime on, LocalDateTime meeting) {
+        this.motionOn = on;
+        this.motionMeeting = meeting;
     }
 }

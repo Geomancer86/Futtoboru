@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.grounds;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
@@ -49,14 +50,13 @@ public final class LimitedCompanies {
     public static final String FIRST_CLUB = "small_heath";
     public static final int FIRST_YEAR = 1888;
     static final double FIRST_LEAN = 10;
-    /** the annual meeting: the meeting months are the close season; AI clubs decide on this day in June */
-    static final int AI_DAY = 12;
+    /** the annual meeting: the meeting months are the close season; AI clubs table their motion at the meeting itself (GRD-03c) */
     static final int ELECTION_DAY = 20;
     /** the shareholders vote a director off when the committee's confidence is below this */
     static final int VOTE_OFF_BELOW = 30;
     static final int MIN_DIRECTORS = 3;
-    /** a failed vote (or a decision to stay a members' club) is not tried again for this many days */
-    public static final int AGAIN_DAYS = 365;
+    /** a lost vote (or a decision to stay a members' club) bars a new motion until the next year's meeting: this many days (GRD-03c) */
+    public static final int AGAIN_DAYS = 300;
     /** the support cuts as stars (the members hear their own mood: exact stars) */
     public static final double[] SUPPORT_CUTS = { 20, 40, 60, 80 };
     public static final String MSG_COMPANY = "GROUND_COMPANY";
@@ -124,6 +124,10 @@ public final class LimitedCompanies {
 
     /** @return the bundle key of why the club cannot propose now, or null when it can */
     public static String proposeWhyNot(Club club, LocalDateTime now) {
+        return whyNot(club, now, true);
+    }
+
+    private static String whyNot(Club club, LocalDateTime now, boolean closeSeasonOnly) {
         ClubCommittee c = club != null ? club.getCommittee() : null;
         if (c == null || now == null) {
             return "company_none";
@@ -131,35 +135,106 @@ public final class LimitedCompanies {
         if (isCompany(club)) {
             return "company_already";
         }
-        if (!GroundWorks.closeSeason(now)) {
+        if (closeSeasonOnly && !GroundWorks.closeSeason(now)) {
             return "company_season"; // proposed at the annual meeting, in the close season
         }
         LimitedCompany co = c.getCompany();
         if (co != null && co.getRefusedOn() != null && co.getRefusedOn().plusDays(AGAIN_DAYS).isAfter(now)) {
             return "company_recent";
         }
+        if (standing(club)) {
+            return "company_standing"; // GRD-03c: already on the agenda
+        }
         return null;
     }
 
+    /** @return true when a motion to become a limited company stands on the club's agenda (GRD-03c) */
+    public static boolean standing(Club club) {
+        return club != null && club.getCommittee() != null && club.getCommittee().getCompany() != null
+                && club.getCommittee().getCompany().getMotionOn() != null && !isCompany(club);
+    }
+
+    /** @return the day the motion will be debated, or null when none stands */
+    public static LocalDateTime motionMeeting(Club club) {
+        return standing(club) ? club.getCommittee().getCompany().getMotionMeeting() : null;
+    }
+
+    /** @return the day of the club's next annual meeting (its league's), or null when none is called yet */
+    public static LocalDateTime meetingDate(SaveGame game, Club club) {
+        com.rndmodgames.futtoboru.data.League league = game != null && club != null
+                ? com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club) : null;
+        return league != null ? com.rndmodgames.futtoboru.engine.season.ReElectionManager.pendingMeetingDate(league) : null;
+    }
+
+    /** @return the bundle key of why the motion cannot be put on the agenda now (no meeting called, or proposeWhyNot), else null */
+    public static String tableWhyNot(Club club, LocalDateTime now, LocalDateTime meeting) {
+        if (meeting == null) {
+            return isCompany(club) ? "company_already" : "company_nomeeting"; // the meeting is called when the season ends
+        }
+        return whyNot(club, now, false);
+    }
+
     /**
-     * The proposal is put to the members. The vote carries when {@link #support} reaches {@link #PASS_AT}; the shares
-     * are then sold, the money booked, the committee made directors and the big shareholder seated. A vote lost
-     * is noted and not tried again for a year.
+     * GRD-03c: the secretary puts the motion on the agenda of the meeting held on {@code meeting}. It is debated and
+     * voted there ({@link #atMeeting}); until then it may be withdrawn ({@link #withdraw}).
+     *
+     * @return true when the motion now stands
+     */
+    public static boolean table(Club club, LocalDateTime now, LocalDateTime meeting) {
+        if (tableWhyNot(club, now, meeting) != null) {
+            return false;
+        }
+        LimitedCompany co = club.getCommittee().getCompany() != null ? club.getCommittee().getCompany() : new LimitedCompany();
+        co.setMotion(now, meeting);
+        club.getCommittee().setCompany(co);
+        return true;
+    }
+
+    /** @return true when a standing motion was taken off the agenda */
+    public static boolean withdraw(Club club) {
+        if (!standing(club)) {
+            return false;
+        }
+        club.getCommittee().getCompany().setMotion(null, null);
+        return true;
+    }
+
+    /**
+     * GRD-03c: the meeting debates the motion that stands (if any) with its other business and votes it by
+     * {@link #support} (read first, no draw). Carried: the shares are sold, the money booked, the committee made
+     * directors. Lost: noted, and no new motion until the next year's meeting.
+     *
+     * @return {@link AnnualMeetingRecord#MOTION_CARRIED}, {@link AnnualMeetingRecord#MOTION_LOST} or null (no motion)
+     */
+    public static String atMeeting(Club club, LocalDateTime now, int[] supportOut) {
+        if (!standing(club)) {
+            return null;
+        }
+        LimitedCompany co = club.getCommittee().getCompany();
+        co.setMotion(null, null);
+        double support = support(club, now);
+        if (supportOut != null && supportOut.length > 0) {
+            supportOut[0] = (int) Math.round(support);
+        }
+        if (support < PASS_AT) {
+            co.setRefusedOn(now);
+            return com.rndmodgames.futtoboru.data.AnnualMeetingRecord.MOTION_LOST;
+        }
+        incorporate(club, now);
+        return com.rndmodgames.futtoboru.data.AnnualMeetingRecord.MOTION_CARRIED;
+    }
+
+    /**
+     * The whole motion in one step (put on the agenda and voted the same day): what an AI club does at its meeting
+     * and what the tests use. The player's motion goes through {@link #table} and {@link #atMeeting} instead.
      *
      * @return true when the club is now a limited company
      */
-    public static boolean propose(Club club, LocalDateTime now) {
-        if (proposeWhyNot(club, now) != null) {
+    static boolean propose(Club club, LocalDateTime now) {
+        if (proposeWhyNot(club, now) != null || !table(club, now, now)) {
             return false;
         }
-        if (support(club, now) < PASS_AT) {
-            LimitedCompany co = club.getCommittee().getCompany() != null ? club.getCommittee().getCompany() : new LimitedCompany();
-            co.setRefusedOn(now);
-            club.getCommittee().setCompany(co);
-            return false;
-        }
-        incorporate(club, now);
-        return true;
+        return AnnualMeetingRecord.MOTION_CARRIED.equals(atMeeting(club, now, null));
     }
 
     private static void incorporate(Club club, LocalDateTime now) {
@@ -244,9 +319,6 @@ public final class LimitedCompanies {
                 continue;
             }
             boolean mine = TeamSheets.isManaged(club, game);
-            if (now.getDayOfMonth() == AI_DAY && !mine && aiYearly(club, now)) {
-                events++;
-            }
             LimitedCompany co = of(club);
             if (now.getDayOfMonth() == ELECTION_DAY && co != null && co.getLastElectionYear() < now.getYear()) {
                 elect(club, co, now, mine ? messages : null);
@@ -287,29 +359,41 @@ public final class LimitedCompanies {
     }
 
     /**
-     * D31: an AI club at its annual meeting. A club that needs money (in debt, or too short to buy its freehold) and
-     * whose members would carry it proposes; one with money in hand stays a members' club.
+     * D31, GRD-03c: an AI club's committee puts the motion on the agenda of its meeting by the same rules as the
+     * player's: a club that needs money (in debt, or too short to buy its freehold) tables it; one with money in hand
+     * stays a members' club. {@link #atMeeting} then votes it with the meeting's other business.
      *
-     * @return true when the club became a company today
+     * @return true when the motion now stands
      */
-    static boolean aiYearly(Club club, LocalDateTime now) {
-        if (proposeWhyNot(club, now) != null) {
+    public static boolean aiMotion(Club club, LocalDateTime now, LocalDateTime meeting) {
+        if (club.getCommittee() == null || tableWhyNot(club, now, meeting) != null) {
             return false;
         }
         GroundLease lease = club.getCommittee().getGroundLease();
         BigDecimal price = GroundLeases.freeholdPrice(club);
         boolean needs = BudgetManager.debtLevel(club) >= 1
                 || (lease != null && !GroundLeases.owned(club) && price.signum() > 0 && balance(club).compareTo(price) < 0);
-        if (!needs) {
-            return false; // a members' club with money in hand stays one
-        }
-        if (!propose(club, now)) {
-            return false;
-        }
+        return needs && table(club, now, meeting);
+    }
+
+    /** An AI club that has just become a company buys its freehold if the new money allows it twice over. */
+    public static void aiAfterCarried(Club club, LocalDateTime now) {
+        BigDecimal price = GroundLeases.freeholdPrice(club);
         if (price.signum() > 0 && GroundLeases.buyWhyNot(club) == null
                 && balance(club).compareTo(price.multiply(BigDecimal.valueOf(GroundLeases.AI_PRICE_TIMES))) >= 0) {
             GroundLeases.buy(club, now);
         }
+    }
+
+    /** An AI club's whole meeting business in one step (the tests; the meeting itself calls the two halves). */
+    static boolean aiYearly(Club club, LocalDateTime now) {
+        if (!aiMotion(club, now, now)) {
+            return false;
+        }
+        if (!AnnualMeetingRecord.MOTION_CARRIED.equals(atMeeting(club, now, null))) {
+            return false;
+        }
+        aiAfterCarried(club, now);
         return true;
     }
 
