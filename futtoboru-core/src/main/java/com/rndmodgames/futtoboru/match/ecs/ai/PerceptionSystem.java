@@ -9,6 +9,7 @@ import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
@@ -58,6 +59,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private PerceptionComponent[] perception = new PerceptionComponent[0];
     private InjuryComponent[] injury = new InjuryComponent[0];
     private RandomSource[] noise = new RandomSource[0];
+    /**
+     * ENG-PERF1 (A-05): the SplitMix64 state of each player's fork when it is a {@link SplittableRandomSource} (always,
+     * in play): the ~89 draws per refresh advance this counter inline instead of calling through the interface. The
+     * numbers are the fork's own ({@code nextDouble}), bit for bit; a fork of another kind (tests) keeps the call.
+     */
+    private long[] state = new long[0];
+    private boolean[] inline = new boolean[0];
     /** [history][4 * n]: x, y, vx, vy per player. */
     private double[][] past = new double[0][0];
     /** [history][6]: ball centre x, y, z (lowest point) and velocity. */
@@ -137,19 +145,18 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private void refresh(int i, double[] snap, double[] sb, long seen) {
         BodyComponent me = body[i];
         PerceptionComponent pc = perception[i];
-        RandomSource r = noise[i];
         pc.seenTick = seen;
 
         double d = dist(me, sb[0], sb[1]);
         double k = behind(me, sb[0], sb[1], d);
         double sp = (p.ballSigmaBaseM + p.ballSigmaPerM * d) * k;
         double sv = (p.velSigmaBase + p.velSigmaPerM * d) * k;
-        pc.ballX = sb[0] + u(r) * sp;
-        pc.ballY = sb[1] + u(r) * sp;
-        double z = sb[2] + u(r) * sp * 0.5;
+        pc.ballX = sb[0] + u(i) * sp;
+        pc.ballY = sb[1] + u(i) * sp;
+        double z = sb[2] + u(i) * sp * 0.5;
         pc.ballZ = z < 0 ? 0 : z;
-        pc.ballVx = sb[3] + u(r) * sv;
-        pc.ballVy = sb[4] + u(r) * sv;
+        pc.ballVx = sb[3] + u(i) * sv;
+        pc.ballVy = sb[4] + u(i) * sv;
         pc.ballVz = sb[5];
 
         for (int j = 0; j < cached; j++) {
@@ -166,10 +173,10 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             double kj = behind(me, ox, oy, dj);
             double s = (p.playerSigmaBaseM + p.playerSigmaPerM * dj) * kj;
             double v = (p.velSigmaBase + p.velSigmaPerM * dj) * kj;
-            pc.x[j] = ox + u(r) * s;
-            pc.y[j] = oy + u(r) * s;
-            pc.vx[j] = snap[4 * j + 2] + u(r) * v;
-            pc.vy[j] = snap[4 * j + 3] + u(r) * v;
+            pc.x[j] = ox + u(i) * s;
+            pc.y[j] = oy + u(i) * s;
+            pc.vx[j] = snap[4 * j + 2] + u(i) * v;
+            pc.vy[j] = snap[4 * j + 3] + u(i) * v;
         }
     }
 
@@ -180,9 +187,16 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         return dx * dx + dy * dy;
     }
 
-    /** Uniform noise with unit standard deviation. */
-    private static double u(RandomSource r) {
-        return (2 * r.nextDouble() - 1) * SQRT3;
+    /** Uniform noise with unit standard deviation, from player i's fork. */
+    private double u(int i) {
+        double d;
+        if (inline[i]) {
+            long z = state[i] += SplittableRandomSource.GOLDEN_GAMMA; // SplittableRandomSource.nextDouble, inlined
+            d = (SplittableRandomSource.mix64(z) >>> 11) * 0x1.0p-53;
+        } else {
+            d = noise[i].nextDouble();
+        }
+        return (2 * d - 1) * SQRT3;
     }
 
     private double behind(BodyComponent me, double x, double y, double d) {
@@ -205,6 +219,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         perception = new PerceptionComponent[n];
         injury = new InjuryComponent[n];
         noise = new RandomSource[n];
+        state = new long[n];
+        inline = new boolean[n];
         past = new double[history][4 * n];
         for (int i = 0; i < n; i++) {
             Entity e = players.get(i);
@@ -213,6 +229,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             injury[i] = injuryMap.get(e);
             IdentityComponent id = idMap.get(e);
             noise[i] = world.random().fork("ai:perception:" + (id == null ? i : id.index));
+            inline[i] = noise[i] instanceof SplittableRandomSource; // a fresh fork: its state is its seed
+            state[i] = noise[i].getSeed();
             if (perception[i].x.length != n) {
                 throw new IllegalStateException("perception sized for " + perception[i].x.length + " players, " + n
                         + " perceive");
