@@ -75,6 +75,13 @@ public final class MatchViewer {
     /** E-02: the match's atmosphere context, set once by the match screen before the first frame; passes ignore it yet. */
     public void setAtmosphere(AtmosphereContext atmosphere) {
         this.atmosphere = atmosphere;
+        frame.setAtmosphere(atmosphere, frame.atmosphereEra());
+    }
+
+    /** E-03: as above, with the era table the haze, embers and flares ask. */
+    public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
+        this.atmosphere = atmosphere;
+        frame.setAtmosphere(atmosphere, era);
     }
 
     public AtmosphereContext atmosphere() {

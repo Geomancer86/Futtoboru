@@ -54,6 +54,8 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     private int cap;
     private int alive;
     private int aliveAmbient;
+    /** C-08: the most ambient particles (breath, haze, embers) alive at once, beside {@code reserve}. */
+    private int ambientQuota = POOL;
     private int aliveAdditive;
     private int aliveEmissive;
     private int drawn;
@@ -98,6 +100,7 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
         }
         double density = q.knob(MODULE, "density");
         int reserve = (int) q.knob(MODULE, "reserve");
+        ambientQuota = q.knobs(MODULE).contains("ambient") ? (int) q.knob(MODULE, "ambient") : POOL;
         double now = view.viewSeconds();
         count(now);
         VfxCatalog.Ground ground = VfxCatalog.Ground.of(view.surface(), view.wetness());
@@ -110,7 +113,7 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     }
 
     private void spawn(VfxEvents events, int s, VfxCatalog.Emitter e, double density, int reserve) {
-        if (cap == 0) {
+        if (cap == 0 || e == null) {
             return;
         }
         float strength = events.strength(s);
@@ -124,7 +127,7 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
         boolean aimed = dx * dx + dy * dy > 1e-6;
         double base = aimed ? Math.atan2(dy, dx) : 0;
         for (int i = 0; i < n; i++) {
-            if (e.ambient && aliveAmbient >= cap - reserve) {
+            if (e.ambient && aliveAmbient >= Math.min(cap - reserve, ambientQuota)) {
                 return;
             }
             int p = head;

@@ -314,6 +314,7 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        feedAtmosphere(frame, homeClub, lastRoundOf(game.getCurrentGame(), match));
         // SET-QOL: the match starts at the speed the player left the last one at
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
                 : preferences.getWatchSpeed();
@@ -1372,6 +1373,17 @@ public final class MatchWatchView {
         view.setTossEra(era.share("goal-toss-hats", day, "england", kinds),
                 era.share("goal-toss-sticks", day, "england", kinds),
                 era.share("goal-toss-handkerchiefs", day, "england", kinds));
+    }
+
+    /** E-03: the era gate's view of this match (day, kind, ground) for the haze, embers, flares and breath. */
+    private void feedAtmosphere(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, Club homeClub, int lastRound) {
+        var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        if (data == null || match.getMatchDateTime() == null) {
+            return;
+        }
+        var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), "england",
+                view.crowdCapacity(), lastRound);
+        viewer.setAtmosphere(ctx, data.atmosphere());
     }
 
     static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {
