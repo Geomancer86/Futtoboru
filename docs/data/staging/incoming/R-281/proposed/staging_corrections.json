@@ -1,0 +1,1198 @@
+[
+ {
+  "kind": "person",
+  "id": "alejandro-acha-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-07-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alejandro_Acha",
+   "https://www.wikidata.org/wiki/Q132858626",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "alejandro-acha-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alejandro_Acha",
+   "https://www.wikidata.org/wiki/Q132858626",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "amado-arana-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-03-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amado_Arana",
+   "https://www.wikidata.org/wiki/Q115812974",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "amado-arana-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amado_Arana",
+   "https://www.wikidata.org/wiki/Q115812974",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "anton-arieta-athletic-club-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1946-01-06",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%D8%A7%D9%86%D8%AA%D9%88%D9%86_%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q1747791",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1965-66,1966-67,1968-69); age 19-23"
+ },
+ {
+  "kind": "person",
+  "id": "anton-arieta-athletic-club-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%D8%A7%D9%86%D8%AA%D9%88%D9%86_%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q1747791",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "arsenio-comamala-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B3%D9%8A%D9%86%D9%8A%D9%88_%D9%83%D9%88%D9%85%D8%A7%D9%85%D8%A7%D9%84%D8%A7",
+   "https://www.wikidata.org/wiki/Q21001175",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). FC Barcelona; year only"
+ },
+ {
+  "kind": "person",
+  "id": "arsenio-comamala-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B3%D9%8A%D9%86%D9%8A%D9%88_%D9%83%D9%88%D9%85%D8%A7%D9%85%D8%A7%D9%84%D8%A7",
+   "https://www.wikidata.org/wiki/Q21001175",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "cesar-peixoto-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1980-05-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C%C3%A9sar_Peixoto",
+   "https://www.wikidata.org/wiki/Q981657",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "cesar-peixoto-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C%C3%A9sar_Peixoto",
+   "https://www.wikidata.org/wiki/Q981657",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "domingo-careaga-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-08-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Domingo_Careaga",
+   "https://www.wikidata.org/wiki/Q28779268",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). arenas-club-getxo in club list (staged arenas-club-getxo 1919,1925); age 22-28"
+ },
+ {
+  "kind": "person",
+  "id": "domingo-careaga-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Domingo_Careaga",
+   "https://www.wikidata.org/wiki/Q28779268",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "eduardo-teus-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-11-06",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D9%88%D8%A7%D8%B1%D8%AF%D9%88_%D8%AA%D9%8A%D9%88%D8%B3",
+   "https://www.wikidata.org/wiki/Q18715845",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Real Madrid in club list"
+ },
+ {
+  "kind": "person",
+  "id": "eduardo-teus-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D9%88%D8%A7%D8%B1%D8%AF%D9%88_%D8%AA%D9%8A%D9%88%D8%B3",
+   "https://www.wikidata.org/wiki/Q18715845",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "eiur-gujohnsen-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1978-09-15",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%AF%D9%88%D8%B1_%D8%BA%D9%88%D8%AF%D9%8A%D9%88%D9%86%D8%B3%D9%86",
+   "https://www.wikidata.org/wiki/Q187396",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). fc-barcelona in club list (staged fc-barcelona 2006,2006-07,2009-10); age 28-32"
+ },
+ {
+  "kind": "person",
+  "id": "eiur-gujohnsen-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%AF%D9%88%D8%B1_%D8%BA%D9%88%D8%AF%D9%8A%D9%88%D9%86%D8%B3%D9%86",
+   "https://www.wikidata.org/wiki/Q187396",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "enrique-goiri-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1877-03-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enrique_Goiri",
+   "https://www.wikidata.org/wiki/Q47489569",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "enrique-goiri-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enrique_Goiri",
+   "https://www.wikidata.org/wiki/Q47489569",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "federico-revuelto-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Federico_Revuelto",
+   "https://www.wikidata.org/wiki/Q5857826",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Real Madrid; year only"
+ },
+ {
+  "kind": "person",
+  "id": "federico-revuelto-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Federico_Revuelto",
+   "https://www.wikidata.org/wiki/Q5857826",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "fidel-uriarte-athletic-club-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1945-03-01",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%D9%81%D9%8A%D8%AF%D9%8A%D9%84_%D9%88%D8%B1%D9%8A%D8%A7%D8%B1%D8%AA",
+   "https://www.wikidata.org/wiki/Q1411240",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1965-66,1966-67,1968-69); age 20-24"
+ },
+ {
+  "kind": "person",
+  "id": "fidel-uriarte-athletic-club-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%D9%81%D9%8A%D8%AF%D9%8A%D9%84_%D9%88%D8%B1%D9%8A%D8%A7%D8%B1%D8%AA",
+   "https://www.wikidata.org/wiki/Q1411240",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "george-cockram-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1870-08-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Cochran_(footballer)",
+   "https://www.wikidata.org/wiki/Q115293736",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club; Wikidata label George Cockram, article George Cochran"
+ },
+ {
+  "kind": "person",
+  "id": "george-cockram-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Cochran_(footballer)",
+   "https://www.wikidata.org/wiki/Q115293736",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "george-mcguinness-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-10-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_McGuinness",
+   "https://www.wikidata.org/wiki/Q106193122",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Club Ciclista de San Sebastian in club list"
+ },
+ {
+  "kind": "person",
+  "id": "george-mcguinness-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_McGuinness",
+   "https://www.wikidata.org/wiki/Q106193122",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "helder-postiga-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1982-08-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/H%C3%A9lder_Postiga",
+   "https://www.wikidata.org/wiki/Q214117",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "helder-postiga-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/H%C3%A9lder_Postiga",
+   "https://www.wikidata.org/wiki/Q214117",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "isidro-rovira-espanyol-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1916",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isidro_Rovira",
+   "https://www.wikidata.org/wiki/Q11926917",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). rcd-espanyol in club list (staged rcd-espanyol 1940,1941); age 24-25"
+ },
+ {
+  "kind": "person",
+  "id": "isidro-rovira-espanyol-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isidro_Rovira",
+   "https://www.wikidata.org/wiki/Q11926917",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-angel-berraondo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-11-04",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D8%A8%D9%8A%D8%B1%D8%A7%D9%88%D9%86%D8%AF%D9%88",
+   "https://www.wikidata.org/wiki/Q2472108",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). madrid-fc in club list (staged madrid-fc 1905,1906,1907,1908); age 27-30"
+ },
+ {
+  "kind": "person",
+  "id": "jose-angel-berraondo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D8%A8%D9%8A%D8%B1%D8%A7%D9%88%D9%86%D8%AF%D9%88",
+   "https://www.wikidata.org/wiki/Q2472108",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-armando-ufarte-athletic-club-de-madrid-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1941-05-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Ufarte",
+   "https://www.wikidata.org/wiki/Q2638092",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club-de-madrid in club list (staged athletic-club-de-madrid 1964-65); age 23-24"
+ },
+ {
+  "kind": "person",
+  "id": "jose-armando-ufarte-athletic-club-de-madrid-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Ufarte",
+   "https://www.wikidata.org/wiki/Q2638092",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-bosingwa-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1982-08-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Bosingwa",
+   "https://www.wikidata.org/wiki/Q211996",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "jose-bosingwa-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Bosingwa",
+   "https://www.wikidata.org/wiki/Q211996",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-domingo-legarreta-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1903-02-12",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D9%84%D9%8A%D8%AC%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q12260645",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1923); age 20-20"
+ },
+ {
+  "kind": "person",
+  "id": "jose-domingo-legarreta-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D9%84%D9%8A%D8%AC%D8%A7%D8%B1%D9%8A%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q12260645",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-luis-artetxe-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1930-06-28",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B2%D9%8A_%D8%A3%D8%B1%D8%AA%D9%8A%D8%AA%D9%83%D8%B3%D9%8A",
+   "https://www.wikidata.org/wiki/Q579278",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1955,1956,1958); age 25-28"
+ },
+ {
+  "kind": "person",
+  "id": "jose-luis-artetxe-athletic-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B2%D9%8A_%D8%A3%D8%B1%D8%AA%D9%8A%D8%AA%D9%83%D8%B3%D9%8A",
+   "https://www.wikidata.org/wiki/Q579278",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-luis-manzanedo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1956-02-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Manzanedo",
+   "https://www.wikidata.org/wiki/Q3186363",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). valencia-cf in club list (staged valencia-cf 1978-79); age 22-23"
+ },
+ {
+  "kind": "person",
+  "id": "jose-luis-manzanedo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Manzanedo",
+   "https://www.wikidata.org/wiki/Q3186363",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-maria-orue-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1931-03-17",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D8%A7%D9%88%D8%B1%D9%88",
+   "https://www.wikidata.org/wiki/Q1646510",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1953,1955,1956,1958,1966-67); age 22-36"
+ },
+ {
+  "kind": "person",
+  "id": "jose-maria-orue-athletic-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://arz.wikipedia.org/wiki/%DA%86%D9%88%D8%B3_%D8%A7%D9%88%D8%B1%D9%88",
+   "https://www.wikidata.org/wiki/Q1646510",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-maria-sansinenea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-08-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Sansinenea",
+   "https://www.wikidata.org/wiki/Q112999908",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). madrid-fc in club list (staged madrid-fc 1918); age 22-22"
+ },
+ {
+  "kind": "person",
+  "id": "jose-maria-sansinenea-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Sansinenea",
+   "https://www.wikidata.org/wiki/Q112999908",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-quirante-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-05-10",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D9%83%D9%8A%D8%B1%D8%A7%D9%86%D8%AA%D9%8A",
+   "https://www.wikidata.org/wiki/Q3623264",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Real Madrid in club list"
+ },
+ {
+  "kind": "person",
+  "id": "jose-quirante-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B3%D9%8A%D9%87_%D9%83%D9%8A%D8%B1%D8%A7%D9%86%D8%AA%D9%8A",
+   "https://www.wikidata.org/wiki/Q3623264",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-rodriguez-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-08-20",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Jos%C3%A9_Rodr%C3%ADguez_V%C3%A1zquez",
+   "https://www.wikidata.org/wiki/Q18059140",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). FC Barcelona in club list; staged jose-rodriguez-morales (Barcelona 1912) is a probable same man, not merged here"
+ },
+ {
+  "kind": "person",
+  "id": "jose-rodriguez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Jos%C3%A9_Rodr%C3%ADguez_V%C3%A1zquez",
+   "https://www.wikidata.org/wiki/Q18059140",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "juan-arzuaga-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1880-09-03",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Juan_Sandalio_Arzuaga_Anitua",
+   "https://www.wikidata.org/wiki/Q113237056",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "juan-arzuaga-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Juan_Sandalio_Arzuaga_Anitua",
+   "https://www.wikidata.org/wiki/Q113237056",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "juan-astorquia-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1876-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Astorquia",
+   "https://www.wikidata.org/wiki/Q47489482",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club; month precision"
+ },
+ {
+  "kind": "person",
+  "id": "juan-astorquia-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Astorquia",
+   "https://www.wikidata.org/wiki/Q47489482",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "luis-astorquia-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-10-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Astorquia",
+   "https://www.wikidata.org/wiki/Q113262627",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "luis-astorquia-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Astorquia",
+   "https://www.wikidata.org/wiki/Q113262627",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "luis-fabiano-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1980-11-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fabiano",
+   "https://www.wikidata.org/wiki/Q192963",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "luis-fabiano-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fabiano",
+   "https://www.wikidata.org/wiki/Q192963",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "luis-rene-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-09-18",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Re%C3%B1%C3%A9_i_Padrisa",
+   "https://www.wikidata.org/wiki/Q17094164",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). FC Barcelona"
+ },
+ {
+  "kind": "person",
+  "id": "luis-rene-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Llu%C3%ADs_Re%C3%B1%C3%A9_i_Padrisa",
+   "https://www.wikidata.org/wiki/Q17094164",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "luis-silva-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-09-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Silva_(footballer,_born_1879)",
+   "https://www.wikidata.org/wiki/Q125243556",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club; two other Luis Silva without Athletic"
+ },
+ {
+  "kind": "person",
+  "id": "luis-silva-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Silva_(footballer,_born_1879)",
+   "https://www.wikidata.org/wiki/Q125243556",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "manuel-ansoleaga-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1879-12-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manuel_Ansoleaga",
+   "https://www.wikidata.org/wiki/Q125163554",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "manuel-ansoleaga-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manuel_Ansoleaga",
+   "https://www.wikidata.org/wiki/Q125163554",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "mario-rodrigues-joao-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1935-06-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
+   "https://www.wikidata.org/wiki/Q3869207",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). sport-lisboa-e-benfica in club list (staged sport-lisboa-e-benfica 1961); age 26-26"
+ },
+ {
+  "kind": "person",
+  "id": "mario-rodrigues-joao-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/M%C3%A1rio_Jo%C3%A3o",
+   "https://www.wikidata.org/wiki/Q3869207",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-barturen-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Barturen",
+   "https://www.wikidata.org/wiki/Q113111374",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). arenas-club-getxo in club list (staged arenas-club-getxo 1917,1919); age 22-24"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-barturen-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Barturen",
+   "https://www.wikidata.org/wiki/Q113111374",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-emanuel-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1975-02-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Emanuel",
+   "https://www.wikidata.org/wiki/Q933886",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 29-29"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-emanuel-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Emanuel",
+   "https://www.wikidata.org/wiki/Q933886",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-lavin-athletic-club-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1948-01-06",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Pedro_Lav%C3%ADn",
+   "https://www.wikidata.org/wiki/Q3898674",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). athletic-club in club list (staged athletic-club 1965-66); age 17-18"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-lavin-athletic-club-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Pedro_Lav%C3%ADn",
+   "https://www.wikidata.org/wiki/Q3898674",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "raul-machado-sport-lisboa-e-benfica-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1937-09-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raul_Machado",
+   "https://www.wikidata.org/wiki/Q3930837",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). sport-lisboa-e-benfica in club list (staged sport-lisboa-e-benfica 1962-63,1964-65); age 25-28"
+ },
+ {
+  "kind": "person",
+  "id": "raul-machado-sport-lisboa-e-benfica-1865",
+  "field": "confidence",
+  "old": "unverified",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raul_Machado",
+   "https://www.wikidata.org/wiki/Q3930837",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "remigio-iza-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-01-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Remigio_Iza",
+   "https://www.wikidata.org/wiki/Q113242522",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "remigio-iza-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Remigio_Iza",
+   "https://www.wikidata.org/wiki/Q113242522",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-costa-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1981-05-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Costa_(footballer,_born_1981)",
+   "https://www.wikidata.org/wiki/Q154390",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 23-23"
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-costa-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Costa_(footballer,_born_1981)",
+   "https://www.wikidata.org/wiki/Q154390",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-quaresma-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1983-09-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Quaresma",
+   "https://www.wikidata.org/wiki/Q188241",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). futebol-clube-do-porto in club list (staged futebol-clube-do-porto 2004); age 21-21"
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-quaresma-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Quaresma",
+   "https://www.wikidata.org/wiki/Q188241",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "robustiano-bilbao-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1900-12-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robustiano_Bilbao",
+   "https://www.wikidata.org/wiki/Q12266640",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). arenas-club-getxo in club list (staged arenas-club-getxo 1925,1927); age 25-27"
+ },
+ {
+  "kind": "person",
+  "id": "robustiano-bilbao-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robustiano_Bilbao",
+   "https://www.wikidata.org/wiki/Q12266640",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "santiago-ezquerro-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1976-12-14",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%A3%D8%B2%D9%83%D9%88%D9%8A%D8%B1%D9%88",
+   "https://www.wikidata.org/wiki/Q311972",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). fc-barcelona in club list (staged fc-barcelona 2006); age 30-30"
+ },
+ {
+  "kind": "person",
+  "id": "santiago-ezquerro-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%A3%D8%B2%D9%83%D9%88%D9%8A%D8%B1%D9%88",
+   "https://www.wikidata.org/wiki/Q311972",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "telesforo-alvarez-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1881-01-05",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%8A%D8%B3%D9%81%D9%88%D8%B1%D9%88_%D8%A3%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2",
+   "https://www.wikidata.org/wiki/Q77396623",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Real Madrid in club list"
+ },
+ {
+  "kind": "person",
+  "id": "telesforo-alvarez-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%8A%D8%B3%D9%81%D9%88%D8%B1%D9%88_%D8%A3%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2",
+   "https://www.wikidata.org/wiki/Q77396623",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "thiago-motta-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1982-08-28",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D9%85%D9%88%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q191885",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). fc-barcelona in club list (staged fc-barcelona 2006); age 24-24"
+ },
+ {
+  "kind": "person",
+  "id": "thiago-motta-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D9%85%D9%88%D8%AA%D8%A7",
+   "https://www.wikidata.org/wiki/Q191885",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "vicente-piera-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1903-06-11",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D9%86%D8%AA%D9%8A_%D8%A8%D9%8A%D9%8A%D8%B1%D8%A7",
+   "https://www.wikidata.org/wiki/Q961112",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). fc-barcelona in club list (staged fc-barcelona 1922,1925,1926,1928,1932); age 19-29"
+ },
+ {
+  "kind": "person",
+  "id": "vicente-piera-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D9%86%D8%AA%D9%8A_%D8%A8%D9%8A%D9%8A%D8%B1%D8%A7",
+   "https://www.wikidata.org/wiki/Q961112",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "william-llewellyn-dyer-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1883-09-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Dyer_(footballer)",
+   "https://www.wikidata.org/wiki/Q106324548",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: Wikidata SPARQL (exact English label or altLabel; full statements p:P54/ps:P54 hold a club the staged squads place him at; age 15-45 in those seasons; one match only). Athletic Club"
+ },
+ {
+  "kind": "person",
+  "id": "william-llewellyn-dyer-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Dyer_(footballer)",
+   "https://www.wikidata.org/wiki/Q106324548",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-281: sourced birth"
+ }
+]
