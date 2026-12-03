@@ -70,18 +70,19 @@ public final class CalibrationProbe {
 
     private final Map<String, Acc> rows = new TreeMap<>();
     private final Set<Long> seen = new HashSet<>();
-    private final Map<Long, String[]> editionKey = new HashMap<>();
 
     /** Tallies the League matches played since the last scan. */
     public void scan(SaveGame g) {
         League first = Leagues.footballLeague(g);
         League second = SecondDivision.of(g);
+        // a league match carries no edition id: it belongs to the edition of its season whose clubs both play in it
+        Map<Integer, java.util.List<Object[]>> byYear = new HashMap<>();
         for (League l : g.getMainAuthority().getLeagues()) {
             for (CompetitionEdition e : l.getEditions()) {
-                if (e != null && e.getId() != null && e.getStartDate() != null && !editionKey.containsKey(e.getId())) {
+                if (e != null && e.getStartDate() != null && e.getParticipantClubsIds() != null) {
                     String kind = l == first ? "first" : l == second ? "second" : "other";
-                    editionKey.put(e.getId(),
-                            new String[] { String.valueOf(e.getStartDate().getYear()), kind, l.getName() });
+                    byYear.computeIfAbsent(e.getStartDate().getYear(), x -> new java.util.ArrayList<>())
+                            .add(new Object[] { kind, l.getName(), new HashSet<>(e.getParticipantClubsIds()) });
                 }
             }
         }
@@ -89,14 +90,25 @@ public final class CalibrationProbe {
             for (Match m : c.getPlayedMatches()) {
                 if (m.getMatchType() == null || m.getMatchType() != Match.LEAGUE_MATCH || m.isTestMatch()
                         || m.getHomeGoals() == null || m.getAwayGoals() == null || m.getId() == null
-                        || !seen.add(m.getId())) {
+                        || m.getMatchDateTime() == null || seen.contains(m.getId())) {
                     continue;
                 }
-                String[] k = editionKey.get(m.getCompetitionEditionId());
-                if (k == null) {
+                java.time.LocalDate d = m.getMatchDateTime().toLocalDate();
+                int year = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+                Object[] hit = null;
+                for (Object[] ed : byYear.getOrDefault(year, java.util.List.of())) {
+                    @SuppressWarnings("unchecked")
+                    Set<Long> ids = (Set<Long>) ed[2];
+                    if (ids.contains(m.getHomeClubId()) && ids.contains(m.getAwayClubId())) {
+                        hit = ed;
+                        break;
+                    }
+                }
+                if (hit == null) {
                     continue;
                 }
-                tally(rows.computeIfAbsent(k[0] + "|" + k[1] + "|" + k[2], x -> new Acc()), g, m);
+                seen.add(m.getId());
+                tally(rows.computeIfAbsent(year + "|" + hit[0] + "|" + hit[1], x -> new Acc()), g, m);
             }
         }
     }
