@@ -31,6 +31,7 @@ public class ClubEconomy {
     private double friendlyGuarantee;
     private double friendlyGateShare;
     private String confidence;
+    private List<String> sources = List.of();
     private double[] admissionSteps = { 2, 3, 4, 6 };
 
     /**
@@ -221,6 +222,15 @@ public class ClubEconomy {
         BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
                 .setScale(2, RoundingMode.HALF_UP);
         return guarantee.max(share);
+    }
+
+    /** FILLER-MARK: the record's sources (empty for none) */
+    public List<String> getSources() {
+        return sources;
+    }
+
+    public void setSources(List<String> sources) {
+        this.sources = sources == null ? List.of() : List.copyOf(sources);
     }
 
     public String getConfidence() {

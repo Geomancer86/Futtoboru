@@ -32,6 +32,9 @@ final class GateLeakCard {
         }
         VisLabel why = small(GateLeakage.gateLine(club, random), "text.secondary");
         why.setName("gate-leak");
+        // FILLER-MARK: every leakage number in GateLeakage is a gameplay guess (D30), no record of the share survives
+        com.rndmodgames.futtoboru.ui.FillerMark.source(why, com.rndmodgames.futtoboru.system.data.Provenance.GUESS,
+                java.util.List.of());
         card.add(why).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
         VisTable line = new VisTable();
         line.defaults().left();
