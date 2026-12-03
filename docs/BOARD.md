@@ -9,9 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| CAL-WATCHED: bring the ECS watched-clock draws (20.6% on 528 matches) back toward 17 within the E-20 bands, robust run, placeholder knobs (D45 CAL) | WORKSTATION | `ws/CAL-WATCHED` | 2026-12-03 |
-| DEL-01c: the secretary's desk overview (category, who, stars, policy), undo window for reversible delegated answers, 'why he chose' expander on the letter, per INBOX_DELEGATION §10 item 7 / §11 Q3 | WORKSTATION | `ws/DEL-01c` | 2026-12-03 |
-| HIST-01: a man's career table on the player page (season, club, apps, goals, average mark in words + stars), derived from stored match records, AI men too; no engine/season edit | WORKSTATION | `ws/HIST-01` | 2026-12-03 |
+| ECS-PEN-TAKER: the ECS engine's 1891 penalty kicks are taken by MATCH-05's team-sheet taker (same best-man fallback, AI same), with the named taker in the watched feed | WORKSTATION | `ws/ECS-PEN-TAKER` | 2026-12-03 |
+| DEL-01d: delegation trust drift (good picks narrow, poor picks widen the secretary's view of his delegate's judging stars) + fix: recruitment undo puts back only the delegate's men, per INBOX_DELEGATION §10 item 10 | WORKSTATION | `ws/DEL-01d` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -27,6 +26,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FUT-03 batch 1 docs (council FUT-03 match-engine review, producer picks 2026-12-02): FUT03-DOCS (public summary, ROADMAP D50, drop "paper"), DSN-AI-HYBRID (B-06H + Football IQ attribute), DSN-VOICES (B-19), DSN-ERA-ATMO (E-02 era table + exhibition night) — docs only | WORKSTATION | `ws/FUT03-DOCS`, `ws/DSN-AI-HYBRID`, `ws/DSN-VOICES`, `ws/DSN-ERA-ATMO` | 2026-12-03 |
 | FUT-03 batch 1 engine, seed-neutral: ENG-SPLIT (B-06 DecisionSystem into role classes, bit-identical), ENG-TRAIL (A-02 per-minute hash trail + first-bad-minute reporter), ENG-BANDS (B-18 per-action stat bands + micro-drills, A-14A dead-ball count), ENG-PERF1 (A-05 inline perception noise, A-08 hoist locomotion constants) | WORKSTATION | `ws/ENG-SPLIT`, `ws/ENG-TRAIL`, `ws/ENG-BANDS`, `ws/ENG-PERF1` | 2026-12-03 |
 | FUT-03 batch 1 viewer, view-only: VIEW-ESC-JUICE (D-11 ESC pause, C-14 juice + labels-under-dusk fix), VIEW-POSES (D-16 poses as data, D-01 pass pose), VIEW-BALL (D-06 followable ball, D-04/D-05 carrier marker + colour-blind) | WORKSTATION | `ws/VIEW-ESC-JUICE`, `ws/VIEW-POSES`, `ws/VIEW-BALL` | 2026-12-03 |
+| VIEW-SKY: FUT-03 C-12 cloud shadows on bright days (high only) + E-04 dusk and the town's lamps on the skyline (no pitch lamps) | WORKSTATION | `ws/VIEW-SKY` | 2026-12-03 |
+| VIEW-FOG: FUT-03 C-11 fog/smog v2 (depth haze by row, breathing banks, readability floor) + E-07 fog and smog by town and month | WORKSTATION | `ws/VIEW-FOG` | 2026-12-03 |
+| VIEW-NETS: FUT-03 D-15 goal nets from 1891-92 + bulge, D-13 match timeline under the scoreboard | WORKSTATION | `ws/VIEW-NETS` | 2026-12-03 |
+| VIEW-SMOKE: FUT-03 C-08 smoke/steam/breath family + E-03 tobacco haze, match flares, breath (era-gated) | WORKSTATION | `ws/VIEW-SMOKE` | 2026-12-03 |
+| VIEW-LIGHTMAP: FUT-03 C-04 light-map FBO (first shader, fallback to today's look + Graphics note) reading C-06 emitter light | WORKSTATION | `ws/VIEW-LIGHTMAP` | 2026-12-03 |
+| AI-S1B: FUT-03 B-06H stage 1 remainder S1-03, S1-06..08 (result-changing, serial engine lane) | WORKSTATION | `ws/AI-S1B` | 2026-12-03 |
+| ERA-ATMO-3: FUT-03 E-05 slices S9-S11: AI clubs roll for exhibitions, abandonAtMinute read by both engines on total lamp failure, exhibition letters + press line | WORKSTATION | `ws/ERA-ATMO-3` | 2026-12-03 |
+| VIEW-POSES2: FUT-03 D-08 information poses: limp, sprint, keeper injured, keeper header, period celebration (scorer arms up, two nearest shake hands, rest walk back) | WORKSTATION | `ws/VIEW-POSES2` | 2026-12-03 |
 | FLAKY-REPLAY: D31: ReplayViewerTest 'record allocates nothing' flaked (144 bytes) in a shared JVM during VIEW-LIGHT1 | WORKSTATION | `ws/FLAKY-REPLAY` | 2026-12-03 |
 | VIEW-FX2: FUT-03 C-10 mud/turf/water on contact events + C-09 goal toss (hats, caps, sticks, umbrellas; no paper), on the C-06 particle pool | WORKSTATION | `ws/VIEW-FX2` | 2026-12-03 |
 | VIEW-ANIM2: FUT-03 D-02 anticipation from armed intents (plant/crouch/keeper set, view-side) + D-09 distance-driven run phase + plant frame (revived). D-07 = SPR-01 (B3, merged). | WORKSTATION | `ws/VIEW-ANIM2` | 2026-12-03 |

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
 import com.rndmodgames.futtoboru.match.ecs.Families;
+import com.rndmodgames.futtoboru.data.Position;
 
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
@@ -14,6 +15,11 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.RoleMachine;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
@@ -22,6 +28,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
+import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -156,6 +163,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 }
             }
         }
+        phases(tick);
         if (play.fullTime()) {
             for (int i = 0; i < c.cached; i++) {
                 c.move[i].stop();
@@ -184,13 +192,36 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
     }
 
+    /**
+     * B-06H S1-02: every tick, each side confirms possession and steps its phase machine (MATCH_AI_HYBRID 3.1), from
+     * the laws' state and the true ball. No draws.
+     */
+    private void phases(long tick) {
+        PlayStateComponent play = c.play;
+        RestartType rt = play.restartType();
+        boolean setPiece = rt == RestartType.CORNER_KICK || rt == RestartType.PENALTY_KICK
+                || rt == RestartType.FREE_KICK && Math.abs(play.restartX) > c.hl - c.p.setPieceRangeM;
+        boolean stopped = !play.inPlay();
+        for (int t = 0; t < 2; t++) {
+            TeamPhaseComponent ph = c.phases[t];
+            TeamTacticsComponent tc = c.tactics[t];
+            ph.confirm(c.poss, tick, c.confirmTicks);
+            double fwd = tc.attackSign * c.ball.x;
+            boolean pressWanted = fwd > 0 && (tc.instruction == TeamInstruction.PRESS
+                    || tc.talkEffect.extraChasers() > 0 || ph.stance == TeamPhaseComponent.STANCE_ATTACK);
+            ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
+        }
+    }
+
     /** One player's think: read the game from his beliefs, then hand him to his role. */
     private void think(int i, long tick) {
         BodyComponent b = c.body[i];
         MoveCommand mv = c.move[i];
         TeamTacticsComponent tc = c.tactics[c.side[i]];
         int slot = tc.slotOf[b.slot];
+        BrainComponent brain = c.brain[i];
         if (!c.onField(i) || slot == TeamTacticsComponent.NO_SLOT) {
+            brain.clear();
             mv.stop();
             return;
         }
@@ -203,12 +234,14 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         if (c.poss.held) {
             int holder = c.byIndex(c.poss.holderIndex);
             if (holder >= 0 && holder != i) {
+                brain.clear();
                 offBall.anchor(i, slot, c.side[holder] == c.side[i], pc.ballX, pc.ballY);
                 c.go(i, c.ax, c.ay, c.cruise(i));
             }
             return;
         }
         if (!c.play.inPlay()) {
+            brain.clear(); // a dead ball is an interrupt: after the restart he picks freely
             setPiece.deadBall(i, slot, tick);
             return;
         }
@@ -219,25 +252,51 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         reading.judgeOffside(i);
         reading.ranking(i, slot == 0);
         if (slot == 0) {
+            RoleMachine.step(brain, Role.KEEPER.ordinal(), tick, c.roleHoldTicks, true);
             keeper.keeper(i, ourBall); // the keeper, or the outfielder who took over in goal
             return;
         }
         boolean passenger = c.injury[i] != null && c.injury[i].state == InjuryComponent.PASSENGER;
+        int wanted = wantedRole(i, slot, tc, ourBall, passenger, tick);
+        Role current = Role.of(brain.role);
+        boolean interrupt = passenger || current != null && current.attacking() != ourBall
+                || current == Role.ON_BALL && c.kicked(i);
+        Role role = Role.of(RoleMachine.step(brain, wanted, tick, c.roleHoldTicks, interrupt));
+        switch (role) {
+            case ON_BALL, FIRST_DEFENDER -> onBall.onBall(i, ourBall);
+            case COVER -> onBall.press(i);
+            case SUPPORT, RECEIVE -> offBall.support(i, slot, tc);
+            default -> offBall.defend(i, slot); // MARK, SHAPE, RECOVER
+        }
+    }
+
+    /**
+     * B-06H S1-04: the wanted role from the pre-B-06H cascade (rank 0 goes for the ball; the further chasers press
+     * when the other side has it; the rest support or defend). With holds off the role machine plays it at once, so
+     * the match is the pre-B-06H one.
+     */
+    private int wantedRole(int i, int slot, TeamTacticsComponent tc, boolean ourBall, boolean passenger, long tick) {
         if (c.rank == 0 && !passenger) {
-            onBall.onBall(i, ourBall);
-            return;
+            return (ourBall ? Role.ON_BALL : Role.FIRST_DEFENDER).ordinal();
         }
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers();
         if (!ourBall && c.rank < chasers && !passenger) {
-            onBall.press(i);
-            return;
+            return Role.COVER.ordinal();
         }
         if (ourBall) {
-            offBall.support(i, slot, tc);
-        } else {
-            offBall.defend(i, slot);
+            return (tick < c.runUntil[i] ? Role.RECEIVE : Role.SUPPORT).ordinal();
         }
+        if (p.roleHolds) {
+            TeamPhaseComponent ph = c.phases[c.side[i]];
+            int s = tc.attackSign;
+            if (ph.phase() == TeamPhase.LOST_BALL && tick - ph.phaseSince < c.recoverTicks
+                    && s * c.body[i].x > s * c.perception[i].ballX + p.recoverAheadM) {
+                return Role.RECOVER.ordinal();
+            }
+        }
+        Position.Line line = tc.shape.slot(slot).position().getLine();
+        return (line == Position.Line.BACK || line == Position.Line.HALF ? Role.MARK : Role.SHAPE).ordinal();
     }
 }

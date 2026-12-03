@@ -101,6 +101,9 @@ final class OffBallRole {
                     mark = j;
                 }
             }
+            if (p.roleHolds) {
+                mark = keepMark(i, mark, md, ax, ay);
+            }
             if (mark >= 0) {
                 double gx = -tc.attackSign * c.hl;
                 double ux = gx - pc.x[mark];
@@ -115,6 +118,25 @@ final class OffBallRole {
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
         c.go(i, tx, ty, (far > 10 || danger) && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+    }
+
+    /**
+     * B-06H marker hysteresis: he keeps the man he marks ({@code BrainComponent#roleTarget}) until that man is
+     * {@link AiParams#markLeaveM} beyond the mark radius of his anchor, and switches to the nearest only if he is
+     * closer by {@link AiParams#markSwitchM}. Records and returns the man he marks, -1 none.
+     */
+    private int keepMark(int i, int nearest, double nearestD, double ax, double ay) {
+        int keep = c.brain[i].roleTarget;
+        int mark = nearest;
+        if (keep >= 0 && keep < c.cached && keep != nearest && c.side[keep] != c.side[i] && c.onField(keep)) {
+            PerceptionComponent pc = c.perception[i];
+            double dk = AiGeometry.dist(ax, ay, pc.x[keep], pc.y[keep]);
+            if (dk < p.markRadiusM + p.markLeaveM && (nearest < 0 || nearestD > dk - p.markSwitchM)) {
+                mark = keep;
+            }
+        }
+        c.brain[i].roleTarget = mark;
+        return mark;
     }
 
     /**

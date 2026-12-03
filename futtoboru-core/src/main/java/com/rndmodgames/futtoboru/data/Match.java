@@ -171,6 +171,18 @@ public class Match implements Serializable {
     /** GATE-01: the admission charged on the last day of sale, in pounds; null before a ticket was sold and for older saves. */
     private java.math.BigDecimal admissionCharged;
 
+    /** E-05: the lamp plan of an exhibition night (null: an ordinary match, an older save). */
+    private ExhibitionPlan exhibition;
+
+    /** E-06: "gala" or "ground-opening" for an occasion fixture; null otherwise. */
+    private String occasion;
+
+    /** E-05: the kick-off hour when it is not the default 15:00 (an exhibition's 19:30 is 19 and 30 min in the date); null: default. */
+    private Integer kickOffHour;
+
+    /** E-05 (S10): the minute the referee abandoned the match (a total lamp failure); null: played out. */
+    private Integer abandonedAtMinute;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -648,5 +660,41 @@ public class Match implements Serializable {
 
     public void setOrders(String orders) {
         this.orders = orders;
+    }
+
+    /** E-05: the exhibition lamp plan, null on an ordinary match. */
+    public ExhibitionPlan getExhibition() {
+        return exhibition;
+    }
+
+    public void setExhibition(ExhibitionPlan exhibition) {
+        this.exhibition = exhibition;
+    }
+
+    /** E-06: the occasion kind ("gala", "ground-opening"), null for none. */
+    public String getOccasion() {
+        return occasion;
+    }
+
+    public void setOccasion(String occasion) {
+        this.occasion = occasion;
+    }
+
+    /** E-05: the kick-off hour set from an exhibition plan; null = the friendly default. */
+    public Integer getKickOffHour() {
+        return kickOffHour;
+    }
+
+    public void setKickOffHour(Integer kickOffHour) {
+        this.kickOffHour = kickOffHour;
+    }
+
+    /** E-05 (S10): the minute the match was abandoned, null when it was played out. */
+    public Integer getAbandonedAtMinute() {
+        return abandonedAtMinute;
+    }
+
+    public void setAbandonedAtMinute(Integer abandonedAtMinute) {
+        this.abandonedAtMinute = abandonedAtMinute;
     }
 }

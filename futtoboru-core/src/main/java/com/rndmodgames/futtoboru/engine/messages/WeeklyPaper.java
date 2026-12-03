@@ -169,7 +169,7 @@ public final class WeeklyPaper {
                 "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere",
                 "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
-                "paper_else_result", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
+                "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
         for (String key : TONED) {
@@ -528,7 +528,7 @@ public final class WeeklyPaper {
     private void elsewhere(StringBuilder out, Club own, List<Match> week, List<MatchFacts> facts, LocalDate from) {
         // NP-04: a paper with more appetite for gossip prints more of the same stored lines (never an invented one)
         List<String> lines = new ArrayList<>();
-        for (String line : new String[] { signingLine(own, from), meetingLine(own, from),
+        for (String line : new String[] { lampLine(from), signingLine(own, from), meetingLine(own, from),
                 otherResult(own, week, facts) }) {
             if (line != null && lines.size() < paper.gossipLines()) {
                 lines.add(line);
@@ -542,6 +542,37 @@ public final class WeeklyPaper {
         for (String line : lines) {
             out.append(line).append('\n');
         }
+    }
+
+    /**
+     * E-05 S11: "Lamp match at ...", for the first night under the lamps of the season, when it was played in the week
+     * (any two clubs: the lamps are news wherever they are lit), from the stored match.
+     */
+    private String lampLine(LocalDate from) {
+        Match first = null;
+        for (Club c : game.getAllClubs()) {
+            if (c == null || c.getPlayedMatches() == null) {
+                continue;
+            }
+            for (Match m : c.getPlayedMatches()) {
+                if (m != null && m.getExhibition() != null && Boolean.TRUE.equals(m.getIsPlayed()) && inWeek(m, from)
+                        && (first == null || m.getMatchDateTime().isBefore(first.getMatchDateTime())
+                                || (m.getMatchDateTime().equals(first.getMatchDateTime())
+                                        && m.getId() < first.getId()))) {
+                    first = m;
+                }
+            }
+        }
+        if (first == null || !com.rndmodgames.futtoboru.engine.temporal.ExhibitionLetters.firstOfSeason(game, first)) {
+            return null;
+        }
+        String ground = game.getClubById(first.getHomeClubId()) != null
+                && game.getClubById(first.getHomeClubId()).getStadium() != null
+                && game.getClubById(first.getHomeClubId()).getStadium().getName() != null
+                        ? game.getClubById(first.getHomeClubId()).getStadium().getName()
+                        : clubName(first.getHomeClubId());
+        return t("paper_else_lamp", ground, clubName(first.getHomeClubId()), clubName(first.getAwayClubId()),
+                first.getHomeGoals(), first.getAwayGoals());
     }
 
     /**

@@ -370,6 +370,8 @@ public final class CandidatePools {
         }
         player.setDribbling(PlayerAttributeGenerator.deriveDribbling(player.getDexterity(), player.getAcceleration(),
                 player.getTrickShots(), player.getSpeed()));
+        player.setFootballIq(PlayerAttributeGenerator.deriveFootballIq(player.getPerception(),
+                player.getPositioning(), player.getTeamwork(), player.getConcentration()));
         player.setPosition(PositionAssigner.forGenerated(player));
 
         languages(person, region, born, arrived, origin, rng.fork("lang"));

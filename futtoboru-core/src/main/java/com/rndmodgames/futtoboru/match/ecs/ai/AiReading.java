@@ -67,6 +67,7 @@ final class AiReading {
         double bvv = bvx * bvx + bvy * bvy;
         double tMe = quickTime(pc, pc.x[i], pc.y[i], c.sprint(i), bvx, bvy, bvv);
         intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
+        double tMeR = tMe - c.incumbentLead(i);
         int rank = 0;
         double tMateBest = AiGeometry.INF;
         double tOppBest = AiGeometry.INF;
@@ -90,7 +91,9 @@ final class AiReading {
             }
             double t = quickTime(pc, pc.x[j], pc.y[j], c.sprint(j), bvx, bvy, bvv);
             if (c.side[j] == c.side[i]) {
-                if (t < tMe - p.rankMarginS || t <= tMe + p.rankMarginS && j < i) {
+                // B-06H exit hysteresis: a man already going for the ball ranks with his head start
+                double tr = t - c.incumbentLead(j);
+                if (tr < tMeR - p.rankMarginS || tr <= tMeR + p.rankMarginS && j < i) {
                     rank++;
                 }
                 if (t < tMateBest) {

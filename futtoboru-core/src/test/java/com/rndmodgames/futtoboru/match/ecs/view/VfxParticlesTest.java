@@ -117,7 +117,12 @@ class VfxParticlesTest {
                 + "\"HEADER\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
                 + "\"BREATH\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
                 + "\"WOODWORK\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
-                + "\"PUDDLE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"}";
+                + "\"PUDDLE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"SLIDE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"CHARGE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"SHOT\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"STEP_WET\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"},"
+                + "\"SAVE_DIVE\":{\"dry\":\"e\",\"wet\":\"e\",\"frozen\":\"e\"}";
         VfxCatalog ok = VfxCatalog.parse("{\"schemaVersion\":1,\"emitters\":{" + emitter + "},\"events\":{" + all + "}}");
         assertEquals(1, ok.emitters().size());
         assertThrows(IllegalArgumentException.class, () -> VfxCatalog.parse("{\"schemaVersion\":1,\"emitters\":{"

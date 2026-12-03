@@ -164,21 +164,24 @@
     "club": "newton-heath",
     "removed": "javier-hernandez-1961",
     "candidates": [],
-    "reason": "age 49 in 2010-11: wrong same-name reuse; the right man is not staged (or ambiguous)"
+    "reason": "age 49 in 2010-11: wrong same-name reuse; the right man is not staged (or ambiguous)",
+    "resolved": "R-294 (javier-hernandez-1988, ben-davies-1993, marcos-alonso-1990 added)"
   },
   {
     "season": "2012-13",
     "club": "swansea-town",
     "removed": "ben-davies-1888",
     "candidates": [],
-    "reason": "age 124 in 2012-13: wrong same-name reuse; the right man is not staged (or ambiguous)"
+    "reason": "age 124 in 2012-13: wrong same-name reuse; the right man is not staged (or ambiguous)",
+    "resolved": "R-294 (javier-hernandez-1988, ben-davies-1993, marcos-alonso-1990 added)"
   },
   {
     "season": "2013-14",
     "club": "sunderland",
     "removed": "marcos-alonso-1959",
     "candidates": [],
-    "reason": "age 54 in 2013-14: wrong same-name reuse; the right man is not staged (or ambiguous)"
+    "reason": "age 54 in 2013-14: wrong same-name reuse; the right man is not staged (or ambiguous)",
+    "resolved": "R-294 (javier-hernandez-1988, ben-davies-1993, marcos-alonso-1990 added)"
   },
   {
     "season": "1920-21",

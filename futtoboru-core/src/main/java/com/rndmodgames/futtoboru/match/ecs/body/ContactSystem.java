@@ -116,6 +116,48 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         recordCount = 0;
         drift = 0;
         int n = cached;
+        pairs(n);
+        clearLying(n);
+    }
+
+    /**
+     * B-06H S1-05 fix: a runner blocked off a man on the ground can be pushed back onto him by a later pair in the
+     * same tick. A last pass moves any standing man still overlapping a lying one out along their line (no velocity
+     * change beyond the block). Nothing to do, and no bit moved, on the usual tick with nobody down.
+     */
+    private void clearLying(int n) {
+        for (int d = 0; d < n; d++) {
+            if (injury[d].carriedOff || !lies(d)) {
+                continue;
+            }
+            BodyComponent down = body[d];
+            for (int u = 0; u < n; u++) {
+                if (u == d || injury[u].carriedOff || lies(u)) {
+                    continue;
+                }
+                BodyComponent up = body[u];
+                double dx = up.x - down.x;
+                double dy = up.y - down.y;
+                double r = up.radius + down.radius;
+                double dd = dx * dx + dy * dy;
+                if (dd >= r * r) {
+                    continue;
+                }
+                double len = Math.sqrt(dd);
+                if (len < 1e-9) {
+                    dx = 1; // same spot: out along +x (deterministic)
+                    dy = 0;
+                    len = 1;
+                }
+                double pen = r - len;
+                up.x += dx / len * pen;
+                up.y += dy / len * pen;
+                drift += pen;
+            }
+        }
+    }
+
+    private void pairs(int n) {
         if (bruteForce || n > Long.SIZE || !broadPhase(n)) {
             bruteFrom(0, n);
             return;

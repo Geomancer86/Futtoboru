@@ -92,10 +92,11 @@
       "michel-vorm-1983",
       "kemy-agustien-1986",
       "itay-shechter-1987",
-      "luke-moore-1986"
+      "luke-moore-1986",
+      "ben-davies-1993"
     ],
     "ground": "liberty-stadium",
-    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2013-0224-league-cup-final-swansea-city-bradford-city as printed on https://en.wikipedia.org/wiki/2013_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels."
+    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2013-0224-league-cup-final-swansea-city-bradford-city as printed on https://en.wikipedia.org/wiki/2013_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels. R-294: ben-davies-1993 (b. 1993-04-24; Wikidata club list holds Swansea City) in place of ben-davies-1888 removed in squad_age_review.json (R-270); placed by the 2013 League Cup final line-up."
   },
   {
     "club": "sport-lisboa-e-benfica",

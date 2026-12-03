@@ -94,7 +94,7 @@ public final class RatingProfile {
     }
 
     /**
-     * Sets the man's attributes from his rating, then re-derives dribbling (a sourced squad value replaces it later).
+     * Sets the man's attributes from his rating, then re-derives dribbling and football sense (a sourced squad value replaces it later).
      *
      * @param tier 1-5
      * @param rng  the man's own fork for this purpose
@@ -119,6 +119,9 @@ public final class RatingProfile {
         }
         player.setDribbling(PlayerAttributeGenerator.deriveDribbling(player.getDexterity(), player.getAcceleration(),
                 player.getTrickShots(), player.getSpeed()));
+        // FUT-03: the roles lift football sense through perception, teamwork and concentration
+        player.setFootballIq(PlayerAttributeGenerator.deriveFootballIq(player.getPerception(),
+                player.getPositioning(), player.getTeamwork(), player.getConcentration()));
     }
 
     private static int get(Player p, String attr) {

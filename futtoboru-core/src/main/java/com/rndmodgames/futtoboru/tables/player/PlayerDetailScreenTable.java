@@ -123,6 +123,8 @@ public class PlayerDetailScreenTable extends VisTable {
         contentTable.row();
         buildSeasonSection();
         contentTable.row();
+        buildCareerSection();
+        contentTable.row();
 
         // details: the facts, then the contract and languages under them (TEST-01: side by side they ran 190 px
         // past a 1280x720 window)
@@ -1326,6 +1328,64 @@ public class PlayerDetailScreenTable extends VisTable {
     }
 
     private static final int LOG_ROWS = 15;
+
+    /**
+     * HIST-01: the career table: a row per season and club (apps, goals, the average mark as stars through our view
+     * of the man, its word on hover), the season running today live and marked "now". Any man's page.
+     */
+    private void buildCareerSection() {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
+        VisTable block = new VisTable(true);
+        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_career_title"))).colspan(5).left()
+                .padBottom(UiTheme.space("xs"));
+        java.util.List<PlayerDetailData.CareerRow> rows = PlayerDetailData.career(save.getAllClubs(), currentPlayer,
+                club, save.getGameDate().toLocalDate(),
+                id -> { com.rndmodgames.futtoboru.data.Club c = save.getClubById(id); return c == null ? "?" : c.getName(); });
+        if (rows.isEmpty()) {
+            block.row();
+            block.add(new VisLabel(LanguageModLoader.getValue("player_career_empty"))).colspan(5).left();
+            place(block);
+            return;
+        }
+        block.row();
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_season"))).left().width(UiTheme.size("col.number"));
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_club"))).left().width(UiTheme.size("col.club"));
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(UiTheme.size("col.short"));
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(UiTheme.size("col.short"));
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_mark"))).left();
+        double spread = com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer) ? 0
+                : PlayerDetailData.markSpread(com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save,
+                        currentPlayer, futtoboru.random()));
+        for (PlayerDetailData.CareerRow row : rows) {
+            block.row();
+            VisLabel season = new VisLabel(row.current
+                    ? LanguageModLoader.format("player_career_now", row.seasonName()) : row.seasonName());
+            if (row.current) {
+                season.setColor(UiTheme.color("accent"));
+            }
+            block.add(season).left().width(UiTheme.size("col.number"));
+            block.add(new VisLabel(row.club)).left().width(UiTheme.size("col.club"));
+            block.add(new VisLabel(String.valueOf(row.apps))).left().width(UiTheme.size("col.short"));
+            block.add(new VisLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
+            if (row.average > 0) {
+                // D46: the word of his average mark with stars as sure as our view of him
+                VisTable mark = new VisTable();
+                mark.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                        LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()),
+                        PlayerDetailData.careerStars(row.average, spread))).left();
+                mark.add(new VisLabel(LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()))).left()
+                        .padLeft(UiTheme.space("xs"));
+                if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
+                    mark.add(new VisLabel(GameFormat.decimal(row.average, 1))).left().padLeft(UiTheme.space("xs"));
+                }
+                block.add(mark).left();
+            } else {
+                block.add(Cards.dim(LanguageModLoader.getValue("player_season_rating_none"))).left();
+            }
+        }
+        place(block);
+    }
 
     /**
      * STARS-01 (D46): a mark (a season's average or one match's) as its word and stars, the figure only with "Show

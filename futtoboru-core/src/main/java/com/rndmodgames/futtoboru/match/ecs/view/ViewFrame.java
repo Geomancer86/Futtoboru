@@ -66,6 +66,7 @@ public final class ViewFrame implements FrameContext {
     private boolean fullTime;
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
+    private final double[] tossEra = { 1, 0, 0 };
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -351,6 +352,21 @@ public final class ViewFrame implements FrameContext {
     /** View seconds since the final whistle; NaN before it. */
     public double sinceWhistle() {
         return Double.isNaN(whistleAt) ? Double.NaN : viewSeconds - whistleAt;
+    }
+
+    /**
+     * C-09: the era's gate of what the crowd throws at a goal, 0..1 (AtmosphereEra rows goal-toss-hats, -sticks,
+     * -handkerchiefs for the match's day). {@code kind}: 0 hats, 1 sticks and umbrellas, 2 handkerchiefs. Hats only,
+     * until a match feeds {@link #setTossEra}.
+     */
+    public double tossShare(int kind) {
+        return tossEra[kind];
+    }
+
+    public void setTossEra(double hats, double sticks, double handkerchiefs) {
+        tossEra[0] = hats;
+        tossEra[1] = sticks;
+        tossEra[2] = handkerchiefs;
     }
 
     /** CROWD-MOMENTS: a cup final or semi-final (the winners' crowd runs on at the final whistle). */

@@ -7,8 +7,9 @@ package com.rndmodgames.futtoboru.match.ecs.view;
  * match's crowd seed and the figure's index, so the same match always draws the same crowd.
  *
  * <ul>
- * <li><b>Celebration:</b> the scoring side's supporters near the goal surge to the ropes; some throw hats and papers
- * (on at medium quality and above, the {@code crowd.toss} knob).</li>
+ * <li><b>Celebration:</b> the scoring side's supporters near the goal surge to the ropes; some throw caps and hats,
+ * on a big goal or a cup win a few sticks and umbrellas, and in the stands handkerchiefs are waved aloft (on at
+ * medium quality and above, the {@code crowd.toss} knob; each kind gated by the era table).</li>
  * <li><b>Dejection:</b> when a side is behind in the last minutes, its supporters slump, and about
  * {@link #LEAVE_SHARE} of them drift away before the whistle.</li>
  * <li><b>Cup climax:</b> at the final whistle of a cup final or semi-final with a winner, the winning side's crowd
@@ -27,8 +28,14 @@ public final class CrowdMoments {
     static final double SURGE_M = 1.2;
     /** A surging figure stops this far short of the rope (touchline or goal line), metres. */
     static final double ROPE_GAP_M = 0.25;
-    /** Share of celebrating figures that throw a hat or a paper. */
+    /** Share of celebrating figures that throw something. */
     static final double TOSS_SHARE = 0.08;
+    /** What a figure throws (C-09). Nothing printed is thrown (anachronistic, producer decision). */
+    public static final int TOSS_NONE = 0, TOSS_HAT = 1, TOSS_STICK = 2, TOSS_UMBRELLA = 3, TOSS_HANDKERCHIEF = 4;
+    /** Of the throwers on a big goal, the shares (cumulative bands) of sticks and umbrellas. placeholder (D30) */
+    static final double STICK_BAND = 0.12, UMBRELLA_BAND = 0.20;
+    /** Of the throwers in a stand (not the open end), the upper band that waves a handkerchief. placeholder (D30) */
+    static final double HANDKERCHIEF_BAND = 0.40;
     /** Launch speed of a toss (m/s): about 1.8 m high, 1.2 s in the air. */
     static final double TOSS_SPEED = 6.0;
     static final double GRAVITY = 9.8;
@@ -70,9 +77,12 @@ public final class CrowdMoments {
         public boolean slump;
         /** Walking home: metres walked so far (0 when not leaving); {@link #gone} once past {@link #LEAVE_M}. */
         public double walked;
-        /** A hat or paper in the air above him: height (metres) and offset along the pitch; NaN when none. */
+        /** A hat, stick, umbrella or handkerchief in the air above him: height (metres) and offset along the pitch; NaN when none. */
         public double tossZ = Double.NaN;
         public double tossX;
+        /** What is in the air ({@code TOSS_*}) and how long it has flown, seconds (its turn). */
+        public int tossKind;
+        public double tossAge;
 
         boolean moved;
 
@@ -84,6 +94,8 @@ public final class CrowdMoments {
             slump = false;
             tossZ = Double.NaN;
             tossX = 0;
+            tossKind = TOSS_NONE;
+            tossAge = 0;
             walked = 0;
             moved = false;
         }
@@ -101,8 +113,15 @@ public final class CrowdMoments {
         public double halfLength;
         public double halfWidth;
         public boolean neutral;
-        /** Hats and papers thrown at a goal (the quality's {@code crowd.toss} knob). */
+        /** Things thrown at a goal (the quality's {@code crowd.toss} knob). */
         public boolean toss;
+        /**
+         * Era gates of each kind, 0..1 (AtmosphereEra: goal-toss-hats, -sticks, -handkerchiefs); 0 = not of the day.
+         * Umbrellas follow the sticks row. A scene or test that wires no era throws hats only.
+         */
+        public double hatShare = 1, stickShare, handkerchiefShare;
+        /** A big goal or a cup win: sticks and umbrellas fly too. */
+        public boolean bigGoal;
         /** Seconds since the last goal (view clock); NaN when none. */
         public double goalAge = Double.NaN;
         public boolean goalForHome;
@@ -173,14 +192,44 @@ public final class CrowdMoments {
             toward(s, stand, x0, y0, SURGE_M * cheer, out);
             out.moved = true;
             if (s.toss && unit(s.seed, stand, index, 7) < TOSS_SHARE) {
+                int kind = tossKind(s, stand, unit(s.seed, stand, index, 10), unit(s.seed, stand, index, 11));
                 double t = s.goalAge - unit(s.seed, stand, index, 8) * TOSS_SPREAD_S;
-                double z = TOSS_SPEED * t - 0.5 * GRAVITY * t * t;
-                if (t > 0 && z > 0) {
+                // a handkerchief is waved and floats: half the pace, so it hangs longer
+                double speed = kind == TOSS_HANDKERCHIEF ? TOSS_SPEED * 0.5 : TOSS_SPEED;
+                double z = speed * t - 0.5 * GRAVITY * (kind == TOSS_HANDKERCHIEF ? 0.25 : 1) * t * t;
+                if (kind != TOSS_NONE && t > 0 && z > 0) {
                     out.tossZ = 1.7 + z;
                     out.tossX = (unit(s.seed, stand, index, 9) - 0.5) * 1.2 * t;
+                    out.tossKind = kind;
+                    out.tossAge = t;
                 }
             }
         }
+    }
+
+    /**
+     * What a thrower throws (C-09): on a big goal a few sticks and umbrellas, in the stands (not the open end) some
+     * handkerchiefs, otherwise a cap or hat; a kind the era does not allow (share 0 or the figure's draw above it) is
+     * not thrown, and the figure throws a hat instead when that is allowed.
+     *
+     * @param pick the figure's draw for the kind, 0..1
+     * @param gate the figure's draw against the era share, 0..1
+     */
+    static int tossKind(State s, int stand, double pick, double gate) {
+        int kind = TOSS_HAT;
+        if (s.bigGoal && pick < STICK_BAND) {
+            kind = TOSS_STICK;
+        } else if (s.bigGoal && pick < UMBRELLA_BAND) {
+            kind = TOSS_UMBRELLA;
+        } else if (stand != END && pick >= HANDKERCHIEF_BAND && pick < HANDKERCHIEF_BAND + 0.15) {
+            kind = TOSS_HANDKERCHIEF;
+        }
+        double share = kind == TOSS_STICK || kind == TOSS_UMBRELLA ? s.stickShare
+                : kind == TOSS_HANDKERCHIEF ? s.handkerchiefShare : s.hatShare;
+        if (gate < share) {
+            return kind;
+        }
+        return kind != TOSS_HAT && gate < s.hatShare ? TOSS_HAT : TOSS_NONE;
     }
 
     /** Moves a figure toward the rope by {@code metres}, stopping {@link #ROPE_GAP_M} short of it. */

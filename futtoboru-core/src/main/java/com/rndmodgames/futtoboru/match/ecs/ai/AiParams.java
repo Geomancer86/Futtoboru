@@ -35,6 +35,25 @@ public final class AiParams {
     /** A team-mate this much quicker to the ball takes it; ties are broken by creation order, s. */
     public double rankMarginS = 0.05;
 
+    // ---- B-06H stage 1: role and phase state machines (MATCH_AI_HYBRID 3.1, 3.2; placeholder under D30) ----------
+    /**
+     * Minimum holds and exit hysteresis on (S1-05). Off: every hold 0 and no incumbent bias, which reproduces the
+     * pre-B-06H cascade exactly (S1-04).
+     */
+    public boolean roleHolds = true;
+    /** Minimum hold of each role, s, by {@code Role} ordinal (ON_BALL, SUPPORT, RECEIVE, FIRST_DEFENDER, COVER, MARK,
+     * SHAPE, RECOVER, KEEPER). ON_BALL's hold ends at once when he plays the ball. */
+    public double[] roleHoldS = {0.4, 1.0, 0.5, 0.6, 0.8, 1.5, 0.5, 1.0, 0};
+    /** The man going for the ball keeps it until a mate is this much quicker (enter margin stays rankMarginS), s. */
+    public double onBallLeaveS = 0.25, firstLeaveS = 0.30;
+    /** A marker keeps his man until he is this far beyond the mark radius; switches only to one closer by this, m. */
+    public double markLeaveM = 4, markSwitchM = 3;
+    /** RECOVER: upfield of the ball by more than this after a loss, m; for at most recoverS. */
+    public double recoverAheadM = 5, recoverS = 3;
+    /** Team phase: possession confirm time, final-third hysteresis, holds (s), press end depth, set piece range (m). */
+    public double possessionConfirmS = 0.4, finalThirdHystM = 4, thirdHoldS = 1.0, lostBallS = 2.5, pressHoldS = 2.0,
+            pressGiveUpS = 8, pressDeepM = 5, setPieceRangeM = 35;
+
     // ---- shape -----------------------------------------------------------------------------------------------------
 
     /** How far the block follows the ball along the pitch, share of the ball's position (attacking / defending). */
@@ -102,6 +121,8 @@ public final class AiParams {
      * Utility weights (before style). E-19d: wShot 1.4 -> 1.45 (placeholder D30): the 30 Hz clock back in the draw band.
      * FIX-CAL-DRAWS: 1.45 -> 1.5 (placeholder D30): E-21-PUSH (men on the ground block runners) cost the 30 Hz clock
      * ~0.1 goals a game and pushed draws to 21.2 % (band 13-21); 1.5 gives 4.48 goals, 18.9 % draws.
+     * CAL-WATCHED: 1.5 stays the 10 Hz reference value; the clocks the game plays (engine/ticks.json) think at 7.5 Hz
+     * and set their own weight there.
      */
     public double wShot = 1.5, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
     /** Style multipliers on dribbling and on passing (dribbling side / combination side). */
@@ -171,6 +192,12 @@ public final class AiParams {
         req(ballSigmaBaseM >= 0 && ballSigmaPerM >= 0 && playerSigmaBaseM >= 0 && playerSigmaPerM >= 0
                 && velSigmaBase >= 0 && velSigmaPerM >= 0 && behindFactor >= 1, "perception noise");
         req(rollDecelBelief > 0 && airDecelBelief > 0 && startDelayS >= 0 && rankMarginS >= 0, "interception");
+        req(roleHoldS.length == 9 && onBallLeaveS >= 0 && firstLeaveS >= 0 && markLeaveM >= 0 && markSwitchM >= 0
+                && possessionConfirmS >= 0 && finalThirdHystM >= 0 && lostBallS >= 0 && pressHoldS >= 0
+                && pressGiveUpS >= 0 && setPieceRangeM >= 0, "role and phase machines");
+        for (double h : roleHoldS) {
+            req(h >= 0, "role hold");
+        }
         req(chasersDribbling >= 1 && chasersCombination >= 1 && backersUp >= 0, "chasers");
         req(shotRangeM > 0 && wShot >= 0 && wPass >= 0 && wLoft >= 0 && wDribble >= 0 && wCross >= 0 && wClear >= 0
                 && whim >= 0, "weights");

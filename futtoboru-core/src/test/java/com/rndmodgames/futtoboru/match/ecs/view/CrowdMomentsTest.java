@@ -95,7 +95,7 @@ class CrowdMomentsTest {
         double hw = v.view().pitch().halfWidth();
         CrowdPass far = farOf(v);
         assertTrue(far.moved() > 50, "the home crowd near the goal surges: " + far.moved());
-        assertTrue(far.tossing() > 0, "hats and papers in the air");
+        assertTrue(far.tossing() > 0, "hats in the air");
         for (int i = 0; i < far.figures(); i++) {
             if (far.stand(i) == CrowdMoments.END) {
                 assertTrue(Math.abs(far.shownX(i)) >= hl + CrowdMoments.ROPE_GAP_M - 1e-4, "behind the goal line");

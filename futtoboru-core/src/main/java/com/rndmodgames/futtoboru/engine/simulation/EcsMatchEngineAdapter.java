@@ -238,7 +238,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * fixture has the same toss whichever engine plays it.
      */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, MatchToss toss) {
-        return input(fixture, home, away).withWind(windOf(fixture.weather()), tossOf(toss));
+        return input(fixture, home, away).withWind(windOf(fixture.weather()), tossOf(toss))
+                .withAbandon(fixture.abandonAtMinute());
     }
 
     /** MATCH-04's toss for this fixture and match stream (the instant result's draw). */

@@ -10,13 +10,28 @@
         "breath":         { "look": "dot", "count": 2,  "speed": [0.1, 0.3], "up": [0.1, 0.25], "life": [1.0, 1.6], "size": [0.10, 0.16], "gravity": -0.08, "drag": 0.9, "grow": 0.18, "alpha": 0.32, "rgb": "F2F4F6", "owner": "ambient" },
         "woodwork_spray": { "look": "dot", "count": 24, "speed": [1.0, 3.5], "up": [0.4, 2.4], "life": [0.45, 0.9], "size": [0.04, 0.09], "gravity": 9.8,  "drag": 0.5, "grow": 0.0,  "alpha": 0.85, "rgb": "BACBDB", "owner": "gameplay" },
         "woodwork_flecks":{ "look": "scrap", "spin": 14.0, "count": 14, "speed": [0.6, 2.2], "up": [0.2, 1.6], "life": [0.35, 0.7], "size": [0.04, 0.07], "gravity": 9.8,  "drag": 0.6, "grow": 0.0,  "alpha": 0.90, "rgb": "F0ECE0", "owner": "gameplay" },
-        "puddle_splash":  { "look": "dot", "count": 18, "speed": [0.8, 2.4], "up": [1.2, 3.0], "life": [0.4, 0.8], "size": [0.05, 0.10], "gravity": 9.8,  "drag": 0.5, "grow": 0.0,  "alpha": 0.85, "rgb": "A9BDCF", "owner": "gameplay" }
+        "puddle_splash":  { "look": "dot", "count": 18, "speed": [0.8, 2.4], "up": [1.2, 3.0], "life": [0.4, 0.8], "size": [0.05, 0.10], "gravity": 9.8,  "drag": 0.5, "grow": 0.0,  "alpha": 0.85, "rgb": "A9BDCF", "owner": "gameplay" },
+        "turf_spray":     { "look": "flake", "spin": 8.0, "count": 12, "speed": [1.0, 3.0], "up": [0.6, 2.0], "life": [0.4, 0.8], "size": [0.05, 0.10], "gravity": 9.8, "drag": 0.7, "grow": 0.0, "alpha": 0.90, "rgb": "5E6B34", "owner": "gameplay" },
+        "slide_mud":      { "look": "flake", "spin": 10.0, "count": 20, "speed": [1.4, 4.0], "up": [0.5, 2.2], "life": [0.5, 1.0], "size": [0.07, 0.15], "gravity": 9.8, "drag": 0.6, "grow": 0.0, "alpha": 0.95, "rgb": "4A3520", "owner": "gameplay" },
+        "slide_snow":     { "look": "flake", "count": 16, "speed": [1.0, 3.2], "up": [0.4, 1.6], "life": [0.4, 0.9], "size": [0.06, 0.12], "gravity": 3.0, "drag": 1.2, "grow": 0.05, "alpha": 0.80, "rgb": "E4ECF2", "owner": "gameplay" },
+        "thud_dust":      { "look": "dot", "count": 8, "speed": [0.3, 1.1], "up": [0.1, 0.6], "life": [0.4, 0.8], "size": [0.12, 0.22], "gravity": -0.1, "drag": 2.0, "grow": 0.3, "alpha": 0.40, "rgb": "C9B48A", "owner": "gameplay" },
+        "thud_mud":       { "look": "flake", "spin": 9.0, "count": 10, "speed": [0.6, 1.8], "up": [0.6, 1.8], "life": [0.4, 0.8], "size": [0.06, 0.12], "gravity": 9.8, "drag": 0.7, "grow": 0.0, "alpha": 0.90, "rgb": "4A3520", "owner": "gameplay" },
+        "boot_dust":      { "look": "dot", "count": 7, "speed": [0.4, 1.4], "up": [0.1, 0.5], "life": [0.4, 0.8], "size": [0.10, 0.20], "gravity": -0.1, "drag": 2.2, "grow": 0.3, "alpha": 0.45, "rgb": "C9B48A", "owner": "gameplay" },
+        "boot_mud":       { "look": "flake", "spin": 9.0, "count": 9, "speed": [0.8, 2.4], "up": [0.4, 1.6], "life": [0.4, 0.8], "size": [0.05, 0.11], "gravity": 9.8, "drag": 0.7, "grow": 0.0, "alpha": 0.92, "rgb": "4A3520", "owner": "gameplay" },
+        "step_splash":    { "look": "dot", "count": 6, "speed": [0.4, 1.4], "up": [0.8, 1.9], "life": [0.3, 0.6], "size": [0.04, 0.08], "gravity": 9.8, "drag": 0.5, "grow": 0.0, "alpha": 0.80, "rgb": "A9BDCF", "owner": "gameplay" },
+        "dive_dust":      { "look": "dot", "count": 10, "speed": [0.5, 1.8], "up": [0.2, 0.9], "life": [0.5, 1.0], "size": [0.12, 0.24], "gravity": -0.1, "drag": 1.8, "grow": 0.3, "alpha": 0.45, "rgb": "C9B48A", "owner": "gameplay" },
+        "dive_splash":    { "look": "dot", "count": 18, "speed": [0.8, 2.8], "up": [0.8, 2.4], "life": [0.4, 0.8], "size": [0.05, 0.10], "gravity": 9.8, "drag": 0.5, "grow": 0.0, "alpha": 0.85, "rgb": "A9BDCF", "owner": "gameplay" }
     },
     "events": {
         "BOUNCE":   { "dry": "dust",        "wet": "mud",          "frozen": "frost" },
         "HEADER":   { "dry": "header_puff", "wet": "header_spray", "frozen": "header_puff" },
         "BREATH":   { "dry": "breath",      "wet": "breath",       "frozen": "breath" },
         "WOODWORK": { "dry": "woodwork_flecks", "wet": "woodwork_spray", "frozen": "frost" },
-        "PUDDLE":   { "dry": "puddle_splash", "wet": "puddle_splash", "frozen": "puddle_splash" }
+        "PUDDLE":   { "dry": "puddle_splash", "wet": "puddle_splash", "frozen": "puddle_splash" },
+        "SLIDE":    { "dry": "turf_spray", "wet": "slide_mud", "frozen": "slide_snow" },
+        "CHARGE":   { "dry": "thud_dust", "wet": "thud_mud", "frozen": "frost" },
+        "SHOT":     { "dry": "boot_dust", "wet": "boot_mud", "frozen": "frost" },
+        "STEP_WET": { "dry": "step_splash", "wet": "step_splash", "frozen": "frost" },
+        "SAVE_DIVE":{ "dry": "dive_dust", "wet": "dive_splash", "frozen": "frost" }
     }
 }

@@ -328,6 +328,131 @@ public final class PlayerDetailData {
         return i == null ? 0 : i;
     }
 
+    // ------------------------------------------------------------------------------------------- HIST-01: career
+
+    /** One line of the career table: a season at a club. */
+    public static final class CareerRow {
+        /** the season (1888 = 1888-89, the engagements' year from 1 May) */
+        public final int season;
+        public final Long clubId;
+        public final String club;
+        public final int apps;
+        public final int goals;
+        /** 0 when none rated */
+        public final double average;
+        /** true for the season running today at the club whose squad holds him */
+        public final boolean current;
+
+        CareerRow(int season, Long clubId, String club, int apps, int goals, double average, boolean current) {
+            this.season = season;
+            this.clubId = clubId;
+            this.club = club;
+            this.apps = apps;
+            this.goals = goals;
+            this.average = average;
+            this.current = current;
+        }
+
+        /** @return "1888-89" */
+        public String seasonName() {
+            return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(season);
+        }
+    }
+
+    /**
+     * HIST-01: his career, oldest season first: one row per season and club he played for, read from every club's
+     * played matches (they are kept across the 1 May rollover and in the save; nothing new is stored). The season
+     * running today at his present club is always there, live (no apps yet reads 0). Any man: the player's club's,
+     * an AI club's, a free agent or a retired man.
+     *
+     * @param clubs   every club of the game
+     * @param current the club whose squad holds him today, or null
+     */
+    public static List<CareerRow> career(List<Club> clubs, Player player, Club current, LocalDate today,
+            Function<Long, String> clubName) {
+        List<CareerRow> rows = new ArrayList<>();
+        if (player == null) {
+            return rows;
+        }
+        int now = today == null ? Integer.MIN_VALUE
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today);
+        // season -> club -> {apps, goals, rated, sum of marks}
+        java.util.TreeMap<Integer, java.util.LinkedHashMap<Long, double[]>> by = new java.util.TreeMap<>();
+        if (clubs != null) {
+            for (Club club : clubs) {
+                if (club == null || club.getId() == null) {
+                    continue;
+                }
+                for (Match m : playedOldestFirst(club, player)) {
+                    int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar
+                            .seasonOf(m.getMatchDateTime().toLocalDate());
+                    double[] t = by.computeIfAbsent(season, s -> new java.util.LinkedHashMap<>())
+                            .computeIfAbsent(club.getId(), c -> new double[4]);
+                    t[0]++;
+                    t[1] += goalsOf(m, club, player);
+                    double r = ratingIn(m, club, player);
+                    if (r > 0) {
+                        t[2]++;
+                        t[3] += r;
+                    }
+                }
+            }
+        }
+        if (current != null && current.getId() != null && today != null) {
+            by.computeIfAbsent(now, s -> new java.util.LinkedHashMap<>()).computeIfAbsent(current.getId(),
+                    c -> new double[4]);
+        }
+        for (java.util.Map.Entry<Integer, java.util.LinkedHashMap<Long, double[]>> s : by.entrySet()) {
+            List<Long> ids = new ArrayList<>(s.getValue().keySet());
+            // a season at two clubs: the present club last, so the live row closes the table
+            if (current != null && ids.remove(current.getId())) {
+                ids.add(current.getId());
+            }
+            for (Long id : ids) {
+                double[] t = s.getValue().get(id);
+                boolean live = s.getKey() == now && current != null && id.equals(current.getId());
+                rows.add(new CareerRow(s.getKey(), id, clubName.apply(id), (int) t[0], (int) t[1],
+                        t[2] == 0 ? 0 : t[3] / t[2], live));
+            }
+        }
+        return rows;
+    }
+
+    /** placeholder (D30): the doubt (attribute points either side) of a club that has never seen the man */
+    public static final double UNSEEN_SPREAD = 6.0;
+
+    /**
+     * HIST-01 (D46): how far the club's view of the man spreads his career marks: none for its own men (known), the
+     * mean half width of its view of his attributes for a man it has watched, {@link #UNSEEN_SPREAD} at most (and for
+     * one nobody has seen).
+     */
+    public static double markSpread(com.rndmodgames.futtoboru.engine.recruitment.Perception.Report report) {
+        if (report == null) {
+            return UNSEEN_SPREAD;
+        }
+        if (report.known()) {
+            return 0;
+        }
+        double sum = 0;
+        int n = 0;
+        for (com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r : report.consensus().values()) {
+            if (r != null && r.seen()) {
+                sum += r.width() / 2.0;
+                n++;
+            }
+        }
+        return n == 0 ? UNSEEN_SPREAD : Math.min(UNSEEN_SPREAD, sum / n);
+    }
+
+    /** HIST-01 (D46): a season's average mark as stars through the club's view of the man ({@link #markSpread}) */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating careerStars(double average,
+            double spread) {
+        if (average <= 0) {
+            return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.NONE;
+        }
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.around(average, MARK_CUTS, spread);
+    }
+
     /** STARS-03 (D46): the cuts of the fan meter (0-100 % of the way to the next tier): five words, the stars alike */
     public static final double[] FAN_METER_CUTS = { 20, 40, 60, 80 };
 
