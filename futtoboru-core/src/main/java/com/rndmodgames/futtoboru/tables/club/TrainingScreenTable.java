@@ -96,10 +96,17 @@ public class TrainingScreenTable extends VisTable {
         Person trainer = StaffRoles.trainerOf(current, club);
         int skill = Training.trainerSkill(current, club, TrainingRules.PHYSICAL);
         if (trainer != null) {
-            // STARS-02 (D46): his words and the committee's stars
-            row(body, text("training_trainer"), LanguageModLoader.format("training_trainer_line",
-                    (trainer.getName() + " " + trainer.getLastname()).trim(), text(Training.trainerKey(skill))),
-                    trainerStars(skill));
+            // UI-LINKS-A (LINK-02): his name opens his person page; STARS-02 (D46): his words and the committee's stars
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() == null ? null
+                    : game.getGameEngine().getMainMenuManager();
+            String name = (trainer.getName() + " " + trainer.getLastname()).trim();
+            VisTable value = new VisTable(true);
+            value.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, trainer, name)).left()
+                    .padRight(UiTheme.space("sm"));
+            value.add(PerceptionCard.verdict(text(Training.trainerKey(skill)), trainerStars(skill), null, false)).left();
+            body.add(Cards.dim(text("training_trainer"))).left().minWidth(UiTheme.size("col.wide"));
+            body.add(value).colspan(3).left().expandX();
+            body.row();
         } else {
             row(body, text("training_trainer"), text("training_trainer_none"));
         }

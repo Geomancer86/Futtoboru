@@ -21,14 +21,18 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Person Details Screen Table v2 (PT-D02): the manager's own page. Cards of label: value rows: who he is, his post and
- * the committee's view of him, this season's record, the club's past seasons, and links to the pages he uses most.
- * Everything is read from the save through {@link ManagerDetailsData} and is null-safe (PT-E01).
+ * Person Details Screen Table v3 (PT-D02, UI-LINKS-A/LINK-02): the page of ANY person in the game. The player's own
+ * manager page (who he is, his post and the committee's view of him, this season's record, the club's past seasons,
+ * and links to the pages he uses most) is one case; every other person (committee men, trainers, candidates,
+ * officials, free agents) gets a shorter read-only page of who he is and his post. Everything is read from the save
+ * through {@link ManagerDetailsData} and is null-safe (PT-E01). Nationality and current country are now
+ * {@link EntityLink} links to the country page (LINK-03).
  *
  * @author Geomancer86
  */
@@ -60,7 +64,7 @@ public class PersonDetailsScreenTable extends VisTable {
         return UiTheme.size("col.xwide");
     }
 
-    /** rebuilds the page from the save: it is shown each time the entry is opened */
+    /** rebuilds the page from the save: it is shown each time a person is opened (the owner, or a link to anyone) */
     public void updateDynamicPersonComponents(Person person) {
         clearChildren();
         top().left();
@@ -74,6 +78,15 @@ public class PersonDetailsScreenTable extends VisTable {
         owner = save == null ? null : save.getOwner();
         ManagerDetailsData data = ManagerDetailsData.of(person, club, today);
 
+        if (person == owner) {
+            buildManagerPage(data, save, person);
+        } else {
+            buildGenericPage(data, save);
+        }
+    }
+
+    /** LINK-02: the player's own full manager page (the committee, the record, the career, the links he uses). */
+    private void buildManagerPage(ManagerDetailsData data, SaveGame save, Person person) {
         float gap = UiTheme.space("sm");
         add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(postCard(data)).top().left().growX().uniformX().padBottom(gap);
@@ -95,14 +108,47 @@ public class PersonDetailsScreenTable extends VisTable {
         add().grow();
     }
 
+    /**
+     * LINK-02: the read-only page of anyone who is not the player: who he is and his post. The committee's private view
+     * of the player (confidence, warnings, wage band) and the player's own menu links are not shown for another man.
+     */
+    private void buildGenericPage(ManagerDetailsData data, SaveGame save) {
+        float gap = UiTheme.space("sm");
+        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
+        row();
+        add().grow();
+    }
+
+    /** LINK-02: another man's post, in plain words: his profession, his club and league, the club he last left. */
+    private VisTable roleCard(ManagerDetailsData d, SaveGame save) {
+        Person p = d.person;
+        VisTable card = Cards.card("pd_post");
+        pair(card, "current_job", PersonDisplay.postName(p, owner));
+        if (d.hasClub()) {
+            pair(card, "current_club", PersonDisplay.orUnknown(d.club.getName()));
+            pair(card, "pd_league", PersonDisplay.orUnknown(
+                    d.club.getCurrentLeague() == null ? null : d.club.getCurrentLeague().getName()));
+        } else {
+            pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
+        }
+        Club previous = p.getPreviousClubId() == null || save == null ? null : save.getClubById(p.getPreviousClubId());
+        pair(card, "pd_previous_club", previous == null ? LanguageModLoader.getValue("person_no_club")
+                : PersonDisplay.orUnknown(previous.getName()));
+        return card;
+    }
+
     private VisTable identityCard(ManagerDetailsData d) {
         Person p = d.person;
         VisTable card = Cards.card("personal_details");
         pair(card, "name", text(joinName(p)));
-        pair(card, "nationality", PersonDisplay.country(p.getCountry()));
+        // LINK-03: the nationality and current country open the country page
+        Cards.pair(card, LanguageModLoader.getValue("nationality"),
+                EntityLink.toCountry(menuManager, p.getCountry(), PersonDisplay.country(p.getCountry())));
         pair(card, "player_birth_date", PersonDisplay.date(p.getBirthDate(), dateFormatter));
         pair(card, "age", d.age < 0 ? "-" : String.valueOf(d.age));
-        pair(card, "current_country", PersonDisplay.country(p.getCurrentCountry()));
+        Cards.pair(card, LanguageModLoader.getValue("current_country"),
+                EntityLink.toCountry(menuManager, p.getCurrentCountry(), PersonDisplay.country(p.getCurrentCountry())));
         // STARS-01 (D46): his name in the game as a word and stars, the figure only with "Show figures" on
         Cards.pair(card, LanguageModLoader.getValue("pd_reputation"), com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                 LanguageModLoader.getValue(ManagerDetailsData.reputationKey(d.reputation)),

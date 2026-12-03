@@ -135,7 +135,12 @@ public class MainMenuManager {
     
     // Selected player for detail view (v1.0)
     private com.rndmodgames.futtoboru.data.Player selectedPlayer = null;
-    
+
+    // UI-LINKS-A: the person a link opened (null = the player's own page), and the country a nationality link opened
+    private com.rndmodgames.futtoboru.data.Person selectedPerson = null;
+    private com.rndmodgames.futtoboru.data.Country selectedCountry = null;
+    private com.rndmodgames.futtoboru.tables.country.CountryScreenTable countryScreenTable = null;
+
     // Reference to top menu table for button state updates (v1.0)
     private com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable topMenuTable = null;
     
@@ -160,6 +165,9 @@ public class MainMenuManager {
         homeScreenTable.setSkin(skin); // U-20 polish: the cards on the theme's panels
         personDetailsScreenTable = new PersonDetailsScreenTable(game);
         personDetailsScreenTable.setMenuManager(this);
+        // UI-LINKS-A (LINK-03): the read-only country page, reached from any nationality link
+        countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
+        countryScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
         authorityScreenTable.setMenuManager(this);
         inboxScreenTable = new InboxScreenTable(game);
@@ -326,6 +334,9 @@ public class MainMenuManager {
         }
         if (screen == GameScreenId.MAIN_SQUAD && squadScreenTable != null) {
             squadScreenTable.showPlayers(); // G-01: the menu entry opens on the players list
+        }
+        if (screen == GameScreenId.PERSON_DETAILS) {
+            selectedPerson = null; // UI-LINKS-A: the menu entry always shows the player's own page
         }
         setActiveMainScreen(screen);
     }
@@ -649,13 +660,24 @@ public class MainMenuManager {
             
             break;
         
-        //  
+        //
         case PERSON_DETAILS:
-            
-            //
-            personDetailsScreenTable.updateDynamicPersonComponents(currentGame.getOwner());
+
+            // UI-LINKS-A (LINK-02): a link set a person to show; the menu entry (selectedPerson null) shows the owner
+            personDetailsScreenTable.updateDynamicPersonComponents(
+                    selectedPerson != null ? selectedPerson : currentGame.getOwner());
             parentTable.add(personDetailsScreenTable).grow();
-            
+
+            break;
+
+        // UI-LINKS-A (LINK-03): the read-only country page (a nationality link set the country)
+        case COUNTRY:
+            if (selectedCountry == null) {
+                redirectTo(GameScreenId.PERSON_DETAILS);
+                return;
+            }
+            countryScreenTable.updateDynamicComponents(selectedCountry);
+            parentTable.add(countryScreenTable).grow();
             break;
 
         //
@@ -1203,7 +1225,14 @@ public class MainMenuManager {
         case TRAINING:
             trainingScreenTable.updateDynamicComponents();
             break;
-            
+
+        case COUNTRY:
+            // UI-LINKS-A (LINK-03): keep the country page in step with the day (clubs promoted, renamed, etc.)
+            if (selectedCountry != null) {
+                countryScreenTable.updateDynamicComponents(selectedCountry);
+            }
+            break;
+
         case PLAYER_DETAIL:
             // Refresh player detail screen if a player is selected
             if (selectedPlayer != null) {
@@ -1488,6 +1517,24 @@ public class MainMenuManager {
 
     public com.rndmodgames.futtoboru.data.Player getSelectedPlayer() {
         return selectedPlayer;
+    }
+
+    /** UI-LINKS-A (LINK-02): the person a link opened; null makes {@link GameScreenId#PERSON_DETAILS} show the owner. */
+    public void setSelectedPerson(com.rndmodgames.futtoboru.data.Person person) {
+        this.selectedPerson = person;
+    }
+
+    public com.rndmodgames.futtoboru.data.Person getSelectedPerson() {
+        return selectedPerson;
+    }
+
+    /** UI-LINKS-A (LINK-03): the country a nationality link opened (shown by {@link GameScreenId#COUNTRY}). */
+    public void setSelectedCountry(com.rndmodgames.futtoboru.data.Country country) {
+        this.selectedCountry = country;
+    }
+
+    public com.rndmodgames.futtoboru.data.Country getSelectedCountry() {
+        return selectedCountry;
     }
 
     public InboxScreenTable getInboxScreenTable() {
