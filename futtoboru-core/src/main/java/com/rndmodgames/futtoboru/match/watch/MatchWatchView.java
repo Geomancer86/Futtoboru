@@ -46,6 +46,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
@@ -130,6 +131,9 @@ public final class MatchWatchView {
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
     private PreMatchCard introCard;
+    /** ANIM-04: the full-time scene; set on the viewer when full time is seen, never before. */
+    private PostMatchScene outro;
+    private boolean outroStarted;
     private final VisLabel tossLine = new VisLabel();
     private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
@@ -381,6 +385,8 @@ public final class MatchWatchView {
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium()));
         scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
+        outro = new PostMatchScene(frame.pitch());
+        outro.setStands(frame.stands()); // ANIM-04: and off through it at full time
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
@@ -411,6 +417,32 @@ public final class MatchWatchView {
             intro.skip();
             Log.info(Log.UI_MATCH, "MatchWatchView", "pre-match scene skipped");
         }
+    }
+
+    /** ANIM-04: starts the full-time scene once, when the match is over and no replay is up; never after a skip. */
+    private void startOutroIfDue() {
+        if (outro == null || !outroDue(outroStarted, over(), skipping, viewer.replaying(), autoReplayTick >= 0)) {
+            return;
+        }
+        outroStarted = true;
+        viewer.setOutro(outro);
+    }
+
+    /** ANIM-04: the scene starts once, at full time only, not over a replay (or one about to start) and never after a skip. */
+    static boolean outroDue(boolean started, boolean over, boolean skipping, boolean replaying, boolean replayPending) {
+        return !started && over && !skipping && !replaying && !replayPending;
+    }
+
+    /** ANIM-04: ends the full-time scene now (Esc, SPACE, ENTER, a click, Skip). */
+    public void skipOutro() {
+        outroStarted = true;
+        if (outro != null) {
+            outro.skip();
+        }
+    }
+
+    public boolean outroActive() {
+        return outro != null && outroStarted && outro.active();
     }
 
     public boolean introActive() {
@@ -936,6 +968,7 @@ public final class MatchWatchView {
             return;
         }
         skipIntro();
+        skipOutro();
         skipping = true;
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
@@ -1016,11 +1049,20 @@ public final class MatchWatchView {
                     skipIntro(); // a click anywhere off the buttons
                     return true;
                 }
+                if (outroActive()) {
+                    skipOutro();
+                    return true;
+                }
                 return false;
             }
 
             @Override
             public boolean keyDown(int keycode) {
+                if (outroActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                        || keycode == Input.Keys.ESCAPE)) {
+                    skipOutro();
+                    return true;
+                }
                 if (over()) {
                     return false;
                 }
@@ -1120,6 +1162,7 @@ public final class MatchWatchView {
             drawViewer(viewerFrameSeconds(true, delta));
             viewer.setPaused(wasPaused);
         } else {
+            startOutroIfDue();
             boolean frozen = advancePlayback(delta); // MD-02d: between clips the world runs ahead, not drawn
             if (autoReplayTick >= 0 && !viewer.replaying() && playback.phase() == ClipPlayback.Phase.LIVE
                     && (live.world().tickCount() >= autoReplayTick || live.finished())) {
