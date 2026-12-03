@@ -30,6 +30,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | AMATEUR-PRO-2 keep the gentleman-amateur marker on the contract (such men refuse pay); AMATEUR-PRO placeholders listed in STATUS | BOOK3PRO | `b3/AMATEUR-PRO-2` | 2026-12-02 |
 | AGE-01 ageing + retirement at the 1 May rollover (WS handover; blocks season 2 / PK-01): yearly age curve on attributes, retirements (player + AI clubs, one path), "Retired" in the close-season letter | BOOK3PRO | `b3/AGE-01` | 2026-12-02 |
 | STAT-WIDGETS watch screen: movable, persistent match-stat panels (producer pick; WS named it open) | BOOK3PRO | `b3/STAT-WIDGETS` | 2026-12-02 |
+| TOP-3 (playtest #1, D31; WS route): watch-screen goal-frame perspective skew in match/ecs/view (PitchPass), view-only + headless test; then E-21-CROWD deltas vs MATCH_CROWD_POLISH | BOOK3PRO | `b3/TOP-3` | 2026-12-02 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
