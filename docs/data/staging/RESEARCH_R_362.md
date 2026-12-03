@@ -27,3 +27,8 @@ Club Recoleta (Paraguay; `deportes-recoleta` is the Chilean club), San Antonio B
 1. Libertadores and Sudamericana round of 16 to final (Aug-Nov 2026, not by July), with the quarter-finals and finals.
 2. Club records for Recoleta (Paraguay) and San Antonio Bulo Bulo; people for the line-ups (the pages read print no XIs).
 3. The 2026 Copa Libertadores / Sudamericana scorer-side fixes from the group pages if a later lane reads them with a page-order extract.
+
+## Fold (R-362, 2026-12-03)
+- `incoming/R-362/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

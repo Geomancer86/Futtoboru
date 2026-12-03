@@ -595027,5 +595027,591 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Conference_League_league_phase"
     ],
     "notes": "R-363: UEFA Conference League 2025-26 league phase, matchday 6 of 6 (18 Dec 2025), 18 matches as printed on the match boxes of the league phase page: Mainz 05 2-0 Samsunspor (18 Dec 2025, Mewa Arena, Mainz, attendance 33,000; goals Mainz 05: Widmer 44; Amiri 48 (pen.)); Sparta Prague 3-0 Aberdeen (18 Dec 2025, Stadion Letná, Prague, attendance 14,343; goals Sparta Prague: Mercado 16; Haraslín 29; Kuol 66); AEK Athens 3-2 Universitatea Craiova (18 Dec 2025, Agia Sophia Stadium, Athens, attendance 26,021; goals AEK Athens: Vida 65; Kutesa 90+8; Jović 90+14 (pen.) / Universitatea Craiova: Baiaram 30; Cicâldău 59); AEK Larnaca 1-0 Shkëndija (18 Dec 2025, AEK Arena – Georgios Karapatakis, Larnaca, attendance 3,269; goals AEK Larnaca: Angielski 83); AZ 0-0 Jagiellonia Białystok (18 Dec 2025, AFAS Stadion, Alkmaar, attendance 13,017; no goals); Crystal Palace 2-2 KuPS (18 Dec 2025, Selhurst Park, London, attendance 21,306; goals Crystal Palace: Uche 5; Devenny 76 / KuPS: Parzyszek 50; Cissé 53); Shakhtar Donetsk 0-0 Rijeka (18 Dec 2025, Henryk Reyman Municipal Stadium, Kraków, attendance 4,367; no goals); Dynamo Kyiv 2-0 Noah (18 Dec 2025, Arena Lublin, Lublin, attendance 640; goals Dynamo Kyiv: Kabayev 27; Ponomarenko 50); Lausanne-Sport 1-0 Fiorentina (18 Dec 2025, Stade de la Tuilière, Lausanne, attendance 11,971; goals Lausanne-Sport: Sigua 58); Zrinjski Mostar 1-1 Rapid Wien (18 Dec 2025, Stadion pod Bijelim Brijegom, Mostar, attendance 5,601; goals Zrinjski Mostar: Cvetković 90+3 (o.g.) / Rapid Wien: Schaub 11); Legia Warsaw 4-1 Lincoln Red Imps (18 Dec 2025, Polish Army Stadium, Warsaw, attendance 9,429; goals Legia Warsaw: Čolak 21; Kapustka 62; Rajović 70; Bichakhchyan 83 / Lincoln Red Imps: De Barr 89); Celje 0-0 Shelbourne (18 Dec 2025, Stadion Z'dežele, Celje, attendance 5,240; no goals); Omonia 0-1 Raków Częstochowa (18 Dec 2025, GSP Stadium, Nicosia, attendance 10,327; goals Raków Częstochowa: Repka 49); Strasbourg 3-1 Breiðablik (18 Dec 2025, Stade de la Meinau, Strasbourg, attendance 24,416; goals Strasbourg: Nanasi 11; Godo 80; Enciso 90+4 / Breiðablik: Gunnlaugsson 37); Rayo Vallecano 3-0 Drita (18 Dec 2025, Campo de Fútbol de Vallecas, Madrid, attendance 9,300; goals Rayo Vallecano: Lejeune 33; Gumbau 66; Espino 83); Shamrock Rovers 3-1 Hamrun Spartans (18 Dec 2025, Tallaght Stadium, Dublin, attendance 5,810; goals Shamrock Rovers: Burke 14 (pen.); Grant 45+4; McGovern 90+3 / Hamrun Spartans: Koffi 20); Sigma Olomouc 1-2 Lech Poznań (18 Dec 2025, Andrův stadion, Olomouc, attendance 6,267; goals Sigma Olomouc: Král 84 / Lech Poznań: Ishak 35; Ishak 45+1 (pen.)); Slovan Bratislava 1-0 BK Häcken (18 Dec 2025, Tehelné pole, Bratislava, attendance 7,879; goals Slovan Bratislava: Blackman 85). Goal lists are as the page prints them (minutes after the name; (pen.) penalty, (o.g.) own goal credited to the scoring side); an empty side has no goals printed. Source: the page named in sources, read through the fetch tool (a small model summarised each slice of the page), so scores, scorers, venues and attendances are unverified. The staged league-phase table (R-332) was recomputed from all results and compared in code (see RESEARCH.md)."
+  },
+  {
+    "id": "press-20260212-copa-libertadores-2026-qualifying-first-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-02-12",
+    "effective": "2026-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260212-copa-libertadores-2026-qualifying-first-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying first stage: 3 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. E1 (3 and 10 February): The Strongest 2-1 Deportivo Táchira first leg, Deportivo Táchira 1-0 The Strongest second leg; aggregate 2-2 (3-5 p); Deportivo Táchira advance. Venue, attendance, scorers: not printed. || E2 (5 and 12 February): Juventud 0-1 Universidad Católica (Ecuador) first leg, Universidad Católica (Ecuador) 3-4 Juventud second leg; aggregate 4-4 (4-3 p); Juventud advance. Venue, attendance, scorers: not printed. || E3 (4 and 11 February): 2 de Mayo 1-0 Alianza Lima first leg, Alianza Lima 1-1 2 de Mayo second leg; aggregate 2-1; 2 de Mayo advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260226-copa-libertadores-2026-qualifying-second-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-02-26",
+    "effective": "2026-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260226-copa-libertadores-2026-qualifying-second-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying second stage: 8 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. C1 (19 and 26 February): Juventud 0-0 Guaraní first leg, Guaraní 1-2 Juventud second leg; aggregate 2-1; Juventud advance. Venue, attendance, scorers: not printed. || C2 (19 and 26 February): Deportivo Táchira 0-1 Deportes Tolima first leg, Deportes Tolima 0-1 Deportivo Táchira second leg; aggregate 1-1 (0-3 p); Deportes Tolima advance. Venue, attendance, scorers: not printed. || C3 (17 and 24 February): 2 de Mayo 2-2 Sporting Cristal first leg, Sporting Cristal 0-0 2 de Mayo second leg; aggregate 2-2 (4-5 p); Sporting Cristal advance. Venue, attendance, scorers: not printed. || C4 (18 and 25 February): Barcelona 0-1 Argentinos Juniors first leg, Argentinos Juniors 0-1 Barcelona second leg; aggregate 1-1 (5-4 p); Barcelona advance. Venue, attendance, scorers: not printed. || C5 (18 and 25 February): Nacional Potosí 1-0 Botafogo first leg, Botafogo 2-0 Nacional Potosí second leg; aggregate 1-2; Botafogo advance. Venue, attendance, scorers: not printed. || C6 (17 and 24 February): Carabobo 1-0 Huachipato first leg, Huachipato 1-2 Carabobo second leg; aggregate 3-1; Carabobo advance. Venue, attendance, scorers: not printed. || C7 (18 and 25 February): O'Higgins 1-0 Bahia first leg, Bahia 2-1 O'Higgins second leg; aggregate 2-2 (4-3 p); O'Higgins advance. Venue, attendance, scorers: not printed. || C8 (17 and 24 February): Liverpool 1-2 Independiente Medellín first leg, Independiente Medellín 0-0 Liverpool second leg; aggregate 1-2; Independiente Medellín advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260312-copa-libertadores-2026-qualifying-third-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-03-12",
+    "effective": "2026-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260312-copa-libertadores-2026-qualifying-third-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2026"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), qualifying third stage: 4 ties over two legs, dates as printed in the es page (ida / vuelta, 2026), scores as printed; the home team of the first leg is listed first. Aggregates and advancing teams checked in code against the leg scores. G1 (5 and 12 March): Juventud 1-1 Independiente Medellín first leg, Independiente Medellín 2-1 Juventud second leg; aggregate 2-3; Independiente Medellín advance. Venue, attendance, scorers: not printed. || G2 (4 and 11 March): O'Higgins 1-0 Deportes Tolima first leg, Deportes Tolima 2-0 O'Higgins second leg; aggregate 1-2; Deportes Tolima advance. Venue, attendance, scorers: not printed. || G3 (4 and 11 March): Carabobo 0-1 Sporting Cristal first leg, Sporting Cristal 1-2 Carabobo second leg; aggregate 2-2 (2-3 p); Sporting Cristal advance. Venue, attendance, scorers: not printed. || G4 (3 and 10 March): Barcelona 1-1 Botafogo first leg, Botafogo 0-1 Barcelona second leg; aggregate 2-1; Barcelona advance. Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group A, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Flamengo 6 5 1 0 14-2 16; Estudiantes 6 2 3 1 6-5 9; Independiente Medellín 6 2 1 3 6-11 7; Cusco 6 0 1 5 4-12 1. Note: Independiente Medellín v Flamengo (7 May) was suspended at 0-0 in the 5th minute after disturbances by Medellín fans, abandoned after a one-hour wait, CONMEBOL confirmed its cancellation and its Disciplinary Commission awarded Flamengo a 3-0 win (page footnotes). (1) 2026-04-08, Estadio Atanasio Girardot, Medellín: Independiente Medellín 1-1 Estudiantes. Goals: home F. Chaverra 63'; away Palacios 4'. Referee Alexis Herrera (Venezuela). || (2) 2026-04-08, Estadio Garcilaso, Cusco: Cusco 0-2 Flamengo. Goals: away Bruno Henrique 59', De Arrascaeta 90+2'. Referee Derlis López (Paraguay). || (3) 2026-04-14, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 2-1 Cusco. Goals: home Farías 28', Palacios 48'; away Colitto 31'. Referee José Cabero (Chile). || (4) 2026-04-16, Estádio do Maracanã, Rio de Janeiro: Flamengo 4-1 Independiente Medellín. Goals: home Lucas Paquetá 15', Bruno Henrique 45', De Arrascaeta 49', Pedro 90+6'; away González 40'. Attendance 55,311. Referee Andrés Matonte (Uruguay). || (5) 2026-04-29, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 1-1 Flamengo. Goals: home Carrillo 55'; away Luiz Araújo 33'. Referee Piero Maza (Chile). || (6) 2026-04-30, Estadio Atanasio Girardot, Medellín: Independiente Medellín 1-0 Cusco. Goals: home Fydriszewski 87'. Referee Gery Vargas (Bolivia). || (7) 2026-05-06, Estadio Garcilaso, Cusco: Cusco 1-1 Estudiantes. Goals: home Colitto 37'; away Palacios 58'. Referee Guillermo Guerrero (Ecuador). || (8) 2026-05-07, Estadio Atanasio Girardot, Medellín: Independiente Medellín 0-3 Flamengo. Awarded, no goals (see group note). Referee Jesús Valenzuela (Venezuela). || (9) 2026-05-20, Estádio do Maracanã, Rio de Janeiro: Flamengo 1-0 Estudiantes. Goals: home Pedro 65'. Referee Esteban Ostojich (Uruguay). || (10) 2026-05-20, Estadio Garcilaso, Cusco: Cusco 2-3 Independiente Medellín. Goals: home Choi 78', Fuentes 90+4'; away Fydriszewski 13', Perlaza 90+1', Serna 90+7'. Referee Fernando Véjar (Chile). || (11) 2026-05-26, Estádio do Maracanã, Rio de Janeiro: Flamengo 3-0 Cusco. Goals: home Bruno Henrique 80', 84', Lucas Paquetá 90+1' (pen.). Referee José Burgos (Uruguay). || (12) 2026-05-26, Estadio Jorge Luis Hirschi, La Plata: Estudiantes 1-0 Independiente Medellín. Goals: home Amondarain 90+1'. Referee Juan Gabriel Benítez (Paraguay)."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia",
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group B, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Coquimbo Unido 6 3 1 2 8-6 10; Deportes Tolima 6 2 2 2 7-6 8; Nacional 6 2 2 2 7-9 8; Universitario 6 1 3 2 5-6 6. Note: Tolima and Nacional level on 8 points; page footnote: head-to-head goal difference Deportes Tolima +1, Nacional -1. (1) 2026-04-07, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 0-0 Universitario. Goals: none. Referee Wilton Sampaio (Brazil). || (2) 2026-04-08, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 1-1 Nacional. Goals: home Fernández 90+5'; away Coates 22'. Referee Raphael Claus (Brazil). || (3) 2026-04-14, Estadio Gran Parque Central, Montevideo: Nacional 3-1 Deportes Tolima. Goals: home Gómez 48', Coates 64', López 87'; away Rovira 80'. Referee Yael Falcón Pérez (Argentina). || (4) 2026-04-14, Estadio Monumental, Lima: Universitario 0-2 Coquimbo Unido. Goals: away Zavala 13', Johansen 49'. Referee Ramon Abatti (Brazil). || (5) 2026-04-28, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 3-0 Coquimbo Unido. Goals: home Guzmán 59' (pen.), Sandoval 66', González 78'. Referee Anderson Daronco (Brazil). || (6) 2026-04-29, Estadio Monumental, Lima: Universitario 4-2 Nacional. Goals: home Fara 40', Valera 46', Alzugaray 81', Carabalí 90+1'; away Gómez 14' (pen.), Silvera 71'. Referee Carlos Benítez (Paraguay). || (7) 2026-05-06, Estadio Manuel Murillo Toro, Ibagué: Deportes Tolima 3-0 Nacional. Goals: home Sandoval 45+7' (pen.), Mosquera 78', González 89'. Referee Raphael Claus (Brazil). || (8) 2026-05-07, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 2-1 Universitario. Goals: home Vadalá 50', 72'; away Valera 33'. Referee Maximiliano Ramírez (Argentina). || (9) 2026-05-19, Estadio Municipal Francisco Sánchez Rumoroso, Coquimbo: Coquimbo Unido 3-0 Deportes Tolima. Goals: home Fernández 27', Zavala 45+4', Johansen 55'. Referee Wilton Sampaio (Brazil). || (10) 2026-05-20, Estadio Gran Parque Central, Montevideo: Nacional 0-0 Universitario. Goals: none. Referee Darío Herrera (Argentina). || (11) 2026-05-26, Estadio Gran Parque Central, Montevideo: Nacional 1-0 Coquimbo Unido. Goals: home Gómez 7'. Referee Paulo Zanovelli (Brazil). || (12) 2026-05-26, Estadio Monumental, Lima: Universitario 0-0 Deportes Tolima. Goals: none. Referee Maximiliano Ramírez (Argentina)."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group C, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Independiente Rivadavia 6 5 1 0 15-6 16; Fluminense 6 2 2 2 7-7 8; Bolívar 6 1 2 3 6-8 5; Deportivo La Guaira 6 0 3 3 6-13 3. Note: The page marks the Mendoza venue (note 2) and the Santa Cruz de la Sierra venue (note 3) with footnotes whose text the fetch did not print. (1) 2026-04-07, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 1-0 Bolívar. Scorers as printed, sides not printed: Lampe 1' (o.g.). Referee José Cabero (Chile). || (2) 2026-04-07, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 0-0 Fluminense. Goals: none. Referee José Burgos (Uruguay). || (3) 2026-04-14, Estadio Hernando Siles, La Paz: Bolívar 1-1 Deportivo La Guaira. Goals: home Romero 79'; away Londoño 29'. Referee Anthony Díaz (Ecuador). || (4) 2026-04-15, Estádio do Maracanã, Rio de Janeiro: Fluminense 1-2 Independiente Rivadavia. Goals: home Arana 10'; away Sartori 37', Arce 51'. Attendance 27,058. Referee Jhon Ospina (Colombia). || (5) 2026-04-30, Estadio Hernando Siles, La Paz: Bolívar 2-0 Fluminense. Goals: home Robson Matheus 6', 61'. Referee Derlis López (Paraguay). || (6) 2026-04-30, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 4-1 Deportivo La Guaira. Goals: home Arce 27', 45+2', 64', Villa 45' (pen.); away Ortiz 32'. Referee Augusto Menéndez (Peru). || (7) 2026-05-06, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 1-1 Bolívar. Goals: home Meza 31'; away Justiniano 90+4'. Referee Bryan Loayza (Ecuador). || (8) 2026-05-06, Estadio Malvinas Argentinas, Mendoza: Independiente Rivadavia 1-1 Fluminense. Goals: home Arce 66'; away John Kennedy 90+1'. Referee Gustavo Tejera (Uruguay). || (9) 2026-05-19, Estádio do Maracanã, Rio de Janeiro: Fluminense 2-1 Bolívar. Goals: home Acosta 6', John Kennedy 70'; away Melgar 24'. Referee Andrés Matonte (Uruguay). || (10) 2026-05-21, Estadio Olímpico de la UCV, Caracas: Deportivo La Guaira 2-4 Independiente Rivadavia. Goals: home Osio 29', Castellanos 80'; away Arce 20', 60', 76', Villa 34'. Referee Mario Díaz de Vivar (Paraguay). || (11) 2026-05-27, Estádio do Maracanã, Rio de Janeiro: Fluminense 3-1 Deportivo La Guaira. Goals: home Savarino 10' (pen.), Hércules 28', Canobbio 66'; away Londoño 12'. Referee José Cabero (Chile). || (12) 2026-05-27, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Bolívar 1-3 Independiente Rivadavia. Goals: home Cauteruccio 55'; away Bucca 45+7', Villa 90+2', Crego 90+5'. Referee Guillermo Guerrero (Ecuador)."
+  },
+  {
+    "id": "press-20260528-copa-libertadores-2026-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-libertadores-2026-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group D, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Universidad Católica 6 4 1 1 8-4 13; Cruzeiro 6 3 2 1 8-3 11; Boca Juniors 6 2 1 3 6-5 7; Barcelona 6 1 0 5 2-12 3.  (1) 2026-04-07, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 0-1 Cruzeiro. Goals: away Matheus Pereira 53'. Referee Juan Gabriel Benítez (Paraguay). || (2) 2026-04-07, Claro Arena, Santiago: Universidad Católica 1-2 Boca Juniors. Goals: home Díaz 83'; away Paredes 16', Bareiro 65'. Referee Gustavo Tejera (Uruguay). || (3) 2026-04-14, La Bombonera, Buenos Aires: Boca Juniors 3-0 Barcelona. Goals: home Di Lollo 39', Ascacíbar 81', Herrera 90+4'. Referee Wilmar Roldán (Colombia). || (4) 2026-04-15, Mineirão, Belo Horizonte: Cruzeiro 1-2 Universidad Católica. Goals: home Matheus Pereira 60' (pen.); away Giani 29', Martínez 90+4'. Attendance 43,929. Referee Carlos Betancur (Colombia). || (5) 2026-04-28, Mineirão, Belo Horizonte: Cruzeiro 1-0 Boca Juniors. Goals: home Villarreal 83'. Referee Esteban Ostojich (Uruguay). || (6) 2026-04-29, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 1-2 Universidad Católica. Goals: home Céliz 79'; away Zampedri 17', Montes 22'. Referee Roberto Pérez (Peru). || (7) 2026-05-05, Estadio Monumental Isidro Romero Carbo, Guayaquil: Barcelona 1-0 Boca Juniors. Goals: home Villalba 73'. Referee Carlos Betancur (Colombia). || (8) 2026-05-06, Claro Arena, Santiago: Universidad Católica 0-0 Cruzeiro. Goals: none. Referee Andrés Rojas (Colombia). || (9) 2026-05-19, La Bombonera, Buenos Aires: Boca Juniors 1-1 Cruzeiro. Goals: home Merentiel 15'; away Fagner 54'. Referee Jesús Valenzuela (Venezuela). || (10) 2026-05-21, Claro Arena, Santiago: Universidad Católica 2-0 Barcelona. Goals: home Zampedri 77', 84'. Referee Juan Gabriel Benítez (Paraguay). || (11) 2026-05-28, La Bombonera, Buenos Aires: Boca Juniors 0-1 Universidad Católica. Goals: away Montes 34'. Referee Wilmar Roldán (Colombia). || (12) 2026-05-28, Mineirão, Belo Horizonte: Cruzeiro 4-0 Barcelona. Goals: home Matheus Pereira 5', 71', Christian 52', Sinisterra 55'. Referee Andrés Matonte (Uruguay)."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group E, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Corinthians 6 3 2 1 8-4 11; Platense 6 3 1 2 8-7 10; Santa Fe 6 2 2 2 6-7 8; Peñarol 6 0 3 3 4-8 3. Note: The fetch could not tell the scorers' sides in four matches; those scorers are listed without sides. (1) 2026-04-09, Estadio Ciudad de Vicente López, Florida: Platense 0-2 Corinthians. Scorers as printed, sides not printed: Kayke 53', Yuri Alberto 70'. Referee Piero Maza (Chile). || (2) 2026-04-09, Estadio El Campín, Bogotá: Santa Fe 1-1 Peñarol. Scorers as printed, sides not printed: Olivera 20', Arezo 59'. Referee Jesús Valenzuela (Venezuela). || (3) 2026-04-15, Neo Química Arena, São Paulo: Corinthians 2-0 Santa Fe. Scorers as printed, sides not printed: Raniele 51', Gustavo Henrique 80'. Attendance 39,371. Referee Juan Gabriel Benítez (Paraguay). || (4) 2026-04-16, Estadio Campeón del Siglo, Montevideo: Peñarol 1-2 Platense. Goals: home Arezo 58'; away Mainero 22', Zapiola 63' (pen.). Referee Derlis López (Paraguay). || (5) 2026-04-29, Estadio Ciudad de Vicente López, Florida: Platense 2-1 Santa Fe. Goals: home Nasif 57', Mendía 63'; away Fagúndez 90+4'. Referee Alexis Herrera (Venezuela). || (6) 2026-04-30, Neo Química Arena, São Paulo: Corinthians 2-0 Peñarol. Scorers as printed, sides not printed: Gustavo Henrique 11', Lingard 25'. Referee Cristian Garay (Chile). || (7) 2026-05-06, Estadio El Campín, Bogotá: Santa Fe 1-1 Corinthians. Goals: home Rodallega 59'; away Gustavo Henrique 90+3'. Referee Kevin Ortega (Peru). || (8) 2026-05-07, Estadio Ciudad de Vicente López, Florida: Platense 1-1 Peñarol. Goals: home Lagos 39'; away Batista 29'. Referee Juan Gabriel Benítez (Paraguay). || (9) 2026-05-19, Estadio El Campín, Bogotá: Santa Fe 2-1 Platense. Goals: home Scarpeta 48', Rodallega 71'; away Lotti 73'. Referee Cristian Garay (Chile). || (10) 2026-05-21, Estadio Campeón del Siglo, Montevideo: Peñarol 1-1 Corinthians. Goals: home Olivera 19'; away Labyad 63'. Referee Piero Maza (Chile). || (11) 2026-05-27, Estadio Campeón del Siglo, Montevideo: Peñarol 0-1 Santa Fe. Goals: away Zapata 13'. Referee Kevin Ortega (Peru). || (12) 2026-05-27, Neo Química Arena, São Paulo: Corinthians 0-2 Platense. Goals: away Zapiola 21' (pen.), 57'. Referee Alexis Herrera (Venezuela)."
+  },
+  {
+    "id": "press-20260528-copa-libertadores-2026-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia",
+        "paraguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-libertadores-2026-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group F, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Cerro Porteño 6 4 1 1 6-2 13; Palmeiras 6 3 2 1 10-5 11; Sporting Cristal 6 2 0 4 6-9 6; Junior 6 1 1 4 5-11 4. Note: Page footnotes: Junior played its home matches at Estadio Jaime Morón León, Cartagena, because Estadio Metropolitano Roberto Meléndez, Barranquilla was closed for remodelling to host the 2026 Copa Sudamericana final; referee Facundo Tello (Argentina), first assigned to Junior v Palmeiras, was replaced by Maximiliano Ramírez; Sporting Cristal v Cerro Porteño was moved from Estadio Nacional to Estadio Alejandro Villanueva and then to Estadio Miguel Grau, Callao, after Villanueva was closed for safety reasons on 3 April 2026; Sporting Cristal played its home matches v Junior and Palmeiras at Estadio Alejandro Villanueva instead of Estadio Alberto Gallardo (CONMEBOL requirements). (1) 2026-04-08, Estadio Jaime Morón León, Cartagena: Junior 1-1 Palmeiras. Goals: home Gutiérrez 10' (pen.); away Sosa 56'. Referee Maximiliano Ramírez (Argentina). || (2) 2026-04-08, Estadio Miguel Grau, Callao: Sporting Cristal 1-0 Cerro Porteño. Goals: home Vizeu 82'. Referee Darío Herrera (Argentina). || (3) 2026-04-14, Estadio General Pablo Rojas, Asunción: Cerro Porteño 1-0 Junior. Goals: home Torres 57'. Referee Esteban Ostojich (Uruguay). || (4) 2026-04-16, Allianz Parque, São Paulo: Palmeiras 2-1 Sporting Cristal. Scorers as printed, sides not printed: Murilo 27', López 80' (pen.), J. González 41'. Attendance 35,118. Referee Piero Maza (Chile). || (5) 2026-04-28, Estadio Alejandro Villanueva, Lima: Sporting Cristal 2-0 Junior. Scorers as printed, sides not printed: S. González 52', Cabellos 90+1'. Attendance 7,847. Referee Maximiliano Ramírez (Argentina). || (6) 2026-04-29, Estadio General Pablo Rojas, Asunción: Cerro Porteño 1-1 Palmeiras. Goals: home Carlos Miguel 72' (o.g.); away Arias 33'. Referee Gustavo Tejera (Uruguay). || (7) 2026-05-05, Estadio Alejandro Villanueva, Lima: Sporting Cristal 0-2 Palmeiras. Scorers as printed, sides not printed: López 32', Sosa 50'. Referee Darío Herrera (Argentina). || (8) 2026-05-07, Estadio Jaime Morón León, Cartagena: Junior 0-1 Cerro Porteño. Goals: away Vegetti 13'. Referee Piero Maza (Chile). || (9) 2026-05-20, Nubank Parque, São Paulo: Palmeiras 0-1 Cerro Porteño. Goals: away Vegetti 48'. Referee Yael Falcón Pérez (Argentina). || (10) 2026-05-20, Estadio Jaime Morón León, Cartagena: Junior 3-2 Sporting Cristal. Scorers as printed, sides not printed: Muriel 9', 36', Pérez 28', Yotún 45+5', Cazonatti 56'. Referee Leandro Rey Hilfer (Argentina). || (11) 2026-05-28, Nubank Parque, São Paulo: Palmeiras 4-1 Junior. Scorers as printed, sides not printed: Arias 6', 45', Allan 40', Muriel 36', Andreas Pereira 51'. Referee Cristian Garay (Chile). || (12) 2026-05-28, Estadio General Pablo Rojas, Asunción: Cerro Porteño 2-0 Sporting Cristal. Scorers as printed, sides not printed: Vegetti 51', C. Domínguez 67' (pen.). Referee Piero Maza (Chile)."
+  },
+  {
+    "id": "press-20260526-copa-libertadores-2026-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-libertadores-2026-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group G, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): LDU Quito 6 4 0 2 8-5 12; Mirassol 6 4 0 2 7-4 12; Lanús 6 3 0 3 3-7 9; Always Ready 6 1 0 5 7-9 3. Note: Page footnote: Always Ready v Mirassol was moved to Estadio La Huerta, Asunción (Paraguay), due to civil unrest in Bolivia. (1) 2026-04-07, Estadio Municipal de Villa Ingenio, El Alto: Always Ready 0-1 LDU Quito. Goals: away Villamil 90+4'. Referee Carlos Ortega. || (2) 2026-04-08, Estádio José Maria de Campos Maia, Mirassol: Mirassol 1-0 Lanús. Goals: home João Victor 60'. Attendance 6,595. Referee Jhon Ospina. || (3) 2026-04-14, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 2-0 Mirassol. Scorers as printed, sides not printed: Y. Quiñónez 6', Quintero 34'. Referee Roberto Pérez. || (4) 2026-04-16, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 Always Ready. Goals: home Valois 67'. Referee Alexis Herrera. || (5) 2026-04-28, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 LDU Quito. Goals: home Cardozo 74'. Referee José Cabero. || (6) 2026-04-29, Estádio José Maria de Campos Maia, Mirassol: Mirassol 2-0 Always Ready. Scorers as printed, sides not printed: Eduardo 10', Alesson 80'. Referee Carlos Ortega. || (7) 2026-05-05, Estadio Municipal de Villa Ingenio, El Alto: Always Ready 4-0 Lanús. Scorers as printed, sides not printed: Gómez 26', Triverio 45', Amoroso 46', Suárez 89'. Referee Roberto Pérez. || (8) 2026-05-07, Estádio José Maria de Campos Maia, Mirassol: Mirassol 2-0 LDU Quito. Scorers as printed, sides not printed: Oliveira 47', Reinaldo 61' (pen.). Referee Alexis Herrera. || (9) 2026-05-19, Estadio La Huerta, Asunción (Paraguay): Always Ready 1-2 Mirassol. Scorers as printed, sides not printed: Maraude 75', Shaylon 11', Nathan Fogaça 82'. Referee José Burgos. || (10) 2026-05-20, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 2-0 Lanús. Scorers as printed, sides not printed: Peña Biafore 74' (o.g.), Cornejo 90+1'. Referee Andrés Rojas. || (11) 2026-05-26, Estadio Rodrigo Paz Delgado, Quito: LDU Quito 3-2 Always Ready. Scorers as printed, sides not printed: Y. Quiñónez 7', Deyverson 77', 89', Triverio 18', Nava 40'. Referee Fernando Véjar. || (12) 2026-05-26, Estadio Ciudad de Lanús, Lanús: Lanús 1-0 Mirassol. Goals: home Medina 22'. Referee Carlos Benítez."
+  },
+  {
+    "id": "press-20260527-copa-libertadores-2026-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "ecuador",
+        "paraguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-libertadores-2026-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
+    ],
+    "notes": "Copa Libertadores 2026 (CONMEBOL), Group H, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Independiente del Valle 6 4 1 1 11-6 13; Rosario Central 6 4 1 1 9-1 13; Universidad Central 6 3 0 3 7-11 9; Libertad 6 0 0 6 4-13 0. Note: Independiente del Valle and Rosario Central level on 13 points; page footnote: head-to-head points Independiente del Valle 4, Rosario Central 1. (1) 2026-04-09, Estadio Olímpico de la UCV, Caracas: Universidad Central 3-1 Libertad. Scorers as printed, sides not printed: Cuesta 30', Murillo 88', Solé 90+6' (pen.), Melgarejo 61'. Referee Flavio de Souza. || (2) 2026-04-09, Estadio Gigante de Arroyito, Rosario: Rosario Central 0-0 Independiente del Valle. Goals: none. Referee Wilmar Roldán. || (3) 2026-04-15, Estadio La Huerta, Asunción: Libertad 0-1 Rosario Central. Goals: away Copetti 83'. Referee Raphael Claus. || (4) 2026-04-15, Estadio Banco Guayaquil, Quito: Independiente del Valle 3-1 Universidad Central. Scorers as printed, sides not printed: Alcívar 44', González 45+5', 63', Bolívar 21'. Referee Jordi Espinoza. || (5) 2026-04-28, Estadio La Huerta, Asunción: Libertad 2-3 Independiente del Valle. Goals: home Melgarejo 37', 85' (pen.); away González 33', 51', 65'. Referee Carlos Betancur. || (6) 2026-04-28, Estadio Olímpico de la UCV, Caracas: Universidad Central 0-3 Rosario Central. Scorers as printed, sides not printed: Ovando 35', Di María 53' (pen.), Copetti 90+3'. Referee José Burgos. || (7) 2026-05-05, Estadio Gigante de Arroyito, Rosario: Rosario Central 1-0 Libertad. Goals: home Ovando 57'. Referee Wilton Sampaio. || (8) 2026-05-05, Estadio Olímpico de la UCV, Caracas: Universidad Central 2-0 Independiente del Valle. Scorers as printed, sides not printed: Zapata 54', Cuesta 67'. Referee Gery Vargas. || (9) 2026-05-19, Estadio Gigante de Arroyito, Rosario: Rosario Central 4-0 Universidad Central. Scorers as printed, sides not printed: Véliz 22', Pizarro 39', Di María 71', Ruben 88'. Referee Flavio de Souza. || (10) 2026-05-19, Estadio Banco Guayaquil, Quito: Independiente del Valle 4-1 Libertad. Scorers as printed, sides not printed: Sornoza 38', González 43', Lerma 64', Reasco 90+5', Melgarejo 45+3'. Referee Anderson Daronco. || (11) 2026-05-27, Estadio Banco Guayaquil, Quito: Independiente del Valle 1-0 Rosario Central. Goals: home Sornoza 64' (pen.). Referee Raphael Claus. || (12) 2026-05-27, Estadio La Huerta, Asunción: Libertad 0-1 Universidad Central. Goals: away Cuesta 62'. Referee Rafael Klein."
+  },
+  {
+    "id": "press-20260305-copa-sudamericana-2026-first-stage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-03-05",
+    "effective": "2026-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile",
+        "colombia",
+        "ecuador",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260305-copa-sudamericana-2026-first-stage",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana",
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2026"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), first stage: sixteen single-leg ties between the lowest-ranked domestic-cup sides of the ten associations, 3-5 March 2026, scores and dates as printed by the es page (the en page prints scores only; the winners join the group stage). Sides listed as home first. Bolivia 1, 2026-03-03: Independiente Petrolero 0-0 Guabirá (3-2 p on penalties). Venue, attendance, scorers: not printed. || Bolivia 2, 2026-03-04: Blooming 3-0 San Antonio Bulo Bulo. Venue, attendance, scorers: not printed. || Chile 1, 2026-03-04: Universidad de Chile 1-2 Palestino. Venue, attendance, scorers: not printed. || Chile 2, 2026-03-03: Cobresal 1-1 Audax Italiano (2-3 p on penalties). Venue, attendance, scorers: not printed. || Colombia 1, 2026-03-04: Atlético Nacional 1-3 Millonarios. Venue, attendance, scorers: not printed. || Colombia 2, 2026-03-05: América de Cali 2-1 Atlético Bucaramanga. Venue, attendance, scorers: not printed. || Ecuador 1, 2026-03-04: Deportivo Cuenca 3-0 Libertad. Venue, attendance, scorers: not printed. || Ecuador 2, 2026-03-05: Orense 0-1 Macará. Venue, attendance, scorers: not printed. || Paraguay 1, 2026-03-05: Nacional 1-1 Recoleta (4-5 p on penalties). Venue, attendance, scorers: not printed. || Paraguay 2, 2026-03-04: Sportivo Trinidense 0-1 Olimpia. Venue, attendance, scorers: not printed. || Peru 1, 2026-03-03: Alianza Atlético 2-0 Deportivo Garcilaso. Venue, attendance, scorers: not printed. || Peru 2, 2026-03-05: Cienciano 1-1 Melgar (5-4 p on penalties). Venue, attendance, scorers: not printed. || Uruguay 1, 2026-03-03: Montevideo City Torque 1-0 Defensor Sporting. Venue, attendance, scorers: not printed. || Uruguay 2, 2026-03-05: Boston River 1-0 Racing. Venue, attendance, scorers: not printed. || Venezuela 1, 2026-03-03: Academia Puerto Cabello 0-0 Monagas (5-3 p on penalties). Venue, attendance, scorers: not printed. || Venezuela 2, 2026-03-04: Caracas 0-0 Metropolitanos (4-3 p on penalties). Venue, attendance, scorers: not printed."
+  },
+  {
+    "id": "press-20260528-copa-sudamericana-2026-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-28",
+    "effective": "2026-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia",
+        "ecuador",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260528-copa-sudamericana-2026-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group A, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Macará 6 2 4 0 6-3 10; Tigre 6 2 3 1 8-5 9; América de Cali 6 2 3 1 6-5 9; Alianza Atlético 6 0 2 4 2-9 2. Note: Page footnote: head-to-head points Tigre 4, América de Cali 1 (both on 9 points). The page lists Escobar's own goal in Macará v América de Cali without naming his club. (1) 2026-04-07, Estadio Miguel Grau, Callao: Alianza Atlético 1-1 Tigre. Goals: home Robaldo 73'; away Russo 9'. Attendance 1,267. Referee Paulo Zanovelli (Brazil). || (2) 2026-04-09, Estadio Bellavista, Ambato: Macará 1-1 América de Cali. Scorers as printed, sides not printed: Escobar 12' (o.g.), Valencia 24'. Referee Carlos Benítez (Paraguay). || (3) 2026-04-15, Estadio Pascual Guerrero, Cali: América de Cali 2-1 Alianza Atlético. Goals: home Valencia 44', Guzmán 55' (pen.); away Muñoz 31'. Referee Anderson Daronco (Brazil). || (4) 2026-04-16, Estadio José Dellagiovanna, Victoria: Tigre 0-1 Macará. Goals: away Paz 54'. Referee Rafael Klein (Brazil). || (5) 2026-04-30, Estadio José Dellagiovanna, Victoria: Tigre 2-0 América de Cali. Goals: home Garay 14', Russo 28'. Referee Mathías De Armas (Uruguay). || (6) 2026-04-30, Estadio Miguel Grau, Callao: Alianza Atlético 0-2 Macará. Goals: away Posse 4', Miranda 34'. Referee David Ojeda (Paraguay). || (7) 2026-05-06, Estadio Bellavista, Ambato: Macará 2-2 Tigre. Goals: home Zenobio 38' (o.g.), Posse 75'; away Romero 17', 51'. Referee Paulo Zanovelli (Brazil). || (8) 2026-05-06, Estadio Miguel Grau, Callao: Alianza Atlético 0-2 América de Cali. Goals: away Murillo 56', Ángel 68' (pen.). Referee Ramon Abatti (Brazil). || (9) 2026-05-19, Estadio Pascual Guerrero, Cali: América de Cali 1-1 Tigre. Goals: home Ángel 53'; away Romero 11'. Referee Bruno Arleu (Brazil). || (10) 2026-05-21, Estadio Bellavista, Ambato: Macará 0-0 Alianza Atlético. Goals: none. Referee Matheus Candançan (Brazil). || (11) 2026-05-28, Estadio Pascual Guerrero, Cali: América de Cali 0-0 Macará. Goals: none. Referee Mario Díaz de Vivar (Paraguay). || (12) 2026-05-28, Estadio José Dellagiovanna, Victoria: Tigre 2-0 Alianza Atlético. Goals: home Saralegui 47', Barrionuevo 77'. Referee David Ojeda (Paraguay)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group B, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Atlético Mineiro 6 3 1 2 8-6 10; Cienciano 6 2 2 2 5-7 8; Juventud 6 1 4 1 10-7 7; Academia Puerto Cabello 6 2 1 3 6-9 7. Note: Page footnote: head-to-head points Juventud 4, Academia Puerto Cabello 1 (both on 7 points). (1) 2026-04-08, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 2-1 Atlético Mineiro. Goals: home Castillo 16', Ramos 39'; away Dudu 27'. Referee Yael Falcón Pérez (Argentina). || (2) 2026-04-09, Estadio Centenario, Montevideo: Juventud 1-1 Cienciano. Goals: home Roldán 36'; away Garcés 88'. Referee Bryan Loayza (Ecuador). || (3) 2026-04-16, Arena MRV, Belo Horizonte: Atlético Mineiro 2-1 Juventud. Goals: home Bernard 43', Cassierra 90'; away F. Pérez 55'. Attendance 18,120. Referee Carlos Ortega (Colombia). || (4) 2026-04-16, Estadio Garcilaso, Cusco: Cienciano 2-0 Academia Puerto Cabello. Goals: home Garcés 11', Hohberg 79'. Referee Ivo Méndez (Bolivia). || (5) 2026-04-29, Estadio Centenario, Montevideo: Juventud 4-0 Academia Puerto Cabello. Goals: home Mimbacas 6', 45+1' (pen.), Roldán 25', Lago 45+3'. Referee Nazareno Arasa (Argentina). || (6) 2026-04-29, Estadio Garcilaso, Cusco: Cienciano 1-0 Atlético Mineiro. Goals: home Bandiera 30'. Referee Yael Falcón Pérez (Argentina). || (7) 2026-05-05, Estadio Centenario, Montevideo: Juventud 2-2 Atlético Mineiro. Goals: home Lago 78', M. Pérez 87'; away Minda 37', Vitor Hugo 77'. Referee Leandro Rey Hilfer (Argentina). || (8) 2026-05-05, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 3-0 Cienciano. Goals: home González 33', Flores 49', Castillo 60'. Referee Derlis Benítez (Paraguay). || (9) 2026-05-21, Arena MRV, Belo Horizonte: Atlético Mineiro 2-0 Cienciano. Goals: home Renan Lodi 27', Bernard 39'. Referee Carlos Ortega (Colombia). || (10) 2026-05-21, Estadio Misael Delgado, Valencia: Academia Puerto Cabello 1-1 Juventud. Goals: home Flores 26'; away Peralta 6'. Referee Diego Ulloa (Colombia). || (11) 2026-05-27, Arena MRV, Belo Horizonte: Atlético Mineiro 1-0 Academia Puerto Cabello. Goals: home Bernard 62'. Referee Leandro Rey Hilfer (Argentina). || (12) 2026-05-27, Estadio Garcilaso, Cusco: Cienciano 1-1 Juventud. Goals: home Becerra 20'; away Cecchini 62'. Referee Yael Falcón Pérez (Argentina)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile",
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group C, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): São Paulo 6 3 3 0 6-1 12; O'Higgins 6 3 1 2 8-6 10; Millonarios 6 2 2 2 7-7 8; Boston River 6 1 0 5 5-12 3.  (1) 2026-04-07, Estadio El Teniente, Rancagua: O'Higgins 2-0 Millonarios. Goals: home Castillo 12', González 83'. Referee Roberto Pérez (Peru). || (2) 2026-04-07, Estadio Centenario, Montevideo: Boston River 0-1 São Paulo. Goals: away Bobadilla 61'. Referee Leandro Rey Hilfer (Argentina). || (3) 2026-04-14, Estádio do Morumbi, São Paulo: São Paulo 2-0 O'Higgins. Goals: home Luciano 8', Artur 55'. Attendance 19,990. Referee Darío Herrera (Argentina). || (4) 2026-04-15, Estadio El Campín, Bogotá: Millonarios 1-0 Boston River. Goals: home Quintero 84'. Attendance 28,597. Referee Guillermo Guerrero (Ecuador). || (5) 2026-04-28, Estadio El Campín, Bogotá: Millonarios 0-0 São Paulo. Goals: none. Referee Juan Gabriel Benítez (Paraguay). || (6) 2026-04-28, Estadio El Teniente, Rancagua: O'Higgins 2-0 Boston River. Goals: home Sarrafiore 4', González 59'. Referee Augusto Aragón (Ecuador). || (7) 2026-05-07, Estadio Centenario, Montevideo: Boston River 2-4 Millonarios. Goals: home Hornos 18', González 75'; away Contreras 50' (pen.), 85', L. Castro 81' (pen.), B. Castro 90+6'. Referee Carlos Gariano (Argentina). || (8) 2026-05-07, Estadio El Teniente, Rancagua: O'Higgins 0-0 São Paulo. Goals: none. Referee Yael Falcón Pérez (Argentina). || (9) 2026-05-19, Estádio do Morumbi, São Paulo: São Paulo 1-1 Millonarios. Goals: home Luciano 9'; away Cabezas Hurtado 81'. Referee Kevin Ortega (Peru). || (10) 2026-05-20, Estadio Centenario, Montevideo: Boston River 3-2 O'Higgins. Goals: home Muñoa 21', González 41', Ramírez 65'; away Vecino 48', Castillo 78'. Referee Ivo Méndez (Bolivia). || (11) 2026-05-26, Estádio do Morumbi, São Paulo: São Paulo 2-0 Boston River. Scorers as printed, sides not printed: Artur 5', Acosta 18' (o.g.). Referee Augusto Menéndez (Peru). || (12) 2026-05-26, Estadio El Campín, Bogotá: Millonarios 1-2 O'Higgins. Goals: home Contreras 54'; away Yáñez 7', Robledo 38'. Referee Darío Herrera (Argentina)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group D, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Recoleta 6 1 5 0 6-5 8; Santos 6 1 4 1 8-6 7; San Lorenzo 6 1 4 1 6-5 7; Deportivo Cuenca 6 1 3 2 3-7 6.  (1) 2026-04-08, Estadio Defensores del Chaco, Asunción: Recoleta 1-1 San Lorenzo. Goals: home Wlk 13'; away Auzmendi 17'. Referee Cristian Garay (Chile). || (2) 2026-04-08, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 1-0 Santos. Scorers as printed, sides not printed: Brazão 60' (o.g.). Referee Gery Vargas (Bolivia). || (3) 2026-04-14, Estádio Urbano Caldeira, Santos: Santos 1-1 Recoleta. Goals: home Neymar 4'; away Ortiz 45+1' (pen.). Attendance 9,648. Referee Fernando Véjar (Chile). || (4) 2026-04-16, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 2-0 Deportivo Cuenca. Goals: home Romaña 62', Tripichio 72'. Referee Yender Herrera (Venezuela). || (5) 2026-04-28, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 1-1 Santos. Goals: home Cuello 27'; away Gabriel 33'. Referee Jhon Ospina (Colombia). || (6) 2026-04-28, Estadio Defensores del Chaco, Asunción: Recoleta 0-0 Deportivo Cuenca. Goals: none. Referee Jordi Espinoza (Peru). || (7) 2026-05-05, Estadio Río Parapití, Pedro Juan Caballero: Recoleta 1-1 Santos. Goals: home Galeano 86'; away Neymar 41'. Referee Cristian Garay (Chile). || (8) 2026-05-05, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 0-0 San Lorenzo. Goals: none. Referee José Cabero (Chile). || (9) 2026-05-19, Estadio Alejandro Serrano Aguilar, Cuenca: Deportivo Cuenca 2-2 Recoleta. Scorers as printed, sides not printed: Cardozo 26' (o.g.), González 56', Ríos 12', Noguera 37'. Referee Roberto Pérez (Peru). || (10) 2026-05-20, Estádio Urbano Caldeira, Santos: Santos 2-2 San Lorenzo. Goals: home Bontempo 1', Gabriel 45+2'; away De Ritis 72', Auzmendi 85'. Referee Alexis Herrera (Venezuela). || (11) 2026-05-26, Estádio Urbano Caldeira, Santos: Santos 3-0 Deportivo Cuenca. Scorers as printed, sides not printed: Gabriel 14', Ferrero 49' (o.g.), Bontempo 56'. Referee Jhon Ospina (Colombia). || (12) 2026-05-26, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 0-1 Recoleta. Goals: away Wlk 37'. Referee Carlos Ortega (Colombia)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group E, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Botafogo 6 5 1 0 15-5 16; Caracas 6 2 3 1 9-9 9; Racing 6 2 2 2 11-9 8; Independiente Petrolero 6 0 0 6 3-15 0. Note: Page footnotes 9 and 10 (Racing home matches played with attendance 0; Independiente Petrolero v Botafogo moved to Estadio La Huerta, Asunción) were not printed in the text read; the page shows attendance 0 for the three Racing home matches (note 9). The scorers of Caracas v Botafogo are listed without sides. (1) 2026-04-07, Estadio Olímpico Patria, Sucre: Independiente Petrolero 1-3 Racing. Goals: home Thomaz 45+8' (pen.); away G. Sosa 27', Martirena 37', Fernández 90+4'. Referee Augusto Menéndez (Peru). || (2) 2026-04-09, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 1-1 Caracas. Goals: home Cabral 50'; away Correa 43'. Attendance 11,931. Referee Kevin Ortega (Peru). || (3) 2026-04-15, Estadio Olímpico de la UCV, Caracas: Caracas 1-0 Independiente Petrolero. Goals: home Correa 55'. Referee Bryan Loayza (Ecuador). || (4) 2026-04-15, El Cilindro, Avellaneda: Racing 2-3 Botafogo. Goals: home S. Sosa 4', Martínez 64'; away Cabral 23', Júnior Santos 41', Danilo 90+3'. Attendance 0. Referee Cristian Garay (Chile). || (5) 2026-04-28, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 3-0 Independiente Petrolero. Goals: home Ponte 15', Montoro 62', Newton 77'. Referee Fernando Véjar (Chile). || (6) 2026-04-29, Estadio Olímpico de la UCV, Caracas: Caracas 1-1 Racing. Goals: home Yendis 46'; away Pérez 42'. Referee Andrés Matonte (Uruguay). || (7) 2026-05-05, Estadio Olímpico Patria, Sucre: Independiente Petrolero 2-3 Caracas. Goals: home Rivas 55', J. Cristaldo 58'; away Rodríguez 4' (o.g.), Fernández 15', Correa 67'. Referee Joel Alarcón (Peru). || (8) 2026-05-06, Estádio Olímpico Nilton Santos, Rio de Janeiro: Botafogo 2-1 Racing. Goals: home Di Cesare 19' (o.g.), Danilo 74'; away Martínez 49'. Referee Wilmar Roldán (Colombia). || (9) 2026-05-20, Estadio La Huerta, Asunción: Independiente Petrolero 0-3 Botafogo. Scorers as printed, sides not printed: Medina 24', Barrera 82', Gutiérrez 87' (o.g.). Referee Guillermo Guerrero (Ecuador). || (10) 2026-05-21, El Cilindro, Avellaneda: Racing 2-2 Caracas. Goals: home Martirena 5', Martínez 37' (pen.); away Rojas 1' (o.g.), Gudiño 74'. Attendance 0. Referee Jhon Ospina (Colombia). || (11) 2026-05-27, El Cilindro, Avellaneda: Racing 2-0 Independiente Petrolero. Goals: home Vergara 18', Miljevic 59'. Attendance 0. Referee Augusto Aragón (Ecuador). || (12) 2026-05-27, Estadio Olímpico de la UCV, Caracas: Caracas 1-3 Botafogo. Scorers as printed, sides not printed: Ramos 36' (o.g.), Ramos 61', Kauan Toledo 72', Correa 90+2'. Referee Carlos Betancur (Colombia)."
+  },
+  {
+    "id": "press-20260526-copa-sudamericana-2026-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-26",
+    "effective": "2026-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260526-copa-sudamericana-2026-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group F, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Montevideo City Torque 6 4 1 1 11-5 13; Grêmio 6 3 2 1 8-3 11; Deportivo Riestra 6 1 2 3 4-10 5; Palestino 6 0 3 3 1-6 3. Note: The page marks the Riestra (Buenos Aires) and Montevideo City Torque (Estadio Centenario) venues with footnotes 11 and 12 whose text the fetch did not print. (1) 2026-04-08, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 0-0 Palestino. Goals: none. Referee Guillermo Guerrero (Ecuador). || (2) 2026-04-08, Estadio Centenario, Montevideo: Montevideo City Torque 1-0 Grêmio. Goals: home Agüero 49'. Referee Augusto Aragón (Ecuador). || (3) 2026-04-14, Arena do Grêmio, Porto Alegre: Grêmio 1-0 Deportivo Riestra. Goals: home Amuzu 87'. Attendance 13,518. Referee Gery Vargas (Bolivia). || (4) 2026-04-14, Estadio Municipal de La Cisterna, Santiago: Palestino 0-2 Montevideo City Torque. Goals: away Rodríguez 11', Gallegos 63' (o.g.). Referee Derlis Benítez (Paraguay). || (5) 2026-04-29, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 2-1 Montevideo City Torque. Goals: home Randazzo 26', 40'; away Silvera 19'. Referee Bryan Loayza (Ecuador). || (6) 2026-04-29, Estadio Municipal de La Cisterna, Santiago: Palestino 0-0 Grêmio. Goals: none. Referee Guillermo Guerrero (Ecuador). || (7) 2026-05-05, Estadio Pedro Bidegain, Buenos Aires: Deportivo Riestra 0-3 Grêmio. Goals: away Carlos Vinícius 30' (pen.), Amuzu 59', Braithwaite 73'. Referee Mario Díaz de Vivar (Paraguay). || (8) 2026-05-06, Estadio Centenario, Montevideo: Montevideo City Torque 1-0 Palestino. Goals: home Pizzichillo 51'. Referee Yender Herrera (Venezuela). || (9) 2026-05-19, Estadio Centenario, Montevideo: Montevideo City Torque 4-1 Deportivo Riestra. Goals: home Arce 8' (o.g.), Goitía 28' (o.g.), Rodríguez 57', Agüero 89'; away Díaz 61'. Referee Augusto Aragón (Ecuador). || (10) 2026-05-20, Arena do Grêmio, Porto Alegre: Grêmio 2-0 Palestino. Goals: home Braithwaite 4', Pavon 68'. Referee Carlos Benítez (Paraguay). || (11) 2026-05-26, Arena do Grêmio, Porto Alegre: Grêmio 2-2 Montevideo City Torque. Goals: home Gabriel Mec 47', Carlos Vinícius 89' (pen.); away Rodríguez 37', Pizzichillo 83'. Referee Jesús Valenzuela (Venezuela). || (12) 2026-05-26, Estadio Municipal de La Cisterna, Santiago: Palestino 1-1 Deportivo Riestra. Goals: home Da Silva 42'; away Randazzo 28'. Referee Michael Espinoza (Peru)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group G, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): Olimpia 6 4 1 1 10-6 13; Vasco da Gama 6 3 1 2 10-6 10; Audax Italiano 6 2 1 3 7-9 7; Barracas Central 6 0 3 3 2-8 3. Note: Page notes on venue changes mention Barracas Central at Estadio Florencio Sola and Olimpia at Estadio Defensores del Chaco. Several scorers were listed by the page without a side; they are listed without sides. (1) 2026-04-07, Estadio Florencio Sola, Banfield: Barracas Central 0-0 Vasco da Gama. Goals: none. Referee Carlos Betancur (Colombia). || (2) 2026-04-08, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 0-2 Olimpia. Scorers as printed, sides not printed: Lezcano 23', Alfaro 35'. Referee Andrés Matonte (Uruguay). || (3) 2026-04-14, Estádio São Januário, Rio de Janeiro: Vasco da Gama 1-2 Audax Italiano. Scorers as printed, sides not printed: Brenner 45+3', Vadulli 62', Troyansky 86' (pen.). Attendance 13,084. Referee Hernán Heras (Uruguay). || (4) 2026-04-15, Estadio Defensores del Chaco, Asunción: Olimpia 0-0 Barracas Central. Goals: none. Referee Andrés Rojas (Colombia). || (5) 2026-04-28, Estadio Florencio Sola, Banfield: Barracas Central 1-1 Audax Italiano. Goals: home Bogarín 42'; away Loyola 90+5'. Referee Kevin Ortega (Peru). || (6) 2026-04-30, Estádio São Januário, Rio de Janeiro: Vasco da Gama 3-0 Olimpia. Goals: home Rodríguez 39', Nuno Moreira 51', Adson 55'. Referee Jesús Valenzuela (Venezuela). || (7) 2026-05-06, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 1-2 Vasco da Gama. Scorers as printed, sides not printed: Saldivia 5' (o.g.), Spinelli 64' (pen.), França 71'. Referee Jhon Ospina (Colombia). || (8) 2026-05-06, Estadio Florencio Sola, Banfield: Barracas Central 1-2 Olimpia. Scorers as printed, sides not printed: Morales 9', Cardozo 34', Franco 90'. Referee Andrés Matonte (Uruguay). || (9) 2026-05-19, Estadio Bicentenario de La Florida, Santiago: Audax Italiano 2-0 Barracas Central. Goals: home Piña 45', Coelho 88'. Referee Gery Vargas (Bolivia). || (10) 2026-05-20, Estadio Defensores del Chaco, Asunción: Olimpia 3-1 Vasco da Gama. Scorers as printed, sides not printed: Gamarra 67', Sandoval 85', Ferreira 90+4', Cuesta 45+4'. Referee Wilmar Roldán (Colombia). || (11) 2026-05-27, Estadio Defensores del Chaco, Asunción: Olimpia 3-1 Audax Italiano. Scorers as printed, sides not printed: Rodríguez 71', Quintana 72', Cardozo 75', Cáceres 66' (o.g.). Referee Gustavo Tejera (Uruguay). || (12) 2026-05-27, Estádio São Januário, Rio de Janeiro: Vasco da Gama 3-0 Barracas Central. Goals: home Adson 32', 45+2', Rojas 55'. Referee Esteban Ostojich (Uruguay)."
+  },
+  {
+    "id": "press-20260527-copa-sudamericana-2026-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-05-27",
+    "effective": "2026-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260527-copa-sudamericana-2026-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_group_stage",
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), Group H, six matchdays x two matches, 7 April to 28 May 2026. Final table as printed (P W D L GF-GA Pts), checked in code against the twelve scores (all rows agree): River Plate 6 4 2 0 9-3 14; Red Bull Bragantino 6 3 1 2 12-5 10; Carabobo 6 3 0 3 6-5 9; Blooming 6 0 1 5 3-17 1. Note: Page note 15: the Blooming v River Plate match was moved from 9 April to 8 April. (1) 2026-04-08, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 1-1 River Plate. Goals: home Vásquez 53'; away Driussi 35'. Referee Andrés Rojas (Colombia). || (2) 2026-04-09, Estadio Misael Delgado, Valencia: Carabobo 1-0 Red Bull Bragantino. Goals: home Neira 9'. Referee Hernán Heras (Uruguay). || (3) 2026-04-15, Estadio Monumental, Buenos Aires: River Plate 1-0 Carabobo. Goals: home Driussi 66'. Referee Kevin Ortega (Peru). || (4) 2026-04-16, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 3-2 Blooming. Goals: home Fernando 16' (pen.), Pitta 64', 90+6'; away Hinojosa 45+1', Villarroel 53' (pen.). Attendance 2,358. Referee Carlos Benítez (Paraguay). || (5) 2026-04-30, Estadio Misael Delgado, Valencia: Carabobo 2-0 Blooming. Goals: home Tortolero 6', 39'. Referee Anthony Díaz (Ecuador). || (6) 2026-04-30, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 0-1 River Plate. Goals: away Martínez Quarta 90+3'. Referee Wilmar Roldán (Colombia). || (7) 2026-05-07, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 0-6 Red Bull Bragantino. Scorers as printed, sides not printed: Rodriguinho 5', 61', Gustavo Neves 11', Eduardo Sasha 45', Gustavo Marques 49', Fernando 59'. Referee Augusto Menéndez (Peru). || (8) 2026-05-07, Estadio Misael Delgado, Valencia: Carabobo 1-2 River Plate. Scorers as printed, sides not printed: Núñez 77' (pen.), Meza 59', Salas 90+6'. Referee Derlis López (Paraguay). || (9) 2026-05-20, Estadio Monumental, Buenos Aires: River Plate 1-1 Red Bull Bragantino. Goals: home Pereyra 90+3'; away Alix Vinicius 35'. Referee Gustavo Tejera (Uruguay). || (10) 2026-05-21, Estadio Ramón Tahuichi Aguilera, Santa Cruz de la Sierra: Blooming 0-2 Carabobo. Goals: away Ramírez 10', Mendoza 56'. Referee Mathías De Armas (Uruguay). || (11) 2026-05-27, Estadio Monumental, Buenos Aires: River Plate 3-0 Blooming. Scorers as printed, sides not printed: Salas 57', Vera 72' (pen.), Silva 84'. Referee Roberto Pérez (Peru). || (12) 2026-05-27, Estádio Cícero de Souza Marques, Bragança Paulista: Red Bull Bragantino 2-0 Carabobo. Scorers as printed, sides not printed: Pitta 76', Fernando 90+3'. Referee Andrés Rojas (Colombia)."
+  },
+  {
+    "id": "press-20260730-copa-sudamericana-2026-knockout-round-play-offs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-07-30",
+    "effective": "2026-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260730-copa-sudamericana-2026-knockout-round-play-offs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana",
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2026"
+    ],
+    "notes": "Copa Sudamericana 2026 (CONMEBOL), knockout round play-offs (windows 21-23 and 28-30 July 2026): eight two-leg ties between group runners-up and Copa Libertadores group third-placed sides; dates, venues, scorers and referees from the es page, aggregates from the en page; home team first in each leg. Bolívar v Grêmio: (1) 23 July 2026, 18:00 (UTC-4), Estadio Hernando Siles, La Paz: Bolívar 3-2 Grêmio (2-2 at half-time). Scorers as printed, sides not printed: Cauteruccio 2', Matheus 18', Asprilla 58', Villasanti 16', Tetê 23'. Referee Roberto Pérez, VAR Diego Haro. (2) 30 July 2026, 19:00 (UTC-3), Arena do Grêmio, Porto Alegre: Grêmio 0-1 Bolívar (0-0). Asprilla 16'. Referee Piero Maza, VAR Rodrigo Carvajal. Aggregate Bolívar 4-2 (the en page); Bolívar advance. Attendance not printed. || Sporting Cristal v Red Bull Bragantino: (1) 22 July 2026, 19:30 (UTC-5), Estadio Nacional, Lima: Sporting Cristal 0-0 Bragantino. Goals: none. Referee Leandro Rey Hilfer, VAR Silvio Trucco. (2) 29 July 2026, 21:30 (UTC-3), Estadio Cícero de Souza Marques, Bragança Paulista: Bragantino 1-0 Sporting Cristal (0-0). Pedro Henrique 59'. Referee Esteban Ostojich, VAR Andrés Cunha. Aggregate Bragantino 1-0 (the en page); Bragantino advance. Attendance not printed. || Independiente Medellín v Vasco da Gama: (1) 22 July 2026, 17:00 (UTC-5), Estadio Atanasio Girardot, Medellín: Independiente Medellín 2-2 Vasco da Gama (1-0). Goals as printed: Medellín Montano 45+4' and 72'; Vasco Varela 46' (o.g.) and Spinelli 86' (the es page's list; sides as the fetch read them). Referee Piero Maza, VAR José Cabero. (2) 29 July 2026, 19:00 (UTC-3), Estádio São Januário, Rio de Janeiro: Vasco da Gama 1-0 Independiente Medellín (1-0). Mendes 85'. Referee Nicolás Ramírez, VAR Héctor Paletta. Aggregate Vasco da Gama 3-2 (the en page prints it as Medellín 2-3 Vasco); Vasco advance. Attendance not printed. || Boca Juniors v O'Higgins: (1) 23 July 2026, 21:30 (UTC-3), La Bombonera, Buenos Aires: Boca Juniors 1-0 O'Higgins (1-0). Merentiel 44'. Referee Andrés Matonte, VAR Christian Ferreyra. (2) 30 July 2026, 20:30 (UTC-4), Estadio El Teniente, Rancagua: O'Higgins 1-0 Boca Juniors (0-0), F. González 72'; aggregate 1-1, Boca win 4-3 on penalties. Penalties as printed: O'Higgins F. González scored, Castillo scored, Vecino off target, Pavez saved, Brizuela scored; Boca Paredes scored, Merentiel scored, Figal scored, Aranda saved, Blanco scored. Referee Wílmar Roldán, VAR David Rodríguez. Boca advance. Attendance not printed. || Nacional v Tigre: (1) 21 July 2026, 19:00 (UTC-3), Estadio Gran Parque Central, Montevideo: Nacional 0-3 Tigre (0-2). Goals Tigre Elías 2', Russo 45+4', Cabrera 90'. Referee Carlos Betancur. (2) 28 July 2026, 19:00 (UTC-3), Estadio José Dellagiovanna, Victoria: Tigre 1-2 Nacional (0-1). Tigre López 82'; Nacional Gómez 11', Silvera 31'. Referee Flavio de Souza, VAR Wagner Reway. Aggregate Tigre 4-2 (the en page lists Nacional 2-4 Tigre); Tigre advance. Attendance not printed. The page does not print the country of Nacional; the first-leg venue is Estadio Gran Parque Central, Montevideo. || Santa Fe v Caracas: (1) 23 July 2026, 19:30 (UTC-5), Estadio El Campín, Bogotá: Santa Fe 2-0 Caracas (1-0). Rodallega 30', Fagúndez 84'. Referee Guillermo Guerrero, VAR Franklin Congo. (2) 30 July 2026, 19:00 (UTC-4), Estadio Metropolitano de Lara, Cabudare: Caracas 0-3 Santa Fe (0-2). Bustos 56', Figueroa 77' (o.g.), Fagúndez 83'. Referee Anderson Daronco, VAR Pablo Gonçalves. Aggregate Santa Fe 5-0; Santa Fe advance. Attendance not printed. || Lanús v Cienciano: (1) 22 July 2026, 21:30 (UTC-3), Estadio Ciudad de Lanús-Néstor Díaz Pérez, Lanús: Lanús 2-0 Cienciano (1-0). Watson 35', Carrera 90+5'. Referee Alexis Herrera, VAR Carlos Orbe. (2) 29 July 2026, 19:30 (UTC-5), Estadio Inca Garcilaso de la Vega, Cusco: Cienciano 4-0 Lanús (3-0). Garcés 7' and 45+1'; Hohberg 40' and 90+5'. Referee Carlos Betancur, VAR Mauricio Pérez. Aggregate Cienciano 4-2; Cienciano advance. Attendance not printed. || Universidad Central v Santos: (1) 21 July 2026, 20:30 (UTC-4), Estadio Misael Delgado, Valencia: Universidad Central 1-4 Santos (0-1). Goals as printed, sides not printed: Bontempo 35', Menino 57', Thaciano 67', Rony 84', Ruiz 87'. Referee Gery Vargas (Bolivia), VAR Jorge Justiniano. (2) 28 July 2026, 21:30 (UTC-3), Estádio Urbano Caldeira, Santos: Santos 4-2 Universidad Central (1-1). Goals as printed, sides not printed: Sosa 1', Terceros 39', Gabriel Barbosa 56', Gabriel Menino 65', Mottes 72', Rony 90+5'. Referee Carlos Benítez (Paraguay). Aggregate Santos 8-3; Santos advance. Attendance not printed."
   }
 ]
