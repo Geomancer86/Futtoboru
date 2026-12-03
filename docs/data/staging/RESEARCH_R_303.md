@@ -33,3 +33,12 @@ Winners of the staged 2014-18 finals and champions (R-300 tables) were checked b
 ## Next
 1. Champions and cup winners 2010-14 of these countries from the league and cup season pages; Svenska Cupen from a readable source.
 2. 2014-15 to 2017-18 cup finals for Scotland, Wales, Ireland, Israel, Belarus, Poland second tier are out of scope; consider Greek/Turkish/Russian league champions' grounds.
+
+## Fold (R-303, 2026-12-03)
+- `incoming/R-303/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 51 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
