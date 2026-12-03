@@ -190,6 +190,9 @@ public class Match implements Serializable {
     /** GATE-01: the admission charged on the last day of sale, in pounds; null before a ticket was sold and for older saves. */
     private java.math.BigDecimal admissionCharged;
 
+    /** GRD-02: pounds paid at the gate and never counted (gatemen, climbers); null for none and older saves. */
+    private java.math.BigDecimal gateMissing;
+
     /** E-05: the lamp plan of an exhibition night (null: an ordinary match, an older save). */
     private ExhibitionPlan exhibition;
 
@@ -614,6 +617,15 @@ public class Match implements Serializable {
 
     public void setAdmissionCharged(java.math.BigDecimal admissionCharged) {
         this.admissionCharged = admissionCharged;
+    }
+
+    /** GRD-02: the pounds that went missing at the gate (zero when none) */
+    public java.math.BigDecimal getGateMissing() {
+        return gateMissing != null ? gateMissing : java.math.BigDecimal.ZERO;
+    }
+
+    public void setGateMissing(java.math.BigDecimal gateMissing) {
+        this.gateMissing = gateMissing;
     }
 
     public ExpectedGate getExpectedGate() {

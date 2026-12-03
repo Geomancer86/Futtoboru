@@ -88,6 +88,8 @@ public class ScheduleScreenTable extends VisTable {
         })).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
         right.add(GateBookCard.build(save, currentClub, skin, this::rebuild, gateBookView)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
+        right.add(GateLeakCard.build(save, currentClub, skin, Futtoboru.randomOf(game), this::rebuild)).growX()
+                .padTop(UiTheme.space("md")).row(); // GRD-02
 
         VisTable page = new VisTable();
         page.top();

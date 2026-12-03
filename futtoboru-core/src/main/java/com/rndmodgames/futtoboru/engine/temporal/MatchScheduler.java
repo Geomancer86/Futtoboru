@@ -333,6 +333,8 @@ public class MatchScheduler {
                 // Get ticket price based on match type (v1.0)
                 BigDecimal ticketPrice = ticketPrice(club, scheduled);
                 BigDecimal dayCash = new BigDecimal(randomTickets).multiply(ticketPrice);
+                // GRD-02: after the price, the share lost at the gate (gatemen, climbers) is never counted
+                dayCash = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.count(club, scheduled, dayCash, Futtoboru.randomOf(game));
                 scheduled.setAdmissionCharged(ticketPrice); // GATE-01: the gate book shows the price charged
                 
                 Log.info(Log.ENGINE_SCHEDULING, "SOLD TICKETS: " + randomTickets);
