@@ -85,6 +85,9 @@ public class ClubCommittee implements Serializable {
     /** GRD-03a: who owns the ground and on what terms, null until made on a game day (optional in saves). */
     private GroundLease groundLease;
 
+    /** GRD-03b: the limited company, null for a members' club (optional in saves). */
+    private LimitedCompany company;
+
     /** GRD-02: the gatemen's honesty 0..100, null until first drawn (optional in saves). */
     private Integer gatemenHonesty;
     /** GRD-02: the day the committee last changed its gatemen, or null. */
@@ -352,6 +355,14 @@ public class ClubCommittee implements Serializable {
 
     public void setGroundLease(GroundLease groundLease) {
         this.groundLease = groundLease;
+    }
+
+    public LimitedCompany getCompany() {
+        return company;
+    }
+
+    public void setCompany(LimitedCompany company) {
+        this.company = company;
     }
 
     public GroundLoan getGroundLoan() {
