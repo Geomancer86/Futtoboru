@@ -1497,28 +1497,6 @@
     "notes": "James Miller/Millar, forward, born Annbank; Sunderland 1891-92 (28 apps, 18 goals). The source page is inconsistent about his age at death (36 vs 35), so the year may be off by one. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 3 Apr 1897 v England (Crystal Palace) for Rangers; 19 Mar 1898 v Wales (Fir Park) for Rangers; 2 Apr 1898 v England (Celtic Park) for Rangers."
   },
   {
-    "id": "john-murray-1865",
-    "firstName": "John",
-    "lastName": "Murray",
-    "born": "1865-04-24",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season",
-      "https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html",
-      "https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
-      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
-      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
-    ],
-    "notes": "Half-back; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | SQUADS-02: born 1865-04-24 per https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (id year 1865 is a placeholder). | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890. Merged duplicate john-murray-1865-3. R-43. \"John Murray 1892-96\" in the Wikipedia Blackburn Rovers list (no player page found: R-37 also failed to find one); \"Murray\" back in the Blackburn XIs v Everton 1893-95 (bluecorrespondent.co.uk). 1865 placeholder; country is the club's, not sourced. Not john-murray-1865 (Sunderland/Vale of Leven), -2 (Renton)."
-  },
-  {
     "id": "will-gibson-1865",
     "firstName": "Will",
     "lastName": "Gibson",
@@ -17770,9 +17748,19 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/188911301.html",
-      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season",
+      "https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html",
+      "https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (vale-of-leven, 1889-90); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (vale-of-leven, 1889-90); full name as printed, no birth source found (1865 placeholder). Merged duplicate john-murray-1865. Half-back; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | SQUADS-02: born 1865-04-24 per https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (id year 1865 is a placeholder). | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890. Merged duplicate john-murray-1865-3. R-43. \"John Murray 1892-96\" in the Wikipedia Blackburn Rovers list (no player page found: R-37 also failed to find one); \"Murray\" back in the Blackburn XIs v Everton 1893-95 (bluecorrespondent.co.uk). 1865 placeholder; country is the club's, not sourced. Not john-murray-1865 (Sunderland/Vale of Leven), -2 (Renton)."
   },
   {
     "id": "archibald-w-osborne-1865",
@@ -23999,11 +23987,14 @@
     "id": "john-wright-1865",
     "firstName": "John",
     "lastName": "Wright",
-    "born": "1865",
+    "born": "1873-02-04",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189503231.html"
+      "https://londonhearts.com/scores/games/189503231.html",
+      "https://en.wikipedia.org/wiki/Jocky_Wright",
+      "https://www.wikidata.org/wiki/Q6207610",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -28826,15 +28817,18 @@
     "id": "david-richmond-gardner-1865",
     "firstName": "David Richmond",
     "lastName": "Gardner",
-    "born": "1865",
+    "born": "1873-03-31",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189611211.html",
       "https://londonhearts.com/scores/games/189612121.html",
       "https://londonhearts.com/scores/games/189702061.html",
       "https://londonhearts.com/scores/games/189711131.html",
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)",
+      "https://www.wikidata.org/wiki/Q16029908",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 20 Mar 1897 v Wales (Racecourse Ground) for Third Lanark."
   },
@@ -34208,16 +34202,19 @@
     "id": "william-urquhart-baird-1865-3",
     "firstName": "William Urquhart",
     "lastName": "Baird",
-    "born": "1865",
+    "born": "1874-10-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189911111.html",
       "https://londonhearts.com/scores/games/189912161.html",
       "https://londonhearts.com/scores/games/190003241.html",
       "https://londonhearts.com/scores/games/190004091.html",
       "https://londonhearts.com/scores/games/190009081.html",
-      "https://londonhearts.com/scores/games/190009291.html"
+      "https://londonhearts.com/scores/games/190009291.html",
+      "https://en.wikipedia.org/wiki/William_Baird_(footballer)",
+      "https://www.wikidata.org/wiki/Q4019930",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (dundee, 1899-1900, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: william-urquhart-baird-1865, william-urquhart-baird-1865-2."
   },

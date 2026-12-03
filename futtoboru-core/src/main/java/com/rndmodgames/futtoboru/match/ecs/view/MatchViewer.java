@@ -63,7 +63,7 @@ public final class MatchViewer {
         this.step = () -> {
             tick.run();
             interpolation.capture();
-            recorder.record(interpolation, world.tickCount());
+            recorder.record(interpolation, world.tickCount(), frame);
         };
     }
 
