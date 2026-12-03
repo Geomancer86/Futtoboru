@@ -55,7 +55,7 @@ class EcsPerfBenchTest {
         if (!"unwatched".equals(only)) {
             out.add(t.watched());
         }
-        if (!"watched".equals(only)) {
+        if (!"watched".equals(only) && !out.contains(t.unwatched(null))) { // ENG-30HZ: one clock, benched once
             out.add(t.unwatched(null));
         }
         return out;

@@ -103,8 +103,8 @@ class EcsDeterminismGuardTest {
 
     /**
      * E-19d: determinism holds per tick profile. The same match at the same profile gives the same state hash, score
-     * and events (twice, and with another match played in between on the same engine); the two profiles of the data
-     * are two different matches, and the watched one keeps the reference clock's tick counts.
+     * and events (twice, and with another match played in between on the same engine), and the watched one keeps the
+     * reference clock's tick counts. ENG-30HZ (A-12 C): the data has one clock, so watched and unwatched are one match.
      */
     @Test
     void theSameMatchAtTheSameProfileIsTheSameMatch() {
@@ -129,7 +129,9 @@ class EcsDeterminismGuardTest {
             assertEquals(profiles[k].tickHz(), a.events().tickHz(), "the log keeps its clock");
             hashes[k] = a.finalStateHash();
         }
-        assertNotEquals(hashes[0], hashes[1], "another clock is another match");
+        assertEquals(profiles[0], profiles[1], "ENG-30HZ: one clock for watched and unwatched");
+        assertEquals(hashes[0], hashes[1], "ENG-30HZ: watched or not, the same match");
+        assertNotEquals(TickProfile.FULL, profiles[0], "the engine's 10 Hz reference AI is another clock");
         assertEquals(profiles[1], TickProfile.decode(profiles[1].encode()), "the saved form round-trips");
         assertEquals(TickProfile.FULL, TickProfile.decode(null), "a match saved before E-19d played at 30 Hz");
     }

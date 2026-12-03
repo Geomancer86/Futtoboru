@@ -54,7 +54,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
  * - Clock (E-19d, D14): a match nobody watches ({@link #play}) runs its competition's {@code unwatched} tick profile
  *   from {@link TickProfiles}; a watched one ({@link #watch}) the {@code watched} profile; a replay the profile it was
- *   played at. The profile goes on the outcome and is saved with the match.
+ *   played at. The profile goes on the outcome and is saved with the match. ENG-30HZ (FUT-03 A-12 C): the core data
+ *   has one clock (30 Hz) for both, so a fixture plays the same match watched or not.
  */
 public final class EcsMatchEngineAdapter implements MatchEngine {
 
