@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 import java.util.function.BiFunction;
 import java.util.function.Supplier;
 
@@ -42,10 +43,12 @@ import com.rndmodgames.localization.LanguageModLoader;
  *       that first week cost, for every week left of the season.</li>
  *   <li>Expected gates: what the club took in last season; in a club's first season the committee budgets to break
  *       even (gates = expected spend); the same when last season was a stub of under 26 weeks.</li>
- *   <li>Overdraft: any negative balance. Interest {@link #INTEREST_RATE} a year (bank rate of 1888 ran 2-5%;
- *       overdrafts cost a point or so over it), charged weekly on the balance the week opened with.</li>
- *   <li>Facility: the bank lets the club overdraw {@link #FACILITY_SHARE} of its expected annual spend on a
- *       guarantor's name; above that its patrons lend (same interest) and the committee takes alarm.</li>
+ *   <li>Overdraft (FIN-OD, {@link Overdraft}): any negative balance. Interest at Bank Rate ({@link BankRate}, a
+ *       dated series) plus a margin a year, charged weekly on the balance the week opened with; a letter when the
+ *       rate changes while the club owes.</li>
+ *   <li>Facility (FIN-OD): the bank lets the club overdraw a share of an owned ground's value plus what its
+ *       guarantors' names stand for; a letter when the debt nears it; past it the guarantors are called at once
+ *       ({@link Guarantors}), what is left is lent by the patrons (same interest) and the committee takes alarm.</li>
  *   <li>Levels: 1 in overdraft, 2 at half the facility, 3 over the facility (committee concern, hook for G-05).</li>
  *   <li>Budget warnings: spend 10% over the budget to date after 8 weeks; gates under 75% of the budget to date
  *       after 20 playing weeks.</li>
@@ -53,10 +56,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class BudgetManager {
 
-    /** Design estimate: yearly interest on an overdraft */
-    public static final BigDecimal INTEREST_RATE = new BigDecimal("0.05");
-    /** Design estimate: share of the expected annual spend the bank lets a club overdraw */
-    public static final BigDecimal FACILITY_SHARE = new BigDecimal("0.25");
     public static final int MIN_WEEKS_FOR_LAST_GATES = 26;
     public static final int WARN_SPEND_AFTER_WEEKS = 8;
     public static final BigDecimal WARN_SPEND_OVER = new BigDecimal("1.10");
@@ -72,6 +71,10 @@ public class BudgetManager {
     public static final String MESSAGE_SPEND = "FINANCE_BUDGET_SPEND";
     public static final String MESSAGE_GATES = "FINANCE_BUDGET_GATES";
     public static final String MESSAGE_GUARANTORS = "FINANCE_GUARANTORS";
+    /** FIN-OD: the bank writes that the overdraft limit is near */
+    public static final String MESSAGE_LIMIT_NEAR = "FINANCE_OVERDRAFT_NEAR";
+    /** FIN-OD: the bank's rate changed while the club owes it */
+    public static final String MESSAGE_BANK_RATE = "FINANCE_BANK_RATE";
 
     /** A club's debt level changed (G-05 listens for level 3: the committee's concern) */
     public interface DebtListener {
@@ -82,11 +85,19 @@ public class BudgetManager {
     private final MessageManager messages;
     private final List<DebtListener> listeners = new ArrayList<>();
     private BiFunction<Club, LocalDateTime, ClubExpenses> weekSampler;
+    private Supplier<Map<String, BigDecimal>> rules = FinanceRules::rules;
+    private Supplier<List<BankRate.Change>> rates = BankRate::series;
 
     /** @param messages the inbox for the player's club's warnings (null: no letters) */
     public BudgetManager(Supplier<SaveGame> game, MessageManager messages) {
         this.game = game;
         this.messages = messages;
+    }
+
+    /** FIN-OD: the finance rules and the Bank Rate series to use (tests; the loaded data by default) */
+    public void setData(Supplier<Map<String, BigDecimal>> rules, Supplier<List<BankRate.Change>> rates) {
+        this.rules = rules;
+        this.rates = rates;
     }
 
     public void addListener(DebtListener listener) {
@@ -116,8 +127,9 @@ public class BudgetManager {
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         if (balance.signum() < 0) {
-            BigDecimal interest = balance.negate().multiply(INTEREST_RATE)
-                    .divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+            // FIN-OD: Bank Rate on the day plus the margin, a week's worth on the debt the week opened with
+            BigDecimal interest = Overdraft.weeklyInterest(balance.negate(),
+                    Overdraft.annualRate(rates.get(), rules.get(), now.toLocalDate()));
             week.setInterestExpenses(interest);
             week.calculateTotal();
         }
@@ -153,6 +165,8 @@ public class BudgetManager {
         } else if (to == 0) {
             budget.setWarnedLevel(0);
         }
+        warnLimitNear(club, budget, now);
+        warnBankRate(club, now);
         if (to != previous) {
             for (DebtListener l : listeners) {
                 l.onDebtLevel(club, previous, to);
@@ -169,7 +183,13 @@ public class BudgetManager {
      * ({@link Guarantors}); the player's club reads what they paid in a letter.
      */
     private void callGuarantors(Club club, Budget budget, LocalDateTime now) {
-        if (budget.isGuarantorsCalled() || !Guarantors.due(now.toLocalDate()) || debt(club).signum() <= 0) {
+        if (budget.isGuarantorsCalled() || debt(club).signum() <= 0) {
+            return;
+        }
+        // FIN-OD: past the bank's limit the guarantors are called at once, not at the season's end
+        boolean pastLimit = budget.getFacilityLimit() != null && budget.getFacilityLimit().signum() > 0
+                && debt(club).compareTo(budget.getFacilityLimit()) > 0;
+        if (!pastLimit && !Guarantors.due(now.toLocalDate())) {
             return;
         }
         budget.setGuarantorsCalled(true);
@@ -189,7 +209,8 @@ public class BudgetManager {
                     Money.format(paid), Money.format(owed), Money.format(debt(club)) };
             send(MESSAGE_GUARANTORS, MessagePriority.NORMAL,
                     LanguageModLoader.format("finances_msg_guarantors_title", args),
-                    LanguageModLoader.format("finances_msg_guarantors_body", args), now);
+                    LanguageModLoader.format(pastLimit ? "finances_msg_guarantors_limit_body"
+                            : "finances_msg_guarantors_body", args), now);
         }
     }
 
@@ -238,11 +259,13 @@ public class BudgetManager {
         BigDecimal lastGates = last != null && last.getWeeksDone() >= MIN_WEEKS_FOR_LAST_GATES ? last.getActualGates()
                 : BigDecimal.ZERO;
         b.setExpectedGates(lastGates != null && lastGates.signum() > 0 ? lastGates : spend);
-        // the facility is a share of a year's spending; a part-year budget (the game's first) scales to 52 weeks
-        BigDecimal yearSpend = weeks > 0 ? spend.multiply(BigDecimal.valueOf(52))
-                .divide(BigDecimal.valueOf(weeks), 2, RoundingMode.HALF_UP) : spend;
-        b.setFacilityLimit(yearSpend.multiply(FACILITY_SHARE).setScale(2, RoundingMode.HALF_UP));
+        // FIN-OD: the facility is what secures it, an owned ground's share and the guarantors' names
+        SaveGame g = game != null ? game.get() : null;
+        String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
+                season) : null;
+        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get()));
         if (last != null) {
+            b.setNearWarned(last.isNearWarned());
             b.setWarnedLevel(last.getWarnedLevel());
             b.setCommitteeConcern(last.isCommitteeConcern());
             b.setLastLevel(last.getLastLevel());
@@ -315,6 +338,66 @@ public class BudgetManager {
                 Money.format(debt(club)), Money.format(b.getFacilityLimit()) };
         send(MESSAGE_DEBT + level, level >= 3 ? MessagePriority.URGENT : MessagePriority.NORMAL,
                 LanguageModLoader.format(DEBT_TITLE[level], args), LanguageModLoader.format(DEBT_BODY[level], args), now);
+    }
+
+    /** FIN-OD: once until the club is out of debt, the bank writes when the debt nears the limit (player's club) */
+    private void warnLimitNear(Club club, Budget b, LocalDateTime now) {
+        BigDecimal debt = debt(club);
+        if (debt.signum() <= 0) {
+            b.setNearWarned(false);
+            return;
+        }
+        if (b.isNearWarned() || !Overdraft.near(debt, b.getFacilityLimit(), rules.get())) {
+            return;
+        }
+        b.setNearWarned(true);
+        if (messages == null || !mine(club)) {
+            return;
+        }
+        Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
+                Money.format(debt), Money.format(b.getFacilityLimit()),
+                Money.format(b.getFacilityLimit().subtract(debt)) };
+        send(MESSAGE_LIMIT_NEAR, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_limit_near_title", args),
+                LanguageModLoader.format("finances_msg_limit_near_body", args), now);
+    }
+
+    /** FIN-OD: the bank's rate changed in the week to {@code now} while the player's club owes it: a letter */
+    private void warnBankRate(Club club, LocalDateTime now) {
+        if (messages == null || !mine(club) || debt(club).signum() <= 0) {
+            return;
+        }
+        List<BankRate.Change> series = rates.get();
+        LocalDate day = now.toLocalDate();
+        BankRate.Change changed = BankRate.changedBetween(series, day.minusDays(7), day);
+        if (changed == null) {
+            return;
+        }
+        BigDecimal rate = Overdraft.annualRate(series, rules.get(), day);
+        Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
+                Overdraft.percent(changed.rate()), Overdraft.percent(rate), Money.format(debt(club)),
+                Money.format(Overdraft.weeklyInterest(debt(club), rate)) };
+        String why = LanguageModLoader.format(Overdraft.whyKey(series, day), Overdraft.percent(changed.rate()));
+        send(MESSAGE_BANK_RATE, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_bank_rate_title", args),
+                why + " " + LanguageModLoader.format("finances_msg_bank_rate_body", args), now);
+    }
+
+    // ------------------------------------------------------------------------------------- for the screen
+
+    /** FIN-OD: what an overdraft costs a year on {@code day} on the loaded data, in per cent */
+    public static BigDecimal annualRate(LocalDate day) {
+        return Overdraft.annualRate(BankRate.series(), FinanceRules.rules(), day);
+    }
+
+    /** FIN-OD: this week's interest on the club's debt at the rate of {@code day} (pounds; none out of debt) */
+    public static BigDecimal weeklyInterest(Club club, LocalDate day) {
+        return Overdraft.weeklyInterest(debt(club), annualRate(day));
+    }
+
+    /** FIN-OD: the why line of the bank's rate on {@code day}: "The Bank has raised its rate to 6 per cent..." */
+    public static String bankRateWhy(LocalDate day) {
+        List<BankRate.Change> series = BankRate.series();
+        String key = Overdraft.whyKey(series, day);
+        return key == null ? "" : LanguageModLoader.format(key, Overdraft.percent(BankRate.on(series, day)));
     }
 
     private void warnBudget(Club club, Budget b, LocalDateTime now) {

@@ -351,15 +351,21 @@ public final class SecondEleven {
                 p.setFitAgainOn(null); // he has had his minutes
             }
         }
-        BigDecimal money = home ? HOME_GATE : AWAY_TRAVEL.negate();
+        // FIN-OD (D31): the reserves' gate and travel go through the books as one-off records (before, they moved the
+        // balance with no record, so the season's books did not explain it)
         if (club.getClubBalance() != null) {
-            club.setClubBalance(club.getClubBalance().add(money));
+            LocalDateTime at = day.atTime(17, 0);
             if (home) {
-                club.setSeasonIncome(club.getSeasonIncome().add(money));
-                club.setMonthIncome(club.getMonthIncome().add(money));
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club, HOME_GATE, at);
             } else {
-                club.setSeasonExpenditure(club.getSeasonExpenditure().add(money.negate()));
-                club.setMonthExpenditure(club.getMonthExpenditure().add(money.negate()));
+                com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(
+                        club.getId(), at, at, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
+                e.setTravelExpenses(AWAY_TRAVEL);
+                e.calculateTotal();
+                club.addExpense(e);
+                club.setClubBalance(club.getClubBalance().subtract(AWAY_TRAVEL));
+                club.setSeasonExpenditure(club.getSeasonExpenditure().add(AWAY_TRAVEL));
+                club.setMonthExpenditure(club.getMonthExpenditure().add(AWAY_TRAVEL));
             }
         }
         List<ReserveResult> results = club.getReserveResults();

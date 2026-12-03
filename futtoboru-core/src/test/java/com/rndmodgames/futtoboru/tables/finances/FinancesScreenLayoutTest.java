@@ -196,6 +196,42 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** FIN-OD: an overdrawn club in the Baring weeks shows its overdraft, its limit, this week's interest and why */
+    @Test
+    void theOverdraftShowsItsLimitThisWeeksInterestAndWhyAtTwoSizes() {
+        Club club = world.club(0);
+        world.game.setGameDate(LocalDateTime.of(1890, 11, 20, 12, 0));
+        club.setClubBalance(new BigDecimal("-520"));
+        com.rndmodgames.futtoboru.finances.Budget b = new com.rndmodgames.futtoboru.finances.Budget();
+        b.setSeason(1890);
+        b.setFacilityLimit(new BigDecimal("600"));
+        club.setBudget(b);
+        float[][] sizes = { { 1280, 720, 1 }, { 2560, 1440, 2 } };
+        for (float[] size : sizes) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertEquals(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("520")),
+                        ((Label) screen.findActor("finance-overdraft")).getText().toString(), where);
+                assertEquals(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("600")),
+                        ((Label) screen.findActor("finance-overdraft-limit")).getText().toString(), where);
+                // Bank Rate 6 plus a point: 520 at 7% a year is 0.70 a week
+                assertEquals(com.rndmodgames.futtoboru.engine.finances.Money.format(new BigDecimal("0.70")),
+                        ((Label) screen.findActor("finance-overdraft-interest")).getText().toString(), where);
+                String rate = ((Label) screen.findActor("finance-bank-rate")).getText().toString();
+                assertTrue(rate.contains("6") && rate.contains("7"), where + ": " + rate);
+                String why = ((Label) screen.findActor("finance-bank-why")).getText().toString();
+                assertEquals(LanguageModLoader.format("finances_bank_why_baring", "6"), why, where);
+                assertTrue(why.contains("Baring"), where + ": " + why);
+                assertFalse(why.contains("{") || rate.contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     // --------------------------------------------------------------------------------------------- helpers
 
     private static Stage stage() {

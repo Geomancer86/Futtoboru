@@ -1,0 +1,21 @@
+[
+  {"id": "bank-rate-1888-01-01", "date": "1888-01-01", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD (D30): the Bank of England's rate in per cent from this day. The whole series is a placeholder written from memory of the shape of the Bank's 'A millennium of macroeconomic data' (Bank Rate between 2 and 6 per cent in 1888-92, 6 per cent from 7 November 1890 in the Baring crisis) until the research lane stages the dated series (ERA_ECONOMY_MONEY 7.4)."},
+  {"id": "bank-rate-1888-03-15", "date": "1888-03-15", "rate": 2, "reason": "easy-money", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1888-08-09", "date": "1888-08-09", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1888-10-04", "date": "1888-10-04", "rate": 5, "reason": "gold-drain", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1889-01-10", "date": "1889-01-10", "rate": 4, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1889-02-14", "date": "1889-02-14", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1889-04-18", "date": "1889-04-18", "rate": 2.5, "reason": "easy-money", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1889-09-26", "date": "1889-09-26", "rate": 4, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1889-12-30", "date": "1889-12-30", "rate": 6, "reason": "gold-drain", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1890-02-13", "date": "1890-02-13", "rate": 4, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1890-04-10", "date": "1890-04-10", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1890-06-26", "date": "1890-06-26", "rate": 4, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1890-11-07", "date": "1890-11-07", "rate": 6, "reason": "baring", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01). The Baring crisis: the Bank raised its rate to 6 per cent as Baring Brothers failed over its Argentine loans."},
+  {"id": "bank-rate-1890-12-04", "date": "1890-12-04", "rate": 5, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1891-01-22", "date": "1891-01-22", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1891-05-07", "date": "1891-05-07", "rate": 5, "reason": "gold-drain", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1891-07-02", "date": "1891-07-02", "rate": 2.5, "reason": "easy-money", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1891-10-01", "date": "1891-10-01", "rate": 3, "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."},
+  {"id": "bank-rate-1892-04-07", "date": "1892-04-07", "rate": 2, "reason": "easy-money", "confidence": "placeholder", "sources": [], "notes": "FIN-OD placeholder (see bank-rate-1888-01-01)."}
+]

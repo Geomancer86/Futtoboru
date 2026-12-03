@@ -424,6 +424,9 @@ public class GameData {
         spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
                 "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
+        // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
+        spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -481,6 +484,7 @@ public class GameData {
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
+        PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
@@ -1679,6 +1683,12 @@ public class GameData {
             checkSourced(v, where);
             if (v.getString("home", "").equals(v.getString("away", null))) {
                 report.error(where, "a side cannot play itself");
+            }
+            return;
+        case "bank_rate":
+            checkSourced(v, where);
+            if (v.has("rate") && (v.getDouble("rate", 0) < 0 || v.getDouble("rate", 0) > 20)) {
+                report.error(where, "a bank rate is from 0 to 20 per cent");
             }
             return;
         case "committee_rule":

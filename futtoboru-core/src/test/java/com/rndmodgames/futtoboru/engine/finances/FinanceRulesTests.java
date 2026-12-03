@@ -58,6 +58,12 @@ class FinanceRulesTests extends BaseTest {
         old.put(FinanceRules.TRAINING_MAX, new BigDecimal("0.80"));
         old.put(FinanceRules.ENTERTAINMENT_MIN, new BigDecimal("0.10"));
         old.put(FinanceRules.ENTERTAINMENT_MAX, new BigDecimal("0.30"));
+        // FIN-OD: the overdraft's figures (new placeholders, the same in the data and the code)
+        old.put(FinanceRules.OVERDRAFT_MARGIN, new BigDecimal("1"));
+        old.put(FinanceRules.OVERDRAFT_GROUND_SHARE, new BigDecimal("0.1"));
+        old.put(FinanceRules.OVERDRAFT_GUARANTEE_LEAGUE, new BigDecimal("100"));
+        old.put(FinanceRules.OVERDRAFT_GUARANTEE_OTHER, new BigDecimal("50"));
+        old.put(FinanceRules.OVERDRAFT_NEAR_SHARE, new BigDecimal("0.8"));
 
         application.setSeed(1888L);
         NewGameFixture.newGame(application);

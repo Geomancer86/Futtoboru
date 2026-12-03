@@ -38,6 +38,7 @@
     "era/exhibitions.json",
     "fans.json",
     "finances/rules.json",
+    "finances/bank_rate.json",
     "grounds.json",
     "health/influenza.json",
     "ids.json",
