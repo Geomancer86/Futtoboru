@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
@@ -59,7 +60,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     /** The thrower of a throw-in is the nearest man of the side, within this distance of the spot. */
     private static final double THROW_TAKER_REACH_M = 4.0;
     /** BA2: the ball drawn at almost three times its size so it reads at 5 px/m. */
-    private static final double BALL_DRAWN_M = 0.6;
+    static final double BALL_DRAWN_M = 0.6;
     /**
      * VIEW-OVERHEAD: a ball higher than this (metres) leaves the depth sort and is drawn by {@link OverheadPass} after
      * every actor, so a high ball is never hidden behind a head. Placeholder (D30): about head height.
@@ -582,17 +583,40 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         ViewCamera cam = view.viewCamera();
         ActorSprites.Pose p = pose(t, ids.get(t.entity), 0, cam.scale(t.y));
         ActorSprites.Frame sprite = art.sprites().ball(p);
+        boolean large = AccessOptions.largeBall();
+        boolean aids = view.quality().on(ShadowPass.BALL_AIDS_MODULE);
+        double squash = aids ? view.ballAids().squash() : 0;
+        double sx = cam.screenX(t.x, t.y);
+        double sy = cam.screenY(t.y, Math.max(0, t.z));
+        double drawn = BALL_DRAWN_M * cam.scale(t.y) * (large ? BallAids.LARGE_FACTOR : 1);
+        if (aids || large) {
+            rim(batch, art, sx, sy, drawn, squash, large);
+        }
         if (sprite != null) {
-            drawFrame(batch, sprite, cam.screenX(t.x, t.y), cam.screenY(t.y, Math.max(0, t.z)), p.magnification);
+            drawFrame(batch, sprite, sx, sy, p.magnification);
             return;
         }
-        double d = BALL_DRAWN_M * cam.scale(t.y);
-        TextureRegion ball = art.ball(d);
+        TextureRegion ball = art.ball(drawn);
         int size = ball.getRegionWidth();
-        float x = (float) Math.round(cam.screenX(t.x, t.y) - size / 2.0);
-        float y = (float) Math.round(cam.screenY(t.y, Math.max(0, t.z)));
+        float w = (float) (size * (1 + squash));
+        float h = (float) (size * (1 - squash * 0.6));
+        float x = (float) Math.round(sx - w / 2.0);
+        float y = (float) Math.round(sy);
         ViewColors.white(batch);
-        batch.draw(ball, x, y);
+        batch.draw(ball, x, y, w, h);
+    }
+
+    /**
+     * FUT-03 D-06: the pale rim round the ball (a pale ellipse a pixel or two wider behind it, so a dark ball on dark
+     * ground still has an edge); the Large ball option makes it a halo. Squashes on the bounce with the ball.
+     */
+    private void rim(Batch batch, ViewArt art, double sx, double sy, double drawn, double squash, boolean large) {
+        double d = Math.max(3, drawn) + (large ? 4 : 2);
+        float w = (float) Math.round(d * (1 + squash));
+        float h = (float) Math.round(d * (1 - squash * 0.6));
+        ViewColors.set(batch, ShadowPass.PALE, large ? 0.85f : 0.7f);
+        batch.draw(art.ellipse(), (float) Math.round(sx - w / 2.0), (float) Math.round(sy - 1), w, h);
+        ViewColors.white(batch);
     }
 
     private void post(Batch batch, TextureRegion white, int k) {
