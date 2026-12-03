@@ -150,6 +150,7 @@ public class MatchResultRecorder {
 
         moveToPlayed(match, homeClub);
         moveToPlayed(match, awayClub);
+        wearTurf(match, homeClub);
         // AN-02: both clubs' record books, and the secretary's cups
         com.rndmodgames.futtoboru.engine.records.RecordBook.afterMatch(game, match, messageManager);
         if (cupEdition != null && championBefore == null && cupEdition.getChampionsId() != null) {
@@ -259,6 +260,23 @@ public class MatchResultRecorder {
             }
         }
         return false;
+    }
+
+    /**
+     * WEAR-01: a match played at the home club's own ground wears its turf (view and screens only; the engine's
+     * input is unchanged). The weather is the one the match was played in (a pure draw from the same root); a neutral
+     * venue is not a club's ground and keeps no turf.
+     */
+    private void wearTurf(Match match, Club homeClub) {
+        if (com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match) || homeClub == null
+                || homeClub.getStadium() == null) {
+            return;
+        }
+        MatchWeather weather = MatchWeather.of(Futtoboru.randomOf(gameInstance),
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
+                MatchWeather.groundOf(homeClub));
+        com.rndmodgames.futtoboru.engine.grounds.Turf.afterMatch(homeClub.getStadium(), weather.surface(),
+                weather.wetness());
     }
 
     private static void moveToPlayed(Match match, Club club) {

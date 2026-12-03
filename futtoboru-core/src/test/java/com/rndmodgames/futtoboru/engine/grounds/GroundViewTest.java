@@ -54,11 +54,11 @@ class GroundViewTest {
         assertFalse(GroundView.capacity(facts(null, 5)).seen());
         assertFalse(PerceptionStars.onScale(GroundView.capacity(facts(null, 5)), GroundView.CAPACITY_CUTS).seen());
         assertEquals("ground_not_known", GroundView.capacityWordKey(GroundView.capacity(facts(null, 5))));
-        // pitch and accommodation are stored nowhere: never invented
+        // accommodation is stored nowhere: never invented
         assertFalse(GroundView.quality(null, 3).seen());
         assertEquals("ground_not_known", GroundView.qualityWordKey("ground_pitch_", GroundView.quality(null, 3)));
         GroundView.Facts f = GroundView.factsOf(new Club(), new Stadium());
-        assertEquals(null, f.pitch());
+        assertEquals(100, f.pitch()); // WEAR-01: no turf stored = fresh
         assertEquals(null, f.accommodation());
     }
 

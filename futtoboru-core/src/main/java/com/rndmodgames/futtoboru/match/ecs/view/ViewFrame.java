@@ -35,6 +35,7 @@ public final class ViewFrame implements FrameContext {
     private PitchArt.Style pitchStyle = PitchArt.Style.of1888();
     private long groundSeed = DEFAULT_COSMETIC_SEED;
     private com.rndmodgames.futtoboru.match.ecs.PatchPitch patches;
+    private float[] turf; // WEAR-01
     private ActorSprites sprites = ActorSprites.NONE;
     private ViewCamera viewCamera = new ViewCamera(pitch);
     private ViewArt art;
@@ -671,6 +672,19 @@ public final class ViewFrame implements FrameContext {
 
     public void setPatches(com.rndmodgames.futtoboru.match.ecs.PatchPitch patches) {
         this.patches = patches;
+    }
+
+    /**
+     * WEAR-01: the ground's turf wear at kick-off, one value 0..1 per cell of the patch grid (row by row, column 0 at
+     * the WEST goal), or null for fresh turf. View only: the surface marks start from it ({@link MarksPass}); the sim
+     * never reads it.
+     */
+    public float[] turf() {
+        return turf;
+    }
+
+    public void setTurf(float[] turf) {
+        this.turf = turf;
     }
 
     /** The seed of the mud and puddles: the sim's ground seed when the match has patches, else {@link #groundSeed()}. */
