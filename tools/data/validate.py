@@ -1405,20 +1405,34 @@ def is_number(v) -> bool:
 
 
 def read_bundle_values(root: Path) -> dict[str, dict[str, str]] | None:
-    """Bundle name -> key -> non-empty value (mods/language next to the gamedata folder), or None."""
+    """Bundle name -> key -> non-empty value (mods/language next to the gamedata folder, fragments included), or None."""
     folder = root.parent / "mods" / "language"
     if not folder.is_dir():
         return None
+    def read(f: Path, values: dict[str, str]) -> None:
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                if v.strip():
+                    values.setdefault(k.strip(), v)
+
+    def fragments(lang: str) -> dict[str, str]:
+        # BUNDLE-FRAG: mods/language/fragments/<lang>/*.properties, in file-name order
+        values: dict[str, str] = {}
+        for f in sorted((folder / "fragments" / lang).glob("*.properties")):
+            read(f, values)
+        return values
+
+    english = fragments("en_uk")
     out: dict[str, dict[str, str]] = {}
     for b in BUNDLES:
         values: dict[str, str] = {}
         f = folder / f"{b}.properties"
         if f.exists():
-            for line in f.read_text(encoding="utf-8").splitlines():
-                if "=" in line and not line.lstrip().startswith("#"):
-                    k, v = line.split("=", 1)
-                    if v.strip():
-                        values[k.strip()] = v
+            read(f, values)
+        lang = b[len("BaseBundle_"):]
+        for k, v in {**english, **fragments(lang)}.items():
+            values.setdefault(k, v)  # a language's fragment first, then the en_uk fragment
         out[b] = values
     return out
 
