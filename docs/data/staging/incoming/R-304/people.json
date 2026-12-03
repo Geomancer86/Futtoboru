@@ -1,0 +1,1956 @@
+[
+  {
+    "id": "aaron-ramsdale-1998",
+    "firstName": "Aaron",
+    "lastName": "Ramsdale",
+    "born": "1998-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1033",
+      "https://www.englandstats.com/matches.php?mid=1034"
+    ],
+    "notes": "R-304: birth 1998-05-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0611-england-v-italy and 1 other staged line-up(s)."
+  },
+  {
+    "id": "aaron-wan-bissaka-1997",
+    "firstName": "Aaron",
+    "lastName": "Wan-Bissaka",
+    "born": "1997-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1997-11-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "abdoulaye-doucoure-1993",
+    "firstName": "Abdoulaye",
+    "lastName": "Doucouré",
+    "born": "1993-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1993-01-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "adam-masina-1994",
+    "firstName": "Adam",
+    "lastName": "Masina",
+    "born": "1994-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "alex-mccarthy-1989",
+    "firstName": "Alex",
+    "lastName": "McCarthy",
+    "born": "1989-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=990"
+    ],
+    "notes": "R-304: birth 1989-12-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-1115-england-v-united-states."
+  },
+  {
+    "id": "alex-telles-1992",
+    "firstName": "Alex",
+    "lastName": "Telles",
+    "born": "1992-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1992-12-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "alexandre-lacazette-1991",
+    "firstName": "Alexandre",
+    "lastName": "Lacazette",
+    "born": "1991-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1991-05-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "alfonso-pedraza-1996",
+    "firstName": "Alfonso",
+    "lastName": "Pedraza",
+    "born": "1996-04-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1996-04-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "alisson-1865",
+    "firstName": "",
+    "lastName": "Alisson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2022-0514-fa-cup-final-liverpool-chelsea and 3 other staged line-up(s); no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "amad-diallo-2002",
+    "firstName": "Amad",
+    "lastName": "Diallo",
+    "born": "2002-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2002-07-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "andre-gray-1865",
+    "firstName": "Andre",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: named in press-2019-0518-fa-cup-final-manchester-city-watford; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "andriy-lunin-1999",
+    "firstName": "Andriy",
+    "lastName": "Lunin",
+    "born": "1999-02-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1999-02-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "anwar-el-ghazi-1995",
+    "firstName": "Anwar",
+    "lastName": "El Ghazi",
+    "born": "1995-05-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1995-05-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "arijanet-muric-1998",
+    "firstName": "Arijanet",
+    "lastName": "Muric",
+    "born": "1998-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1998-11-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford and 1 other staged line-up(s)."
+  },
+  {
+    "id": "axel-tuanzebe-1997",
+    "firstName": "Axel",
+    "lastName": "Tuanzebe",
+    "born": "1997-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1997-11-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "ayoze-perez-1993",
+    "firstName": "Ayoze",
+    "lastName": "Pérez",
+    "born": "1993-07-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1993-07-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "ben-chilwell-1996",
+    "firstName": "Ben",
+    "lastName": "Chilwell",
+    "born": "1996-12-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=987",
+      "https://www.englandstats.com/matches.php?mid=988",
+      "https://www.englandstats.com/matches.php?mid=989",
+      "https://www.englandstats.com/matches.php?mid=990"
+    ],
+    "notes": "R-304: birth 1996-12-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-0911-england-v-switzerland and 13 other staged line-up(s)."
+  },
+  {
+    "id": "ben-godfrey-1998",
+    "firstName": "Ben",
+    "lastName": "Godfrey",
+    "born": "1998-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1013",
+      "https://www.englandstats.com/matches.php?mid=1014"
+    ],
+    "notes": "R-304: birth 1998-01-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0602-england-v-austria and 1 other staged line-up(s)."
+  },
+  {
+    "id": "ben-white-1997",
+    "firstName": "Ben",
+    "lastName": "White",
+    "born": "1997-10-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1013",
+      "https://www.englandstats.com/matches.php?mid=1014",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1030"
+    ],
+    "notes": "R-304: birth 1997-10-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0602-england-v-austria and 3 other staged line-up(s)."
+  },
+  {
+    "id": "bernd-leno-1992",
+    "firstName": "Bernd",
+    "lastName": "Leno",
+    "born": "1992-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1992-03-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0529-europa-league-final-chelsea-arsenal."
+  },
+  {
+    "id": "billy-gilmour-2001",
+    "firstName": "Billy",
+    "lastName": "Gilmour",
+    "born": "2001-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2001-06-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "bjorn-engels-1994",
+    "firstName": "Björn",
+    "lastName": "Engels",
+    "born": "1994-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "brandon-williams-2000",
+    "firstName": "Brandon",
+    "lastName": "Williams",
+    "born": "2000-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2000-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "bukayo-saka-2001",
+    "firstName": "Bukayo",
+    "lastName": "Saka",
+    "born": "2001-09-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1007",
+      "https://www.englandstats.com/matches.php?mid=1008",
+      "https://www.englandstats.com/matches.php?mid=1009"
+    ],
+    "notes": "R-304: birth 2001-09-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1008-england-v-wales and 14 other staged line-up(s)."
+  },
+  {
+    "id": "callum-hudson-odoi-2000",
+    "firstName": "Callum",
+    "lastName": "Hudson-Odoi",
+    "born": "2000-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=992",
+      "https://www.englandstats.com/matches.php?mid=993",
+      "https://www.englandstats.com/matches.php?mid=1001",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 2000-11-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0322-england-v-czech-republic and 7 other staged line-up(s)."
+  },
+  {
+    "id": "callum-wilson-1992",
+    "firstName": "Callum",
+    "lastName": "Wilson",
+    "born": "1992-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=990",
+      "https://www.englandstats.com/matches.php?mid=993",
+      "https://www.englandstats.com/matches.php?mid=995",
+      "https://www.englandstats.com/matches.php?mid=999"
+    ],
+    "notes": "R-304: birth 1992-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-1115-england-v-united-states and 3 other staged line-up(s)."
+  },
+  {
+    "id": "caoimhin-kelleher-1998",
+    "firstName": "Caoimhín",
+    "lastName": "Kelleher",
+    "born": "1998-11-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1998-11-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 3 other staged line-up(s)."
+  },
+  {
+    "id": "christian-kabasele-1991",
+    "firstName": "Christian",
+    "lastName": "Kabasele",
+    "born": "1991-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1991-02-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "christian-pulisic-1998",
+    "firstName": "Christian",
+    "lastName": "Pulisic",
+    "born": "1998-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1998-09-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 4 other staged line-up(s)."
+  },
+  {
+    "id": "conor-coady-1993",
+    "firstName": "Conor",
+    "lastName": "Coady",
+    "born": "1993-02-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1003",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1006",
+      "https://www.englandstats.com/matches.php?mid=1013"
+    ],
+    "notes": "R-304: birth 1993-02-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0908-denmark-v-england and 5 other staged line-up(s)."
+  },
+  {
+    "id": "conor-gallagher-2000",
+    "firstName": "Conor",
+    "lastName": "Gallagher",
+    "born": "2000-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1030",
+      "https://www.englandstats.com/matches.php?mid=1034",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2000-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0326-england-v-switzerland and 3 other staged line-up(s)."
+  },
+  {
+    "id": "conor-hourihane-1991",
+    "firstName": "Conor",
+    "lastName": "Hourihane",
+    "born": "1991-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1991-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "curtis-jones-2001",
+    "firstName": "Curtis",
+    "lastName": "Jones",
+    "born": "2001-01-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2001-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "dani-ceballos-1996",
+    "firstName": "Dani",
+    "lastName": "Ceballos",
+    "born": "1996-08-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1996-08-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "dani-parejo-1989",
+    "firstName": "Dani",
+    "lastName": "Parejo",
+    "born": "1989-04-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1989-04-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "dani-raba-1865",
+    "firstName": "Dani",
+    "lastName": "Raba",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2021-0526-europa-league-final-villarreal-manchester-united; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "daniel-amartey-1994",
+    "firstName": "Daniel",
+    "lastName": "Amartey",
+    "born": "1994-12-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-12-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "daniel-james-1997",
+    "firstName": "Daniel",
+    "lastName": "James",
+    "born": "1997-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1997-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "dean-henderson-1997",
+    "firstName": "Dean",
+    "lastName": "Henderson",
+    "born": "1997-03-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1007",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1997-03-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1112-england-v-ireland and 1 other staged line-up(s)."
+  },
+  {
+    "id": "declan-rice-1999",
+    "firstName": "Declan",
+    "lastName": "Rice",
+    "born": "1999-01-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=992",
+      "https://www.englandstats.com/matches.php?mid=993",
+      "https://www.englandstats.com/matches.php?mid=994",
+      "https://www.englandstats.com/matches.php?mid=996"
+    ],
+    "notes": "R-304: birth 1999-01-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0322-england-v-czech-republic and 26 other staged line-up(s)."
+  },
+  {
+    "id": "dejan-iliev-1995",
+    "firstName": "Dejan",
+    "lastName": "Iliev",
+    "born": "1995-02-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1995-02-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0529-europa-league-final-chelsea-arsenal."
+  },
+  {
+    "id": "dennis-praet-1994",
+    "firstName": "Dennis",
+    "lastName": "Praet",
+    "born": "1994-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-05-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "diogo-jota-1996",
+    "firstName": "Diogo",
+    "lastName": "Jota",
+    "born": "1996-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1996-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "dominic-calvert-lewin-1997",
+    "firstName": "Dominic",
+    "lastName": "Calvert-Lewin",
+    "born": "1997-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1005",
+      "https://www.englandstats.com/matches.php?mid=1006",
+      "https://www.englandstats.com/matches.php?mid=1007"
+    ],
+    "notes": "R-304: birth 1997-03-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1008-england-v-wales and 8 other staged line-up(s)."
+  },
+  {
+    "id": "douglas-luiz-1998",
+    "firstName": "Douglas",
+    "lastName": "Luiz",
+    "born": "1998-05-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1998-05-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "eddie-nketiah-1999",
+    "firstName": "Eddie",
+    "lastName": "Nketiah",
+    "born": "1999-05-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1999-05-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "eduardo-camavinga-2002",
+    "firstName": "Eduardo",
+    "lastName": "Camavinga",
+    "born": "2002-11-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2002-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "emerson-palmieri-1994",
+    "firstName": "Emerson",
+    "lastName": "Palmieri",
+    "born": "1994-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1994-08-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 4 other staged line-up(s)."
+  },
+  {
+    "id": "emile-smith-rowe-2000",
+    "firstName": "Emile",
+    "lastName": "Smith Rowe",
+    "born": "2000-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1030"
+    ],
+    "notes": "R-304: birth 2000-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0329-england-v-cote-divoire."
+  },
+  {
+    "id": "emiliano-martinez-1992",
+    "firstName": "Emiliano",
+    "lastName": "Martínez",
+    "born": "1992-09-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1992-09-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea."
+  },
+  {
+    "id": "eric-garcia-2001",
+    "firstName": "Eric",
+    "lastName": "García",
+    "born": "2001-01-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2001-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0529-champions-league-final-chelsea-manchester-city."
+  },
+  {
+    "id": "ethan-ampadu-2000",
+    "firstName": "Ethan",
+    "lastName": "Ampadu",
+    "born": "2000-09-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2000-09-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0529-europa-league-final-chelsea-arsenal."
+  },
+  {
+    "id": "ezri-konsa-1997",
+    "firstName": "Ezri",
+    "lastName": "Konsa",
+    "born": "1997-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1997-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "fabinho-1993",
+    "firstName": "",
+    "lastName": "Fabinho",
+    "born": "1993-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1993-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0227-efl-cup-final-liverpool-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "federico-valverde-1865",
+    "firstName": "Federico",
+    "lastName": "Valverde",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2022-0528-champions-league-final-real-madrid-liverpool; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "fer-nino-1865",
+    "firstName": "Fer",
+    "lastName": "Niño",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2021-0526-europa-league-final-villarreal-manchester-united; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "ferland-mendy-1995",
+    "firstName": "Ferland",
+    "lastName": "Mendy",
+    "born": "1995-06-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1995-06-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "ferran-torres-2000",
+    "firstName": "Ferran",
+    "lastName": "Torres",
+    "born": "2000-02-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2000-02-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur and 1 other staged line-up(s)."
+  },
+  {
+    "id": "fikayo-tomori-1997",
+    "firstName": "Fikayo",
+    "lastName": "Tomori",
+    "born": "1997-12-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1001",
+      "https://www.englandstats.com/matches.php?mid=1033",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1997-12-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-1117-kosovo-v-england and 2 other staged line-up(s)."
+  },
+  {
+    "id": "frederic-guilbert-1865",
+    "firstName": "Frédéric",
+    "lastName": "Guilbert",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: named in press-2020-0301-efl-cup-final-manchester-city-aston-villa; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "george-mceachran-2000",
+    "firstName": "George",
+    "lastName": "McEachran",
+    "born": "2000-08-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2000-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0529-europa-league-final-chelsea-arsenal."
+  },
+  {
+    "id": "gerard-deulofeu-1865",
+    "firstName": "Gerard",
+    "lastName": "Deulofeu",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: named in press-2019-0518-fa-cup-final-manchester-city-watford; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "gerard-moreno-1992",
+    "firstName": "Gerard",
+    "lastName": "Moreno",
+    "born": "1992-04-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1992-04-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "geronimo-rulli-1992",
+    "firstName": "Gerónimo",
+    "lastName": "Rulli",
+    "born": "1992-05-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1992-05-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "hamza-choudhury-1997",
+    "firstName": "Hamza",
+    "lastName": "Choudhury",
+    "born": "1997-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1997-10-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "harry-winks-1996",
+    "firstName": "Harry",
+    "lastName": "Winks",
+    "born": "1996-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=989",
+      "https://www.englandstats.com/matches.php?mid=990",
+      "https://www.englandstats.com/matches.php?mid=999",
+      "https://www.englandstats.com/matches.php?mid=1000"
+    ],
+    "notes": "R-304: birth 1996-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-1015-spain-v-england and 10 other staged line-up(s)."
+  },
+  {
+    "id": "harvey-barnes-1997",
+    "firstName": "Harvey",
+    "lastName": "Barnes",
+    "born": "1997-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1004"
+    ],
+    "notes": "R-304: birth 1997-12-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1008-england-v-wales."
+  },
+  {
+    "id": "harvey-elliott-2003",
+    "firstName": "Harvey",
+    "lastName": "Elliott",
+    "born": "2003-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2003-04-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0227-efl-cup-final-liverpool-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "henri-lansbury-1990",
+    "firstName": "Henri",
+    "lastName": "Lansbury",
+    "born": "1990-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1990-10-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "ibrahima-konate-1999",
+    "firstName": "Ibrahima",
+    "lastName": "Konaté",
+    "born": "1999-05-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1999-05-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "isaac-success-1996",
+    "firstName": "Isaac",
+    "lastName": "Success",
+    "born": "1996-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1996-01-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "jadon-sancho-2000",
+    "firstName": "Jadon",
+    "lastName": "Sancho",
+    "born": "2000-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=988",
+      "https://www.englandstats.com/matches.php?mid=990",
+      "https://www.englandstats.com/matches.php?mid=991",
+      "https://www.englandstats.com/matches.php?mid=992"
+    ],
+    "notes": "R-304: birth 2000-03-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-1012-croatia-v-england and 20 other staged line-up(s)."
+  },
+  {
+    "id": "james-justin-1998",
+    "firstName": "James",
+    "lastName": "Justin",
+    "born": "1998-02-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1031"
+    ],
+    "notes": "R-304: birth 1998-02-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0604-hungary-v-england."
+  },
+  {
+    "id": "james-maddison-1996",
+    "firstName": "James",
+    "lastName": "Maddison",
+    "born": "1996-11-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1000",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1996-11-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-1114-england-v-montenegro and 1 other staged line-up(s)."
+  },
+  {
+    "id": "james-tarkowski-1992",
+    "firstName": "James",
+    "lastName": "Tarkowski",
+    "born": "1992-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=987"
+    ],
+    "notes": "R-304: birth 1992-11-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-0911-england-v-switzerland."
+  },
+  {
+    "id": "jamie-cumming-1999",
+    "firstName": "Jamie",
+    "lastName": "Cumming",
+    "born": "1999-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1999-09-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0529-europa-league-final-chelsea-arsenal."
+  },
+  {
+    "id": "japhet-tanganga-1999",
+    "firstName": "Japhet",
+    "lastName": "Tanganga",
+    "born": "1999-03-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1999-03-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur."
+  },
+  {
+    "id": "jarrod-bowen-1996",
+    "firstName": "Jarrod",
+    "lastName": "Bowen",
+    "born": "1996-12-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1031",
+      "https://www.englandstats.com/matches.php?mid=1032",
+      "https://www.englandstats.com/matches.php?mid=1033",
+      "https://www.englandstats.com/matches.php?mid=1034"
+    ],
+    "notes": "R-304: birth 1996-12-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0604-hungary-v-england and 3 other staged line-up(s)."
+  },
+  {
+    "id": "jaume-costa-1988",
+    "firstName": "Jaume",
+    "lastName": "Costa",
+    "born": "1988-03-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1988-03-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "joe-willock-1999",
+    "firstName": "Joe",
+    "lastName": "Willock",
+    "born": "1999-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1999-08-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "jorginho-1991",
+    "firstName": "",
+    "lastName": "Jorginho",
+    "born": "1991-12-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2019_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1991-12-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 6 other staged line-up(s)."
+  },
+  {
+    "id": "joao-cancelo-1994",
+    "firstName": "João",
+    "lastName": "Cancelo",
+    "born": "1994-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1994-05-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur and 1 other staged line-up(s)."
+  },
+  {
+    "id": "juan-foyth-1998",
+    "firstName": "Juan",
+    "lastName": "Foyth",
+    "born": "1998-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1998-01-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0601-champions-league-final-liverpool-tottenham-hotspur and 1 other staged line-up(s)."
+  },
+  {
+    "id": "jude-bellingham-2003",
+    "firstName": "Jude",
+    "lastName": "Bellingham",
+    "born": "2003-06-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1007",
+      "https://www.englandstats.com/matches.php?mid=1013",
+      "https://www.englandstats.com/matches.php?mid=1014",
+      "https://www.englandstats.com/matches.php?mid=1015"
+    ],
+    "notes": "R-304: birth 2003-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1112-england-v-ireland and 10 other staged line-up(s)."
+  },
+  {
+    "id": "kai-havertz-1999",
+    "firstName": "Kai",
+    "lastName": "Havertz",
+    "born": "1999-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1999-06-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "kalvin-phillips-1995",
+    "firstName": "Kalvin",
+    "lastName": "Phillips",
+    "born": "1995-12-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1003",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1005",
+      "https://www.englandstats.com/matches.php?mid=1006"
+    ],
+    "notes": "R-304: birth 1995-12-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0908-denmark-v-england and 15 other staged line-up(s)."
+  },
+  {
+    "id": "keinan-davis-1998",
+    "firstName": "Keinan",
+    "lastName": "Davis",
+    "born": "1998-02-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1998-02-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "kiko-femenia-1991",
+    "firstName": "Kiko",
+    "lastName": "Femenía",
+    "born": "1991-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1991-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "kostas-tsimikas-1996",
+    "firstName": "Kostas",
+    "lastName": "Tsimikas",
+    "born": "1996-05-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1996-05-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "kyle-walker-peters-1997",
+    "firstName": "Kyle",
+    "lastName": "Walker-Peters",
+    "born": "1997-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1030",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1997-04-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0326-england-v-switzerland and 2 other staged line-up(s)."
+  },
+  {
+    "id": "lee-grant-1865",
+    "firstName": "Lee",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2021-0526-europa-league-final-villarreal-manchester-united; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "lewis-dunk-1991",
+    "firstName": "Lewis",
+    "lastName": "Dunk",
+    "born": "1991-11-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=990"
+    ],
+    "notes": "R-304: birth 1991-11-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2018-1115-england-v-united-states."
+  },
+  {
+    "id": "luis-diaz-1997",
+    "firstName": "Luis",
+    "lastName": "Díaz",
+    "born": "1997-01-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1997-01-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 2 other staged line-up(s)."
+  },
+  {
+    "id": "luke-thomas-1865",
+    "firstName": "Luke",
+    "lastName": "Thomas",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: named in press-2021-0515-fa-cup-final-leicester-city-chelsea; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "malang-sarr-1999",
+    "firstName": "Malang",
+    "lastName": "Sarr",
+    "born": "1999-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1999-01-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0514-fa-cup-final-liverpool-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "manu-trigueros-1991",
+    "firstName": "Manu",
+    "lastName": "Trigueros",
+    "born": "1991-10-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1991-10-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "marc-albrighton-1989",
+    "firstName": "Marc",
+    "lastName": "Albrighton",
+    "born": "1989-11-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1989-11-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "marc-guehi-2000",
+    "firstName": "Marc",
+    "lastName": "Guéhi",
+    "born": "2000-07-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1033",
+      "https://www.englandstats.com/matches.php?mid=1034"
+    ],
+    "notes": "R-304: birth 2000-07-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0326-england-v-switzerland and 2 other staged line-up(s)."
+  },
+  {
+    "id": "mariano-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Mariano",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2022-0528-champions-league-final-real-madrid-liverpool; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "mario-gaspar-1865",
+    "firstName": "Mario",
+    "lastName": "Gaspar",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2021-0526-europa-league-final-villarreal-manchester-united; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "marvelous-nakamba-1994",
+    "firstName": "Marvelous",
+    "lastName": "Nakamba",
+    "born": "1994-01-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-01-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "mason-greenwood-2001",
+    "firstName": "Mason",
+    "lastName": "Greenwood",
+    "born": "2001-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1002",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2001-10-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0905-iceland-v-england and 1 other staged line-up(s)."
+  },
+  {
+    "id": "mason-mount-1999",
+    "firstName": "Mason",
+    "lastName": "Mount",
+    "born": "1999-01-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=996",
+      "https://www.englandstats.com/matches.php?mid=997",
+      "https://www.englandstats.com/matches.php?mid=998",
+      "https://www.englandstats.com/matches.php?mid=999"
+    ],
+    "notes": "R-304: birth 1999-01-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0907-england-v-bulgaria and 27 other staged line-up(s)."
+  },
+  {
+    "id": "matt-macey-1994",
+    "firstName": "Matt",
+    "lastName": "Macey",
+    "born": "1994-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1994-09-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea."
+  },
+  {
+    "id": "matt-smith-1865",
+    "firstName": "Matt",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: named in press-2020-0801-fa-cup-final-arsenal-chelsea; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "matt-targett-1995",
+    "firstName": "Matt",
+    "lastName": "Targett",
+    "born": "1995-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1995-09-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "matteo-guendouzi-1865",
+    "firstName": "Matteo",
+    "lastName": "Guendouzi",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2019-0529-europa-league-final-chelsea-arsenal; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "mbwana-samatta-1992",
+    "firstName": "Mbwana",
+    "lastName": "Samatta",
+    "born": "1992-12-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1992-12-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  },
+  {
+    "id": "moi-gomez-1994",
+    "firstName": "Moi",
+    "lastName": "Gómez",
+    "born": "1994-06-23",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1994-06-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "naby-keita-1865",
+    "firstName": "Naby",
+    "lastName": "Keïta",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2022-0514-fa-cup-final-liverpool-chelsea and 2 other staged line-up(s); no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "nampalys-mendy-1992",
+    "firstName": "Nampalys",
+    "lastName": "Mendy",
+    "born": "1992-06-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1992-06-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "nathaniel-chalobah-1865",
+    "firstName": "Nathaniel",
+    "lastName": "Chalobah",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=989"
+    ],
+    "notes": "R-304: named in press-2018-1015-spain-v-england; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "nicolas-pepe-1995",
+    "firstName": "Nicolas",
+    "lastName": "Pépé",
+    "born": "1995-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1995-05-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea."
+  },
+  {
+    "id": "ollie-watkins-1995",
+    "firstName": "Ollie",
+    "lastName": "Watkins",
+    "born": "1995-12-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1013",
+      "https://www.englandstats.com/matches.php?mid=1014",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1030"
+    ],
+    "notes": "R-304: birth 1995-12-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0602-england-v-austria and 3 other staged line-up(s)."
+  },
+  {
+    "id": "paco-alcacer-1993",
+    "firstName": "Paco",
+    "lastName": "Alcácer",
+    "born": "1993-08-30",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1993-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "pau-torres-1997",
+    "firstName": "Pau",
+    "lastName": "Torres",
+    "born": "1997-01-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1997-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "paulo-gazzaniga-1992",
+    "firstName": "Paulo",
+    "lastName": "Gazzaniga",
+    "born": "1992-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1992-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0601-champions-league-final-liverpool-tottenham-hotspur."
+  },
+  {
+    "id": "pervis-estupinan-1998",
+    "firstName": "Pervis",
+    "lastName": "Estupiñán",
+    "born": "1998-01-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1998-01-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "reece-james-1999",
+    "firstName": "Reece",
+    "lastName": "James",
+    "born": "1999-12-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1005",
+      "https://www.englandstats.com/matches.php?mid=1006",
+      "https://www.englandstats.com/matches.php?mid=1007"
+    ],
+    "notes": "R-304: birth 1999-12-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-1008-england-v-wales and 12 other staged line-up(s)."
+  },
+  {
+    "id": "reiss-nelson-1999",
+    "firstName": "Reiss",
+    "lastName": "Nelson",
+    "born": "1999-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1999-12-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea."
+  },
+  {
+    "id": "rodri-1865",
+    "firstName": "",
+    "lastName": "Rodri",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: named in press-2020-0301-efl-cup-final-manchester-city-aston-villa and 2 other staged line-up(s); no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "rodrygo-2001",
+    "firstName": "",
+    "lastName": "Rodrygo",
+    "born": "2001-01-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2001-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "ruben-pena-1865",
+    "firstName": "Rubén",
+    "lastName": "Peña",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: named in press-2021-0526-europa-league-final-villarreal-manchester-united; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "sam-johnstone-1865",
+    "firstName": "Sam",
+    "lastName": "Johnstone",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=1014"
+    ],
+    "notes": "R-304: named in press-2021-0606-england-v-romania; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "sergio-reguilon-1865",
+    "firstName": "Sergio",
+    "lastName": "Reguilón",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final"
+    ],
+    "notes": "R-304: named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "steven-bergwijn-1997",
+    "firstName": "Steven",
+    "lastName": "Bergwijn",
+    "born": "1997-10-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1997-10-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur."
+  },
+  {
+    "id": "takumi-minamino-1995",
+    "firstName": "Takumi",
+    "lastName": "Minamino",
+    "born": "1995-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1995-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0227-efl-cup-final-liverpool-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "tanguy-ndombele-1996",
+    "firstName": "Tanguy",
+    "lastName": "Ndombele",
+    "born": "1996-12-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1996-12-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur."
+  },
+  {
+    "id": "timothy-castagne-1995",
+    "firstName": "Timothy",
+    "lastName": "Castagne",
+    "born": "1995-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1995-12-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "troy-deeney-1988",
+    "firstName": "Troy",
+    "lastName": "Deeney",
+    "born": "1988-06-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1988-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford."
+  },
+  {
+    "id": "tyrick-mitchell-1999",
+    "firstName": "Tyrick",
+    "lastName": "Mitchell",
+    "born": "1999-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=1029",
+      "https://www.englandstats.com/matches.php?mid=1030"
+    ],
+    "notes": "R-304: birth 1999-09-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0326-england-v-switzerland and 1 other staged line-up(s)."
+  },
+  {
+    "id": "tyrone-mings-1993",
+    "firstName": "Tyrone",
+    "lastName": "Mings",
+    "born": "1993-03-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.englandstats.com/matches.php?mid=999",
+      "https://www.englandstats.com/matches.php?mid=1001",
+      "https://www.englandstats.com/matches.php?mid=1004",
+      "https://www.englandstats.com/matches.php?mid=1006"
+    ],
+    "notes": "R-304: birth 1993-03-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-1014-bulgaria-v-england and 13 other staged line-up(s)."
+  },
+  {
+    "id": "vinicius-junior-2000",
+    "firstName": "Vinícius",
+    "lastName": "Júnior",
+    "born": "2000-07-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 2000-07-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "wes-morgan-1984",
+    "firstName": "Wes",
+    "lastName": "Morgan",
+    "born": "1984-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1984-01-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "wesley-fofana-2000",
+    "firstName": "Wesley",
+    "lastName": "Fofana",
+    "born": "2000-12-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 2000-12-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "will-hughes-1865",
+    "firstName": "Will",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final"
+    ],
+    "notes": "R-304: named in press-2019-0518-fa-cup-final-manchester-city-watford; no Wikidata row with this exact label whose club list holds a club a page places him at (or none returned, or several same-name rows), so the birth is a placeholder (1865, Burnley precedent)."
+  },
+  {
+    "id": "yeremy-pino-2002",
+    "firstName": "Yéremy",
+    "lastName": "Pino",
+    "born": "2002-10-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 2002-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0526-europa-league-final-villarreal-manchester-united."
+  },
+  {
+    "id": "zack-steffen-1995",
+    "firstName": "Zack",
+    "lastName": "Steffen",
+    "born": "1995-04-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1995-04-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur and 1 other staged line-up(s)."
+  },
+  {
+    "id": "caglar-soyuncu-1996",
+    "firstName": "Çağlar",
+    "lastName": "Söyüncü",
+    "born": "1996-05-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final"
+    ],
+    "notes": "R-304: birth 1996-05-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea."
+  },
+  {
+    "id": "eder-militao-1998",
+    "firstName": "Éder",
+    "lastName": "Militão",
+    "born": "1998-01-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1998-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2022-0528-champions-league-final-real-madrid-liverpool."
+  },
+  {
+    "id": "edouard-mendy-1992",
+    "firstName": "Édouard",
+    "lastName": "Mendy",
+    "born": "1992-03-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2021_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2022_EFL_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "notes": "R-304: birth 1992-03-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0515-fa-cup-final-leicester-city-chelsea and 3 other staged line-up(s)."
+  },
+  {
+    "id": "etienne-capoue-1988",
+    "firstName": "Étienne",
+    "lastName": "Capoue",
+    "born": "1988-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "notes": "R-304: birth 1988-07-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2019-0518-fa-cup-final-manchester-city-watford and 1 other staged line-up(s)."
+  },
+  {
+    "id": "rjan-nyland-1990",
+    "firstName": "Ørjan",
+    "lastName": "Nyland",
+    "born": "1990-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2020_EFL_Cup_final"
+    ],
+    "notes": "R-304: birth 1990-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0301-efl-cup-final-manchester-city-aston-villa."
+  }
+]
