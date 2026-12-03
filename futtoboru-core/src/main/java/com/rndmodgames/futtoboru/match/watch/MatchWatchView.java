@@ -2032,8 +2032,14 @@ public final class MatchWatchView {
                     .height(menPaneHeight(stage.getViewport().getWorldHeight(), men.getPrefHeight(), statsTalks));
         } else {
             int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-            statsBody.add(new MatchStatsTable(MatchStats.fromEvents(live.events(), tally), homeClub.getName(),
-                    awayClub.getName(), year, "ticker.ink", "ticker.ink.soft"));
+            MatchStats stats = MatchStats.fromEvents(live.events(), tally);
+            statsBody.add(new MatchStatsTable(stats, homeClub.getName(), awayClub.getName(), year, "ticker.ink",
+                    "ticker.ink.soft")).top();
+            // VIEW-ENGRAVE (D-14): the shot map, the share of the ball and the tallies beside the numbers
+            StatEngravings engravings = StatEngravings.of(live.events(), stats, homeClub.getName(), awayClub.getName());
+            if (engravings != null) {
+                statsBody.add(engravings).top().padLeft(UiTheme.space("sm"));
+            }
         }
         menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));
     }

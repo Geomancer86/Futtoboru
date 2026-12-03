@@ -720,10 +720,18 @@ public class MatchResultScreenTable extends VisTable {
         // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_stats_heading"))).width(column).padTop(UiTheme.space("md")).row();
         int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-        MatchStatsTable stats = new MatchStatsTable(MatchStats.of(match), homeClub.getName(), awayClub.getName(), year,
+        MatchStats fullTime = MatchStats.of(match);
+        MatchStatsTable stats = new MatchStatsTable(fullTime, homeClub.getName(), awayClub.getName(), year,
             "text.primary", "text.secondary");
         stats.setName("result-full-time");
         this.add(stats).padTop(UiTheme.space("xs")).row();
+        // VIEW-ENGRAVE (D-14): the shot map, the share of the ball and the tallies as a small printed card
+        com.rndmodgames.futtoboru.match.watch.StatEngravings engravings = com.rndmodgames.futtoboru.match.watch.StatEngravings
+            .of(com.rndmodgames.futtoboru.engine.report.MatchEvents.of(match), fullTime, homeClub.getName(),
+                awayClub.getName());
+        if (engravings != null) {
+            this.add(engravings).padTop(UiTheme.space("sm")).row();
+        }
 
         // Report (G-03): the headline and the paragraph left-aligned at a readable width
         this.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading")), "match_report_heading")).width(column).padTop(UiTheme.space("md")).row();
