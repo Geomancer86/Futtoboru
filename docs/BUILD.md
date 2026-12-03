@@ -168,6 +168,9 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 2. Copy that total into the tag message (e.g. `v0.7.0-alpha: 317 unsourced data numbers`) and into the `Placeholders` line of `docs/STATUS.md`.
 3. Add a save fixture made by the tagged build to `futtoboru-core/src/test/resources/saves/` (`v<tag>_<season>_<when>.json`,
    gzipped when large; never rewritten later). `SaveFixturesLoadAllTests` (slow) loads every file there (SAVE-02).
+   E06-PLUMB: add a second one from a career made with the match engine "New (beta)" at New Career
+   (`v<tag>_<season>_<when>_ecs.json`), played a few match days so it holds ECS-played matches; `EcsPlumbingTests`
+   checks that such a save loads and plays on on the ECS engine.
 
 ## Parallel agents on one machine
 ```
