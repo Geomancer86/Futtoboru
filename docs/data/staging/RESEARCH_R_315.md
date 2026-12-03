@@ -35,3 +35,9 @@ Model: Sonnet. Sources through the fetch tool only: en.wikipedia.org (national-t
 
 ## Fold
 Not folded: `incoming/R-315/` is for the PM (`python tools/data/staging.py fold R-315`).
+
+## Fold (R-315, 2026-12-03)
+- `incoming/R-315/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 162 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

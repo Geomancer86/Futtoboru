@@ -815,3 +815,4 @@
 - 2026-12-03 · CLAIM · ENG-MEN1 · FUT-03 wave 'Between men' part 1 (result-changing, serial): B-03 pass safety race + weight, B-05 close control, B-04 tackle + B-16 trips/pushes/handball
 - 2026-12-03 · MERGE · R-313 @ 40e66fab (partial), folded (236 nationality corrections) · validate 0 errors; branch deleted (D49). CLAIM R-316 nationality pass 2.
 - 2026-12-03 · MERGE · R-314 @ f8285aff, folded · England 2022-25; validate 0 errors; branch deleted (D49). CLAIM R-317 continental Europe 2022-25.
+- 2026-12-03 · MERGE · R-315 @ b55effd9, folded · Wales/NI/RoI internationals 2010-22 + A-League 2018-22; validate 0 errors; branch deleted (D49). CLAIM R-317 continental Europe 2022-25 (launched), R-318 South America 2023-25.
