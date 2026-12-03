@@ -15336,7 +15336,7 @@
     "lastName": "Jackson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -15674,7 +15674,7 @@
     "lastName": "Coulton",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -15903,7 +15903,7 @@
     "lastName": "Buxton",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -15927,7 +15927,7 @@
     "lastName": "Shaw",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16115,7 +16115,7 @@
     "lastName": "Gresham",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16127,7 +16127,7 @@
     "lastName": "Kelly",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16353,7 +16353,7 @@
     "lastName": "Richardson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16546,7 +16546,7 @@
     "lastName": "Cameron",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16558,7 +16558,7 @@
     "lastName": "McDermid",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16570,7 +16570,7 @@
     "lastName": "Roberts",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16728,7 +16728,7 @@
     "lastName": "Graham",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -16790,7 +16790,7 @@
     "lastName": "Raby",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
@@ -20075,7 +20075,7 @@
     "lastName": "Cassidy",
     "born": "1869-12-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
       "https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer)"
@@ -20101,9 +20101,10 @@
     "lastName": "Wilson",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1892-94 (41 apps) per the Wikipedia 25-99 apps list."
   },
@@ -20113,9 +20114,10 @@
     "lastName": "McNee",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton 1889-93 (96 apps) per the Wikipedia 25-99 apps list (no position or nationality given; Scotland guessed from the name)."
   },
@@ -20138,9 +20140,10 @@
     "lastName": "Munro",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1890-93 (52 apps) per the Wikipedia 25-99 apps list."
   },
@@ -20163,9 +20166,10 @@
     "lastName": "McFetteridge",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1891-93 (27 apps) per the Wikipedia 25-99 apps list."
   },
@@ -20175,9 +20179,10 @@
     "lastName": "Dickenson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton 1892-94 (47 apps) per the Wikipedia 25-99 apps list (no position or nationality given; England guessed)."
   },
@@ -20598,7 +20603,7 @@
     "lastName": "Higgins",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
     ],
@@ -20610,9 +20615,10 @@
     "lastName": "Montgomery",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 22 apps, 13 goals (footballfacts.co.uk, initial only)."
   },
@@ -20622,9 +20628,10 @@
     "lastName": "Gallacher",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 24 apps, 11 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -20634,9 +20641,10 @@
     "lastName": "McLafferty",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 24 apps, 10 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -20646,9 +20654,10 @@
     "lastName": "Clarkin",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 10 apps, 8 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -20658,9 +20667,10 @@
     "lastName": "Brandon",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 8 apps, 5 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -20682,9 +20692,10 @@
     "lastName": "Hutcheson",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 22 apps, 0 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -439074,5 +439085,113 @@
       "https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html"
     ],
     "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
+  },
+  {
+    "id": "josh-hargreaves-1870",
+    "firstName": "Josh",
+    "lastName": "Hargreaves",
+    "born": "1870-01-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josh_Hargreaves"
+    ],
+    "notes": "RS-SQ93b: Wikipedia infobox: Northwich Victoria 1892-93 (born Blackburn; birth per ENFA cited there)."
+  },
+  {
+    "id": "herbert-simpson-1863",
+    "firstName": "Herbert",
+    "lastName": "Simpson",
+    "born": "1863-09-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Simpson"
+    ],
+    "notes": "RS-SQ93b: Left back, Lincoln City 1884-93 per the Wikipedia infobox (born Sleaford)."
+  },
+  {
+    "id": "harry-rose-1870",
+    "firstName": "Harry",
+    "lastName": "Rose",
+    "born": "1870",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Rose_(footballer)"
+    ],
+    "notes": "RS-SQ93b: Thomas Harry Rose, winger, Grimsby Town 1892-95 per the Wikipedia infobox (born Mutford, 1870)."
+  },
+  {
+    "id": "walter-smith-grimsby-town-1865",
+    "firstName": "Walter",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Smith_(winger)"
+    ],
+    "notes": "RS-SQ93b: Winger, Grimsby Town 1892-93 per the Wikipedia infobox (Lamming, Who's who of Grimsby Town). No birth source: 1865 is a placeholder year; confidence unverified for the name and club only. Not the other Walter Smiths."
+  },
+  {
+    "id": "william-fairley-1865",
+    "firstName": "William",
+    "lastName": "Fairley",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Fairley"
+    ],
+    "notes": "RS-SQ93b: Wing half, Grimsby Town 1892-93 per the Wikipedia infobox (Lamming). No birth source: 1865 is a placeholder year; confidence unverified for the name and club only."
+  },
+  {
+    "id": "s-mack-1865",
+    "firstName": "S.",
+    "lastName": "Mack",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S._Mack"
+    ],
+    "notes": "RS-SQ93b: Defender, Crewe Alexandra 1890-93 per the Wikipedia infobox; first name unknown. No birth source: 1865 is a placeholder year; confidence unverified for the name and club only."
+  },
+  {
+    "id": "robert-mcconachie-1865",
+    "firstName": "Robert",
+    "lastName": "McConachie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_McConachie"
+    ],
+    "notes": "RS-SQ93b: Robert J. McConachie, winger, The Wednesday 1892-93 per the Wikipedia infobox (ENFA). No birth source: 1865 is a placeholder year; confidence unverified for the name and club only."
+  },
+  {
+    "id": "henry-garden-1868",
+    "firstName": "Henry",
+    "lastName": "Garden",
+    "born": "1868-08-23",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Garden"
+    ],
+    "notes": "RS-SQ93b: Henry Whitworth Garden, centre half, Derby County 1892-93; born Curragh Camp (ENFA cited on the page)."
+  },
+  {
+    "id": "tom-mclean-1866",
+    "firstName": "Tom",
+    "lastName": "McLean",
+    "born": "1866-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McLean_(Scottish_footballer)"
+    ],
+    "notes": "RS-SQ93b: Full back, Derby County 1892-93 per the Wikipedia infobox; born Alexandria, August 1866. Not tom-mclean-1863."
   }
 ]
