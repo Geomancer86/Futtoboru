@@ -29,3 +29,7 @@ Branch `ws/R-R-431`. Sources: English Wikipedia club pages (fetch tool, each pag
 1. Second sources (FCHD, local-history pages) for the 48 placeholders, starting with those with several ties (Loftus, Rothwell, Greenhalgh's, Rendel).
 2. The nameHistory corrections above.
 
+## Fold (R-431, 2026-12-03)
+- `incoming/R-431/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 111 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
