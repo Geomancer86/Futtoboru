@@ -56,9 +56,9 @@ public final class Committee {
     }
 
     /**
-     * FIX-STOKE-2: as {@link #approveWage(Club, BigDecimal)}, and a wage that takes a League club's professional bill
-     * beyond its means ({@link StartingTerms#meansOf}) always goes to the vote, the excess over the means counting
-     * like the excess over the band (a committee votes down what the gates cannot carry).
+     * FIX-STOKE-2: as {@link #approveWage(Club, BigDecimal)}, and a wage that takes the club's bill beyond its means
+     * ({@link #meansOf}: the ground's and, FIX-AIMONEY, last year's books) always goes to the vote, the excess over the
+     * means counting like the excess over the band (a committee votes down what the gates cannot carry).
      */
     public static WageDecision approveWage(SaveGame game, Club club, BigDecimal weekly) {
         return decide(game, club, weekly, true, true, false);
@@ -104,11 +104,14 @@ public final class Committee {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         BigDecimal band = bandWeekly(club);
         BigDecimal means = meansCap && game != null && game.getGameDate() != null && weekly != null
-                ? StartingTerms.meansOf(game, club, ContractCalendar.seasonOf(game.getGameDate().toLocalDate())) : null;
+                ? meansOf(game, club) : null;
         double overMeans = 0;
-        if (means != null && means.signum() > 0) {
+        if (means != null && weekly.signum() > 0) {
+            // FIX-AIMONEY: the excess over the means, as a share of the means (or of the wage, when the means are
+            // smaller than it: books that carry nothing make any new wage a whole excess)
             BigDecimal over = ContractTerms.wageBill(club, false).add(weekly).subtract(means);
-            overMeans = over.signum() > 0 ? over.divide(means, 4, RoundingMode.HALF_UP).doubleValue() : 0;
+            overMeans = over.signum() > 0
+                    ? over.divide(means.max(weekly), 4, RoundingMode.HALF_UP).doubleValue() : 0;
         }
         double shortfall = signing && club != null && weekly != null ? Signings.shortfall(club, weekly) : 0;
         boolean shortOfMoney = shortfall > 0;
@@ -154,6 +157,17 @@ public final class Committee {
             }
         }
         return new WageDecision(yes > no, true, yes, no, band, shortOfMoney);
+    }
+
+    /**
+     * FIX-AIMONEY (D31): what the club may pay its men a playing week, for a wage vote: the ground's means and what
+     * last year's books carry ({@link StartingTerms#engagingMeans}), the lower; null when neither sets a limit. Before
+     * it the vote read the ground alone, which sets no limit outside the Football League: an AI club deep in debt
+     * turned six amateurs paid in a season, and a player's club could do the same.
+     */
+    static BigDecimal meansOf(SaveGame game, Club club) {
+        java.time.LocalDate day = game.getGameDate().toLocalDate();
+        return StartingTerms.engagingMeans(game, club, ContractCalendar.seasonOf(day), day);
     }
 
     /** @return the weekly wage (pounds) the secretary may agree without a vote */

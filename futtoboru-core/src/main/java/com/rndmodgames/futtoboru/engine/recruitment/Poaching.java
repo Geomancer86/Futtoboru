@@ -283,13 +283,15 @@ public final class Poaching {
 
     /**
      * S-02: a rival approaches only with a wage its band would pay (up to {@link Signings#AI_STRETCH} over its top)
-     * and a season of it in hand ({@link Signings#affords}); before, small clubs took the player's League men at League
+     * and a season of it in hand ({@link Signings#affords}), within its means (FIX-AIMONEY); before, small clubs took the player's League men at League
      * wages and fell into debt (G-12a: clubs outside the League roughly break even).
      */
     static boolean canPay(SaveGame game, Club club, int weeklyShillings, LocalDate day) {
         ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
         int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * Signings.AI_STRETCH);
-        return weeklyShillings <= cap && Signings.affords(club, weeklyShillings * 12);
+        return weeklyShillings <= cap && Signings.affords(club, weeklyShillings * 12)
+                // FIX-AIMONEY: and a wage its committee would pass: within the club's means (ground and books)
+                && Committee.previewSigning(game, club, Shortlists.pounds(weeklyShillings * 12)).approved();
     }
 
     /** A rival's approach to one of the player's men, with its news letter. */

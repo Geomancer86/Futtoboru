@@ -139,6 +139,23 @@ public final class InjuryManager {
         }
     }
 
+    /**
+     * FIX-AIMONEY: a man joining a club from no club ends an injury whose last day is over: {@link #recoverDaily} only
+     * sees men at clubs, and a man engaged after the day's recovery carried an injury long healed (out until February,
+     * engaged in September) into his new club's squad.
+     *
+     * @return true when an injury was ended
+     */
+    public static boolean overOnJoining(Player p, LocalDateTime now) {
+        PlayerInjury injury = p != null ? p.getInjury() : null;
+        if (injury == null || now == null
+                || injury.getUntil() != null && injury.getUntil().toLocalDate().isAfter(now.toLocalDate())) {
+            return false;
+        }
+        p.setInjury(null);
+        return true;
+    }
+
     private static Message letter(String type, String title, String text) {
         Message m = new Message();
         m.setCategory(MessageCategory.MATCH);

@@ -96,8 +96,10 @@ public final class NegotiationView {
         if (game == null || game.getGameDate() == null || club == null) {
             return null;
         }
-        BigDecimal means = StartingTerms.meansOf(game, club, ContractCalendar.seasonOf(game.getGameDate().toLocalDate()));
-        if (means == null || means.signum() <= 0) {
+        // FIX-AIMONEY: the means the committee's vote reads, the ground's and last year's books
+        java.time.LocalDate day = game.getGameDate().toLocalDate();
+        BigDecimal means = StartingTerms.engagingMeans(game, club, ContractCalendar.seasonOf(day), day);
+        if (means == null || means.signum() < 0) {
             return null;
         }
         BigDecimal room = means.subtract(ContractTerms.wageBill(club, false)).subtract(Shortlists.pounds(weeklyPence));
