@@ -15,7 +15,7 @@ public class ReElection implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
-    /** League places put to the vote (the number of retiring clubs). */
+    /** League places put to the vote (the retiring clubs', plus the new ones when the League grows, LG-14). */
     private Integer places;
     /** The annual meeting: the vote is held on the first game day at or after it. */
     private LocalDateTime meeting;
@@ -61,6 +61,28 @@ public class ReElection implements Serializable {
             getCanvassClubs().add(clubId);
             getCanvassChoices().add(choice);
         }
+    }
+
+    /** LG-14: new League places in this vote (the League grows); null in older saves and when it keeps its size. */
+    private Integer extraPlaces;
+    /** LG-14: the League's size next season when it grows; null otherwise. */
+    private Integer growsTo;
+
+    /** @return the new places (0 when the League keeps its size) */
+    public int getExtraPlaces() {
+        return extraPlaces != null ? extraPlaces : 0;
+    }
+
+    public void setExtraPlaces(Integer extraPlaces) {
+        this.extraPlaces = extraPlaces;
+    }
+
+    public Integer getGrowsTo() {
+        return growsTo;
+    }
+
+    public void setGrowsTo(Integer growsTo) {
+        this.growsTo = growsTo;
     }
 
     public Integer getPlaces() {

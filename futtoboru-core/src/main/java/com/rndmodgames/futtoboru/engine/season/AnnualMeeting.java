@@ -215,6 +215,10 @@ public final class AnnualMeeting {
             if (at >= 0 && at < vote.getVotes().size()) {
                 r.setVotesFor(vote.getVotes().get(at));
             }
+            if (vote.getExtraPlaces() > 0) { // LG-14: the meeting grew the League
+                r.setLeagueGrowsTo(vote.getGrowsTo());
+                r.setExtraPlaces(vote.getExtraPlaces());
+            }
         }
         if (club.getSupporters() != null) { // FAN-01: the supporters are heard
             r.setSupportersMood(club.getSupporters().getMood());

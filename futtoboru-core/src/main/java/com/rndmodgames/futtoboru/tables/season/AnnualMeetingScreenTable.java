@@ -137,6 +137,12 @@ public class AnnualMeetingScreenTable extends VisTable {
         vote.setWrap(true);
         vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
         body.add(vote).left().width(UiTheme.size("text.wrap")).row();
+        if (page.leagueGrowsTo != null && page.extraPlaces != null) { // LG-14: the meeting grew the League
+            VisLabel grows = new VisLabel(LanguageModLoader.format("agm_screen_league_grows", page.leagueGrowsTo,
+                    page.extraPlaces));
+            grows.setWrap(true);
+            body.add(grows).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+        }
         if (page.supporters != null) { // FAN-01: the supporters are heard
             VisLabel heard = new VisLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
             heard.setWrap(true);

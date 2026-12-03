@@ -30,6 +30,9 @@ public final class AnnualMeetingPage {
     public final Integer targetPosition;
     public final String vote;
     public final Integer votesFor;
+    /** LG-14: the League's size next season when this meeting grew it, and the new places; null otherwise. */
+    public final Integer leagueGrowsTo;
+    public final Integer extraPlaces;
     /** FAN-01: what the supporters said at the meeting, one line; null when the record has none (an older save). */
     public final String supporters;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
@@ -57,6 +60,8 @@ public final class AnnualMeetingPage {
         this.targetPosition = r.getTargetPosition();
         this.vote = r.getVote();
         this.votesFor = r.getVotesFor();
+        this.leagueGrowsTo = r.getLeagueGrowsTo();
+        this.extraPlaces = r.getExtraPlaces();
         this.supporters = r.getSupportersMood() != null
                 ? com.rndmodgames.futtoboru.engine.fans.Supporters.line(r.getSupportersMood(), r.getSupportersCauses())
                 : null;
