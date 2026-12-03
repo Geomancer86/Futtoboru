@@ -232,7 +232,7 @@ class TestMatchesTests extends BaseTest {
     }
 
     @Test
-    void aDrawIsReplayedAtTheSameGroundThenDecided() {
+    void aDrawIsReplayedAtAnotherNeutralGroundThenDecided() {
         build(7, 3);
         world.authorityManager.checkCompetitionsSchedule();
         TestMatchSeries s = fl92.getTestMatches();
@@ -243,7 +243,8 @@ class TestMatchesTests extends BaseTest {
         assertEquals(2, first.getMatchIds().size(), "a replay");
         Match replay = TestMatches.find(world.game, first, first.lastMatchId());
         assertEquals(LocalDate.of(1893, 4, 27), replay.getMatchDateTime().toLocalDate(), "the Thursday after");
-        assertEquals(original.getVenue(), replay.getVenue(), "the same neutral ground");
+        assertNotEquals(original.getVenue(), replay.getVenue(), "another neutral ground when one is near");
+        assertNotNull(replay.getVenue());
         assertEquals(original.getAwayClubId(), replay.getHomeClubId(), "ends swapped");
         assertTrue(s.getTies().get(1).isDecided() && s.getTies().get(2).isDecided());
         assertFalse(s.isApplied(), "the clubs wait for the replay");
@@ -398,5 +399,65 @@ class TestMatchesTests extends BaseTest {
                 "the match flag (additive)");
         assertTrue(text.contains("\"testMatches\""), "the series on the season (additive)");
         assertTrue(text.contains("\"firstClubId\""));
+    }
+
+    private static final String[] REAL = { "deepdale", "wellington-road", "dudley-road", "ewood-park", "pikes-lane",
+            "stoney-lane", "thorneyholme-road", "anfield", "turf-moor", "racecourse-ground", "trent-bridge",
+            "victoria-ground", "olive-grove", "bramall-lane", "alexandra-recreation-ground", "muntz-street",
+            "cape-hill", "chuckery-ground", "kennington-oval", "abbey-park", "gregory-ground", "hawthorne-road",
+            "south-shore-ground", "blue-house-field", "heeley-ground", "recreation-ground", "castle-ground",
+            "leamington-road" };
+
+    /** TM-GROUND: clubs 15 and 16 are the Birmingham pair (Muntz Street v Cape Hill); the rest sit on real grounds. */
+    private void realGrounds() {
+        for (int i = 0; i < world.clubs.size(); i++) {
+            world.club(i).getStadium().setDataId(REAL[i]);
+        }
+    }
+
+    @Test
+    void theBirminghamPairPlaysInTheMidlandsNotAtBolton() {
+        for (long seed = 1; seed <= 6; seed++) {
+            build(seed, 3);
+            realGrounds();
+            world.authorityManager.checkCompetitionsSchedule();
+            TestMatchTie t = fl92.getTestMatches().getTies().get(0);
+            assertEquals(world.club(15).getId(), t.getFirstClubId());
+            assertEquals(world.club(16).getId(), t.getSecondClubId());
+            String v = t.getVenue();
+            assertNotEquals("pikes-lane", v);
+            assertNotEquals("muntz-street", v, "not the first club's own ground");
+            assertNotEquals("cape-hill", v, "not the second club's own ground");
+            assertTrue(GroundPlaces.km(v, "muntz-street") < 30 && GroundPlaces.km(v, "cape-hill") < 30,
+                    "near both: " + v);
+            for (TestMatchTie other : fl92.getTestMatches().getTies()) {
+                for (Club c : world.clubs) {
+                    if (other.involves(c.getId())) {
+                        assertNotEquals(c.getStadium().getDataId(), other.getVenue(), "never a playing club's ground");
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    void theNearestGroundForBothIsChosenAndLetterSaysWhy() {
+        build(7, 1);
+        realGrounds();
+        Club own = world.club(15);
+        owner(own);
+        world.authorityManager.checkCompetitionsSchedule();
+        TestMatchTie t = fl92.getTestMatches().getTies().get(0);
+        double best = Double.MAX_VALUE;
+        for (String g : REAL) {
+            if (!g.equals("muntz-street") && !g.equals("cape-hill")) {
+                best = Math.min(best, GroundPlaces.km(g, "muntz-street") + GroundPlaces.km(g, "cape-hill"));
+            }
+        }
+        assertEquals(best, GroundPlaces.km(t.getVenue(), "muntz-street") + GroundPlaces.km(t.getVenue(), "cape-hill"),
+                1e-6, "the nearest to both");
+        String text = letters(TestMatches.MSG_FIXTURE).get(0).getPlainTextMessage();
+        assertTrue(text.contains("neutral ground at") && text.contains("between the towns of Birmingham and Smethwick"),
+                text);
     }
 }
