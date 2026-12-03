@@ -50,3 +50,8 @@
 
 ## Sources (fetch tool)
 en.wikipedia.org season pages of each league and cup (URLs in each event's `sources`); the 2013 Copa del Rey final page for Copa del Rey 2012-13.
+
+## Fold (R-290, 2026-12-02)
+- `incoming/R-290/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 150 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
