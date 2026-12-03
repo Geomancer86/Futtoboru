@@ -118,6 +118,27 @@ public class LeagueFixtureGeneratorTest {
         assertEquals(6, league.getLeagueClubs().get(0).getScheduledMatches().size());
     }
 
+    /**
+     * SAVE-02 (D31): the next season's fixtures are drawn in the close season; a club whose engagements ended and that
+     * has re-engaged only ten men (or none yet) keeps its fixtures instead of stopping the game.
+     */
+    @Test
+    void aClubShortOfElevenKeepsItsFixtures() {
+        League league = new League();
+        league.setName("Test League");
+        league.setLeagueClubs(new ArrayList<>());
+        for (int i = 0; i < 4; i++) {
+            league.getLeagueClubs().add(createTestClub("Club " + i, (long) i));
+        }
+        league.getLeagueClubs().get(0).getPlayers().remove(0);
+        league.getLeagueClubs().get(1).getPlayers().clear();
+        List<Match> fixtures = fixtureGenerator.generateLeagueFixtures(league, LocalDateTime.of(1889, 9, 7, 0, 0),
+                LocalDateTime.of(1890, 4, 30, 0, 0));
+        assertEquals(12, fixtures.size());
+        assertEquals(6, league.getLeagueClubs().get(0).getScheduledMatches().size());
+        assertEquals(6, league.getLeagueClubs().get(1).getScheduledMatches().size());
+    }
+
     @Test
     void testGenerateFixturesFor12Clubs() {
         // Create 12 clubs
