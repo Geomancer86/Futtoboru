@@ -105,3 +105,11 @@ wales 18: Cardiff Metropolitan University(11); Carmarthen Town(10); Caernarfon T
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`).
+
+## Fold (R-338, 2026-12-03)
+- `incoming/R-338/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 99 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
