@@ -305,6 +305,11 @@ public final class Motions {
             if (club.getCommittee() == null || TeamSheets.isManaged(club, game)) {
                 continue;
             }
+            String rules = RuleBook.aiProposal(game, club, now); // DIS-03b: his own rule book, same put and vote by name
+            if (rules != null && put(game, club, rules, now, root) != null) {
+                put++;
+                continue;
+            }
             RandomSource rng = root.fork("committee-motion:" + CommitteeManager.key(club) + ":" + now.getYear() + "-"
                     + now.getMonthValue());
             if (rng.nextDouble() >= AI_CHANCE) {
