@@ -4,6 +4,10 @@ import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
@@ -37,6 +41,8 @@ final class AiContext {
     private final ComponentMapper<PerceptionComponent> perceptionMap = ComponentMapper.getFor(PerceptionComponent.class);
     private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<TeamTacticsComponent> tacticsMap = ComponentMapper.getFor(TeamTacticsComponent.class);
+    private final ComponentMapper<BrainComponent> brainMap = ComponentMapper.getFor(BrainComponent.class);
+    private final ComponentMapper<TeamPhaseComponent> phaseMap = ComponentMapper.getFor(TeamPhaseComponent.class);
 
     final MatchWorld world;
     final AiParams p;
@@ -48,6 +54,12 @@ final class AiContext {
     final double runStartChance;
     final double hl, hw, postY;
     final double cruiseShare;
+    /** B-06H stage 1: role holds by Role ordinal (all 0 with holds off), phase thresholds, confirm and recover time. */
+    final long[] roleHoldTicks = new long[Role.values().length];
+    final TeamPhase.Limits phaseLimits;
+    final long confirmTicks, recoverTicks;
+    /** Incumbent lead in the time-to-ball ranking (leave margin minus enter margin), s. */
+    final double onBallLead, firstLead;
 
     int cached = -1;
     int cachedTeams = -1;
@@ -58,6 +70,8 @@ final class AiContext {
     ActionCommand[] act = new ActionCommand[0];
     SkillComponent[] skill = new SkillComponent[0];
     PerceptionComponent[] perception = new PerceptionComponent[0];
+    /** B-06H: each player's behaviour record (detached, unhashed, if the world has none). */
+    BrainComponent[] brain = new BrainComponent[0];
     RandomSource[] whims = new RandomSource[0];
     /** The offside snapshot tick each player last judged himself on, and what he concluded (E-16b). */
     long[] judgedSnapshot = new long[0];
@@ -72,6 +86,8 @@ final class AiContext {
     /** [team][original slot] -> AI player order, -1 none. */
     final int[][] member = new int[2][11];
     final TeamTacticsComponent[] tactics = new TeamTacticsComponent[2];
+    /** B-06H: each side's phase of play, by team ordinal. */
+    final TeamPhaseComponent[] phases = new TeamPhaseComponent[2];
 
     BallComponent ball;
     PossessionComponent poss;
@@ -101,6 +117,36 @@ final class AiContext {
         this.hw = pitch.halfWidth();
         this.postY = pitch.postCentreY();
         this.cruiseShare = Math.sqrt(bp.aerobicPowerShare) * 0.95;
+        for (int r = 0; r < roleHoldTicks.length; r++) {
+            roleHoldTicks[r] = p.roleHolds ? secondsToTicks(p.roleHoldS[r]) : 0;
+        }
+        this.phaseLimits = new TeamPhase.Limits(secondsToTicks(p.thirdHoldS), secondsToTicks(p.lostBallS),
+                secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
+        this.confirmTicks = secondsToTicks(p.possessionConfirmS);
+        this.recoverTicks = secondsToTicks(p.recoverS);
+        this.onBallLead = p.roleHolds ? Math.max(0, p.onBallLeaveS - p.rankMarginS) : 0;
+        this.firstLead = p.roleHolds ? Math.max(0, p.firstLeaveS - p.rankMarginS) : 0;
+    }
+
+    long secondsToTicks(double s) {
+        return Math.round(s * world.params().tickHz);
+    }
+
+    /**
+     * B-06H exit hysteresis: the head start, in seconds of time-to-ball, that player j has in the ranking because he
+     * is already going for the ball (ON_BALL until he plays it, or FIRST_DEFENDER). 0 with holds off.
+     */
+    double incumbentLead(int j) {
+        int r = brain[j].role;
+        if (r == Role.ON_BALL.ordinal()) {
+            return kicked(j) ? 0 : onBallLead;
+        }
+        return r == Role.FIRST_DEFENDER.ordinal() ? firstLead : 0;
+    }
+
+    /** Player j has played the ball since his current role began. */
+    boolean kicked(int j) {
+        return poss.lastTouchIndex == index[j] && poss.lastTouchTick >= brain[j].roleSince;
     }
 
     // ---- housekeeping ------------------------------------------------------------------------------------------------
@@ -281,6 +327,7 @@ final class AiContext {
         act = new ActionCommand[n];
         skill = new SkillComponent[n];
         perception = new PerceptionComponent[n];
+        brain = new BrainComponent[n];
         whims = new RandomSource[n];
         judgedSnapshot = new long[n];
         java.util.Arrays.fill(judgedSnapshot, -1);
@@ -293,10 +340,13 @@ final class AiContext {
         for (int t = 0; t < 2; t++) {
             java.util.Arrays.fill(member[t], -1);
             tactics[t] = null;
+            phases[t] = null;
         }
         for (int t = 0; t < teams.size(); t++) {
             TeamTacticsComponent tc = tacticsMap.get(teams.get(t));
             tactics[tc.team.ordinal()] = tc;
+            TeamPhaseComponent ph = phaseMap.get(teams.get(t));
+            phases[tc.team.ordinal()] = ph != null ? ph : new TeamPhaseComponent(tc.team.ordinal());
         }
         for (int i = 0; i < n; i++) {
             Entity e = players.get(i);
@@ -308,6 +358,8 @@ final class AiContext {
             SkillComponent s = skillMap.get(e);
             skill[i] = s != null ? s : SkillComponent.AVERAGE;
             perception[i] = perceptionMap.get(e);
+            BrainComponent br = brainMap.get(e);
+            brain[i] = br != null ? br : new BrainComponent();
             IdentityComponent id = idMap.get(e);
             index[i] = id == null ? i : id.index;
             side[i] = body[i].team.ordinal();
