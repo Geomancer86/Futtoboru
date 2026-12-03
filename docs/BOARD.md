@@ -12,6 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIN-OD [resumed 3 Dec from WIP 6277c759]: overdraft with Bank Rate (club in debt pays interest following Bank Rate, Baring crisis 1890; letters + why line; AI clubs same), ERA_ECONOMY_MONEY §7 (a) | WORKSTATION | `ws/FIN-OD` | 2026-12-03 |
 | ECS-PARITY (FUT-03 card 2): match report, ticker and stored stats read ECS counts (consumer side; prep MATCH-06/STAT-01) | WORKSTATION | `ws/ECS-PARITY` | 2026-12-03 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
+| DAY-PERF: profile + cut the non-match day-loop cost (E19-SOAK: 3.8 s CPU/match incl. day processing vs 1000 ms budget); no ECS internals | WORKSTATION | `ws/DAY-PERF` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
