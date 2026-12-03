@@ -73,7 +73,7 @@ per tick) and by section mood that the viewer keeps **locally** — a cosmetic v
 | Roar | GOAL, SHOT on target, POST/BAR, near-miss, big SAVE | noise meter spikes; sprites stand, arms/caps up near the ball's end; decays over ~3-5 s |
 | Murmur | rest state (no key event recently) | gentle sway, idle animation, low ambient |
 | Home vs away split | any event, by `homeShare` of each section | home sections react to home chances, away pocket to away chances; muted "ohh" for the other side |
-| Celebration | GOAL for the side a section backs | sustained cheer, hats tossed (AMBIENT particle "hat/paper toss"), surge toward the ropes |
+| Celebration | GOAL for the side a section backs | sustained cheer, hats, caps, sticks and umbrellas tossed (AMBIENT particle "hat toss"; no paper, anachronistic, FUT-03 E-01), surge toward the ropes |
 | Dejection | GOAL against, final whistle when behind | sprites slump, drift away; thinning at full time if losing |
 | Encroachment (cosmetic) | big moment at an end (CROWD_INTERFERENCE / cup climax) | front rows lean past the ropes visually only — the **sim** owns the real encroachment (E-18); viewer only mirrors it |
 
@@ -126,7 +126,7 @@ low/high attendance renders the expected row counts) plus the `StateHash` on/off
    ~0.5); no separate viewer number.
 4. **Thinning at full time when losing** — *default:* on, subtle (lose ~15% of the losing side's sprites over the last
    minutes); view-only, cosmetic.
-5. **Hat/paper toss on goals** — *default:* on at medium+ quality, off at low (one AMBIENT emitter, capped).
+5. **Hat, cap, stick and umbrella toss on goals** (no paper, FUT-03 E-01) — *default:* on at medium+ quality, off at low (one AMBIENT emitter, capped).
 6. **Encroachment visual lean** — *default:* mirror the sim's E-18 encroachment only; no independent viewer encroachment.
 7. **Goal-skew tolerance** for the sanity test — *default:* crossbar y-skew within 1 pixel at the reference zoom; both
    frames mirror-equal in width to the pixel.
