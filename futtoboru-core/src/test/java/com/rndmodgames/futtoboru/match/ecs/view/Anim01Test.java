@@ -71,7 +71,7 @@ class Anim01Test {
         assertEquals(Cue.NONE, PoseCues.forAction(touch, false, 0), "a gentle touch is just running");
         touch.incomingSpeed = PoseCues.TRAP_SPEED_MPS + 1;
         assertEquals(Cue.TRAP, PoseCues.forAction(touch, false, 0), "a fast ball cushioned: first touch");
-        assertEquals(Cue.NONE, PoseCues.forAction(touch, true, 0));
+        assertEquals(Cue.TRAP, PoseCues.forAction(touch, true, 0), "ANIM-02: a keeper cushions a fast ball too");
         assertEquals(Cue.BOUNCE, PoseCues.forAction(action(ActionRecord.BOUNCED, ActionIntent.DRIBBLE_TOUCH, 0, 0, 1),
                 true, 0));
 
@@ -115,7 +115,7 @@ class Anim01Test {
         assertEquals(Cue.APPEAL, cues.cue(4, 5.9));
         assertTrue(Cue.APPEAL.seconds() > (double) Cue.APPEAL.frames / Cue.APPEAL.fps, "the last frame is held");
         assertEquals(Cue.NONE, cues.cue(4, 5.0 + Cue.APPEAL.seconds() + 0.01));
-        assertEquals(Cue.values().length - 1, Cue.BOUNCE.ordinal(), "new cues are appended (replay stores ordinals)");
+        assertEquals(Cue.values().length - 3, Cue.BOUNCE.ordinal(), "new cues are appended (replay stores ordinals)");
     }
 
     @Test
