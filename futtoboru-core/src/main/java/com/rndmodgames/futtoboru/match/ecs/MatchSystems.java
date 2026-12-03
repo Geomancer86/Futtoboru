@@ -160,7 +160,7 @@ public final class MatchSystems {
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));
         ParticlePass particles = world.addDrawPass(new ParticlePass(frame));
-        world.addDrawPass(new FogPass(frame));
+        world.addDrawPass(new FogPass(frame, interpolation));
         world.addDrawPass(new LightPass(frame, particles));
         world.addDrawPass(new FlashPass(frame));
         world.addDrawPass(new ParticlePass.Emissive(frame, particles));

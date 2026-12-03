@@ -51,6 +51,11 @@ public final class GroundPlaces {
     private GroundPlaces() {
     }
 
+    /** The club data ids with a known town (C-11: each needs a smoke level in {@link FogClimate}). */
+    public static java.util.Set<String> clubIds() {
+        return TOWNS.keySet();
+    }
+
     /** Degrees north of the club's town, NaN when unknown. */
     public static double latitude(String clubDataId) {
         double[] place = clubDataId == null ? null : TOWNS.get(clubDataId);
