@@ -28,10 +28,12 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
  *                      from the clubs as they are now
  * @param competition   E-19d: data id of the competition (null: a friendly), which picks the clock of a match nobody
  *                      watches ({@link TickProfiles})
+ * @param abandonAtMinute E-05 (S10): the minute the referee abandons the match (a total lamp failure), 0 = none
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
-        List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition) {
+        List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+        int abandonAtMinute) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -40,6 +42,20 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
         }
         homeInjuries = homeInjuries == null ? List.of() : homeInjuries;
         awayInjuries = awayInjuries == null ? List.of() : awayInjuries;
+    }
+
+    /** Not abandoned. */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, 0);
+    }
+
+    /** The same fixture abandoned at {@code minute} (0 = not). */
+    public MatchFixture withAbandon(int minute) {
+        return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
+                awayInjuries, injuryRules, engineSnapshot, competition, minute);
     }
 
     /** Without a competition (a friendly's clock). */

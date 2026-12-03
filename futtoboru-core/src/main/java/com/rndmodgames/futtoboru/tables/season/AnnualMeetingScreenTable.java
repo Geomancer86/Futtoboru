@@ -70,6 +70,11 @@ public class AnnualMeetingScreenTable extends VisTable {
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "agm_heading"); // QOL-06
         this.add(title).left().row();
+        if (page.leagueName != null) { // ALL-01c: whose meeting (the Football League or the Alliance)
+            VisLabel league = new VisLabel(LanguageModLoader.format("agm_screen_league", page.leagueName));
+            league.setColor(UiTheme.color("text.secondary"));
+            this.add(league).left().row();
+        }
         this.addSeparator();
         this.row();
 
@@ -131,7 +136,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             l.setColor(UiTheme.color(page.targetPosition == null ? "text.primary" : met ? "state.positive" : "state.negative"));
             body.add(l).left().row();
         }
-        VisLabel vote = new VisLabel(text(page.voteKey())
+        VisLabel vote = new VisLabel(page.voteLine()
                 + (page.votesFor != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)
                         ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
         vote.setWrap(true);

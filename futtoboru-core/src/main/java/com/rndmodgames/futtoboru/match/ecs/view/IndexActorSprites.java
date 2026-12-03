@@ -65,12 +65,19 @@ public final class IndexActorSprites implements ActorSprites {
 
     /** What an actor is doing, as far as the pictures go. */
     public enum Motion {
-        IDLE, RUN, CHARGE, WALK, DRIBBLE, FALL, INJURED, CELEBRATE
+        IDLE, RUN, CHARGE, WALK, DRIBBLE, FALL, INJURED, CELEBRATE,
+        /** FUT-03 D-08: a hurt man (injury 1-2) still playing; a flat-out run; the scorer's arms up; a team-mate's handshake. */
+        LIMP, SPRINT, ARMS, HANDSHAKE
     }
 
     /** ANIM-01: a man walks below this speed ({@link #WALK_MAX_MPS}), and keeps walking until {@link #WALK_LEAVE_MPS}. */
     public static final double WALK_MAX_MPS = 1.8;
     public static final double WALK_LEAVE_MPS = 2.4;
+    /** D-08: a man sprints from this speed, and keeps sprinting down to {@link #SPRINT_LEAVE_MPS}. */
+    public static final double SPRINT_MIN_MPS = 7.0;
+    public static final double SPRINT_LEAVE_MPS = 6.4;
+    /** Speed at which the sprint cycle plays at its baked rate. */
+    public static final double SPRINT_REFERENCE_MPS = 8.0;
     /** ANIM-01: a runner with the ball this close (m) and no higher than {@link #DRIBBLE_MAX_Z_M} is dribbling. */
     public static final double DRIBBLE_REACH_M = 1.0;
     public static final double DRIBBLE_MAX_Z_M = 0.6;
@@ -121,6 +128,7 @@ public final class IndexActorSprites implements ActorSprites {
     private int[] lastDir = filled(64, -1);
     private boolean[] facingMove = new boolean[64];
     private boolean[] walking = new boolean[64];
+    private boolean[] sprinting = new boolean[64];
     /** ANIM-01 (E-21j-FIX leftover): the facing state kept apart while a replay plays, restored when it ends. */
     private boolean inReplay;
     private int[] savedDir;
@@ -334,6 +342,7 @@ public final class IndexActorSprites implements ActorSprites {
             Arrays.fill(lastDir, -1);
             Arrays.fill(facingMove, false);
             Arrays.fill(walking, false);
+            Arrays.fill(sprinting, false);
             Arrays.fill(phase, 0);
             System.arraycopy(savedDir, 0, lastDir, 0, savedDir.length);
             System.arraycopy(savedFacing, 0, facingMove, 0, savedFacing.length);
@@ -369,10 +378,13 @@ public final class IndexActorSprites implements ActorSprites {
         wasDown[p.key] = down;
         double speed = p.speed();
         boolean keeper = !official && p.index == 0;
-        Motion m = p.celebrate && !official && !down ? Motion.CELEBRATE
+        Motion m = p.handshake && !official && !down ? Motion.HANDSHAKE
+                : p.arms && !official && !down ? Motion.ARMS
+                : p.celebrate && !official && !down ? Motion.CELEBRATE
                 : motion(official, speed, down, p.injury, p.charge, viewSeconds - downSince[p.key],
-                        fallSeconds(sheet, keeper), !keeper && dribbling(p), walking[p.key]);
+                        fallSeconds(sheet, keeper), !keeper && dribbling(p), walking[p.key], sprinting[p.key]);
         walking[p.key] = !official && walking(speed, walking[p.key]);
+        sprinting[p.key] = !official && sprinting(speed, sprinting[p.key]);
         String name = animationName(m, official, keeper, p.index);
         Anim anim = sheet.animations.get(name);
         if (anim == null) {
@@ -381,13 +393,14 @@ public final class IndexActorSprites implements ActorSprites {
         int frames = anim.info.frames();
         int f;
         switch (m) {
-            case RUN, CHARGE, WALK, DRIBBLE -> {
-                double ref = m == Motion.WALK ? WALK_REFERENCE_MPS : RUN_REFERENCE_MPS;
+            case RUN, CHARGE, WALK, DRIBBLE, LIMP, SPRINT -> {
+                double ref = m == Motion.WALK || m == Motion.LIMP ? WALK_REFERENCE_MPS
+                        : m == Motion.SPRINT ? SPRINT_REFERENCE_MPS : RUN_REFERENCE_MPS;
                 phase[p.key] += stride(speed, frameSeconds, anim.info.fps(), ref);
                 f = (int) Math.floor(phase[p.key]) % frames;
             }
             case FALL -> f = (int) Math.min(frames - 1, Math.floor((viewSeconds - downSince[p.key]) * anim.info.fps()));
-            case INJURED -> f = keeper ? frames - 1 : loopFrame(viewSeconds, anim.info.fps(), frames, 0);
+            case INJURED -> f = loopFrame(viewSeconds, anim.info.fps(), frames, 0);
             default -> f = loopFrame(viewSeconds, anim.info.fps(), frames, offset(p.key));
         }
         int dir = direction(p, lastDir[p.key], facingMove[p.key]);
@@ -537,6 +550,11 @@ public final class IndexActorSprites implements ActorSprites {
         return speed > IDLE_SPEED_MPS && speed < (was ? WALK_LEAVE_MPS : WALK_MAX_MPS);
     }
 
+    /** D-08: whether a man at {@code speed} sprints, with hysteresis ({@code was} = he sprinted last frame). */
+    public static boolean sprinting(double speed, boolean was) {
+        return speed >= (was ? SPRINT_LEAVE_MPS : SPRINT_MIN_MPS);
+    }
+
     /** Whether an outfield man has the ball at his feet (the ball close to him and on the ground). */
     public static boolean dribbling(ActorSprites.Pose p) {
         double dx = p.ballX - p.x;
@@ -547,6 +565,12 @@ public final class IndexActorSprites implements ActorSprites {
     /** As above with ANIM-01's walking pace and the man in possession ({@code dribbling}, running with the ball). */
     public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
             double downSeconds, double fallSeconds, boolean dribbling, boolean wasWalking) {
+        return motion(official, speed, down, injury, charge, downSeconds, fallSeconds, dribbling, wasWalking, false);
+    }
+
+    /** As above with D-08: a hurt man (injury 1-2) limps, a fast one sprints ({@code wasSprinting}: hysteresis). */
+    public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
+            double downSeconds, double fallSeconds, boolean dribbling, boolean wasWalking, boolean wasSprinting) {
         if (official) {
             return speed > IDLE_SPEED_MPS ? Motion.WALK : Motion.IDLE;
         }
@@ -557,7 +581,13 @@ public final class IndexActorSprites implements ActorSprites {
             if (charge) {
                 return Motion.CHARGE;
             }
-            return walking(speed, wasWalking) ? Motion.WALK : dribbling ? Motion.DRIBBLE : Motion.RUN;
+            if (walking(speed, wasWalking)) {
+                return injury == 1 || injury == 2 ? Motion.LIMP : Motion.WALK;
+            }
+            if (injury == 1 || injury == 2) {
+                return Motion.LIMP;
+            }
+            return dribbling ? Motion.DRIBBLE : sprinting(speed, wasSprinting) ? Motion.SPRINT : Motion.RUN;
         }
         return Motion.IDLE;
     }
@@ -570,10 +600,11 @@ public final class IndexActorSprites implements ActorSprites {
         }
         if (keeper) {
             return switch (m) {
-                case RUN, CHARGE, DRIBBLE -> "keeper/run";
-                case WALK -> "keeper/walk";
-                case FALL, INJURED -> "keeper/fall";
-                case CELEBRATE -> "keeper/celebrate";
+                case RUN, CHARGE, DRIBBLE, SPRINT -> "keeper/run";
+                case WALK, LIMP -> "keeper/walk";
+                case FALL -> "keeper/fall";
+                case INJURED -> "keeper/injured";
+                case CELEBRATE, ARMS, HANDSHAKE -> "keeper/celebrate";
                 default -> "keeper/idle";
             };
         }
@@ -585,6 +616,10 @@ public final class IndexActorSprites implements ActorSprites {
             case FALL -> "player/fall";
             case INJURED -> "player/injured";
             case CELEBRATE -> "player/celebrate";
+            case LIMP -> "player/limp";
+            case SPRINT -> "player/sprint";
+            case ARMS -> "player/arms";
+            case HANDSHAKE -> "player/handshake";
             default -> "player/idle";
         };
     }
@@ -756,6 +791,7 @@ public final class IndexActorSprites implements ActorSprites {
             Arrays.fill(lastDir, oldDirs, n, -1);
             facingMove = Arrays.copyOf(facingMove, n);
             walking = Arrays.copyOf(walking, n);
+            sprinting = Arrays.copyOf(sprinting, n);
             int old = upSince.length;
             upSince = Arrays.copyOf(upSince, n);
             Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);

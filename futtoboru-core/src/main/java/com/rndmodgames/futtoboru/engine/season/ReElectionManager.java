@@ -128,7 +128,10 @@ public class ReElectionManager {
         // LG-14: the League's size for next season, read on its opening day (the era rule, not the real lists, D17)
         Integer size = sizes.apply(league, AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate());
         int extra = extraPlaces(standings.size(), size);
-        int places = Math.max(0, retiring) + extra;
+        // ALL-01c: a league with chairs (the Alliance's twelve) also fills the chairs empty now
+        int vacant = rule != null && rule.getChairs() != null
+                ? Math.max(0, rule.getChairs() - standings.size() - extra) : 0;
+        int places = Math.max(0, retiring) + extra + vacant;
         if (places <= 0) {
             return false;
         }
@@ -139,7 +142,7 @@ public class ReElectionManager {
             vote.setExtraPlaces(extra);
             vote.setGrowsTo(size);
         }
-        vote.setMeeting(now.toLocalDate().plusDays(afterDays).atStartOfDay());
+        vote.setMeeting(meetingDay(rule, now.toLocalDate().plusDays(afterDays)).atStartOfDay());
         for (int i = standings.size() - retiring; i < standings.size(); i++) {
             vote.getRetiringIds().add(standings.get(i).getId());
         }
@@ -175,6 +178,143 @@ public class ReElectionManager {
         return true;
     }
 
+    /**
+     * ALL-01c: the meeting day of a league that meets after another ({@link ReElectionRule#getAfterCompetition}): no
+     * earlier than the day after that league's pending meeting. The day may move later again at the vote
+     * ({@link #waitsForEarlierMeeting}) when the other league has not yet finished its season.
+     */
+    private LocalDate meetingDay(ReElectionRule rule, LocalDate day) {
+        League first = earlierLeague(rule);
+        CompetitionEdition pending = pendingSeason(first);
+        if (pending != null && pending.getReElection().getMeeting() != null) {
+            LocalDate after = pending.getReElection().getMeeting().toLocalDate().plusDays(1);
+            return after.isAfter(day) ? after : day;
+        }
+        return day;
+    }
+
+    /** @return the league whose meeting comes first under this rule (not the league itself), or null */
+    private League earlierLeague(ReElectionRule rule) {
+        if (rule == null || rule.getAfterCompetition() == null) {
+            return null;
+        }
+        return Leagues.byDataId(save(), rule.getAfterCompetition());
+    }
+
+    /** @return a league whose pending meeting comes after this league's (the Alliance after the League), or null */
+    private League laterLeague(League league) {
+        String id = Leagues.declaredIdOf(save(), league);
+        for (League l : Leagues.all(save())) {
+            if (l == league || pendingSeason(l) == null) {
+                continue;
+            }
+            ReElectionRule r = rules.apply(l);
+            if (r != null && r.getAfterCompetition() != null
+                    && (r.getAfterCompetition().equals(id) || (id == null && Leagues.isFootballLeague(save(), league)
+                            && Leagues.FOOTBALL_LEAGUE.equals(r.getAfterCompetition())))) {
+                return l;
+            }
+        }
+        return null;
+    }
+
+    /** ALL-01c: days a later meeting waits at most for the earlier one (no dead end, INV-01). */
+    static final int MAX_WAIT_DAYS = 60;
+
+    /**
+     * ALL-01c: the Alliance meets after the League: while the League still plays this season, waits for its vote, or
+     * holds it today, the later league's meeting waits (to the day after). Never more than {@link #MAX_WAIT_DAYS}.
+     */
+    boolean waitsForEarlierMeeting(League league, CompetitionEdition season, LocalDateTime now) {
+        League first = earlierLeague(rules.apply(league));
+        if (first == null || first == league || season.getStartDate() == null) {
+            return false;
+        }
+        LocalDateTime meeting = season.getReElection().getMeeting();
+        if (meeting != null && now.isAfter(meeting.plusDays(MAX_WAIT_DAYS))) {
+            return false;
+        }
+        if (pendingSeason(first) != null) {
+            return true;
+        }
+        CompetitionEdition same = editionStarting(first, season.getStartDate().getYear());
+        if (same == null) {
+            return false; // the other league played no season this year
+        }
+        if (same.getFinalStandings().isEmpty()) {
+            return true; // still playing
+        }
+        ReElection v = same.getReElection();
+        return v != null && v.getMeeting() != null && !now.toLocalDate().isAfter(v.getMeeting().toLocalDate());
+    }
+
+    private static CompetitionEdition editionStarting(League league, int year) {
+        if (league == null || league.getEditions() == null) {
+            return null;
+        }
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year) {
+                return e;
+            }
+        }
+        return null;
+    }
+
+    /** ALL-01c: the members a league voted out at its meeting after the season starting in {@code year}. */
+    public static List<Long> votedOut(League league, int year) {
+        List<Long> out = new ArrayList<>();
+        CompetitionEdition season = editionStarting(league, year);
+        ReElection vote = season != null ? season.getReElection() : null;
+        if (vote != null && vote.isHeld()) {
+            for (Long id : vote.getRetiringIds()) {
+                if (!vote.getElectedIds().contains(id)) {
+                    out.add(id);
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * ALL-01c: the vote as it stands on the day of the meeting, after the earlier league's meeting moved clubs: a
+     * retiring member that has gone to another league is no longer up for re-election, an applicant now in a league
+     * withdraws (from a lower league only: a League applicant may come from the Alliance), the clubs the earlier
+     * league voted out apply, and a league with chairs puts every empty chair to the vote.
+     */
+    void settleCandidates(League league, CompetitionEdition season, ReElection vote) {
+        vote.getRetiringIds().removeIf(id -> {
+            Club c = save().getClubById(id);
+            return c != null && !Leagues.lists(league, c);
+        });
+        boolean lower = !Leagues.isFootballLeague(save(), league);
+        if (lower) {
+            vote.getApplicantIds().removeIf(id -> {
+                Club c = save().getClubById(id);
+                return c != null && Leagues.of(save(), c) != null;
+            });
+        }
+        ReElectionRule rule = rules.apply(league);
+        League first = earlierLeague(rule);
+        if (lower && first != null && first != league && season.getStartDate() != null) {
+            for (Long id : votedOut(first, season.getStartDate().getYear())) {
+                Club c = save().getClubById(id);
+                if (c != null && Leagues.of(save(), c) == null && c.getPlayers() != null && c.getPlayers().size() >= 11
+                        && c.getStadium() != null && !vote.candidates().contains(id)) {
+                    vote.getApplicantIds().add(id); // a club the League voted out always applies
+                }
+            }
+        }
+        if (rule != null && rule.getChairs() != null) {
+            int sitting = 0;
+            for (Club c : league.getLeagueClubs()) {
+                if (c != null && !vote.getRetiringIds().contains(c.getId())) {
+                    sitting++;
+                }
+            }
+            vote.setPlaces(Math.max(0, rule.getChairs() - sitting));
+        }
+    }
+
     /** Clubs outside the League, in its country, with a squad that can field an XI; by id. */
     List<Club> eligibleApplicants(League league) {
         Set<Long> members = new LinkedHashSet<>();
@@ -191,9 +331,13 @@ public class ReElectionManager {
         if (save() == null || save().getAllClubs() == null) {
             return new ArrayList<>();
         }
+        boolean lower = !Leagues.isFootballLeague(save(), league);
         for (Club c : save().getAllClubs()) {
             if (c == null || c.getId() == null || members.contains(c.getId()) || out.containsKey(c.getId())) {
                 continue;
+            }
+            if (lower && Leagues.of(save(), c) != null) {
+                continue; // ALL-01c: a lower league (the Alliance) takes no club of another league
             }
             if (countryId != null && (c.getCountry() == null || !countryId.equals(c.getCountry().getId()))) {
                 continue;
@@ -245,6 +389,13 @@ public class ReElectionManager {
         for (League league : leagues) {
             CompetitionEdition season = pendingSeason(league);
             if (season != null && !now.isBefore(season.getReElection().getMeeting())) {
+                if (waitsForEarlierMeeting(league, season, now)) {
+                    continue; // ALL-01c: the Alliance meets after the League
+                }
+                if (now.toLocalDate().isAfter(season.getReElection().getMeeting().toLocalDate())
+                        && earlierLeague(rules.apply(league)) != null) {
+                    season.getReElection().setMeeting(now.toLocalDate().atStartOfDay()); // held on the day it met
+                }
                 hold(league, season, now);
                 held.add(league);
             }
@@ -254,6 +405,7 @@ public class ReElectionManager {
 
     void hold(League league, CompetitionEdition season, LocalDateTime now) {
         ReElection vote = season.getReElection();
+        settleCandidates(league, season, vote); // ALL-01c
         List<Long> candidates = vote.candidates();
         Map<Long, Club> clubs = new LinkedHashMap<>();
         double[] standing = new double[candidates.size()];
@@ -473,7 +625,7 @@ public class ReElectionManager {
     /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */
     private Integer sizeFromEra(League league, LocalDate day) {
         String dataId = dataIdOf(league);
-        if (dataId == null || day == null) {
+        if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
             return null;
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
@@ -526,10 +678,15 @@ public class ReElectionManager {
     }
 
     private Message callMessage(League league, CompetitionEdition season, ReElection vote) {
+        // ALL-01c: another league's call names its own meeting, and the chairs it has empty
+        boolean fl = Leagues.isFootballLeague(save(), league);
+        int vacant = vote.getPlaces() - vote.getRetiringIds().size() - vote.getExtraPlaces();
         String text = (vote.getRetiringIds().isEmpty() ? ""
-                : LanguageModLoader.format("msg_reelection_call_text", league.getName(), vote.getRetiringIds().size(),
-                        names(vote.getRetiringIds()), day(vote.getMeeting())) + "\n\n")
+                : LanguageModLoader.format(fl ? "msg_reelection_call_text" : "msg_reelection_call_text_own",
+                        league.getName(), vote.getRetiringIds().size(), names(vote.getRetiringIds()),
+                        day(vote.getMeeting())) + "\n\n")
                 + growthLine(vote, day(vote.getMeeting()))
+                + (vacant > 0 ? LanguageModLoader.format("msg_reelection_vacant", vacant) + "\n\n" : "")
                 + LanguageModLoader.format("msg_reelection_applicants", names(vote.getApplicantIds()));
         return message(MessageCategory.AUTHORITY, MSG_CALL, MessagePriority.NORMAL,
                 LanguageModLoader.format("msg_reelection_call_title", seasonName(league, season)), text);
@@ -603,6 +760,12 @@ public class ReElectionManager {
         int i = vote.candidates().indexOf(own.getId());
         String text = LanguageModLoader.format(key, own.getName(), league.getName()) + "\n\n"
                 + LanguageModLoader.format("msg_reelection_result_votes", vote.getVotes().get(i));
+        League lower = !elected ? laterLeague(league) : null;
+        if (lower != null && Leagues.of(save(), own) == null) {
+            // ALL-01c: a club the League has voted out (or turned down) may still find a place in the Alliance
+            text += "\n\n" + LanguageModLoader.format(member ? "msg_reelection_result_out_lower"
+                    : "msg_reelection_result_rejected_lower", lower.getName());
+        }
         return message(MessageCategory.AUTHORITY, MSG_RESULT, MessagePriority.URGENT,
                 LanguageModLoader.format("msg_reelection_result_title", own.getName(), seasonName(league, season)),
                 text);

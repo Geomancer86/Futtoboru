@@ -92,6 +92,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }
+        if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.AllianceFounding.answered(game, m); // ALL-01b: join / decline
+        }
         if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.answered(game, m); // TRN-01: a trainer is engaged
         }

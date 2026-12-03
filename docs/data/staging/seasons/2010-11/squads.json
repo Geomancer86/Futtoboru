@@ -142,10 +142,11 @@
       "chris-smalling-1989",
       "anderson-1988",
       "darren-fletcher-1984",
-      "michael-owen-1979"
+      "michael-owen-1979",
+      "javier-hernandez-1988"
     ],
     "ground": "old-trafford",
-    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2011-0528-champions-league-final-barcelona-manchester-united as printed on https://en.wikipedia.org/wiki/2011_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels."
+    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2011-0528-champions-league-final-barcelona-manchester-united as printed on https://en.wikipedia.org/wiki/2011_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels. R-294: javier-hernandez-1988 (Wikipedia: Javier Hernandez, Manchester United 2010-11) in place of the wrong same-name man removed from this squad in squad_age_review.json (R-270). Source: Wikidata birth 1988-06-01 (exact label, club list holds Manchester United) and the 2011 Champions League final page."
   },
   {
     "club": "futebol-clube-do-porto",

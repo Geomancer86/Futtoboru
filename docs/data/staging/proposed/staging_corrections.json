@@ -94558,5 +94558,37 @@
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
     ],
     "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "luzhniki-stadium-moscow",
+    "field": "notes",
+    "old": "R-262: opened 31 July 1956; location Khamovniki District, Luzhniki Street 24, Moscow; coordinates 55 deg 42'57\" N 37 deg 33'13\" E; renovated 1996-1997 and 2013-2017; capacity printed as 81,000 (60,000 with the athletics platform), the 2008 capacity not printed.",
+    "new": "R-262: opened 31 July 1956; location Khamovniki District, Luzhniki Street 24, Moscow; coordinates 55 deg 42'57\" N 37 deg 33'13\" E; renovated 1996-1997 and 2013-2017; capacity printed as 81,000 (60,000 with the athletics platform), the 2008 capacity not printed. R-297: Venue of 7 matches of the 2018 FIFA World Cup: 2018-06-14 Russia 5-0 Saudi Arabia (Group A, 78,011); 2018-06-17 Germany 0-1 Mexico (Group F, 78,011); 2018-06-20 Portugal 1-0 Morocco (Group B, 78,011); 2018-06-26 Denmark 0-0 France (Group C, 78,011); 2018-07-01 Spain 1-1 aet (pens 3-4) Russia (Round of 16, 78,011); 2018-07-11 Croatia 2-1 aet England (Semi-final, 78,011); 2018-07-15 France 4-2 (half-time 2-1) Croatia (Final, 78,011). Tournament capacity 78,011 as the tournament page prints it.",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "solidarnost-samara-arena",
+    "field": "notes",
+    "old": "R-252: capacity 44,918 as printed; opening not printed; coordinates not read.",
+    "new": "R-252: capacity 44,918 as printed; opening not printed; coordinates not read. R-297: Venue of 6 matches of the 2018 FIFA World Cup: 2018-06-17 Costa Rica 0-1 Serbia (Group E, 41,432); 2018-06-21 Denmark 1-1 Australia (Group C, 40,727); 2018-06-25 Uruguay 3-0 Russia (Group A, 41,970); 2018-06-28 Senegal 0-1 Colombia (Group H, 41,970); 2018-07-02 Brazil 2-0 Mexico (Round of 16, 41,970); 2018-07-07 Sweden 0-2 England (Quarter-final, 39,991). Tournament capacity 41,970 as the tournament page prints it. Coordinates as printed on the stadium page (53|16|40|N|50|14|14|E); decimal 53.2778, 50.2372 (converted).",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "rostov-arena",
+    "field": "notes",
+    "old": "R-252: capacity 45,000 as printed; opening not printed; coordinates not read.",
+    "new": "R-252: capacity 45,000 as printed; opening not printed; coordinates not read. R-297: Venue of 5 matches of the 2018 FIFA World Cup: 2018-06-17 Brazil 1-1 Switzerland (Group E, 43,109); 2018-06-20 Uruguay 1-0 Saudi Arabia (Group A, 42,678); 2018-06-23 South Korea 1-2 Mexico (Group F, 43,472); 2018-06-26 Iceland 1-2 Croatia (Group D, 43,472); 2018-07-02 Belgium 3-2 Japan (Round of 16, 41,466). Tournament capacity 43,472 as the tournament page prints it. Coordinates as printed on the stadium page (47|12|34|N|39|44|16|E); decimal 47.2094, 39.7378 (converted).",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "ak-bars-arena-kazan",
+    "field": "notes",
+    "old": "R-268: opening year not printed; coordinates not read.",
+    "new": "R-268: opening year not printed; coordinates not read. R-297: Venue of 6 matches of the 2018 FIFA World Cup: 2018-06-16 France 2-1 Australia (Group C, 41,279); 2018-06-20 Iran 0-1 Spain (Group B, 42,718); 2018-06-24 Poland 0-3 Colombia (Group H, 42,873); 2018-06-27 South Korea 2-0 Germany (Group F, 41,835); 2018-06-30 France 4-3 Argentina (Round of 16, 42,873); 2018-07-06 Brazil 1-2 Belgium (Quarter-final, 42,873). Tournament capacity 42,873 as the tournament page prints it. Coordinates as printed on the stadium page (55|49|16|N|49|09|39|E); decimal 55.8211, 49.1608 (converted).",
+    "applied": true
   }
 ]

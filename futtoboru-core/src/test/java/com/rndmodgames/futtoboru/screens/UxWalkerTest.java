@@ -286,6 +286,22 @@ class UxWalkerTest {
             walked.add("inbox tab " + tab);
             check(screen.stage(), where + " tab " + tab, findings);
         }
+        // DEL-01c: the secretary's-desk overview beside the tabs, then back to the tray
+        Actor desk = screen.stage().getRoot().findActor("inbox-desk");
+        if (!(desk instanceof Button)) {
+            findings.add(where + ": no inbox desk view");
+            return;
+        }
+        desk.fire(new ChangeEvent());
+        screen.render(1 / 60f);
+        screen.render(1 / 60f);
+        walked.add("inbox desk");
+        check(screen.stage(), where + " desk", findings);
+        Actor deskAgain = screen.stage().getRoot().findActor("inbox-desk");
+        if (deskAgain != null) {
+            deskAgain.fire(new ChangeEvent());
+            screen.render(1 / 60f);
+        }
     }
 
     private static void walkDialog(MainGameScreen screen, com.kotcrab.vis.ui.widget.VisDialog dialog, String where,

@@ -8568,5 +8568,38 @@
     "confidence": "probable",
     "sources": [],
     "notes": "R-292: probably the same man (placeholder has no birth); common name — probable only."
+  },
+  {
+    "keep": "alexandre-pato-1989",
+    "drop": "alexandre-pato-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1989-09-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "marco-fabian-1989",
+    "drop": "marco-fabian-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1989-07-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "leandro-damiao-1989",
+    "drop": "leandro-damiao-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1989-07-22 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

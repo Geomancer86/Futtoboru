@@ -44,6 +44,11 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public int restartTaker = -1;
     /** Ready tick of the restart {@link #restartTaker} was picked for (identifies the dead ball). */
     public long takerForRestart = Long.MIN_VALUE;
+    /**
+     * ECS-PEN-TAKER: original slots in the order they take a penalty kick (the sheet's penalty man first); the first
+     * still on the field takes it. Empty: the nearest outfielder. Fixed before kick-off (an input, not hashed).
+     */
+    public int[] penaltyOrder = new int[0];
 
     public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends) {
         if (team == null || shape == null || style == null || ends == null) {

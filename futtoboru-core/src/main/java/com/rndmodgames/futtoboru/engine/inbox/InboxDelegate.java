@@ -102,6 +102,45 @@ public final class InboxDelegate {
         }
     }
 
+    /**
+     * DEL-01c: one option the delegate weighed, for the "Why he chose" expander: its words (a {@link WhyLine} spec),
+     * its rating in stars from his view ({@link PerceptionStars#NONE} when the option carries no stars) and whether he
+     * took it. Stored on the letter language-free ({@link #encode}), so it reads in the language of the day.
+     */
+    public record Weighed(String spec, PerceptionStars.Rating rating, boolean chosen) {
+
+        /** @return the stored form: {@code chosen~lo~hi~spec} (lo = -1 when the option has no stars) */
+        public String encode() {
+            boolean seen = rating != null && rating.seen();
+            return (chosen ? "1" : "0") + "~" + (seen ? rating.lo() : -1) + "~" + (seen ? rating.hi() : -1) + "~"
+                    + (spec == null ? "" : spec);
+        }
+
+        /** @return the option of a stored form, or null when it cannot be read */
+        public static Weighed decode(String stored) {
+            if (stored == null) {
+                return null;
+            }
+            String[] p = stored.split("~", 4);
+            if (p.length < 4) {
+                return null;
+            }
+            try {
+                int lo = Integer.parseInt(p[1]);
+                int hi = Integer.parseInt(p[2]);
+                PerceptionStars.Rating r = lo < 0 ? PerceptionStars.NONE : new PerceptionStars.Rating(true, lo, hi);
+                return new Weighed(p[3], r, "1".equals(p[0]));
+            } catch (NumberFormatException e) {
+                return null;
+            }
+        }
+
+        /** @return the option in words, in the language of the day */
+        public String text() {
+            return WhyLine.text(spec);
+        }
+    }
+
     /** One category's scorer: enumerates the letter's options and rates each from the delegate's view (design §5). */
     interface OptionScorer {
         boolean handles(SaveGame game, Message letter);
@@ -121,6 +160,20 @@ public final class InboxDelegate {
          * that club. Null when it cannot be told.
          */
         Long ownerClubId(SaveGame game, Message letter);
+
+        /**
+         * DEL-01c: every option he weighed for this letter, in the scorer's order, each in words + stars from his view
+         * and marked when it is his {@code choice}. Read before the answer is applied (the letter's men and options
+         * are still open); draws nothing (the same ranges {@link #choose} reads). Default: his pick alone.
+         */
+        default List<Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root,
+                Choice choice) {
+            List<Weighed> out = new ArrayList<>();
+            if (choice != null) {
+                out.add(new Weighed(WhyLine.of(choice.whyKey()), choice.score(), true));
+            }
+            return out;
+        }
     }
 
     // ------------------------------------------------------------------------------------------- public API
@@ -162,6 +215,33 @@ public final class InboxDelegate {
         return out;
     }
 
+    /**
+     * DEL-01c: every option the delegate would weigh for this letter, in words + stars, his pick marked (the "Why he
+     * chose" list before or without answering); empty when it cannot be delegated.
+     */
+    public static List<Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+        OptionScorer s = scorerFor(game, letter);
+        if (s == null || delegate == null || club == null) {
+            return new ArrayList<>();
+        }
+        return s.weigh(game, club, delegate, letter, root, s.choose(game, club, delegate, letter, root));
+    }
+
+    /** DEL-01c: the options a delegate weighed on an answered letter, as stored on it (empty when none) */
+    public static List<Weighed> weighedOf(Message letter) {
+        List<Weighed> out = new ArrayList<>();
+        if (letter == null || letter.getHandledWeighed() == null) {
+            return out;
+        }
+        for (String stored : letter.getHandledWeighed()) {
+            Weighed w = Weighed.decode(stored);
+            if (w != null) {
+                out.add(w);
+            }
+        }
+        return out;
+    }
+
     /** @return the delegate's pick for this letter, or null when it cannot be delegated */
     public static Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
         OptionScorer s = scorerFor(game, letter);
@@ -189,8 +269,18 @@ public final class InboxDelegate {
             return null;
         }
         Choice c = s.choose(game, club, delegate, letter, root);
+        List<Weighed> weighed = s.weigh(game, club, delegate, letter, root, c); // DEL-01c: before the answer lands
+        List<Long> offered = DelegateTrust.offeredMen(game, letter); // DEL-01d: the men his answer settles
+        Integer mark = DelegateTrust.markOf(game, letter); // DEL-01d: what his answer is judged against later
         s.apply(game, club, letter, c, root, messages);
         stamp(letter, delegate, c);
+        DelegateTrust.kept(game, club, letter, c, offered, mark);
+        letter.setHandledOn(game.getGameDate());
+        List<String> stored = new ArrayList<>();
+        for (Weighed w : weighed) {
+            stored.add(w.encode());
+        }
+        letter.setHandledWeighed(stored.isEmpty() ? null : stored);
         letter.setIsRead(true);
         Log.info(Log.ENGINE_GAME, "InboxDelegate", delegate.name() + " (" + delegate.role() + ") answered \""
                 + letter.getTitle() + "\": " + c.optionId());
@@ -309,8 +399,9 @@ public final class InboxDelegate {
                 continue;
             }
             for (Message m : letters) {
-                if (m == null || !ReplyMarks.awaiting(game, m, today) || !canDelegate(game, m)) {
-                    continue;
+                if (m == null || !ReplyMarks.awaiting(game, m, today) || !canDelegate(game, m)
+                        || Boolean.TRUE.equals(m.getDelegationTakenBack())) {
+                    continue; // DEL-01c: a letter the secretary took back is his to answer
                 }
                 Long owner = ownerClubOf(game, m);
                 if (owner == null) {
@@ -488,6 +579,29 @@ public final class InboxDelegate {
                     : new Choice(OPT_IGNORE, best, "inbox_deleg_choice_ignore");
         }
 
+        /** DEL-01c: each man of the letter, his stars as the delegate sees him, and what he did with him */
+        @Override
+        public List<Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root,
+                Choice choice) {
+            List<Weighed> out = new ArrayList<>();
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
+                if (!ShortlistEntry.OFFERED.equals(e.getStatus())) {
+                    continue;
+                }
+                Player p = Shortlists.man(game, e.getPlayer());
+                if (p == null) {
+                    continue;
+                }
+                PerceptionStars.Rating r = PerceptionStars.of(judges.quality(p));
+                boolean add = clears(r);
+                out.add(new Weighed(WhyLine.of("inbox_deleg_weigh_man",
+                        com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p),
+                        WhyLine.word(add ? "inbox_deleg_choice_add" : "inbox_deleg_choice_ignore")), r, add));
+            }
+            return out;
+        }
+
         @Override
         public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root,
                 MessageManager messages) {
@@ -544,6 +658,25 @@ public final class InboxDelegate {
             boolean accept = open && room;
             return accept ? new Choice(OPT_ACCEPT, strength, "inbox_deleg_choice_accept")
                     : new Choice(OPT_DECLINE, strength, "inbox_deleg_choice_decline");
+        }
+
+        /**
+         * DEL-01c: Accept (the opponent's strength as he sees it: what the fixture is worth) and Decline (whether the
+         * day is free; no stars: a calendar is not judged)
+         */
+        @Override
+        public List<Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root,
+                Choice choice) {
+            List<Weighed> out = new ArrayList<>();
+            long matchId = ((Number) letter.getActionData()).longValue();
+            Match match = matchOf(game, matchId);
+            boolean accepted = choice != null && OPT_ACCEPT.equals(choice.optionId());
+            PerceptionStars.Rating strength = opponentStrength(proposerOf(game, matchId), delegate);
+            out.add(new Weighed(WhyLine.of("inbox_deleg_weigh_accept"), strength, accepted));
+            boolean busy = match != null && match.getMatchDateTime() != null && congested(club, match);
+            out.add(new Weighed(WhyLine.of(busy ? "inbox_deleg_weigh_decline_busy" : "inbox_deleg_weigh_decline_free"),
+                    PerceptionStars.NONE, !accepted));
+            return out;
         }
 
         @Override

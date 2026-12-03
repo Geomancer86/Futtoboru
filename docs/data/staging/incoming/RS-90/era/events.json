@@ -1,0 +1,34 @@
+[
+  {
+    "id": "league-1891-sunderland-points-deducted",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": { "competitions": ["football-league"] },
+    "effects": [],
+    "message": { "key": "era.league-1891-sunderland-points-deducted", "newsOnly": true },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    ],
+    "notes": "RS-90: Sunderland, in their first League season, were deducted two points for fielding an unregistered player (Wikipedia, citing Rothmans Football Yearbook 1970-71); they finished 7th on 23 points (25 before the deduction, which docs/data/results_1890-91.csv reproduces). The date of the ruling is not sourced: year placeholder."
+  },
+  {
+    "id": "league-1891-election-ballot-votes",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-06-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "scope": { "competitions": ["football-league"] },
+    "effects": [],
+    "message": { "key": "era.league-1891-election-ballot-votes", "newsOnly": true },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    ],
+    "notes": "RS-90: the summer 1891 ballot (four League clubs seeking re-election, six outsiders applying): Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby County 6, West Bromwich Albion 6, Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0. All four League clubs re-elected; Darwen and Stoke elected; the League grew to 14. Companion to core league-1891-fourteen-clubs and staged league-1891-stoke-darwen-elected. Day of the meeting not sourced. Single source (Wikipedia): check against Athletic News / Field Sports before promotion."
+  }
+]

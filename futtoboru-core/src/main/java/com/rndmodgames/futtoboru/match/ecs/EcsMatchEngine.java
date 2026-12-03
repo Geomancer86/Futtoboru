@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.21"; // B-06H stage 1 end (AI-S1B): phase sets, sticky utility, brain profiles
+    public static final String ENGINE_VERSION = "ecs-0.22"; // B-06H stage 1 end (AI-S1B): phase sets, sticky utility, brain profiles
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -309,9 +309,10 @@ public final class EcsMatchEngine {
             return done;
         }
 
-        /** Ticks of the whole match (two halves). */
+        /** Ticks of the whole match (two halves), or up to the minute the referee abandons it (E-05, S10). */
         public long totalTicks() {
-            return halfTicks * 2;
+            long full = halfTicks * 2;
+            return input.abandonAtMinute() > 0 ? Math.min(full, input.abandonAtMinute() * ticksPerMinute) : full;
         }
 
         public boolean finished() {
@@ -412,7 +413,7 @@ public final class EcsMatchEngine {
             PlayStateComponent play = s.play();
             long actions = s.world().engine().getSystem(ActionSystem.class).totalActions();
             return new EcsMatchResult(input.matchKey(), ENGINE_VERSION, rng.getSeed(), s.world().tickCount(),
-                    s.world().stateHash(), halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
+                    s.world().stateHash(), halfTimeMass == 0 ? s.ball().massKg : halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
                     // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
                     com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
@@ -496,6 +497,10 @@ public final class EcsMatchEngine {
     }
 
     private static AiSetup.Side side(EcsMatchInput.Side s) {
-        return new AiSetup.Side(s.sheet().shape(), s.style());
+        int[] order = new int[s.penaltyOrder().size()];
+        for (int k = 0; k < order.length; k++) {
+            order[k] = s.penaltyOrder().get(k);
+        }
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order);
     }
 }

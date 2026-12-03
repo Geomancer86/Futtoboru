@@ -797,7 +797,11 @@ public class FuttoboruGameEngine {
 
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
-        
+
+        // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
+        step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
+                newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(
@@ -878,6 +882,9 @@ public class FuttoboruGameEngine {
         // DELEG-01: the player's standing delegation policies answer the matching letters of the day (design §6.3)
         step("inbox.delegation", () -> com.rndmodgames.futtoboru.engine.inbox.InboxDelegate.applyStandingPolicies(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
+        // DEL-01d: delegated answers whose outcome is now plain join their delegate's record (trust drift)
+        step("inbox.trust", () -> com.rndmodgames.futtoboru.engine.inbox.DelegateTrust.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate()));
         // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
         step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));

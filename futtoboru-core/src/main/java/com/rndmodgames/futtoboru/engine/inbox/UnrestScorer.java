@@ -92,6 +92,43 @@ final class UnrestScorer implements InboxDelegate.OptionScorer {
         return new InboxDelegate.Choice(best, score, choiceKey(best, r), why);
     }
 
+    /** DEL-01c: the answers that can be done today, each rated over his doubt about the man's worth */
+    @Override
+    public List<InboxDelegate.Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter,
+            RandomSource root, InboxDelegate.Choice choice) {
+        List<InboxDelegate.Weighed> out = new ArrayList<>();
+        UnrestRequest r = UnrestRequests.ofLetter(game, letter);
+        Player p = r != null ? UnrestRequests.playerOf(game, r) : null;
+        Range quality = p == null ? Perception.UNSEEN
+                : DelegateEyes.manQuality(game, club, delegate, p, root, ClubJudges.of(game, club, root),
+                        (float) w("ownMinutes", Perception.HEARD_MINUTES));
+        double squad = DelegateEyes.squadMean(club);
+        double wc = quality.seen() ? worth(quality.centre(), squad) : 0;
+        double wlo = quality.seen() ? worth(quality.lo(), squad) : -1;
+        double whi = quality.seen() ? worth(quality.hi(), squad) : 1;
+        boolean home = r != null && UnrestRequest.HOME.equals(r.getKind());
+        for (String o : ranked(game, club, r, p, wc, home)) {
+            out.add(new InboxDelegate.Weighed(WhyLine.of(choiceKey(o, r)), rating(o, wc, wlo, whi, home),
+                    choice != null && o.equals(choice.optionId())));
+        }
+        return out;
+    }
+
+    /** @return an option's worth over the band of worths {@code wlo..whi} his doubt about the man allows */
+    static PerceptionStars.Rating rating(String option, double wc, double wlo, double whi, boolean home) {
+        double vc = value(option, wc, home);
+        double va = value(option, wlo, home);
+        double vb = value(option, whi, home);
+        double lo = Math.min(va, Math.min(vb, vc));
+        double hi = Math.max(va, Math.max(vb, vc));
+        double ideal = ideal(option);
+        if (ideal >= wlo && ideal <= whi) {
+            hi = Math.max(hi, value(option, ideal, home));
+        }
+        return PerceptionStars.onScale(
+                Perception.seen((float) lo, (float) hi, (float) Math.max(lo, Math.min(hi, vc))), VALUE_CUTS);
+    }
+
     @Override
     public void apply(SaveGame game, Club club, Message letter, InboxDelegate.Choice choice, RandomSource root,
             MessageManager messages) {
