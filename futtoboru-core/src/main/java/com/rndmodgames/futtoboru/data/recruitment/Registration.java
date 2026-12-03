@@ -116,6 +116,8 @@ public class Registration implements Serializable {
     @Override
     public String toString() {
         return "Registration[man " + player + ", club " + club + ", " + season + ", " + getStatus() + " " + approval
+                + ", signed " + signed + (professional ? ", pro" : ", amateur") + (consent ? ", consent from " + fromClub
+                        : fromClub != null ? ", from " + fromClub : "")
                 + "]";
     }
 }

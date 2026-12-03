@@ -641,7 +641,11 @@ class FullSeasonTests extends BaseTest {
             }
         }
         assertTrue(clubs > 20, "clubs " + clubs);
-        assertTrue(renewed > 300, "most men were re-engaged: " + renewed);
+        // FIX-RED7: re-pinned from > 300 on purpose. FIX-DEBT (06b4132f) ties the 1 May offers to the club's last year
+        // of books (ClubBooks): a club that lost money or owes offers less and its men refuse the cut, so it signs
+        // cheaper men. Seed 1888: 260 of 594 re-engaged with the books, 365 without them (the old rule), so ~105 fewer
+        // is the books' doing, not a broken rollover; the floor still catches one (every club renewing almost no one).
+        assertTrue(renewed > 200, "many men were re-engaged: " + renewed);
         assertTrue(!first.save.getFreeAgents().isEmpty(), "men let go are free agents");
         for (com.rndmodgames.futtoboru.data.Player p : first.save.getFreeAgents()) {
             assertTrue(seen.add(p), "a free agent is in no squad");
