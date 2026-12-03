@@ -37,6 +37,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-TEAM1: FUT-03 wave 'Team and era' part 1 (result-changing, serial): B-08 unit defending (full), B-09 support spots + S3-07, B-10 crosses/goalmouth, B-11 heading era-weighted | WORKSTATION | `ws/ENG-TEAM1` | 2026-12-03 |
 | ENG-TEAM2: FUT-03 wave 'Team and era' part 2 (result-changing, serial): B-15 knowledge model (noise now), B-17 tactics vocabulary + AI captain, A-10 wind then pitch patches | WORKSTATION | `ws/ENG-TEAM2` | 2026-12-03 |
 | ENG-VOICES: FUT-03 B-19 Voices on the pitch (result-changing, serial): shouts, captain relay, appeals, crowd-noise field, home-umpire bias to 1891-92, bench orders era-gated | WORKSTATION | `ws/ENG-VOICES` | 2026-12-03 |
+| VIEW-PATCHES: FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only) | WORKSTATION | `ws/VIEW-PATCHES` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
