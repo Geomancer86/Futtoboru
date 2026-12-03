@@ -2558,5 +2558,369 @@
    "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ukrainian_Premier_League"
   ],
   "notes": "R-296: Ukrainian Premier League 2017-18 (16 Jul 2017 to 19 May 2018): champions Shakhtar Donetsk. Shakhtar Donetsk champions (11th title); championship round (positions 1-6) and relegation round (positions 7-12) merged in one list as printed, so the points are not in order at the join; relegated Zirka Kropyvnytskyi (lost the play-off to Desna Chernihiv 5-1 on aggregate), Chornomorets Odesa (lost the play-off to FC Poltava 3-1 on aggregate, later readmitted after Poltava withdrew) and Stal Kamianske (later withdrew); Veres Rivne marked disqualified (suspended after the season); play-offs 23 and 27 May 2018; top scorer Facundo Ferreyra (Shakhtar Donetsk) 21 (1 pen.); no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code: 12 rows, W+D+L = 32 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending (EXCEPT as printed: points not in order)): 1 Shakhtar Donetsk 24-3-5 71-24 75; 2 Dynamo Kyiv 22-7-3 64-25 73; 3 Vorskla Poltava 14-7-11 37-35 49; 4 Zorya Luhansk 11-10-11 44-44 43; 5 FC Mariupol 10-9-13 38-41 39; 6 Veres Rivne 7-14-11 28-30 35; 7 FC Oleksandriya 10-15-7 32-27 45; 8 Karpaty Lviv 8-13-11 28-45 37; 9 Olimpik Donetsk 9-9-14 29-38 36; 10 Zirka Kropyvnytskyi 7-10-15 22-40 31; 11 Chornomorets Odesa 6-11-15 26-49 29; 12 Stal Kamianske 6-8-18 23-44 26. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20150531-belgian-pro-league-2014-15-champions-gent",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-31",
+  "effective": "2015-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150531-belgian-pro-league-2014-15-champions-gent",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Belgian_Pro_League"
+  ],
+  "notes": "R-296: Belgian Pro League 2014-15 (27 Jul 2014 (season start; the page prints no first or last regular-season match date) to 31 May 2015 (placeholder: latest date shown, month certainty)): champions Gent. Gent champions (their first title); relegated Lierse and Cercle Brugge; top scorer Aleksandar Mitrović (Anderlecht) 20; no points deducted (the abandoned Standard Liège v Zulte Waregem match, stopped after 89 minutes at 1-2 for supporter violence, was first given as 0-5, then the 1-2 result stood on appeal); the date used is the latest date the page shows, 31 May 2015, the second leg of the Charleroi v Mechelen test match. Regular season table (W-D-L GF-GA Pts; P 30): 1 Club Brugge 17-10-3 69-28 61; 2 Gent 16-9-5 52-29 57; 3 Anderlecht 16-9-5 51-30 57; 4 Standard Liège 16-5-9 49-39 53; 5 Kortrijk 16-3-11 54-35 51; 6 Charleroi 14-7-9 44-31 49; 7 Genk 13-10-7 38-28 49; 8 Lokeren 10-12-8 38-32 42; 9 Mechelen 10-11-9 37-39 41; 10 Oostende 11-5-14 40-52 38; 11 Westerlo 8-9-13 42-63 33; 12 Zulte Waregem 8-7-15 41-54 31; 13 Mouscron-Péruwelz 7-5-18 32-51 26; 14 Waasland-Beveren 7-5-18 30-49 26; 15 Cercle Brugge 6-6-18 21-45 24; 16 Lierse 5-7-18 30-63 22. Championship play-off table (W-D-L GF-GA Pts; P 10; points halved and rounded up before the play-off): 1 Gent 6-2-2 18-11 49; 2 Club Brugge 5-1-4 16-16 47; 3 Anderlecht 5-2-3 18-13 46; 4 Standard Liège 4-1-5 14-13 40; 5 Charleroi 3-2-5 13-15 36; 6 Kortrijk 2-2-6 11-22 34. Printed deductions: none printed; checked in code: regular season 30 matches per club, 3W+D less printed deductions = points, GF = GA, wins = losses, points descending; play-off 10 matches per club, points = half the regular-season points rounded up (start Gent 29, Club Brugge 31, Anderlecht 29, Standard Liège 27, Charleroi 25, Kortrijk 26) + 3W+D, GF = GA, points descending. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20160522-belgian-pro-league-2015-16-champions-club-brugge",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-22",
+  "effective": "2016-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160522-belgian-pro-league-2015-16-champions-club-brugge",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Belgian_Pro_League"
+  ],
+  "notes": "R-296: Belgian Pro League 2015-16 (24 Jul 2015 to 22 May 2016): champions Club Brugge. Club Brugge champions; relegated OH Leuven; top scorer Jérémy Perbet (Charleroi) 22 per the infobox (the scorers table, as of 7 May 2016, lists him at 20); no points deducted (the footnotes concern postponed matches Lokeren-Anderlecht and Mouscron-Péruwelz-Charleroi); Genk won the Europa League play-off. Regular season table (W-D-L GF-GA Pts; P 30): 1 Club Brugge 21-1-8 64-30 64; 2 Gent 17-9-4 56-29 60; 3 Anderlecht 15-10-5 51-29 55; 4 Oostende 14-7-9 55-44 49; 5 Genk 14-6-10 42-30 48; 6 Zulte Waregem 12-7-11 51-50 43; 7 Standard Liège 12-5-13 41-51 41; 8 Charleroi 10-9-11 36-39 39; 9 Kortrijk 10-9-11 31-35 39; 10 Mechelen 10-7-13 48-50 37; 11 Lokeren 8-10-12 35-40 34; 12 Waasland-Beveren 9-6-15 40-57 33; 13 Sint-Truiden 8-6-16 28-47 30; 14 Mouscron-Péruwelz 7-9-14 39-51 30; 15 Westerlo 7-9-14 35-59 30; 16 OH Leuven 7-8-15 42-53 29. Championship play-off table (W-D-L GF-GA Pts; P 10; points halved and rounded up before the play-off): 1 Club Brugge 7-1-2 25-9 54; 2 Anderlecht 6-1-3 15-16 47; 3 Gent 3-3-4 10-15 42; 4 Genk 5-1-4 20-13 40; 5 Oostende 3-2-5 14-19 36; 6 Zulte Waregem 1-2-7 11-23 27. Printed deductions: none printed; checked in code: regular season 30 matches per club, 3W+D less printed deductions = points, GF = GA, wins = losses, points descending; play-off 10 matches per club, points = half the regular-season points rounded up (start Club Brugge 32, Anderlecht 28, Gent 30, Genk 24, Oostende 25, Zulte Waregem 22) + 3W+D, GF = GA, points descending. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20170531-belgian-pro-league-2016-17-champions-anderlecht",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-31",
+  "effective": "2017-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170531-belgian-pro-league-2016-17-champions-anderlecht",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Belgian_First_Division_A"
+  ],
+  "notes": "R-296: Belgian Pro League 2016-17 (29 Jul 2016 to 31 May 2017): champions Anderlecht. Anderlecht champions (34th title); relegated Westerlo; top scorers Łukasz Teodorczyk (Anderlecht) and Henry Onyekuru (Eupen) 22 each; Charleroi v Standard Liège (4 Dec 2016) was stopped after 68 minutes at 3-1 for Standard after objects and fireworks were thrown, the Belgian FA awarded zero points to both clubs (15 Dec) and the 3-1 score stood, so Standard has 3 points fewer than 3W+D (the printed Charleroi row equals 3W+D); the last date is the Europa League play-off final (Oostende 3-1 Genk) on 31 May 2017. Regular season table (W-D-L GF-GA Pts; P 30): 1 Anderlecht 18-7-5 67-30 61; 2 Club Brugge 18-5-7 56-24 59; 3 Zulte Waregem 15-9-6 49-38 54; 4 Gent 14-8-8 45-29 50; 5 Oostende 14-8-8 52-37 50; 6 Charleroi 13-10-7 34-29 49; 7 Mechelen 14-6-10 41-36 48; 8 Genk 14-6-10 40-35 48; 9 Standard Liège 10-12-8 47-38 39; 10 Kortrijk 8-7-15 38-55 31; 11 Lokeren 7-10-13 24-34 31; 12 Sint-Truiden 8-6-16 35-48 30; 13 Eupen 8-6-16 40-64 30; 14 Waasland-Beveren 7-9-14 28-43 30; 15 Excel Mouscron 7-3-20 29-53 24; 16 Westerlo 5-8-17 33-65 23. Championship play-off table (W-D-L GF-GA Pts; P 10; points halved and rounded up before the play-off): 1 Anderlecht 6-3-1 14-6 52; 2 Club Brugge 4-3-3 16-14 45; 3 Gent 4-4-2 16-11 41; 4 Oostende 3-3-4 14-17 37; 5 Charleroi 2-4-4 10-13 35; 6 Zulte Waregem 1-3-6 12-21 33. Printed deductions: Standard Liège 3; checked in code: regular season 30 matches per club, 3W+D less printed deductions = points, GF = GA, wins = losses, points descending; play-off 10 matches per club, points = half the regular-season points rounded up (start Anderlecht 31, Club Brugge 30, Gent 25, Oostende 25, Charleroi 25, Zulte Waregem 27) + 3W+D, GF = GA, points descending. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20180520-belgian-pro-league-2017-18-champions-club-brugge",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-20",
+  "effective": "2018-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180520-belgian-pro-league-2017-18-champions-club-brugge",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Belgian_First_Division_A"
+  ],
+  "notes": "R-296: Belgian Pro League 2017-18 (28 Jul 2017 to 20 May 2018): champions Club Brugge. Club Brugge champions; relegated Mechelen; top scorer Hamdi Harbaoui (Zulte Waregem) 22; no points deducted (a footnote says Lierse folded after its bankruptcy and forfeited its two remaining matches); the infobox gives the season dates 28 Jul 2017 to 20 May 2018, the page also lists a play-off final on 27 May 2018; Genk won the Europa League play-off. Regular season table (W-D-L GF-GA Pts; P 30): 1 Club Brugge 20-7-3 68-33 67; 2 Anderlecht 16-7-7 49-42 55; 3 Charleroi 13-12-5 46-30 51; 4 Gent 14-8-8 45-27 50; 5 Genk 11-11-8 44-36 44; 6 Standard Liège 11-11-8 43-41 44; 7 Kortrijk 12-6-12 42-39 42; 8 Antwerp 10-11-9 38-40 41; 9 Zulte Waregem 11-4-15 47-52 37; 10 Sint-Truiden 9-10-11 29-41 37; 11 Oostende 10-6-14 42-41 36; 12 Waasland-Beveren 9-8-13 50-51 35; 13 Lokeren 8-7-15 33-49 31; 14 Excel Mouscron 8-6-16 40-59 30; 15 Eupen 6-9-15 40-57 27; 16 Mechelen 6-9-15 31-49 27. Championship play-off table (W-D-L GF-GA Pts; P 10; points halved and rounded up before the play-off): 1 Club Brugge 3-3-4 17-12 46; 2 Standard Liège 6-3-1 20-9 43; 3 Anderlecht 4-0-6 12-15 40; 4 Gent 4-2-4 8-8 39; 5 Genk 4-4-2 13-13 38; 6 Charleroi 2-2-6 9-22 34. Printed deductions: none printed; checked in code: regular season 30 matches per club, 3W+D less printed deductions = points, GF = GA, wins = losses, points descending; play-off 10 matches per club, points = half the regular-season points rounded up (start Club Brugge 34, Standard Liège 22, Anderlecht 28, Gent 25, Genk 22, Charleroi 26) + 3W+D, GF = GA, points descending. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so every figure is unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "iceland",
+    "kazakhstan",
+    "latvia",
+    "netherlands",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group A (Czech Republic, Iceland, Kazakhstan, Latvia, Netherlands, Turkey). all 30 matches as printed in the results grid (home team first; the page prints no dates): Czech Republic 2-1 Iceland; Czech Republic 0-2 Turkey; Czech Republic 2-1 Netherlands; Czech Republic 2-1 Kazakhstan; Czech Republic 1-1 Latvia; Iceland 2-1 Czech Republic; Iceland 3-0 Turkey; Iceland 2-0 Netherlands; Iceland 0-0 Kazakhstan; Iceland 2-2 Latvia; Turkey 1-2 Czech Republic; Turkey 1-0 Iceland; Turkey 3-0 Netherlands; Turkey 3-1 Kazakhstan; Turkey 1-1 Latvia; Netherlands 2-3 Czech Republic; Netherlands 0-1 Iceland; Netherlands 1-1 Turkey; Netherlands 3-1 Kazakhstan; Netherlands 6-0 Latvia; Kazakhstan 2-4 Czech Republic; Kazakhstan 0-3 Iceland; Kazakhstan 0-1 Turkey; Kazakhstan 1-2 Netherlands; Kazakhstan 0-0 Latvia; Latvia 1-2 Czech Republic; Latvia 0-3 Iceland; Latvia 1-1 Turkey; Latvia 0-2 Netherlands; Latvia 0-1 Kazakhstan. Printed final table (order as printed, tie-breaks by the page): 1 Czech Republic 7-1-2 GF-GA 19-14 22 pts; 2 Iceland 6-2-2 GF-GA 17-6 20 pts; 3 Turkey 5-3-2 GF-GA 14-9 18 pts; 4 Netherlands 4-1-5 GF-GA 17-14 13 pts; 5 Kazakhstan 1-2-7 GF-GA 7-18 5 pts; 6 Latvia 0-5-5 GF-GA 6-19 5 pts. Recomputed in code from the scores: equal to the printed table. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "andorra",
+    "belgium",
+    "bosnia-and-herzegovina",
+    "cyprus",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group B (Andorra, Belgium, Bosnia and Herzegovina, Cyprus, Israel). 20 matches between sides outside the British Isles as printed in the results grid (home team first; the page prints no dates; matches of England, Wales, Scotland, Northern Ireland and the Republic of Ireland skipped, no table): Belgium 3-1 Bosnia and Herzegovina; Belgium 3-1 Israel; Belgium 5-0 Cyprus; Belgium 6-0 Andorra; Bosnia and Herzegovina 1-1 Belgium; Bosnia and Herzegovina 3-1 Israel; Bosnia and Herzegovina 1-2 Cyprus; Bosnia and Herzegovina 3-0 Andorra; Israel 0-1 Belgium; Israel 3-0 Bosnia and Herzegovina; Israel 1-2 Cyprus; Israel 4-0 Andorra; Cyprus 0-1 Belgium; Cyprus 2-3 Bosnia and Herzegovina; Cyprus 1-2 Israel; Cyprus 5-0 Andorra; Andorra 1-4 Belgium; Andorra 0-3 Bosnia and Herzegovina; Andorra 1-4 Israel; Andorra 1-3 Cyprus. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belarus",
+    "luxembourg",
+    "north-macedonia",
+    "slovakia",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group C (Belarus, Luxembourg, North Macedonia, Slovakia, Spain, Ukraine). all 30 matches as printed in the results grid (home team first; the page prints no dates): Spain 2-0 Slovakia; Spain 1-0 Ukraine; Spain 3-0 Belarus; Spain 4-0 Luxembourg; Spain 5-1 North Macedonia; Slovakia 2-1 Spain; Slovakia 0-0 Ukraine; Slovakia 0-1 Belarus; Slovakia 3-0 Luxembourg; Slovakia 2-1 North Macedonia; Ukraine 0-1 Spain; Ukraine 0-1 Slovakia; Ukraine 3-1 Belarus; Ukraine 3-0 Luxembourg; Ukraine 1-0 North Macedonia; Belarus 0-1 Spain; Belarus 1-3 Slovakia; Belarus 0-2 Ukraine; Belarus 2-0 Luxembourg; Belarus 0-0 North Macedonia; Luxembourg 0-4 Spain; Luxembourg 2-4 Slovakia; Luxembourg 0-3 Ukraine; Luxembourg 1-1 Belarus; Luxembourg 1-0 North Macedonia; North Macedonia 0-1 Spain; North Macedonia 0-2 Slovakia; North Macedonia 0-2 Ukraine; North Macedonia 1-2 Belarus; North Macedonia 3-2 Luxembourg. Printed final table (order as printed, tie-breaks by the page): 1 Spain 9-0-1 GF-GA 23-3 27 pts; 2 Slovakia 7-1-2 GF-GA 17-8 22 pts; 3 Ukraine 6-1-3 GF-GA 14-4 19 pts; 4 Belarus 3-2-5 GF-GA 8-14 11 pts; 5 Luxembourg 1-1-8 GF-GA 6-27 4 pts; 6 North Macedonia 1-1-8 GF-GA 6-18 4 pts. Recomputed in code from the scores: equal to the printed table. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "georgia",
+    "germany",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group D (Georgia, Germany, Gibraltar, Poland). 10 matches between sides outside the British Isles as printed in the results grid (home team first; the page prints no dates; matches of England, Wales, Scotland, Northern Ireland and the Republic of Ireland skipped, no table): Germany 2-1 Georgia; Germany 4-0 Gibraltar; Poland 4-0 Georgia; Poland 8-1 Gibraltar; Georgia 0-2 Germany; Georgia 0-4 Poland; Georgia 4-0 Gibraltar; Gibraltar 0-7 Germany; Gibraltar 0-7 Poland; Gibraltar 0-3 Georgia. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "estonia",
+    "lithuania",
+    "san-marino",
+    "slovenia",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group E (Estonia, Lithuania, San Marino, Slovenia, Switzerland). 20 matches between sides outside the British Isles as printed in the results grid (home team first; the page prints no dates; matches of England, Wales, Scotland, Northern Ireland and the Republic of Ireland skipped, no table): Switzerland 3-2 Slovenia; Switzerland 3-0 Estonia; Switzerland 4-0 Lithuania; Switzerland 7-0 San Marino; Slovenia 1-0 Switzerland; Slovenia 1-0 Estonia; Slovenia 1-1 Lithuania; Slovenia 6-0 San Marino; Estonia 0-1 Switzerland; Estonia 1-0 Slovenia; Estonia 1-0 Lithuania; Estonia 2-0 San Marino; Lithuania 1-2 Switzerland; Lithuania 0-2 Slovenia; Lithuania 1-0 Estonia; Lithuania 2-1 San Marino; San Marino 0-4 Switzerland; San Marino 0-2 Slovenia; San Marino 0-0 Estonia; San Marino 0-2 Lithuania. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland",
+    "greece",
+    "hungary",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group F (Faroe Islands, Finland, Greece, Hungary, Romania). 20 matches between sides outside the British Isles as printed in the results grid (home team first; the page prints no dates; matches of England, Wales, Scotland, Northern Ireland and the Republic of Ireland skipped, no table): Romania 1-1 Hungary; Romania 1-1 Finland; Romania 1-0 Faroe Islands; Romania 0-0 Greece; Hungary 0-0 Romania; Hungary 1-0 Finland; Hungary 2-1 Faroe Islands; Hungary 0-0 Greece; Finland 0-2 Romania; Finland 0-1 Hungary; Finland 1-0 Faroe Islands; Finland 1-1 Greece; Faroe Islands 0-3 Romania; Faroe Islands 0-1 Hungary; Faroe Islands 1-3 Finland; Faroe Islands 2-1 Greece; Greece 0-1 Romania; Greece 4-3 Hungary; Greece 0-1 Finland; Greece 0-1 Faroe Islands. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "liechtenstein",
+    "moldova",
+    "montenegro",
+    "russia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group G (Austria, Liechtenstein, Moldova, Montenegro, Russia, Sweden). all 30 matches as printed in the results grid (home team first; the page prints no dates): Austria 1-0 Russia; Austria 1-1 Sweden; Austria 1-0 Montenegro; Austria 3-0 Liechtenstein; Austria 1-0 Moldova; Russia 0-1 Austria; Russia 1-0 Sweden; Russia 2-0 Montenegro; Russia 4-0 Liechtenstein; Russia 1-1 Moldova; Sweden 1-4 Austria; Sweden 1-1 Russia; Sweden 3-1 Montenegro; Sweden 2-0 Liechtenstein; Sweden 2-0 Moldova; Montenegro 2-3 Austria; Montenegro 0-3 Russia; Montenegro 1-1 Sweden; Montenegro 2-0 Liechtenstein; Montenegro 2-0 Moldova; Liechtenstein 0-5 Austria; Liechtenstein 0-7 Russia; Liechtenstein 0-2 Sweden; Liechtenstein 0-0 Montenegro; Liechtenstein 1-1 Moldova; Moldova 1-2 Austria; Moldova 1-2 Russia; Moldova 0-2 Sweden; Moldova 0-2 Montenegro; Moldova 0-1 Liechtenstein. Printed final table (order as printed, tie-breaks by the page): 1 Austria 9-1-0 GF-GA 22-5 28 pts; 2 Russia 6-2-2 GF-GA 21-5 20 pts; 3 Sweden 5-3-2 GF-GA 15-9 18 pts; 4 Montenegro 3-2-5 GF-GA 10-13 11 pts; 5 Liechtenstein 1-2-7 GF-GA 2-26 5 pts; 6 Moldova 0-2-8 GF-GA 4-16 2 pts. Recomputed in code from the scores: equal to the printed table. The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-h",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "bulgaria",
+    "croatia",
+    "italy",
+    "malta",
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-h",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group H (Azerbaijan, Bulgaria, Croatia, Italy, Malta, Norway). all 30 matches as printed in the results grid (home team first; the page prints no dates): Italy 1-1 Croatia; Italy 2-1 Norway; Italy 1-0 Bulgaria; Italy 2-1 Azerbaijan; Italy 1-0 Malta; Croatia 1-1 Italy; Croatia 5-1 Norway; Croatia 3-0 Bulgaria; Croatia 6-0 Azerbaijan; Croatia 2-0 Malta; Norway 0-2 Italy; Norway 2-0 Croatia; Norway 2-1 Bulgaria; Norway 0-0 Azerbaijan; Norway 2-0 Malta; Bulgaria 2-2 Italy; Bulgaria 0-1 Croatia; Bulgaria 0-1 Norway; Bulgaria 2-0 Azerbaijan; Bulgaria 1-1 Malta; Azerbaijan 1-3 Italy; Azerbaijan 0-0 Croatia; Azerbaijan 0-1 Norway; Azerbaijan 1-2 Bulgaria; Azerbaijan 2-0 Malta; Malta 0-1 Italy; Malta 0-1 Croatia; Malta 0-3 Norway; Malta 0-1 Bulgaria; Malta 2-2 Azerbaijan. Printed final table (order as printed, tie-breaks by the page): 1 Italy 7-3-0 GF-GA 16-7 24 pts; 2 Croatia 6-3-1 GF-GA 20-5 20 pts; 3 Norway 6-1-3 GF-GA 13-10 19 pts; 4 Bulgaria 3-2-5 GF-GA 9-12 11 pts; 5 Azerbaijan 1-3-6 GF-GA 7-18 6 pts; 6 Malta 0-2-8 GF-GA 3-16 2 pts. Recomputed in code from the scores: equal to the printed table after the printed deductions (Croatia 1 point(s); footnotes). The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151231-euro-2016-qualifying-group-i",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-31",
+  "effective": "2015-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "armenia",
+    "denmark",
+    "portugal",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151231-euro-2016-qualifying-group-i",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying group I (Albania, Armenia, Denmark, Portugal, Serbia). all 20 matches as printed in the results grid (home team first; the page prints no dates): Portugal 0-1 Albania; Portugal 1-0 Denmark; Portugal 2-1 Serbia; Portugal 1-0 Armenia; Albania 0-1 Portugal; Albania 1-1 Denmark; Albania 0-2 Serbia; Albania 2-1 Armenia; Denmark 0-1 Portugal; Denmark 0-0 Albania; Denmark 2-0 Serbia; Denmark 2-1 Armenia; Serbia 1-2 Portugal; Serbia 0-3 Albania; Serbia 1-3 Denmark; Serbia 2-0 Armenia; Armenia 2-3 Portugal; Armenia 0-3 Albania; Armenia 0-0 Denmark; Armenia 1-1 Serbia. Printed final table (order as printed, tie-breaks by the page): 1 Portugal 7-0-1 GF-GA 11-5 21 pts; 2 Albania 4-2-2 GF-GA 10-5 14 pts; 3 Denmark 3-3-2 GF-GA 8-5 12 pts; 4 Serbia 2-1-5 GF-GA 8-13 4 pts; 5 Armenia 0-2-6 GF-GA 5-14 2 pts. Recomputed in code from the scores: equal to the printed table after the printed deductions (Serbia 3 point(s); footnotes). The qualifying dates are not printed on the page read, so the event carries the placeholder date 31 Dec 2015 (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+ },
+ {
+  "id": "press-20151117-euro-2016-qualifying-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-17",
+  "effective": "2015-11-17",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "denmark",
+    "hungary",
+    "norway",
+    "slovenia",
+    "sweden",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151117-euro-2016-qualifying-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_qualifying"
+  ],
+  "notes": "R-296: UEFA Euro 2016 qualifying play-offs (Bosnia and Herzegovina v Republic of Ireland skipped): Ukraine v Slovenia 2-0 (Ukraine at home) and 1-1 (Slovenia at home), Ukraine 3-1 on aggregate; Sweden v Denmark 2-1 (Sweden at home) and 2-2 (Denmark at home), Sweden 4-3 on aggregate; Norway v Hungary 0-1 (Norway at home) and 1-2 (Hungary at home), Hungary 3-1 on aggregate. First legs 12-14 Nov 2015 and second legs 15-17 Nov 2015 (the page prints these windows, not the individual dates, so the event carries the end of the window with month certainty); home sides taken from the match-report link titles, not from a printed venue; no scorers printed. Source: the page named in sources, read through the fetch tool, so scores are unverified."
  }
 ]

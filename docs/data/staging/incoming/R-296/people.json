@@ -7,10 +7,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Roberto+Pereyra",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Roberto Pereyra, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Roberto Pereyra, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "kingsley-coman-1996",
@@ -20,10 +20,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Kingsley+Coman",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Kingsley Coman, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Kingsley Coman, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there. Named in: UEFA Euro 2016 final (France), shirt/line-up as printed there."
  },
  {
   "id": "marco-storari-1977",
@@ -33,10 +34,10 @@
   "country": "italy",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Marco+Storari",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marco Storari, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marco Storari, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "angelo-ogbonna-1988",
@@ -46,10 +47,10 @@
   "country": "italy",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Angelo+Ogbonna",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Angelo Ogbonna, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Angelo Ogbonna, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "simone-padoin-1984",
@@ -59,10 +60,10 @@
   "country": "italy",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Simone+Padoin",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Simone Padoin, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Simone Padoin, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "stefano-sturaro-1993",
@@ -72,10 +73,10 @@
   "country": "italy",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Stefano+Sturaro",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Stefano Sturaro, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Stefano Sturaro, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "marc-andre-ter-stegen-1992",
@@ -85,10 +86,11 @@
   "country": "germany",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Marc-André+ter+Stegen",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marc-André ter Stegen, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marc-André ter Stegen, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Barcelona), shirt/line-up as printed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "jeremy-mathieu-1983",
@@ -98,10 +100,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Jérémy+Mathieu",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jérémy Mathieu, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jérémy Mathieu, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Barcelona), shirt/line-up as printed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "marc-bartra-1991",
@@ -111,10 +114,11 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Marc+Bartra",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marc Bartra, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marc Bartra, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2014-15 final (Barcelona), shirt/line-up as printed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "jese-1993",
@@ -124,10 +128,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Jesé",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jesé, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jesé, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Real Madrid), shirt/line-up as printed there."
  },
  {
   "id": "stefan-savic-1991",
@@ -137,10 +141,11 @@
   "country": "montenegro",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Stefan+Savić",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Stefan Savić, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Stefan Savić, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "saul-niguez-1994",
@@ -150,10 +155,11 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Saúl+Ñíguez",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Saúl Ñíguez, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Saúl Ñíguez, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "yannick-carrasco-1993",
@@ -163,10 +169,10 @@
   "country": "belgium",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Yannick+Carrasco",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yannick Carrasco, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yannick Carrasco, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "lucas-hernandez-1996",
@@ -176,10 +182,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Lucas+Hernández",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Lucas Hernández, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Lucas Hernández, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "thomas-partey-1993",
@@ -189,10 +196,11 @@
   "country": "ghana",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Thomas+Partey",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Thomas Partey, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Thomas Partey, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "miguel-angel-moya-1984",
@@ -202,10 +210,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Miguel+Ángel+Moyá",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Miguel Ángel Moyá, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Miguel Ángel Moyá, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "angel-correa-1995",
@@ -215,10 +223,11 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Ángel+Correa",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Ángel Correa, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Ángel Correa, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2015-16 final (Atlético Madrid), shirt/line-up as printed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "paulo-dybala-1993",
@@ -228,10 +237,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Paulo+Dybala",
+   "https://en.wikipedia.org/wiki/2017_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Paulo Dybala, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Paulo Dybala, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2016-17 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "mario-lemina-1993",
@@ -241,10 +250,10 @@
   "country": "gabon",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Mario+Lemina",
+   "https://en.wikipedia.org/wiki/2017_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Mario Lemina, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Mario Lemina, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2016-17 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "medhi-benatia-1987",
@@ -254,10 +263,10 @@
   "country": "morocco",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Medhi+Benatia",
+   "https://en.wikipedia.org/wiki/2017_UEFA_Champions_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Medhi Benatia, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Medhi Benatia, full club statements p:P54/ps:P54 incl. Juventus FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Champions League 2016-17 final (Juventus), shirt/line-up as printed there."
  },
  {
   "id": "denys-boyko-1988",
@@ -267,10 +276,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Denys+Boyko",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Denys Boyko, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Denys Boyko, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "artem-fedetskyi-1985",
@@ -280,10 +289,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Artem+Fedetskyi",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Artem Fedetskyi, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Artem Fedetskyi, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "douglas-bacelar-fc-dnipro-1865",
@@ -293,9 +302,10 @@
   "country": "brazil",
   "confidence": "placeholder",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "yevhen-cheberyachko-1983",
@@ -305,10 +315,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Yevhen+Cheberyachko",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yevhen Cheberyachko, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yevhen Cheberyachko, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "leo-matos-fc-dnipro-1865",
@@ -318,21 +328,23 @@
   "country": "brazil",
   "confidence": "placeholder",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
-  "id": "jaba-kankava-fc-dnipro-1865",
+  "id": "jaba-kankava-1986",
   "firstName": "Jaba",
   "lastName": "Kankava",
-  "born": "1865",
-  "country": "spain",
-  "confidence": "placeholder",
+  "born": "1986-03-18",
+  "country": "georgia",
+  "confidence": "unverified",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jaba Kankava, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "valeriy-fedorchuk-1988",
@@ -342,10 +354,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Valeriy+Fedorchuk",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valeriy Fedorchuk, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valeriy Fedorchuk, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "matheus-fc-dnipro-1865",
@@ -355,9 +367,10 @@
   "country": "brazil",
   "confidence": "placeholder",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "nikola-kalinic-1988",
@@ -367,10 +380,10 @@
   "country": "croatia",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Nikola+Kalinić",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Nikola Kalinić, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Nikola Kalinić, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "roman-bezus-1990",
@@ -380,10 +393,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Roman+Bezus",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Roman Bezus, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Roman Bezus, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "yevhen-seleznyov-1985",
@@ -393,10 +406,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Yevhen+Seleznyov",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yevhen Seleznyov, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yevhen Seleznyov, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "yevhen-shakhov-fc-dnipro-1865",
@@ -406,9 +419,10 @@
   "country": "ukraine",
   "confidence": "placeholder",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "jan-lastuvka-1982",
@@ -418,10 +432,10 @@
   "country": "czech-republic",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Jan+Laštůvka",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jan Laštůvka, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jan Laštůvka, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "alexandru-vlad-1989",
@@ -431,10 +445,10 @@
   "country": "romania",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Alexandru+Vlad",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Alexandru Vlad, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Alexandru Vlad, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "valeriy-luchkevych-1996",
@@ -444,10 +458,10 @@
   "country": "ukraine",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Valeriy+Luchkevych",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valeriy Luchkevych, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valeriy Luchkevych, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "bruno-gama-1987",
@@ -457,10 +471,10 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Bruno+Gama",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Bruno Gama, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Bruno Gama, full club statements p:P54/ps:P54 incl. FC Dnipro, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Dnipro Dnipropetrovsk), shirt/line-up as printed there."
  },
  {
   "id": "timothee-kolodziejczak-1991",
@@ -470,10 +484,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Timothée+Kolodziejczak",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Timothée Kolodziejczak, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Timothée Kolodziejczak, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Sevilla), shirt/line-up as printed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "benoit-tremoulinas-1985",
@@ -483,10 +498,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Benoît+Trémoulinas",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Benoît Trémoulinas, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Benoît Trémoulinas, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2014-15 final (Sevilla), shirt/line-up as printed there. Named in: UEFA Super Cup 2015 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "bouna-sarr-1992",
@@ -496,10 +512,10 @@
   "country": "senegal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Bouna+Sarr",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Bouna Sarr, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Bouna Sarr, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "jordan-amavi-1994",
@@ -509,10 +525,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Jordan+Amavi",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jordan Amavi, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Jordan Amavi, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "andre-frank-zambo-anguissa-1995",
@@ -522,10 +538,10 @@
   "country": "cameroon",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=André-Frank+Zambo+Anguissa",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label André-Frank Zambo Anguissa, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label André-Frank Zambo Anguissa, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "morgan-sanson-1994",
@@ -535,10 +551,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Morgan+Sanson",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Morgan Sanson, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Morgan Sanson, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "florian-thauvin-1993",
@@ -548,10 +564,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Florian+Thauvin",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Florian Thauvin, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Florian Thauvin, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "dimitri-payet-1987",
@@ -561,10 +577,11 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Dimitri+Payet",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Dimitri Payet, full club statements p:P54/ps:P54 incl. West Ham United (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Dimitri Payet, full club statements p:P54/ps:P54 incl. West Ham United (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there. Named in: UEFA Euro 2016 final (France), shirt/line-up as printed there."
  },
  {
   "id": "lucas-ocampos-1994",
@@ -574,10 +591,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Lucas+Ocampos",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Lucas Ocampos, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Lucas Ocampos, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "valere-germain-1990",
@@ -587,10 +604,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Valère+Germain",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valère Germain, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Valère Germain, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "maxime-lopez-1997",
@@ -600,10 +617,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Maxime+Lopez",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Maxime Lopez, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Maxime Lopez, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "clinton-njie-1993",
@@ -613,10 +630,10 @@
   "country": "cameroon",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Clinton+N'Jie",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Clinton N'Jie, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Clinton N'Jie, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "yohann-pele-1982",
@@ -626,10 +643,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Yohann+Pelé",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yohann Pelé, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Yohann Pelé, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "boubacar-kamara-1999",
@@ -639,10 +656,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Boubacar+Kamara",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Boubacar Kamara, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Boubacar Kamara, full club statements p:P54/ps:P54 incl. Olympique de Marseille, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Marseille), shirt/line-up as printed there."
  },
  {
   "id": "axel-werner-1996",
@@ -652,10 +669,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Axel+Werner",
+   "https://en.wikipedia.org/wiki/2018_UEFA_Europa_League_final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Axel Werner, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Axel Werner, full club statements p:P54/ps:P54 incl. Atlético Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Europa League 2017-18 final (Atlético Madrid), shirt/line-up as printed there."
  },
  {
   "id": "sergi-roberto-1992",
@@ -665,10 +682,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Sergi+Roberto",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Sergi Roberto, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Sergi Roberto, full club statements p:P54/ps:P54 incl. FC Barcelona, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "sandro-1995",
@@ -678,10 +695,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Sandro",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Sandro, full club statements p:P54/ps:P54 incl. FC Barcelona (Wikidata label Sandro Ramírez), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Sandro, full club statements p:P54/ps:P54 incl. FC Barcelona (Wikidata label Sandro Ramírez), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "munir-1995",
@@ -691,10 +708,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Munir",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Munir, full club statements p:P54/ps:P54 incl. FC Barcelona (Wikidata label Munir El Haddadi), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Munir, full club statements p:P54/ps:P54 incl. FC Barcelona (Wikidata label Munir El Haddadi), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2015 (Barcelona), shirt/line-up as printed there."
  },
  {
   "id": "michael-krohn-dehli-1983",
@@ -704,10 +721,10 @@
   "country": "denmark",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Michael+Krohn-Dehli",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Michael Krohn-Dehli, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Michael Krohn-Dehli, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2015 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "gael-kakuta-1991",
@@ -717,10 +734,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Gaël+Kakuta",
+   "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Gaël Kakuta, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Gaël Kakuta, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2015 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "ruben-yanez-1993",
@@ -730,10 +747,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Rubén+Yáñez",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Rubén Yáñez, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Rubén Yáñez, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Real Madrid), shirt/line-up as printed there."
  },
  {
   "id": "marcos-llorente-1995",
@@ -743,10 +760,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Marcos+Llorente",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marcos Llorente, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Marcos Llorente, full club statements p:P54/ps:P54 incl. Real Madrid, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Real Madrid), shirt/line-up as printed there."
  },
  {
   "id": "franco-vazquez-1989",
@@ -756,10 +773,10 @@
   "country": "italy",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Franco+Vázquez",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Franco Vázquez, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Franco Vázquez, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "luciano-vietto-1993",
@@ -769,10 +786,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Luciano+Vietto",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Luciano Vietto, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Luciano Vietto, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "matias-kranevitter-1993",
@@ -782,10 +799,10 @@
   "country": "argentina",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Matías+Kranevitter",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Matías Kranevitter, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Matías Kranevitter, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "pablo-sarabia-1992",
@@ -795,10 +812,10 @@
   "country": "spain",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Pablo+Sarabia",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Pablo Sarabia, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Pablo Sarabia, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "wissam-ben-yedder-1990",
@@ -808,10 +825,10 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Wissam+Ben+Yedder",
+   "https://en.wikipedia.org/wiki/2016_UEFA_Super_Cup",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Wissam Ben Yedder, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Wissam Ben Yedder, full club statements p:P54/ps:P54 incl. Sevilla FC, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Super Cup 2016 (Sevilla), shirt/line-up as printed there."
  },
  {
   "id": "cedric-1991",
@@ -821,10 +838,10 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Cédric",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Cédric, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Cédric, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
   "id": "jose-fonte-1983",
@@ -834,10 +851,10 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=José+Fonte",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label José Fonte, full club statements p:P54/ps:P54 incl. Southampton (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label José Fonte, full club statements p:P54/ps:P54 incl. Southampton (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
   "id": "raphael-guerreiro-1993",
@@ -847,10 +864,10 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Raphaël+Guerreiro",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Raphaël Guerreiro, full club statements p:P54/ps:P54 incl. Lorient (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Raphaël Guerreiro, full club statements p:P54/ps:P54 incl. Lorient (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
   "id": "renato-sanches-1997",
@@ -860,10 +877,10 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Renato+Sanches",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Renato Sanches, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Renato Sanches, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
   "id": "adrien-silva-1989",
@@ -873,22 +890,23 @@
   "country": "portugal",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Adrien+Silva",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Adrien Silva, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Adrien Silva, full club statements p:P54/ps:P54 incl. Portugal, read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
-  "id": "joao-mario-unknown-1865",
+  "id": "joao-mario-1993",
   "firstName": "João",
   "lastName": "Mário",
-  "born": "1865",
-  "country": "spain",
-  "confidence": "placeholder",
+  "born": "1993-01-19",
+  "country": "portugal",
+  "confidence": "unverified",
   "sources": [
-   "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
+   "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder 1865 as in core."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label João Mário, full club statements p:P54/ps:P54 incl. Sporting CP (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (Portugal), shirt/line-up as printed there."
  },
  {
   "id": "samuel-umtiti-1993",
@@ -898,9 +916,9 @@
   "country": "france",
   "confidence": "unverified",
   "sources": [
-   "https://www.wikidata.org/wiki/Special:Search?search=Samuel+Umtiti",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Final",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Samuel Umtiti, full club statements p:P54/ps:P54 incl. Lyon (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there."
+  "notes": "R-296: birth date from Wikidata (query.wikidata.org SPARQL, exact label Samuel Umtiti, full club statements p:P54/ps:P54 incl. Lyon (printed on the Euro 2016 squads page with this birth date), read through the fetch tool); country = his national side or club country as listed there. Named in: UEFA Euro 2016 final (France), shirt/line-up as printed there."
  }
 ]
