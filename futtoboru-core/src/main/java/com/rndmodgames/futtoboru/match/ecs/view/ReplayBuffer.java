@@ -52,7 +52,9 @@ public final class ReplayBuffer {
             CUE = 8, CUE_AGE = 9, CUE_HEADING = 10;
     public static final int F_BODY = 1, F_DOWN = 2, F_CHARGE = 4, F_STUMBLE = 8, F_WINDUP = 16, F_CELEBRATE = 32,
             F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256,
-            F_ARMS = 512, F_HANDSHAKE = 1024;
+            F_ARMS = 512, F_HANDSHAKE = 1024,
+            /** VIEW-DIVE: a keeper in the air of his dive / on the ground after it (read from the body). */
+            F_DIVE = 2048, F_DIVED = 4096;
 
     public ReplayBuffer(int capacity) {
         if (capacity < 2) {
@@ -148,6 +150,11 @@ public final class ReplayBuffer {
                 if (!body.isDown() && body.stumbleTicks > 0) {
                     flags |= F_STUMBLE;
                 }
+                if (body.diveTicks > 0) {
+                    flags |= F_DIVE;
+                } else if (body.diveRecoverTicks > 0) {
+                    flags |= F_DIVED;
+                }
                 ActionCommand armed = actionCommands.get(t.entity);
                 if (armed != null) {
                     double dx = ballX - t.currX();
@@ -226,6 +233,8 @@ public final class ReplayBuffer {
             p.celebrate = (flags & F_CELEBRATE) != 0;
             p.arms = (flags & F_ARMS) != 0;
             p.handshake = (flags & F_HANDSHAKE) != 0;
+            p.diving = (flags & F_DIVE) != 0;
+            p.dived = (flags & F_DIVED) != 0;
             p.dejected = (flags & F_DEJECTED) != 0;
             p.holding = (flags & F_HOLD) != 0;
             p.cue = CUES[(int) view[o + CUE]];

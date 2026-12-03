@@ -67,6 +67,6 @@ class Anim04Test {
 
     @Test
     void noNewCueOrdinalsInTheMiddle() {
-        assertEquals(Cue.PASS, Cue.values()[Cue.values().length - 1]);
+        assertEquals(Cue.PASS, Cue.values()[Cue.PARRY.ordinal() - 1]);
     }
 }

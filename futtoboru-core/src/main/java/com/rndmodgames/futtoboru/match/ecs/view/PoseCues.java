@@ -30,7 +30,9 @@ public final class PoseCues {
         /** ANIM-02 (appended): an umpire's raised flag, the referee's signal; officials only. */
         FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2),
         /** D-01 (appended): a short side-foot pass (under {@link #LONG_PASS_M}); outfield only. */
-        PASS("pass", 3, 10);
+        PASS("pass", 3, 10),
+        /** VIEW-DIVE (appended): a keeper's hand-off in a dive (parry): the arm pushes the ball away. */
+        PARRY("parry", 3, 10);
 
         public final String anim;
         public final int frames;
@@ -151,7 +153,7 @@ public final class PoseCues {
             case ActionRecord.HEADED -> Cue.HEADER;
             case ActionRecord.THROWN -> keeper ? Cue.THROW : Cue.NONE; // a throw-in comes with its law record
             case ActionRecord.CAUGHT -> keeper ? (wide ? Cue.DIVE : Cue.CATCH) : Cue.NONE;
-            case ActionRecord.PARRIED -> keeper ? (wide ? Cue.DIVE : Cue.PUNCH) : Cue.NONE;
+            case ActionRecord.PARRIED -> keeper ? (wide ? Cue.PARRY : Cue.PUNCH) : Cue.NONE;
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
             case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : shortPass(r) && !keeper ? Cue.PASS : Cue.NONE;
             case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;

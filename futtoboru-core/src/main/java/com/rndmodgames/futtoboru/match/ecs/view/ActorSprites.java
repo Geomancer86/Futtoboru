@@ -124,6 +124,8 @@ public interface ActorSprites {
         public double cueHeading = Double.NaN;
         /** A kick is armed with the ball at his feet (wind-up), and he is stumbling (not yet down). */
         public boolean windup, stumble;
+        /** VIEW-DIVE: the keeper is in the air of a dive / on the ground after it (the sim's dive state, read only). */
+        public boolean diving, dived;
         /** D-02: anticipation frame from an armed intent or the ball's flight (view-side). */
         public PoseCues.Anticipation anticipation = PoseCues.Anticipation.NONE;
         /** ANIM-01: his side just conceded (view moment); the keeper is holding the ball in his hands. */
