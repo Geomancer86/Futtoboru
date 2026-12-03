@@ -1,0 +1,124 @@
+[
+  {
+    "id": "history-league-table-1894-95-first",
+    "kind": "other",
+    "date": "1895",
+    "clubs": [
+      "sunderland",
+      "everton",
+      "aston-villa",
+      "preston-north-end",
+      "blackburn-rovers",
+      "sheffield-united",
+      "nottingham-forest",
+      "sheffield-wednesday",
+      "burnley",
+      "bolton-wanderers",
+      "wolverhampton-wanderers",
+      "small-heath",
+      "west-bromwich-albion",
+      "stoke",
+      "derby-county",
+      "liverpool"
+    ],
+    "summary": "Final 1894-95 First Division table (position, club, points): 1 sunderland 47; 2 everton 42; 3 aston-villa 39; 4 preston-north-end 35; 5 blackburn-rovers 32; 6 sheffield-united 32; 7 nottingham-forest 31; 8 sheffield-wednesday 28; 9 burnley 26; 10 bolton-wanderers 25; 11 wolverhampton-wanderers 25; 12 small-heath 25; 13 west-bromwich-albion 24; 14 stoke 24; 15 derby-county 23; 16 liverpool 22. Champions: Sunderland. Equal points are split by goal average on the page (Wolverhampton Wanderers and Bolton on 25: Bolton 10th, Wolves 11th, Small Heath 12th).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://www.stevesfootballstats.uk/football_league_division_one_1894-95.html"
+    ],
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-league-table-1894-95-second",
+    "kind": "other",
+    "date": "1895",
+    "clubs": [
+      "bury",
+      "notts-county",
+      "newton-heath",
+      "leicester-fosse",
+      "grimsby-town",
+      "darwen",
+      "burton-wanderers",
+      "royal-arsenal",
+      "ardwick",
+      "newcastle-united",
+      "burton-swifts",
+      "rotherham-town",
+      "lincoln-city",
+      "walsall",
+      "burslem-port-vale",
+      "crewe-alexandra"
+    ],
+    "summary": "Final 1894-95 Second Division table (position, club, points): 1 bury 48; 2 notts-county 39; 3 newton-heath 38; 4 leicester-fosse 38; 5 grimsby-town 37; 6 darwen 36; 7 burton-wanderers 35; 8 royal-arsenal 34; 9 ardwick 31; 10 newcastle-united 27; 11 burton-swifts 25; 12 rotherham-town 24; 13 lincoln-city 20; 14 walsall 20; 15 burslem-port-vale 18; 16 crewe-alexandra 10. Champions: Bury. Ardwick are the page's Manchester City.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Reference only (D17). Lincoln City (13th) and Walsall Town Swifts (14th) finished level on 20 points; both faced re-election."
+  },
+  {
+    "id": "history-fa-cup-final-1894-95",
+    "kind": "other",
+    "date": "1895-04-20",
+    "clubs": [
+      "aston-villa",
+      "west-bromwich-albion"
+    ],
+    "summary": "1895 FA Cup final: Aston Villa 1-0 West Bromwich Albion, Crystal Palace, London, 1895-04-20 (42,560; referee J Lewis; Bob Chatt scored after about a minute). Villa's second FA Cup.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
+    ],
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-test-match-1895-bury-liverpool",
+    "kind": "other",
+    "date": "1895-04-27",
+    "clubs": [
+      "bury",
+      "liverpool"
+    ],
+    "summary": "Test match 1895-04-27, Ewood Park, Blackburn (5,000): Bury (Second Division champions) 1-0 Liverpool (16th in the First). Bury promoted; Liverpool relegated.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match; scorer Millar (32') is on the Liverpool season page (see era event press-1895-test-match-bury-liverpool)."
+  },
+  {
+    "id": "history-test-match-1895-derby-county-notts-county",
+    "kind": "other",
+    "date": "1895-04-27",
+    "clubs": [
+      "derby-county",
+      "notts-county"
+    ],
+    "summary": "Test match 1895-04-27, Filbert Street, Leicester (8,000): Derby County (15th in the First) 2-1 Notts County (2nd in the Second). Derby stayed in the First Division; Notts County stayed in the Second.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match."
+  },
+  {
+    "id": "history-test-match-1895-stoke-newton-heath",
+    "kind": "other",
+    "date": "1895-04-27",
+    "clubs": [
+      "stoke",
+      "newton-heath"
+    ],
+    "summary": "Test match 1895-04-27, Athletic Ground (10,000; the Newton Heath season page says 'Vale Park', an anachronism): Stoke (14th in the First) 3-0 Newton Heath (3rd in the Second). Stoke stayed in the First Division; Newton Heath stayed in the Second.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Reference only (D17). Test match; venue unresolved (see era event press-1895-test-match-stoke-newton-heath)."
+  }
+]
