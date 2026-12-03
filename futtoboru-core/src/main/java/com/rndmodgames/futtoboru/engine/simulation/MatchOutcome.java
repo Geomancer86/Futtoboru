@@ -24,7 +24,8 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
  * record; null when nothing was decided about a hurt man (the match keeps its record).
  *
  * MATCH-04: the instant result gives the toss ({@code toss}: who won it, the ends he chose and the wind), stored on
- * the match for the report and the feed; null from an engine without one.
+ * the match for the report and the feed; null from an engine without one. ECS-WIND: the ECS adapter gives the same
+ * draw, and the engine plays the ends and the wind it names.
  *
  * E-19d: the ECS engine names the clock it played at ({@code tickProfile}, {@code TickProfile.encode} form; null for
  * the instant result), saved on the match so "watch again" replays at that rate.

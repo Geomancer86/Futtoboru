@@ -16,8 +16,8 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
  *
  * <p>MATCH-04: the wind of the day, drawn on its own stream {@code root.fork("wind:" + date + ":" + ground)} so the
  * surface and wetness draws are the same as before it existed. A wind down the ground favours the side with it in
- * each half of the instant result ({@link #windEdge}); a wind across it favours neither. The ECS engine reads only
- * surface and wetness.
+ * each half of the instant result ({@link #windEdge}); a wind across it favours neither. ECS-WIND: the ECS engine
+ * blows the ball in flight with it ({@code EcsMatchEngineAdapter.windOf}).
  *
  * @param surface    state of the turf
  * @param wetness    {@link PitchConditions} scale, 0 dry .. 0.8 waterlogged
