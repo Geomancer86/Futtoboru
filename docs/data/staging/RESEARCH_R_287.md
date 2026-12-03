@@ -31,3 +31,14 @@
 
 ## Sources (fetch tool)
 en.wikipedia.org season pages (UEFA Champions League group stage and knockout phase pages, final pages, Super Cup pages, UEFA Euro 2012 group, knockout, qualifying, play-off and squads pages, league season pages: URLs in each event's `sources`); query.wikidata.org SPARQL (batches under 2000 characters).
+
+## Fold (R-287, 2026-12-02)
+- `incoming/R-287/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 113 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 114 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2010-11/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2011-12/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2012-13/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2013-14/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2014-15/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
