@@ -244,9 +244,10 @@ class MatchWorldTest {
      * CAL-01b (ecs-0.12): rating offset, shot range, away noise (CAL-01b re-pinned only EcsPlayGoldenTest; FIX-RED this);
      * FIX-CORNERS (ecs-0.13): body blocks, parry off the contact point, shot range 26.5 m; FIX-DEADBALL (ecs-0.14):
      * clearances land in play, throw-ins out of the own corner; E-19d (ecs-0.15): shot weight 1.4 to 1.45 (the 30 Hz
-     * clock back in the draw band; the clock itself changes no bit at 30 Hz).
+     * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
+     * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x472e6a1ca9689c01L; // E-21-PUSH (ecs-0.17): men on the ground are not shoved
+    static final long GOLDEN_SHORT_PLAY = 0x509049221cffae45L; // FIX-CAL-DRAWS (ecs-0.18): shot weight 1.45 to 1.5
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

@@ -98,8 +98,12 @@ public final class AiParams {
      * own goal line, nor further back than this from where it is taken in his own half, m.
      */
     public double clearLandMarginM = 25, throwOwnLineMarginM = 20, throwBackM = 3;
-    /** Utility weights (before style). E-19d: wShot 1.4 -> 1.45 (placeholder D30): the 30 Hz clock back in the draw band. */
-    public double wShot = 1.45, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
+    /**
+     * Utility weights (before style). E-19d: wShot 1.4 -> 1.45 (placeholder D30): the 30 Hz clock back in the draw band.
+     * FIX-CAL-DRAWS: 1.45 -> 1.5 (placeholder D30): E-21-PUSH (men on the ground block runners) cost the 30 Hz clock
+     * ~0.1 goals a game and pushed draws to 21.2 % (band 13-21); 1.5 gives 4.48 goals, 18.9 % draws.
+     */
+    public double wShot = 1.5, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
     /** Style multipliers on dribbling and on passing (dribbling side / combination side). */
     public double dribbleStyleDribbling = 1.35, dribbleStyleCombination = 0.95;
     public double passStyleDribbling = 0.80, passStyleCombination = 1.30;

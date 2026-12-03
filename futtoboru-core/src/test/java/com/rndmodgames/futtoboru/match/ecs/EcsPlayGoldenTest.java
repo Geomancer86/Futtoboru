@@ -26,6 +26,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * profile itself moves no bit at 30 Hz); dry m1 now 3-4, wet m2 3-1.
  * Re-pinned by E-21-PUSH (ecs-0.17): a man on the ground (knocked down, or injured off until helped off beyond the
  * touchline after 20 s) is not shoved, runners are stopped by him or steer round him; dry m1 now 2-3, wet m2 4-3.
+ * Re-pinned by FIX-CAL-DRAWS (ecs-0.18): shot weight 1.45 to 1.5 puts the 30 Hz clock back in the draw band after
+ * E-21-PUSH (21.2 % to 18.9 % draws); dry m1 now 3-4, wet m2 4-0.
  * Before: FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
  * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
  * Before: CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
@@ -34,8 +36,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0xb5fa4f438f0eb69eL;
-    static final long GOLDEN_PLAY_RAIN = 0x814830deb1d7e5a6L;
+    static final long GOLDEN_PLAY_DRY = 0x6b5eda80ffc22bc7L;
+    static final long GOLDEN_PLAY_RAIN = 0xeabf74b54653bf89L;
 
     @Test
     void playIsDeterministicAndPinnedByAGoldenHash() {
