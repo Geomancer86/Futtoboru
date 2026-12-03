@@ -207,6 +207,149 @@
         "https://en.wikipedia.org/wiki/Old_St_Paul%27s_F.C.",
         "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
       ]
+    },
+    "gimnastico-futbol-club-valencia": {
+      "hook": "El club azulgrana de Valencia, fundado en 1909 en un patronato católico de obreros, que se fusionó con el Levante en 1939.",
+      "history": [
+        "El Gimnástico nació el 7 de septiembre de 1909 dentro del Patronato de la Juventud Obrera, jugó en el Parque de la Pechina y en el Campo de la Soledad y hacia 1917-18 era el club principal de Valencia. Se proclamó primer campeón regional en 1919 y ganó el título en 1920-21.",
+        "Desde 1925 jugó en el Estadio de Vallejo, pasó cinco temporadas en Tercera y dos en Segunda (cuarto en 1935-36), y en 1939 se fusionó con el Levante FC en la Unión Deportiva Levante-Gimnástico, origen del Levante UD."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gimn%C3%A1stico_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+      ]
+    },
+    "petone-fc": {
+      "hook": "El club de Petone, en Lower Hutt, los Settlers, campeón de la Chatham Cup en 1928, 1930 y 1949.",
+      "history": [
+        "El Petone se fundó a finales de la década de 1890 (1898 según la ficha) y desciende de un Petone United que jugó desde 1889 y cerró en 1895. Ganó la Chatham Cup, el trofeo nacional de eliminatorias de Nueva Zelanda, en 1928, 1930 y 1949.",
+        "Los Settlers juegan en Memorial Park, en Petone, adoptaron el nombre Petone Football Club en 2009 y ganaron la Central League en 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Petone_FC",
+        "https://en.wikipedia.org/wiki/Chatham_Cup"
+      ]
+    },
+    "waterside-karori": {
+      "hook": "El club de los estibadores de Wellington, fundado en 1921, que ganó tres Chatham Cup seguidas desde 1938.",
+      "history": [
+        "El Waterside fue fundado en 1921 por estibadores de Kaiwharawhara y ganó la Chatham Cup, el trofeo nacional de eliminatorias de Nueva Zelanda, en 1938, 1939, 1940 y 1947, vistiendo de blanco y negro. En 1978 pasó a llamarse Columbus Waterside.",
+        "En 1987 el Waterside se unió al Karori Swifts, un club nacido en 1894 como Wellington Swifts, para formar el Waterside Karori, que juega en Karori Park."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waterside_Karori",
+        "https://en.wikipedia.org/wiki/Chatham_Cup"
+      ]
+    },
+    "dalhousie-athletic-club": {
+      "hook": "Un club del Maidan de Calcuta que empezó como Trades Club y ganó el IFA Shield en 1897 y 1905.",
+      "history": [
+        "El Dalhousie Athletic Club empezó como el Trades Club de Calcuta (1874 o 1878, las fuentes difieren) y tomó el nombre Dalhousie hacia 1880. Juega desde una carpa del Maidan y ganó la Trades Cup en 1889.",
+        "Ganó el IFA Shield en 1897 y 1905 y la liga de Calcuta en 1910, 1921, 1928 y 1929, y perdió cinco finales del Shield."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalhousie_AC",
+        "https://en.wikipedia.org/wiki/IFA_Shield"
+      ]
+    },
+    "calcutta-customs-club": {
+      "hook": "El club de fútbol de la aduana de Calcuta, formado en 1892, cuatro veces derrotado en la final del IFA Shield.",
+      "history": [
+        "El Calcutta Customs Club se fundó en 1892 como club deportivo de la aduana de Calcuta. Llegó cuatro veces a la final del IFA Shield, en 1908, 1909, 1915 y 1939, y nunca la ganó.",
+        "Pertenece a la aduana de Kolkata, sigue en la liga de fútbol de Calcuta y es más conocido por sus títulos de hockey."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcutta_Customs_Club",
+        "https://en.wikipedia.org/wiki/IFA_Shield"
+      ]
+    },
+    "breslauer-sc-08": {
+      "hook": "Un club de Breslau fundado en 1908 que llegó a las semifinales del campeonato alemán de 1929 antes de fusionarse en 1933 con los Sportfreunde.",
+      "history": [
+        "El Breslauer SC 08 se fundó en 1908 y jugaba en el campo de la Roonstrasse. Ganó el título del sudeste de Alemania en 1926 y 1928 y llegó varias veces a la fase nacional; en 1925 cayó en los cuartos de final ante el 1. FC Nürnberg.",
+        "En 1929 venció 4-3 al Bayern de Múnich y cayó ante el SpVgg Fürth en semifinales. En 1933 se fusionó con el Vereinigte Breslauer Sportfreunde para formar el Breslauer SpVg 02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Breslauer_SC_08",
+        "https://en.wikipedia.org/wiki/1925_German_football_championship"
+      ]
+    },
+    "hyderabad-city-police-fc": {
+      "hook": "El equipo de la policía de Hyderabad, fundado en 1939, los City Afghans, que dominó las copas indias en los años cincuenta.",
+      "history": [
+        "El Hyderabad City Police FC se fundó en 1939 bajo la policía del Nizam y ganó la Madura Cup en 1947. En los años cincuenta se llevó la Durand Cup (1950-51, 1954 y 1957-58 según la página del club) y nueve veces la Rovers Cup.",
+        "Más tarde jugó como Andhra Pradesh Police y volvió a ganar la Durand Cup en 1961."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyderabad_City_Police_FC",
+        "https://en.wikipedia.org/wiki/Durand_Cup"
+      ]
+    },
+    "1-fc-lok-stendal": {
+      "hook": "Los ferroviarios de Stendal, quince temporadas en la Oberliga de Alemania Oriental y finalistas de la Copa FDGB de 1966.",
+      "history": [
+        "La BSG Lokomotive Stendal surgió del equipo Eintracht formado en 1949 con los conjuntos de la Reichsbahn y del RAW y jugaba en el Stadion am Hölzchen. Pasó quince temporadas en la Oberliga de Alemania Oriental entre 1949 y 1968 y fue cuarta en 1956.",
+        "Perdió la final de la Copa FDGB de 1966 por 1-0 ante la BSG Chemie Leipzig. Después de 1990 el club se refundó como FSV Lok Altmark y en 2002 pasó a ser el 1. FC Lok Stendal, de rojo y negro."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal",
+        "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1950/51"
+      ]
+    },
+    "club-union-callao": {
+      "hook": "Un club del Callao fundado en 1908, los Canarios, que fue último en sus tres temporadas de Primera peruana en los años cincuenta.",
+      "history": [
+        "El Unión Callao se fundó en 1908 y en 1942 compró la categoría deportiva del Sportivo Águila para entrar en las ligas regionales de Lima y Callao. Ganó el título regional de 1945 y la Segunda División en 1950, 1952 y 1954.",
+        "Jugó la Primera División en 1951, 1953 y 1955 y terminó último en las tres. Descendido en 1955, se apagó en las ligas del Callao y dejó de competir oficialmente tras 1963."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uni%C3%B3n_Callao",
+        "https://en.wikipedia.org/wiki/1951_Peruvian_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "sc-westfalia-herne": {
+      "hook": "El club de Herne fundado en 1904 que ganó el título de Alemania Occidental en 1959 y jugó la fase final del campeonato alemán.",
+      "history": [
+        "El Westfalia Herne se fundó el 13 de junio de 1904 en una sala del castillo de Strünkede y jugó en la Gauliga Westfalen en los años treinta. Vestido de azul y blanco desde 1914, fue campeón de Alemania Occidental (Oberliga West) en 1959.",
+        "En la fase final del campeonato alemán de 1958-59, con sus partidos como local en Dortmund, venció 3-1 al Hamburger SV. Un escándalo fiscal de su patrocinador Goldin le costó la licencia en 1979."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/Westfalia_Herne",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
+      ]
+    },
+    "sportivo-villa-urquiza": {
+      "hook": "Un club de barrio de Buenos Aires fundado en 1916 que jugó la Primera desde 1923 y pasó a ser General San Martín en 1925.",
+      "history": [
+        "El Sportivo Villa Urquiza se fundó el 1 de julio de 1916 y ascendió de la Segunda a la Primera División en 1922, cuando se anularon las divisiones antiguas. Debutó en primera el 11 de marzo de 1923 contra el Palermo.",
+        "En 1925 se fusionó con el Club General San Martín y siguió con ese nombre, descendió en 1926 y se desafilió de la AFA en 1935."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sportivo_Villa_Urquiza",
+        "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "new-bedford-whalers": {
+      "hook": "El club de fútbol de New Bedford fundado en 1913, revivido dos veces, que ganó la American Soccer League en la primavera de 1932.",
+      "history": [
+        "El New Bedford F.C. se fundó en septiembre de 1913 y adoptó el nombre Whalers en 1915; ganó la liga del sur de Nueva Inglaterra en 1914-15 y 1916-17. Un segundo equipo, formado en 1924 por antiguos hombres del Fall River Rovers, fue segundo en la American Soccer League en 1925-26 y 1927-28.",
+        "Se fusionó con el Fall River F.C. en abril de 1931; el nombre Whalers se recuperó ese otoño bajo el dueño Sam Mark y ganó el título de la ASL y la National Challenge Cup en la primavera de 1932, antes de disolverse durante la temporada de otoño."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Bedford_Whalers",
+        "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+      ]
+    },
+    "once-deportivo-de-manizales": {
+      "hook": "Un club de Manizales de 1948, uno de los diez fundadores del fútbol profesional colombiano, que se fusionó con el Once Caldas en 1961.",
+      "history": [
+        "El Once Deportivo se fundó en Manizales en 1948 y fue uno de los diez clubes que iniciaron el campeonato profesional. Jugó cuatro temporadas en primera, de 1948 a 1951, con tres novenos puestos, y su campo era el Estadio Fernando Londoño Londoño.",
+        "Dejó la primera división tras 1951 y, según su artículo en español, se fusionó en 1961 con el Deportes Caldas para formar el Once Caldas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Once_Deportivo_de_Manizales",
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+      ]
     }
   },
   "person": {}
