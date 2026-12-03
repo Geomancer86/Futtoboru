@@ -130,6 +130,28 @@
     "https://en.wikipedia.org/wiki/Oryx_Douala",
     "https://en.wikipedia.org/wiki/Cameroonian_Premier_League"
    ]
+  },
+  "etoile-du-congo": {
+   "hook": "The Brazzaville club that grew from a mission team called Renaissance, ten times Congolese champion by 2001.",
+   "history": [
+    "Etoile du Congo began as a team called Renaissance in the Federation Athletique Congolaise, a league run by Catholic missionaries, and played at the mission's Eboue stadium. It won the Brazzaville city championship every year from 1945 to 1950, led by captain Dominique Sombo.",
+    "In 1951 unpaid players asked to leave the mission; after threats of a boycott the colonial administrators agreed, and the team won another city title and its independence from the federation as L'Etoile. It won the national league in 1967, 1978-80, 1983, 1985, 1987, 1989, 2000 and 2001."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%89toile_du_Congo",
+    "https://en.wikipedia.org/wiki/Congo_Premier_League"
+   ]
+  },
+  "green-buffaloes": {
+   "hook": "The Zambian Army's club of Lusaka, champions six times between 1973 and 1981.",
+   "history": [
+    "Green Buffaloes was founded in 1965 as the Zambian Army Football Club, an association football extension of the army, and plays at the Independence Stadium in Lusaka. The page does not date its change of name.",
+    "It won the league in 1973, 1974, 1975, 1977, 1979 and 1981, three of them in a row, and completed a domestic treble in 1975 and 1979. The page says it dominated Zambian football from the early 1970s into the late 1990s."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Green_Buffaloes_F.C.",
+    "https://en.wikipedia.org/wiki/Zambian_Premier_League"
+   ]
   }
  },
  "person": {}

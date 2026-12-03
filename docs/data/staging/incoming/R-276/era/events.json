@@ -408,6 +408,438 @@
   "notes": "R-276: African Cup Winners' Cup 2002 final, second leg: Asante Kotoko 2-1 Wydad AC, 8 December 2002, Kumasi Stadium, attendance 60,000, referee Gamal Al-Ghandour (Egypt). Goals: Ansah 54', Osei 86' (Kotoko); Talha 73' (Wydad). Aggregate 2-2, Wydad Casablanca won on away goals (as printed). Line-ups not printed."
  },
  {
+  "id": "press-1966-1211-african-cup-of-champions-clubs-1966-final-first-leg-real-bamako-stade-d-abidjan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-11",
+  "effective": "1966-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1211-african-cup-of-champions-clubs-1966-final-first-leg-real-bamako-stade-d-abidjan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1966 final, first leg: Real Bamako 3-1 Stade d'Abidjan, 11 December 1966, Stade Omnisports (now Stade Modibo Keita), Bamako, attendance 30,000. Scorers printed as Keita 57' (penalty), Nani 77', Peters 1' without the page saying for which side; referee and line-ups not printed."
+ },
+ {
+  "id": "press-1966-1225-african-cup-of-champions-clubs-1966-final-second-leg-stade-d-abidjan-real-bamako",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-25",
+  "effective": "1966-12-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1225-african-cup-of-champions-clubs-1966-final-second-leg-stade-d-abidjan-real-bamako",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1966 final, second leg: Stade d'Abidjan 4-1 Real Bamako after extra time, 25 December 1966, Stade Felix Houphouet-Boigny, Abidjan, attendance 40,000. Scorers printed as Dehi 15' and 26', Peters 75', Blezeri 117', Ballani (minute shown as '?') without sides. Stade d'Abidjan won 5-4 on aggregate, their first title. Referee and line-ups not printed."
+ },
+ {
+  "id": "press-1967-1119-african-cup-of-champions-clubs-1967-final-first-leg-asante-kotoko-tp-englebert",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-11-19",
+  "effective": "1967-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-1119-african-cup-of-champions-clubs-1967-final-first-leg-asante-kotoko-tp-englebert",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1967 final, first leg: Asante Kotoko 1-1 TP Englebert, 19 November 1967, Kumasi Stadium. Scorers, attendance, referee and line-ups not printed."
+ },
+ {
+  "id": "press-1967-1126-african-cup-of-champions-clubs-1967-final-second-leg-tp-englebert-asante-kotoko",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-11-26",
+  "effective": "1967-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-1126-african-cup-of-champions-clubs-1967-final-second-leg-tp-englebert-asante-kotoko",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1967 final, second leg: TP Englebert 2-2 Asante Kotoko after extra time, 26 November 1967, 20 May Stadium, Kinshasa, referee Sendi (Uganda). Scorers printed as Kabeya, Kalala (penalty), O. Kofi, Kofi Pare, without sides. Aggregate 3-3, a replay required; set for 27 December 1967 at Stade Akwa, Douala (a footnote says Yaounde), cancelled when Asante Kotoko did not appear, apparently because the Ghanaian FA had not told them; TP Englebert declared champions. A footnote adds that the referee had planned to draw lots after extra time but CAF's secretary-general required a third match."
+ },
+ {
+  "id": "press-1969-0316-african-cup-of-champions-clubs-1968-final-first-leg-tp-englebert-etoile-filante",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-03-16",
+  "effective": "1969-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0316-african-cup-of-champions-clubs-1968-final-first-leg-tp-englebert-etoile-filante",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1968 final, first leg: TP Englebert 5-0 Etoile Filante (Lome), 16 March 1969, 20 May Stadium, Kinshasa. Goals: Kalala 3' and 75', Kalonzo 40', Tshinabu 46' and 57'. Attendance, referee and line-ups not printed."
+ },
+ {
+  "id": "press-1969-0330-african-cup-of-champions-clubs-1968-final-second-leg-etoile-filante-tp-englebert",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-03-30",
+  "effective": "1969-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "togo",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0330-african-cup-of-champions-clubs-1968-final-second-leg-etoile-filante-tp-englebert",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1968 final, second leg: Etoile Filante (Lome) 4-1 TP Englebert, 30 March 1969, Stade General Eyadema, Lome. Goals: Docteur Kaolo (2), Ananou (2) and Kalonzo (1) as printed, minutes and sides not separated. TP Englebert won 6-4 on aggregate, their second title. Attendance, referee and line-ups not printed."
+ },
+ {
+  "id": "press-1969-1222-african-cup-of-champions-clubs-1969-final-first-leg-tp-englebert-ismaily",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-12-22",
+  "effective": "1969-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-1222-african-cup-of-champions-clubs-1969-final-first-leg-tp-englebert-ismaily",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1969 final, first leg: TP Englebert 2-2 Ismaily (United Arab Republic), 22 December 1969, 20 May Stadium, Kinshasa, attendance 80,000, referee Stanislas Kamdem (Cameroon). Goals: Tshinabu 8' (penalty), Mulenda 42' (Englebert); Abdel-Razak 9', El-Sennari 11' (Ismaily). Line-ups not printed."
+ },
+ {
+  "id": "press-1970-0109-african-cup-of-champions-clubs-1969-final-second-leg-ismaily-tp-englebert",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-01-09",
+  "effective": "1970-01-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0109-african-cup-of-champions-clubs-1969-final-second-leg-ismaily-tp-englebert",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1969 final, second leg: Ismaily 3-1 TP Englebert, 9 January 1970, Naser Stadium, Cairo, attendance 130,000, referee Tsimba (Ethiopia). Goals: Abo Greisha 31', Abdel-Razak 70' (penalty) and 88' (Ismaily); Kalonzo 52' (Englebert). Ismaily won 5-3 on aggregate. Line-ups not printed."
+ },
+ {
+  "id": "press-1971-0110-african-cup-of-champions-clubs-1970-final-first-leg-asante-kotoko-tp-englebert",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-01-10",
+  "effective": "1971-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0110-african-cup-of-champions-clubs-1970-final-first-leg-asante-kotoko-tp-englebert",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1970 final, first leg: Asante Kotoko 1-1 TP Englebert, 10 January 1971, Kumasi Stadium. Goals: Gariba 34' (Kotoko); Kalala 50' (Englebert), sides inferred by the page's tables. Attendance, referee and line-ups not printed."
+ },
+ {
+  "id": "press-1971-0124-african-cup-of-champions-clubs-1970-final-second-leg-tp-englebert-asante-kotoko",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-01-24",
+  "effective": "1971-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0124-african-cup-of-champions-clubs-1970-final-second-leg-tp-englebert-asante-kotoko",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-276: African Cup of Champions Clubs 1970 final, second leg: TP Englebert 1-2 Asante Kotoko, 24 January 1971, 20 May Stadium, Kinshasa. Goals: Tshinabu 19' (Englebert); Gariba 12' and Jabir 80' (Kotoko). Asante Kotoko won 3-2 on aggregate. Attendance, referee and line-ups not printed."
+ },
+ {
+  "id": "press-1999-1127-caf-champions-league-1999-final-first-leg-raja-casablanca-es-tunis",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-27",
+  "effective": "1999-11-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1127-caf-champions-league-1999-final-first-leg-raja-casablanca-es-tunis",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_CAF_Champions_League"
+  ],
+  "notes": "R-276: 1999 CAF Champions League final, first leg: Raja Casablanca 0-0 ES Tunis, 27 November 1999, Stade Pere Jego, Casablanca, attendance 10,000, referee Mathabella Petros (South Africa). Line-ups not printed."
+ },
+ {
+  "id": "press-1999-1212-caf-champions-league-1999-final-second-leg-es-tunis-raja-casablanca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-12",
+  "effective": "1999-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1212-caf-champions-league-1999-final-second-leg-es-tunis-raja-casablanca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_CAF_Champions_League"
+  ],
+  "notes": "R-276: 1999 CAF Champions League final, second leg: ES Tunis 0-0 Raja Casablanca, 12 December 1999, Stade El Menzah, Tunis, attendance 50,000, referee Manuel Monteiro Duarte (Cape Verde). Raja won 4-3 on penalties: scored Khoubache, El Karkouri, Aboub, El Himer, missed Safri; ES Tunis scored Badra, Gabsi, Chihi, missed Kanzari and El Ouaer. Line-ups not printed."
+ },
+ {
+  "id": "press-2000-1202-caf-champions-league-2000-final-first-leg-es-tunis-hearts-of-oak",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-02",
+  "effective": "2000-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1202-caf-champions-league-2000-final-first-leg-es-tunis-hearts-of-oak",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2000 CAF Champions League final, first leg: ES Tunis 1-2 Hearts of Oak, 2 December 2000, Stade El Menzah, Tunis, attendance 30,000, referee Lim Kee Chong (Mauritius). Goals: Zitouni 36' (ES Tunis); Addo 52', Kuffour 79' (Hearts of Oak). Line-ups not printed."
+ },
+ {
+  "id": "press-2000-1217-caf-champions-league-2000-final-second-leg-hearts-of-oak-es-tunis",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-17",
+  "effective": "2000-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1217-caf-champions-league-2000-final-second-leg-hearts-of-oak-es-tunis",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2000 CAF Champions League final, second leg: Hearts of Oak v ES Tunis, 17 December 2000, Ohene Djan Stadium, Accra, attendance 45,000, referee Robin Williams (South Africa). The page prints the score as 3-11 while its scorers list Kuffour 83' and 89' and Addo 90' (Hearts of Oak) and Gabsi 18' (ES Tunis), i.e. 3-1; a footnote says the match was interrupted at 75' with ES Tunis leading 1-0. Hearts of Oak won on aggregate (the R-251 event gives 5-2). Line-ups not printed."
+ },
+ {
+  "id": "press-2001-1208-caf-champions-league-2001-final-first-leg-mamelodi-sundowns-al-ahly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-08",
+  "effective": "2001-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1208-caf-champions-league-2001-final-first-leg-mamelodi-sundowns-al-ahly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2001 CAF Champions League final, first leg: Mamelodi Sundowns 1-1 Al Ahly, 8 December 2001, Loftus Versfeld Stadium, Pretoria, attendance 5,000, referee Coffi Codjia (Benin). Goals: Kampamba 26' (Sundowns); Abdel Hafeez 58' (Al Ahly). Line-ups not printed."
+ },
+ {
+  "id": "press-2001-1221-caf-champions-league-2001-final-second-leg-al-ahly-mamelodi-sundowns",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-21",
+  "effective": "2001-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1221-caf-champions-league-2001-final-second-leg-al-ahly-mamelodi-sundowns",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2001 CAF Champions League final, second leg: Al Ahly 3-0 Mamelodi Sundowns, 21 December 2001, Cairo International Stadium, attendance 75,000, referee Abderrahim El Arjoun (Morocco). Goals: Bebo 37' (penalty), 45' and 90'. Al Ahly won 4-1 on aggregate. Line-ups not printed."
+ },
+ {
+  "id": "press-2002-1130-caf-champions-league-2002-final-first-leg-raja-casablanca-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-11-30",
+  "effective": "2002-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1130-caf-champions-league-2002-final-first-leg-raja-casablanca-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2002 CAF Champions League final, first leg: Raja Casablanca 0-0 Zamalek, 30 November 2002, Stade Mohamed V, Casablanca, attendance 60,000, referee Falla N'Doye (Senegal). Line-ups not printed."
+ },
+ {
+  "id": "press-2002-1213-caf-champions-league-2002-final-second-leg-zamalek-raja-casablanca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-13",
+  "effective": "2002-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1213-caf-champions-league-2002-final-second-leg-zamalek-raja-casablanca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CAF_Champions_League"
+  ],
+  "notes": "R-276: 2002 CAF Champions League final, second leg: Zamalek 1-0 Raja Casablanca, 13 December 2002 (19:00 UTC+2), Cairo International Stadium, attendance 67,310, referee Al-Shelmani (Libya). Goal: Abdel Hamid 45+4'. Zamalek won 1-0 on aggregate. Line-ups not printed."
+ },
+ {
   "id": "press-1961-cameroon-championnat-1961-oryx-douala",
   "kind": "authority",
   "authority": "press",

@@ -61,6 +61,46 @@
  },
  {
   "kind": "club",
+  "id": "orlando-pirates",
+  "field": "notes",
+  "old": "R-237: Soweto club; African Cup of Champions Clubs winners 1995 (R-237). Ground printed as Orlando Amstel Arena (37,313 in the infobox) while the text says Orlando Stadium.",
+  "new": "R-237: Soweto club; African Cup of Champions Clubs winners 1995 (R-237). Ground printed as Orlando Amstel Arena (37,313 in the infobox) while the text says Orlando Stadium. R-276: Soweto club; infobox founded 1937 as Orlando Boys Club, co-founded by James Mpanza, while the Early years section says the original club was formed in 1934 by teenagers at the Orlando Boys Club and credits Andries Mkhwanazi ('Pele Pele') with the football club's formation in 1937; Bethuel Mokgosinyane, first president, bought the first kit in 1940; Andrew Bassie suggested the name Orlando Pirates; first Soweto derby v Kaizer Chiefs 24 January 1971. Titles to 2002 as printed: NPSL 1971, 1973, 1975, 1976; NSL 1994; Premiership 2000-01; knockout cup 1973, 1974, 1975, 1980, 1988, 1996; Top Eight 1972, 1973, 1978, 1983, 1993, 1996, 2000; African Cup of Champions Clubs 1995 (v ASEC Mimosas; the page says fans claim the first southern African club to win it), CAF Super Cup 1996, Afro-Asian Club Championship runners-up 1996; Cup Winners' Cup semi-final 1999; record win 9-1 v Olympics FC (Bob Save Super Bowl, 7 March 1999). Orlando Amstel Arena 37,313 is the current figure. The page does not mention the 11 April 2001 Ellis Park disaster.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C."
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "mamelodi-sundowns",
+  "field": "notes",
+  "old": "R-245: Origins with young people of Marabastad, north-west of Pretoria's centre, in the early 1960s as Marabastad Sundowns (named after an amateur club of the 1940s); sold in 1969 by Ingle Singh to Dr Bonny Sebotsane and Dr Motsiri Itsweng and moved to Mamelodi; officially established and renamed Mamelodi Sundowns in 1970.",
+  "new": "R-245: Origins with young people of Marabastad, north-west of Pretoria's centre, in the early 1960s as Marabastad Sundowns (named after an amateur club of the 1940s); sold in 1969 by Ingle Singh to Dr Bonny Sebotsane and Dr Motsiri Itsweng and moved to Mamelodi; officially established and renamed Mamelodi Sundowns in 1970. R-276: Formed in the early 1960s in Marabastad (Pretoria) by local youngsters including Frank 'ABC' Motsepe, Roy Fischer, Ingle Singh and Bernard Hartze as Marabastad Sundowns, after a 1940s amateur club of that name; in 1969 Ingle 'Jinx' Singh sold it to Dr Bonny Sebotsane and Dr Motsiri Itsweng, it moved to Mamelodi and was officially established as Mamelodi Sundowns in 1970; mid-1980s kit like Brazil's, nickname 'the Brazilians'; Zola Mahobe took over in 1985; Standard Bank repossessed the club from Mahobe after his fraud conviction in 1988 and the Tsichlas family and Krok brothers bought it. League 1988, 1989-90, 1992-93, 1997-98, 1998-99, 1999-2000; Mainstay/Nedbank Cup 1986 (1-0 v Jomo Cosmos at Ellis Park) and 1998; Carling Knockout 1990 and 1999; MTN 8 1988, 1990; 1990 treble; first continental appearance 1994 (lost to AS Vita Club in the second round); 2001 CAF Champions League final lost 4-1 on aggregate to Al Ahly after beating Petro Atletico in the semi-final. Loftus Versfeld 51,762 (undated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamelodi_Sundowns_F.C."
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "as-vita-club",
+  "field": "notes",
+  "old": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text. R-195: founded 1 January 1935 in Kinshasa by Honore Essabe (rue Usoke 73) as Renaissance; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; African Cup of Champions Clubs 1973; league titles 1970 to 1973 and Coupe du Congo 1971 to 1973; home Stade Tata Raphael (60,000 on the page). Supplied eight men to the Zaire squad of 1974.",
+  "new": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text. R-195: founded 1 January 1935 in Kinshasa by Honore Essabe (rue Usoke 73) as Renaissance; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; African Cup of Champions Clubs 1973; league titles 1970 to 1973 and Coupe du Congo 1971 to 1973; home Stade Tata Raphael (60,000 on the page). Supplied eight men to the Zaire squad of 1974. R-276: Kinshasa club founded 1935 by Honore Essabe as Renaissance at 73 rue Usoke; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; omnisports club from 17 December 1976; Stade Tata Raphael (60,000, undated). African Cup of Champions Clubs 1973; finalist 1981; semi-final 1978; Cup Winners' Cup semi-final 1976. Linafoot 1970-73, 1975, 1977, 1980, 1988, 1993, 1997; Coupe du Congo 1971-73, 1975, 1977, 1981-83, 2001 (the competition pages differ on some years).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Vita_Club"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "dc-motema-pembe",
+  "field": "notes",
+  "old": "R-228: Kinshasa club; African Cup Winners' Cup winners 1994 (first title in the competition as printed).",
+  "new": "R-228: Kinshasa club; African Cup Winners' Cup winners 1994 (first title in the competition as printed). R-276: Kinshasa club founded 22 February 1936 by Rev. Father Raphael de la Kethulle de Ryhove, a Scheutist missionary, with players from the Sainte-Anne college (the intro calls it Falcon Daring, the history Daring de Bruxelles); red and yellow from 1936; CS Imana from 1949 (green and white assigned in the mid-1950s), Daring Club Motema Pembe from 1985; Stade Tata Raphael (60,000, undated), formerly Roi Baudouin Stadium (Daring beat Dragons 9-1). Linafoot 1963, 1964, 1974, 1978, 1989, 1994, 1996, 1998, 1999; Coupe du Congo 1964, 1974, 1978, 1984, 1985, 1990, 1991, 1993, 1994 (the competition pages list 1987, 1989, 1991, 1996, 2003); African Cup Winners' Cup 1994 (v Kenya Breweries), then lost the CAF Super Cup to Esperance; 1957: nine CS Imana players in the national tour of Belgium; 1965 first Congolese club in continental football (0-1 in Douala, 1-1 at home v Oryx Douala). The page's 1955 and 1956 national championships conflict with the Linafoot list.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/DC_Motema_Pembe"
+  ]
+ },
+ {
+  "kind": "club",
   "id": "power-dynamos-fc",
   "field": "founded",
   "new": 1971,
