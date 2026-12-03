@@ -35,3 +35,16 @@ Trabzonspor, Sturm Graz, Young Boys, Sparta Prague (other-language wikis not tri
 ## Next
 1. Wikidata births (same query shape) for the 12 clubs above; then `staging.py dedupe` after the fold.
 2. Trabzonspor/Sturm/YB/Sparta from tr/de/cs wikis.
+
+## Fold (R-377, 2026-12-03)
+- `incoming/R-377/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 580 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/2025-26/squads.json`: 18 new, 0 identical, 5 differing, 5 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `dorgeles-nene-2002` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `victor-osimhen-1998` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `dynamo-kyiv` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `paok-thessaloniki` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `rsc-anderlecht` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `union-saint-gilloise` differs from the top-level record (top-level kept, sources/notes merged)

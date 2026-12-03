@@ -10751,5 +10751,91 @@
     "sources": [],
     "notes": "PM (R-375): same name and same full birth date 1989-03-06; R-375 re-created a staged man under a date-suffixed id.",
     "applied": true
+  },
+  {
+    "keep": "viljami-sinisalo-1865",
+    "drop": "viljami-sinisalo-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "liam-scales-1865",
+    "drop": "liam-scales-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "dane-murray-1865",
+    "drop": "dane-murray-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "colby-donovan-1865",
+    "drop": "colby-donovan-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "luke-mccowan-1865",
+    "drop": "luke-mccowan-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "michel-ange-balikwisha-1865",
+    "drop": "michel-ange-balikwisha-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "callum-osmand-1865",
+    "drop": "callum-osmand-celtic-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "jefte-1865",
+    "drop": "jefte-rangers-1865",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-377 placeholder): same printed name, and the dated man is in the same club's 2022-26 squads; placeholder merged into the dated record.",
+    "applied": true
+  },
+  {
+    "keep": "tolu-arokodare-2000",
+    "drop": "tolu-arokodare-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wolverhampton_Wanderers_F.C._season",
+      "https://en.wikipedia.org/wiki/Tolu_Arokodare"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-11-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jesper-karlsson-1998",
+    "drop": "jesper-karlsson-fc-utrecht-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Utrecht_season",
+      "https://en.wikipedia.org/wiki/Jesper_Karlsson"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1998-07-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

@@ -947,3 +947,4 @@
 - 2026-12-03 · CLAIM · CAL-D · FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus
 - 2026-12-03 · CLAIM · ENG-NVN · n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11)
 - 2026-12-03 · MERGE · R-376 @ 9ab71322, folded trimmed (58 dated men; 419 orphan placeholders held, schema §10 national-side squads added for the producer); validate 0 errors; branch deleted (D49). CLAIM R-379 South American second divisions 2026.
+- 2026-12-03 · MERGE · R-377 @ 805bbe97, folded · 23 club squads 2025-26 (582 men); 10 dupes merged, 2 reversed dedupe rows removed; ages 0; validate 0 errors; branch deleted (D49). CLAIM R-380 births + skipped squads.
