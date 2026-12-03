@@ -1359,6 +1359,46 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Ypiranga_Futebol_Clube_(Erechim)"
       ]
+    },
+    "campo-grande-atletico-clube": {
+      "hook": "Clube da zona oeste do Rio de Janeiro, campeão da segunda divisão brasileira em 1982.",
+      "history": [
+        "O Campo Grande Atlético Clube vem do bairro de Campo Grande, na zona oeste do Rio de Janeiro. A página dá a fundação em 13 de junho de 1940 e a liga a um antigo Campo Grande Athletic Club, de 1908, extinto em meados da década de 1930. Joga no Estádio Ítalo Del Cima, inaugurado em abril de 1960.",
+        "Conquistou a Série B do Campeonato Brasileiro (então Taça de Prata) em 1982, ao vencer o CSA na partida decisiva, e disputou a primeira divisão em 1979 e 1983. Depois vieram reveses: rebaixamento em 2001, exclusão do campeonato estadual em 2012 por dívidas e uma licença de competição em 2015. Seu grande rival é o Bangu."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campo_Grande_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "goytacaz-futebol-clube": {
+      "hook": "O clube azul e branco de Campos dos Goytacazes, cinco vezes campeão fluminense.",
+      "history": [
+        "O Goytacaz Futebol Clube foi fundado em 20 de agosto de 1912 em Campos dos Goytacazes, no interior do estado do Rio de Janeiro, após uma disputa entre remadores da Natação de Regatas Campista. Joga de azul e branco no Estádio Ary de Oliveira e Souza, o Aryzão, aberto em 9 de janeiro de 1938.",
+        "O clube venceu o Campeonato Fluminense em 1955, 1963, 1966, 1967 e 1978 e o Campeonato Campista vinte vezes entre 1914 e 1977. Em novembro de 1963 foi o primeiro clube de fora da capital a jogar no Maracanã. Sua melhor colocação nacional foi o 30º lugar entre 74 times, em 1978."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Goytacaz_Futebol_Clube"
+      ]
+    },
+    "rio-branco-esporte-clube-americana": {
+      "hook": "O clube alvinegro de Americana, nascido como Sport Club Arromba em 1913.",
+      "history": [
+        "O Rio Branco Esporte Clube, de Americana, no interior do estado de São Paulo, foi fundado em 4 de agosto de 1913 como Sport Club Arromba, e a página aponta João Truzzi como fundador. Passou a Rio Branco Football Club em 1917 e adotou o nome atual em 1961. Em 1979 fundiu-se com o Americana Esporte Clube e manteve o nome Rio Branco.",
+        "Foi campeão paulista da Série A2 em 1922 e 1923, campeão da Zona Paulista seis vezes entre 1921 e 1948 e campeão da Série A3 em 2012. Desde 1977 manda seus jogos no Estádio Décio Vitta, o Riobrancão, com capacidade para 16.300 pessoas."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Rio_Branco_Esporte_Clube"
+      ]
+    },
+    "sao-jose-esporte-clube-sp": {
+      "hook": "A Águia do Vale de São José dos Campos, vice-campeã paulista em 1989.",
+      "history": [
+        "O São José Esporte Clube, de São José dos Campos, foi fundado em 13 de agosto de 1933 como Esporte Clube São José. Veste azul anil, amarelo-ouro e branco e é apelidado de Águia do Vale. A página registra os nomes São José Esporte Clube desde 1976, Esporte São José desde 2003 e novamente São José Esporte Clube desde 2005.",
+        "Sua casa é o Estádio Municipal Doutor Mário Martins Pereira, inaugurado em 15 de março de 1970 com um amistoso entre Atlético Mineiro e Internacional. O clube venceu a Série A2 paulista em 1972 e 1980 e foi vice-campeão do Campeonato Paulista e da Série B do Brasileiro em 1989."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_Esporte_Clube"
+      ]
     }
   },
   "person": {

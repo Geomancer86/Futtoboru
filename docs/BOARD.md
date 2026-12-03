@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | ECS-CAREER2 (D31): the 1888 → May 1893 seeded career (League1892CareerBotTest, 1892 era stubbed) on the ECS default: the 1892 ballots, the Second Division, test matches and replays, the Alliance's fate, invariants and determinism under ECS; fix B3-side breaks, engine repros to WS | BOOK3PRO | `b3/ECS-CAREER2` | 2026-12-03 |
-| PREP-DEDUPE3 the 54 remaining double-squad man-seasons of 1889-93: scope STRICT to the squads a pack promotes (League/Alliance/FA Cup clubs of the season) so cap-source Scottish/Irish/Welsh second clubs don't block PACK-89, and research the open English cases (Barbour, Morley, Brand, Lindley, Weir...) into sourced moves or removals; staging + tools/data only | BOOK3PRO | `b3/PREP-DEDUPE3` | 2026-12-03 |
+| SAVE-FIX-062 (GAP-1.0c card): save/load fixes for the 0.6.2 save format left by the December lanes (new optional fields round-trip, old saves load, fixtures for every save version); plus PREP-DEDUPE3 left-overs: sam-thomson-1862 1891-92 (Everton/Accrington) and the tom-mcinnes-1873 split in the 1893-98 Forest squads | BOOK3PRO | `b3/SAVE-FIX-062` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
@@ -19,7 +19,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
-| POLISH-01 (D54 UX-D8): strip ~21 `tables/**` classes of `Log.info(Log.UI_*)` debug spam (worst: ClubDetailScreenTable); LoggingStyleGuardTest-guarded, UI-only | WORKSTATION | `ws/POLISH-01` | 2026-12-03 |
+| CMP-UI-02 (D54 UX-D7, pre-1.0): squad-depth / by-the-line positional view (2-3-5 era lines: GK / backs / half-backs / forwards), player names as EntityLinks, words+stars; UI-only, headless test | WORKSTATION | `ws/CMP-UI-02` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

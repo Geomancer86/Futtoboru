@@ -2243,7 +2243,8 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs)
-    season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events)
+    season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
+                                     dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
 

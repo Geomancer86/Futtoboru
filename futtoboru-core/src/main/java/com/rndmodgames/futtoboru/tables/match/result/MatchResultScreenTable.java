@@ -153,7 +153,6 @@ public class MatchResultScreenTable extends VisTable {
         if (ticker == null || !ticker.held() || engine == null) {
             return;
         }
-        Log.info(Log.UI_MATCH, "MatchResultScreenTable", "Word at the interval: " + word);
         tickerFlow.resume(ticker.elapsed());
         // MATCH-03: the call on the hurt man goes with the word (none asked: the trainer's advice)
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null

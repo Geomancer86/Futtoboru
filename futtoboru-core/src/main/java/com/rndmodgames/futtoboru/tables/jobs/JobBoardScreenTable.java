@@ -26,7 +26,6 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubHearsay;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Column;
@@ -250,7 +249,6 @@ public class JobBoardScreenTable extends VisTable {
         JobOpening job = jobManager.getJobOpeningById(jobId);
         JobApplication result = owner != null && job != null ? jobManager.applyForJob(owner, job) : null;
         if (result != null) {
-            Log.info(Log.UI_JOBS, "JobBoardScreenTable", "Applied: " + result.getId() + " " + result.getStatus());
             showMessage(LanguageModLoader.getValue("jobs_application_submitted"),
                     LanguageModLoader.format("jobs_application_submitted_text", club.getName(), profession.getName()));
         } else {
@@ -290,8 +288,6 @@ public class JobBoardScreenTable extends VisTable {
         Stage stage = this.getStage();
         if (stage != null) {
             UiDialogs.info(stage, title, message);
-        } else {
-            Log.info(Log.UI_JOBS, "JobBoardScreenTable", title + ": " + message);
         }
     }
 }

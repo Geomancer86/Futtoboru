@@ -20,7 +20,6 @@ import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -298,7 +297,6 @@ public class ArrangeFriendlyTable extends VisTable {
         if (match == null) {
             return;
         }
-        Log.info(Log.UI_SCHEDULE, "ArrangeFriendlyTable: invitation " + match.getId() + " sent to " + opponent.getName());
         statusLabel.setColor(UiTheme.color("state.positive"));
         statusLabel.setText(FriendlyArranger.fill(text("friendly_sent"), opponent.getName(),
                 FriendlyArranger.formatDate(match.getMatchDateTime())));

@@ -12,7 +12,6 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Competitions Screen Table v1
@@ -73,8 +72,6 @@ public class CompetitionsScreenTable extends VisTable {
         this.top().left();
         this.defaults().left();
 
-        // Debug logging
-        Log.info(Log.UI_COMPETITIONS, "CompetitionsScreenTable.updateDynamicComponents() called");
         float pad = UiTheme.space("sm");
 
         // Title (U-20 lane C: left, the sections under left-aligned headings with a hairline)
@@ -96,8 +93,6 @@ public class CompetitionsScreenTable extends VisTable {
             this.add(CompetitionUi.dim(LanguageModLoader.getValue("competitions_no_leagues_hint"))).padLeft(pad).row();
             return;
         }
-
-        Log.info(Log.UI_COMPETITIONS, "Found " + leagues.size() + " leagues to display");
 
         League yours = currentGame.getCurrentClub() == null ? null
             : com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, currentGame.getCurrentClub());

@@ -31,7 +31,6 @@ import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Finances Screen Table v1
@@ -658,7 +657,6 @@ public class FinancesScreenTable extends VisTable {
         List<MatchIncome> matchIncomes = club.getMatchIncomes();
         
         if (matchIncomes == null) {
-            Log.info(Log.UI_CLUB, "FinancesScreenTable: No match incomes found for club");
             return stats;
         }
         

@@ -87,6 +87,10 @@ Under `--strict` there are **18 errors**, the only blockers found:
   st-columbs-court), `samuel-cooke-1865` (belfast-ymca, cliftonville), `tinsley-lindley-1865` (nottingham-forest, corinthians),
   `william-moon-1868` (old-westminsters, corinthians), `william-p-jones-1865` (druids, wynnstay), `willie-groves-1865`
   (celtic, hibernian). Each needs a sourced `moves` entry or one squad slot removed before the STRICT flip.
+- PREP-DEDUPE3: STRICT is now scoped to the clubs the pack plays (members of every edition: League, Second Division, FA Cup
+  entrants; `season_rules.promoted_clubs`); a double with a cap-source club outside them (Scottish/Irish/Welsh) is a warning
+  note, still listed. Scoped doubles left: 1889-90 0, 1890-91 0, 1891-92 1 (sam-thomson-1862, everton/accrington), 1892-93 0;
+  so STRICT_SQUAD_DUPLICATES stays False until Thomson is resolved. `--strict` dry run of 1889-90: 0 errors.
 - Scope: the dry run promotes all 73 staged 1889-90 squads (England, Scotland, Wales, Ireland, amateurs); PACK-89 may keep
   fewer. 50 of them are thin (under 11 men) and 553 men have no position (warnings; the generator fills them).
 - Not covered (outside the staged season folder): `results.json` (reference CSV only), `era/events.json`, `es` text, the

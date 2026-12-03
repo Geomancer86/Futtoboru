@@ -96,9 +96,7 @@ public class MatchHistoryScreenTable extends VisTable {
             this.add(LanguageModLoader.getValue("match_no_club"));
             return;
         }
-        
-        Log.info(Log.UI_MATCH, "SHOWING MATCH HISTORY SCREEN - PLAYED MATCHES: " + currentClub.getPlayedMatches().size());
-        
+
         this.clear();
         
         if (currentClub.getPlayedMatches() == null || currentClub.getPlayedMatches().isEmpty()) {
@@ -290,7 +288,6 @@ public class MatchHistoryScreenTable extends VisTable {
         }
         
         selectedMatch = match;
-        Log.info(Log.UI_MATCH, "MatchHistoryScreenTable", "Match clicked: " + match.getId());
 
         // G-03: the result screen shows this match, its goals with minutes and its report
         mainMenuManager.showMatchResult(match);

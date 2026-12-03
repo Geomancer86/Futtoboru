@@ -363,3 +363,18 @@ def test_second_division_size_follows_the_era_when_it_defines_it():
     rep = Rep()
     sr.check_season_packs(rep, seasons, [], {}, [], base, [])
     assert "2 participants, but era `league.secondDivisionClubs` is 12" in "\n".join(rep.errors)
+
+
+def test_strict_double_squads_scoped_to_the_packs_clubs():
+    """PREP-DEDUPE3: a man in two squads is an error only when both clubs play in the season's editions."""
+    squads = [{"club": "league-fc", "players": ["x", "y"]}, {"club": "cup-fc", "players": ["x"]},
+              {"club": "scottish-fc", "players": ["y"]}]
+    season = {"editions": [{"competition": "football-league", "participants": ["league-fc"]},
+                           {"competition": "fa-cup", "participants": ["league-fc", "cup-fc"]}]}
+    assert sr.promoted_clubs(season) == {"league-fc", "cup-fc"} and sr.promoted_clubs(None) == set()
+    assert set(sr.double_squad_men(squads, promoted=sr.promoted_clubs(season))) == {"x"}
+    rep = Rep()
+    sr.check_season_packs(rep, {"1889-90": season}, [], {"1889-90": squads}, [], [], [], strict_dupes=True)
+    dupes = [e for e in rep.errors if "squads" in e]
+    assert len(dupes) == 1 and "`x`" in dupes[0]
+    assert any("`y`" in w for w in rep.warnings)

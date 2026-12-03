@@ -10,7 +10,6 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.HistoryName;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -119,7 +118,6 @@ public final class ClubHistoryPanel {
         link.setListener(new LinkLabel.LinkLabelListener() {
             @Override
             public void clicked(String url) {
-                Log.info(Log.UI_CLUB, "ClubHistoryPanel", "Rival link: " + target.getName());
                 menu.setSelectedClubForDetail(target);
                 menu.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
             }

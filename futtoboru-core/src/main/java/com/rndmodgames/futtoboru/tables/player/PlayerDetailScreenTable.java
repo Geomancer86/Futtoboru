@@ -383,24 +383,13 @@ public class PlayerDetailScreenTable extends VisTable {
         if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
             com.rndmodgames.futtoboru.data.Club playerClub = futtoboru.getSession().getGame().getClubById(
                 currentPlayer.getPerson().getCurrentClubId());
-            
-            Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Looking for contract - Player ID: " + 
-                currentPlayer.getId() + ", Person ID: " + 
-                (currentPlayer.getPerson() != null ? currentPlayer.getPerson().getId() : "null") + 
-                ", Club: " + (playerClub != null ? playerClub.getName() : "null"));
-            
+
             if (playerClub != null) {
                 // Try player ID first, then person ID as fallback
                 Long lookupId = currentPlayer.getId() != null ? currentPlayer.getId() : 
                     (currentPlayer.getPerson() != null ? currentPlayer.getPerson().getId() : null);
                 if (lookupId != null) {
                     contract = playerClub.getContractForPlayer(lookupId);
-                    if (contract == null) {
-                        Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Contract lookup returned null for player ID: " + lookupId);
-                    } else {
-                        Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Found contract ID: " + contract.getId() + 
-                            " for player ID: " + lookupId);
-                    }
                 } else {
                     Log.error(Log.UI_CLUB, "PlayerDetailScreenTable", "Cannot lookup contract: both player ID and person ID are null");
                 }
@@ -794,14 +783,6 @@ public class PlayerDetailScreenTable extends VisTable {
             currentPlayer.getPerson().getCountry().getId() != null) {
             Long countryId = currentPlayer.getPerson().getCountry().getId();
             natMod = futtoboru.getSession().database().getNationalityModifier(countryId);
-            
-            // Debug logging
-            if (natMod == null) {
-                Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "No nationality modifier found for country ID: " + 
-                    countryId + " (" + currentPlayer.getPerson().getCountry().getCommonName() + ")");
-            }
-        } else {
-            Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Player has no country set");
         }
         
         // Get region modifier
@@ -813,16 +794,6 @@ public class PlayerDetailScreenTable extends VisTable {
             String stateName = currentPlayer.getPerson().getState().getName();
             Long countryId = currentPlayer.getPerson().getCountry().getId();
             regMod = futtoboru.getSession().database().getRegionModifier(stateName, countryId);
-            
-            // Debug logging
-            if (regMod == null) {
-                Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "No region modifier found for state: " + 
-                    stateName + ", country ID: " + countryId);
-            }
-        } else {
-            if (currentPlayer.getPerson().getState() == null) {
-                Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Player has no state/region set");
-            }
         }
         
         // Nationality Modifiers
