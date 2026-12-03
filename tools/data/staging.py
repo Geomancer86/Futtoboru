@@ -9,6 +9,8 @@ Subcommands (each takes --staging DIR; validate also --root DIR, the gamedata fo
                                    move <old>'s squads (per season) and official rows (by their `from` year) to the
                                    clubs that really played then; the old club record stays (retire it by a note)
   status                           print the README status table
+  validate --pack-ready <season|all>
+                                   VAL-03: what each 1889-90..1892-93 pack still lacks (no full validation; exit 0)
   validate [--incoming ID] [--by-batch] [--all-warnings] [--promote-dry-run]
                                    merge staging into a temp copy of core and run validate.py: errors and a summary
                                    by default; --by-batch groups the warnings per file/season and kind with counts
@@ -898,6 +900,9 @@ def summarise(warnings: list[str], by_scope: bool) -> list[str]:
 
 
 def cmd_validate(args) -> int:
+    if args.pack_ready:  # VAL-03: a per-season promotion report; reads files only, exit 0 always
+        import pack_ready
+        return pack_ready.run(args.pack_ready, args.staging, args.root)
     if args.incoming:
         errors, warnings, plan = run_incoming(args.incoming, args.staging, args.root)
     else:
@@ -967,6 +972,8 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--incoming", metavar="ID", help="validate with staging/incoming/ID virtually folded in")
     p.add_argument("--by-batch", action="store_true", help="warnings grouped per file/season and kind")
     p.add_argument("--all-warnings", action="store_true", help="print every warning line")
+    p.add_argument("--pack-ready", metavar="SEASON", help="per-season promotion report for 1889-90..1892-93 or `all` "
+                   "(blockers, thin squads, missing clubs, reference CSVs); exit 0")
     p.add_argument("--promote-dry-run", action="store_true", help="print what promotion would add to core")
     p.set_defaults(func=cmd_validate)
     return ap
