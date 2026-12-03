@@ -24,6 +24,7 @@ import com.badlogic.gdx.graphics.glutils.FrameBuffer;
 import com.badlogic.gdx.utils.BufferUtils;
 import com.badlogic.gdx.utils.ScreenUtils;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchSystems;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
+import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
@@ -39,8 +41,12 @@ import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
+import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
+import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 
@@ -89,6 +95,9 @@ class ViewerTourTest {
         Entity[] players;
         BallComponent ball;
         BallSystem ballSystem;
+        Entity ballEntity;
+        Entity[] officials;
+        PlayStateComponent play;
         Random kicks = new Random(1888);
         double kickCooldown;
         double restSeconds;
@@ -165,6 +174,76 @@ class ViewerTourTest {
                     }
                 }
             }
+        }
+
+        // ---- round 2 (ANIM-09) scripting helpers: pin men, hold a restart, start view cues --------------------------
+
+        BodyComponent body(int i) {
+            return players[i].getComponent(BodyComponent.class);
+        }
+
+        /** Stands man {@code i} at (x, y) facing {@code facing}, not moving (every frame: the sim would drift him). */
+        void pin(int i, double x, double y, double facing) {
+            BodyComponent b = body(i);
+            b.x = x;
+            b.y = y;
+            b.vx = 0;
+            b.vy = 0;
+            b.face(facing);
+            players[i].getComponent(MoveCommand.class).stop();
+        }
+
+        int key(Entity e) {
+            return e.getComponent(IdentityComponent.class).index;
+        }
+
+        double now() {
+            return viewer.view().viewSeconds();
+        }
+
+        PoseCues cues() {
+            return viewer.view().cues();
+        }
+
+        /** Takes the laws off the world and holds a stopped play state, so the scene's restart stays as scripted. */
+        void holdPlay() {
+            LawsSystem laws = world.engine().getSystem(LawsSystem.class);
+            if (laws != null) {
+                world.engine().removeSystem(laws);
+            }
+            play = PlayStateComponent.attach(ballEntity, new MatchEnds(Team.HOME), Team.HOME, 45, world.params().tickHz);
+            play.started = true;
+        }
+
+        void restart(RestartType type, Team team, double x, double y, double inSeconds) {
+            play.phase = PlayStateComponent.STOPPED;
+            play.restartType = type.ordinal();
+            play.restartTeam = team.ordinal();
+            play.restartX = x;
+            play.restartY = y;
+            play.readyTick = world.tickCount() + Math.round(inSeconds / world.tickSeconds());
+            ball.x = x;
+            ball.y = y;
+            ball.z = 0;
+            ball.vx = ball.vy = ball.vz = 0;
+        }
+
+        boolean ready() {
+            return play.readyTick <= world.tickCount();
+        }
+
+        void release() {
+            play.phase = PlayStateComponent.IN_PLAY;
+            play.restartType = -1;
+        }
+
+        /** The pitch y that is drawn on screen row 75 (of the 144 art rows): the men of a scene stand there, in view. */
+        double rowY() {
+            return viewer.view().viewCamera().groundYAtRow(75);
+        }
+
+        void follow(double x) {
+            viewer.view().viewCamera().snapTo(x);
         }
 
         static double clamp(double v, double lo, double hi) {
@@ -304,8 +383,162 @@ class ViewerTourTest {
                             c.viewer.setOutro(p);
                         }
                     }, labels("strip", full), shifted(full, 10)));
+            defineRound2();
             // silence unused warning for the helper
             assertTrue(hs.length > 0);
+        }
+
+        /** ANIM-09 round 2: the moments the producer asked to see live (scripted; the debug steering is off). */
+        private void defineRound2() {
+            double hl = 52.5;
+            int[] strip = every(30, 330, 6);
+            // goal-kick run-up: the taker steps back, runs up, kicks (restart ready 3.2 s in)
+            scenes.add(new Scene("r2-goalkick", Surface.DRY, 0.0, 3000, 5, false, c -> c.holdPlay(), (c, f) -> {
+                double sx = -c.pitch.halfLength() + 5.5;
+                if (f == 0) {
+                    c.restart(RestartType.GOAL_KICK, Team.HOME, sx, c.rowY(), 3.2);
+                    c.follow(sx);
+                }
+                if (f > 0 && c.play.restartType >= 0) {
+                    c.pin(5, sx, c.rowY(), 0);
+                    if (c.ready()) {
+                        c.cues().start(c.key(c.players[5]), PoseCues.Cue.KICK, Double.NaN, c.now());
+                        c.release();
+                        c.kick(12, c.rowY() + 4);
+                    }
+                }
+            }, labels("strip", strip), strip));
+            // throw-in run-up and throw (near touchline)
+            scenes.add(new Scene("r2-throwin", Surface.DRY, 0.0, 3000, 5, false, c -> c.holdPlay(), (c, f) -> {
+                double sy = -c.pitch.halfWidth();
+                if (f == 0) {
+                    c.restart(RestartType.THROW_IN, Team.HOME, 10, sy, 3.0);
+                    c.follow(10);
+                }
+                if (f > 0 && c.play.restartType >= 0) {
+                    c.pin(6, 10, sy + 0.3, Math.PI / 2);
+                    if (c.ready()) {
+                        c.cues().start(c.key(c.players[6]), PoseCues.Cue.THROW, Double.NaN, c.now());
+                        c.release();
+                        c.kick(16, sy + 14);
+                    }
+                }
+            }, labels("strip", strip), strip));
+            // umpire flag and referee signal
+            int[] flag = every(40, 220, 6);
+            scenes.add(new Scene("r2-umpire-flag", Surface.DRY, 0.0, 3000, 6, false, c -> { }, (c, f) -> {
+                ViewTransform u = c.viewer.interpolation().of(c.officials[1]);
+                if (u != null) {
+                    c.follow(u.x);
+                    c.ball.x = u.x;
+                    c.ball.y = c.rowY() - 4;
+                    c.ball.vx = c.ball.vy = c.ball.vz = 0;
+                }
+                if (f == 60) {
+                    c.cues().start(c.key(c.officials[1]), PoseCues.Cue.FLAG, Double.NaN, c.now());
+                }
+                if (f == 150) {
+                    c.cues().start(c.key(c.officials[0]), PoseCues.Cue.SIGNAL, Double.NaN, c.now());
+                    ViewTransform r = c.viewer.interpolation().of(c.officials[0]);
+                    if (r != null) {
+                        c.follow(r.x);
+                    }
+                }
+            }, labels("strip", flag), flag));
+            // heading duel: two men go up for a high ball, one heads it
+            int[] duel = every(36, 150, 4);
+            scenes.add(new Scene("r2-heading-duel", Surface.DRY, 0.0, 3000, 6, false, c -> c.follow(0), (c, f) -> {
+                c.pin(8, -0.6, c.rowY(), 0);
+                c.pin(16, 0.7, c.rowY(), Math.PI);
+                c.ball.x = 0;
+                c.ball.y = c.rowY();
+                c.ball.vx = c.ball.vy = c.ball.vz = 0;
+                c.ball.z = f < 70 ? 3.0 : 1.9;
+                if (f == 60) {
+                    c.cues().contest(c.key(c.players[8]), c.now());
+                    c.cues().contest(c.key(c.players[16]), c.now());
+                }
+                if (f == 72) {
+                    c.cues().start(c.key(c.players[8]), PoseCues.Cue.HEADER_LEAP, Double.NaN, c.now());
+                }
+            }, labels("strip", duel), duel));
+            // keeper dive: launch, flight, landing on his side, getting up
+            int[] dive = every(48, 330, 6);
+            scenes.add(new Scene("r2-keeper-dive", Surface.DRY, 0.0, 3000, 6, false, c -> c.follow(-hl + 3), (c, f) -> {
+                BodyComponent k = c.body(0);
+                c.pin(0, -hl + 2, c.rowY() - (f < 100 ? Math.min(1.8, Math.max(0, (f - 60) * 0.045)) : 1.8), 0);
+                if (f >= 60 && f < 100) {
+                    k.diveTicks = 5;
+                    k.vy = -3;
+                } else if (f >= 100 && f < 230) {
+                    k.diveTicks = 0;
+                    k.diveRecoverTicks = 10;
+                } else {
+                    k.diveRecoverTicks = 0;
+                }
+                c.ball.x = -hl + 2;
+                c.ball.y = c.rowY() - 5.5;
+                c.ball.z = 0.5;
+                c.ball.vx = c.ball.vy = c.ball.vz = 0;
+            }, labels("strip", dive), dive));
+            // shoulder charge: brace and stagger
+            int[] charge = every(48, 200, 4);
+            scenes.add(new Scene("r2-shoulder-charge", Surface.DRY, 0.0, 3000, 6, false, c -> c.follow(0), (c, f) -> {
+                if (f < 80) {
+                    c.pin(8, -1.4, c.rowY(), 0);
+                    c.pin(16, 0.2, c.rowY(), Math.PI);
+                } else {
+                    c.pin(8, -0.5, c.rowY(), 0);
+                }
+                c.ball.x = 0;
+                c.ball.y = c.rowY() - 6;
+                c.ball.vx = c.ball.vy = c.ball.vz = 0;
+                if (f == 80) {
+                    c.cues().startSpan(c.key(c.players[8]), PoseCues.Cue.BRACE, c.now(), 0.5);
+                    c.cues().startSpan(c.key(c.players[16]), PoseCues.Cue.STAGGER, c.now(), 0.6);
+                    c.viewer.view().knock().start(c.key(c.players[16]), 1, 0, 0.8, c.now());
+                    c.pin(16, 0.2, c.rowY(), Math.PI);
+                }
+            }, labels("strip", charge), charge));
+            // tired men in a stoppage (hands on the knees) next to a fresh man
+            int[] tired = every(60, 240, 12);
+            scenes.add(new Scene("r2-tired", Surface.DRY, 0.0, 3000, 5, false, c -> {
+                c.holdPlay();
+                c.follow(0);
+            }, (c, f) -> {
+                c.play.phase = PlayStateComponent.STOPPED;
+                for (int i = 1; i <= 4; i++) {
+                    AthleteComponent a = c.players[i].getComponent(AthleteComponent.class);
+                    if (a != null) {
+                        a.reserve = i == 3 ? 1.0 : 0.1;
+                    }
+                }
+                c.pin(1, -6, c.rowY(), -Math.PI / 2);
+                c.pin(2, -3, c.rowY(), -Math.PI / 2);
+                c.pin(3, 0, c.rowY(), -Math.PI / 2);
+                c.pin(4, 3, c.rowY(), -Math.PI / 2);
+                c.ball.x = 0;
+                c.ball.y = c.rowY() - 8;
+                c.ball.vx = c.ball.vy = c.ball.vz = 0;
+            }, labels("strip", tired), tired));
+            // wind: hair and caps sway; a gust takes a keeper's cap (scripted), which tumbles and lies
+            int[] wind = every(30, 330, 6);
+            scenes.add(new Scene("r2-wind-cap", Surface.DRY, 0.0, 3000, 6, false, c -> {
+                c.ballSystem.setWind(9, 0, 0, 0);
+                c.follow(-hl + 6);
+            }, (c, f) -> {
+                c.pin(0, -hl + 6, c.rowY(), -Math.PI / 2);
+                c.pin(1, -hl + 8, c.rowY(), -Math.PI / 2);
+                c.pin(2, -hl + 10, c.rowY(), -Math.PI / 2);
+                c.ball.x = -hl + 8;
+                c.ball.y = c.rowY() - 8;
+                c.ball.vx = c.ball.vy = c.ball.vz = 0;
+                c.ballSystem.setWind(9, 0, 0, 0);
+                if (f == 90) {
+                    c.viewer.view().capWind().blowNow(0, 0, c.now(), 9, 0);
+                    c.viewer.view().capWind().blowNow(0, 1, c.now(), 9, 0);
+                }
+            }, labels("strip", wind), wind));
         }
 
         private static int[] shifted(int[] a, int by) {
@@ -342,9 +575,11 @@ class ViewerTourTest {
             MatchSystems.installSimulation(world);
             Entity[] players = BodySpawner.spawnDefault(world, pitch);
             BallComponent ball = BallComponent.atRest(0, 0, world.params().ballDryMassKg);
-            world.spawn(SpawnRole.BALL).add(ball);
+            Entity ballEntity = world.spawn(SpawnRole.BALL);
+            ballEntity.add(ball);
+            Entity[] officials = new Entity[3];
             for (int i = 0; i < 3; i++) {
-                world.spawn(SpawnRole.OFFICIAL);
+                officials[i] = world.spawn(SpawnRole.OFFICIAL);
             }
             GraphicsQuality quality = GraphicsQuality.load();
             quality.select(GraphicsQuality.HIGH);
@@ -364,6 +599,8 @@ class ViewerTourTest {
             c.pitch = pitch;
             c.players = players;
             c.ball = ball;
+            c.ballEntity = ballEntity;
+            c.officials = officials;
             c.ballSystem = world.engine().getSystem(BallSystem.class);
             c.steering = s.steer();
             s.setup().accept(c);

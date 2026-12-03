@@ -231,7 +231,10 @@ public final class IndexActorSprites implements ActorSprites {
         int facial = ManLook.facial(look);
         frame.facial = facial == ManLook.CLEAN ? null : lookFrame(team, facial == ManLook.MOUSTACHE ? 1 : 2, scaleIndex, name, dir, f);
         boolean capped = ManLook.cap(look) || (!keeper && sideCap[team] >= 0);
-        frame.cap = capped ? lookFrame(team, 3, scaleIndex, name, dir, f) : null;
+        frame.capped = capped;
+        frame.cap = capped && !p.bare ? lookFrame(team, 3, scaleIndex, name, dir, f) : null; // ANIM-09: blown off
+        frame.hairDx = HairSway.hair(p.windX, p.windY, viewSeconds, p.key); // ANIM-09: sways with the air
+        frame.capDx = HairSway.cap(frame.hairDx);
         if (keeper) {
             frame.capRgb = KEEPER_CAP_RGB;
         } else if (sideCap[team] >= 0) {
@@ -418,7 +421,7 @@ public final class IndexActorSprites implements ActorSprites {
             case RUN, CHARGE, WALK, DRIBBLE, LIMP, SPRINT -> {
                 double ref = m == Motion.WALK || m == Motion.LIMP ? WALK_REFERENCE_MPS
                         : m == Motion.SPRINT ? SPRINT_REFERENCE_MPS : RUN_REFERENCE_MPS;
-                phase[p.key] += stride(speed, frameSeconds, anim.info.fps(), ref);
+                phase[p.key] += stride(speed, frameSeconds, anim.info.fps(), ref) * cadence(p.tired);
                 f = (int) Math.floor(phase[p.key]) % frames;
             }
             case FALL -> f = (int) Math.min(frames - 1, Math.floor((viewSeconds - downSince[p.key]) * anim.info.fps()));
@@ -485,6 +488,13 @@ public final class IndexActorSprites implements ActorSprites {
                 if (over != null) {
                     of = loopFrame(viewSeconds, over.info.fps(), over.info.frames(), offset(p.key));
                 }
+            } else if (p.tired && p.stopped && !keeper && m == Motion.IDLE && p.cue == PoseCues.Cue.NONE && !p.windup
+                    && p.anticipation == PoseCues.Anticipation.NONE) {
+                overName = "player/tired"; // ANIM-09: hands on the knees in a stoppage
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = loopFrame(viewSeconds, over.info.fps(), over.info.frames(), offset(p.key));
+                }
             } else if (p.windup) {
                 overName = who + "kick";
                 over = sheet.animations.get(overName);
@@ -528,6 +538,8 @@ public final class IndexActorSprites implements ActorSprites {
         frame.overlay = null;
         frame.overlayAlpha = 0;
         frame.hair = frame.facial = frame.cap = null;
+        frame.capped = false;
+        frame.hairDx = frame.capDx = 0;
         frame.widthScale = 1;
         frame.look = 0;
         if (!official) {
@@ -567,6 +579,8 @@ public final class IndexActorSprites implements ActorSprites {
         frame.overlay = null;
         frame.overlayAlpha = 0;
         frame.hair = frame.facial = frame.cap = null;
+        frame.capped = false;
+        frame.hairDx = frame.capDx = 0;
         frame.widthScale = 1;
         frame.look = 0;
         frame.animation = name;
@@ -670,6 +684,21 @@ public final class IndexActorSprites implements ActorSprites {
             case HANDSHAKE -> "player/handshake";
             default -> "player/idle";
         };
+    }
+
+    /** ANIM-09: a man whose match reserve (0..1) is below this is worn out (placeholder, D30). */
+    public static final double TIRED_RESERVE = 0.35;
+    /** ANIM-09: a tired man's cycle plays at this share of the normal rate (positions unchanged). */
+    public static final double TIRED_CADENCE = 0.85;
+
+    /** ANIM-09: whether a man with this match reserve looks tired. */
+    public static boolean tired(double reserve) {
+        return reserve < TIRED_RESERVE;
+    }
+
+    /** ANIM-09: the run/walk cycle's rate factor. */
+    public static double cadence(boolean tired) {
+        return tired ? TIRED_CADENCE : 1.0;
     }
 
     /** D-09: run-cycle frames advanced by {@code seconds} at {@code speed}: by distance travelled, so the feet hold the ground. */

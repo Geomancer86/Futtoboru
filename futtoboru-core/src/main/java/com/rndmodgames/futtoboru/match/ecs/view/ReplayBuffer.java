@@ -7,7 +7,9 @@ import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 
@@ -37,6 +39,8 @@ public final class ReplayBuffer {
     private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
     private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
+    private final ComponentMapper<AthleteComponent> athletes = ComponentMapper.getFor(AthleteComponent.class);
+    private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private static final PoseCues.Cue[] CUES = PoseCues.Cue.values();
     private int entities;
     private long written;
@@ -54,7 +58,9 @@ public final class ReplayBuffer {
             F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256,
             F_ARMS = 512, F_HANDSHAKE = 1024,
             /** VIEW-DIVE: a keeper in the air of his dive / on the ground after it (read from the body). */
-            F_DIVE = 2048, F_DIVED = 4096;
+            F_DIVE = 2048, F_DIVED = 4096,
+            /** ANIM-09: worn out (match reserve), and bare-headed after a gust took his cap. */
+            F_TIRED = 8192, F_BARE = 16384, F_STOPPED = 32768;
 
     public ReplayBuffer(int capacity) {
         if (capacity < 2) {
@@ -116,10 +122,12 @@ public final class ReplayBuffer {
         double ballX = 0;
         double ballY = 0;
         PossessionComponent possession = null;
+        com.badlogic.ashley.core.Entity ballPlay = null;
         for (int i = 0; i < n; i++) {
             ViewTransform b = interpolation.get(i);
             if (balls.get(b.entity) != null) {
                 possession = possessions.get(b.entity);
+                ballPlay = b.entity;
                 ballX = b.currX();
                 ballY = b.currY();
                 break;
@@ -186,6 +194,17 @@ public final class ReplayBuffer {
                     if (possession != null && possession.held && possession.holderIndex == ids.get(t.entity).index) {
                         flags |= F_HOLD;
                     }
+                    AthleteComponent athlete = athletes.get(t.entity);
+                    if (athlete != null && IndexActorSprites.tired(athlete.reserve)) {
+                        flags |= F_TIRED;
+                    }
+                    if (frame.capWind().bare(body.team.ordinal(), body.slot)) {
+                        flags |= F_BARE;
+                    }
+                    PlayStateComponent play = ballPlay == null ? null : playStates.get(ballPlay);
+                    if (play != null && play.stopped()) {
+                        flags |= F_STOPPED;
+                    }
                 }
                 view[o + FLAGS] = flags;
             } else if (ball != null) {
@@ -238,6 +257,9 @@ public final class ReplayBuffer {
             p.dived = (flags & F_DIVED) != 0;
             p.dejected = (flags & F_DEJECTED) != 0;
             p.holding = (flags & F_HOLD) != 0;
+            p.tired = (flags & F_TIRED) != 0;
+            p.bare = (flags & F_BARE) != 0;
+            p.stopped = (flags & F_STOPPED) != 0;
             p.cue = CUES[(int) view[o + CUE]];
             p.cueAge = view[o + CUE_AGE] + (k - k0) * tickSeconds;
             p.cueHeading = view[o + CUE_HEADING];

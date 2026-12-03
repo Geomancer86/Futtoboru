@@ -135,6 +135,12 @@ public interface ActorSprites {
         public PoseCues.Anticipation anticipation = PoseCues.Anticipation.NONE;
         /** ANIM-01: his side just conceded (view moment); the keeper is holding the ball in his hands. */
         public boolean dejected, holding;
+        /** ANIM-09: worn out (the sim's match reserve, read only), and bare-headed after a gust took his cap (view state). */
+        public boolean tired, bare;
+        /** ANIM-09: play is stopped (a restart awaits): a tired man bends over his knees then, not while play runs. */
+        public boolean stopped;
+        /** ANIM-09: the air over the ground, m/s (the ball's wind, read only); NaN when unknown. */
+        public double windX = Double.NaN, windY = Double.NaN;
         /** The ball's position is known ({@link #ballX} ...): a pose without it never has the ball at his feet. */
         public boolean ballKnown;
         /** Ball: spin about the vertical, rad/s; water share 0..1. */
@@ -162,7 +168,8 @@ public interface ActorSprites {
             index = 0;
             keeper = -1;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
-            hasFacing = facingLocked = down = charge = celebrate = arms = handshake = windup = stumble = dejected = holding = ballKnown = false;
+            hasFacing = facingLocked = down = charge = celebrate = arms = handshake = windup = stumble = dejected = holding = ballKnown = tired = bare = stopped = false;
+            windX = windY = Double.NaN;
             cue = PoseCues.Cue.NONE;
             anticipation = PoseCues.Anticipation.NONE;
             cueAge = 0;
@@ -197,6 +204,10 @@ public interface ActorSprites {
          * height is already in {@link #texel}.
          */
         public Sprite hair, facial, cap;
+        /** ANIM-09: the man owns a cap (drawn, or blown off: {@link #cap} is null while he is bare-headed). */
+        public boolean capped;
+        /** ANIM-09: wind sway of the hair and the cap, art pixels sideways (+ = screen right). */
+        public float hairDx, capDx;
         public int hairRgb, capRgb;
         public float widthScale = 1;
         /** The packed {@link ManLook} (tests, debug), 0 for officials. */
@@ -217,6 +228,9 @@ public interface ActorSprites {
             hair = o.hair;
             facial = o.facial;
             cap = o.cap;
+            capped = o.capped;
+            hairDx = o.hairDx;
+            capDx = o.capDx;
             hairRgb = o.hairRgb;
             capRgb = o.capRgb;
             widthScale = o.widthScale;

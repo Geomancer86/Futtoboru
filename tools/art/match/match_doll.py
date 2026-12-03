@@ -107,7 +107,7 @@ def load_poses(path: Path = POSES_FILE) -> dict:
 KEYED = load_poses()
 
 # frames per animation: cyclic states are formulas below, keyed states count their frames in poses.json
-FRAMES = {"idle": 4, "run": 8, "charge": 8, "injured": 4, "celebrate": 4, "walk": 8, "dribble": 8, "dejected": 4}
+FRAMES = {"idle": 4, "run": 8, "charge": 8, "injured": 4, "celebrate": 4, "walk": 8, "dribble": 8, "dejected": 4, "tired": 4}
 FRAMES.update({st: len(frames) for st, frames in KEYED.items()})
 
 
@@ -168,6 +168,10 @@ def pose(state: str, t: float) -> dict:
         b = S(t * TAU)
         P.update(armL=(0.1 + 0.03 * b, 0.2, 0.14), armR=(0.1 - 0.03 * b, 0.2, 0.14), lean=0.3 + 0.02 * b,
                  legL=(0.03, 0.06), legR=(-0.03, 0.06))
+    elif state == "tired":  # ANIM-09: worn out in a stoppage: bent over, hands on the knees, heaving
+        b = S(t * TAU)
+        P.update(armL=(0.75, 0.15, 0.12), armR=(0.75, 0.15, 0.12), lean=0.55 + 0.04 * b, pitch=0.0,
+                 legL=(0.12, 0.3), legR=(-0.1, 0.3))
     return P
 
 
