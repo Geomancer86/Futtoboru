@@ -25,8 +25,12 @@ public final class LoopProbe {
     /** A week with more decisions than this is flagged. */
     public static final int MAX_DECISIONS_PER_WEEK = 25;
 
-    /** OFFERED: a choice the human is offered; TAKEN: he took it; INFO: a letter that asks for nothing. */
-    public enum Kind { OFFERED, TAKEN, INFO }
+    /**
+     * OFFERED: a choice the human is offered; TAKEN: he took it; INFO: a letter that only needs reading; REPLY (LP-02):
+     * a letter that needed his reply when he opened it; STOP (LP-02): "Continue to next event" stopped this morning
+     * ({@code type} the stop's kind).
+     */
+    public enum Kind { OFFERED, TAKEN, INFO, REPLY, STOP }
 
     /** One thing that reached the human on {@code day}; {@code type} is a short name ("draw", "teamsheet", "offer"...). */
     public record Event(LocalDate day, Kind kind, String type) {
@@ -39,19 +43,28 @@ public final class LoopProbe {
         }
     }
 
-    /** One week: its Monday, decisions offered/taken, letters that only inform, dead days, milliseconds played. */
-    public record Week(LocalDate monday, int offered, int taken, int info, int deadDays, long millis) {
+    /**
+     * One week: its Monday, decisions offered/taken, letters that only inform, letters that needed a reply (LP-02),
+     * stops of Continue (LP-02), dead days, milliseconds played.
+     */
+    public record Week(LocalDate monday, int offered, int taken, int info, int reply, int stops, int deadDays,
+            long millis) {
     }
 
     public static final class Result {
         public final List<Week> weeks = new ArrayList<>();
         public final Map<String, Integer> offeredByType = new TreeMap<>();
+        /** LP-02: letters that needed a reply, by type; stops of Continue, by kind */
+        public final Map<String, Integer> replyByType = new TreeMap<>();
+        public final Map<String, Integer> stopsByKind = new TreeMap<>();
         public String title;
         public int days;
         public int deadDays;
         public int offered;
         public int taken;
         public int info;
+        public int reply;
+        public int stops;
         public Run longestDeadRun;
         public final List<String> flags = new ArrayList<>();
         public double mean;
@@ -79,6 +92,8 @@ public final class LoopProbe {
                         title, busiest.monday(), busiest.offered(), emptiest.monday(), emptiest.offered()));
             }
             out.add("loop " + title + ": decisions by type " + offeredByType);
+            out.add("loop " + title + ": " + stops + " stops of Continue " + stopsByKind + ", " + reply
+                    + " letters needed a reply " + replyByType);
             for (String f : flags) {
                 out.add("loop " + title + ": WARN " + f);
             }
@@ -100,26 +115,33 @@ public final class LoopProbe {
             Map<LocalDate, Long> millis) {
         Result r = new Result();
         r.title = title;
-        Map<LocalDate, int[]> byDay = new TreeMap<>(); // offered, taken, info (the Kind ordinals)
+        int kinds = Kind.values().length;
+        Map<LocalDate, int[]> byDay = new TreeMap<>(); // by Kind ordinal
         for (Event e : events) {
             if (e.day().isBefore(from) || e.day().isAfter(to)) {
                 continue;
             }
-            byDay.computeIfAbsent(e.day(), d -> new int[3])[e.kind().ordinal()]++;
+            byDay.computeIfAbsent(e.day(), d -> new int[kinds])[e.kind().ordinal()]++;
             if (e.kind() == Kind.OFFERED) {
                 r.offeredByType.merge(e.type(), 1, Integer::sum);
+            } else if (e.kind() == Kind.REPLY) {
+                r.replyByType.merge(e.type(), 1, Integer::sum);
+            } else if (e.kind() == Kind.STOP) {
+                r.stopsByKind.merge(e.type(), 1, Integer::sum);
             }
         }
         LocalDate runStart = null;
-        Map<LocalDate, int[]> weekSums = new TreeMap<>(); // monday -> offered, taken, info, dead, days
+        Map<LocalDate, int[]> weekSums = new TreeMap<>(); // monday -> the five kinds, dead, days
         Map<LocalDate, Long> weekMs = new TreeMap<>();
         Map<YearMonth, int[]> months = new TreeMap<>(); // offered, days
         for (LocalDate d = from; !d.isAfter(to); d = d.plusDays(1)) {
-            int[] c = byDay.getOrDefault(d, new int[3]);
+            int[] c = byDay.getOrDefault(d, new int[kinds]);
             r.days++;
             r.offered += c[0];
             r.taken += c[1];
             r.info += c[2];
+            r.reply += c[3];
+            r.stops += c[4];
             boolean dead = c[0] == 0;
             if (dead) {
                 r.deadDays++;
@@ -135,12 +157,12 @@ public final class LoopProbe {
                 runStart = null;
             }
             LocalDate monday = d.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY));
-            int[] w = weekSums.computeIfAbsent(monday, k -> new int[5]);
-            w[0] += c[0];
-            w[1] += c[1];
-            w[2] += c[2];
-            w[3] += dead ? 1 : 0;
-            w[4]++;
+            int[] w = weekSums.computeIfAbsent(monday, k -> new int[kinds + 2]);
+            for (int k = 0; k < kinds; k++) {
+                w[k] += c[k];
+            }
+            w[kinds] += dead ? 1 : 0;
+            w[kinds + 1]++;
             weekMs.merge(monday, millis.getOrDefault(d, 0L), Long::sum);
             int[] m = months.computeIfAbsent(YearMonth.from(d), k -> new int[2]);
             m[0] += c[0];
@@ -150,9 +172,9 @@ public final class LoopProbe {
         List<Week> whole = new ArrayList<>();
         for (Map.Entry<LocalDate, int[]> e : weekSums.entrySet()) {
             int[] w = e.getValue();
-            Week week = new Week(e.getKey(), w[0], w[1], w[2], w[3], weekMs.get(e.getKey()));
+            Week week = new Week(e.getKey(), w[0], w[1], w[2], w[3], w[4], w[kinds], weekMs.get(e.getKey()));
             all.add(week);
-            if (w[4] == 7) {
+            if (w[kinds + 1] == 7) {
                 whole.add(week);
             }
         }
@@ -212,13 +234,7 @@ public final class LoopProbe {
      * the season's target is a mean of 3 or more.
      */
     public static String decisionsPerWeekLine(Result r, Collection<LocalDate> leagueMatchDays) {
-        List<Week> league = new ArrayList<>();
-        for (Week w : r.weeks) {
-            LocalDate sunday = w.monday().plusDays(6);
-            if (leagueMatchDays.stream().anyMatch(d -> !d.isBefore(w.monday()) && !d.isAfter(sunday))) {
-                league.add(w);
-            }
-        }
+        List<Week> league = leagueWeeks(r, leagueMatchDays);
         if (league.isEmpty()) {
             return "loop " + r.title + ": decisions per League week: no League week";
         }
@@ -232,5 +248,77 @@ public final class LoopProbe {
         }
         return String.format(Locale.ROOT, "loop %s: decisions per League week mean %.1f min %d max %d over %d weeks",
                 r.title, sum / (double) league.size(), min, max, league.size());
+    }
+
+    /** LP-02: the weeks of {@code r} with a League match of the human's club. */
+    public static List<Week> leagueWeeks(Result r, Collection<LocalDate> leagueMatchDays) {
+        List<Week> league = new ArrayList<>();
+        for (Week w : r.weeks) {
+            LocalDate sunday = w.monday().plusDays(6);
+            if (leagueMatchDays.stream().anyMatch(d -> !d.isBefore(w.monday()) && !d.isAfter(sunday))) {
+                league.add(w);
+            }
+        }
+        return league;
+    }
+
+    /**
+     * LP-02: one row of the loop-probe table, over the League weeks of a run: decisions taken, stops of Continue and
+     * letters that needed a reply (mean, min, max each), letters only read (mean), and the weeks with neither a stop
+     * nor a decision.
+     */
+    public record Summary(String title, int weeks, double decisions, int minDecisions, int maxDecisions, double stops,
+            int minStops, int maxStops, double reply, int minReply, int maxReply, double read, int emptyWeeks,
+            int replyTotal) {
+
+        /** The row in {@link #TABLE_HEAD}'s columns. */
+        public String row() {
+            return String.format(Locale.ROOT, "| %s | %d | %.1f | %d | %d | %.1f | %d-%d | %.1f | %d-%d | %.1f |",
+                    title, weeks, decisions, minDecisions, maxDecisions, stops, minStops, maxStops, reply, minReply,
+                    maxReply, read);
+        }
+    }
+
+    /** LP-02: the head of the table {@link Summary#row()} fills. */
+    public static final List<String> TABLE_HEAD = List.of(
+            "| Preset | League weeks | Decisions mean | min | max | Stops mean | Stops min-max | Reply letters mean "
+                    + "| Reply min-max | Read-only letters mean |",
+            "|---|---|---|---|---|---|---|---|---|---|");
+
+    /** LP-02: the League weeks of {@code r} as one table row titled {@code title}. */
+    public static Summary summary(String title, Result r, Collection<LocalDate> leagueMatchDays) {
+        List<Week> league = leagueWeeks(r, leagueMatchDays);
+        if (league.isEmpty()) {
+            return new Summary(title, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        }
+        int n = league.size();
+        int minD = Integer.MAX_VALUE;
+        int maxD = 0;
+        int minS = Integer.MAX_VALUE;
+        int maxS = 0;
+        int minR = Integer.MAX_VALUE;
+        int maxR = 0;
+        long d = 0;
+        long s = 0;
+        long rep = 0;
+        long read = 0;
+        int empty = 0;
+        for (Week w : league) {
+            d += w.taken();
+            s += w.stops();
+            rep += w.reply();
+            read += w.info();
+            minD = Math.min(minD, w.taken());
+            maxD = Math.max(maxD, w.taken());
+            minS = Math.min(minS, w.stops());
+            maxS = Math.max(maxS, w.stops());
+            minR = Math.min(minR, w.reply());
+            maxR = Math.max(maxR, w.reply());
+            if (w.taken() == 0 && w.stops() == 0) {
+                empty++;
+            }
+        }
+        return new Summary(title, n, d / (double) n, minD, maxD, s / (double) n, minS, maxS, rep / (double) n, minR,
+                maxR, read / (double) n, empty, (int) rep);
     }
 }
