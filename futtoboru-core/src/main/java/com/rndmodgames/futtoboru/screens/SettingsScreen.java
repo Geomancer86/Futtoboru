@@ -580,13 +580,6 @@ public class SettingsScreen implements Screen {
         row(pane, TABLE_OUTLINES, text("settings_table_outlines"), toggle(TABLE_OUTLINES),
                 text("settings_table_outlines_help"));
 
-        // the match engine test bench (from the main menu only: it leaves the game in memory behind)
-        if (returnScreen == Futtoboru.MENU_SCREEN) {
-            VisTextButton open = new VisTextButton(text("settings_open"));
-            open.addListener(changed(() -> leaveTo(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN)));
-            row(pane, null, text("menu_match_engine_debug"), open, text("settings_match_engine_debug_help"));
-        }
-
         // debug logging: each switch is in use at once (a developer tool, not part of Apply)
         debugLoggingSettings = new DebugLoggingSettingsTable(game);
         pane.add();

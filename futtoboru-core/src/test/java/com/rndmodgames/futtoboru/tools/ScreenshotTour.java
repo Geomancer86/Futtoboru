@@ -282,7 +282,6 @@ public final class ScreenshotTour extends Futtoboru {
             waitFrames(SETTLE_FRAMES);
             once("new-career-" + new String[] { "season", "manager", "world", "start" }[index], () -> { });
         }
-        once("match-engine-debug", () -> changeScreen(MATCH_ENGINE_DEBUG_SCREEN));
 
         // in game, manager at Preston
         once("game-home-start", () -> startGame(true));
