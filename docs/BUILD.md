@@ -55,6 +55,20 @@ Baselines are game art, so they are never committed: they live in the gitignored
 at the repo root (or `-Dfuttoboru.shots.baseline=<dir>`, e.g. in `C:\gituttoboru-private`); one folder per GL renderer
 because pixels differ between drivers. Refresh after an intended look change:
 `./mvnw -B -q -pl futtoboru-core -Dtest=ViewerShotRegressionTest -DargLine="-Dfuttoboru.shots.update=true" test`.
+**Jenkins/xvfb baselines (runbook).** The agent (EXECUTOR_BACKUP, llvmpipe under xvfb) keeps its own baselines in
+`~/.futtoboru/viewer-shots/<renderer>/`, outside the workspace (so the 2-day workspace prune never touches them) and
+never in git. "Futtoboru DEV" -> Build with Parameters, `BUILD_BRANCH=<branch>`: tick `VIEWER_SHOTS` + `VIEWER_SHOTS_UPDATE`
+once to create them (stage "Viewer shots"), then `VIEWER_SHOTS` alone compares (both default off). By hand on the agent:
+`xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -pl futtoboru-core -Dtest=ViewerShotRegressionTest -Dtest.excludedGroups=smoke,soak -DargLine="-Dfuttoboru.shots.baseline=$HOME/.futtoboru/viewer-shots -Dfuttoboru.shots.update=true" test`
+(drop `update=true` to compare). Refresh the same way after an intended look change.
+
+## Viewer benchmark on a real GL (E-21k, dev only)
+`java -cp futtoboru-desktop/target/futtoboru-desktop-*-jar-with-dependencies.jar com.rndmodgames.desktop.ViewerBenchmarkLauncher`
+(after `./mvnw -B -DskipTests package`; `-Dfuttoboru.bench.warmup=120 -Dfuttoboru.bench.frames=1200`, `-Dfuttoboru.bench.show=true`
+to show the window). Hidden window, vsync off, prints the per-pass report (ms, draw calls, binds, vertices) and exits in
+seconds. Never on the WORKSTATION desktop. BOOK3PRO run 2026-12-02: 41.6 calls/frame (headless estimate 42), groups
+5 / 2 / 33.6 / 1 (estimate 5 / 2 / 34 / 1), ActorPass 27.6 (28), TouchlinePass 6, binds equal calls, 0.34 ms/frame in all.
+
 Compare any two folders or files by hand: `python tools/compare_shots.py <dirA> <dirB> [--diff <outDir>]` (stdlib only;
 `python -m pytest tools/test_compare_shots.py`).
 
