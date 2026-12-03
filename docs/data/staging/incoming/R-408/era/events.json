@@ -1,0 +1,27 @@
+[
+ {
+  "id": "press-1895-hearts-v-sunderland-friendly-tynecastle",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-09-17",
+  "effective": "1895-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-hearts-v-sunderland-friendly-tynecastle",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189509161.html",
+   "https://en.wikipedia.org/wiki/Football_World_Championship"
+  ],
+  "notes": "Friendly, Monday 16 September 1895, Tynecastle Park, Edinburgh, attendance 5,000, half-time 1-1, referee Mr James Baillie (St Bernards): Heart of Midlothian 1-2 Sunderland (London Hearts match page). Scorers: McKee (Hearts, 1-0); Gillespie (1-1) and Campbell (1-2) for Sunderland. Hearts XI: Gardner, Mirk, Keir, A. Hall, Russell, Hogg (captain), W. Taylor, McLaren, McKee, King, Baird; Sunderland XI: Doig, McNeill, Gibson, Dunlop, McCreadie, H. Wilson, Gillespie, Hannah, Campbell, McKenzie, Scott (manager Tom Watson). The Wikipedia Football World Championship page says the clubs met twice more within six months after the April 1895 game and cites the Glasgow Herald and the Scotsman of 17 September 1895 (the press date used here; the match day is the 16th); the page prints no scores or venues. The second of the two games is not found in any page read (no London Hearts page for another 1895 game with Sunderland): not staged. A friendly between clubs."
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "club": "southampton",
+  "players": [
+   "bob-brown-1869",
+   "robert-buchanan-1867",
+   "arthur-chadwick-1865-2",
+   "george-clawley-1865",
+   "jack-farrell-1865-2",
+   "harry-haynes-1865",
+   "watty-keay-1865",
+   "alf-littlehales-1867",
+   "william-mcmillan-southampton-1865",
+   "samuel-meston-1865",
+   "willie-naughton-1870",
+   "tom-nicol-1870",
+   "bob-petrie-1865",
+   "jack-reynolds-1865",
+   "victor-smith-1865",
+   "david-steven-1878",
+   "joe-turner-1865-2",
+   "jimmy-yates-1865-2"
+  ],
+  "notes": "R-408: Southampton St Mary's 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season."
+ },
+ {
+  "club": "tottenham-hotspur",
+  "players": [
+   "charles-ambler-1868",
+   "joseph-cullen-tottenham-hotspur-1865",
+   "edwin-downie-tottenham-hotspur-1865",
+   "alex-hall-tottenham-hotspur-1865",
+   "stanley-briggs-tottenham-hotspur-1865",
+   "joe-knowles-tottenham-hotspur-1865",
+   "lycurgus-burrows-tottenham-hotspur-1865",
+   "jack-jones-1865-2",
+   "johnny-madden-tottenham-hotspur-1865",
+   "robert-tannahill-tottenham-hotspur-1865",
+   "robert-stormont-1865",
+   "thomas-meade-tottenham-hotspur-1865",
+   "jimmy-davidson-1873",
+   "david-black-1865-2",
+   "bill-joyce-1877",
+   "jimmy-hartley-1876"
+  ],
+  "notes": "R-408: Tottenham Hotspur 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Tottenham_Hotspur_F.C._season."
+ },
+ {
+  "club": "millwall-athletic",
+  "players": [
+   "alfred-geddes-1865",
+   "joe-davies-1870"
+  ],
+  "notes": "R-408: Millwall Athletic 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ },
+ {
+  "club": "luton-town",
+  "players": [
+   "george-ekins-1871",
+   "james-mcewen-1865",
+   "jimmy-durrant-1865",
+   "tom-mcinnes-1869",
+   "willie-stewart-1870",
+   "bob-donaldson-luton-town-1865"
+  ],
+  "notes": "R-408: Luton Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ },
+ {
+  "club": "reading",
+  "players": [
+   "bill-capewell-1865",
+   "bill-henderson-1865",
+   "joe-obrien-1875",
+   "leon-boullemier-1865"
+  ],
+  "notes": "R-408: Reading 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ },
+ {
+  "club": "swindon-town",
+  "players": [
+   "grenville-morris-1877",
+   "james-almond-1874",
+   "jimmy-munro-1870",
+   "ralph-mcelhaney-1877"
+  ],
+  "notes": "R-408: Swindon Town 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ },
+ {
+  "club": "new-brompton",
+  "players": [
+   "david-skea-1865",
+   "hugh-gallacher-1865",
+   "john-hodgkinson-1871",
+   "john-watson-1865",
+   "syd-king-1873"
+  ],
+  "notes": "R-408: New Brompton 1897-98. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ }
+]

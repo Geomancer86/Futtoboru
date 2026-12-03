@@ -1,0 +1,90 @@
+[
+ {
+  "club": "southampton",
+  "players": [
+   "jack-angus-1868",
+   "charles-baker-1870",
+   "jack-barrett-1874",
+   "walter-cox-1865-3",
+   "jack-dorkin-1866",
+   "bill-furby-southampton-1865",
+   "david-hamer-southampton-1865",
+   "fred-hollands-1870",
+   "william-jeffrey-1868",
+   "alf-littlehales-1867",
+   "george-marshall-1869",
+   "arthur-nineham-1873",
+   "harry-offer-southampton-1865",
+   "joe-rogers-southampton-1865",
+   "ernie-taylor-1871",
+   "lachie-thomson-southampton-1865",
+   "herbert-ward-1873",
+   "herbert-williamson-1871"
+  ],
+  "notes": "R-408: Southampton St Mary's 1894-95. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1894%E2%80%9395_Southampton_St._Mary%27s_F.C._season."
+ },
+ {
+  "club": "swindon-town",
+  "players": [
+   "tommy-allen-swindon-town-1865",
+   "arthur-dibsdale-swindon-town-1865",
+   "charlie-done-swindon-town-1865",
+   "bob-fulton-swindon-town-1865",
+   "billy-griffin-swindon-town-1865",
+   "cliff-hamlin-swindon-town-1865",
+   "sid-hamlin-swindon-town-1865",
+   "jimmy-hayward-swindon-town-1865",
+   "alf-hobson-swindon-town-1865",
+   "harry-jerrom-swindon-town-1865",
+   "dick-jones-swindon-town-1865",
+   "george-kemp-swindon-town-1865",
+   "chris-lawless-swindon-town-1865",
+   "will-mantell-swindon-town-1865",
+   "percy-mills-swindon-town-1865",
+   "george-nash-swindon-town-1865",
+   "will-noble-swindon-town-1865",
+   "frank-paynter-swindon-town-1865",
+   "will-pope-swindon-town-1865",
+   "wally-price-swindon-town-1865",
+   "robbie-reynolds-swindon-town-1865",
+   "wally-richardson-swindon-town-1865",
+   "charlie-shelwood-swindon-town-1865",
+   "harry-southall-swindon-town-1865",
+   "harry-spackman-swindon-town-1865",
+   "bert-vowles-swindon-town-1865",
+   "bert-walman-swindon-town-1865",
+   "harry-webb-swindon-town-1865",
+   "charlie-williams-swindon-town-1865"
+  ],
+  "notes": "R-408: Swindon Town 1894-95. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1894%E2%80%9395_Swindon_Town_F.C._season."
+ },
+ {
+  "club": "new-brompton",
+  "players": [
+   "harry-buckland-new-brompton-1865",
+   "joe-dickenson-new-brompton-1865",
+   "david-hutcheson-new-brompton-1865",
+   "alf-jenner-new-brompton-1865",
+   "fred-manning-new-brompton-1865",
+   "alf-meager-new-brompton-1865",
+   "dan-pellatt-new-brompton-1865",
+   "arthur-rule-new-brompton-1865"
+  ],
+  "notes": "R-408: New Brompton 1894-95. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1894%E2%80%9395_New_Brompton_F.C._season."
+ },
+ {
+  "club": "millwall-athletic",
+  "players": [
+   "alfred-geddes-1865"
+  ],
+  "notes": "R-408: Millwall Athletic 1894-95. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ },
+ {
+  "club": "luton-town",
+  "players": [
+   "fred-allen-1865",
+   "hugh-galbraith-1866"
+  ],
+  "notes": "R-408: Luton Town 1894-95. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+ }
+]
