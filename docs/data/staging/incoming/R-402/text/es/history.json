@@ -1,0 +1,474 @@
+{
+  "club": {
+    "vegalta-sendai": {
+      "hook": "Un club de Sendai que nació en 1988 como el equipo de la empresa Tohoku Electric Power.",
+      "history": [
+        "El Vegalta nació en 1988 como el club de fútbol de Tohoku Electric Power y adoptó el nombre de Vegalta Sendai en 1999, al ingresar en la J.League. Juega en el Yurtec Stadium Sendai, con capacidad para 19.694 personas.",
+        "Ascendió a la J1 en 2001, ganó la J2 en 2009 y llegó a la final de la Copa del Emperador en 2018, que perdió por 1-0. Descendió a la J2 en 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vegalta_Sendai"
+      ]
+    },
+    "sagan-tosu": {
+      "hook": "Un club de la prefectura de Saga fundado en 1997 sobre las ruinas del Tosu Futures.",
+      "history": [
+        "El Sagan Tosu se fundó en febrero de 1997 y se hizo cargo del Tosu Futures, insolvente un mes antes. Ingresó en la J.League en 1999 y juega en el Ekimae Real Estate Stadium de Tosu, con capacidad para 24.130 personas.",
+        "Ascendió a la J1 tras 2011, fue quinto en su primera temporada de élite en 2012 y alcanzó las semifinales de la Copa del Emperador en 2013. Descendió a la J2 en octubre de 2024 tras 13 años en la J1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sagan_Tosu"
+      ]
+    },
+    "omiya-ardija": {
+      "hook": "Un club de Saitama que nació en 1968 como el equipo de la empresa NTT y pertenece a Red Bull desde 2024.",
+      "history": [
+        "El Ardija nació en 1968 como NTT Saitama Soccer Selection, pasó a ser NTT Kanto Soccer Club en 1969 y más tarde se llamó Ōmiya Ardija. Se constituyó por separado en 1998 para entrar en la J.League y juega en el NACK5 Stadium Ōmiya, con capacidad para 15.491 personas.",
+        "Descendió a la J3 en 2023. Red Bull se hizo con el club en 2024 y, como RB Ōmiya Ardija, ganó ese año la J3 y el ascenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RB_Omiya_Ardija"
+      ]
+    },
+    "ventforet-kofu": {
+      "hook": "Un club de Yamanashi que ganó la Copa del Emperador en 2022.",
+      "history": [
+        "El Ventforet nació del Kofu Club, fundado en 1965 por voluntarios de una asociación de antiguos alumnos de un instituto de Kōfu, y adoptó su nombre actual en 1995. Ingresó en la J.League en 1999 y juega en el JIT Recycle Ink Stadium, con capacidad para 15.853 personas.",
+        "Llegó a la primera división en 2005, ganó la J2 en 2012 y la Copa del Emperador en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ventforet_Kofu"
+      ]
+    },
+    "montedio-yamagata": {
+      "hook": "Un club de Yamagata que nació en 1984 como el equipo de la empresa NEC en Tsuruoka.",
+      "history": [
+        "El Montedio nació en 1984 como NEC Yamagata Soccer Club en Tsuruoka y adoptó su nombre actual en 1996. Ingresó en la J.League en 1999 y juega en el ND Soft Stadium de Tendō, con capacidad para 20.315 personas.",
+        "Llegó a la J1 por primera vez en 2008, fue decimotercero en 2010 y descendió en 2011. Volvió por la promoción de 2014 y regresó a la J2 en 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montedio_Yamagata"
+      ]
+    },
+    "matsumoto-yamaga": {
+      "hook": "Un club de Nagano nacido en un café frente a la estación de Matsumoto en 1965.",
+      "history": [
+        "El Matsumoto Yamaga lo fundaron en 1965 jugadores que habían representado a la prefectura de Nagano, en un café llamado Yamaga frente a la estación de Matsumoto. Adoptó su nombre actual en 2004 y juega en el Matsumoto Stadium, con capacidad para 20.000 personas.",
+        "Subió por las ligas regionales hasta la J2 en 2012, llegó a la J1 en 2014 y descendió tras una temporada. Ganó la J2 en 2018 y juega en la J3 desde 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Matsumoto_Yamaga_FC"
+      ]
+    },
+    "oita-trinita": {
+      "hook": "Un club de Ōita que ganó la Copa de la J.League en 2008.",
+      "history": [
+        "El Oita Trinita se fundó en 1994 como Oita Trinity y pasó a llamarse Trinita en 1999 por problemas de derechos de autor. Ese año ingresó en la J.League y juega en el Crasus Dome Oita, con capacidad para 40.000 personas, un estadio construido para el Mundial de 2002.",
+        "Ganó la J2 en 2002, la Copa de la J.League en 2008 y la J3 en 2016, tras descender en 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oita_Trinita"
+      ]
+    },
+    "yokohama-fc": {
+      "hook": "Un club de Yokohama propiedad de sus aficionados, formado el 25 de diciembre de 1998.",
+      "history": [
+        "El Yokohama FC lo formaron antiguos aficionados del Yokohama Flügels como protesta por la fusión de 1999 con el Yokohama Marinos, y fue el primer equipo deportivo profesional de Japón propiedad de sus seguidores. Juega en el Mitsuzawa Stadium, con capacidad para 15.046 personas.",
+        "Ganó la Liga de Fútbol de Japón en 1999 y 2000, ingresó en la J2 en 2001 y la ganó en 2006. Jugó en la J1 en 2007, de nuevo en 2020 y en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yokohama_FC"
+      ]
+    },
+    "tokushima-vortis": {
+      "hook": "Un club de Tokushima que creció del equipo de la empresa Otsuka Pharmaceutical de 1955.",
+      "history": [
+        "El Vortis nació en 1955 como el club de fútbol de Otsuka Pharmaceutical y adoptó el nombre de Tokushima Vortis en 2005, al ingresar en la J.League. Juega en el Pocari Sweat Stadium de Naruto, con capacidad para 17.924 personas.",
+        "Ganó la Liga de Fútbol de Japón en 2003 y 2004, llegó a la J1 por una promoción en 2013 y ganó la J2 en 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tokushima_Vortis"
+      ]
+    },
+    "v-varen-nagasaki": {
+      "hook": "Un club de Nagasaki formado por la fusión del Ariake SC y el Kunimi FC en 2004.",
+      "history": [
+        "El V-Varen Nagasaki sitúa su inicio en 2004, cuando el Ariake SC (fundado en 1985) se fusionó con el Kunimi FC, y adoptó su nombre actual en 2005. Juega en el Peace Stadium Connected by SoftBank de Nagasaki, con capacidad para 20.000 personas, inaugurado en 2024.",
+        "Ganó la Liga de Kyushu en 2006 y la Liga de Fútbol de Japón en 2012, ingresó en la J2 en 2013, llegó a la J1 en 2017 y volvió a ascender en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/V-Varen_Nagasaki"
+      ]
+    },
+    "fagiano-okayama": {
+      "hook": "Un club de Okayama fundado en 2004 que llegó a la J1 en 2025.",
+      "history": [
+        "El Fagiano Okayama adoptó su nombre en 2004; sus raíces están en el Kawasaki Steel Mizushima de 1975 (que acabó siendo el Vissel Kobe) y en el River Free Kickers, formado por antiguos jugadores. Juega en el JFE Harenokuni Stadium, con capacidad para 15.479 personas.",
+        "Ingresó en la J.League en 2009 y pasó 16 años en la J2 antes de ascender a la J1 el 7 de diciembre de 2024. Fue decimotercero en la J1 de 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fagiano_Okayama"
+      ]
+    },
+    "sc-sagamihara": {
+      "hook": "Un club de Kanagawa fundado en 2008 que subió del fútbol provincial a la J2.",
+      "history": [
+        "El SC Sagamihara se fundó en 2008 y ascendió por las ligas de Kanagawa y Kantō hasta la Liga de Fútbol de Japón tras la fase de ascenso regional de 2012. Juega en el Sagamihara Gion Stadium, con capacidad para 15.300 personas.",
+        "Ingresó en la J3 en 2014, ascendió a la J2 en 2020 como subcampeón de la J3 y volvió a la J3 tras una temporada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Sagamihara"
+      ]
+    },
+    "daegu-fc": {
+      "hook": "Un club comunitario de Daegu fundado en 2002 que ganó la Copa de Corea en 2018.",
+      "history": [
+        "El Daegu FC se fundó en 2002 como club comunitario e ingresó en la K League en 2003. Juega desde 2019 en el Daegu iM Bank Park, con capacidad para 12.419 personas.",
+        "Su victoria en la Copa de Corea de 2018 le dio su primera plaza en la Liga de Campeones de la AFC en 2019, y llegó a octavos en 2021 y 2022. Terminó último de la K League 1 en 2025 y descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daegu_FC"
+      ]
+    },
+    "gyeongnam-fc": {
+      "hook": "Un club de Gyeongsang del Sur que ingresó en la K League en 2006 como su decimocuarto miembro.",
+      "history": [
+        "El Gyeongnam FC se fundó en 2006 y juega desde 2010 en el Changwon Football Center, con capacidad para 15.071 personas. Terminó duodécimo en su primera temporada en la máxima categoría.",
+        "Ganó la K League 2 en 2017 y fue segundo en la K League 1 en 2018, su mejor resultado, y descendió en 2019. Perdió las finales de la Copa de Corea de 2008 y 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gyeongnam_FC"
+      ]
+    },
+    "suwon-fc": {
+      "hook": "Un club de la ciudad de Suwon formado en 2003 que se hizo profesional en 2012.",
+      "history": [
+        "El gobierno de la ciudad de Suwon formó el club el 15 de marzo de 2003 como equipo semiprofesional que unía los clubes escolares locales con el Suwon Samsung Bluewings. Ganó la Liga Nacional de Corea en 2010 y se hizo totalmente profesional como Suwon FC en 2012.",
+        "Entró en la K League Challenge en 2013 y ascendió a primera por la promoción de 2015. Juega en el Suwon Stadium, con capacidad para 11.808 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suwon_FC"
+      ]
+    },
+    "shenzhen-fc": {
+      "hook": "Un club de Shenzhen que ganó la Superliga china de 2004 bajo una larga serie de nombres de patrocinadores.",
+      "history": [
+        "Fundado el 26 de enero de 1994, el Shenzhen jugó con muchos nombres, entre ellos Shenzhen Ping An, Shenzhen Jianlibao y, desde 2009, Shenzhen Ruby, y fue simplemente Shenzhen F.C. desde 2015. Juega en el Shenzhen Universiade Sports Centre, con capacidad para 60.334 personas.",
+        "Ganó la Superliga china en 2004. Tras terminar último en 2023 descendió y se disolvió el 22 de enero de 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shenzhen_F.C."
+      ]
+    },
+    "shanghai-shenxin": {
+      "hook": "Un club de Shanghái que pasó de 2004 a 2011 en Nanchang como Nanchang Hengyuan.",
+      "history": [
+        "Fundado el 24 de enero de 2003 en Zhabei, Shanghái, el club pasó a manos de la empresa Hengyuan y se trasladó a Nanchang en 2004. Regresó a Shanghái en 2012 como Shanghai Shenxin y jugó en el Jinshan Football Stadium, con capacidad para 30.000 personas.",
+        "Ganó la Segunda División china en 2005, llegó a la Superliga como segundo en 2009 y descendió tras 2015. Se disolvió el 3 de febrero de 2020 por no pagar los salarios de 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanghai_Shenxin_F.C."
+      ]
+    },
+    "chengdu-tiancheng": {
+      "hook": "Un club de Chengdu rebautizado Chengdu Blades por los dueños del Sheffield United en 2006.",
+      "history": [
+        "Fundado el 26 de febrero de 1996, el club lo compró en 2006 el presidente del Sheffield United y pasó a llamarse Chengdu Blades. Más tarde lo adquirió el grupo Tiancheng Investment y se convirtió en el Chengdu Tiancheng.",
+        "Llegó a primera en 2007 y fue séptimo en 2009, pero descendió en 2010 por un escándalo de amaños. Se disolvió el 4 de enero de 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chengdu_Tiancheng_F.C."
+      ]
+    },
+    "beijing-chengfeng": {
+      "hook": "Un club nacido en Pudong en 1995 que luego se mudó a Xi'an, Guizhou y Pekín.",
+      "history": [
+        "Fundado el 3 de febrero de 1995 en el distrito de Pudong, Shanghái, como Shanghai Pudong, se trasladó a Xi'an en 2006 como Chanba, a Guizhou en 2012 como Guizhou Renhe y a Pekín en 2016 como Beijing Renhe. Jugó en el Beijing Fengtai Stadium, con capacidad para 31.043 personas.",
+        "Ganó la Copa de China en 2013 y la Supercopa en 2014. Descendió a la Segunda División en 2020, pasó a llamarse Beijing Chengfeng y se disolvió el 29 de marzo de 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beijing_Chengfeng_F.C."
+      ]
+    },
+    "wuhan-yangtze-river": {
+      "hook": "Un club de Wuhan conocido como Wuhan Zall durante la mayor parte de su vida.",
+      "history": [
+        "Fundado el 17 de febrero de 2009 como Hubei Luyin, el club pasó a manos de Zall Group en 2011 y jugó como Wuhan Zall de 2012 a 2020. Jugaba en el Dongxihu Sports Centre, con capacidad para 30.000 personas.",
+        "Llegó a la Superliga en 2013 y descendió enseguida, ganó la Primera División china en 2018 y se disolvió el 25 de enero de 2023 como Wuhan Yangtze River."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_F.C."
+      ]
+    },
+    "shaoxing-keqiao-yuejia": {
+      "hook": "Un club de Dalian que se convirtió en el Harbin Yiteng y más tarde se mudó a Zhejiang.",
+      "history": [
+        "Nacido en 1988 como el equipo de fútbol Dalian Tielu y financiado por el Yiteng Group desde 1994, el club se trasladó a Harbin en 2006 y a Shaoxing en 2016, y en 2021 se llamó Shaoxing Keqiao Yuejia.",
+        "Como Harbin Yiteng ganó la Segunda División china en 2011 y llegó a la Superliga como subcampeón de la Primera de 2013; descendió en 2014. Se disolvió el 25 de abril de 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shaoxing_Keqiao_Yuejia_F.C."
+      ]
+    },
+    "cangzhou-mighty-lions": {
+      "hook": "Un club fundado en Fujian en 2011 que acabó en Cangzhou tras pasar por Shijiazhuang.",
+      "history": [
+        "Fundado el 25 de febrero de 2011 como Fujian Smart Hero, lo compró Yongchang Real Estate en 2013 y se trasladó a Shijiazhuang, donde jugó como Shijiazhuang Ever Bright. Pasó a ser el Cangzhou Mighty Lions en 2021 y juega en el Cangzhou Stadium, con capacidad para 31.836 personas.",
+        "Llegó a primera en 2014 como subcampeón de la Primera División y descendió tras 2016. Ascendió en 2019, se salvó en 2021 cuando se disolvió el Jiangsu Suning y fue expulsado en 2025 tras terminar decimotercero de dieciséis."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cangzhou_Mighty_Lions_F.C."
+      ]
+    },
+    "chongqing-liangjiang-athletic": {
+      "hook": "Un club de Wuhan que se convirtió en el Chongqing Lifan y ganó la Copa de China de 2000.",
+      "history": [
+        "Fundado en 1995 en Wuhan como Wuhan Qianwei, el club se mudó a Chongqing, donde se conoció como Chongqing Lifan desde 2000, Chongqing Dangdai Lifan desde 2017 y Chongqing Liangjiang Athletic desde 2021. Jugaba en el Chongqing Olympic Sports Center, con capacidad para 58.680 personas.",
+        "Ganó la Copa de China en 2000, descendió de primera en 2006 y 2010 y se disolvió el 24 de mayo de 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chongqing_Liangjiang_Athletic_F.C."
+      ]
+    },
+    "guizhou-fc": {
+      "hook": "Un club de Guiyang que llegó a la Superliga china en 2017 como Guizhou Hengfeng Zhicheng.",
+      "history": [
+        "El Guizhou nació en 1992 como equipo aficionado, con el nombre de Guizhou Zhicheng, y se reconstituyó en 2005 como equipo juvenil. Juega en el Guiyang Olympic Sports Center, con capacidad para 51.636 personas.",
+        "Ganó la Segunda División china en 2012, terminó segundo en la Primera en 2016 para llegar a la Superliga y descendió en 2018. Se disolvió en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guizhou_F.C."
+      ]
+    },
+    "yanbian-funde": {
+      "hook": "Un club de Yanji, formado sobre todo por coreanos étnicos, que jugó en la Superliga china en 2016 y 2017.",
+      "history": [
+        "Fundado en 1955 como Jilin por el organismo deportivo del gobierno local, el club pasó a llamarse Yanbian en 1994 y Yanbian Funde en 2016. Juega en el Yanji Stadium, con capacidad para 30.000 personas.",
+        "Descendió en 2000 y vendió su primer equipo al Zhejiang Green Town, pero una plantilla de reserva regresó a primera en 2015. Por deudas de impuestos, el club se disolvió en 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yanbian_Funde_F.C."
+      ]
+    },
+    "meizhou-hakka": {
+      "hook": "Un club hakka de Wuhua que llegó a la Superliga china en 2022.",
+      "history": [
+        "El Meizhou Hakka se creó en enero de 2013 con el apoyo del gobierno municipal de Meizhou y juega en el Huitang Stadium de Wuhua, con capacidad para 27.000 personas.",
+        "Ganó la Segunda División china en 2015 en una tanda de penaltis y ascendió a la Superliga tras la temporada 2021 de la Primera, en la que jugó de 2022 a 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Meizhou_Hakka_F.C."
+      ]
+    },
+    "nantong-zhiyun": {
+      "hook": "Un club de Nantong creado en 2016 que llegó a la Superliga china en 2023.",
+      "history": [
+        "La Asociación Municipal de Fútbol de Nantong estableció el club el 13 de marzo de 2016 en Rugao, tras comprar el primer equipo del Guangxi Longguida con su plaza en la Segunda División. Juega en el Rugao Olympic Sports Center, con capacidad para 25.000 personas.",
+        "Ascendió a la Primera División en 2018 y llegó a la Superliga en 2023 tras terminar tercero en la Primera de 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nantong_Zhiyun_F.C."
+      ]
+    },
+    "damac-fc": {
+      "hook": "Un club de Khamis Mushait fundado en 1972 que toma su nombre del monte Damac.",
+      "history": [
+        "El Damac está en Khamis Mushait y disputa los partidos importantes en el Al-Mahalah Stadium de Abha, con capacidad para 20.000 personas, y los menores en su propio estadio (5.000).",
+        "Ganó la Segunda División en 1980-81 y 2014-15 y fue segundo de la Primera en 2018-19, lo que lo llevó a la Liga Profesional."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damac_FC"
+      ]
+    },
+    "al-batin-fc": {
+      "hook": "Un club de Hafar al-Batin fundado en 1979 que ganó la Primera División en 2019-20.",
+      "history": [
+        "El Al-Batin está en Hafar al-Batin, en la provincia Oriental, y juega de azul celeste y negro en el Al-Batin Club Stadium, con capacidad para 6.000 personas.",
+        "Subió de la Tercera a la Segunda División en 2008 y a la Primera el 25 de marzo de 2011, y ganó la Primera División en 2019-20."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Batin_FC"
+      ]
+    },
+    "al-hazem-fc": {
+      "hook": "Un club de Ar Rass fundado en 1957 que llegó por primera vez a primera en 2005.",
+      "history": [
+        "El Al-Hazem, de rojo, amarillo y azul, juega en el Al-Hazem Club Stadium de Ar Rass, con capacidad para 8.000 personas.",
+        "Ganó la Primera División en 2004-05 y 2020-21 y pasó seis temporadas seguidas en la máxima categoría tras su primer ascenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Hazem_F.C."
+      ]
+    },
+    "al-faisaly-harmah": {
+      "hook": "Un club de Harmah que ganó la Copa del Rey en 2020-21.",
+      "history": [
+        "Fundado en 1954 y llamado así por el rey Faisal, entonces príncipe heredero, el Al-Faisaly juega en el Al-Majma'ah Sports City, con capacidad para 6.266 personas.",
+        "Ganó la Primera División en 2009-10 y la Copa del Rey en 2020-21, y llegó a octavos en su debut en la Liga de Campeones de la AFC en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Faisaly_FC"
+      ]
+    },
+    "al-riyadh-sc": {
+      "hook": "Un club de Riad fundado en 1953 como Ahli Al-Riyadh que ganó la Copa del Príncipe Heredero en 1994.",
+      "history": [
+        "Fundado en 1953 como Ahli Al-Riyadh, el club pasó después a llamarse Al-Yamama y luego Al-Riyadh. Su estadio es el Prince Faisal bin Fahd Sports City Stadium, con capacidad para 22.188 personas.",
+        "Llegó a primera en 1989, ganó la Copa del Príncipe Heredero en 1993-94, descendió tras 2004-05 y volvió en 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Riyadh_SC"
+      ]
+    },
+    "al-okhdood-club": {
+      "hook": "Un club de Nayrán fundado en 1976 que llegó a la Liga Profesional saudí en 2023.",
+      "history": [
+        "El Al-Okhdood está en Nayrán y juega en el Prince Hathloul bin Abdulaziz Sports City, con capacidad para 10.000 personas.",
+        "Ganó la Segunda División en 1991-92 y 2020-21 y logró su primer ascenso a la Liga Profesional el 15 de mayo de 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Okhdood_Club"
+      ]
+    },
+    "al-adalah-fc": {
+      "hook": "Un club de Al-Ahsa fundado en 1984 cuyo nombre significa Justicia.",
+      "history": [
+        "El Al-Adalah está en Al-Hulaylah, en Al-Ahsa, y juega en el Prince Abdullah bin Jalawi Sport City, con capacidad para 19.550 personas.",
+        "Ganó la Tercera División en 2000-01, fue dos veces subcampeón de la Segunda y terminó segundo en la Primera en 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Adalah_FC"
+      ]
+    },
+    "al-orobah-fc": {
+      "hook": "Un club de Sakaka fundado en 1975 que ganó la Primera División en 2012-13.",
+      "history": [
+        "El Al-Orobah está en Sakaka y juega en el Al-Orobah Club Stadium, con capacidad para 7.000 personas.",
+        "Ganó la Primera División en 2012-13 y subió por primera vez a la Liga Profesional. En marzo de 2025 la FIFA le prohibió fichar jugadores por traspasos sin pagar."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Orobah_FC"
+      ]
+    },
+    "ohod-club": {
+      "hook": "Un club de Medina fundado en 1936 y llamado así por el monte Uhud.",
+      "history": [
+        "El Ohod, apodado Al-Jabal ('la montaña'), juega en el Prince Mohammad bin Abdulaziz Stadium, con capacidad para 24.000 personas.",
+        "Ganó la Primera División en 1980-81, 1983-84 y 2003-04 y la Copa Príncipe Faisal bin Fahd en 1994-95."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ohod_Club"
+      ]
+    },
+    "western-united-fc": {
+      "hook": "Un club de Melbourne que ganó la A-League masculina en 2022.",
+      "history": [
+        "Fundado el 13 de diciembre de 2018 como Western Melbourne, el club pasó a llamarse Western United en febrero de 2019 tras una votación pública e ingresó en la A-League en 2019-20. Su estadio es el Ironbark Fields de Wyndham, con capacidad para 5.000 personas.",
+        "Ganó el título de la A-League masculina de 2022. Según la página, la liga puso fin a sus licencias en agosto de 2026 y el club quedó extinto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Western_United_FC"
+      ]
+    },
+    "macarthur-fc": {
+      "hook": "Un club del suroeste de Sídney que ganó la Copa de Australia en 2022 y 2024.",
+      "history": [
+        "El Macarthur se fundó el 20 de agosto de 2018 a partir de una candidatura del suroeste de Sídney respaldada por el ayuntamiento de Campbelltown y entró en la A-League en diciembre de 2018. Jugó su primera temporada en 2020-21 con Ante Milicic en el Campbelltown Stadium.",
+        "Ganó la Copa de Australia en 2022 y 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Macarthur_FC"
+      ]
+    },
+    "north-queensland-fury": {
+      "hook": "Un club de Townsville que jugó dos temporadas en la A-League.",
+      "history": [
+        "La franquicia fue admitida en la A-League el 28 de agosto de 2008 y se llamó North Queensland Fury. Jugaba en el Townsville Sports Reserve, con capacidad para 6.500 personas.",
+        "Su licencia se revocó el 1 de marzo de 2011. Se reconstituyó en 2012 en la NPL de Queensland como Northern Fury, pasó a llamarse North Queensland United en 2017 y se disolvió en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/North_Queensland_Fury_FC"
+      ]
+    },
+    "atletico-san-luis": {
+      "hook": "Un club de San Luis Potosí fundado en 2013 que llegó a la Liga MX en 2019.",
+      "history": [
+        "El Atlético San Luis nació cuando Jacobo Payán Latuff compró la franquicia de los Tiburones Rojos de Veracruz y la trasladó a San Luis Potosí tras irse el San Luis F.C. a Tuxtla Gutiérrez. El Atlético de Madrid adquirió una participación en 2017. Juega en el Estadio Libertad Financiera, con capacidad para 25.709 personas.",
+        "Ganó el Ascenso MX en el Apertura 2018 y el Clausura 2019 y subió a la Liga MX en 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atlético_San_Luis"
+      ]
+    },
+    "dorados-de-sinaloa": {
+      "hook": "Un club de Culiacán fundado en 2003 que ganó la Copa MX en 2012.",
+      "history": [
+        "Los Dorados de Sinaloa se fundaron en Culiacán el 8 de agosto de 2003 y ganaron su primer título del Ascenso MX ese año. Jugaron en primera de 2004 a 2006 y de nuevo en 2015-16.",
+        "Ganaron la Copa MX en 2012. Más tarde fueron filial del Tijuana y del Querétaro, se mudaron a Tijuana en 2024 y a Mazatlán en 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dorados_de_Sinaloa"
+      ]
+    },
+    "leones-negros-udeg": {
+      "hook": "Un club de la Universidad de Guadalajara que ganó la Copa México en 1990-91.",
+      "history": [
+        "Fundado el 1 de enero de 1970 como Venados UdeG, el club llegó a la Primera División tras 1973-74 al adquirir la franquicia del C.F. Torreón. Su sede es el Estadio Jalisco de Guadalajara.",
+        "Ganó la Copa México en 1990-91, la FMF disolvió su franquicia en 1994, volvió al comprar la franquicia del Tapatío y ascendió a la Liga MX en 2014 antes de descender en 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Universidad_de_Guadalajara"
+      ]
+    },
+    "indios-de-ciudad-juarez": {
+      "hook": "Un club de Ciudad Juárez fundado en 2005 sobre una franquicia trasladada del Pachuca.",
+      "history": [
+        "Los Indios se fundaron el 8 de marzo de 2005 en Ciudad Juárez, cuando el Pachuca trasladó allí su franquicia del Pachuca Juniors. Jugaban en el Estadio Olímpico Benito Juárez.",
+        "Ganaron la Primera División A en el Apertura 2007, ascendieron en 2008 y descendieron en abril de 2010. El club se disolvió el 31 de diciembre de 2011 y la UACJ asumió su plaza en 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Indios_de_Ciudad_Juárez"
+      ]
+    },
+    "moghreb-tetouan": {
+      "hook": "Un club de Tetuán que ganó la liga marroquí en 2012 y 2014.",
+      "history": [
+        "El Moghreb Atlético Tetuán sitúa su fundación el 12 de marzo de 1922, se relanzó como Athletic Club en 1933 y pasó a llamarse Club Atlético de Tetuán en 1941. Juega en el estadio Saniat Rmel, con capacidad para 7.000 personas.",
+        "Ganó su primer campeonato marroquí en 2012 y el segundo en 2014, y disputó el Mundial de Clubes de 2014. Tras un declive descendió en 2020-21 y volvió a ascender un año después."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moghreb_Tétouan"
+      ]
+    },
+    "sunshine-stars-fc": {
+      "hook": "Un club de Akure que llegó a las semifinales de la Liga de Campeones de la CAF en 2012.",
+      "history": [
+        "El Sunshine Stars se fundó en 1995 y lo financia el gobierno del estado de Ondo. Juega en el Akure Township Stadium.",
+        "Llegó a las semifinales de la Copa Confederación de la CAF en 2011 y a las de la Liga de Campeones de la CAF en 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunshine_Stars_F.C."
+      ]
+    },
+    "hekari-united": {
+      "hook": "Un club de Port Moresby que ganó la Liga de Campeones de la OFC de 2009-10.",
+      "history": [
+        "Formado en 2003 como POM Souths, fue Hekari United desde 2009 y PNG Hekari desde 2025. Juega en el PNG Football Stadium, con capacidad para 14.800 personas.",
+        "Dominó la liga nacional desde 2006 y ganó la Liga de Campeones de la OFC en 2009-10, lo que lo llevó al Mundial de Clubes de 2010."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hekari_United_F.C."
+      ]
+    },
+    "fc-turan": {
+      "hook": "Un club de Turquestán que llegó a la Liga Premier de Kazajistán en 2021.",
+      "history": [
+        "El FC Turan se fundó en 2002 como Kostuin, pasó a ser Arys en 2004 y adoptó el nombre de Turan en 2021. Juega en el Turkistan Arena, con capacidad para 7.000 personas.",
+        "Ascendió a la Liga Premier por primera vez el 12 de enero de 2021, cuando la liga pasó de 12 a 14 clubes, y fue duodécimo en 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Turan"
+      ]
+    }
+  }
+}
