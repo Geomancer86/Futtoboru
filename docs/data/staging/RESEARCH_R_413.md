@@ -16,3 +16,9 @@ Papers Past (NZ): HTTP 403, treated as dead. playupliverpool.com: HTTP 429 (rate
 1. playupliverpool.com League annual meeting pages 1889, 1890, 1891, 1893 (one at a time, after the rate limit) and bluecorrespondent.co.uk Everton months May-June 1890/1891/1892 (read in 100k-character offsets): newspaper reports of the League meeting (minimum price, gate rules).
 2. More archive.org FTS phrase queries on Inglis/Mason ("minimum charge" with "6d", "gate" with "Management Committee"); each snippet gives a few more words.
 3. Free period newspaper OCR on archive.org (sim_ and per_ items, e.g. Athletic News if scanned) via FTS.
+
+## Fold (R-413, 2026-12-03)
+- `incoming/R-413/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/era_money_R-413.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
