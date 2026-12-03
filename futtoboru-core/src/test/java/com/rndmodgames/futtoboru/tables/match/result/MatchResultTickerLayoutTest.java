@@ -664,6 +664,41 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * REF-01: a match that recorded its officials at the whistle shows those men (not today's) in the report, the
+     * facts and the referee's kick-off line, inside the panel at every size.
+     */
+    @Test
+    void theRecordedOfficialsAreTheOnesShown() {
+        match.setOfficials("O1|W. Pierce-Dix|Bolton|H. Stoodley|A. Fairclough");
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                screen.advanceTicker(0.05f);
+                settle(stage);
+                MatchVoices.Line first = screen.tickerLinesNow().stream()
+                        .filter(l -> l.voice() == MatchVoices.Voice.REFEREE).findFirst().orElse(null);
+                assertNotNull(first, where);
+                assertTrue(first.text().contains("Pierce-Dix") && first.text().contains("Stoodley"),
+                        where + ": " + first.text());
+                screen.skipTicker();
+                settle(stage);
+                Label report = screen.findActor(MatchResultScreenTable.OFFICIALS_REPORT_NAME);
+                String r = report.getText().toString();
+                assertTrue(r.contains("W. Pierce-Dix") && r.contains("H. Stoodley") && r.contains("A. Fairclough"),
+                        where + ": " + r);
+                String all = text(screen);
+                assertTrue(all.contains("Stoodley") && all.contains("Fairclough"), where + ": in the facts");
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** MD-01i: no label on the screen is a bare dash */
     private static void assertNoBareDash(Group root, String where) {
         for (Label l : collect(root, Label.class)) {
