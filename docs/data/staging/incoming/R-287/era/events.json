@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "press-20101207-champions-league-2010-11-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-07",
+    "effective": "2010-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101207-champions-league-2010-11-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group A: 6 matches between the non-British clubs as printed (14 Sep 2010: Twente 2-2 Internazionale; 29 Sep 2010: Internazionale 4-0 Werder Bremen; 20 Oct 2010: Twente 1-1 Werder Bremen; 2 Nov 2010: Werder Bremen 0-2 Twente; 24 Nov 2010: Internazionale 1-0 Twente; 7 Dec 2010: Werder Bremen 3-0 Internazionale). Tottenham Hotspur (English) also in the group; its matches and the table are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101207-champions-league-2010-11-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-07",
+    "effective": "2010-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "israel",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101207-champions-league-2010-11-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group B: all 12 matches as printed (14 Sep 2010: Lyon 1-0 Schalke 04; 14 Sep 2010: Benfica 2-0 Hapoel Tel Aviv; 29 Sep 2010: Hapoel Tel Aviv 1-3 Lyon; 29 Sep 2010: Schalke 04 2-0 Benfica; 20 Oct 2010: Schalke 04 3-1 Hapoel Tel Aviv; 20 Oct 2010: Lyon 2-0 Benfica; 2 Nov 2010: Hapoel Tel Aviv 0-0 Schalke 04; 2 Nov 2010: Benfica 4-3 Lyon; 24 Nov 2010: Schalke 04 3-0 Lyon; 24 Nov 2010: Hapoel Tel Aviv 3-0 Benfica; 7 Dec 2010: Lyon 2-2 Hapoel Tel Aviv; 7 Dec 2010: Benfica 1-2 Schalke 04). Final table as printed: 1. Schalke 04 6 4-1-1 10:3 13 pts; 2. Lyon 6 3-1-2 11:10 10 pts; 3. Benfica 6 2-0-4 7:12 6 pts; 4. Hapoel Tel Aviv 6 1-2-3 7:10 5 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101124-champions-league-2010-11-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-11-24",
+    "effective": "2010-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101124-champions-league-2010-11-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group C: 2 matches between the non-British clubs as printed (14 Sep 2010: Bursaspor 0-4 Valencia; 24 Nov 2010: Valencia 6-1 Bursaspor). Manchester United (English) and Rangers (Scottish) also in the group; only the two Valencia-Bursaspor matches are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101207-champions-league-2010-11-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-07",
+    "effective": "2010-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "greece",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101207-champions-league-2010-11-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group D: all 12 matches as printed (14 Sep 2010: Barcelona 5-1 Panathinaikos; 14 Sep 2010: Copenhagen 1-0 Rubin Kazan; 29 Sep 2010: Rubin Kazan 1-1 Barcelona; 29 Sep 2010: Panathinaikos 0-2 Copenhagen; 20 Oct 2010: Panathinaikos 0-0 Rubin Kazan; 20 Oct 2010: Barcelona 2-0 Copenhagen; 2 Nov 2010: Rubin Kazan 0-0 Panathinaikos; 2 Nov 2010: Copenhagen 1-1 Barcelona; 24 Nov 2010: Rubin Kazan 1-0 Copenhagen; 24 Nov 2010: Panathinaikos 0-3 Barcelona; 7 Dec 2010: Barcelona 2-0 Rubin Kazan; 7 Dec 2010: Copenhagen 3-1 Panathinaikos). Final table as printed: 1. Barcelona 6 4-2-0 14:3 14 pts; 2. Copenhagen 6 3-1-2 7:5 10 pts; 3. Rubin Kazan 6 1-3-2 2:4 6 pts; 4. Panathinaikos 6 0-2-4 2:13 2 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101208-champions-league-2010-11-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-08",
+    "effective": "2010-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "romania",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101208-champions-league-2010-11-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group E: all 12 matches as printed (15 Sep 2010: Bayern Munich 2-0 Roma; 15 Sep 2010: CFR Cluj 2-1 Basel; 28 Sep 2010: Basel 1-2 Bayern Munich; 28 Sep 2010: Roma 2-1 CFR Cluj; 19 Oct 2010: Roma 1-3 Basel; 19 Oct 2010: Bayern Munich 3-2 CFR Cluj; 3 Nov 2010: Basel 2-3 Roma; 3 Nov 2010: CFR Cluj 0-4 Bayern Munich; 23 Nov 2010: Roma 3-2 Bayern Munich; 23 Nov 2010: Basel 1-0 CFR Cluj; 8 Dec 2010: Bayern Munich 3-0 Basel; 8 Dec 2010: CFR Cluj 1-1 Roma). Final table as printed: 1. Bayern Munich 6 5-0-1 16:6 15 pts; 2. Roma 6 3-1-2 10:11 10 pts; 3. Basel 6 2-0-4 8:11 6 pts; 4. CFR Cluj 6 1-1-4 6:12 4 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101208-champions-league-2010-11-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-08",
+    "effective": "2010-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "russia",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101208-champions-league-2010-11-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group F: 6 matches between the non-British clubs as printed (15 Sep 2010: Marseille 0-1 Spartak Moscow; 28 Sep 2010: Spartak Moscow 3-0 Žilina; 19 Oct 2010: Marseille 1-0 Žilina; 3 Nov 2010: Žilina 0-7 Marseille; 23 Nov 2010: Spartak Moscow 0-3 Marseille; 8 Dec 2010: Žilina 1-2 Spartak Moscow). Chelsea (English) also in the group; its matches and the table are not staged. Spartak Moscow v Chelsea and the other Chelsea matches are skipped. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101208-champions-league-2010-11-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-08",
+    "effective": "2010-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101208-champions-league-2010-11-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group G: all 12 matches as printed (15 Sep 2010: Real Madrid 2-0 Ajax; 15 Sep 2010: Milan 2-0 Auxerre; 28 Sep 2010: Auxerre 0-1 Real Madrid; 28 Sep 2010: Ajax 1-1 Milan; 19 Oct 2010: Ajax 2-1 Auxerre; 19 Oct 2010: Real Madrid 2-0 Milan; 3 Nov 2010: Auxerre 2-1 Ajax; 3 Nov 2010: Milan 2-2 Real Madrid; 23 Nov 2010: Ajax 0-4 Real Madrid; 23 Nov 2010: Auxerre 0-2 Milan; 8 Dec 2010: Real Madrid 4-0 Auxerre; 8 Dec 2010: Milan 0-2 Ajax). Final table as printed: 1. Real Madrid 6 5-1-0 15:2 16 pts; 2. Milan 6 2-2-2 7:7 8 pts; 3. Ajax 6 2-1-3 6:10 7 pts; 4. Auxerre 6 1-0-5 3:12 3 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20101208-champions-league-2010-11-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-08",
+    "effective": "2010-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "serbia",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101208-champions-league-2010-11-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 group H: 6 matches between the non-British clubs as printed (15 Sep 2010: Shakhtar Donetsk 1-0 Partizan; 28 Sep 2010: Braga 0-3 Shakhtar Donetsk; 19 Oct 2010: Braga 2-0 Partizan; 3 Nov 2010: Partizan 0-1 Braga; 23 Nov 2010: Partizan 0-3 Shakhtar Donetsk; 8 Dec 2010: Shakhtar Donetsk 2-0 Braga). Arsenal (English) also in the group; its matches and the table are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20110316-champions-league-2010-11-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-03-16",
+    "effective": "2011-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110316-champions-league-2010-11-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 round of 16 (4 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Roma v Shakhtar Donetsk: 16 Feb 2011: Roma 2-3 Shakhtar Donetsk; 8 Mar 2011: Shakhtar Donetsk 3-0 Roma; Shakhtar won 6-2 on aggregate (leg sums checked in code: Roma 2, Shakhtar Donetsk 6) | Valencia v Schalke 04: 15 Feb 2011: Valencia 1-1 Schalke 04; 9 Mar 2011: Schalke 04 3-1 Valencia; Schalke won 4-2 on aggregate (leg sums checked in code: Valencia 2, Schalke 04 4) | Internazionale v Bayern Munich: 23 Feb 2011: Internazionale 0-1 Bayern Munich; 15 Mar 2011: Bayern Munich 2-3 Internazionale; Internazionale won on away goals (3-3) (leg sums checked in code: Internazionale 3, Bayern Munich 3) | Lyon v Real Madrid: 22 Feb 2011: Lyon 1-1 Real Madrid; 16 Mar 2011: Real Madrid 3-0 Lyon; Real Madrid won 4-1 on aggregate (leg sums checked in code: Lyon 1, Real Madrid 4). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20110413-champions-league-2010-11-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-04-13",
+    "effective": "2011-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110413-champions-league-2010-11-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 quarter-final (2 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Barcelona v Shakhtar Donetsk: 6 Apr 2011: Barcelona 5-1 Shakhtar Donetsk; 12 Apr 2011: Shakhtar Donetsk 0-1 Barcelona; Barcelona won 6-1 on aggregate (leg sums checked in code: Barcelona 6, Shakhtar Donetsk 1) | Internazionale v Schalke 04: 5 Apr 2011: Internazionale 2-5 Schalke 04; 13 Apr 2011: Schalke 04 2-1 Internazionale; Schalke won 7-3 on aggregate (leg sums checked in code: Internazionale 3, Schalke 04 7). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20110503-champions-league-2010-11-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-03",
+    "effective": "2011-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110503-champions-league-2010-11-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2010-11 semi-final (1 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Real Madrid v Barcelona: 27 Apr 2011: Real Madrid 0-2 Barcelona; 3 May 2011: Barcelona 1-1 Real Madrid; Barcelona won 3-1 on aggregate (leg sums checked in code: Real Madrid 1, Barcelona 3). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111207-champions-league-2011-12-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-07",
+    "effective": "2011-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111207-champions-league-2011-12-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group A: 6 matches between the non-British clubs as printed (14 Sep 2011: Villarreal 0-2 Bayern Munich; 27 Sep 2011: Napoli 2-0 Villarreal; 18 Oct 2011: Napoli 1-1 Bayern Munich; 2 Nov 2011: Bayern Munich 3-2 Napoli; 22 Nov 2011: Bayern Munich 3-1 Villarreal; 7 Dec 2011: Villarreal 0-2 Napoli). Manchester City (English) also in the group; its matches and the table are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111207-champions-league-2011-12-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-07",
+    "effective": "2011-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "russia",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111207-champions-league-2011-12-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group B: all 12 matches as printed (14 Sep 2011: Lille 2-2 CSKA Moscow; 14 Sep 2011: Internazionale 0-1 Trabzonspor; 27 Sep 2011: CSKA Moscow 2-3 Internazionale; 27 Sep 2011: Trabzonspor 1-1 Lille; 18 Oct 2011: CSKA Moscow 3-0 Trabzonspor; 18 Oct 2011: Lille 0-1 Internazionale; 2 Nov 2011: Trabzonspor 0-0 CSKA Moscow; 2 Nov 2011: Internazionale 2-1 Lille; 22 Nov 2011: CSKA Moscow 0-2 Lille; 22 Nov 2011: Trabzonspor 1-1 Internazionale; 7 Dec 2011: Lille 0-0 Trabzonspor; 7 Dec 2011: Internazionale 1-2 CSKA Moscow). Final table as printed: 1. Internazionale 6 3-1-2 8:7 10 pts; 2. CSKA Moscow 6 2-2-2 9:8 8 pts; 3. Trabzonspor 6 1-4-1 3:5 7 pts; 4. Lille 6 1-3-2 6:6 6 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111207-champions-league-2011-12-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-07",
+    "effective": "2011-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "romania",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111207-champions-league-2011-12-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group C: 6 matches between the non-British clubs as printed (14 Sep 2011: Basel 2-1 Oțelul Galați; 27 Sep 2011: Oțelul Galați 0-1 Benfica; 18 Oct 2011: Basel 0-2 Benfica; 2 Nov 2011: Benfica 1-1 Basel; 22 Nov 2011: Oțelul Galați 2-3 Basel; 7 Dec 2011: Benfica 1-0 Oțelul Galați). Manchester United (English) also in the group; its matches and the table are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111207-champions-league-2011-12-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-07",
+    "effective": "2011-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "france",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111207-champions-league-2011-12-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group D: all 12 matches as printed (14 Sep 2011: Dinamo Zagreb 0-1 Real Madrid; 14 Sep 2011: Ajax 0-0 Lyon; 27 Sep 2011: Lyon 2-0 Dinamo Zagreb; 27 Sep 2011: Real Madrid 3-0 Ajax; 18 Oct 2011: Real Madrid 4-0 Lyon; 18 Oct 2011: Dinamo Zagreb 0-2 Ajax; 2 Nov 2011: Lyon 0-2 Real Madrid; 2 Nov 2011: Ajax 4-0 Dinamo Zagreb; 22 Nov 2011: Real Madrid 6-2 Dinamo Zagreb; 22 Nov 2011: Lyon 0-0 Ajax; 7 Dec 2011: Dinamo Zagreb 1-7 Lyon; 7 Dec 2011: Ajax 0-3 Real Madrid). Final table as printed: 1. Real Madrid 6 6-0-0 19:2 18 pts; 2. Lyon 6 2-2-2 9:7 8 pts; 3. Ajax 6 2-2-2 6:6 8 pts; 4. Dinamo Zagreb 6 0-0-6 3:22 0 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111206-champions-league-2011-12-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-06",
+    "effective": "2011-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111206-champions-league-2011-12-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group E: 6 matches between the non-British clubs as printed (13 Sep 2011: Genk 0-0 Valencia; 28 Sep 2011: Leverkusen 2-0 Genk; 19 Oct 2011: Leverkusen 2-1 Valencia; 1 Nov 2011: Valencia 3-1 Leverkusen; 23 Nov 2011: Valencia 7-0 Genk; 6 Dec 2011: Genk 1-1 Leverkusen). Chelsea (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111206-champions-league-2011-12-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-06",
+    "effective": "2011-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111206-champions-league-2011-12-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group F: 6 matches between the non-British clubs as printed (13 Sep 2011: Olympiacos 0-1 Marseille; 28 Sep 2011: Marseille 3-0 Dortmund; 19 Oct 2011: Olympiacos 3-1 Dortmund; 1 Nov 2011: Dortmund 1-0 Olympiacos; 23 Nov 2011: Marseille 0-1 Olympiacos; 6 Dec 2011: Dortmund 2-3 Marseille). Arsenal (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111206-champions-league-2011-12-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-06",
+    "effective": "2011-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "portugal",
+        "russia",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111206-champions-league-2011-12-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group G: all 12 matches as printed (13 Sep 2011: Porto 2-1 Shakhtar Donetsk; 13 Sep 2011: APOEL 2-1 Zenit Saint Petersburg; 28 Sep 2011: Zenit Saint Petersburg 3-1 Porto; 28 Sep 2011: Shakhtar Donetsk 1-1 APOEL; 19 Oct 2011: Shakhtar Donetsk 2-2 Zenit Saint Petersburg; 19 Oct 2011: Porto 1-1 APOEL; 1 Nov 2011: Zenit Saint Petersburg 1-0 Shakhtar Donetsk; 1 Nov 2011: APOEL 2-1 Porto; 23 Nov 2011: Zenit Saint Petersburg 0-0 APOEL; 23 Nov 2011: Shakhtar Donetsk 0-2 Porto; 6 Dec 2011: Porto 0-0 Zenit Saint Petersburg; 6 Dec 2011: APOEL 0-2 Shakhtar Donetsk). Final table as printed: 1. APOEL 6 2-3-1 6:6 9 pts; 2. Zenit Saint Petersburg 6 2-3-1 7:5 9 pts; 3. Porto 6 2-2-2 7:7 8 pts; 4. Shakhtar Donetsk 6 1-2-3 6:8 5 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111206-champions-league-2011-12-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-06",
+    "effective": "2011-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus",
+        "czech-republic",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111206-champions-league-2011-12-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 group H: all 12 matches as printed (13 Sep 2011: Barcelona 2-2 Milan; 13 Sep 2011: Viktoria Plzeň 1-1 BATE Borisov; 28 Sep 2011: BATE Borisov 0-5 Barcelona; 28 Sep 2011: Milan 2-0 Viktoria Plzeň; 19 Oct 2011: Milan 2-0 BATE Borisov; 19 Oct 2011: Barcelona 2-0 Viktoria Plzeň; 1 Nov 2011: BATE Borisov 1-1 Milan; 1 Nov 2011: Viktoria Plzeň 0-4 Barcelona; 23 Nov 2011: BATE Borisov 0-1 Viktoria Plzeň; 23 Nov 2011: Milan 2-3 Barcelona; 6 Dec 2011: Barcelona 4-0 BATE Borisov; 6 Dec 2011: Viktoria Plzeň 2-2 Milan). Final table as printed: 1. Barcelona 6 5-1-0 20:4 16 pts; 2. Milan 6 2-3-1 11:8 9 pts; 3. Viktoria Plzeň 6 1-2-3 4:11 5 pts; 4. BATE Borisov 6 0-2-4 2:14 2 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120314-champions-league-2011-12-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-03-14",
+    "effective": "2012-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "france",
+        "germany",
+        "italy",
+        "portugal",
+        "russia",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120314-champions-league-2011-12-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 round of 16 (6 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Lyon v APOEL: 14 Feb 2012: Lyon 1-0 APOEL; 7 Mar 2012: APOEL 1-0 Lyon; aggregate 1-1 (leg sums checked in code: Lyon 1, APOEL 1); second leg after extra time; APOEL won 4-3 on penalties | Basel v Bayern Munich: 22 Feb 2012: Basel 1-0 Bayern Munich; 13 Mar 2012: Bayern Munich 7-0 Basel; Bayern won 7-1 on aggregate (leg sums checked in code: Basel 1, Bayern Munich 7) | Leverkusen v Barcelona: 14 Feb 2012: Leverkusen 1-3 Barcelona; 7 Mar 2012: Barcelona 7-1 Leverkusen; Barcelona won 10-2 on aggregate (leg sums checked in code: Leverkusen 2, Barcelona 10) | CSKA Moscow v Real Madrid: 21 Feb 2012: CSKA Moscow 1-1 Real Madrid; 14 Mar 2012: Real Madrid 4-1 CSKA Moscow; Real Madrid won 5-2 on aggregate (leg sums checked in code: CSKA Moscow 2, Real Madrid 5) | Zenit Saint Petersburg v Benfica: 15 Feb 2012: Zenit Saint Petersburg 3-2 Benfica; 6 Mar 2012: Benfica 2-0 Zenit Saint Petersburg; Benfica won 4-3 on aggregate (leg sums checked in code: Zenit Saint Petersburg 3, Benfica 4) | Marseille v Internazionale: 22 Feb 2012: Marseille 1-0 Internazionale; 13 Mar 2012: Internazionale 2-1 Marseille; Marseille won on away goals (2-2) (leg sums checked in code: Marseille 2, Internazionale 2). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120404-champions-league-2011-12-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-04-04",
+    "effective": "2012-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "france",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120404-champions-league-2011-12-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 quarter-final (3 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): APOEL v Real Madrid: 27 Mar 2012: APOEL 0-3 Real Madrid; 4 Apr 2012: Real Madrid 5-2 APOEL; Real Madrid won 8-2 on aggregate (leg sums checked in code: APOEL 2, Real Madrid 8) | Marseille v Bayern Munich: 28 Mar 2012: Marseille 0-2 Bayern Munich; 3 Apr 2012: Bayern Munich 2-0 Marseille; Bayern won 4-0 on aggregate (leg sums checked in code: Marseille 0, Bayern Munich 4) | Milan v Barcelona: 28 Mar 2012: Milan 0-0 Barcelona; 3 Apr 2012: Barcelona 3-1 Milan; Barcelona won 3-1 on aggregate (leg sums checked in code: Milan 1, Barcelona 3). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120425-champions-league-2011-12-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-04-25",
+    "effective": "2012-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120425-champions-league-2011-12-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2011-12 semi-final (1 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Bayern Munich v Real Madrid: 17 Apr 2012: Bayern Munich 2-1 Real Madrid; 25 Apr 2012: Real Madrid 2-1 Bayern Munich; aggregate 3-3 (leg sums checked in code: Bayern Munich 3, Real Madrid 3); second leg after extra time; Bayern won 3-1 on penalties. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121204-champions-league-2012-13-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-04",
+    "effective": "2012-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "france",
+        "portugal",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121204-champions-league-2012-13-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group A: all 12 matches as printed (18 Sep 2012: Dinamo Zagreb 0-2 Porto; 18 Sep 2012: Paris Saint-Germain 4-1 Dynamo Kyiv; 3 Oct 2012: Dynamo Kyiv 2-0 Dinamo Zagreb; 3 Oct 2012: Porto 1-0 Paris Saint-Germain; 24 Oct 2012: Porto 3-2 Dynamo Kyiv; 24 Oct 2012: Dinamo Zagreb 0-2 Paris Saint-Germain; 6 Nov 2012: Dynamo Kyiv 0-0 Porto; 6 Nov 2012: Paris Saint-Germain 4-0 Dinamo Zagreb; 21 Nov 2012: Porto 3-0 Dinamo Zagreb; 21 Nov 2012: Dynamo Kyiv 0-2 Paris Saint-Germain; 4 Dec 2012: Dinamo Zagreb 1-1 Dynamo Kyiv; 4 Dec 2012: Paris Saint-Germain 2-1 Porto). Final table as printed: 1. Paris Saint-Germain 6 5-0-1 14:3 15 pts; 2. Porto 6 4-1-1 10:4 13 pts; 3. Dynamo Kyiv 6 1-2-3 6:10 5 pts; 4. Dinamo Zagreb 6 0-1-5 1:14 1 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121204-champions-league-2012-13-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-04",
+    "effective": "2012-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121204-champions-league-2012-13-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group B: 6 matches between the non-British clubs as printed (18 Sep 2012: Olympiacos 1-2 Schalke 04; 3 Oct 2012: Schalke 04 2-2 Montpellier; 24 Oct 2012: Montpellier 1-2 Olympiacos; 6 Nov 2012: Olympiacos 3-1 Montpellier; 21 Nov 2012: Schalke 04 1-0 Olympiacos; 4 Dec 2012: Montpellier 1-1 Schalke 04). Arsenal (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121204-champions-league-2012-13-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-04",
+    "effective": "2012-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121204-champions-league-2012-13-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group C: all 12 matches as printed (18 Sep 2012: Málaga 3-0 Zenit Saint Petersburg; 18 Sep 2012: Milan 0-0 Anderlecht; 3 Oct 2012: Zenit Saint Petersburg 2-3 Milan; 3 Oct 2012: Anderlecht 0-3 Málaga; 24 Oct 2012: Zenit Saint Petersburg 1-0 Anderlecht; 24 Oct 2012: Málaga 1-0 Milan; 6 Nov 2012: Anderlecht 1-0 Zenit Saint Petersburg; 6 Nov 2012: Milan 1-1 Málaga; 21 Nov 2012: Zenit Saint Petersburg 2-2 Málaga; 21 Nov 2012: Anderlecht 1-3 Milan; 4 Dec 2012: Málaga 2-2 Anderlecht; 4 Dec 2012: Milan 0-1 Zenit Saint Petersburg). Final table as printed: 1. Málaga 6 3-3-0 12:5 12 pts; 2. Milan 6 2-2-2 7:6 8 pts; 3. Zenit Saint Petersburg 6 2-1-3 6:9 7 pts; 4. Anderlecht 6 1-2-3 4:9 5 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121204-champions-league-2012-13-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-04",
+    "effective": "2012-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121204-champions-league-2012-13-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group D: 6 matches between the non-British clubs as printed (18 Sep 2012: Dortmund 1-0 Ajax; 3 Oct 2012: Ajax 1-4 Real Madrid; 24 Oct 2012: Dortmund 2-1 Real Madrid; 6 Nov 2012: Real Madrid 2-2 Dortmund; 21 Nov 2012: Ajax 1-4 Dortmund; 4 Dec 2012: Real Madrid 4-1 Ajax). Manchester City (English) also in the group; only matches between Dortmund, Real Madrid and Ajax are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121205-champions-league-2012-13-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-05",
+    "effective": "2012-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "italy",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121205-champions-league-2012-13-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group E: 6 matches between the non-British clubs as printed (19 Sep 2012: Shakhtar Donetsk 2-0 Nordsjælland; 2 Oct 2012: Juventus 1-1 Shakhtar Donetsk; 23 Oct 2012: Nordsjælland 1-1 Juventus; 7 Nov 2012: Juventus 4-0 Nordsjælland; 20 Nov 2012: Nordsjælland 2-5 Shakhtar Donetsk; 5 Dec 2012: Shakhtar Donetsk 0-1 Juventus). Chelsea (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121205-champions-league-2012-13-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-05",
+    "effective": "2012-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belarus",
+        "france",
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121205-champions-league-2012-13-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group F: all 12 matches as printed (19 Sep 2012: Lille 1-3 BATE Borisov; 19 Sep 2012: Bayern Munich 2-1 Valencia; 2 Oct 2012: Valencia 2-0 Lille; 2 Oct 2012: BATE Borisov 3-1 Bayern Munich; 23 Oct 2012: BATE Borisov 0-3 Valencia; 23 Oct 2012: Lille 0-1 Bayern Munich; 7 Nov 2012: Valencia 4-2 BATE Borisov; 7 Nov 2012: Bayern Munich 6-1 Lille; 20 Nov 2012: BATE Borisov 0-2 Lille; 20 Nov 2012: Valencia 1-1 Bayern Munich; 5 Dec 2012: Lille 0-1 Valencia; 5 Dec 2012: Bayern Munich 4-1 BATE Borisov). Final table as printed: 1. Bayern Munich 6 4-1-1 15:7 13 pts; 2. Valencia 6 4-1-1 12:5 13 pts; 3. BATE Borisov 6 2-0-4 9:15 6 pts; 4. Lille 6 1-0-5 4:13 3 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121205-champions-league-2012-13-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-05",
+    "effective": "2012-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121205-champions-league-2012-13-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group G: 6 matches between the non-British clubs as printed (19 Sep 2012: Barcelona 3-2 Spartak Moscow; 2 Oct 2012: Benfica 0-2 Barcelona; 23 Oct 2012: Spartak Moscow 2-1 Benfica; 7 Nov 2012: Benfica 2-0 Spartak Moscow; 20 Nov 2012: Spartak Moscow 0-3 Barcelona; 5 Dec 2012: Barcelona 0-0 Benfica). Celtic (Scottish) also in the group; only matches between Barcelona, Benfica and Spartak Moscow are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20121205-champions-league-2012-13-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-05",
+    "effective": "2012-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "romania",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121205-champions-league-2012-13-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 group H: 6 matches between the non-British clubs as printed (19 Sep 2012: Braga 0-2 CFR Cluj; 2 Oct 2012: Galatasaray 0-2 Braga; 23 Oct 2012: Galatasaray 1-1 CFR Cluj; 7 Nov 2012: CFR Cluj 1-3 Galatasaray; 20 Nov 2012: CFR Cluj 3-1 Braga; 5 Dec 2012: Braga 1-2 Galatasaray). Manchester United (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20130313-champions-league-2012-13-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-03-13",
+    "effective": "2013-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "portugal",
+        "spain",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130313-champions-league-2012-13-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 round of 16 (5 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Galatasaray v Schalke 04: 20 Feb 2013: Galatasaray 1-1 Schalke 04; 12 Mar 2013: Schalke 04 2-3 Galatasaray; Galatasaray won 4-3 on aggregate (leg sums checked in code: Galatasaray 4, Schalke 04 3) | Shakhtar Donetsk v Borussia Dortmund: 13 Feb 2013: Shakhtar Donetsk 2-2 Borussia Dortmund; 5 Mar 2013: Borussia Dortmund 3-0 Shakhtar Donetsk; Dortmund won 5-2 on aggregate (leg sums checked in code: Shakhtar Donetsk 2, Borussia Dortmund 5) | Milan v Barcelona: 20 Feb 2013: Milan 2-0 Barcelona; 12 Mar 2013: Barcelona 4-0 Milan; Barcelona won 4-2 on aggregate (leg sums checked in code: Milan 2, Barcelona 4) | Valencia v Paris Saint-Germain: 12 Feb 2013: Valencia 1-2 Paris Saint-Germain; 6 Mar 2013: Paris Saint-Germain 1-1 Valencia; Paris Saint-Germain won 3-2 on aggregate (leg sums checked in code: Valencia 2, Paris Saint-Germain 3) | Porto v Málaga: 19 Feb 2013: Porto 1-0 Málaga; 13 Mar 2013: Málaga 2-0 Porto; Málaga won 2-1 on aggregate (leg sums checked in code: Porto 1, Málaga 2). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20130410-champions-league-2012-13-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-04-10",
+    "effective": "2013-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130410-champions-league-2012-13-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 quarter-final (4 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Málaga v Borussia Dortmund: 3 Apr 2013: Málaga 0-0 Borussia Dortmund; 9 Apr 2013: Borussia Dortmund 3-2 Málaga; Dortmund won 3-2 on aggregate (leg sums checked in code: Málaga 2, Borussia Dortmund 3) | Real Madrid v Galatasaray: 3 Apr 2013: Real Madrid 3-0 Galatasaray; 9 Apr 2013: Galatasaray 3-2 Real Madrid; Real Madrid won 5-3 on aggregate (leg sums checked in code: Real Madrid 5, Galatasaray 3) | Paris Saint-Germain v Barcelona: 2 Apr 2013: Paris Saint-Germain 2-2 Barcelona; 10 Apr 2013: Barcelona 1-1 Paris Saint-Germain; Barcelona won on away goals (3-3) (leg sums checked in code: Paris Saint-Germain 3, Barcelona 3) | Bayern Munich v Juventus: 2 Apr 2013: Bayern Munich 2-0 Juventus; 10 Apr 2013: Juventus 0-2 Bayern Munich; Bayern won 4-0 on aggregate (leg sums checked in code: Bayern Munich 4, Juventus 0). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20130501-champions-league-2012-13-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-01",
+    "effective": "2013-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130501-champions-league-2012-13-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2012-13 semi-final (2 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Bayern Munich v Barcelona: 23 Apr 2013: Bayern Munich 4-0 Barcelona; 1 May 2013: Barcelona 0-3 Bayern Munich; Bayern won 7-0 on aggregate (leg sums checked in code: Bayern Munich 7, Barcelona 0) | Borussia Dortmund v Real Madrid: 24 Apr 2013: Borussia Dortmund 4-1 Real Madrid; 30 Apr 2013: Real Madrid 2-0 Borussia Dortmund; Dortmund won 4-3 on aggregate (leg sums checked in code: Borussia Dortmund 4, Real Madrid 3). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131210-champions-league-2013-14-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-10",
+    "effective": "2013-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131210-champions-league-2013-14-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group A: 6 matches between the non-British clubs as printed (17 Sep 2013: Real Sociedad 0-2 Shakhtar Donetsk; 2 Oct 2013: Leverkusen 2-1 Real Sociedad; 23 Oct 2013: Leverkusen 4-0 Shakhtar Donetsk; 5 Nov 2013: Shakhtar Donetsk 0-0 Leverkusen; 27 Nov 2013: Shakhtar Donetsk 4-0 Real Sociedad; 10 Dec 2013: Real Sociedad 0-1 Leverkusen). Manchester United (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131210-champions-league-2013-14-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-10",
+    "effective": "2013-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "italy",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131210-champions-league-2013-14-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group B: all 12 matches as printed (17 Sep 2013: Galatasaray 1-6 Real Madrid; 17 Sep 2013: Copenhagen 1-1 Juventus; 2 Oct 2013: Juventus 2-2 Galatasaray; 2 Oct 2013: Real Madrid 4-0 Copenhagen; 23 Oct 2013: Real Madrid 2-1 Juventus; 23 Oct 2013: Galatasaray 3-1 Copenhagen; 5 Nov 2013: Juventus 2-2 Real Madrid; 5 Nov 2013: Copenhagen 1-0 Galatasaray; 27 Nov 2013: Real Madrid 4-1 Galatasaray; 27 Nov 2013: Juventus 3-1 Copenhagen; 10 Dec 2013: Galatasaray 1-0 Juventus; 10 Dec 2013: Copenhagen 0-2 Real Madrid). Final table as printed: 1. Real Madrid 6 5-1-0 20:5 16 pts; 2. Galatasaray 6 2-1-3 8:14 7 pts; 3. Juventus 6 1-3-2 9:9 6 pts; 4. Copenhagen 6 1-1-4 4:13 4 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131210-champions-league-2013-14-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-10",
+    "effective": "2013-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "greece",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131210-champions-league-2013-14-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group C: all 12 matches as printed (17 Sep 2013: Benfica 2-0 Anderlecht; 17 Sep 2013: Olympiacos 1-4 Paris Saint-Germain; 2 Oct 2013: Paris Saint-Germain 3-0 Benfica; 2 Oct 2013: Anderlecht 0-3 Olympiacos; 23 Oct 2013: Anderlecht 0-5 Paris Saint-Germain; 23 Oct 2013: Benfica 1-1 Olympiacos; 5 Nov 2013: Paris Saint-Germain 1-1 Anderlecht; 5 Nov 2013: Olympiacos 1-0 Benfica; 27 Nov 2013: Anderlecht 2-3 Benfica; 27 Nov 2013: Paris Saint-Germain 2-1 Olympiacos; 10 Dec 2013: Benfica 2-1 Paris Saint-Germain; 10 Dec 2013: Olympiacos 3-1 Anderlecht). Final table as printed: 1. Paris Saint-Germain 6 4-1-1 16:5 13 pts; 2. Olympiacos 6 3-1-2 10:8 10 pts; 3. Benfica 6 3-1-2 8:8 10 pts; 4. Anderlecht 6 0-1-5 4:17 1 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131210-champions-league-2013-14-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-10",
+    "effective": "2013-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131210-champions-league-2013-14-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group D: 6 matches between the non-British clubs as printed (17 Sep 2013: Bayern Munich 3-0 CSKA Moscow; 2 Oct 2013: CSKA Moscow 3-2 Viktoria Plzeň; 23 Oct 2013: Bayern Munich 5-0 Viktoria Plzeň; 5 Nov 2013: Viktoria Plzeň 0-1 Bayern Munich; 27 Nov 2013: CSKA Moscow 1-3 Bayern Munich; 10 Dec 2013: Viktoria Plzeň 2-1 CSKA Moscow). Manchester City (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131211-champions-league-2013-14-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-11",
+    "effective": "2013-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "romania",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131211-champions-league-2013-14-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group E: 6 matches between the non-British clubs as printed (18 Sep 2013: Schalke 04 3-0 Steaua București; 1 Oct 2013: Basel 0-1 Schalke 04; 22 Oct 2013: Steaua București 1-1 Basel; 6 Nov 2013: Basel 1-1 Steaua București; 26 Nov 2013: Steaua București 0-0 Schalke 04; 11 Dec 2013: Schalke 04 2-0 Basel). Chelsea (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131211-champions-league-2013-14-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-11",
+    "effective": "2013-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131211-champions-league-2013-14-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group F: 6 matches between the non-British clubs as printed (18 Sep 2013: Napoli 2-1 Borussia Dortmund; 1 Oct 2013: Borussia Dortmund 3-0 Marseille; 22 Oct 2013: Marseille 1-2 Napoli; 6 Nov 2013: Napoli 3-2 Marseille; 26 Nov 2013: Borussia Dortmund 3-1 Napoli; 11 Dec 2013: Marseille 1-2 Borussia Dortmund). Arsenal (English) also in the group; only matches between the other three are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131211-champions-league-2013-14-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-11",
+    "effective": "2013-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "portugal",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131211-champions-league-2013-14-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group G: all 12 matches as printed (18 Sep 2013: Austria Wien 0-1 Porto; 18 Sep 2013: Atlético Madrid 3-1 Zenit Saint Petersburg; 1 Oct 2013: Zenit Saint Petersburg 0-0 Austria Wien; 1 Oct 2013: Porto 1-2 Atlético Madrid; 22 Oct 2013: Porto 0-1 Zenit Saint Petersburg; 22 Oct 2013: Austria Wien 0-3 Atlético Madrid; 6 Nov 2013: Zenit Saint Petersburg 1-1 Porto; 6 Nov 2013: Atlético Madrid 4-0 Austria Wien; 26 Nov 2013: Zenit Saint Petersburg 1-1 Atlético Madrid; 26 Nov 2013: Porto 1-1 Austria Wien; 11 Dec 2013: Austria Wien 4-1 Zenit Saint Petersburg; 11 Dec 2013: Atlético Madrid 2-0 Porto). Final table as printed: 1. Atlético Madrid 6 5-1-0 15:3 16 pts; 2. Zenit Saint Petersburg 6 1-3-2 5:9 6 pts; 3. Porto 6 1-2-3 4:7 5 pts; 4. Austria Wien 6 1-2-3 5:10 5 pts. Checked in code: the table recomputed from the 12 matches equals the printed one for every row (P, W, D, L, GF, GA, points). Points in printed order: yes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20131211-champions-league-2013-14-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-11",
+    "effective": "2013-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131211-champions-league-2013-14-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_group_stage"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 group H: 6 matches between the non-British clubs as printed (18 Sep 2013: Barcelona 4-0 Ajax; 1 Oct 2013: Ajax 1-1 Milan; 22 Oct 2013: Milan 1-1 Barcelona; 6 Nov 2013: Barcelona 3-1 Milan; 26 Nov 2013: Ajax 2-1 Barcelona; 11 Dec 2013: Milan 0-0 Ajax). Celtic (Scottish) also in the group; only matches between Barcelona, Milan and Ajax are staged, no table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140319-champions-league-2013-14-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-03-19",
+    "effective": "2014-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140319-champions-league-2013-14-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 round of 16 (4 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Milan v Atlético Madrid: 19 Feb 2014: Milan 0-1 Atlético Madrid; 11 Mar 2014: Atlético Madrid 4-1 Milan; Atlético won 5-1 on aggregate (leg sums checked in code: Milan 1, Atlético Madrid 5) | Leverkusen v Paris Saint-Germain: 18 Feb 2014: Leverkusen 0-4 Paris Saint-Germain; 12 Mar 2014: Paris Saint-Germain 2-1 Leverkusen; Paris Saint-Germain won 6-1 on aggregate (leg sums checked in code: Leverkusen 1, Paris Saint-Germain 6) | Schalke 04 v Real Madrid: 26 Feb 2014: Schalke 04 1-6 Real Madrid; 18 Mar 2014: Real Madrid 3-1 Schalke 04; Real Madrid won 9-2 on aggregate (leg sums checked in code: Schalke 04 2, Real Madrid 9) | Zenit Saint Petersburg v Borussia Dortmund: 25 Feb 2014: Zenit Saint Petersburg 2-4 Borussia Dortmund; 19 Mar 2014: Borussia Dortmund 1-2 Zenit Saint Petersburg; Dortmund won 5-4 on aggregate (leg sums checked in code: Zenit Saint Petersburg 4, Borussia Dortmund 5). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140409-champions-league-2013-14-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-09",
+    "effective": "2014-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140409-champions-league-2013-14-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 quarter-final (2 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Barcelona v Atlético Madrid: 1 Apr 2014: Barcelona 1-1 Atlético Madrid; 9 Apr 2014: Atlético Madrid 1-0 Barcelona; Atlético won 2-1 on aggregate (leg sums checked in code: Barcelona 1, Atlético Madrid 2) | Real Madrid v Borussia Dortmund: 2 Apr 2014: Real Madrid 3-0 Borussia Dortmund; 8 Apr 2014: Borussia Dortmund 2-0 Real Madrid; Real Madrid won 3-2 on aggregate (leg sums checked in code: Real Madrid 3, Borussia Dortmund 2). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140429-champions-league-2013-14-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-04-29",
+    "effective": "2014-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140429-champions-league-2013-14-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-287: UEFA Champions League 2013-14 semi-final (1 of the ties staged; the others involve English, Scottish, Welsh or Irish clubs and are skipped). Leg scores home first (the home side of a second leg fixed by the printed aggregate where the page text was not explicit): Real Madrid v Bayern Munich: 23 Apr 2014: Real Madrid 1-0 Bayern Munich; 29 Apr 2014: Bayern Munich 0-4 Real Madrid; Real Madrid won 5-0 on aggregate (leg sums checked in code: Real Madrid 5, Bayern Munich 0). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120616-euro-2012-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-16",
+    "effective": "2012-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "greece",
+        "poland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120616-euro-2012-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_Group_A"
+    ],
+    "notes": "R-287: UEFA Euro 2012 group A (Poland/Ukraine): 8 Jun 2012, National Stadium, Warsaw (56070; referee Carlos Velasco Carballo (Spain)): Poland 1-1 Greece, Lewandowski 17 (Poland); Salpingidis 51 (Greece) | 8 Jun 2012, Stadion Miejski, Wrocław (40803; referee Howard Webb (England)): Russia 4-1 Czech Republic, Dzagoev 15, 79, Shirokov 24, Pavlyuchenko 82 (Russia); Pilař 52 (Czech Republic) | 12 Jun 2012, Stadion Miejski, Wrocław (41105; referee Stéphane Lannoy (France)): Greece 1-2 Czech Republic, Gekas 53 (Greece); Jiráček 3, Pilař 6 (Czech Republic) | 12 Jun 2012, National Stadium, Warsaw (55920; referee Wolfgang Stark (Germany)): Poland 1-1 Russia, Błaszczykowski 57 (Poland); Dzagoev 37 (Russia) | 16 Jun 2012, Stadion Miejski, Wrocław (41480; referee Craig Thomson (Scotland)): Czech Republic 1-0 Poland, Jiráček 72 | 16 Jun 2012, National Stadium, Warsaw (55614; referee Jonas Eriksson (Sweden)): Greece 1-0 Russia, Karagounis 45+2. Final table as printed: 1. Czech Republic 3 2-0-1 4:5 6 pts; 2. Greece 3 1-1-1 3:3 4 pts; 3. Russia 3 1-1-1 5:3 4 pts; 4. Poland 3 0-2-1 2:3 2 pts. Checked in code: recomputed from the 6 matches, equal to the printed table for every row. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120617-euro-2012-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-17",
+    "effective": "2012-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "germany",
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120617-euro-2012-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_Group_B"
+    ],
+    "notes": "R-287: UEFA Euro 2012 group B (Poland/Ukraine): 9 Jun 2012, Metalist Stadium, Kharkiv (35923; referee Damir Skomina (Slovenia)): Netherlands 0-1 Denmark, Krohn-Dehli 24 (Denmark) | 9 Jun 2012, Arena Lviv, Lviv (32990; referee Stéphane Lannoy (France)): Germany 1-0 Portugal, Gómez 72 (Germany) | 13 Jun 2012, Arena Lviv, Lviv (31840; referee Craig Thomson (Scotland)): Denmark 2-3 Portugal, Bendtner 41, 80 (Denmark); Pepe 24, Postiga 36, Varela 87 (Portugal) | 13 Jun 2012, Metalist Stadium, Kharkiv (37750; referee Jonas Eriksson (Sweden)): Netherlands 1-2 Germany, Van Persie 73 (Netherlands); Gómez 24, 38 (Germany) | 17 Jun 2012, Metalist Stadium, Kharkiv (37445; referee Nicola Rizzoli (Italy)): Portugal 2-1 Netherlands, Ronaldo 28, 74 (Portugal); Van der Vaart 11 (Netherlands) | 17 Jun 2012, Arena Lviv, Lviv (32990; referee Carlos Velasco Carballo (Spain)): Denmark 1-2 Germany, Krohn-Dehli 24 (Denmark); Podolski 19, Bender 80 (Germany). Final table as printed: 1. Germany 3 3-0-0 5:2 9 pts; 2. Portugal 3 2-0-1 5:4 6 pts; 3. Denmark 3 1-0-2 4:5 3 pts; 4. Netherlands 3 0-0-3 2:5 0 pts. Checked in code: recomputed from the 6 matches, equal to the printed table for every row. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120618-euro-2012-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-18",
+    "effective": "2012-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "ireland",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120618-euro-2012-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_Group_C"
+    ],
+    "notes": "R-287: UEFA Euro 2012 group C (Poland/Ukraine): 10 Jun 2012, PGE Arena, Gdańsk (38869; referee Viktor Kassai (Hungary)): Spain 1-1 Italy, Fàbregas 64 (Spain); Di Natale 61 (Italy) | 10 Jun 2012, Stadion Miejski, Poznań (39550; referee Björn Kuipers (Netherlands)): Republic of Ireland 1-3 Croatia, St Ledger 19 (Republic of Ireland); Mandžukić 3, 49, Jelavić 43 (Croatia) | 14 Jun 2012, Stadion Miejski, Poznań (37096; referee Howard Webb (England)): Italy 1-1 Croatia, Pirlo 39 (Italy); Mandžukić 72 (Croatia) | 14 Jun 2012, PGE Arena, Gdańsk (39150; referee Pedro Proença (Portugal)): Spain 4-0 Republic of Ireland, Torres 4, 70, Silva 49, Fàbregas 83 (Spain) | 18 Jun 2012, PGE Arena, Gdańsk (39076; referee Wolfgang Stark (Germany)): Croatia 0-1 Spain, Navas 88 (Spain) | 18 Jun 2012, Stadion Miejski, Poznań (38794; referee Cüneyt Çakır (Turkey)): Italy 2-0 Republic of Ireland, Cassano 35, Balotelli 90 (Italy). Final table as printed: 1. Spain 3 2-1-0 6:1 7 pts; 2. Italy 3 1-2-0 4:2 5 pts; 3. Croatia 3 1-1-1 4:3 4 pts; 4. Republic of Ireland 3 0-0-3 1:9 0 pts. Checked in code: recomputed from the 6 matches, equal to the printed table for every row. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120619-euro-2012-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-19",
+    "effective": "2012-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "sweden",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120619-euro-2012-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_Group_D"
+    ],
+    "notes": "R-287: UEFA Euro 2012 group D (Poland/Ukraine): 11 Jun 2012, Olympic Stadium, Kyiv (64290; referee Cüneyt Çakır (Turkey)): Ukraine 2-1 Sweden, Shevchenko 55, 61 (Ukraine); Ibrahimović 52 (Sweden) | 15 Jun 2012, Donbas Arena, Donetsk (48000; referee Björn Kuipers (Netherlands)): Ukraine 0-2 France, Ménez 53, Cabaye 56 (France) | 19 Jun 2012, Olympic Stadium, Kyiv (63010; referee Pedro Proença (Portugal)): Sweden 2-0 France, Ibrahimović 54, Larsson 90+1 (Sweden). England is also in the group (its matches and the table are not staged); only the 3 matches between Ukraine, Sweden and France are staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120623-euro-2012-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-23",
+    "effective": "2012-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france",
+        "germany",
+        "greece",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120623-euro-2012-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_knockout_stage"
+    ],
+    "notes": "R-287: UEFA Euro 2012 quarter-finals (England v Italy, 24 June 2012, is staged by another lane and skipped): 21 Jun 2012, National Stadium, Warsaw (55590; referee Howard Webb (England)): Czech Republic 0-1 Portugal; Ronaldo 79 (Portugal) | 22 Jun 2012, PGE Arena, Gdańsk (38751; referee Damir Skomina (Slovenia)): Germany 4-2 Greece; Lahm 39, Khedira 61, Klose 68, Reus 74 (Germany); Samaras 55, Salpingidis 89 pen. (Greece) | 23 Jun 2012, Donbas Arena, Donetsk (47000; referee Nicola Rizzoli (Italy)): Spain 2-0 France; Alonso 19, 90+1 pen. (Spain). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120628-euro-2012-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-28",
+    "effective": "2012-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120628-euro-2012-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_knockout_stage"
+    ],
+    "notes": "R-287: UEFA Euro 2012 semi-finals: 27 Jun 2012, Donbas Arena, Donetsk (48000; referee Cüneyt Çakır (Turkey)): Portugal 0-0 Spain; none in regular or extra time; after extra time; Spain won 4-2 on penalties. Penalties as printed: Portugal Moutinho missed, Pepe scored, Nani scored, Alves missed; Spain Alonso missed, Iniesta scored, Piqué scored, Ramos scored, Fàbregas scored | 28 Jun 2012, National Stadium, Warsaw (55540; referee Stéphane Lannoy (France)): Germany 1-2 Italy; Özil 90+2 pen. (Germany); Balotelli 20, 36 (Italy). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "germany",
+        "kazakhstan",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group A (dates not printed on the page read; home side first): 30 matches as printed: Germany 3-0 Turkey; Germany 3-1 Belgium; Germany 6-2 Austria; Germany 6-1 Azerbaijan; Germany 4-0 Kazakhstan; Turkey 1-3 Germany; Turkey 3-2 Belgium; Turkey 2-0 Austria; Turkey 1-0 Azerbaijan; Turkey 2-1 Kazakhstan; Belgium 0-1 Germany; Belgium 1-1 Turkey; Belgium 4-4 Austria; Belgium 4-1 Azerbaijan; Belgium 4-1 Kazakhstan; Austria 1-2 Germany; Austria 0-0 Turkey; Austria 0-2 Belgium; Austria 3-0 Azerbaijan; Austria 2-0 Kazakhstan; Azerbaijan 1-3 Germany; Azerbaijan 1-0 Turkey; Azerbaijan 1-1 Belgium; Azerbaijan 1-4 Austria; Azerbaijan 3-2 Kazakhstan; Kazakhstan 0-3 Germany; Kazakhstan 0-3 Turkey; Kazakhstan 0-2 Belgium; Kazakhstan 0-0 Austria; Kazakhstan 2-1 Azerbaijan. Final table as printed: 1. Germany 10 10-0-0 34:7 30 pts; 2. Turkey 10 5-2-3 13:11 17 pts; 3. Belgium 10 4-3-3 21:15 15 pts; 4. Austria 10 3-3-4 16:17 12 pts; 5. Azerbaijan 10 2-1-7 10:26 7 pts; 6. Kazakhstan 10 1-1-8 6:24 4 pts. Checked in code: recomputed from the matches, equal to the printed table for every row.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "andorra",
+        "armenia",
+        "north-macedonia",
+        "russia",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group B (dates not printed on the page read; home side first): 20 matches as printed: Russia 3-1 Armenia; Russia 0-1 Slovakia; Russia 1-0 North Macedonia; Russia 6-0 Andorra; Armenia 0-0 Russia; Armenia 3-1 Slovakia; Armenia 4-1 North Macedonia; Armenia 4-0 Andorra; Slovakia 0-1 Russia; Slovakia 0-4 Armenia; Slovakia 1-0 North Macedonia; Slovakia 1-0 Andorra; North Macedonia 0-1 Russia; North Macedonia 2-2 Armenia; North Macedonia 1-1 Slovakia; North Macedonia 1-0 Andorra; Andorra 0-2 Russia; Andorra 0-3 Armenia; Andorra 0-1 Slovakia; Andorra 0-2 North Macedonia. Republic of Ireland also in the group (its matches are skipped); the page prints the name North Macedonia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "estonia",
+        "italy",
+        "serbia",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group C (dates not printed on the page read; home side first): 20 matches as printed: Italy 3-0 Estonia; Italy 3-0 Serbia; Italy 1-0 Slovenia; Italy 5-0 Faroe Islands; Estonia 1-2 Italy; Estonia 1-1 Serbia; Estonia 0-1 Slovenia; Estonia 2-1 Faroe Islands; Serbia 1-1 Italy; Serbia 1-3 Estonia; Serbia 1-1 Slovenia; Serbia 3-1 Faroe Islands; Slovenia 0-1 Italy; Slovenia 1-2 Estonia; Slovenia 1-0 Serbia; Slovenia 5-1 Faroe Islands; Faroe Islands 0-1 Italy; Faroe Islands 2-0 Estonia; Faroe Islands 0-3 Serbia; Faroe Islands 0-2 Slovenia. Northern Ireland also in the group (its matches are skipped). Italy v Serbia was abandoned at 0-0 after six minutes and awarded 3-0 to Italy as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania",
+        "belarus",
+        "bosnia-and-herzegovina",
+        "france",
+        "luxembourg",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group D (dates not printed on the page read; home side first): 30 matches as printed: France 1-1 Bosnia and Herzegovina; France 2-0 Romania; France 0-1 Belarus; France 3-0 Albania; France 2-0 Luxembourg; Bosnia and Herzegovina 0-2 France; Bosnia and Herzegovina 2-1 Romania; Bosnia and Herzegovina 1-0 Belarus; Bosnia and Herzegovina 2-0 Albania; Bosnia and Herzegovina 5-0 Luxembourg; Romania 0-0 France; Romania 3-0 Bosnia and Herzegovina; Romania 2-2 Belarus; Romania 1-1 Albania; Romania 3-1 Luxembourg; Belarus 1-1 France; Belarus 0-2 Bosnia and Herzegovina; Belarus 0-0 Romania; Belarus 2-0 Albania; Belarus 2-0 Luxembourg; Albania 1-2 France; Albania 1-1 Bosnia and Herzegovina; Albania 1-1 Romania; Albania 1-0 Belarus; Albania 1-0 Luxembourg; Luxembourg 0-2 France; Luxembourg 0-3 Bosnia and Herzegovina; Luxembourg 0-2 Romania; Luxembourg 0-0 Belarus; Luxembourg 2-1 Albania. Final table as printed: 1. France 10 6-3-1 15:4 21 pts; 2. Bosnia and Herzegovina 10 6-2-2 17:8 20 pts; 3. Romania 10 3-5-2 13:9 14 pts; 4. Belarus 10 3-4-3 8:7 13 pts; 5. Albania 10 2-3-5 7:14 9 pts; 6. Luxembourg 10 1-1-8 3:21 4 pts. Checked in code: recomputed from the matches, equal to the printed table for every row.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland",
+        "hungary",
+        "moldova",
+        "netherlands",
+        "san-marino",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group E (dates not printed on the page read; home side first): 30 matches as printed: Netherlands 4-1 Sweden; Netherlands 5-3 Hungary; Netherlands 2-1 Finland; Netherlands 1-0 Moldova; Netherlands 11-0 San Marino; Sweden 3-2 Netherlands; Sweden 2-0 Hungary; Sweden 5-0 Finland; Sweden 2-1 Moldova; Sweden 6-0 San Marino; Hungary 0-4 Netherlands; Hungary 2-1 Sweden; Hungary 0-0 Finland; Hungary 2-1 Moldova; Hungary 8-0 San Marino; Finland 0-2 Netherlands; Finland 1-2 Sweden; Finland 1-2 Hungary; Finland 4-1 Moldova; Finland 8-0 San Marino; Moldova 0-1 Netherlands; Moldova 1-4 Sweden; Moldova 0-2 Hungary; Moldova 2-0 Finland; Moldova 4-0 San Marino; San Marino 0-5 Netherlands; San Marino 0-5 Sweden; San Marino 0-3 Hungary; San Marino 0-1 Finland; San Marino 0-2 Moldova. Final table as printed: 1. Netherlands 10 9-0-1 37:8 27 pts; 2. Sweden 10 8-0-2 31:11 24 pts; 3. Hungary 10 6-1-3 22:14 19 pts; 4. Finland 10 3-1-6 16:16 10 pts; 5. Moldova 10 3-0-7 12:16 9 pts; 6. San Marino 10 0-0-10 0:53 0 pts. Checked in code: recomputed from the matches, equal to the printed table for every row.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "croatia",
+        "georgia",
+        "greece",
+        "israel",
+        "latvia",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group F (dates not printed on the page read; home side first): 30 matches as printed: Greece 2-0 Croatia; Greece 2-1 Israel; Greece 1-0 Latvia; Greece 1-1 Georgia; Greece 3-1 Malta; Croatia 0-0 Greece; Croatia 3-1 Israel; Croatia 2-0 Latvia; Croatia 2-1 Georgia; Croatia 3-0 Malta; Israel 0-1 Greece; Israel 1-2 Croatia; Israel 2-1 Latvia; Israel 1-0 Georgia; Israel 3-1 Malta; Latvia 1-1 Greece; Latvia 0-3 Croatia; Latvia 1-2 Israel; Latvia 1-1 Georgia; Latvia 2-0 Malta; Georgia 1-2 Greece; Georgia 1-0 Croatia; Georgia 0-0 Israel; Georgia 0-1 Latvia; Georgia 1-0 Malta; Malta 0-1 Greece; Malta 1-3 Croatia; Malta 0-2 Israel; Malta 0-2 Latvia; Malta 1-1 Georgia. Final table as printed: 1. Greece 10 7-3-0 14:5 24 pts; 2. Croatia 10 7-1-2 18:7 22 pts; 3. Israel 10 5-1-4 13:11 16 pts; 4. Latvia 10 3-2-5 9:12 11 pts; 5. Georgia 10 2-4-4 7:9 10 pts; 6. Malta 10 0-1-9 4:21 1 pts. Checked in code: recomputed from the matches, equal to the printed table for every row.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "montenegro",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group G (dates not printed on the page read; home side first): 6 matches as printed: Montenegro 1-0 Switzerland; Switzerland 2-0 Montenegro; Montenegro 1-1 Bulgaria; Bulgaria 0-1 Montenegro; Switzerland 3-1 Bulgaria; Bulgaria 0-0 Switzerland. England and Wales also in the group (their matches are skipped); no table staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "denmark",
+        "iceland",
+        "norway",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group H (dates not printed on the page read; home side first): 20 matches as printed: Denmark 2-1 Portugal; Denmark 2-0 Norway; Denmark 1-0 Iceland; Denmark 2-0 Cyprus; Portugal 3-1 Denmark; Portugal 1-0 Norway; Portugal 5-3 Iceland; Portugal 4-4 Cyprus; Norway 1-1 Denmark; Norway 1-0 Portugal; Norway 1-0 Iceland; Norway 3-1 Cyprus; Iceland 0-2 Denmark; Iceland 1-3 Portugal; Iceland 1-2 Norway; Iceland 1-0 Cyprus; Cyprus 1-4 Denmark; Cyprus 0-4 Portugal; Cyprus 1-2 Norway; Cyprus 0-0 Iceland. Final table as printed: 1. Denmark 8 6-1-1 15:6 19 pts; 2. Portugal 8 5-1-2 21:12 16 pts; 3. Norway 8 5-1-2 10:7 16 pts; 4. Iceland 8 1-1-6 6:14 4 pts; 5. Cyprus 8 0-2-6 7:20 2 pts. Checked in code: recomputed from the matches, equal to the printed table for every row.. Portugal and Norway level on 16 points; the page orders them by overall goal difference after the head-to-head tie. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2011-euro-2012-qualifying-group-i",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-31",
+    "effective": "2011-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "liechtenstein",
+        "lithuania",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2011-euro-2012-qualifying-group-i",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying group I (dates not printed on the page read; home side first): 12 matches as printed: Spain 2-1 Czech Republic; Czech Republic 0-2 Spain; Spain 3-1 Lithuania; Lithuania 1-3 Spain; Spain 6-0 Liechtenstein; Liechtenstein 0-4 Spain; Czech Republic 0-1 Lithuania; Lithuania 1-4 Czech Republic; Czech Republic 2-0 Liechtenstein; Liechtenstein 0-2 Czech Republic; Lithuania 0-0 Liechtenstein; Liechtenstein 2-0 Lithuania. Scotland also in the group (its matches are skipped); no table staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20111115-euro-2012-qualifying-play-offs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-11-15",
+    "effective": "2011-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "croatia",
+        "czech-republic",
+        "montenegro",
+        "portugal",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111115-euro-2012-qualifying-play-offs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_qualifying_play-offs"
+    ],
+    "notes": "R-287: UEFA Euro 2012 qualifying play-offs (Estonia v Republic of Ireland is skipped as a match of an Irish side): Turkey v Croatia: 11 Nov 2011: Turkey 0-3 Croatia; 15 Nov 2011: Croatia 0-0 Turkey; Croatia won 3-0 on aggregate | Czech Republic v Montenegro: 11 Nov 2011: Czech Republic 2-0 Montenegro; 15 Nov 2011: Montenegro 0-1 Czech Republic; Czech Republic won 3-0 on aggregate | Bosnia and Herzegovina v Portugal: 11 Nov 2011: Bosnia and Herzegovina 0-0 Portugal; 15 Nov 2011: Portugal 6-2 Bosnia and Herzegovina; Portugal won 6-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20130525-champions-league-final-borussia-dortmund-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-05-25",
+    "effective": "2013-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130525-champions-league-final-borussia-dortmund-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: UEFA Champions League final 2013: Borussia Dortmund 1-2 Bayern Munich, 25 May 2013, Wembley Stadium, London (86,298; referee Nicola Rizzoli, Italy). Dortmund İlkay Gündoğan 68 (penalty); Bayern Mario Mandžukić 60, Arjen Robben 89. . The XIs: Borussia Dortmund (manager Jürgen Klopp, captain Roman Weidenfeller): Roman Weidenfeller, Łukasz Piszczek, Neven Subotić, Mats Hummels, Marcel Schmelzer, Sven Bender, İlkay Gündoğan, Jakub Błaszczykowski, Marco Reus, Kevin Großkreutz, Robert Lewandowski; substitutes used Julian Schieber 90 for Jakub Błaszczykowski', Nuri Şahin 90+2 for Sven Bender'; unused substitutes Mitchell Langerak, Felipe Santana, Sebastian Kehl, Moritz Leitner, Oliver Kirch || Bayern Munich (manager Jupp Heynckes, captain Philipp Lahm): Manuel Neuer, Philipp Lahm, Jérôme Boateng, Dante, David Alaba, Javi Martínez, Bastian Schweinsteiger, Arjen Robben, Thomas Müller, Franck Ribéry, Mario Mandžukić; substitutes used Luiz Gustavo 90+1 for Franck Ribéry', Mario Gómez 90+4 for Mario Mandžukić'; unused substitutes Tom Starke, Daniel Van Buyten, Xherdan Shaqiri, Anatoliy Tymoshchuk, Claudio Pizarro. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140524-champions-league-final-real-madrid-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-24",
+    "effective": "2014-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140524-champions-league-final-real-madrid-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final"
+    ],
+    "notes": "R-287: UEFA Champions League final 2014: Real Madrid 4-1 Atlético Madrid after extra time, 24 May 2014, Estádio da Luz, Lisbon (60,976; referee Björn Kuipers, Netherlands). Real Madrid Sergio Ramos 90+3, Gareth Bale 110, Marcelo 118, Cristiano Ronaldo 120 (penalty); Atlético Diego Godín 36. The page does not print the 90-minute score; the page text gives the first goal at 36 minutes (Godín) and Ramos at 90+3. . The XIs: Real Madrid (manager Carlo Ancelotti, captain Iker Casillas): Iker Casillas, Dani Carvajal, Raphaël Varane, Sergio Ramos, Fábio Coentrão, Luka Modrić, Sami Khedira, Ángel Di María, Gareth Bale, Karim Benzema, Cristiano Ronaldo; substitutes used Marcelo 59 (for Fábio Coentrão as marked)', Isco 59 (for Sami Khedira as marked)', Álvaro Morata 79 (for Karim Benzema as marked)'; unused substitutes Diego López, Pepe, Asier Illarramendi || Atlético Madrid (manager Diego Simeone, captain Gabi): Thibaut Courtois, Juanfran, Miranda, Diego Godín, Filipe Luís, Raúl García, Tiago, Gabi, Koke, Diego Costa, David Villa; substitutes used Adrián 9 (for Diego Costa as marked)', José Sosa 66 (for Raúl García as marked)', Toby Alderweireld 83 (for Filipe Luís as marked)'; unused substitutes Dani Aranzubia, Mario Suárez, Cristian Rodríguez, Diego. The page marks Álvaro Arbeloa as on at 59' as well, which would be a fourth substitution; the page text mentions a double change at that point. Left as a conflict: Arbeloa is not staged in the squad. The page's team headings are misplaced, so the two XIs were assigned by the players and managers listed with them. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20110518-europa-league-final-porto-braga",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-05-18",
+    "effective": "2011-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110518-europa-league-final-porto-braga",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: UEFA Europa League final 2011: Porto 1-0 Braga, 18 May 2011, Aviva Stadium, Dublin (45,391; referee Carlos Velasco Carballo, Spain). Radamel Falcao 44. . The XIs: Porto (manager André Villas-Boas, captain Helton): Helton, Cristian Săpunaru, Rolando, Nicolás Otamendi, Álvaro Pereira, Fernando, Fredy Guarín, João Moutinho, Hulk, Silvestre Varela, Radamel Falcao; substitutes used Fernando Belluschi 73 (for Fredy Guarín as printed in the markers)', James Rodríguez 79 (for Silvestre Varela as printed in the markers)'; unused substitutes Beto, Maicon, Souza, Rúben Micael, Walter || Braga (manager Domingos Paciência, captain Vandinho): Artur Moraes, Miguel Garcia, Paulão, Alberto Rodríguez, Sílvio, Custódio, Vandinho, Hugo Viana, Alan, Paulo César, Lima; substitutes used Kaká 46', Márcio Mossoró 46', Albert Meyong 66 (for Lima)'; unused substitutes Cristiano, Elderson Echiéjilé, Leandro Salino, Hélder Barbosa. The page does not say which Braga player each 46th-minute substitute replaced (Alberto Rodríguez and Hugo Viana went off at 46). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120509-europa-league-final-atletico-madrid-athletic-bilbao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-05-09",
+    "effective": "2012-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120509-europa-league-final-atletico-madrid-athletic-bilbao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: UEFA Europa League final 2012: Atlético Madrid 3-0 Athletic Bilbao, 9 May 2012, Arena Națională, Bucharest (52,347; referee Wolfgang Stark, Germany). Radamel Falcao 7, 34; Diego 85. . The XIs: Atlético Madrid (manager Diego Simeone, captain Gabi): Thibaut Courtois, Juanfran, Diego Godín, Miranda, Filipe Luís, Mario Suárez, Gabi, Diego, Adrián, Arda Turan, Radamel Falcao; substitutes used Eduardo Salvio 88', Koke 90', Álvaro Domínguez 90+3'; unused substitutes Sergio Asenjo, Antonio López, Paulo Assunção, Pedro Martín || Athletic Bilbao (manager Marcelo Bielsa, captain Andoni Iraola): Gorka Iraizoz, Andoni Iraola, Javi Martínez, Fernando Amorebieta, Jon Aurtenetxe, Ander Herrera, Ander Iturraspe, Óscar de Marcos, Markel Susaeta, Iker Muniain, Fernando Llorente; substitutes used Iñigo Pérez 46', Ibai Gómez 46', Gaizka Toquero 63'; unused substitutes Raúl, Mikel San José, Igor Gabilondo, Borja Ekiza. The page marks Jon Aurtenetxe off at 46, Ander Iturraspe off at 46 and Ander Herrera off at 63; Atlético Diego off 90, Adrián off 88 and Arda Turan off 90+3 as marked; the page does not print which player each substitute replaced. The page's team headings do not line up with the player lists, so the XIs were assigned by the players and managers listed with them. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140514-europa-league-final-sevilla-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-14",
+    "effective": "2014-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140514-europa-league-final-sevilla-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final"
+    ],
+    "notes": "R-287: UEFA Europa League final 2014: Sevilla 0-0 Benfica after extra time, Sevilla won 4-2 on penalties, 14 May 2014, Juventus Stadium, Turin (33,120; referee Felix Brych, Germany). Penalties as printed: Sevilla Bacca, Mbia, Coke and Gameiro scored; Benfica Lima scored, Cardozo saved, Rodrigo saved, Luisão scored (minutes and order not printed). . The XIs: Sevilla (manager Unai Emery, captain Ivan Rakitić): Beto, Coke, Nicolás Pareja, Federico Fazio, Alberto Moreno, Stéphane Mbia, Daniel Carriço, Ivan Rakitić, José Antonio Reyes, Vitolo, Carlos Bacca; substitutes used Marko Marin 78 for José Antonio Reyes', Kevin Gameiro 104 for Marko Marin', Diogo Figueiras 110 for Vitolo'; unused substitutes Javi Varas, Fernando Navarro, Vicente Iborra, Piotr Trochowski || Benfica (manager Jorge Jesus, captain Luisão): Jan Oblak, Maxi Pereira, Luisão, Ezequiel Garay, Guilherme Siqueira, Ruben Amorim, André Gomes, Nicolás Gaitán, Miralem Sulejmani, Lima, Rodrigo; substitutes used André Almeida 25 for Miralem Sulejmani', Óscar Cardozo 99 for Guilherme Siqueira', Ivan Cavaleiro 119 for Nicolás Gaitán'; unused substitutes Artur, Steven Vitória, Jardel, Filip Đuričić. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20100827-uefa-super-cup-internazionale-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-27",
+    "effective": "2010-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100827-uefa-super-cup-internazionale-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: UEFA Super Cup 2010: Internazionale 0-2 Atlético Madrid, 27 August 2010, Stade Louis II, Monaco (17,265; referee Massimo Busacca, Switzerland). José Antonio Reyes 62, Sergio Agüero 83 (both Atlético). . The XIs: Internazionale (manager Rafael Benítez, captain Javier Zanetti): Júlio César, Maicon, Walter Samuel, Lúcio, Cristian Chivu, Dejan Stanković, Javier Zanetti, Esteban Cambiasso, Wesley Sneijder, Samuel Eto'o, Diego Milito; substitutes used Goran Pandev 68 (Stanković off 68)', Philippe Coutinho 79 (Sneijder off 79)'; unused substitutes Luca Castellazzi, Iván Córdoba, Marco Materazzi, McDonald Mariga, Jonathan Biabiany || Atlético Madrid (manager Quique Sánchez Flores, captain Simão): David de Gea, Tomáš Ujfaluši, Luis Perea, Diego Godín, Álvaro Domínguez, Paulo Assunção, José Antonio Reyes, Raúl García, Simão, Sergio Agüero, Diego Forlán; substitutes used Fran Mérida 69 (Reyes off 69)', José Manuel Jurado 82 (Forlán off 82)', Ignacio Camacho 90+1 (Simão off 90+1)'; unused substitutes Joel Robles, Antonio López, Mario Suárez, Diego Costa. The page does not print which player each substitute replaced; the pairs above are by minute of the off marker. The page's team headings are out of order, so the lineups were matched to the clubs by the managers listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20110826-uefa-super-cup-barcelona-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-08-26",
+    "effective": "2011-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110826-uefa-super-cup-barcelona-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: UEFA Super Cup 2011: Barcelona 2-0 Porto, 26 August 2011, Stade Louis II, Monaco (18,048; referee Björn Kuipers, Netherlands). Lionel Messi 39, Cesc Fàbregas 88. Porto: Rolando sent off 86, Fredy Guarín sent off 90. . The XIs: Barcelona (manager Pep Guardiola, captain Xavi): Víctor Valdés, Dani Alves, Javier Mascherano, Eric Abidal, Adriano, Seydou Keita, Xavi, Andrés Iniesta, Lionel Messi, Pedro, David Villa; substitutes used Alexis Sánchez 61 (Villa off 61)', Sergio Busquets 63 (Adriano off 63)', Cesc Fàbregas 80 (Pedro off 80)'; unused substitutes Oier, Andreu Fontàs, Thiago, Jonathan dos Santos || Porto (manager Vítor Pereira, captain Helton): Helton, Cristian Săpunaru, Rolando, Nicolás Otamendi, Jorge Fucile, Souza, Fredy Guarín, João Moutinho, Hulk, Cristian Rodríguez, Kléber; substitutes used Silvestre Varela 69 (Cristian Rodríguez off 69)', Fernando Belluschi 77 (Souza or Kléber off 77)', Fernando 77 (Souza or Kléber off 77)'; unused substitutes Rafael Bracalli, Maicon, Steven Defour, Djalma. The page does not print which player each substitute replaced. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20140812-uefa-super-cup-real-madrid-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-08-12",
+    "effective": "2014-08-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140812-uefa-super-cup-real-madrid-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+    ],
+    "notes": "R-287: UEFA Super Cup 2014: Real Madrid 2-0 Sevilla, 12 August 2014, Cardiff City Stadium, Cardiff (30,854; referee Mark Clattenburg, England). Cristiano Ronaldo 30, 49. . The XIs: Real Madrid (manager Carlo Ancelotti, captain Iker Casillas): Iker Casillas, Dani Carvajal, Sergio Ramos, Pepe, Fábio Coentrão, Toni Kroos, Luka Modrić, James Rodríguez, Gareth Bale, Karim Benzema, Cristiano Ronaldo; substitutes used Marcelo 84 (Coentrão off 84)', Isco 72 (James Rodríguez off 72)', Asier Illarramendi 86 (Modrić off 86)'; unused substitutes Keylor Navas, Raphaël Varane, Álvaro Arbeloa, Ángel Di María || Sevilla (manager Unai Emery, captain Federico Fazio): Beto, Coke, Nicolás Pareja, Federico Fazio, Fernando Navarro, Grzegorz Krychowiak, Daniel Carriço, Aleix Vidal, Denis Suárez, Vitolo, Carlos Bacca; substitutes used Iago Aspas 66 (Aleix Vidal off 66)', José Antonio Reyes 78 (Denis Suárez off 78)', Diogo Figueiras 84 (Coke off 84)'; unused substitutes Mariano Barbosa, Jairo Samperio, Vicente Iborra, Luismi. The page does not print which player each substitute replaced; the pairs are by minute of the off marker. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20120701-euro-2012-final-spain-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-07-01",
+    "effective": "2012-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120701-euro-2012-final-spain-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "notes": "R-287: UEFA Euro 2012 final: Spain 4-0 Italy, 1 July 2012, Olympic Stadium, Kyiv (63,170; referee Pedro Proença, Portugal). David Silva 14, Jordi Alba 41, Fernando Torres 84, Juan Mata 88. . The XIs: Spain (manager Vicente del Bosque, captain Iker Casillas): Iker Casillas, Álvaro Arbeloa, Gerard Piqué, Sergio Ramos, Jordi Alba, Sergio Busquets, Xavi, Xabi Alonso, Cesc Fàbregas, David Silva, Andrés Iniesta; substitutes used Pedro 59 for David Silva', Fernando Torres 75 for Cesc Fàbregas', Juan Mata 87 for Andrés Iniesta' || Italy (manager Cesare Prandelli, captain Gianluigi Buffon): Gianluigi Buffon, Ignazio Abate, Andrea Barzagli, Leonardo Bonucci, Giorgio Chiellini, Andrea Pirlo, Claudio Marchisio, Riccardo Montolivo, Daniele De Rossi, Mario Balotelli, Antonio Cassano; substitutes used Federico Balzaretti 21 for Giorgio Chiellini', Antonio Di Natale 46 for Antonio Cassano', Thiago Motta 57 for Riccardo Montolivo'. The page prints no unused substitutes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  }
+]

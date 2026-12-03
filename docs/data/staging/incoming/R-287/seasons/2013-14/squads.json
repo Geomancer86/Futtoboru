@@ -1,0 +1,97 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "iker-casillas-1981",
+      "dani-carvajal-1992",
+      "raphael-varane-1993",
+      "sergio-ramos-1986",
+      "fabio-coentrao-1988",
+      "luka-modric-1985",
+      "sami-khedira-1987",
+      "angel-di-maria-1988",
+      "gareth-bale-1989",
+      "karim-benzema-1987",
+      "cristiano-ronaldo-1985",
+      "marcelo-real-madrid-1865",
+      "isco-1992",
+      "alvaro-morata-1992",
+      "diego-lopez-1981",
+      "pepe-1983",
+      "asier-illarramendi-1990"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match cl-final-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "thibaut-courtois-1992",
+      "juanfran-1985",
+      "miranda-1984",
+      "diego-godin-1986",
+      "filipe-luis-1985",
+      "raul-garcia-1986",
+      "tiago-1981",
+      "gabi-atletico-madrid-1865",
+      "koke-1992",
+      "diego-costa-1988",
+      "david-villa-1981",
+      "adrian-atletico-madrid-1865",
+      "jose-sosa-1985",
+      "toby-alderweireld-1989",
+      "dani-aranzubia-1979",
+      "mario-suarez-1987",
+      "cristian-rodriguez-1985",
+      "diego-atletico-madrid-1865"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match cl-final-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "beto-1982",
+      "coke-sevilla-fc-1865",
+      "nicolas-pareja-1984",
+      "federico-fazio-1987",
+      "alberto-moreno-1992",
+      "stephane-mbia-1986",
+      "daniel-carrico-1988",
+      "ivan-rakitic-1988",
+      "jose-antonio-reyes-1983",
+      "vitolo-1989",
+      "carlos-bacca-1986",
+      "marko-marin-1989",
+      "kevin-gameiro-1987",
+      "diogo-figueiras-sevilla-fc-1865",
+      "javi-varas-1982",
+      "fernando-navarro-1982",
+      "vicente-iborra-1988",
+      "piotr-trochowski-1984"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match el-final-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "jan-oblak-1993",
+      "maxi-pereira-1984",
+      "luisao-1981",
+      "ezequiel-garay-1986",
+      "guilherme-siqueira-1986",
+      "ruben-amorim-1985",
+      "andre-gomes-1993",
+      "nicolas-gaitan-1988",
+      "miralem-sulejmani-1988",
+      "lima-sc-braga-1865",
+      "rodrigo-1991",
+      "andre-almeida-1990",
+      "oscar-cardozo-1983",
+      "ivan-cavaleiro-1993",
+      "artur-benfica-1865",
+      "steven-vitoria-1987",
+      "jardel-benfica-1865",
+      "filip-duricic-1992"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match el-final-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Europa_League_final. Players listed once even if in several matches; one entry per club per season."
+  }
+]
