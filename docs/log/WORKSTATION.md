@@ -868,3 +868,4 @@
 - 2026-12-03 · CLAIM · ENG-VOICES · FUT-03 B-19 Voices on the pitch (result-changing, serial): shouts, captain relay, appeals, crowd-noise field, home-umpire bias to 1891-92, bench orders era-gated
 - 2026-12-03 · CLAIM · VIEW-PATCHES · FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only)
 - 2026-12-03 · MERGE · VIEW-PATCHES @ 703960a99 · FUT-03 A-10 view: PatchTint draws PatchPitch mud/firm cells in PitchPass; viewer mud seeded from the sim ground; marks.patches knob. Lane flipped EOLs on MatchViewer/PitchPass -> develop endings restored per line (fix_eol.py); view tests + guards green. Branch deleted (D49).
+- 2026-12-03 · MERGE · R-352 @ 6f8bfccf, folded · 55 European clubs, Astra nameHistory; validate 0 errors; branch deleted (D49). CLAIM R-354 South American second divisions 2025.

@@ -20801,5 +20801,560 @@
     ],
     "notes": "R-348: İmişli; capacity 8,500; opened March 2006 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 8500
+  },
+  {
+    "id": "hadzhi-dimitar-stadium",
+    "name": "Hadzhi Dimitar Stadium",
+    "description": "Hadzhi Dimitar Stadium, Sliven ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFC_Sliven_2000"
+    ],
+    "notes": "R-352: built in the 1950s; capacity 10,000 (infobox) v 15,000 (text). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10000
+  },
+  {
+    "id": "rakovski-stadium",
+    "name": "Rakovski Stadium",
+    "description": "Rakovski Stadium, Vidima-Rakovski ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Vidima-Rakovski_Sevlievo"
+    ],
+    "notes": "R-352: Sevlievo; renovated 2001 with plastic seats and a new scoreboard. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8816,
+    "opened": 1958
+  },
+  {
+    "id": "akademik-stadium",
+    "name": "Akademik Stadium",
+    "description": "Akademik Stadium, Akademik Sofia ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Akademik_Sofia"
+    ],
+    "notes": "R-352: Slatina, Sofia; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10000
+  },
+  {
+    "id": "dimitar-burkov-stadium",
+    "name": "Dimitar Burkov Stadium",
+    "description": "Dimitar Burkov Stadium, Svetkavitsa ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Svetkavitsa_Targovishte"
+    ],
+    "notes": "R-352: Targovishte; in use since 1971, opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8000
+  },
+  {
+    "id": "katokopia-stadium-omonia-29m",
+    "name": "Katokopia Stadium",
+    "description": "Katokopia Stadium, Omonia 29M ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omonia_29M"
+    ],
+    "notes": "R-352: Peristerona; opening year not printed; earlier ground Dimitris Hamatsos, also 3,500. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3500
+  },
+  {
+    "id": "oulunkyla-football-stadium",
+    "name": "Oulunkylä Football Stadium",
+    "description": "Oulunkylä Football Stadium, Gnistan ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gnistan"
+    ],
+    "notes": "R-352: Oulunkylä, Helsinki; main stand destroyed by fire on 13 July 2024; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2700
+  },
+  {
+    "id": "project-liv-arena",
+    "name": "Project Liv Arena",
+    "description": "Project Liv Arena, Jaro ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FF_Jaro"
+    ],
+    "notes": "R-352: Jakobstad; opened July 2025; replaced Jakobstads Centralplan (opened 1971, about 5,000). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3616,
+    "opened": 2025
+  },
+  {
+    "id": "stade-de-la-licorne",
+    "name": "Stade de la Licorne",
+    "description": "Stade de la Licorne, Amiens ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amiens_SC"
+    ],
+    "notes": "R-352: Amiens; opening year not printed; the club moved to Henry Daussy Park in 1909. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12097
+  },
+  {
+    "id": "stade-gabriel-montpied",
+    "name": "Stade Gabriel-Montpied",
+    "description": "Stade Gabriel-Montpied, Clermont Foot ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clermont_Foot"
+    ],
+    "notes": "R-352: Clermont-Ferrand; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 11980
+  },
+  {
+    "id": "stade-ange-casanova",
+    "name": "Stade Ange Casanova",
+    "description": "Stade Ange Casanova, Gazélec Ajaccio ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gazélec_Ajaccio"
+    ],
+    "notes": "R-352: Ajaccio; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8000
+  },
+  {
+    "id": "merck-stadion-am-bollenfalltor",
+    "name": "Merck-Stadion am Böllenfalltor",
+    "description": "Merck-Stadion am Böllenfalltor, Darmstadt 98 ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Darmstadt_98"
+    ],
+    "notes": "R-352: Darmstadt; renamed Jonathan-Heimes-Stadion am Böllenfalltor for 2016-17; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 17810
+  },
+  {
+    "id": "arto-tolsa-areena",
+    "name": "Arto Tolsa Areena",
+    "description": "Arto Tolsa Areena, KTP ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kotkan_Työväen_Palloilijat"
+    ],
+    "notes": "R-352: Kotka; opened 1952 as Kotkan Urheilukeskus, renamed after a full renovation in 2000. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4780,
+    "opened": 1952
+  },
+  {
+    "id": "audi-sportpark",
+    "name": "Audi Sportpark",
+    "description": "Audi Sportpark, FC Ingolstadt ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ingolstadt_04"
+    ],
+    "notes": "R-352: Ingolstadt; opened 24 July 2010. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15200,
+    "opened": 2010
+  },
+  {
+    "id": "home-deluxe-arena",
+    "name": "Home Deluxe Arena",
+    "description": "Home Deluxe Arena, SC Paderborn ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Paderborn_07"
+    ],
+    "notes": "R-352: Paderborn; replaced the Hermann-Löns-Stadion; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000
+  },
+  {
+    "id": "sportpark-ronhof-thomas-sommer",
+    "name": "Sportpark Ronhof Thomas Sommer",
+    "description": "Sportpark Ronhof Thomas Sommer, Greuther Fürth ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth"
+    ],
+    "notes": "R-352: Fürth; the page says the club built the stadium in 1910. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 16626,
+    "opened": 1910
+  },
+  {
+    "id": "kooi-stadion",
+    "name": "Kooi Stadion",
+    "description": "Kooi Stadion, Cambuur ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Cambuur"
+    ],
+    "notes": "R-352: Leeuwarden; home games there since August 2024; replaced Cambuur Stadion. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000
+  },
+  {
+    "id": "de-oude-meerdijk",
+    "name": "De Oude Meerdijk",
+    "description": "De Oude Meerdijk, FC Emmen ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Emmen"
+    ],
+    "notes": "R-352: Emmen; formerly JenS Vesting, popularly De Meerdijk. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8600,
+    "opened": 1977
+  },
+  {
+    "id": "estadio-capital-do-movel",
+    "name": "Estádio Capital do Móvel",
+    "description": "Estádio Capital do Móvel, Paços de Ferreira ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Pa%C3%A7os_de_Ferreira"
+    ],
+    "notes": "R-352: Paços de Ferreira; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 9076
+  },
+  {
+    "id": "estadio-municipal-de-portimao",
+    "name": "Estádio Municipal de Portimão",
+    "description": "Estádio Municipal de Portimão, Portimonense ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portimonense_S.C."
+    ],
+    "notes": "R-352: Portimão; capacity after the early 2011 renovation; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4961
+  },
+  {
+    "id": "buzau-municipal-stadium",
+    "name": "Buzău Municipal Stadium",
+    "description": "Buzău Municipal Stadium, Gloria Buzău ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gloria_Buz%C4%83u"
+    ],
+    "notes": "R-352: Buzău (Crâng Stadium); opened 1942. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12321,
+    "opened": 1942
+  },
+  {
+    "id": "stadion-yumco",
+    "name": "Stadion Yumco",
+    "description": "Stadion Yumco, Dinamo Vranje ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dinamo_Vranje"
+    ],
+    "notes": "R-352: Vranje; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2700
+  },
+  {
+    "id": "city-stadium-odzaci",
+    "name": "City Stadium Odžaci",
+    "description": "City Stadium Odžaci, Tekstilac Odžaci ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Tekstilac_Od%C5%BEaci"
+    ],
+    "notes": "R-352: Odžaci; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "svajcarija-stadium",
+    "name": "Švajcarija Stadium",
+    "description": "Švajcarija Stadium, Zlatibor Čajetina ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Zlatibor_Cajetina"
+    ],
+    "notes": "R-352: Čajetina; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "estadio-marcolino-de-castro",
+    "name": "Estádio Marcolino de Castro",
+    "description": "Estádio Marcolino de Castro, Feirense ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Feirense"
+    ],
+    "notes": "R-352: Santa Maria da Feira; opened 1962. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5401,
+    "opened": 1962
+  },
+  {
+    "id": "estadio-municipal-25-de-abril",
+    "name": "Estádio Municipal 25 de Abril",
+    "description": "Estádio Municipal 25 de Abril, Penafiel ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Penafiel"
+    ],
+    "notes": "R-352: Penafiel; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5230
+  },
+  {
+    "id": "campo-do-adelino-rodrigues",
+    "name": "Campo do Adelino Rodrigues",
+    "description": "Campo do Adelino Rodrigues, União da Madeira ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Uni%C3%A3o_da_Madeira"
+    ],
+    "notes": "R-352: Funchal; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "stadionul-flacara",
+    "name": "Stadionul Flacăra",
+    "description": "Stadionul Flacăra, Săgeata Năvodari ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S%C4%83geata_N%C4%83vodari"
+    ],
+    "notes": "R-352: Năvodari; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "stadionul-municipal-drobeta-turnu-severin",
+    "name": "Stadionul Municipal Drobeta-Turnu Severin",
+    "description": "Stadionul Municipal Drobeta-Turnu Severin, Turnu Severin ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CS_Turnu_Severin"
+    ],
+    "notes": "R-352: Drobeta-Turnu Severin; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 20322
+  },
+  {
+    "id": "catalin-hildan-stadium",
+    "name": "Cătălin Hîldan Stadium",
+    "description": "Cătălin Hîldan Stadium, Victoria Brănești ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Victoria_Br%C4%83ne%C8%99ti"
+    ],
+    "notes": "R-352: Brănești, Ilfov; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "gat-arena",
+    "name": "GAT Arena",
+    "description": "GAT Arena, Mladost GAT ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mladost_GAT"
+    ],
+    "notes": "R-352: Novi Sad; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1400
+  },
+  {
+    "id": "nuevo-mirandilla",
+    "name": "Nuevo Mirandilla",
+    "description": "Nuevo Mirandilla, Cádiz ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%A1diz_CF"
+    ],
+    "notes": "R-352: Cádiz; capacity 20,724 (infobox) v 25,033 (stadium section); opened 1955; also called Estadio Ramón de Carranza and JP Financial Estadio. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 20724,
+    "opened": 1955
+  },
+  {
+    "id": "estadio-el-alcoraz",
+    "name": "Estadio El Alcoraz",
+    "description": "Estadio El Alcoraz, Huesca ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SD_Huesca"
+    ],
+    "notes": "R-352: Huesca; construction began in 1971-72; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 9100
+  },
+  {
+    "id": "tissot-arena",
+    "name": "Tissot Arena",
+    "description": "Tissot Arena, FC Biel-Bienne ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Biel-Bienne"
+    ],
+    "notes": "R-352: Biel/Bienne; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5200
+  },
+  {
+    "id": "kudrivka-arena",
+    "name": "Kudrivka Arena",
+    "description": "Kudrivka Arena, Kudrivka ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kudrivka"
+    ],
+    "notes": "R-352: Kudrivka; built 2018. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500,
+    "opened": 2018
+  },
+  {
+    "id": "tonkocheyev-stadium",
+    "name": "Tonkocheyev Stadium",
+    "description": "Tonkocheyev Stadium, Epitsentr ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Epitsentr_Kamianets-Podilskyi"
+    ],
+    "notes": "R-352: Kamianets-Podilskyi; opening year not printed; the page also lists Kolos Stadium, 2,500. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2587
+  },
+  {
+    "id": "metalurh-stadium-kamianske",
+    "name": "Metalurh Stadium Kamianske",
+    "description": "Metalurh Stadium Kamianske, Stal Kamianske ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Stal_Kamianske"
+    ],
+    "notes": "R-352: Kamianske (until 2015); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2900
+  },
+  {
+    "id": "spartak-stadium-semey",
+    "name": "Spartak Stadium Semey",
+    "description": "Spartak Stadium Semey, Yelimay ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Elimai"
+    ],
+    "notes": "R-352: Semey; capacity marked citation needed on the page; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8196
+  },
+  {
+    "id": "kazhymukan-munaitpasov-stadium",
+    "name": "Kazhymukan Munaitpasov Stadium",
+    "description": "Kazhymukan Munaitpasov Stadium, Zhenis ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Jenis"
+    ],
+    "notes": "R-352: Astana; capacity 12,350 (text) v 23,000 (infobox, Astana Arena); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12350
+  },
+  {
+    "id": "metallurg-stadium-jezkazgan",
+    "name": "Metallurg Stadium Jezkazgan",
+    "description": "Metallurg Stadium Jezkazgan, Ulytau ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ulytau"
+    ],
+    "notes": "R-352: Jezkazgan; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "stade-marie-marvingt",
+    "name": "Stade Marie-Marvingt",
+    "description": "Stade Marie-Marvingt, Le Mans ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Mans_FC"
+    ],
+    "notes": "R-352: Le Mans; opened January 2011. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 25064,
+    "opened": 2011
+  },
+  {
+    "id": "stade-paul-lignon",
+    "name": "Stade Paul-Lignon",
+    "description": "Stade Paul-Lignon, Rodez ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodez_AF"
+    ],
+    "notes": "R-352: Rodez; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5955
+  },
+  {
+    "id": "parc-des-sports-annecy",
+    "name": "Parc des Sports Annecy",
+    "description": "Parc des Sports Annecy, Annecy ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Annecy"
+    ],
+    "notes": "R-352: Annecy; club based there since 1964; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15714
+  },
+  {
+    "id": "nouste-camp",
+    "name": "Nouste Camp",
+    "description": "Nouste Camp, Pau FC ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pau_FC"
+    ],
+    "notes": "R-352: Pau; capacity 4,031 (infobox) v 3,791 (after 2021 renovations); opened 14 September 2018 per the grounds section, celebrated in 2019 per the lead. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4031,
+    "opened": 2018
+  },
+  {
+    "id": "stade-marcel-tribut",
+    "name": "Stade Marcel-Tribut",
+    "description": "Stade Marcel-Tribut, Dunkerque ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/USL_Dunkerque"
+    ],
+    "notes": "R-352: Dunkirk; opening year not printed; earlier Stade de la Victoire opened 16 April 1911. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4933
+  },
+  {
+    "id": "stade-de-la-liberation",
+    "name": "Stade de la Libération",
+    "description": "Stade de la Libération, Boulogne ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Boulogne"
+    ],
+    "notes": "R-352: Boulogne-sur-Mer; capacity 9,534 (infobox) v 15,004 (text); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 9534
+  },
+  {
+    "id": "estadio-municipal-el-plantio",
+    "name": "Estadio Municipal El Plantío",
+    "description": "Estadio Municipal El Plantío, Burgos ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burgos_CF"
+    ],
+    "notes": "R-352: Burgos; capacity 12,194 (infobox) v 12,646 (text); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12194
+  },
+  {
+    "id": "estadio-nuevo-arcangel",
+    "name": "Estadio Nuevo Arcángel",
+    "description": "Estadio Nuevo Arcángel, Córdoba ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%B3rdoba_CF"
+    ],
+    "notes": "R-352: Córdoba; opened 1993; capacity to rise to 25,100 with the fourth stand. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 21650,
+    "opened": 1993
+  },
+  {
+    "id": "estadio-alfonso-murube",
+    "name": "Estadio Alfonso Murube",
+    "description": "Estadio Alfonso Murube, Ceuta ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AD_Ceuta_FC"
+    ],
+    "notes": "R-352: Ceuta; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6500
+  },
+  {
+    "id": "estadio-carlos-belmonte",
+    "name": "Estadio Carlos Belmonte",
+    "description": "Estadio Carlos Belmonte, Albacete ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albacete_Balompi%C3%A9"
+    ],
+    "notes": "R-352: Albacete; built 1960, major redevelopments to 1998. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 17524,
+    "opened": 1960
+  },
+  {
+    "id": "estadi-de-la-faf",
+    "name": "Estadi de la FAF",
+    "description": "Estadi de la FAF, FC Andorra ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Andorra"
+    ],
+    "notes": "R-352: Encamp, Andorra; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5108
+  },
+  {
+    "id": "estadio-municipal-de-anduva",
+    "name": "Estadio Municipal de Anduva",
+    "description": "Estadio Municipal de Anduva, Mirandés ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CD_Mirand%C3%A9s"
+    ],
+    "notes": "R-352: Miranda de Ebro; inaugurated 22 January 1950. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5759,
+    "opened": 1950
+  },
+  {
+    "id": "ursapharm-arena",
+    "name": "Ursapharm-Arena",
+    "description": "Ursapharm-Arena, Elversberg ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Elversberg"
+    ],
+    "notes": "R-352: Spiesen-Elversberg (Waldstadion an der Kaiserlinde); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 14221
+  },
+  {
+    "id": "stadion-krommedijk",
+    "name": "Stadion Krommedijk",
+    "description": "Stadion Krommedijk, FC Dordrecht ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dordrecht"
+    ],
+    "notes": "R-352: Dordrecht; the club has played there since 1948; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4235
+  },
+  {
+    "id": "jan-louwers-stadion",
+    "name": "Jan Louwers Stadion",
+    "description": "Jan Louwers Stadion, FC Eindhoven ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Eindhoven"
+    ],
+    "notes": "R-352: Eindhoven; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4200
   }
 ]
