@@ -337,3 +337,17 @@ Page titles not found on the source pages (a title on the page was needed) or pa
 
 ## Sources (fetch tool)
 en.wikipedia (and two es.wikipedia) club pages named in each record's `sources`; the season pages named above for the link titles.
+
+## Fold (R-392, 2026-12-03)
+- `incoming/R-392/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 54 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 43 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 54 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 54 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `fc-erzgebirge-aue` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `estadio-sergio-leon-chavez-irapuato` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `lokomotiva-stadium-kosice` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `fc-erzgebirge-aue` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `fc-erzgebirge-aue` differs (the longer text kept, sources unioned)

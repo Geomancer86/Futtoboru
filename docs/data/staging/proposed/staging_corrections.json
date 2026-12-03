@@ -180322,5 +180322,73 @@
     ],
     "notes": "R-391: the Campeonato Regional Norte events print Arenas de Guecho (10 events, 1916-22); the es page Arenas Club de Getxo lists the denominations Arenas Foot-ball Club 1909-12, Arenas Club 1912-41 (after the merger with Algorta Foot-Ball Club), Club Arenas de Guecho 1941-84 and Arenas Club from 1984 (its text is inconsistent about the form in use in 1917). No new club record.",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "southport-central",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Southport Central",
+        "from": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport Vulcan",
+        "from": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      },
+      {
+        "name": "Southport",
+        "from": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Southport_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-392: the page of Southport F.C. (the Football League club, 1921-78) says the club was founded in 1888 as Southport Central, was Southport Vulcan in 1918 after the Vulcan Motor Company bought it, and was Southport from 1921 on joining the Football League; Southport Central is not a separate club. So the Workington/Southport rows of the 1960-61 Football League events name this club (id southport-central). A separate 1881 club also called Southport Football Club folded in 1885-86 (not staged).",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "livingston",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Ferranti Amateurs",
+        "from": 1943,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Livingston_F.C."
+        ]
+      },
+      {
+        "name": "Ferranti Thistle",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Livingston_F.C."
+        ]
+      },
+      {
+        "name": "Meadowbank Thistle",
+        "from": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Livingston_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Livingston_F.C."
+    ],
+    "notes": "R-392: the staged note of livingston (R-259, from the same page) prints Ferranti Amateurs 1943, Ferranti Thistle 1948, Meadowbank Thistle 1974 (joining the Scottish Football League) and the 1995 move to Livingston; the 1974-75 to 1993-94 events that name Meadowbank Thistle are this club. Name entries written from the printed years of that note; the page was not re-fetched.",
+    "applied": true
   }
 ]
