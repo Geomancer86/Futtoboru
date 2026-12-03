@@ -110,6 +110,15 @@ class DayStepTimingTest extends BaseTest {
                 .forEach(e -> report.append("  ").append(e.getKey()).append(": max ").append(ms(e.getValue()[1]))
                         .append(" ms, mean ").append(ms(e.getValue()[0] / Math.max(1, e.getValue()[2])))
                         .append(" ms\n"));
+        // DAY-PERF: the same steps by their total cost, as mean ms per game day (where the season's CPU goes)
+        report.append(" by total, ms per game day:\n");
+        totals.entrySet().stream().sorted((a, b) -> Long.compare(b.getValue()[0], a.getValue()[0])).limit(15)
+                .forEach(e -> report.append("  ").append(e.getKey()).append(": ").append(String.format(
+                        java.util.Locale.ROOT, "%.2f", e.getValue()[0] / 1e6 / Math.max(1, days.size())))
+                        .append('\n'));
+        report.append("  all steps: ").append(String.format(java.util.Locale.ROOT, "%.2f",
+                days.stream().mapToLong(DayCost::renderNanos).sum() / 1e6 / Math.max(1, days.size())))
+                .append(" ms per game day (render thread)\n");
         days.sort((a, b) -> Long.compare(b.renderNanos, a.renderNanos));
         for (DayCost d : days.subList(0, Math.min(5, days.size()))) {
             report.append("  day ").append(d.day).append(": render thread ").append(ms(d.renderNanos))
