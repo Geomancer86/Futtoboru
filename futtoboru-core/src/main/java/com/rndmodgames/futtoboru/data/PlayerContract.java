@@ -40,6 +40,8 @@ public class PlayerContract implements Serializable {
     private BigDecimal weeklyWage = BigDecimal.ZERO;
     /** SQD-02: when his wage was last raised (better terms), or null. Optional in saves. */
     private LocalDateTime termsRaised;
+    private LocalDateTime proApproach;
+    private LocalDateTime turnedPaid;
     /** SQD-03: the club lists him as open to offers (the circular); null or false = not listed. Optional in saves. */
     private Boolean openToOffers;
     private BigDecimal signingBonus = BigDecimal.ZERO;
@@ -771,6 +773,24 @@ public class PlayerContract implements Serializable {
 
     public void setOpenToOffers(boolean openToOffers) {
         this.openToOffers = openToOffers ? Boolean.TRUE : null;
+    }
+
+    /** AMATEUR-PRO: when paid terms were last put to this amateur, or null. Optional in saves. */
+    public LocalDateTime getProApproach() {
+        return proApproach;
+    }
+
+    public void setProApproach(LocalDateTime proApproach) {
+        this.proApproach = proApproach;
+    }
+
+    /** AMATEUR-PRO: when he turned from amateur to paid terms, or null. Optional in saves. */
+    public LocalDateTime getTurnedPaid() {
+        return turnedPaid;
+    }
+
+    public void setTurnedPaid(LocalDateTime turnedPaid) {
+        this.turnedPaid = turnedPaid;
     }
 
     public LocalDateTime getTermsRaised() {

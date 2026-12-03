@@ -246,6 +246,40 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         assertSound("better terms");
     }
 
+    /** AMATEUR-PRO: the own amateur's page offers professional and semi-professional terms; each asks first */
+    @Test
+    void anOwnAmateurHasTheTwoPaidTermsButtonsAndEachAsksFirst() {
+        Player man = ownMan();
+        Club mine = game.getCurrentClub();
+        mine.setClubBalance(new BigDecimal("500"));
+        com.rndmodgames.futtoboru.data.PlayerContract c = mine.getContractForPlayer(man.getId());
+        c.setContractType(com.rndmodgames.futtoboru.data.ContractType.AMATEUR);
+        c.setWeeklyWage(BigDecimal.ZERO);
+        c.setSummerWage(BigDecimal.ZERO);
+        c.setWeeklyExpenses(new BigDecimal("0.1"));
+        c.setRetain(null);
+        c.setProApproach(null);
+        openPlayer(man);
+        TextButton pro = buttonStarting(t("turnpro_button_pro").split("\\{")[0]);
+        TextButton semi = buttonStarting(t("turnpro_button_semi").split("\\{")[0]);
+        assertNotNull(pro, "Offer professional terms");
+        assertNotNull(semi, "Offer semi-professional terms");
+        if (pro.isDisabled()) { // the reason is on the page
+            assertTrue(text(stage().getRoot()).contains(t(com.rndmodgames.futtoboru.engine.contracts.TurnProfessional
+                    .whyNot(game, mine, man, game.getGameDate().toLocalDate()))), "why not");
+            return;
+        }
+        pressAndFrame(semi);
+        assertTrue(dialogOpen(), "asked first");
+        assertTrue(c.isAmateur(), "nothing before the answer");
+        pressAndFrame(button("cancel"));
+        assertTrue(c.isAmateur(), "cancelled: still an amateur");
+        pressAndFrame(buttonStarting(t("turnpro_button_semi").split("\\{")[0]));
+        answerYes("turnpro_yes");
+        assertNotNull(c.getProApproach(), "he was asked (or the committee's vote stopped it): " + text(stage().getRoot()));
+        noErrors("turn professional"); // (the harness closes the answer box with the click)        assertSound("turn professional");
+    }
+
     @Test
     void openToOffersAsksThenTheButtonTurnsAroundAndTheStateIsSaid() {
         Player man = ownMan();

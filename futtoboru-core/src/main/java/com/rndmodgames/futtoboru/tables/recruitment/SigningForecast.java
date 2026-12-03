@@ -45,9 +45,16 @@ public final class SigningForecast {
 
     /** @return the forecast for a professional wage of {@code weeklyPence} offered to the man */
     public static Forecast of(SaveGame game, Club club, Player man, int weeklyPence, LocalDate day) {
+        return of(game, club, man, weeklyPence, day, false);
+    }
+
+    /** AMATEUR-PRO: as above; a semi-professional asks {@code TurnProfessional.SEMI_SHARE} of a professional's wage */
+    public static Forecast of(SaveGame game, Club club, Player man, int weeklyPence, LocalDate day, boolean semi) {
         // FIX-RED6: a preview of the vote Signings.send holds (the means count too): nothing made or stored
         Committee.WageDecision vote = Committee.previewWage(game, club, Shortlists.pounds(weeklyPence), true);
-        int about = about(estimatedAsk(game, club, man, day));
+        int ask = estimatedAsk(game, club, man, day);
+        int about = about(semi ? (int) Math.ceil(ask * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE)
+                : ask);
         return new Forecast(voteKey(vote), vote.yes(), vote.no(), about, likelyKey(weeklyPence, about));
     }
 

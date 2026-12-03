@@ -15,6 +15,8 @@ public class Offer implements Serializable {
 
     public static final String AMATEUR = "amateur";
     public static final String PROFESSIONAL = "professional";
+    /** AMATEUR-PRO: a smaller weekly wage, no summer pay, the man keeps his day work (placeholder, D30) */
+    public static final String SEMI_PROFESSIONAL = "semi-professional";
 
     // statuses
     /** with the man, answered on {@link #due} */
@@ -59,6 +61,15 @@ public class Offer implements Serializable {
 
     public boolean isProfessional() {
         return PROFESSIONAL.equals(kind);
+    }
+
+    public boolean isSemiProfessional() {
+        return SEMI_PROFESSIONAL.equals(kind);
+    }
+
+    /** @return true for a paid engagement (a wage): professional or semi-professional */
+    public boolean isPaid() {
+        return isProfessional() || isSemiProfessional();
     }
 
     public boolean isOpen() {
