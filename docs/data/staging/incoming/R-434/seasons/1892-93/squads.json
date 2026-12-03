@@ -1,0 +1,265 @@
+[
+  {
+    "club": "burnley",
+    "players": [],
+    "moves": [
+      {
+        "person": "claude-lambie-1868",
+        "from": "clyde",
+        "to": "burnley",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Claude_Lambie"
+      }
+    ]
+  },
+  {
+    "club": "everton",
+    "players": [],
+    "moves": [
+      {
+        "person": "jimmy-jamieson-1865",
+        "from": "cambuslang",
+        "to": "everton",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jamieson"
+      },
+      {
+        "person": "dickie-boyle-1869",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      }
+    ]
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "peter-mccracken-1865"
+    ],
+    "moves": [
+      {
+        "person": "harry-daft-1866",
+        "from": "notts-county",
+        "to": "nottingham-forest",
+        "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+      },
+      {
+        "person": "peter-mccracken-1865",
+        "from": "sunderland-albion",
+        "to": "nottingham-forest",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+      }
+    ]
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "john-winning-murray-1865"
+    ],
+    "moves": [
+      {
+        "person": "jimmy-whitehead-1870",
+        "from": "accrington",
+        "to": "blackburn-rovers",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehead"
+      },
+      {
+        "person": "john-winning-murray-1865",
+        "from": "sunderland",
+        "to": "blackburn-rovers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      },
+      {
+        "person": "harry-marshall-1865",
+        "from": "heart-of-midlothian",
+        "to": "blackburn-rovers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+      }
+    ]
+  },
+  {
+    "club": "sheffield-united",
+    "players": [],
+    "moves": [
+      {
+        "person": "hugh-gallacher-1865",
+        "from": "preston-north-end",
+        "to": "sheffield-united",
+        "date": "1893-01",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+      },
+      {
+        "person": "arthur-mccabe-1865",
+        "from": "rotherham-town",
+        "to": "sheffield-united",
+        "date": "1892-07",
+        "source": "https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)"
+      }
+    ]
+  },
+  {
+    "club": "rangers",
+    "players": [],
+    "moves": [
+      {
+        "person": "donald-gow-1868",
+        "from": "sunderland",
+        "to": "rangers",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Donald_Gow"
+      }
+    ]
+  },
+  {
+    "club": "preston-north-end",
+    "players": [],
+    "moves": [
+      {
+        "person": "john-cowan-1865",
+        "from": "vale-of-leven",
+        "to": "preston-north-end",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+      },
+      {
+        "person": "richard-thornber-1867",
+        "from": "darwen",
+        "to": "preston-north-end",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Richard_Thornber"
+      }
+    ]
+  },
+  {
+    "club": "liverpool",
+    "players": [],
+    "moves": [
+      {
+        "person": "sydney-ross-1865",
+        "from": "cambuslang",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
+      },
+      {
+        "person": "duncan-mclean-1868",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+      },
+      {
+        "person": "james-mcbride-1865",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      }
+    ]
+  },
+  {
+    "club": "northwich-victoria",
+    "players": [],
+    "moves": [
+      {
+        "person": "robert-macbeth-1866",
+        "from": "burton-swifts",
+        "to": "northwich-victoria",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Robert_Macbeth"
+      },
+      {
+        "person": "ike-brookes-1865",
+        "from": "stoke",
+        "to": "northwich-victoria",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Ike_Brookes"
+      },
+      {
+        "person": "jesse-stanley-1865",
+        "from": "stoke",
+        "to": "northwich-victoria",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jesse_Stanley"
+      }
+    ]
+  },
+  {
+    "club": "celtic",
+    "players": [],
+    "moves": [
+      {
+        "person": "tom-dunbar-1865",
+        "from": "rangers",
+        "to": "celtic",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+      }
+    ]
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "archie-bastock-1869"
+    ],
+    "moves": [
+      {
+        "person": "archie-bastock-1869",
+        "from": "shrewsbury-town",
+        "to": "west-bromwich-albion",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Archie_Bastock"
+      }
+    ]
+  },
+  {
+    "club": "newton-heath",
+    "players": [],
+    "moves": [
+      {
+        "person": "george-perrins-1873",
+        "from": "birmingham-st-georges",
+        "to": "newton-heath",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/George_Perrins"
+      }
+    ]
+  },
+  {
+    "club": "grimsby-town",
+    "players": [],
+    "moves": [
+      {
+        "person": "jimmy-whitehouse-1865-2",
+        "from": "birmingham-st-georges",
+        "to": "grimsby-town",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+      }
+    ]
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [],
+    "moves": [
+      {
+        "person": "harry-marshall-1865",
+        "from": "st-bernards",
+        "to": "heart-of-midlothian",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+      }
+    ]
+  }
+]
