@@ -97,7 +97,7 @@ public final class IndexActorSprites implements ActorSprites {
     private final Loaded[] away = new Loaded[3];
     private final Loaded[] mud = new Loaded[3];
     /** SPR-01: head overlays by part (hair, tache, beard, cap) and scale (index 1 and 2). */
-    private final Loaded[][] looks = new Loaded[LOOK_PARTS.length][3];
+    private final Loaded[][][] looks = new Loaded[2][LOOK_PARTS.length][3];
     /** Packed {@link ManLook} per team * LOOK_SLOTS + slot; {@link #NO_LOOK} until first needed. */
     private final int[] lookOf = filled(2 * LOOK_SLOTS, NO_LOOK);
     private final boolean[] lookKeeper = new boolean[2 * LOOK_SLOTS];
@@ -156,13 +156,14 @@ public final class IndexActorSprites implements ActorSprites {
             return;
         }
         for (int s = 1; s <= 2; s++) {
+            // SPR-01: each side's head overlays go right after its own bodies, onto the same atlas page, so a man and
+            // his hair, beard and cap draw without a texture switch
             home[s] = load(atlas, index.kit(season, homeClub, s));
+            loadLooks(atlas, 0, s);
             away[s] = load(atlas, awaySheet(s),
                     kits.awayChange() == KitColours.Change.NEUTRAL ? kits.neutral() : -1);
+            loadLooks(atlas, 1, s);
             mud[s] = load(atlas, index.ofKind("overlay", s));
-            for (int part = 0; part < LOOK_PARTS.length; part++) {
-                looks[part][s] = load(atlas, index.sheet("look_" + LOOK_PARTS[part] + "_" + s + "x"));
-            }
             for (String kind : new String[] { "officials", "people", "ball", "crowd", "touchline" }) {
                 byKind.computeIfAbsent(kind, k -> new Loaded[3])[s] = load(atlas, index.ofKind(kind, s));
             }
@@ -172,6 +173,12 @@ public final class IndexActorSprites implements ActorSprites {
         sideCap[0] = homeKit == null ? -1 : homeKit.cap();
         sideCap[1] = awayKit == null || kits.awayChange() == KitColours.Change.NEUTRAL ? -1 : awayKit.cap();
         loaded = true;
+    }
+
+    private void loadLooks(RuntimeAtlas atlas, int team, int s) {
+        for (int part = 0; part < LOOK_PARTS.length; part++) {
+            looks[team][part][s] = load(atlas, index.sheet("look_" + LOOK_PARTS[part] + "_" + s + "x"));
+        }
     }
 
     /** SPR-01: who is who (player id, age) so each man keeps his own look; without it the look follows team and slot. */
@@ -204,11 +211,11 @@ public final class IndexActorSprites implements ActorSprites {
         frame.texel *= ManLook.heightScale(look);
         frame.widthScale = ManLook.widthScale(look);
         frame.hairRgb = ManLook.hairRgb(look);
-        frame.hair = lookFrame(0, scaleIndex, name, dir, f);
+        frame.hair = lookFrame(team, 0, scaleIndex, name, dir, f);
         int facial = ManLook.facial(look);
-        frame.facial = facial == ManLook.CLEAN ? null : lookFrame(facial == ManLook.MOUSTACHE ? 1 : 2, scaleIndex, name, dir, f);
+        frame.facial = facial == ManLook.CLEAN ? null : lookFrame(team, facial == ManLook.MOUSTACHE ? 1 : 2, scaleIndex, name, dir, f);
         boolean capped = ManLook.cap(look) || (!keeper && sideCap[team] >= 0);
-        frame.cap = capped ? lookFrame(3, scaleIndex, name, dir, f) : null;
+        frame.cap = capped ? lookFrame(team, 3, scaleIndex, name, dir, f) : null;
         if (keeper) {
             frame.capRgb = KEEPER_CAP_RGB;
         } else if (sideCap[team] >= 0) {
@@ -219,8 +226,8 @@ public final class IndexActorSprites implements ActorSprites {
         }
     }
 
-    private Sprite lookFrame(int part, int scaleIndex, String name, int dir, int f) {
-        Loaded sheet = looks[part][scaleIndex];
+    private Sprite lookFrame(int team, int part, int scaleIndex, String name, int dir, int f) {
+        Loaded sheet = looks[team][part][scaleIndex];
         Anim anim = sheet == null ? null : sheet.animations.get(name);
         return anim == null ? null : anim.frames[anim.frames.length == 1 ? 0 : dir][Math.max(0, f)];
     }
@@ -273,6 +280,9 @@ public final class IndexActorSprites implements ActorSprites {
             Loaded out = new Loaded(sheet.scale());
             for (Map.Entry<String, int[]> e : layout.regions().entrySet()) {
                 int[] r = e.getValue();
+                if ("look".equals(sheet.kind()) && r[2] == 1 && r[3] == 1 && pixmap.getPixel(r[0], r[1]) == 0) {
+                    continue; // SPR-01: a frame with nothing of this part (no beard seen from behind) takes no atlas space
+                }
                 TextureRegion region = atlas.add(pixmap, r[0], r[1], r[2], r[3]);
                 if (region == null) {
                     throw new IllegalStateException(sheet.id() + ":" + e.getKey() + " bigger than an atlas page");

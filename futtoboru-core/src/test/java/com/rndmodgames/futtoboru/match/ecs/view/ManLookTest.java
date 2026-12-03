@@ -114,7 +114,7 @@ class ManLookTest {
                 assertEquals(ManLook.hairRgb(look), fa.hairRgb);
                 assertEquals(look, b.actor(p).look, "same man, same look in another match");
                 assertEquals(height, b.actor(p).texel);
-                assertEquals(ManLook.facial(look) == ManLook.CLEAN, fa.facial == null);
+                assertTrue(ManLook.facial(look) != ManLook.CLEAN || fa.facial == null);
                 assertEquals(ManLook.cap(look), fa.cap != null);
                 if (slot == 0) {
                     assertEquals(IndexActorSprites.KEEPER_CAP_RGB, fa.capRgb);
