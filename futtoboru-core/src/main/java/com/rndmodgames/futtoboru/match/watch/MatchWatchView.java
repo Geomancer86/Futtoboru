@@ -177,6 +177,8 @@ public final class MatchWatchView {
     private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
     /** MD-02a: the scoreboard strip over the pitch */
     private final Scoreboard scoreboard;
+    /** FUT-03 D-13: the match timeline under the scoreboard */
+    private final MatchTimeline timeline;
     /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
     private final StatPanelLayout panelLayout;
     private StatPanels panels;
@@ -283,6 +285,9 @@ public final class MatchWatchView {
                 lastRoundOf(game.getCurrentGame(), match),
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
         setTossEra(frame, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
+        // FUT-03 D-15: goal nets from the era table (League clubs from 1891-92), none before
+        java.time.LocalDateTime netDay = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
+        frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate()));
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
@@ -340,6 +345,8 @@ public final class MatchWatchView {
         scoreboard = new Scoreboard(homeClub.getName(), Scoreboard.chipColour(sprites.shirtColour(0)),
                 awayClub.getName(), Scoreboard.chipColour(sprites.shirtColour(1)));
         stage.addActor(scoreboard);
+        timeline = new MatchTimeline(live.events()); // FUT-03 D-13: goals, cards, injuries and the interval under it
+        stage.addActor(timeline);
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
@@ -1840,6 +1847,9 @@ public final class MatchWatchView {
         scoreboard.pack();
         scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
                 Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));
+        timeline.sync(eventsRead);
+        timeline.setSize(scoreboard.getWidth(), timeline.getPrefHeight());
+        timeline.setPosition(scoreboard.getX(), scoreboard.getY() - timeline.getHeight());
     }
 
     /** STAT-WIDGETS: saves where the panels are (the preferences, never the save) */

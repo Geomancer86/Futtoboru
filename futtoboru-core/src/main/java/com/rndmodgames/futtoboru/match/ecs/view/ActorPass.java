@@ -742,6 +742,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         float w = post[2];
         float top = post[3];
         ViewColors.set(batch, FRAME_PAINT, 1f);
+        if (k % 2 == 1 && view.nets()) {
+            net(batch, white, k);
+        }
+        ViewColors.set(batch, FRAME_PAINT, 1f);
         batch.draw(white, x, bottom, w, top - bottom);
         if (k % 2 == 0) {
             // the near post carries the crossbar back to the far post's top
@@ -768,6 +772,64 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         float x = (float) Math.floor(cam.screenX(gx, footY) - w / 2f + 0.5f);
         float top = (float) Math.round(cam.screenY(gy, barTop));
         return new float[] { x, bottom, w, top };
+    }
+
+    private static final int NET_PAINT = 0xD8D4C4;
+    private static final int NET_COLS = 8;
+    private static final int NET_ROWS = 5;
+    private static final int NET_STEPS = 6;
+
+    /**
+     * FUT-03 D-15: the net of the goal at the end {@code k} belongs to, drawn once (with its far post, so the men in the
+     * goalmouth and the near post and bar come over it): a slack mesh behind the frame, ripple and all.
+     */
+    private void net(Batch batch, TextureRegion white, int k) {
+        PitchGeometry p = view.pitch();
+        ViewCamera cam = view.viewCamera();
+        double sign = k < 2 ? -1 : 1;
+        double gx = sign * p.halfLength();
+        double hw = p.postCentreY();
+        double bar = p.crossbarUndersideZ();
+        GoalMoment gm = view.moment();
+        double age = Math.signum(gm.goalX()) == sign ? gm.secondsSince(view.viewSeconds()) : Double.NaN;
+        double y0 = Math.max(-hw, Math.min(hw, gm.goalY()));
+        ViewColors.set(batch, NET_PAINT, 0.55f);
+        for (int c = 0; c <= NET_COLS; c++) {
+            double y = -hw + 2 * hw * c / NET_COLS;
+            strand(batch, white, cam, gx, sign, new double[] { 1, y, 0, 1, y, 1 }, bar, age, y0); // up the back
+            strand(batch, white, cam, gx, sign, new double[] { 0, y, 1, 1, y, 1 }, bar, age, y0); // over the top
+        }
+        for (int r = 0; r <= NET_ROWS; r++) {
+            double zf = (double) r / NET_ROWS;
+            strand(batch, white, cam, gx, sign, new double[] { 1, -hw, zf, 1, hw, zf }, bar, age, y0); // across the back
+            strand(batch, white, cam, gx, sign, new double[] { 0, -hw, zf, 1, -hw, zf }, bar, age, y0); // near side
+            strand(batch, white, cam, gx, sign, new double[] { 0, hw, zf, 1, hw, zf }, bar, age, y0); // far side
+        }
+        ViewColors.white(batch);
+    }
+
+    /**
+     * One strand of the net, {@code {frac, y, zFrac}} at each end, sampled so the bulge bends it ({@link GoalNet}).
+     */
+    private void strand(Batch batch, TextureRegion white, ViewCamera cam, double gx, double sign, double[] ends,
+            double bar, double age, double y0) {
+        double px = 0;
+        double py = 0;
+        for (int s = 0; s <= NET_STEPS; s++) {
+            double t = (double) s / NET_STEPS;
+            double frac = ends[0] + (ends[3] - ends[0]) * t;
+            double y = ends[1] + (ends[4] - ends[1]) * t;
+            double zf = ends[2] + (ends[5] - ends[2]) * t;
+            double z = GoalNet.heightAt(frac, zf, bar);
+            double x = gx + sign * GoalNet.depthAt(frac, age, y, z, y0);
+            double sx = cam.screenX(x, y);
+            double sy = cam.screenY(y, z);
+            if (s > 0) {
+                line(batch, white, (float) px, (float) py, (float) sx, (float) sy, 1);
+            }
+            px = sx;
+            py = sy;
+        }
     }
 
     /** A pixel line (Bresenham) of square dots {@code size} wide. */
