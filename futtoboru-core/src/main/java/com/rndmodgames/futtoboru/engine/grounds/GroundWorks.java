@@ -351,6 +351,44 @@ public final class GroundWorks {
         ground.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(w.getKind(), side, today.getYear(), places));
     }
 
+    /**
+     * STANDS-ALL (D31, GRD-VIS): a save made before GRD-VIS has its completed works in the committee record but none on
+     * the ground. For each club whose ground holds fewer records than its committee has finished works, the missing
+     * (earliest) works get a {@link com.rndmodgames.futtoboru.data.GroundBuilt} on the side {@link #recordBuilt} would
+     * have picked, placed before the records already there. Idempotent: a second call finds nothing missing.
+     *
+     * @return how many records were added
+     */
+    public static int backfillBuilt(SaveGame game) {
+        if (game == null) {
+            return 0;
+        }
+        int added = 0;
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            ClubCommittee c = club.getCommittee();
+            Stadium ground = club.getStadium();
+            if (c == null || ground == null) {
+                continue;
+            }
+            int missing = c.getGroundBuilt().size() - ground.getBuilt().size();
+            if (missing <= 0) {
+                continue;
+            }
+            List<com.rndmodgames.futtoboru.data.GroundBuilt> existing = new ArrayList<>(ground.getBuilt());
+            ground.getBuilt().clear();
+            for (int i = 0; i < missing; i++) {
+                GroundWork w = c.getGroundBuilt().get(i);
+                String side = w.getPlaces() > 0 ? com.rndmodgames.futtoboru.match.ecs.view.GroundBuiltStands.pickSide(
+                        com.rndmodgames.futtoboru.match.ecs.view.GroundStands.generatedFor(ground), w.getKind()) : null;
+                int year = w.getReadyOn() != null ? w.getReadyOn().getYear() : 0;
+                ground.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(w.getKind(), side, year, w.getPlaces()));
+                added++;
+            }
+            ground.getBuilt().addAll(existing);
+        }
+        return added;
+    }
+
     private static void warmSupporters(Club club, LocalDateTime today) {
         com.rndmodgames.futtoboru.data.SupportersMood mood = com.rndmodgames.futtoboru.engine.fans.Supporters.of(club);
         mood.setMood(Math.min(100, mood.getMood() + PRESS_WARMTH));

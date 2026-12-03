@@ -93,8 +93,40 @@ class GroundBuiltTests extends BaseTest {
             assertEquals(a.getPlaces(), b.getPlaces());
         }
         assertEquals(10000, back.getStadium().getCapacity().intValue());
+    }
+
+    /** STANDS-ALL (D31): a save from before GRD-VIS has the finished works in the committee but none on the ground. */
+    @Test
+    void anOldSaveWithoutBuiltRecordsGetsThemBackFilledOnceOnLoad() {
+        Club club = game.getCurrentClub();
+        club.getStadium().setCapacity(8000);
+        build(club, GroundWorks.STAND, 1500);
+        build(club, GroundWorks.BANKING, 4000);
+        build(club, GroundWorks.TURNSTILES, 0);
+        java.util.List<GroundBuilt> before = new java.util.ArrayList<>(club.getStadium().getBuilt());
+        assertEquals(3, before.size());
         club.getStadium().getBuilt().clear(); // an old save has no "built" key at all
         LoadResult old = SaveCodec.decode(SaveCodec.encode(game, "GRD-VIS", LocalDateTime.of(2000, 1, 1, 0, 0)));
-        assertTrue(old.getGame().getCurrentClub().getStadium().getBuilt().isEmpty());
+        Club back = old.getGame().getCurrentClub();
+        assertEquals(3, back.getStadium().getBuilt().size());
+        for (int i = 0; i < 3; i++) {
+            GroundBuilt a = before.get(i);
+            GroundBuilt b = back.getStadium().getBuilt().get(i);
+            assertEquals(a.getKind(), b.getKind());
+            assertEquals(a.getSide(), b.getSide(), "the side the works would have gone up on");
+            assertEquals(a.getYear(), b.getYear());
+            assertEquals(a.getPlaces(), b.getPlaces());
+        }
+        assertTrue(GroundStands.forGround(back.getStadium()).structures(GroundStands.Side.valueOf(before.get(0).getSide()))
+                .stream().anyMatch(s -> s.covered), "the stand is drawn again");
+        // idempotent: nothing more to add, and a second round trip keeps three
+        assertEquals(0, GroundWorks.backfillBuilt(old.getGame()));
+        LoadResult again = SaveCodec.decode(SaveCodec.encode(old.getGame(), "GRD-VIS", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        assertEquals(3, again.getGame().getCurrentClub().getStadium().getBuilt().size());
+        // a save with only the later works recorded keeps them and fills the earlier one in front
+        back.getStadium().getBuilt().remove(0);
+        assertEquals(1, GroundWorks.backfillBuilt(old.getGame()));
+        assertEquals(GroundWorks.STAND, back.getStadium().getBuilt().get(0).getKind());
+        assertEquals(3, back.getStadium().getBuilt().size());
     }
 }
