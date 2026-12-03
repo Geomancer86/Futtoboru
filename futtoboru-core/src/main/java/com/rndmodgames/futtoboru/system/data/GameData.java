@@ -410,6 +410,11 @@ public class GameData {
                 "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
+        spec("influenza_wave", "id", "str!", "name", "str!", "arrivals", "list:influenza_arrival!", "weeks", "int!",
+                "share", "num!", "minDays", "int!", "maxDays", "int!", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
+        spec("influenza_arrival", "region", "str!", "date", "date!");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -467,6 +472,7 @@ public class GameData {
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
+        PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
@@ -1654,6 +1660,10 @@ public class GameData {
             checkSourced(v, where);
             checkInjury(v, where);
             return;
+        case "influenza_wave":
+            checkSourced(v, where);
+            checkInfluenza(v, where);
+            return;
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
@@ -1982,6 +1992,33 @@ public class GameData {
             JsonValue x = v.get(f);
             if (x != null && x.isNumber() && (x.asDouble() < 0 || x.asDouble() > 1)) {
                 report.error(where + "." + f, "must be from 0 to 1");
+            }
+        }
+    }
+
+    /** FLU-01 (same as validate.py check_influenza): weeks >= 1, share 0..1, 1 <= minDays <= maxDays, a region once. */
+    private void checkInfluenza(JsonValue v, String where) {
+        if (v.getInt("weeks", 1) < 1) {
+            report.error(where + ".weeks", "must be at least 1");
+        }
+        JsonValue share = v.get("share");
+        if (share != null && share.isNumber() && (share.asDouble() < 0 || share.asDouble() > 1)) {
+            report.error(where + ".share", "must be from 0 to 1");
+        }
+        int lo = v.getInt("minDays", 1);
+        int hi = v.getInt("maxDays", lo);
+        if (lo < 1) {
+            report.error(where + ".minDays", "must be at least 1");
+        }
+        if (lo > hi) {
+            report.error(where, "minDays " + lo + " is above maxDays " + hi);
+        }
+        Set<String> regions = new HashSet<>();
+        JsonValue arrivals = v.get("arrivals");
+        for (JsonValue a = arrivals != null ? arrivals.child : null; a != null; a = a.next) {
+            String region = a.isObject() ? a.getString("region", null) : null;
+            if (region != null && !regions.add(region)) {
+                report.error(where + ".arrivals", "region `" + region + "` arrives twice");
             }
         }
     }

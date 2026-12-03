@@ -24,6 +24,7 @@ matches.compute?
 matches.apply
 era.announce
 injuries.recover
+injuries.influenza
 scripts
 authority.schedule
 alliance.founding
