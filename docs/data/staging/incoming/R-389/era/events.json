@@ -1124,11 +1124,11 @@
     "notes": "R-389: St Patrick's Athletic 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, St Patrick's Athletic v F91 Dudelange: leg 1, 12 July 2023: F91 Dudelange 2-1 St Patrick's Athletic (venue Stade Jos Nosbaum, Dudelange; attendance 1469). Scorers: Van Lingen 24', Roemer 61' (F91 Dudelange); Doyle 90+3' (St Patrick's Athletic); leg 2, 20 July 2023: St Patrick's Athletic 2-3 F91 Dudelange (venue Richmond Park, Dublin; attendance 2434). Scorers: Desprez o.g. 22', Murphy 60' (St Patrick's Athletic); Van Lingen 9', 67', 90+5' (F91 Dudelange). Aggregate checked in code: St Patrick's Athletic 3-5 F91 Dudelange, advancing F91 Dudelange (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   },
   {
-    "id": "press-20230725-the-new-saints-europe-2023-24",
+    "id": "press-20230712-the-new-saints-europe-2023-24",
     "kind": "authority",
     "authority": "press",
-    "announced": "2023-07-25",
-    "effective": "2023-07-25",
+    "announced": "2023-07-12",
+    "effective": "2023-07-12",
     "dateCertainty": "day",
     "scope": {
       "countries": [
@@ -1137,21 +1137,21 @@
     },
     "effects": [],
     "message": {
-      "key": "era.press-20230725-the-new-saints-europe-2023-24",
+      "key": "era.press-20230712-the-new-saints-europe-2023-24",
       "newsOnly": true
     },
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
     ],
-    "notes": "R-389: The New Saints 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League second qualifying round, The New Saints v Swift Hesperange: leg 1, 25 July 2023: The New Saints 1-1 Swift Hesperange (venue Park Hall, Oswestry; attendance 789). Scorers: Holden 74' (The New Saints); Martins 14' (Swift Hesperange); leg 2, 1 August 2023: Swift Hesperange 3-2 The New Saints (venue Stade de Luxembourg, Luxembourg City; attendance 1541). Scorers: Stolz 2', Alioui 62', Martins 66' (Swift Hesperange); McManus 22' pen., 71' pen. (The New Saints). Aggregate checked in code: The New Saints 3-4 Swift Hesperange, advancing Swift Hesperange (equals the printed aggregate). The Champions League qualifying rounds of this season were not read for The New Saints. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+    "notes": "R-389: The New Saints 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, The New Saints v BK Häcken: leg 1, 12 July 2023: BK Häcken 3-1 The New Saints (venue Bravida Arena, Gothenburg; attendance 4516). Scorers: Sadiq 7', Rygaard 13', Hovland 37' (BK Häcken); McManus 32' (The New Saints); leg 2, 18 July 2023: The New Saints 0-2 BK Häcken (venue Park Hall, Oswestry; attendance 1003). Scorers: Sadiq 19', Sonko 90+1' (BK Häcken). Aggregate checked in code: The New Saints 1-5 BK Häcken, advancing BK Häcken (equals the printed aggregate). UEFA Europa Conference League second qualifying round, The New Saints v Swift Hesperange: leg 1, 25 July 2023: The New Saints 1-1 Swift Hesperange (venue Park Hall, Oswestry; attendance 789). Scorers: Holden 74' (The New Saints); Martins 14' (Swift Hesperange); leg 2, 1 August 2023: Swift Hesperange 3-2 The New Saints (venue Stade de Luxembourg, Luxembourg City; attendance 1541). Scorers: Stolz 2', Alioui 62', Martins 66' (Swift Hesperange); McManus 22' pen., 71' pen. (The New Saints). Aggregate checked in code: The New Saints 3-4 Swift Hesperange, advancing Swift Hesperange (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   },
   {
-    "id": "press-20230725-larne-europe-2023-24",
+    "id": "press-20230712-larne-europe-2023-24",
     "kind": "authority",
     "authority": "press",
-    "announced": "2023-07-25",
-    "effective": "2023-07-25",
+    "announced": "2023-07-12",
+    "effective": "2023-07-12",
     "dateCertainty": "day",
     "scope": {
       "countries": [
@@ -1160,14 +1160,299 @@
     },
     "effects": [],
     "message": {
-      "key": "era.press-20230725-larne-europe-2023-24",
+      "key": "era.press-20230712-larne-europe-2023-24",
       "newsOnly": true
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)"
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Europa_Conference_League_qualifying_(first_and_second_round_matches)",
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_qualifying"
     ],
-    "notes": "R-389: Larne 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League second qualifying round, Larne v Ballkani: leg 1, 25 July 2023: Ballkani 3-0 Larne (venue Fadil Vokrri Stadium, Pristina; attendance 2500). Scorers: Rrahmani 26' pen., Kryeziu 33', Gripshi 67' (Ballkani); leg 2, 3 August 2023: Larne 1-4 Ballkani (venue Solitude, Belfast; attendance 1301). Scorers: Bonis 60' pen. (Larne); Gripshi 27', 36', Rrahmani 46', Kryeziu 66' (Ballkani). Aggregate checked in code: Larne 1-7 Ballkani, advancing Ballkani (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+    "notes": "R-389: Larne 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Larne v HJK: leg 1, 12 July 2023: HJK 1-0 Larne (venue Bolt Arena, Helsinki; attendance 10121). Scorers: Radulović 3' pen. (HJK); leg 2, 19 July 2023: Larne 2-2 HJK (venue Solitude, Belfast; attendance 1993). Scorers: Bonis 65' pen., Thomson 87' (Larne); Ollila 26', Want 97' o.g. (as printed); after extra time. Aggregate checked in code: Larne 2-3 HJK, advancing HJK (equals the printed aggregate). UEFA Europa Conference League second qualifying round, Larne v Ballkani: leg 1, 25 July 2023: Ballkani 3-0 Larne (venue Fadil Vokrri Stadium, Pristina; attendance 2500). Scorers: Rrahmani 26' pen., Kryeziu 33', Gripshi 67' (Ballkani); leg 2, 3 August 2023: Larne 1-4 Ballkani (venue Solitude, Belfast; attendance 1301). Scorers: Bonis 60' pen. (Larne); Gripshi 27', 36', Rrahmani 46', Kryeziu 66' (Ballkani). Aggregate checked in code: Larne 1-7 Ballkani, advancing Ballkani (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240709-the-new-saints-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-09",
+    "effective": "2024-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240709-the-new-saints-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_qualifying",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League_qualifying",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(third_and_play-off_round_matches)",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-389: The New Saints 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, The New Saints v Dečić: leg 1, 9 July 2024: The New Saints 3-0 Dečić (venue Park Hall, Oswestry; attendance 810). Scorers: Young 4', 28', Davies 39' (The New Saints); leg 2, 16 July 2024: Dečić 1-1 The New Saints (venue Podgorica City Stadium, Podgorica; attendance 1400). Scorers: Kajević 72' (Dečić); Young 43' pen. (The New Saints). Aggregate checked in code: The New Saints 4-1 Dečić, advancing The New Saints (equals the printed aggregate). UEFA Champions League second qualifying round, The New Saints v Ferencváros: leg 1, 23 July 2024: Ferencváros 5-0 The New Saints (venue Ferencváros Stadion, Budapest; attendance 16231). Scorers: Traoré 15', 21', 54', Zachariassen 24', Marquinhos 62' pen. (Ferencváros); leg 2, 30 July 2024: The New Saints 1-2 Ferencváros (venue Park Hall, Oswestry; attendance 1022). Scorers: Daniels 90+1' (The New Saints); Zachariassen 43', Rommens 62' pen. (Ferencváros). Aggregate checked in code: The New Saints 1-7 Ferencváros, advancing Ferencváros (equals the printed aggregate). UEFA Europa League third qualifying round (Champions Path), The New Saints v Petrocub Hîncești: leg 1, 6 August 2024: Petrocub Hîncești 1-0 The New Saints (venue Stadionul Zimbru, Chișinău; attendance 6272). Scorers: Davies 20' o.g. (as printed); leg 2, 13 August 2024: The New Saints 0-0 Petrocub Hîncești (venue Park Hall, Oswestry; attendance 851). Scorers not printed. Aggregate checked in code: The New Saints 0-1 Petrocub Hîncești, advancing Petrocub Hîncești (equals the printed aggregate). UEFA Conference League play-off round (summary only), The New Saints v Panevėžys: leg 1, date not printed: Panevėžys 0-3 The New Saints (venue not printed). Scorers not printed; leg 2, date not printed: The New Saints 0-0 Panevėžys (venue not printed). Scorers not printed. Aggregate checked in code: The New Saints 3-0 Panevėžys, advancing The New Saints (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. UEFA Conference League league phase matchday 1, The New Saints v Fiorentina: single leg, 3 October 2024: Fiorentina 2-0 The New Saints (venue Stadio Artemio Franchi, Florence; attendance 10751). Scorers: Adli 65', Kean 68' (Fiorentina). Result: The New Saints 0-2 Fiorentina, advancing Fiorentina. UEFA Conference League league phase matchday 2, The New Saints v Astana: single leg, 24 October 2024: The New Saints 2-0 Astana (venue New Meadow, Shrewsbury, England; attendance 2202). Scorers: Holden 40', McManus 78' pen. (The New Saints). Result: The New Saints 2-0 Astana, advancing The New Saints. UEFA Conference League league phase matchday 3 (scores only), The New Saints v Shamrock Rovers: single leg, date not printed: Shamrock Rovers 2-1 The New Saints (venue not printed). Scorers not printed. Result: The New Saints 1-2 Shamrock Rovers, advancing Shamrock Rovers. UEFA Conference League league phase matchday 4 (scores only), The New Saints v Djurgårdens IF: single leg, date not printed: The New Saints 0-1 Djurgårdens IF (venue not printed). Scorers not printed. Result: The New Saints 0-1 Djurgårdens IF, advancing Djurgårdens IF. UEFA Conference League league phase matchday 5 (scores only), The New Saints v Panathinaikos: single leg, date not printed: The New Saints 0-2 Panathinaikos (venue not printed). Scorers not printed. Result: The New Saints 0-2 Panathinaikos, advancing Panathinaikos. UEFA Conference League league phase matchday 6 (scores only), The New Saints v Celje: single leg, date not printed: Celje 3-2 The New Saints (venue not printed). Scorers not printed. Result: The New Saints 2-3 Celje, advancing Celje. League phase as printed: played 6, won 1, drawn 0, lost 5, goals 5-10, goal difference -5, 3 points, 32nd. Matchday 3 to 6 rows are scores from the league-phase listing (dates, venues and scorers not read). The play-off tie is summary only. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240709-shamrock-rovers-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-09",
+    "effective": "2024-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240709-shamrock-rovers-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_qualifying",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Europa_League_qualifying",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-389: Shamrock Rovers 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Shamrock Rovers v Víkingur Reykjavík: leg 1, 9 July 2024: Víkingur Reykjavík 0-0 Shamrock Rovers (venue Víkingsvöllur, Reykjavík; attendance 1108). Scorers not printed; leg 2, 16 July 2024: Shamrock Rovers 2-1 Víkingur Reykjavík (venue Tallaght Stadium, Tallaght; attendance 7632). Scorers: Kenny 8', 20' (Shamrock Rovers); Hansen 60' (Víkingur). Aggregate checked in code: Shamrock Rovers 2-1 Víkingur Reykjavík, advancing Shamrock Rovers (equals the printed aggregate). UEFA Champions League second qualifying round, Shamrock Rovers v Sparta Prague: leg 1, 23 July 2024: Shamrock Rovers 0-2 Sparta Prague (venue Tallaght Stadium, Tallaght; attendance 9684). Scorers: Birmančević 38', Wiesner 65' (Sparta Prague); leg 2, 30 July 2024: Sparta Prague 4-2 Shamrock Rovers (venue Stadion Letná, Prague; attendance 17367). Scorers: Olatunji 29', Ross 41', Sørensen 48', Tuci 71' (Sparta Prague); Greene 32', 47' (Shamrock Rovers). Aggregate checked in code: Shamrock Rovers 2-6 Sparta Prague, advancing Sparta Prague (equals the printed aggregate). UEFA Europa League third qualifying round (Champions Path), Shamrock Rovers v Celje: leg 1, 8 August 2024: Celje 1-0 Shamrock Rovers (venue Stadion Z'dežele, Celje; attendance 2478). Scorers: Menalo 34' (Celje); leg 2, 15 August 2024: Shamrock Rovers 3-1 Celje (venue Tallaght Stadium, Tallaght; attendance 6153). Scorers: Watts 37' pen., Farrugia 41', Burke 96' (Shamrock Rovers); Karničnik 83' (Celje); after extra time. Aggregate checked in code: Shamrock Rovers 3-2 Celje, advancing Shamrock Rovers (equals the printed aggregate). UEFA Europa League play-off round, Shamrock Rovers v PAOK: leg 1, 22 August 2024: PAOK 4-0 Shamrock Rovers (venue Toumba Stadium, Thessaloniki; attendance 13871). Scorers: Cleary o.g. 45+5', Taison 47', Konstantelias 67', Rahman 90+5' (PAOK); leg 2, date not printed: Shamrock Rovers 0-2 PAOK (venue not printed). Scorers not printed. Aggregate checked in code: Shamrock Rovers 0-6 PAOK, advancing PAOK (equals the printed aggregate). The second leg is a summary score only (the date, venue and scorers were not printed in the part read). UEFA Conference League league phase matchday 1, Shamrock Rovers v APOEL: single leg, 3 October 2024: Shamrock Rovers 1-1 APOEL (venue Tallaght Stadium, Tallaght; attendance 7111). Scorers: Watts 90+2' (Shamrock Rovers); Laifis 59' (APOEL). Result: Shamrock Rovers 1-1 APOEL, level with no decider printed. UEFA Conference League league phase matchday 2, Shamrock Rovers v Larne: single leg, 24 October 2024: Larne 1-4 Shamrock Rovers (venue Windsor Park, Belfast; attendance 5439). Scorers: Gallagher 48' (Larne); Honohan 3', Kenny 24', Cosgrove 30' o.g., Burke 54' (Shamrock Rovers). Result: Shamrock Rovers 4-1 Larne, advancing Shamrock Rovers. UEFA Conference League league phase matchday 3 (scores only), Shamrock Rovers v The New Saints: single leg, date not printed: Shamrock Rovers 2-1 The New Saints (venue not printed). Scorers not printed. Result: Shamrock Rovers 2-1 The New Saints, advancing Shamrock Rovers. UEFA Conference League league phase matchday 4 (scores only), Shamrock Rovers v Rapid Wien: single leg, date not printed: Rapid Wien 1-1 Shamrock Rovers (venue not printed). Scorers not printed. Result: Shamrock Rovers 1-1 Rapid Wien, level with no decider printed. UEFA Conference League league phase matchday 5 (scores only), Shamrock Rovers v Borac Banja Luka: single leg, date not printed: Shamrock Rovers 3-0 Borac Banja Luka (venue not printed). Scorers not printed. Result: Shamrock Rovers 3-0 Borac Banja Luka, advancing Shamrock Rovers. UEFA Conference League league phase matchday 6 (scores only), Shamrock Rovers v Chelsea: single leg, date not printed: Chelsea 5-1 Shamrock Rovers (venue not printed). Scorers not printed. Result: Shamrock Rovers 1-5 Chelsea, advancing Chelsea. League phase as printed: played 6, won 3, drawn 2, lost 1, goals 12-9, goal difference +3, 11 points, 10th (the six scores sum to 12-9). Matchday 3 to 6 rows are scores from the league-phase listing (dates, venues and scorers not read); the second leg of the PAOK tie is printed as a summary score only (the first leg detail was read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240710-larne-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-10",
+    "effective": "2024-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240710-larne-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Champions_League_qualifying",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(third_and_play-off_round_matches)",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_league_phase"
+    ],
+    "notes": "R-389: Larne 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Champions League first qualifying round, Larne v RFS: leg 1, 10 July 2024: RFS 3-0 Larne (venue LNK Sporta Parks, Riga; attendance 1700). Scorers: Ķigurs 30', Balodis 49', Panić 60' (RFS); leg 2, 17 July 2024: Larne 0-4 RFS (venue Inver Park, Larne; attendance 2030). Scorers: Emerson 38', Lemajić 44', Ikaunieks 45+3', Diomandé 56' (RFS). Aggregate checked in code: Larne 0-7 RFS, advancing RFS (equals the printed aggregate). UEFA Conference League third qualifying round (Champions Path), Larne v Ballkani: leg 1, 8 August 2024: Ballkani 0-1 Larne (venue Fadil Vokrri Stadium, Pristina; attendance 455). Scorers: Donnelly 89' (Larne); leg 2, 15 August 2024: Larne 0-1 Ballkani (a.e.t.) (venue Inver Park, Larne; attendance 2100). Scorers: Hamidi 45' pen. (Ballkani); after extra time. Aggregate checked in code: Larne 1-1 Ballkani, penalties Larne 4-1 Ballkani, advancing Larne (equals the printed aggregate). UEFA Conference League play-off round (Champions Path), Larne v Lincoln Red Imps: leg 1, 22 August 2024: Lincoln Red Imps 2-1 Larne (venue Estádio Algarve, Faro-Loulé; attendance 220). Scorers: Gómez 23', Oliver 42' (Lincoln Red Imps); Lusty 16' (Larne); leg 2, 29 August 2024: Larne 3-1 Lincoln Red Imps (venue Inver Park, Larne; attendance 2462). Scorers: Ryan 30' pen., 43' pen., 83' (Larne); Lopes 20' (Lincoln Red Imps). Aggregate checked in code: Larne 4-3 Lincoln Red Imps, advancing Larne (equals the printed aggregate). UEFA Conference League league phase matchday 1, Larne v Molde: single leg, 3 October 2024: Molde 3-0 Larne (venue Aker Stadion, Molde; attendance 3400). Scorers: Eikrem 51', Brynhildsen 78', Ihler 90+5' (Molde). Result: Larne 0-3 Molde, advancing Molde. UEFA Conference League league phase matchday 2, Larne v Shamrock Rovers: single leg, 24 October 2024: Larne 1-4 Shamrock Rovers (venue Windsor Park, Belfast; attendance 5439). Scorers: Gallagher 48' (Larne); Honohan 3', Kenny 24', Cosgrove 30' o.g., Burke 54' (Shamrock Rovers). Result: Larne 1-4 Shamrock Rovers, advancing Shamrock Rovers. UEFA Conference League league phase matchday 3 (scores only), Larne v St Gallen: single leg, date not printed: Larne 1-2 St Gallen (venue not printed). Scorers not printed. Result: Larne 1-2 St Gallen, advancing St Gallen. UEFA Conference League league phase matchday 4 (scores only), Larne v Olimpija Ljubljana: single leg, date not printed: Olimpija Ljubljana 1-0 Larne (venue not printed). Scorers not printed. Result: Larne 0-1 Olimpija Ljubljana, advancing Olimpija Ljubljana. UEFA Conference League league phase matchday 5 (scores only), Larne v Dinamo Minsk: single leg, date not printed: Dinamo Minsk 2-0 Larne (venue not printed). Scorers not printed. Result: Larne 0-2 Dinamo Minsk, advancing Dinamo Minsk. UEFA Conference League league phase matchday 6 (scores only), Larne v Gent: single leg, date not printed: Larne 1-0 Gent (venue not printed). Scorers not printed. Result: Larne 1-0 Gent, advancing Larne. League phase as printed: played 6, won 1, drawn 0, lost 5, goals 3-12, goal difference -9, 3 points, 34th (the six scores sum to 3-12). Matchday 3 to 6 rows are scores from the league-phase listing (dates, venues and scorers not read). The Conference League second qualifying round was a bye as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240808-st-patricks-athletic-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-08-08",
+    "effective": "2024-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240808-st-patricks-athletic-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(third_and_play-off_round_matches)"
+    ],
+    "notes": "R-389: St Patrick's Athletic 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League second qualifying round (summary only), St Patrick's Athletic v Vaduz: leg 1, date not printed: St Patrick's Athletic 3-1 Vaduz (venue not printed). Scorers not printed; leg 2, date not printed: Vaduz 2-2 St Patrick's Athletic (venue not printed). Scorers not printed. Aggregate checked in code: St Patrick's Athletic 5-3 Vaduz, advancing St Patrick's Athletic (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. UEFA Conference League third qualifying round (Main Path), St Patrick's Athletic v Sabah: leg 1, 8 August 2024: St Patrick's Athletic 1-0 Sabah (venue Tallaght Stadium, Tallaght; attendance 4352). Scorers: Palmer 35' (St Patrick's Athletic); leg 2, 15 August 2024: Sabah 0-1 St Patrick's Athletic (venue Bank Respublika Arena, Masazır; attendance 6132). Scorers: Elbouzedi 48' (St Patrick's Athletic). Aggregate checked in code: St Patrick's Athletic 2-0 Sabah, advancing St Patrick's Athletic (equals the printed aggregate). UEFA Conference League play-off round (summary only; windows 20-22 and 28-29 August 2024), St Patrick's Athletic v İstanbul Başakşehir: leg 1, date not printed: St Patrick's Athletic 0-0 İstanbul Başakşehir (venue not printed). Scorers not printed; leg 2, date not printed: İstanbul Başakşehir 2-0 St Patrick's Athletic (venue not printed). Scorers not printed. Aggregate checked in code: St Patrick's Athletic 0-2 İstanbul Başakşehir, advancing İstanbul Başakşehir (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-derry-city-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-derry-city-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Derry City 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Derry City v FCB Magpies: leg 1, 11 July 2024: FCB Magpies 2-0 Derry City (venue Europa Sports Park, Gibraltar; attendance 725). Scorers: Taylor 49', Zúñiga 82' (FCB Magpies); leg 2, 18 July 2024: Derry City 2-1 FCB Magpies (a.e.t.) (venue Brandywell Stadium, Derry; attendance 2568). Scorers: Connolly 38', Hoban 57' (Derry City); De Haro 111' (FCB Magpies); after extra time. Aggregate checked in code: Derry City 2-3 FCB Magpies, advancing FCB Magpies (equals the printed aggregate). The summary table printed the second leg as 1-2; the match report gives Derry City 2-1 and the 3-2 aggregate agrees with the match report. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-linfield-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-linfield-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Linfield 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Linfield v Stjarnan: leg 1, 11 July 2024: Stjarnan 2-0 Linfield (venue Stjörnuvöllur, Garðabær; attendance 682). Scorers: Atlason 22', McKee 60' o.g. (Stjarnan); leg 2, 18 July 2024: Linfield 3-2 Stjarnan (venue Windsor Park, Belfast; attendance 3046). Scorers: Kristjánsson 7' o.g., Orr 70', Fitzpatrick 76' (Linfield); Atlason 57', Halldórsson 88' (Stjarnan). Aggregate checked in code: Linfield 3-4 Stjarnan, advancing Stjarnan (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-shelbourne-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-shelbourne-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Shelbourne 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Shelbourne v St Joseph's: leg 1, 11 July 2024: Shelbourne 2-1 St Joseph's (venue Tolka Park, Dublin; attendance 3655). Scorers: Coyle 1', Jarvis 58' pen. (Shelbourne); Javi Paul 40' (St Joseph's); leg 2, 18 July 2024: St Joseph's 1-1 Shelbourne (venue Europa Sports Park, Gibraltar; attendance 763). Scorers: Walker 25' (St Joseph's); Bone 34' (Shelbourne). Aggregate checked in code: Shelbourne 3-2 St Joseph's, advancing Shelbourne (equals the printed aggregate). UEFA Conference League second qualifying round (summary only), Shelbourne v Zürich: leg 1, date not printed: Zürich 3-0 Shelbourne (venue not printed). Scorers not printed; leg 2, date not printed: Shelbourne 0-0 Zürich (venue not printed). Scorers not printed. Aggregate checked in code: Shelbourne 0-3 Zürich, advancing Zürich (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240701-cliftonville-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-01",
+    "effective": "2024-07-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240701-cliftonville-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Cliftonville 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League second qualifying round (summary only), Cliftonville v Auda: leg 1, date not printed: Cliftonville 1-2 Auda (venue not printed). Scorers not printed; leg 2, date not printed: Auda 2-0 Cliftonville (venue not printed). Scorers not printed. Aggregate checked in code: Cliftonville 1-4 Auda, advancing Auda (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. The first qualifying round of this season was not read for Cliftonville. No leg date was printed, so the event is dated to the month (July 2024) only. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-crusaders-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-crusaders-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Crusaders 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Crusaders v Caernarfon Town: leg 1, 11 July 2024: Caernarfon Town 2-0 Crusaders (venue Nantporth, Bangor; attendance 1088). Scorers: Owen 4', Clarke 37' (Caernarfon Town); leg 2, 17 July 2024: Crusaders 3-1 Caernarfon Town (a.e.t.) (venue Seaview, Belfast; attendance 2184). Scorers: Kennedy 47', Larmour 49', Lowry 72' (Crusaders); Mendes 24' (Caernarfon Town); after extra time. Aggregate checked in code: Crusaders 3-3 Caernarfon Town, penalties Crusaders 7-8 Caernarfon Town, advancing Caernarfon Town (equals the printed aggregate). The summary table printed the second leg as 1-3; the match report gives Crusaders 3-1 and the 3-3 aggregate agrees with the match report. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-caernarfon-town-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-caernarfon-town-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Caernarfon Town 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Caernarfon Town v Crusaders: leg 1, 11 July 2024: Caernarfon Town 2-0 Crusaders (venue Nantporth, Bangor; attendance 1088). Scorers: Owen 4', Clarke 37' (Caernarfon Town); leg 2, 17 July 2024: Crusaders 3-1 Caernarfon Town (a.e.t.) (venue Seaview, Belfast; attendance 2184). Scorers: Kennedy 47', Larmour 49', Lowry 72' (Crusaders); Mendes 24' (Caernarfon Town); after extra time. Aggregate checked in code: Caernarfon Town 3-3 Crusaders, penalties Caernarfon Town 8-7 Crusaders, advancing Caernarfon Town (equals the printed aggregate). UEFA Conference League second qualifying round (summary only), Caernarfon Town v Legia Warsaw: leg 1, date not printed: Legia Warsaw 6-0 Caernarfon Town (venue not printed). Scorers not printed; leg 2, date not printed: Caernarfon Town 0-5 Legia Warsaw (venue not printed). Scorers not printed. Aggregate checked in code: Caernarfon Town 0-11 Legia Warsaw, advancing Legia Warsaw (equals the printed aggregate). Summary table only: dates, venues and scorers not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-bala-town-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-bala-town-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Bala Town 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Bala Town v Paide Linnameeskond: leg 1, 11 July 2024: Bala Town 1-2 Paide Linnameeskond (venue Park Hall, Oswestry, England; attendance 476). Scorers: Ukek 90+5' pen. (Bala Town); Ceesay 64', Medić 90+2' (Paide Linnameeskond); leg 2, 18 July 2024: Paide Linnameeskond 1-1 Bala Town (a.e.t.) (venue Pärnu Rannastaadion, Pärnu; attendance 1259). Scorers: Hõim 120' (Paide Linnameeskond); Peate 12' (Bala Town); after extra time. Aggregate checked in code: Bala Town 2-3 Paide Linnameeskond, advancing Paide Linnameeskond (equals the printed aggregate). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20240711-connahs-quay-nomads-europe-2024-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-11",
+    "effective": "2024-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240711-connahs-quay-nomads-europe-2024-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_qualifying_(first_and_second_round_matches)"
+    ],
+    "notes": "R-389: Connah's Quay Nomads 2024-25 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Conference League first qualifying round, Connah's Quay Nomads v Bravo: leg 1, 11 July 2024: Bravo 0-1 Connah's Quay Nomads (venue Šiška Sports Park, Ljubljana; attendance 1100). Scorers: Maher 83' (Connah's Quay Nomads); leg 2, 18 July 2024: Connah's Quay Nomads 0-2 Bravo (a.e.t.) (venue Nantporth, Bangor; attendance 775). Scorers: Jakšić 88', Poplatnik 116' (Bravo); after extra time. Aggregate checked in code: Connah's Quay Nomads 1-2 Bravo, advancing Bravo (equals the printed aggregate). The first reading of the summary table showed the legs adding to a Connah's Quay win while Bravo was printed in bold; the match detail above agrees with the printed 2-1 aggregate to Bravo. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   },
   {
     "id": "press-20190724-dundalk-europe-2019-20",
