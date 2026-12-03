@@ -1,0 +1,44 @@
+[
+  {
+    "record": "staging clubs distillery, glentoran, cliftonville, belfast-celtic, glenavon, linfield (core), ards, coleraine, portadown, crusaders, larne, ballymena",
+    "field": "country (from 1921)",
+    "proposed": "Keep country `ireland` for the Irish League years 1890-1921 (all staged events use it). From the partition of May 1921 these Belfast clubs play in Northern Ireland; the game has no `northern-ireland` country yet (core countries.json has only `ireland`), so no change is applied now. Add the country and move the post-1921 events when 1.x needs it. One club = one id: never a second Linfield/Glentoran/Distillery/Cliftonville/Belfast Celtic record.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League"
+    ]
+  },
+  {
+    "record": "core text/en/history.json and text/es/history.json club `linfield` (core club, cannot be folded)",
+    "field": "history",
+    "proposed": {
+      "en": {
+        "hook": "The Blues of Windsor Park, formed by mill workers in 1886.",
+        "history": [
+          "Linfield Athletic Club was founded in March 1886 by workers at the Ulster Spinning Company's Linfield Mill in Sandy Row, south Belfast, and played first at the Meadow behind the mill, then Ulsterville Avenue from 1889 and Myrtlefield, Balmoral, from 1897.",
+          "They were founder members of the Irish League in 1890 and won its first title in 1890-91. Windsor Park, bought as land on 1 October 1904, opened with a friendly on 29 August 1905. Linfield took seven trophies in 1921-22 and a treble in 1922-23, and won six titles in a row from 1981-82 to 1986-87.",
+          "In 1948 Boxing Day violence against Belfast Celtic at Windsor Park led Celtic to leave the league the next year. Linfield entered the European Cup in 1959 and reached the quarter-finals in 1966-67, and in 2001-02 won the Irish Cup and League Cup double."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Linfield_F.C.",
+          "https://en.wikipedia.org/wiki/Irish_Cup"
+        ]
+      },
+      "es": {
+        "hook": "Los Blues de Windsor Park, fundados por obreros de una hilandería en 1886.",
+        "history": [
+          "El Linfield Athletic Club se fundó en marzo de 1886 por obreros de la hilandería Linfield Mill de la Ulster Spinning Company, en Sandy Row, al sur de Belfast. Jugó primero en el Meadow, detrás de la fábrica, desde 1889 en Ulsterville Avenue y desde 1897 en Myrtlefield, Balmoral.",
+          "Fue miembro fundador de la Irish League en 1890 y ganó su primer título en 1890-91. Windsor Park, cuyo terreno se compró el 1 de octubre de 1904, se inauguró con un amistoso el 29 de agosto de 1905. El Linfield ganó siete trofeos en 1921-22, el triplete en 1922-23 y seis ligas seguidas de 1981-82 a 1986-87.",
+          "En 1948 la violencia del Boxing Day contra el Belfast Celtic en Windsor Park llevó al Celtic a dejar la liga al año siguiente. El Linfield debutó en la Copa de Europa en 1959, llegó a cuartos de final en 1966-67 y en 2001-02 ganó la Copa de Irlanda y la Copa de la Liga."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Linfield_F.C.",
+          "https://en.wikipedia.org/wiki/Irish_Cup"
+        ]
+      }
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linfield_F.C.",
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ]
+  }
+]

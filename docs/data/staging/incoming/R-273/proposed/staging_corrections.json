@@ -1,0 +1,43 @@
+[
+  {
+    "kind": "club",
+    "id": "glentoran",
+    "field": "notes",
+    "old": "Founded 1882 in East Belfast; Harland and Wolff shipyard workers. Limited company 1889. League founder member; 5th in 1890-91, 4th in 1891-92 (81 goals); fined GBP 15 for refusing a fixture v Distillery.",
+    "new": "Founded 1882 in East Belfast; Harland and Wolff shipyard workers. Limited company 1889. League founder member; 5th in 1890-91, 4th in 1891-92 (81 goals); fined GBP 15 for refusing a fixture v Distillery. R-273: moved Ormeau Park 1882-86, Westbourne 1886-92, the Oval from 1892; limited company 1889 (Pirrie, Wolff); nicknames The Glens, Cock and Hens; first league title 1894; 23 league titles per the club page; Vienna Cup 1914; never relegated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glentoran_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "cliftonville",
+    "field": "notes",
+    "old": "Founded 20 September 1879 in north Belfast by John McAlery. Irish Cup winners 1883; at Solitude from 1890; played under electric light in 1891; County Antrim Shield 1891-92. League founder member; 4th in 1890-91, 5th in 1891-92.",
+    "new": "Founded 20 September 1879 in north Belfast by John McAlery. Irish Cup winners 1883; at Solitude from 1890; played under electric light in 1891; County Antrim Shield 1891-92. League founder member; 4th in 1890-91, 5th in 1891-92. R-273: first recorded game 29 September 1879 (lost 2-1 to Quidnunces); lost the first Irish Cup final 1-0 to Moyola Park 9 April 1881; Irish League inaugural meeting 14 March 1890 (M. McNeice, first president); league titles 1905-06 (shared), 1909-10, 1997-98; Irish Cup 1882-83, 1887-88, 1896-97, 1899-1900, 1900-01, 1906-07, 1908-09, 1978-79; Solitude capacity 6,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C.",
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "belfast-celtic",
+    "field": "notes",
+    "old": "Founded 1891 in Belfast simply as Celtic, after Glasgow's Celtic; became Belfast Celtic only on incorporation in 1901. Irish Junior League titles 1893-94, 1894-95, 1895-96; County Antrim Shield 1894-95 (3-1 v Distillery); Irish League member from 1896-97 (6th of 6 in 1896-97; 4th 1897-98; 5th 1898-99); first Irish League title 1899-1900 (13 points, ahead of Linfield on 12). Founders not named by the page. The league tables call the club Celtic; it is not the Glasgow `celtic`. Colours before 1901 not described.",
+    "new": "Founded 1891 in Belfast simply as Celtic, after Glasgow's Celtic; became Belfast Celtic only on incorporation in 1901. Irish Junior League titles 1893-94, 1894-95, 1895-96; County Antrim Shield 1894-95 (3-1 v Distillery); Irish League member from 1896-97 (6th of 6 in 1896-97; 4th 1897-98; 5th 1898-99); first Irish League title 1899-1900 (13 points, ahead of Linfield on 12). Founders not named by the page. The league tables call the club Celtic; it is not the Glasgow `celtic`. Colours before 1901 not described. R-273: 14 league titles (1899-1900 to 1947-48) and 8 Irish Cups (1917-18 to 1946-47); left the league after the Windsor Park riot of 27 December 1948 (final league match 21 April 1949); dissolved 1960; nicknames The Celts, The Grand Old Team; Sport and Leisure Swifts revived the name with IFA consent in 2019.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+    ]
+  },
+  {
+    "kind": "club",
+    "id": "distillery",
+    "field": "notes",
+    "old": "Founded November 1880 by members of the V.R. Distillery Cricket Club (Dunville's whiskey distillery, Belfast) to stay active in winter. First Irish Cup 1883-84. League founder member; 3rd in 1890-91; in 1891-92 fined GBP 10 and docked 2 points for an ineligible player v Linfield. Lisburn Distillery from 1999.",
+    "new": "Founded November 1880 by members of the V.R. Distillery Cricket Club (Dunville's whiskey distillery, Belfast) to stay active in winter. First Irish Cup 1883-84. League founder member; 3rd in 1890-91; in 1891-92 fined GBP 10 and docked 2 points for an ineligible player v Linfield. Lisburn Distillery from 1999. R-273: grounds Daisy Hill 1880-82, Broadway 1882-87, Grosvenor Park 1887-1920 and 1927-71, York Park 1922-27, New Grosvenor Stadium (Ballyskeagh) from 1980; league titles 1895-96, 1898-99, 1900-01, 1902-03, 1905-06 (shared), 1962-63; 12 Irish Cups (1883-84 to 1970-71); Lisburn Distillery from 1999.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ]
+  }
+]
