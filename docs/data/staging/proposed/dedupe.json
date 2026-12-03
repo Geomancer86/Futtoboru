@@ -11160,5 +11160,203 @@
     ],
     "notes": "R-429: one man. Both ids cite the Wikipedia article Bernard_Pumfrey (born May 1873; Small Heath full back 1892-94, Gainsborough Trinity 1894-1901); the Small Heath 1893-94 page prints him once.",
     "applied": true
+  },
+  {
+    "keep": "di-jones-1867",
+    "drop": "di-jones-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Di_Jones"
+    ],
+    "notes": "R-436: one man. Wikipedia Di Jones (David Jones, b. 1867): Bolton Wanderers 1888-98, Manchester City 1898-1902, Wales 1888-1900, d. 27 Aug 1902; di-jones-1867 is the Bolton man (core, b. 1867-02-11), di-jones-1865 the 1898-1902 Manchester City (staged as ardwick) squad entries of the same page. No other Di Jones on the page.",
+    "applied": true
+  },
+  {
+    "keep": "robert-crone-1870",
+    "drop": "bob-crone-1870",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Crone"
+    ],
+    "notes": "R-436: one man. Wikipedia Bob Crone (Robert Crone, b. 4 Jan 1870 Belfast; Distillery 1886-89, Glentoran 1889-90, Middlesbrough 1890-91, West Bromwich Albion 1891-94, Burton Swifts 1894-95, Notts County 1895-97; Ireland 1889-90); same birth date on both records, the Ireland caps are on robert-crone-1870.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-hannah-1868",
+    "drop": "james-hannah-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hannah"
+    ],
+    "notes": "R-436: one man. Wikipedia Jimmy Hannah (James Hannah, b. 17 Mar 1869; Third Lanark 1888-89 and 1897-99, Sunderland Albion 1889-91, Sunderland 1891-97; 1 Scotland cap 15 Apr 1889). Both records carry 1869-03-17; james-hannah-1865 holds the 1897-99 Third Lanark entries (London Hearts, Dec 1897).",
+    "applied": true
+  },
+  {
+    "keep": "fred-geary-1868",
+    "drop": "fred-geary-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Geary"
+    ],
+    "squads": [
+      {
+        "season": "1893-94",
+        "club": "everton"
+      },
+      {
+        "season": "1894-95",
+        "club": "everton"
+      }
+    ],
+    "notes": "R-436: one man. Wikipedia Fred Geary (b. 23 Jan 1868 Hyson Green; Notts Rangers 1888-89, Everton 1889-95, Liverpool 1895-96). Both records carry 1868-01-23; both are in the Everton 1893-95 squads (twice in one squad).",
+    "applied": true
+  },
+  {
+    "keep": "alf-milward-1865",
+    "drop": "alf-milward-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Milward"
+    ],
+    "squads": [
+      {
+        "season": "1893-94",
+        "club": "everton"
+      },
+      {
+        "season": "1894-95",
+        "club": "everton"
+      },
+      {
+        "season": "1895-96",
+        "club": "everton"
+      },
+      {
+        "season": "1896-97",
+        "club": "everton"
+      }
+    ],
+    "notes": "R-436: one man. Wikipedia Alf Milward (b. 12 Sep 1870 Great Marlow; Everton 1888-97, New Brighton Tower 1897-99, Southampton 1899-1901). Both records carry 1870-09-12; the -2 id came from the Southampton 1899-1900 page and sits in the Everton 1893-97 squads beside the base id.",
+    "applied": true
+  },
+  {
+    "keep": "edgar-chadwick-1869",
+    "drop": "edgar-chadwick-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    ],
+    "squads": [
+      {
+        "season": "1893-94",
+        "club": "everton"
+      },
+      {
+        "season": "1894-95",
+        "club": "everton"
+      },
+      {
+        "season": "1895-96",
+        "club": "everton"
+      },
+      {
+        "season": "1896-97",
+        "club": "everton"
+      }
+    ],
+    "notes": "R-436: one man. Wikipedia Edgar Chadwick (b. 14 Jun 1869 Blackburn; Everton 1888-99, Burnley 1899-1900, Southampton 1900-02, Liverpool 1902-04, Blackpool 1904-05). Both records carry 1869-06-14; the 1865 id came from the Southampton 1900-01 and Blackpool 1904-05 pages and sits in the Everton 1893-97 squads beside the base id.",
+    "applied": true
+  },
+  {
+    "keep": "tommy-clare-1865",
+    "drop": "tommy-clare-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Clare"
+    ],
+    "notes": "R-436: one man. Wikipedia Tommy Clare (b. 12 Mar 1865 Congleton; Stoke 1883-97, Manchester City 1897-98, Burslem Port Vale 1898-1901). Both records carry 1865-03-12; tommy-clare-1865 is the Stoke man (core), -2 the Manchester City 1897-98 and Port Vale 1898-1901 entries (already holds the merged -3).",
+    "applied": true
+  },
+  {
+    "keep": "billy-lewis-1864",
+    "drop": "billy-lewis-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Lewis_(footballer,_born_1864)"
+    ],
+    "notes": "R-436: one man. Wikipedia Billy Lewis (b. 1864 Bangor; Everton 1888, Crewe Alexandra 1889-92, Chester 1892-96, Manchester City 1896-97, Chester 1897-98; Wales). billy-lewis-1865 is the Welsh man in the 1896-97 Manchester City (ardwick) squad, born 1864 on the record. R-432 had called it a later man; the page places the Welsh Billy Lewis at City in 1896-97.",
+    "applied": true
+  },
+  {
+    "keep": "seth-powell-1862",
+    "drop": "seth-powell-1861",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seth_Powell"
+    ],
+    "notes": "R-436: Wikipedia Seth Powell (b. 1862 Cerney near Wrexham; Oswestry Town 1885-90, West Bromwich Albion 1890-92, Burton Swifts 1892-93; Wales 1885-92) matches seth-powell-1862 (WBA 1889-92) and seth-powell-1861 (Burton Swifts 1892-93, Wales), but the national-football-teams.com birth date of the 1861 id (30 Nov 1861) contradicts the page's 1862 and no page prints the day, so probable only. Keep id is the core one.",
+    "applied": false
+  },
+  {
+    "keep": "robert-roberts-1866",
+    "drop": "robert-roberts-crewe-alexandra-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
+    ],
+    "notes": "R-436: Wikipedia Robert Roberts (b. 1865 Rhosllannerchrugog, Welsh; West Bromwich Albion 1891 one app, Wrexham 1891-92, Crewe Alexandra 1892-94; Wales 7 Feb 1891 and 13 Mar 1893) fits both records (WBA 1890-91 and Crewe 1892-93 on robert-roberts-1866; Crewe 1893-94 on the club-suffixed id), but the page prints 1865 and the 1866 id carries 1866-08-06 from national-football-teams.com, so probable only. Keep id is the one with a printed day.",
+    "applied": false
+  },
+  {
+    "keep": "robert-roberts-1866",
+    "drop": "robert-roberts-1865-2",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1864)"
+    ],
+    "notes": "R-436: not the same man as robert-roberts-1866. robert-roberts-1865-2 (Lincoln City 1892-93, 'England' guessed) is the Welsh Bolton/Preston/Lincoln man bob-roberts-1864 per Wikipedia Robert Roberts (b. Jul 1864 Penycae; Bolton 1885-92, Preston 1892, Lincoln City 1892-93; Wales 1884-92); see the next row.",
+    "applied": false
+  },
+  {
+    "keep": "bob-roberts-1864",
+    "drop": "robert-roberts-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1864)"
+    ],
+    "notes": "R-436: Wikipedia Robert Roberts (b. Jul 1864 Penycae, Welsh; Bolton 1885-92, Preston North End 1892, Lincoln City 1892-93, 16 league apps) names the only Robert Roberts of Lincoln City 1892-93 (the staged id has 17 apps from the season page, birth only a placeholder, nationality guessed), so probable.",
+    "applied": false
+  },
+  {
+    "keep": "john-mcpherson-1863",
+    "drop": "john-mcpherson-1865",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1868)",
+      "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
+    ],
+    "notes": "R-436: two men, ids stay. Wikipedia: John McPherson b. 19 Jun 1868 Kilmarnock (Cowlairs, Rangers 1890-1902; 8 Scotland caps) = john-mcpherson-1865; John McPherson b. 1 Mar 1863 Motherwell (Hearts 1888-91, Nottingham Forest 1891-1901; 2 caps 1890-91) = john-mcpherson-1863. The article of the 1863 man says his 1890 cap was long credited to the 1868 man.",
+    "applied": false
+  },
+  {
+    "keep": "william-paul-1866",
+    "drop": "william-paul-1867",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Paul_(footballer)",
+      "https://en.wikipedia.org/wiki/William_Paul_(footballer,_born_1868)"
+    ],
+    "notes": "R-436: two men, ids stay. Wikipedia: Willie Paul b. 7 Feb 1866 Partick (Partick Thistle 1884-1901; 3 caps 1888-90) = william-paul-1866; William Paul b. 5 Aug 1868 Paisley (Dykebar, Paisley Academicals; 1 cap 1891) = william-paul-1867 (staged birth 1867-05 is an age estimate from London Hearts; the page prints 5 Aug 1868).",
+    "applied": false
+  },
+  {
+    "keep": "robert-smellie-1867",
+    "drop": "robert-smellie-1865",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
+    ],
+    "notes": "R-436: not merged. Wikipedia Bob Smellie (b. 22 Dec 1867 Blantyre; Queen's Park 1885-95, Motherwell 1895, St Bernard's 1896; 6 caps 1887-93) names no Sunderland, Clyde or Walsall spell and says his career was sometimes confused with Robert Smillie (Annbank, Sunderland, Walsall Town Swifts): the Sunderland 1892-93 squad entry of robert-smellie-1867 and robert-smellie-walsall-1865 look like Smillie. No page ties robert-smellie-1865 (Clyde 1896-97) to him either.",
+    "applied": false
   }
 ]

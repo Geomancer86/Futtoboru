@@ -14028,9 +14028,11 @@
       "https://www.londonhearts.com/scotland/games/18890309.html",
       "https://www.londonhearts.com/scotland/games/18900329.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.wikidata.org/wiki/Q4932171",
+      "https://en.wikipedia.org/wiki/Bob_Crone"
     ],
-    "notes": "Full name as sourced: Robert Crone. Clubs named in the cap sources: Distillery, Lisburn Distillery. Ireland caps in the 1888-92 Home Championship (3): 9 Mar 1889 v Scotland (0-7, Glasgow); 15 Mar 1890 v England (1-9, Belfast); 29 Mar 1890 v Scotland (1-4, Belfast). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked). Birth date from englandfootballonline."
+    "notes": "Full name as sourced: Robert Crone. Clubs named in the cap sources: Distillery, Lisburn Distillery. Ireland caps in the 1888-92 Home Championship (3): 9 Mar 1889 v Scotland (0-7, Glasgow); 15 Mar 1890 v England (1-9, Belfast); 29 Mar 1890 v Scotland (1-4, Belfast). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked). Birth date from englandfootballonline. Merged duplicate bob-crone-1870. Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
   {
     "id": "robert-morrison-1869",
@@ -29262,19 +29264,6 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
-    "id": "fred-geary-1865",
-    "firstName": "Fred",
-    "lastName": "Geary",
-    "born": "1868-01-23",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189704241.html",
-      "https://en.wikipedia.org/wiki/Fred_Geary"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (born Hyson Green, Nottingham; Liverpool from 1895-96 (page: last Liverpool match Sep 1898)); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: fred-geary-1868. Country is the club's (not sourced; many of these men were Scots)."
-  },
-  {
     "id": "alex-thomson-1865-2",
     "firstName": "Alex",
     "lastName": "Thomson",
@@ -30219,19 +30208,6 @@
       "https://londonhearts.com/scores/games/189712111.html"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
-  },
-  {
-    "id": "james-hannah-1865",
-    "firstName": "James",
-    "lastName": "Hannah",
-    "born": "1869-03-17",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189712111.html",
-      "https://en.wikipedia.org/wiki/Jimmy_Hannah"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: jimmy-hannah-1868."
   },
   {
     "id": "bobby-atherton-1865-2",
@@ -40482,19 +40458,6 @@
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "billy-lewis-1865",
-    "firstName": "Billy",
-    "lastName": "Lewis",
-    "born": "1864",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Billy_Lewis_(footballer,_born_1864)"
-    ],
-    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (bill-lewis-1865, billy-lewis-1864, william-lewis-1865)."
-  },
-  {
     "id": "tom-mcconnell-1865",
     "firstName": "Tom",
     "lastName": "McConnell",
@@ -47881,20 +47844,6 @@
     "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality not given on the page, club country used."
   },
   {
-    "id": "tommy-clare-1865-2",
-    "firstName": "Tommy",
-    "lastName": "Clare",
-    "born": "1865-03-12",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Tommy_Clare",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
-    ],
-    "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged at other clubs, not merged (tommy-clare-1865). Merged duplicate tommy-clare-1865-3. R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): tommy-clare-1865-2, tommy-clare-1865. Position: full back."
-  },
-  {
     "id": "stuart-munn-1865",
     "firstName": "Stuart",
     "lastName": "Munn",
@@ -49077,19 +49026,6 @@
       "https://en.wikipedia.org/wiki/Billy_Howden"
     ],
     "notes": "R-68: name as printed on the Wikipedia page (1899%E2%80%931900_Rangers_F.C._season) for rangers; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
-  },
-  {
-    "id": "di-jones-1865",
-    "firstName": "Di",
-    "lastName": "Jones",
-    "born": "1867",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Di_Jones"
-    ],
-    "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). Nationality from the page flag. Same name staged elsewhere (not merged, other club): di-jones-1867."
   },
   {
     "id": "bill-smith-1865",
@@ -50888,19 +50824,6 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (peter-meechan-1865)."
-  },
-  {
-    "id": "alf-milward-1865-2",
-    "firstName": "Alf",
-    "lastName": "Milward",
-    "born": "1870-09-12",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/Alf_Milward"
-    ],
-    "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (alf-milward-1865)."
   },
   {
     "id": "victor-smith-1865",
@@ -54099,20 +54022,6 @@
       "https://en.wikipedia.org/wiki/Arthur_Blackburn_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
-  },
-  {
-    "id": "edgar-chadwick-1865",
-    "firstName": "Edgar",
-    "lastName": "Chadwick",
-    "born": "1869-06-14",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/Edgar_Chadwick",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
-    ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate edgar-chadwick-1865-2. R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
   {
     "id": "fred-harrison-1865",
@@ -326062,19 +325971,6 @@
       "https://www.wikidata.org/wiki/Q10552265"
     ],
     "notes": "Birth date and club years from Wikidata Q10552265 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
-  },
-  {
-    "id": "bob-crone-1870",
-    "firstName": "Bob",
-    "lastName": "Crone",
-    "born": "1870-01-04",
-    "country": "ireland",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q4932171",
-      "https://en.wikipedia.org/wiki/Bob_Crone"
-    ],
-    "notes": "Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
   {
     "id": "henry-boyd-1868",

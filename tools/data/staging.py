@@ -95,14 +95,14 @@ def key_of(rec):
 
 
 def merge_record(top: dict, inc: dict, squad: bool = False) -> tuple[dict, bool]:
-    """(merged record, differs). The top-level record wins; sources (and squad players) are unioned."""
+    """(merged record, differs). The top-level record wins; sources (and squad players and moves) are unioned."""
     out = copy.deepcopy(top)
     differs = False
     for k, v in inc.items():
         if k == "sources":
             out["sources"] = union(out.get("sources", []), v)
-        elif k == "players" and squad:
-            out["players"] = union(out.get("players", []), v)
+        elif k in ("players", "moves") and squad:
+            out[k] = union(out.get(k, []), v)
         elif k == "notes":
             old = out.get("notes")
             if not old:

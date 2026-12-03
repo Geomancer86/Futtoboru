@@ -12,3 +12,10 @@
 Irish XIs: Ireland v Wales 27 Apr 1889 and 7 Feb 1891 NOT found (NI blog 022/026 print captains O.M. Stanfield / A. Crawford, referee Park (1889), Harrison, umpires Taylor and William Morrow (1891), scorers for 1891 Dalton 19, Stanfield 22/34/42/80, Gaffikin 60, Torrans 63; no XI; web search finds none; Belfast newspapers are not free). Irish clubs for 25 Feb 1893 and 8 Feb 1890: `proposed/international_caps_irish_clubs_R-436.json` (22 rows) from the national-football-teams.com Ireland year pages (rosters per year, not match line-ups: secondary, matched by name; e.g. Robert Stewart St. Columb's Court in 1890 v Cliftonville in 1893).
 
 Next: Irish club sites / Linfield and Distillery histories for the two missing XIs; Smillie squad fix.
+
+## Fold (R-436, 2026-12-03)
+- `incoming/R-436/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/international_caps_irish_clubs_R-436.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

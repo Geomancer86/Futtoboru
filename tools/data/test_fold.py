@@ -170,3 +170,14 @@ def test_staging_fold_subcommand_folds_and_deletes(staging):
     assert [p["id"] for p in get(staging, "people.json")] == ["cli-man-1860"]
     assert not (staging / "incoming").exists()
     assert st.main(["fold", "R-1", "--staging", str(staging)]) == 1  # the folder is gone
+
+
+def test_squad_moves_are_unioned_on_fold():
+    """R-434: a squad row that already has moves gains the incoming ones instead of keeping only the top-level list."""
+    old = {"club": "everton", "players": ["a"], "moves": [{"person": "a", "from": "bootle", "to": "everton"}]}
+    inc = {"club": "everton", "players": ["a", "b"],
+           "moves": [{"person": "a", "from": "bootle", "to": "everton"}, {"person": "b", "from": "derby", "to": "everton"}]}
+    merged, differs = fi.staging.merge_record(old, inc, squad=True)
+    assert merged["moves"] == inc["moves"]
+    assert merged["players"] == ["a", "b"]
+    assert not differs
