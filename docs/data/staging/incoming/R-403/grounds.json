@@ -1,0 +1,52 @@
+[
+ {
+  "id": "tonsberg-gressbane",
+  "name": "Tønsberg Gressbane",
+  "description": "Ground of Eik-Tønsberg in Tønsberg, Norway.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eik-T%C3%B8nsberg"
+  ],
+  "notes": "R-403: Capacity 5,600 as the club page prints it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5600
+ },
+ {
+  "id": "old-barn-way-southwick",
+  "name": "Old Barn Way",
+  "description": "Ground of Southwick F.C. in Southwick, West Sussex.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Southwick_F.C."
+  ],
+  "notes": "R-403: Capacity printed as 1,950 standing plus 50 seated (no single total printed); coordinates printed 50 50 03.64 N, 0 13 33.28 W; opening year not printed; the club lost the ground lease in 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sportanlage-felsen-halle",
+  "name": "Sportanlage Felsen",
+  "description": "Felsensportplatz of Turbine Halle (Wacker Halle) in Halle (Saale).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wacker_Halle"
+  ],
+  "notes": "R-403: Capacity 1,000 (about 70 seated) today; 12,000 at its peak before stands were removed in 1999; opening year and coordinates not printed. The club played at Kurt-Wabbel-Stadion 1936-1954 (peak capacity 35,000). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 1000
+ },
+ {
+  "id": "spanjaardslaan-haarlem",
+  "name": "Spanjaardslaan",
+  "description": "Ground of Koninklijke HFC in Haarlem.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Koninklijke_HFC"
+  ],
+  "notes": "R-403: Capacity 1,000; in use by the club since 1899 (earlier De Koekamp); coordinates printed 52 21 49.7 N, 4 37 22.4 E (52.363806, 4.622889). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 1000,
+  "opened": 1899
+ },
+ {
+  "id": "stadion-am-zoo-wuppertal",
+  "name": "Stadion am Zoo",
+  "description": "Ground of Wuppertaler SV in Wuppertal.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuppertaler_SV"
+  ],
+  "notes": "R-403: Capacity 23,067 as the page prints it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 23067
+ }
+]
