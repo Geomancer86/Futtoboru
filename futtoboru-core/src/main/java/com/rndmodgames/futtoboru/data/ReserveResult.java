@@ -1,0 +1,60 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * RES-01: one match of a club's second eleven, kept on the club ({@link Club#getReserveResults()}, the last few only):
+ * the day, the other club (its second eleven), whether at home, the score from this club's side and who played.
+ * Plain state, optional in saves.
+ */
+public class ReserveResult implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private LocalDateTime date;
+    private Long opponentId;
+    private boolean home;
+    private int goalsFor;
+    private int goalsAgainst;
+    private List<Long> playerIds = new ArrayList<>();
+
+    public ReserveResult() {
+    }
+
+    public ReserveResult(LocalDateTime date, Long opponentId, boolean home, int goalsFor, int goalsAgainst,
+            List<Long> playerIds) {
+        this.date = date;
+        this.opponentId = opponentId;
+        this.home = home;
+        this.goalsFor = goalsFor;
+        this.goalsAgainst = goalsAgainst;
+        this.playerIds = playerIds != null ? new ArrayList<>(playerIds) : new ArrayList<>();
+    }
+
+    public LocalDateTime getDate() {
+        return date;
+    }
+
+    public Long getOpponentId() {
+        return opponentId;
+    }
+
+    public boolean isHome() {
+        return home;
+    }
+
+    public int getGoalsFor() {
+        return goalsFor;
+    }
+
+    public int getGoalsAgainst() {
+        return goalsAgainst;
+    }
+
+    public List<Long> getPlayerIds() {
+        return playerIds;
+    }
+}

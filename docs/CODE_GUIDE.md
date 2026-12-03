@@ -127,7 +127,7 @@ Stream names contain what makes the draw unique (club, day). Same seed = same ga
 | Fixtures, competitions | `engine/AuthorityManager`, `engine/ScriptsManager`, `engine/temporal/CompetitionScheduler`, `engine/cup/` |
 | League tables | `engine/simulation/LeagueStandingsManager` |
 | Friendlies | `engine/temporal/FriendlyArranger` |
-| Team selection | `engine/team/TeamSheets`, `TeamSelector` |
+| Team selection | `engine/team/TeamSheets`, `TeamSelector`, `SecondEleven` (RES-01 reserves); UI `tables/squad/TeamSheetEditor`, `SecondElevenCard` |
 | Match result | `engine/simulation/MatchSimulator`, `MatchResultRecorder`, `InstantMatchEngine` |
 | Match report | `engine/report/MatchReport` |
 | Era rules and events | `engine/era/`, `gamedata/core/era/` |

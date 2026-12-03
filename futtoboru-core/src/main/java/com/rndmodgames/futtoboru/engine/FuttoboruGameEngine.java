@@ -775,6 +775,21 @@ public class FuttoboruGameEngine {
         }
         LocalDateTime current = day.current;
         step("matches.apply", () -> finishMatches(day, outcomes));
+        // RES-01: on a Saturday every club's second eleven plays its first eleven's opponent's, the ground reversed
+        step("reserves.play", () -> {
+            List<com.rndmodgames.futtoboru.engine.team.SecondEleven.Played> played =
+                    com.rndmodgames.futtoboru.engine.team.SecondEleven.playDay(gameInstance.getCurrentGame(),
+                            current.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                            com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
+                                    gameInstance.getSession().database()));
+            Club mine = gameInstance.getCurrentGame().getCurrentClub();
+            for (com.rndmodgames.futtoboru.engine.team.SecondEleven.Played p : played) {
+                if (mine != null && (p.home() == mine || p.away() == mine)) {
+                    com.rndmodgames.futtoboru.engine.messages.InboxBudget.reservesPlayed(
+                            gameInstance.getCurrentGame(), current.toLocalDate());
+                }
+            }
+        });
 
 /**
          * Increment By Required Unit
