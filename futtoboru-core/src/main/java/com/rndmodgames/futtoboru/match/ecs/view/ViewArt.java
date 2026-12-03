@@ -53,13 +53,37 @@ public final class ViewArt implements Disposable {
         this.sprites = sprites;
     }
 
+    /** VIEW-DRAWCALLS: one big page keeps the actors' sheets together (few draw calls); 2048 where 4096 is not supported. */
+    static final int WIDE_PAGE = 4096;
+
+    /** The atlas page size for a GPU texture limit; a limit of 0 or less (unknown, no GL context) keeps the wide page. */
+    static int atlasPage(int maxTextureSize) {
+        return maxTextureSize > 0 && maxTextureSize < WIDE_PAGE ? RuntimeAtlas.PAGE : WIDE_PAGE;
+    }
+
+    private static int glMaxTextureSize() {
+        try {
+            if (com.badlogic.gdx.Gdx.gl == null) {
+                return 0;
+            }
+            java.nio.IntBuffer size = com.badlogic.gdx.utils.BufferUtils.newIntBuffer(16);
+            com.badlogic.gdx.Gdx.gl.glGetIntegerv(com.badlogic.gdx.graphics.GL20.GL_MAX_TEXTURE_SIZE, size);
+            return size.get(0);
+        } catch (RuntimeException | UnsatisfiedLinkError e) {
+            return 0;
+        }
+    }
+
     /** Generates and uploads everything (once; later calls are free). */
     public void load() {
         ArtGuard.check("match viewer art");
         if (atlas != null) {
             return;
         }
-        atlas = new RuntimeAtlas();
+        int page = atlasPage(glMaxTextureSize());
+        com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH, "ViewArt",
+                "match atlas page " + page + "x" + page);
+        atlas = new RuntimeAtlas(com.badlogic.gdx.graphics.Texture.TextureFilter.Nearest, page, page);
         white = atlas.white();
         pitchArt = new PitchArt(pitch, style);
         pitchRegion = upload(pitchArt.rgb, pitchArt.width, pitchArt.height);
