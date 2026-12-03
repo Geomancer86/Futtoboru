@@ -35,3 +35,14 @@ Files (`proposed/`): `era_money_R-418.json` (1 event row: the GBP 10 signing-on 
 1. Metcalf's blog and the Blue Correspondent pages past character 100,000 for September/October 1888 (prices and gates), months Dec 1888-Jan 1889.
 2. Club accounts for other clubs in local-history sites (Burnley, Stoke, Preston, Derby annual meetings in Wikipedia-cited papers).
 3. Retry playupliverpool balance-sheet pages (Everton 1891-92 table) after the rate-limit window.
+
+## Fold (R-418, 2026-12-03)
+- `incoming/R-418/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/era_money_R-418.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/gates_R-418.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)

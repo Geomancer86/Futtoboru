@@ -2414,5 +2414,38 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
     ]
+  },
+  {
+    "record": "core grounds/ewood-park",
+    "field": "annualRent",
+    "current": 250,
+    "proposed": 60,
+    "detail": "Wikipedia Ewood Park: in 1890 Blackburn Rovers moved in 'signing a ten-year lease at an initial annual rent of £60'. Core has 250, and the freehold was bought in 1893 for £2,500 (core description), so ownedByClub false only for 1890-93. Not read: the 1888-89 season page cited by core.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "core grounds/turf-moor",
+    "field": "annualRent",
+    "current": 200,
+    "proposed": 77,
+    "detail": "Wikipedia Turf Moor: in 1889 the club 'agreed to pay £77 per year' and 'increased their ticket prices from four to six pence' (1889). Core has 200, which core's own victoria-ground note already sets against 'Turf Moor GBP 77 (1889)'. Also on that page: 1885 800-seat wooden grandstand and standing for 5,000 at each end of the pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "record": "core grounds/anfield",
+    "field": "annualRent",
+    "current": 100,
+    "proposed": "150 in 1888-89, 250 in 1889-90 and 1890-91 (Everton's own accounts); 125 still owed at May 1892",
+    "detail": "Everton balance sheets: 'rent £150' (Liverpool Daily Post 7 Jun 1889, year to 31 May 1889), 'rent, £250' (Athletic News 9 Jun 1890), 'rent £250, 0s 0d' (Liverpool Mercury 9 May 1891), 'Due to Mr. John Houlding for rent, £125' (Liverpool Mercury 14 May 1892). Core description says rent rose from 100 (1888) to 240 (1891): the accounts print 150 and 250 as the sums charged for those years. Re-check which year the 100/240 come from before changing.",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/june1889.html",
+      "https://bluecorrespondent.co.uk/1889-90/june1890.html",
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html",
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ]
   }
 ]
