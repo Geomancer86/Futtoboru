@@ -1196,5 +1196,1142 @@
       "https://en.wikipedia.org/wiki/2025_UEFA_Nations_League_final"
     ],
     "notes": "R-317: UEFA Nations League 2024-25 final: Portugal 2-2 Spain after extra time; Portugal won 5-3 on penalties. 8 Jun 2025, kick-off 21:00 (UTC+2), Allianz Arena (Munich Football Arena), Munich, attendance 65,852, referee Sandro Schärer (Switzerland); the page prints no half-time line; no goals in extra time. Goals: Martín Zubimendi 21', Mikel Oyarzabal 45' (Spain); Nuno Mendes 26', Cristiano Ronaldo 61' (Portugal). Penalty shoot-out: Portugal Gonçalo Ramos, Vitinha, Bruno Fernandes, Nuno Mendes, Rúben Neves all scored; Spain Mikel Merino, Álex Baena, Isco scored, Álvaro Morata missed (saved by Diogo Costa). Cards: Portugal Gonçalo Inácio 19', Pedro Neto 82', Nuno Mendes 100'; Spain Fabián Ruiz 33', Robin Le Normand 90+1', Álex Baena 100', Pedro Porro 110'. Man of the match: Nuno Mendes. The page lists only the substitutes who came on. Portugal XI (manager Roberto Martínez; captain Cristiano Ronaldo): Diogo Costa, João Neves, Rúben Dias, Gonçalo Inácio, Nuno Mendes, Bernardo Silva, Vitinha, Pedro Neto, Bruno Fernandes, Francisco Conceição, Cristiano Ronaldo. Substitutes used: Nélson Semedo (46'), Rúben Neves (46'), Renato Veiga (74'), Rafael Leão (74'), Gonçalo Ramos (88'), Diogo Jota (106'); pairings: the 46' pair for João Neves and Francisco Conceição, the 74' pair for Gonçalo Inácio and Bernardo Silva, Gonçalo Ramos for Cristiano Ronaldo (88'), Diogo Jota for Pedro Neto (106'), as printed without the order within each pair. Spain XI (manager Luis de la Fuente; captain Unai Simón): Unai Simón, Óscar Mingueza, Robin Le Normand, Dean Huijsen, Marc Cucurella, Pedri, Martín Zubimendi, Fabián Ruiz, Lamine Yamal, Mikel Oyarzabal, Nico Williams. Substitutes used: Isco (75'), Mikel Merino (75'), Pedro Porro (92'), Álex Baena (92'), Yéremy Pino (106', for Lamine Yamal), Álvaro Morata (111', for Mikel Oyarzabal); the 75' pair is not paired on the page (Pedri and Fabián Ruiz went off), nor the 92' pair (Mingueza and Nico Williams went off). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240623-euro-2024-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-23",
+    "effective": "2024-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "hungary",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240623-euro-2024-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_A"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group A (a group with a British club (Scotland): only the 3 matches between the others are staged, no table): 15 June 2024: Hungary 1-3 Switzerland | 19 June 2024: Germany 2-0 Hungary | 23 June 2024: Switzerland 1-1 Germany. Group A table is not staged because Scotland is in it; the page's printed table (Germany, Switzerland, Hungary, Scotland) is not copied. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240624-euro-2024-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-24",
+    "effective": "2024-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "croatia",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240624-euro-2024-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_B"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group B: all 6 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Spain, Italy, Croatia, Albania. 15 June 2024: Spain 3-0 Croatia | 15 June 2024: Italy 2-1 Albania | 19 June 2024: Croatia 2-2 Albania | 20 June 2024: Spain 1-0 Italy | 24 June 2024: Albania 0-1 Spain | 24 June 2024: Croatia 1-1 Italy. Final table (printed): Spain 3 3 0 0 5 0 9; Italy 3 1 1 1 3 3 4; Croatia 3 0 2 1 3 6 2; Albania 3 0 1 2 3 5 1. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240625-euro-2024-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-25",
+    "effective": "2024-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "serbia",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240625-euro-2024-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_C"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group C (a group with a British club (England): only the 3 matches between the others are staged, no table): 16 June 2024: Slovenia 1-1 Denmark | 20 June 2024: Slovenia 1-1 Serbia | 25 June 2024: Denmark 0-0 Serbia. Group C table is not staged because England is in it. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240625-euro-2024-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-25",
+    "effective": "2024-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france",
+        "netherlands",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240625-euro-2024-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_D"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group D: all 6 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Austria, France, Netherlands, Poland. 16 June 2024: Poland 1-2 Netherlands | 17 June 2024: Austria 0-1 France | 21 June 2024: Poland 1-3 Austria | 21 June 2024: Netherlands 0-0 France | 25 June 2024: Netherlands 2-3 Austria | 25 June 2024: France 1-1 Poland. Final table (printed): Austria 3 2 0 1 6 4 6; France 3 1 2 0 2 1 5; Netherlands 3 1 1 1 4 4 4; Poland 3 0 1 2 3 6 1. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240626-euro-2024-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-26",
+    "effective": "2024-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "romania",
+        "slovakia",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240626-euro-2024-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_E"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group E: all 6 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Romania, Belgium, Slovakia, Ukraine. 17 June 2024: Romania 3-0 Ukraine | 17 June 2024: Belgium 0-1 Slovakia | 21 June 2024: Slovakia 1-2 Ukraine | 22 June 2024: Belgium 2-0 Romania | 26 June 2024: Slovakia 1-1 Romania | 26 June 2024: Ukraine 0-0 Belgium. Final table (printed): Romania 3 1 1 1 4 3 4; Belgium 3 1 1 1 2 1 4; Slovakia 3 1 1 1 3 3 4; Ukraine 3 1 1 1 2 4 4. Printed order Romania, Belgium, Slovakia, Ukraine: four teams on 4 points, ranked by the page's tie-break (not recomputed here). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240626-euro-2024-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-26",
+    "effective": "2024-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "georgia",
+        "portugal",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240626-euro-2024-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_F"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals group F: all 6 matches; final table as printed recomputed in code (P, W, D, L, GF, GA, Pts): every row equal. Printed order: Portugal, Turkey, Georgia, Czech Republic. 18 June 2024: Turkey 3-1 Georgia | 18 June 2024: Portugal 2-1 Czech Republic | 22 June 2024: Georgia 1-1 Czech Republic | 22 June 2024: Turkey 0-3 Portugal | 26 June 2024: Georgia 2-0 Portugal | 26 June 2024: Czech Republic 1-2 Turkey. Final table (printed): Portugal 3 2 0 1 5 3 6; Turkey 3 2 0 1 5 5 6; Georgia 3 1 1 1 4 4 4; Czech Republic 3 0 1 2 3 5 1. Portugal and Turkey level on 6 points: the page ranks Portugal first on goal difference; Portugal's 3-0 win over Turkey is noted on the page as the head-to-head result. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240702-euro-2024-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-02",
+    "effective": "2024-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "denmark",
+        "france",
+        "georgia",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "romania",
+        "slovenia",
+        "spain",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240702-euro-2024-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals, round of 16: 7 ties staged, 1 tie(s) with a British club skipped. 29 Jun 2024: Switzerland 2-0 Italy || 29 Jun 2024: Germany 2-0 Denmark || 30 Jun 2024: Spain 4-1 Georgia || 1 Jul 2024: France 1-0 Belgium || 1 Jul 2024: Portugal 0-0 Slovenia (a.e.t.; Portugal won 3-0 on penalties) || 2 Jul 2024: Romania 0-3 Netherlands || 2 Jul 2024: Austria 1-2 Turkey. Details as printed: Switzerland 2-0 Italy (Olympiastadion, Berlin; Freuler 37', Vargas 46'); Germany 2-0 Denmark (Westfalenstadion, Dortmund; Havertz 53' penalty, Musiala 68'; play suspended in the 35th minute for about 25 minutes because of thunderstorms and heavy rain, resumed 21:59); Spain 4-1 Georgia (RheinEnergieStadion, Cologne; Le Normand own goal 18', Rodri 39', Fabián 51', Williams 75', Olmo 83'); France 1-0 Belgium (Merkur Spiel-Arena, Düsseldorf; Vertonghen own goal 85'); Portugal 0-0 Slovenia a.e.t. (Waldstadion, Frankfurt; Portugal's penalties scored by Ronaldo, Fernandes and B. Silva, Slovenia's missed by Iličić, Balkovec and Verbič); Romania 0-3 Netherlands (Allianz Arena, Munich; Gakpo 20', Malen 83' and 90+3'); Austria 1-2 Turkey (Red Bull Arena, Leipzig; Gregoritsch 66' for Austria, Demiral 1' and 59' for Turkey). England 2-1 Slovakia (a.e.t.) is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240706-euro-2024-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-06",
+    "effective": "2024-07-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "netherlands",
+        "portugal",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240706-euro-2024-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals, quarter-finals: 3 ties staged, 1 tie(s) with a British club skipped. 5 Jul 2024: Spain 2-1 Germany (a.e.t.) || 5 Jul 2024: Portugal 0-0 France (a.e.t.; France won 5-3 on penalties) || 6 Jul 2024: Netherlands 2-1 Turkey. Details as printed: Spain 2-1 Germany a.e.t. (MHPArena, Stuttgart; Olmo 51', Merino 119' for Spain, Wirtz 89' for Germany); Portugal 0-0 France a.e.t. (Volksparkstadion, Hamburg; penalties: Portugal Ronaldo, B. Silva and Mendes scored, Félix missed; France Dembélé, Fofana, Koundé, Barcola and Hernandez scored); Netherlands 2-1 Turkey (Olympiastadion, Berlin; De Vrij 70' and Müldür 76' own goal for the Netherlands, Akaydin 35' for Turkey). England v Switzerland is not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240709-euro-2024-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-07-09",
+    "effective": "2024-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240709-euro-2024-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+    ],
+    "notes": "R-317: UEFA Euro 2024 finals, semi-finals: 1 ties staged, 1 tie(s) with a British club skipped. 9 Jul 2024: Spain 2-1 France. Spain 2-1 France (Allianz Arena, Munich; Yamal 21', Olmo 25' for Spain, Kolo Muani 9' for France). Netherlands v England is not staged; the final (Spain 2-1 England, Berlin, 14 Jul 2024) is already staged. The page states there was no third-place play-off. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231231-euro-2024-qualifying-group-e-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania",
+        "czech-republic",
+        "moldova",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231231-euro-2024-qualifying-group-e-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying"
+    ],
+    "notes": "R-317: UEFA Euro 2024 qualifying, group E final table as printed (club-less national sides; team P W D L GF GA Pts): Albania 8 4 3 1 12 4 15 ; Czech Republic 8 4 3 1 12 6 15 ; Poland 8 3 2 3 10 10 11 ; Moldova 8 2 4 2 7 10 10 ; Faroe Islands 8 0 2 6 2 13 2. Order as printed. Checked in code: P = W+D+L, Pts = 3W+D for every row, sum of goals for = sum of goals against, sum of wins = sum of losses: all equal. The individual match scores and the date of the last matchday were not read from the page (the effective date is a year placeholder, 31 Dec 2023). Groups with Scotland (A), the Republic of Ireland (B), England (C), Wales (D) and Northern Ireland (H) are not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231231-euro-2024-qualifying-group-f-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "estonia",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231231-euro-2024-qualifying-group-f-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying"
+    ],
+    "notes": "R-317: UEFA Euro 2024 qualifying, group F final table as printed (club-less national sides; team P W D L GF GA Pts): Belgium 8 6 2 0 22 4 20 ; Austria 8 6 1 1 17 7 19 ; Sweden 8 3 1 4 14 12 10 ; Azerbaijan 8 2 1 5 7 17 7 ; Estonia 8 0 1 7 2 22 1. Order as printed. Checked in code: P = W+D+L, Pts = 3W+D for every row, sum of goals for = sum of goals against, sum of wins = sum of losses: all equal. The individual match scores and the date of the last matchday were not read from the page (the effective date is a year placeholder, 31 Dec 2023). Groups with Scotland (A), the Republic of Ireland (B), England (C), Wales (D) and Northern Ireland (H) are not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231231-euro-2024-qualifying-group-g-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "hungary",
+        "lithuania",
+        "montenegro",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231231-euro-2024-qualifying-group-g-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying"
+    ],
+    "notes": "R-317: UEFA Euro 2024 qualifying, group G final table as printed (club-less national sides; team P W D L GF GA Pts): Hungary 8 5 3 0 16 7 18 ; Serbia 8 4 2 2 15 9 14 ; Montenegro 8 3 2 3 9 11 11 ; Lithuania 8 1 3 4 8 14 6 ; Bulgaria 8 0 4 4 7 14 4. Order as printed. Checked in code: P = W+D+L, Pts = 3W+D for every row, sum of goals for = sum of goals against, sum of wins = sum of losses: all equal. The individual match scores and the date of the last matchday were not read from the page (the effective date is a year placeholder, 31 Dec 2023). Groups with Scotland (A), the Republic of Ireland (B), England (C), Wales (D) and Northern Ireland (H) are not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231231-euro-2024-qualifying-group-i-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "andorra",
+        "belarus",
+        "israel",
+        "kosovo",
+        "romania",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231231-euro-2024-qualifying-group-i-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying"
+    ],
+    "notes": "R-317: UEFA Euro 2024 qualifying, group I final table as printed (club-less national sides; team P W D L GF GA Pts): Romania 10 6 4 0 16 5 22 ; Switzerland 10 4 5 1 22 11 17 ; Israel 10 4 3 3 11 11 15 ; Belarus 10 3 3 4 9 14 12 ; Kosovo 10 2 5 3 10 10 11 ; Andorra 10 0 2 8 3 20 2. Order as printed. Checked in code: P = W+D+L, Pts = 3W+D for every row, sum of goals for = sum of goals against, sum of wins = sum of losses: all equal. The individual match scores and the date of the last matchday were not read from the page (the effective date is a year placeholder, 31 Dec 2023). Groups with Scotland (A), the Republic of Ireland (B), England (C), Wales (D) and Northern Ireland (H) are not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20231231-euro-2024-qualifying-group-j-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "iceland",
+        "liechtenstein",
+        "luxembourg",
+        "portugal",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231231-euro-2024-qualifying-group-j-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_qualifying"
+    ],
+    "notes": "R-317: UEFA Euro 2024 qualifying, group J final table as printed (club-less national sides; team P W D L GF GA Pts): Portugal 10 10 0 0 36 2 30 ; Slovakia 10 7 1 2 17 8 22 ; Luxembourg 10 5 2 3 13 19 17 ; Iceland 10 3 1 6 17 16 10 ; Bosnia and Herzegovina 10 3 0 7 9 20 9 ; Liechtenstein 10 0 0 10 1 28 0. Order as printed. Checked in code: P = W+D+L, Pts = 3W+D for every row, sum of goals for = sum of goals against, sum of wins = sum of losses: all equal. The individual match scores and the date of the last matchday were not read from the page (the effective date is a year placeholder, 31 Dec 2023). Groups with Scotland (A), the Republic of Ireland (B), England (C), Wales (D) and Northern Ireland (H) are not staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230604-italy-serie-a-2022-23-champions-napoli",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-04",
+    "effective": "2023-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230604-italy-serie-a-2022-23-champions-napoli",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serie_A"
+    ],
+    "notes": "R-317: Serie A 2022-23 final table as printed (20 clubs; club P W D L GF GA Pts): Napoli 38 28 6 4 77 28 90 ; Lazio 38 22 8 8 60 30 74 ; Inter Milan 38 23 3 12 71 42 72 ; Milan 38 20 10 8 64 43 70 ; Atalanta 38 19 7 12 66 48 64 ; Roma 38 18 9 11 50 38 63 ; Juventus 38 22 6 10 56 33 62 ; Fiorentina 38 15 11 12 53 43 56 ; Bologna 38 14 12 12 53 49 54 ; Torino 38 14 11 13 42 41 53 ; Monza 38 14 10 14 48 52 52 ; Udinese 38 11 13 14 47 48 46 ; Sassuolo 38 12 9 17 47 61 45 ; Empoli 38 10 13 15 37 49 43 ; Salernitana 38 9 15 14 48 62 42 ; Lecce 38 8 12 18 33 46 36 ; Hellas Verona 38 7 10 21 31 59 31 ; Spezia 38 6 13 19 31 62 31 ; Cremonese 38 5 12 21 36 69 27 ; Sampdoria 38 3 10 25 24 71 19. Champions: Napoli. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Juventus 10), sum GF = sum GA, sum W = sum L, points in order: all equal. Juventus carry a 10-point deduction and are excluded from UEFA competitions (as printed). Spezia and Hellas Verona finished level on 31 points: Spezia lost the one-match tie-breaker 3-1 to Hellas Verona on 11 June 2023 and were relegated with Cremonese and Sampdoria. Last matchday 4 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230604-spain-la-liga-2022-23-champions-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-04",
+    "effective": "2023-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230604-spain-la-liga-2022-23-champions-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_La_Liga"
+    ],
+    "notes": "R-317: La Liga 2022-23 final table as printed (20 clubs; club P W D L GF GA Pts): Barcelona 38 28 4 6 70 20 88 ; Real Madrid 38 24 6 8 75 36 78 ; Atlético Madrid 38 23 8 7 70 33 77 ; Real Sociedad 38 21 8 9 51 35 71 ; Villarreal 38 19 7 12 59 40 64 ; Real Betis 38 17 9 12 46 41 60 ; Osasuna 38 15 8 15 37 42 53 ; Athletic Bilbao 38 14 9 15 47 43 51 ; Mallorca 38 14 8 16 37 43 50 ; Girona 38 13 10 15 58 55 49 ; Rayo Vallecano 38 13 10 15 45 53 49 ; Sevilla 38 13 10 15 47 54 49 ; Celta Vigo 38 11 10 17 43 53 43 ; Cádiz 38 10 12 16 30 53 42 ; Getafe 38 10 12 16 34 45 42 ; Valencia 38 11 9 18 42 45 42 ; Almería 38 11 8 19 49 65 41 ; Valladolid 38 11 7 20 33 63 40 ; Espanyol 38 8 13 17 52 69 37 ; Elche 38 5 10 23 30 67 25. Champions: Barcelona. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Girona, Rayo Vallecano and Sevilla level on 49 points (ordered by head-to-head points 8, 6, 1); Cádiz, Getafe and Valencia level on 42 (head-to-head points 8, 5, 3). Relegated: Valladolid, Espanyol, Elche. Barcelona's title was confirmed on 14 May 2023 with four matches to spare. Last matchday 4 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230527-germany-bundesliga-2022-23-champions-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-27",
+    "effective": "2023-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230527-germany-bundesliga-2022-23-champions-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Bundesliga"
+    ],
+    "notes": "R-317: Bundesliga 2022-23 final table as printed (18 clubs; club P W D L GF GA Pts): Bayern Munich 34 21 8 5 92 38 71 ; Borussia Dortmund 34 22 5 7 83 44 71 ; RB Leipzig 34 20 6 8 64 41 66 ; Union Berlin 34 18 8 8 51 38 62 ; SC Freiburg 34 17 8 9 51 44 59 ; Bayer Leverkusen 34 14 8 12 57 49 50 ; Eintracht Frankfurt 34 13 11 10 58 52 50 ; VfL Wolfsburg 34 13 10 11 57 48 49 ; Mainz 05 34 12 10 12 54 55 46 ; Borussia Mönchengladbach 34 11 10 13 52 55 43 ; 1. FC Köln 34 10 12 12 49 54 42 ; 1899 Hoffenheim 34 10 6 18 48 57 36 ; Werder Bremen 34 10 6 18 51 64 36 ; VfL Bochum 34 10 5 19 40 72 35 ; FC Augsburg 34 9 7 18 42 63 34 ; VfB Stuttgart 34 7 12 15 45 57 33 ; Schalke 04 34 7 10 17 35 71 31 ; Hertha BSC 34 7 8 19 42 69 29. Champions: Bayern Munich. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Bayern Munich and Borussia Dortmund level on 71 points (Bayern first as printed). Schalke 04 and Hertha BSC relegated; VfB Stuttgart (16th) won the relegation play-off against Hamburger SV 6-1 on aggregate. Last matchday 27 May 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230603-france-ligue-1-2022-23-champions-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-03",
+    "effective": "2023-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230603-france-ligue-1-2022-23-champions-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1"
+    ],
+    "notes": "R-317: Ligue 1 2022-23 final table as printed (20 clubs; club P W D L GF GA Pts): Paris Saint-Germain 38 27 4 7 89 40 85 ; Lens 38 25 9 4 68 29 84 ; Marseille 38 22 7 9 67 40 73 ; Rennes 38 21 5 12 69 39 68 ; Lille 38 19 10 9 65 44 67 ; Monaco 38 19 8 11 70 58 65 ; Lyon 38 18 8 12 65 47 62 ; Clermont 38 17 8 13 45 49 59 ; Nice 38 15 13 10 48 37 58 ; Lorient 38 15 10 13 52 53 55 ; Reims 38 12 15 11 45 45 51 ; Montpellier 38 15 5 18 65 62 50 ; Toulouse 38 13 9 16 51 57 48 ; Brest 38 11 11 16 44 54 44 ; Strasbourg 38 9 13 16 51 59 40 ; Nantes 38 7 15 16 37 55 36 ; Auxerre 38 8 11 19 35 63 35 ; Ajaccio 38 7 5 26 23 74 26 ; Troyes 38 4 12 22 45 81 24 ; Angers 38 4 6 28 33 81 18. Champions: Paris Saint-Germain. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Paris Saint-Germain clinched the title with a matchday to spare after a 1-1 draw at Strasbourg on 27 May. Relegated: Auxerre, Ajaccio, Troyes, Angers. Last matchday 3 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230528-netherlands-eredivisie-2022-23-champions-feyenoord",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-28",
+    "effective": "2023-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230528-netherlands-eredivisie-2022-23-champions-feyenoord",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Eredivisie"
+    ],
+    "notes": "R-317: Eredivisie 2022-23 final table as printed (18 clubs; club P W D L GF GA Pts): Feyenoord 34 25 7 2 81 30 82 ; PSV Eindhoven 34 23 6 5 89 40 75 ; Ajax 34 20 9 5 86 38 69 ; AZ 34 20 7 7 68 35 67 ; Twente 34 18 10 6 66 27 64 ; Sparta Rotterdam 34 17 8 9 60 37 59 ; Utrecht 34 15 9 10 55 50 54 ; Heerenveen 34 12 10 12 44 50 46 ; RKC Waalwijk 34 11 8 15 50 64 41 ; Vitesse 34 10 10 14 45 50 40 ; Go Ahead Eagles 34 10 10 14 46 56 40 ; NEC 34 8 15 11 42 45 39 ; Fortuna Sittard 34 10 6 18 39 62 36 ; Volendam 34 10 6 18 42 71 36 ; Excelsior 34 9 5 20 32 71 32 ; Emmen 34 6 10 18 33 65 28 ; Cambuur 34 5 4 25 26 69 19 ; Groningen 34 4 6 24 31 75 18. Champions: Feyenoord. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Feyenoord clinched the title in round 32 with a 3-0 win over Go Ahead Eagles at De Kuip on 14 May 2023. Cambuur and Groningen relegated; Emmen (16th) is marked relegated in the table and the infobox, the play-off result was not read. Last matchday 28 May 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230527-portugal-primeira-liga-2022-23-champions-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-27",
+    "effective": "2023-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230527-portugal-primeira-liga-2022-23-champions-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Primeira_Liga"
+    ],
+    "notes": "R-317: Primeira Liga 2022-23 final table as printed (18 clubs; club P W D L GF GA Pts): Benfica 34 28 3 3 82 20 87 ; Porto 34 27 4 3 73 22 85 ; Braga 34 25 3 6 75 30 78 ; Sporting CP 34 23 5 6 71 32 74 ; Arouca 34 15 9 10 36 37 54 ; Vitória de Guimarães 34 16 5 13 34 39 53 ; Chaves 34 12 10 12 35 40 46 ; Famalicão 34 13 5 16 39 47 44 ; Boavista 34 12 8 14 43 54 44 ; Casa Pia 34 11 8 15 31 40 41 ; Vizela 34 11 7 16 34 38 40 ; Rio Ave 34 10 10 14 36 43 40 ; Gil Vicente 34 10 7 17 32 41 37 ; Estoril 34 10 5 19 33 49 35 ; Portimonense 34 10 4 20 25 48 34 ; Marítimo 34 7 5 22 32 63 26 ; Paços de Ferreira 34 6 5 23 26 62 23 ; Santa Clara 34 5 7 22 26 58 22. Champions: Benfica. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Vizela ranked above Rio Ave on head-to-head points. Paços de Ferreira and Santa Clara relegated directly; Marítimo lost the relegation play-off to Estrela da Amadora 3-3 on aggregate (3-2 on penalties). Final matchday: Benfica 3-0 Santa Clara. Last matchday 27 May 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230604-belgium-belgian-pro-league-2022-23-champions-royal-antwerp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-04",
+    "effective": "2023-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230604-belgium-belgian-pro-league-2022-23-champions-royal-antwerp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Belgian_Pro_League"
+    ],
+    "notes": "R-317: Belgian Pro League 2022-23 final table as printed (18 clubs; club P W D L GF GA Pts): Genk 34 23 6 5 78 37 75 ; Union Saint-Gilloise 34 23 6 5 70 41 75 ; Royal Antwerp 34 22 6 6 59 26 72 ; Club Brugge 34 16 11 7 61 36 59 ; Gent 34 16 8 10 64 38 56 ; Standard Liège 34 16 7 11 58 45 55 ; Westerlo 34 14 9 11 61 53 51 ; Cercle Brugge 34 13 11 10 50 46 50 ; Charleroi 34 14 6 14 45 52 48 ; OH Leuven 34 13 9 12 56 48 48 ; Anderlecht 34 13 7 14 49 46 46 ; Sint-Truiden 34 11 9 14 37 40 42 ; Mechelen 34 11 7 16 49 63 40 ; Kortrijk 34 8 7 19 37 61 31 ; Eupen 34 7 7 20 40 75 28 ; Oostende 34 7 6 21 37 76 27 ; Zulte Waregem 34 6 9 19 50 78 27 ; Seraing 34 5 5 24 28 68 20. Champions: Royal Antwerp. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (34 matches); the title was decided in Play-off I with points halved and rounded up (Genk and Union SG started on 38, Antwerp on 36, Club Brugge on 30): Antwerp 6 3 2 1 10 8 47, Genk 6 2 2 2 10 10 46, Union SG 6 2 2 2 8 8 46, Club Brugge 6 2 0 4 10 12 36 (halved-points table, not checked against 3W+D). Play-off II: Gent 44, Cercle Brugge 36, Standard Liège 30, Westerlo 30. Relegated: Oostende, Zulte Waregem, Seraing. Last matchday 4 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230514-greece-super-league-greece-2022-23-champions-aek-athens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-14",
+    "effective": "2023-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230514-greece-super-league-greece-2022-23-champions-aek-athens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Super_League_Greece"
+    ],
+    "notes": "R-317: Super League Greece 2022-23 final table as printed (14 clubs; club P W D L GF GA Pts): Panathinaikos 26 19 4 3 38 12 61 ; AEK Athens 26 19 2 5 51 14 59 ; Olympiacos 26 16 8 2 53 14 56 ; PAOK 26 15 9 2 43 15 54 ; Aris 26 12 4 10 38 24 40 ; Volos 26 11 6 9 31 38 39 ; Panetolikos 26 7 8 11 26 38 29 ; Atromitos 26 7 8 11 25 29 29 ; OFI 26 6 8 12 23 34 26 ; Asteras Tripolis 26 4 13 9 19 30 25 ; PAS Giannina 26 4 11 11 24 41 23 ; Ionikos 26 4 6 16 16 42 18 ; Lamia 26 2 11 13 13 45 17 ; Levadiakos 26 3 8 15 14 38 17. Champions: AEK Athens. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (26 matches); the title was decided in the play-off round (carried-over points, not checked against 3W+D): AEK Athens 36 26 5 5 69 17 83 (champions), Panathinaikos 78, Olympiacos 73, PAOK 67, Aris 51, Volos 40. Panetolikos ranked above Atromitos and Lamia above Levadiakos on head-to-head points. Last matchday 14 May 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230607-turkey-super-lig-2022-23-champions-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-07",
+    "effective": "2023-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230607-turkey-super-lig-2022-23-champions-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_S%C3%BCper_Lig"
+    ],
+    "notes": "R-317: Süper Lig 2022-23 final table as printed (19 clubs; club P W D L GF GA Pts): Galatasaray 36 28 4 4 83 27 88 ; Fenerbahçe 36 25 5 6 87 42 80 ; Beşiktaş 36 23 9 4 78 36 78 ; Adana Demirspor 36 20 9 7 76 45 69 ; Başakşehir 36 18 8 10 54 37 62 ; Trabzonspor 36 17 6 13 64 54 57 ; Fatih Karagümrük 36 13 12 11 75 63 51 ; Konyaspor 36 12 15 9 49 41 51 ; Kayserispor 36 15 5 16 55 61 47 ; Kasımpaşa 36 12 7 17 45 61 43 ; Ankaragücü 36 12 6 18 43 53 42 ; İstanbulspor 36 12 5 19 47 63 41 ; Antalyaspor 36 11 8 17 46 55 41 ; Sivasspor 36 11 8 17 46 54 41 ; Alanyaspor 36 11 8 17 54 70 41 ; Giresunspor 36 10 10 16 42 60 40 ; Ümraniyespor 36 7 9 20 47 64 30 ; Gaziantep 36 6 7 23 31 72 25 ; Hatayspor 36 6 5 25 19 83 23. Champions: Galatasaray. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Kayserispor 3), sum GF = sum GA, sum W = sum L, points in order: all equal. Kayserispor were deducted 3 points by decision of the Turkish Federation. İstanbulspor, Antalyaspor, Sivasspor and Alanyaspor level on 41 points (ranked by head-to-head points 11, 10, 8, 4). Gaziantep and Hatayspor withdrew from the league on 12 February 2023 after the 2023 Turkey-Syria earthquake and were not relegated; Giresunspor and Ümraniyespor relegated. The last-match date is the season end date in the page's infobox (7 June 2023); Galatasaray clinched the title on 30 May 2023 with two games to spare. Last matchday 7 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230603-russia-russian-premier-league-2022-23-champions-zenit-saint-petersburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-03",
+    "effective": "2023-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230603-russia-russian-premier-league-2022-23-champions-zenit-saint-petersburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Russian_Premier_League"
+    ],
+    "notes": "R-317: Russian Premier League 2022-23 final table as printed (16 clubs; club P W D L GF GA Pts): Zenit Saint Petersburg 30 21 7 2 74 20 70 ; CSKA Moscow 30 17 7 6 56 27 58 ; Spartak Moscow 30 15 9 6 60 38 54 ; Rostov 30 15 8 7 48 44 53 ; Akhmat Grozny 30 15 5 10 51 39 50 ; Krasnodar 30 13 9 8 62 46 48 ; Orenburg 30 14 4 12 58 55 46 ; Lokomotiv Moscow 30 13 6 11 54 46 45 ; Dynamo Moscow 30 13 6 11 49 45 45 ; Sochi 30 11 5 14 37 54 38 ; Ural Yekaterinburg 30 10 6 14 33 45 36 ; Krylia Sovetov Samara 30 8 8 14 32 45 32 ; Pari Nizhny Novgorod 30 8 6 16 33 50 30 ; Fakel Voronezh 30 6 12 12 36 48 30 ; Khimki 30 4 6 20 25 67 18 ; Torpedo Moscow 30 3 4 23 22 61 13. Champions: Zenit Saint Petersburg. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. The final round was scheduled for 3 June 2023 (the page's statistics are correct as of that date). Khimki and Torpedo Moscow relegated; Pari Nizhny Novgorod and Fakel Voronezh in the play-offs. Last matchday 3 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230604-ukraine-ukrainian-premier-league-2022-23-champions-shakhtar-donetsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-04",
+    "effective": "2023-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230604-ukraine-ukrainian-premier-league-2022-23-champions-shakhtar-donetsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Ukrainian_Premier_League"
+    ],
+    "notes": "R-317: Ukrainian Premier League 2022-23 final table as printed (16 clubs; club P W D L GF GA Pts): Shakhtar Donetsk 30 22 6 2 69 21 72 ; Dnipro-1 30 21 4 5 61 27 67 ; Zorya Luhansk 30 20 4 6 61 34 64 ; Dynamo Kyiv 30 18 6 6 51 25 60 ; Vorskla Poltava 30 13 6 11 38 37 45 ; Oleksandriya 30 10 14 6 42 39 44 ; Kryvbas Kryvyi Rih 30 12 5 13 26 30 41 ; Mynai 30 9 9 12 25 30 36 ; Kolos Kovalivka 30 10 6 14 23 36 36 ; Chornomorets Odesa 30 9 8 13 35 40 35 ; Rukh Lviv 30 7 11 12 31 37 32 ; Metalist 1925 Kharkiv 30 6 14 10 23 42 32 ; Veres Rivne 30 8 7 15 35 45 31 ; Inhulets Petrove 30 8 7 15 22 34 31 ; Metalist Kharkiv 30 5 7 18 27 58 22 ; Lviv 30 3 4 23 18 52 13. Champions: Shakhtar Donetsk. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. The page gives conflicting end dates: the text says the season ended on 3 June 2023, the infobox 4 June 2023 (the infobox date is used). The relegation play-offs were held on 10 and 14 June 2023. Veres Rivne went to the play-off; Inhulets Petrove, Metalist Kharkiv and Lviv relegated. Last matchday 4 June 2023 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240602-italy-serie-a-2023-24-champions-inter-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-02",
+    "effective": "2024-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240602-italy-serie-a-2023-24-champions-inter-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serie_A"
+    ],
+    "notes": "R-317: Serie A 2023-24 final table as printed (20 clubs; club P W D L GF GA Pts): Inter Milan 38 29 7 2 89 22 94 ; Milan 38 22 9 7 76 49 75 ; Juventus 38 19 14 5 54 31 71 ; Atalanta 38 21 6 11 72 42 69 ; Bologna 38 18 14 6 54 32 68 ; Roma 38 18 9 11 65 46 63 ; Lazio 38 18 7 13 49 39 61 ; Fiorentina 38 17 9 12 61 46 60 ; Torino 38 13 14 11 36 36 53 ; Napoli 38 13 14 11 55 48 53 ; Genoa 38 12 13 13 45 45 49 ; Monza 38 11 12 15 39 51 45 ; Hellas Verona 38 9 11 18 38 51 38 ; Lecce 38 8 14 16 32 54 38 ; Udinese 38 6 19 13 37 53 37 ; Cagliari 38 8 12 18 42 68 36 ; Empoli 38 9 9 20 29 54 36 ; Frosinone 38 8 11 19 44 69 35 ; Sassuolo 38 7 9 22 43 75 30 ; Salernitana 38 2 11 25 32 81 17. Champions: Inter Milan. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Inter clinched the title with five matches left after a 2-1 win over Milan on 22 April 2024. Torino ranked above Napoli, Hellas Verona above Lecce and Cagliari above Empoli on head-to-head points. Relegated: Frosinone, Sassuolo, Salernitana. The last-match date is the season end date in the page's infobox. Last matchday 2 June 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240526-spain-la-liga-2023-24-champions-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-26",
+    "effective": "2024-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240526-spain-la-liga-2023-24-champions-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_La_Liga"
+    ],
+    "notes": "R-317: La Liga 2023-24 final table as printed (20 clubs; club P W D L GF GA Pts): Real Madrid 38 29 8 1 87 26 95 ; Barcelona 38 26 7 5 79 44 85 ; Girona 38 25 6 7 85 46 81 ; Atlético Madrid 38 24 4 10 70 43 76 ; Athletic Bilbao 38 19 11 8 61 37 68 ; Real Sociedad 38 16 12 10 51 39 60 ; Real Betis 38 14 15 9 48 45 57 ; Villarreal 38 14 11 13 65 65 53 ; Valencia 38 13 10 15 40 45 49 ; Alavés 38 12 10 16 36 46 46 ; Osasuna 38 12 9 17 45 56 45 ; Getafe 38 10 13 15 42 54 43 ; Celta Vigo 38 10 11 17 46 57 41 ; Sevilla 38 10 11 17 48 54 41 ; Mallorca 38 8 16 14 33 44 40 ; Las Palmas 38 10 10 18 33 47 40 ; Rayo Vallecano 38 8 14 16 29 48 38 ; Cádiz 38 6 15 17 26 55 33 ; Almería 38 3 12 23 43 75 21 ; Granada 38 4 9 25 38 79 21. Champions: Real Madrid. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Real Madrid's title was confirmed on 4 May 2024 with four matches to spare. Celta Vigo ranked above Sevilla and Mallorca above Las Palmas on head-to-head points; Almería ranked above Granada on goal difference. Relegated: Cádiz, Almería, Granada. The last-match date is the season end date in the page's infobox. Last matchday 26 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240518-germany-bundesliga-2023-24-champions-bayer-leverkusen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-18",
+    "effective": "2024-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240518-germany-bundesliga-2023-24-champions-bayer-leverkusen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bundesliga"
+    ],
+    "notes": "R-317: Bundesliga 2023-24 final table as printed (18 clubs; club P W D L GF GA Pts): Bayer Leverkusen 34 28 6 0 89 24 90 ; VfB Stuttgart 34 23 4 7 78 39 73 ; Bayern Munich 34 23 3 8 94 45 72 ; RB Leipzig 34 19 8 7 77 39 65 ; Borussia Dortmund 34 18 9 7 68 43 63 ; Eintracht Frankfurt 34 11 14 9 51 50 47 ; TSG Hoffenheim 34 13 7 14 66 66 46 ; 1. FC Heidenheim 34 10 12 12 50 55 42 ; Werder Bremen 34 11 9 14 48 54 42 ; SC Freiburg 34 11 9 14 45 58 42 ; FC Augsburg 34 10 9 15 50 60 39 ; VfL Wolfsburg 34 10 7 17 41 56 37 ; Mainz 05 34 7 14 13 39 51 35 ; Borussia Mönchengladbach 34 7 13 14 56 67 34 ; Union Berlin 34 9 6 19 33 58 33 ; VfL Bochum 34 7 12 15 42 74 33 ; 1. FC Köln 34 5 12 17 28 60 27 ; Darmstadt 98 34 3 8 23 30 86 17. Champions: Bayer Leverkusen. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Bayer Leverkusen unbeaten (28 wins, 6 draws, 0 defeats): their first Bundesliga title. No deductions printed. VfL Bochum (16th) won the relegation play-off; 1. FC Köln and Darmstadt 98 relegated. Last matchday 18 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240519-france-ligue-1-2023-24-champions-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-19",
+    "effective": "2024-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240519-france-ligue-1-2023-24-champions-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Ligue_1"
+    ],
+    "notes": "R-317: Ligue 1 2023-24 final table as printed (18 clubs; club P W D L GF GA Pts): Paris Saint-Germain 34 22 10 2 81 33 76 ; Monaco 34 20 7 7 68 42 67 ; Brest 34 17 10 7 53 34 61 ; Lille 34 16 11 7 52 34 59 ; Nice 34 15 10 9 40 29 55 ; Lyon 34 16 5 13 49 55 53 ; Lens 34 14 9 11 45 37 51 ; Marseille 34 13 11 10 52 41 50 ; Reims 34 13 8 13 42 47 47 ; Rennes 34 12 10 12 53 46 46 ; Toulouse 34 11 10 13 42 46 43 ; Montpellier 34 10 12 12 43 48 41 ; Strasbourg 34 10 9 15 38 50 39 ; Nantes 34 9 6 19 30 55 33 ; Le Havre 34 7 11 16 34 45 32 ; Metz 34 8 5 21 35 58 29 ; Lorient 34 7 8 19 43 66 29 ; Clermont 34 5 10 19 26 60 25. Champions: Paris Saint-Germain. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Montpellier 1), sum GF = sum GA, sum W = sum L, points in order: all equal. Montpellier lost one point for uncontrolled crowd trouble that caused its match against Clermont to be abandoned (as printed). Metz ranked above Lorient on head-to-head away goals and entered the relegation play-offs; Lorient and Clermont relegated. Last matchday 19 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240519-netherlands-eredivisie-2023-24-champions-psv-eindhoven",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-19",
+    "effective": "2024-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240519-netherlands-eredivisie-2023-24-champions-psv-eindhoven",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Eredivisie"
+    ],
+    "notes": "R-317: Eredivisie 2023-24 final table as printed (18 clubs; club P W D L GF GA Pts): PSV Eindhoven 34 29 4 1 111 21 91 ; Feyenoord 34 26 6 2 92 26 84 ; Twente 34 21 6 7 69 36 69 ; AZ 34 19 8 7 70 39 65 ; Ajax 34 15 11 8 74 61 56 ; NEC 34 14 11 9 68 51 53 ; Utrecht 34 13 11 10 49 47 50 ; Sparta Rotterdam 34 14 7 13 51 48 49 ; Go Ahead Eagles 34 12 10 12 47 46 46 ; Fortuna Sittard 34 9 11 14 37 56 38 ; Heerenveen 34 10 7 17 53 70 37 ; PEC Zwolle 34 9 9 16 45 67 36 ; Almere City 34 7 13 14 33 59 34 ; Heracles Almelo 34 9 6 19 41 74 33 ; RKC Waalwijk 34 7 8 19 38 56 29 ; Excelsior 34 6 11 17 50 73 29 ; Volendam 34 4 7 23 34 88 19 ; Vitesse 34 6 6 22 30 74 6. Champions: PSV Eindhoven. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Vitesse 18), sum GF = sum GA, sum W = sum L, points in order: all equal. Vitesse carry an 18-point deduction for breaching the licence requirements of the Royal Dutch Football Association (as printed) and were relegated. PSV clinched the title in round 32 with a 4-2 win over Sparta Rotterdam on 5 May 2024. Volendam relegated; Excelsior (16th) in the relegation play-off. Last matchday 19 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240519-portugal-primeira-liga-2023-24-champions-sporting-cp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-19",
+    "effective": "2024-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240519-portugal-primeira-liga-2023-24-champions-sporting-cp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Primeira_Liga"
+    ],
+    "notes": "R-317: Primeira Liga 2023-24 final table as printed (18 clubs; club P W D L GF GA Pts): Sporting CP 34 29 3 2 96 29 90 ; Benfica 34 25 5 4 77 28 80 ; Porto 34 22 6 6 63 27 72 ; Braga 34 21 5 8 71 50 68 ; Vitória de Guimarães 34 19 6 9 52 38 63 ; Moreirense 34 16 7 11 36 35 55 ; Arouca 34 13 7 14 54 50 46 ; Famalicão 34 10 12 12 37 41 42 ; Casa Pia 34 10 8 16 38 50 38 ; Farense 34 10 7 17 46 51 37 ; Rio Ave 34 6 19 9 38 43 37 ; Gil Vicente 34 9 9 16 42 52 36 ; Estoril 34 9 6 19 49 58 33 ; Estrela da Amadora 34 7 12 15 33 53 33 ; Boavista 34 7 11 16 39 62 32 ; Portimonense 34 8 8 18 39 72 32 ; Vizela 34 5 11 18 36 66 26 ; Chaves 34 5 8 21 31 72 23. Champions: Sporting CP. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Sporting were confirmed champions on 5 May 2024 with two matches to spare. Farense ranked above Rio Ave and Boavista above Portimonense on head-to-head points, Estoril above Estrela da Amadora on head-to-head away goals. Portimonense lost the relegation play-off to AVS 4-2 on aggregate; Vizela and Chaves relegated directly. The last-match date is the season end date in the page's infobox. Last matchday 19 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240526-belgium-belgian-pro-league-2023-24-champions-club-brugge",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-26",
+    "effective": "2024-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240526-belgium-belgian-pro-league-2023-24-champions-club-brugge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Belgian_Pro_League"
+    ],
+    "notes": "R-317: Belgian Pro League 2023-24 final table as printed (16 clubs; club P W D L GF GA Pts): Union Saint-Gilloise 30 21 7 2 63 31 70 ; Anderlecht 30 18 9 3 58 30 63 ; Royal Antwerp 30 14 10 6 55 27 52 ; Club Brugge 30 14 9 7 62 29 51 ; Cercle Brugge 30 14 5 11 44 34 47 ; Genk 30 12 11 7 51 31 47 ; Gent 30 12 11 7 53 38 47 ; Mechelen 30 13 6 11 39 34 45 ; Sint-Truiden 30 10 10 10 35 46 40 ; Standard Liège 30 8 10 12 33 41 34 ; Westerlo 30 7 9 14 42 54 30 ; OH Leuven 30 7 8 15 34 47 29 ; Charleroi 30 7 8 15 26 48 29 ; Eupen 30 7 3 20 24 58 24 ; Kortrijk 30 6 6 18 22 57 24 ; RWD Molenbeek 30 5 8 17 31 67 23. Champions: Club Brugge. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (30 matches); the title was decided in the Champions' play-off (points halved, rounded up; the page prints no starting-points column): Club Brugge 10 7 3 0 21 6 50 (champions), Union SG 10 4 2 4 17 12 49, Anderlecht 10 4 2 4 12 12 46, Cercle Brugge 10 3 4 3 13 13 37, Genk 10 4 1 5 8 17 37, Antwerp 10 2 0 8 7 18 32. The page gives no date for the last play-off matchday; 26 May 2024 (Club Brugge 0-0 Cercle Brugge) is the latest play-off match it dates and is used here. Last matchday 26 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240519-greece-super-league-greece-2023-24-champions-paok",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-19",
+    "effective": "2024-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240519-greece-super-league-greece-2023-24-champions-paok",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Super_League_Greece"
+    ],
+    "notes": "R-317: Super League Greece 2023-24 final table as printed (14 clubs; club P W D L GF GA Pts): PAOK 26 19 3 4 66 21 60 ; AEK Athens 26 17 8 1 60 25 59 ; Olympiacos 26 18 3 5 58 24 57 ; Panathinaikos 26 17 5 4 62 21 56 ; Aris 26 12 6 8 39 29 42 ; Lamia 26 9 7 10 35 44 34 ; Asteras Tripolis 26 9 4 13 36 46 31 ; Atromitos 26 6 10 10 29 44 28 ; Panserraikos 26 6 9 11 28 45 27 ; OFI 26 5 10 11 26 44 25 ; A.E. Kifisia 26 4 9 13 31 56 21 ; Panetolikos 26 4 8 14 26 46 20 ; Volos 26 4 7 15 24 52 19 ; PAS Giannina 26 3 9 14 25 48 18. Champions: PAOK. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (26 matches); the title was decided in the play-off round (carried-over points, not checked against 3W+D): PAOK 36 25 5 6 87 34 80 (champions), AEK Athens 78, Olympiacos 74, Panathinaikos 72, Aris 55, Lamia 35. PAOK clinched the title with a 2-1 win at Aris on 19 May 2024. Last matchday 19 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240526-turkey-super-lig-2023-24-champions-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-26",
+    "effective": "2024-05-26",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240526-turkey-super-lig-2023-24-champions-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_S%C3%BCper_Lig"
+    ],
+    "notes": "R-317: Süper Lig 2023-24 final table as printed (20 clubs; club P W D L GF GA Pts): Galatasaray 38 33 3 2 92 26 102 ; Fenerbahçe 38 31 6 1 99 31 99 ; Trabzonspor 38 21 4 13 69 50 67 ; Başakşehir 38 18 7 13 57 43 61 ; Kasımpaşa 38 16 8 14 62 65 56 ; Beşiktaş 38 16 8 14 52 47 56 ; Sivasspor 38 14 12 12 47 54 54 ; Alanyaspor 38 12 16 10 53 50 52 ; Rizespor 38 14 8 16 48 58 50 ; Antalyaspor 38 12 13 13 44 49 49 ; Gaziantep 38 12 8 18 50 57 44 ; Adana Demirspor 38 10 14 14 54 61 44 ; Samsunspor 38 11 10 17 42 52 43 ; Kayserispor 38 11 12 15 44 57 42 ; Hatayspor 38 9 14 15 45 52 41 ; Konyaspor 38 9 14 15 40 53 41 ; Ankaragücü 38 8 16 14 46 52 40 ; Fatih Karagümrük 38 10 10 18 49 52 40 ; Pendikspor 38 9 10 19 42 73 37 ; İstanbulspor 38 4 7 27 27 80 16. Champions: Galatasaray. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Kayserispor 0, İstanbulspor 0), sum GF = sum GA, sum W = sum L, points in order: FLAGS as printed: Kayserispor: Pts 42 != 3W+D-0 = 45; İstanbulspor: Pts 16 != 3W+D-0 = 19. The page prints footnote markers on Kayserispor ([d], 42 points against 3W+D = 45) and İstanbulspor ([g], 16 points against 19) whose texts were cut off in the part read, so the gaps are left as printed and no deduction is inferred. Kasımpaşa and Beşiktaş level on 56 [a], Gaziantep and Adana Demirspor on 44 [c], Hatayspor and Konyaspor on 41 [e], Ankaragücü and Fatih Karagümrük on 40 [f] (footnote texts not read). Relegated: Ankaragücü, Fatih Karagümrük, Pendikspor, İstanbulspor. The page part read prints no last-match date; 26 May 2024 is a placeholder (not printed). Last matchday 26 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240525-russia-russian-premier-league-2023-24-champions-zenit-saint-petersburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-russia-russian-premier-league-2023-24-champions-zenit-saint-petersburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Russian_Premier_League"
+    ],
+    "notes": "R-317: Russian Premier League 2023-24 final table as printed (16 clubs; club P W D L GF GA Pts): Zenit Saint Petersburg 30 17 6 7 52 27 57 ; Krasnodar 30 16 8 6 45 29 56 ; Dynamo Moscow 30 16 8 6 53 39 56 ; Lokomotiv Moscow 30 14 11 5 52 38 53 ; Spartak Moscow 30 14 8 8 41 32 50 ; CSKA Moscow 30 12 12 6 56 40 48 ; Rostov 30 12 7 11 43 46 43 ; Rubin Kazan 30 11 9 10 31 38 42 ; Krylia Sovetov Samara 30 11 8 11 46 44 41 ; Akhmat Grozny 30 10 5 15 33 45 35 ; Fakel Voronezh 30 7 11 12 22 31 32 ; Orenburg 30 7 10 13 34 41 31 ; Pari Nizhny Novgorod 30 8 6 16 29 51 30 ; Ural Yekaterinburg 30 7 9 14 30 46 30 ; Baltika Kaliningrad 30 7 5 18 33 42 26 ; Sochi 30 5 9 16 37 48 24. Champions: Zenit Saint Petersburg. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Zenit's sixth consecutive title. Krasnodar ahead of Dynamo Moscow and Pari Nizhny Novgorod ahead of Ural Yekaterinburg on head-to-head points. Pari NN won the play-off; Ural, Baltika Kaliningrad and Sochi relegated. Last matchday 25 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20240525-ukraine-ukrainian-premier-league-2023-24-champions-shakhtar-donetsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-ukraine-ukrainian-premier-league-2023-24-champions-shakhtar-donetsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Ukrainian_Premier_League"
+    ],
+    "notes": "R-317: Ukrainian Premier League 2023-24 final table as printed (16 clubs; club P W D L GF GA Pts): Shakhtar Donetsk 30 22 5 3 63 24 71 ; Dynamo Kyiv 30 22 3 5 72 28 69 ; Kryvbas Kryvyi Rih 30 17 6 7 51 30 57 ; Dnipro-1 30 14 10 6 40 27 52 ; Polissya Zhytomyr 30 14 8 8 39 30 50 ; Rukh Lviv 30 12 13 5 44 31 49 ; LNZ Cherkasy 30 11 8 11 31 34 41 ; Oleksandriya 30 8 10 12 30 38 34 ; Vorskla Poltava 30 9 6 15 30 46 33 ; Zorya Luhansk 30 7 11 12 29 37 32 ; Kolos Kovalivka 30 7 11 12 22 31 32 ; Chornomorets Odesa 30 10 2 18 38 47 32 ; Veres Rivne 30 6 10 14 31 46 28 ; Obolon Kyiv 30 5 11 14 18 41 26 ; Mynai 30 5 10 15 27 50 25 ; Metalist 1925 Kharkiv 30 5 8 17 32 57 23. Champions: Shakhtar Donetsk. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Dnipro-1 (4th) was disqualified and withdrew from all competitions for 2024-25 for financial reasons (as printed). Zorya, Kolos and Chornomorets level on 32 points (Zorya 10th on head-to-head points). Mynai and Metalist 1925 relegated. The relegation play-offs ran 29 May to 2 June 2024; the date used is the last league round, the season end date in the page's listed dates. Last matchday 25 May 2024 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250525-italy-serie-a-2024-25-champions-napoli",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-25",
+    "effective": "2025-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250525-italy-serie-a-2024-25-champions-napoli",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serie_A"
+    ],
+    "notes": "R-317: Serie A 2024-25 final table as printed (20 clubs; club P W D L GF GA Pts): Napoli 38 24 10 4 59 27 82 ; Inter Milan 38 24 9 5 79 35 81 ; Atalanta 38 22 8 8 78 37 74 ; Juventus 38 18 16 4 58 35 70 ; Roma 38 20 9 9 56 35 69 ; Fiorentina 38 19 8 11 60 41 65 ; Lazio 38 18 11 9 61 49 65 ; Milan 38 18 9 11 61 43 63 ; Bologna 38 16 14 8 57 47 62 ; Como 38 13 10 15 49 52 49 ; Torino 38 10 14 14 39 45 44 ; Udinese 38 12 8 18 41 56 44 ; Genoa 38 10 13 15 37 49 43 ; Hellas Verona 38 10 7 21 34 66 37 ; Cagliari 38 9 9 20 40 56 36 ; Parma 38 7 15 16 44 58 36 ; Lecce 38 8 10 20 27 58 34 ; Empoli 38 6 13 19 33 59 31 ; Venezia 38 5 14 19 32 56 29 ; Monza 38 3 9 26 28 69 18. Champions: Napoli. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Napoli clinched the title with a 2-0 win over Cagliari at the Stadio Diego Armando Maradona on 23 May 2025. Fiorentina above Lazio, Torino above Udinese and Cagliari above Parma on head-to-head points. Relegated: Empoli, Venezia, Monza. The last-match date is the season end date on the page. Last matchday 25 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250525-spain-la-liga-2024-25-champions-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-25",
+    "effective": "2025-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250525-spain-la-liga-2024-25-champions-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_La_Liga"
+    ],
+    "notes": "R-317: La Liga 2024-25 final table as printed (20 clubs; club P W D L GF GA Pts): Barcelona 38 28 4 6 102 39 88 ; Real Madrid 38 26 6 6 78 38 84 ; Atlético Madrid 38 22 10 6 68 30 76 ; Athletic Bilbao 38 19 13 6 54 29 70 ; Villarreal 38 20 10 8 71 51 70 ; Real Betis 38 16 12 10 57 50 60 ; Celta Vigo 38 16 7 15 59 57 55 ; Rayo Vallecano 38 13 13 12 41 45 52 ; Osasuna 38 12 16 10 48 52 52 ; Mallorca 38 13 9 16 35 44 48 ; Real Sociedad 38 13 7 18 35 46 46 ; Valencia 38 11 13 14 44 54 46 ; Getafe 38 11 9 18 34 39 42 ; Espanyol 38 11 9 18 40 51 42 ; Alavés 38 10 12 16 38 48 42 ; Girona 38 11 8 19 44 60 41 ; Sevilla 38 10 11 17 42 55 41 ; Leganés 38 9 13 16 39 56 40 ; Las Palmas 38 8 8 22 40 61 32 ; Valladolid 38 4 4 30 26 90 16. Champions: Barcelona. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Barcelona secured the title on 15 May 2025 with two matches to spare. Athletic Bilbao above Villarreal, Rayo Vallecano above Osasuna on head-to-head points; Real Sociedad above Valencia and Girona above Sevilla on head-to-head goal difference; Getafe 9, Espanyol 9, Alavés 0 head-to-head points. Relegated: Leganés, Las Palmas, Valladolid. Last matchday 25 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250517-germany-bundesliga-2024-25-champions-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-17",
+    "effective": "2025-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250517-germany-bundesliga-2024-25-champions-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Bundesliga"
+    ],
+    "notes": "R-317: Bundesliga 2024-25 final table as printed (18 clubs; club P W D L GF GA Pts): Bayern Munich 34 25 7 2 99 32 82 ; Bayer Leverkusen 34 19 12 3 72 43 69 ; Eintracht Frankfurt 34 17 9 8 68 46 60 ; Borussia Dortmund 34 17 6 11 71 51 57 ; SC Freiburg 34 16 7 11 49 53 55 ; Mainz 05 34 14 10 10 55 43 52 ; RB Leipzig 34 13 12 9 53 48 51 ; Werder Bremen 34 14 9 11 54 57 51 ; VfB Stuttgart 34 14 8 12 64 53 50 ; Borussia Mönchengladbach 34 13 6 15 55 57 45 ; VfL Wolfsburg 34 11 10 13 56 54 43 ; FC Augsburg 34 11 10 13 35 51 43 ; Union Berlin 34 10 10 14 35 51 40 ; FC St. Pauli 34 8 8 18 28 41 32 ; TSG Hoffenheim 34 7 11 16 46 68 32 ; 1. FC Heidenheim 34 8 5 21 37 64 29 ; Holstein Kiel 34 6 7 21 49 80 25 ; VfL Bochum 34 6 7 21 33 67 25. Champions: Bayern Munich. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. The table note says the Union Berlin v Bochum match, originally 1-1, was awarded as a 2-0 win for Bochum because Bochum's goalkeeper was hit by a thrown lighter and could not play. Bayern clinched the title on 4 May 2025 with two matches to spare. 1. FC Heidenheim won the relegation play-off 4-3 on aggregate; Holstein Kiel and VfL Bochum relegated. Last matchday 17 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250517-france-ligue-1-2024-25-champions-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-17",
+    "effective": "2025-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250517-france-ligue-1-2024-25-champions-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Ligue_1"
+    ],
+    "notes": "R-317: Ligue 1 2024-25 final table as printed (18 clubs; club P W D L GF GA Pts): Paris Saint-Germain 34 26 6 2 92 35 84 ; Marseille 34 20 5 9 74 47 65 ; Monaco 34 18 7 9 63 41 61 ; Nice 34 17 9 8 66 41 60 ; Lille 34 17 9 8 52 36 60 ; Lyon 34 17 6 11 65 46 57 ; Strasbourg 34 16 9 9 56 44 57 ; Lens 34 15 7 12 42 39 52 ; Brest 34 15 5 14 52 59 50 ; Toulouse 34 11 9 14 44 43 42 ; Auxerre 34 11 9 14 48 51 42 ; Rennes 34 13 2 19 51 50 41 ; Nantes 34 8 12 14 39 52 36 ; Angers 34 10 6 18 32 53 36 ; Le Havre 34 10 4 20 40 71 34 ; Reims 34 8 9 17 33 47 33 ; Saint-Étienne 34 8 6 20 39 77 30 ; Montpellier 34 4 4 26 23 79 16. Champions: Paris Saint-Germain. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. PSG clinched the title with six matches to spare. Reims lost the relegation play-off 4-2 on aggregate to Metz and were relegated with Saint-Étienne and Montpellier. Because PSG also won the Coupe de France, the cup-winner European places passed to sixth and seventh (Lyon, Strasbourg). Last matchday 17 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250601-netherlands-eredivisie-2024-25-champions-psv-eindhoven",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-01",
+    "effective": "2025-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250601-netherlands-eredivisie-2024-25-champions-psv-eindhoven",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Eredivisie"
+    ],
+    "notes": "R-317: Eredivisie 2024-25 final table as printed (18 clubs; club P W D L GF GA Pts): PSV Eindhoven 34 25 4 5 103 39 79 ; Ajax 34 24 6 4 67 32 78 ; Feyenoord 34 20 8 6 76 38 68 ; Utrecht 34 18 10 6 62 45 64 ; AZ 34 16 9 9 58 37 57 ; Twente 34 15 9 10 62 49 54 ; Go Ahead Eagles 34 14 9 11 57 55 51 ; NEC 34 12 7 15 51 46 43 ; Heerenveen 34 12 7 15 42 57 43 ; PEC Zwolle 34 10 11 13 43 51 41 ; Fortuna Sittard 34 11 8 15 37 54 41 ; Sparta Rotterdam 34 9 12 13 39 43 39 ; Groningen 34 10 9 15 40 53 39 ; Heracles Almelo 34 9 11 14 42 63 38 ; NAC Breda 34 8 9 17 34 58 33 ; Willem II 34 6 8 20 34 56 26 ; RKC Waalwijk 34 6 7 21 44 74 25 ; Almere City 34 4 10 20 23 64 22. Champions: PSV Eindhoven. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. The page is inconsistent on the last date: the text says the league's last match was on 18 May 2025 (PSV beat Sparta 3-1), the infobox gives the season end as 1 June 2025 (used here as printed in the infobox). RKC Waalwijk and Almere City relegated directly; Willem II entered the relegation play-off. Last matchday 1 June 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250517-portugal-primeira-liga-2024-25-champions-sporting-cp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-17",
+    "effective": "2025-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250517-portugal-primeira-liga-2024-25-champions-sporting-cp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Primeira_Liga"
+    ],
+    "notes": "R-317: Primeira Liga 2024-25 final table as printed (18 clubs; club P W D L GF GA Pts): Sporting CP 34 25 7 2 88 27 82 ; Benfica 34 25 5 4 84 28 80 ; Porto 34 22 5 7 65 30 71 ; Braga 34 19 9 6 55 30 66 ; Santa Clara 34 17 6 11 36 32 57 ; Vitória de Guimarães 34 14 12 8 47 37 54 ; Famalicão 34 12 11 11 44 39 47 ; Estoril 34 12 10 12 48 53 46 ; Casa Pia 34 12 9 13 39 44 45 ; Moreirense 34 10 10 14 42 50 40 ; Rio Ave 34 9 11 14 39 55 38 ; Arouca 34 9 11 14 35 49 38 ; Gil Vicente 34 8 10 16 34 47 34 ; Nacional 34 9 7 18 32 50 34 ; Estrela da Amadora 34 7 8 19 24 50 29 ; AVS 34 5 12 17 25 60 27 ; Farense 34 6 9 19 25 46 27 ; Boavista 34 6 6 22 24 59 24. Champions: Sporting CP. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. No deductions printed. Sporting's second title in a row, their first back-to-back since 1953-54. AVS ranked above Farense on head-to-head points and won the relegation play-off against Vizela 5-2 on aggregate; Farense relegated; Boavista (18th) were disqualified and administratively relegated. Last matchday 17 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250529-belgium-belgian-pro-league-2024-25-champions-union-saint-gilloise",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-29",
+    "effective": "2025-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250529-belgium-belgian-pro-league-2024-25-champions-union-saint-gilloise",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Belgian_Pro_League"
+    ],
+    "notes": "R-317: Belgian Pro League 2024-25 final table as printed (16 clubs; club P W D L GF GA Pts): Genk 30 21 5 4 55 33 68 ; Club Brugge 30 17 8 5 65 36 59 ; Union Saint-Gilloise 30 15 10 5 49 25 55 ; Anderlecht 30 15 6 9 50 27 51 ; Royal Antwerp 30 12 10 8 47 32 46 ; Gent 30 11 12 7 41 33 45 ; Standard Liège 30 10 9 11 22 35 39 ; Mechelen 30 10 8 12 45 40 38 ; Westerlo 30 10 7 13 50 49 37 ; Charleroi 30 10 7 13 36 36 37 ; OH Leuven 30 8 13 9 28 33 37 ; Dender EH 30 8 8 14 33 51 32 ; Cercle Brugge 30 7 11 12 29 44 32 ; Sint-Truiden 30 7 10 13 41 56 31 ; Kortrijk 30 7 5 18 28 55 26 ; Beerschot 30 3 9 18 26 60 18. Champions: Union Saint-Gilloise. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (30 matches); the title was decided in the Champions' play-off (points halved, rounded up; halved-points table, not checked against 3W+D): Union SG 10 9 1 0 22 3 56 (champions), Club Brugge 10 7 2 1 21 6 53, Genk 10 4 1 5 14 11 47, Anderlecht 10 3 1 6 12 13 36, Antwerp 10 2 3 5 10 18 32, Gent 10 1 0 9 4 32 26. Union SG's 12th title. 29 May 2025 is the last date the page gives (the European play-off Antwerp v Charleroi). Last matchday 29 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250522-greece-super-league-greece-2024-25-champions-olympiacos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-22",
+    "effective": "2025-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250522-greece-super-league-greece-2024-25-champions-olympiacos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Super_League_Greece"
+    ],
+    "notes": "R-317: Super League Greece 2024-25 final table as printed (14 clubs; club P W D L GF GA Pts): Olympiacos 26 18 6 2 45 16 60 ; AEK Athens 26 16 5 5 44 16 53 ; Panathinaikos 26 14 8 4 31 22 50 ; PAOK 26 14 4 8 51 26 46 ; Aris 26 12 6 8 31 28 42 ; OFI 26 10 6 10 37 38 36 ; Atromitos 26 10 5 11 32 32 35 ; Asteras Tripolis 26 10 5 11 27 29 35 ; Panetolikos 26 9 6 11 20 22 33 ; Levadiakos 26 6 10 10 30 34 28 ; Panserraikos 26 8 4 14 30 47 28 ; Volos 26 6 4 16 20 42 22 ; Athens Kallithea 26 4 9 13 24 40 21 ; Lamia 26 3 6 17 14 44 15. Champions: Olympiacos. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. This is the regular-season table (26 matches); the title was decided in the four-club championship play-offs (carried-over points, not checked against 3W+D): Olympiacos 32 23 6 3 58 22 75 (champions), Panathinaikos 59, PAOK 58, AEK Athens 53. Olympiacos clinched the title on 13 April 2025 with a 1-0 home win over AEK Athens in the third matchday of the play-offs (14th Super League title, 48th Greek title). Last matchday 22 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250512-turkey-super-lig-2024-25-champions-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-12",
+    "effective": "2025-05-12",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250512-turkey-super-lig-2024-25-champions-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_S%C3%BCper_Lig"
+    ],
+    "notes": "R-317: Süper Lig 2024-25 final table as printed (19 clubs; club P W D L GF GA Pts): Galatasaray 36 30 5 1 91 31 95 ; Fenerbahçe 36 26 6 4 90 39 84 ; Samsunspor 36 19 7 10 55 41 64 ; Beşiktaş 36 17 11 8 59 36 62 ; Başakşehir 36 16 6 14 60 56 54 ; Eyüpspor 36 15 8 13 52 47 53 ; Trabzonspor 36 13 12 11 58 45 51 ; Göztepe 36 13 11 12 59 50 50 ; Rizespor 36 15 4 17 52 58 49 ; Kasımpaşa 36 11 14 11 62 63 47 ; Konyaspor 36 13 7 16 45 50 46 ; Gaziantep 36 12 9 15 45 50 45 ; Alanyaspor 36 12 9 15 43 50 45 ; Kayserispor 36 11 12 13 45 57 45 ; Antalyaspor 36 12 8 16 37 62 44 ; Bodrum 36 9 10 17 26 43 37 ; Sivasspor 36 9 8 19 44 60 35 ; Hatayspor 36 6 8 22 47 74 26 ; Adana Demirspor 36 3 5 28 34 92 2. Champions: Galatasaray. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions (Adana Demirspor 12), sum GF = sum GA, sum W = sum L, points in order: all equal. Adana Demirspor were deducted 12 points (14 became 2). The page does not state the last matchday in the part read; 12 May 2025 is the latest match date it prints (in its hat-tricks list) and is used as a placeholder, not a confirmed last-match date. Relegated: Bodrum, Sivasspor, Hatayspor, Adana Demirspor. Last matchday 12 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250524-russia-russian-premier-league-2024-25-champions-krasnodar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-24",
+    "effective": "2025-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250524-russia-russian-premier-league-2024-25-champions-krasnodar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Russian_Premier_League"
+    ],
+    "notes": "R-317: Russian Premier League 2024-25 final table as printed (16 clubs; club P W D L GF GA Pts): Krasnodar 30 20 7 3 59 23 67 ; Zenit Saint Petersburg 30 20 6 4 58 18 66 ; CSKA Moscow 30 17 8 5 47 21 59 ; Spartak Moscow 30 17 6 7 56 25 57 ; Dynamo Moscow 30 16 8 6 61 35 56 ; Lokomotiv Moscow 30 15 8 7 51 41 53 ; Rubin Kazan 30 13 6 11 42 45 45 ; Rostov 30 10 9 11 41 43 39 ; Akron Tolyatti 30 10 5 15 39 55 35 ; Krylia Sovetov Samara 30 8 7 15 36 51 31 ; Dynamo Makhachkala 30 6 11 13 27 35 29 ; Khimki 30 6 11 13 35 56 29 ; Pari Nizhny Novgorod 30 7 6 17 27 54 27 ; Akhmat Grozny 30 4 13 13 27 48 25 ; Orenburg 30 4 7 19 28 56 19 ; Fakel Voronezh 30 2 12 16 14 42 18. Champions: Krasnodar. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Krasnodar's first title in club history. Dynamo Makhachkala ranked ahead of Khimki on head-to-head; Khimki were administratively relegated and later dissolved; Pari Nizhny Novgorod lost the play-offs but were reprieved after Khimki's relegation; Akhmat Grozny won the play-offs; Fakel Voronezh relegated. The relegation play-offs ended with second legs on 31 May 2025. Last matchday 24 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20250525-ukraine-ukrainian-premier-league-2024-25-champions-dynamo-kyiv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-25",
+    "effective": "2025-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250525-ukraine-ukrainian-premier-league-2024-25-champions-dynamo-kyiv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Ukrainian_Premier_League"
+    ],
+    "notes": "R-317: Ukrainian Premier League 2024-25 final table as printed (16 clubs; club P W D L GF GA Pts): Dynamo Kyiv 30 20 10 0 61 19 70 ; Oleksandriya 30 20 7 3 46 22 67 ; Shakhtar Donetsk 30 18 8 4 69 26 62 ; Polissya Zhytomyr 30 12 12 6 38 28 48 ; Kryvbas Kryvyi Rih 30 13 8 9 34 26 47 ; Karpaty Lviv 30 13 7 10 42 36 46 ; Zorya Luhansk 30 12 4 14 34 39 40 ; Rukh Lviv 30 9 11 10 30 27 38 ; Veres Rivne 30 9 9 12 33 44 36 ; Kolos Kovalivka 30 8 12 10 27 25 36 ; Obolon Kyiv 30 8 8 14 19 43 32 ; LNZ Cherkasy 30 7 10 13 25 37 31 ; Vorskla Poltava 30 6 9 15 24 38 27 ; Livyi Bereh Kyiv 30 7 5 18 18 39 26 ; Inhulets Petrove 30 5 9 16 21 47 24 ; Chornomorets Odesa 30 6 5 19 20 45 23. Champions: Dynamo Kyiv. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Dynamo Kyiv's 17th title, unbeaten (20 wins, 10 draws). Veres Rivne ahead of Kolos on head-to-head points (6 to 0). Vorskla Poltava went to the relegation play-off; Inhulets Petrove and Chornomorets Odesa relegated. Last matchday 25 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
   }
 ]
