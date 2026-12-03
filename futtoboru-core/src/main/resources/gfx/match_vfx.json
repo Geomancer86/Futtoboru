@@ -24,7 +24,12 @@
         "dive_splash":    { "look": "dot", "count": 18, "speed": [0.8, 2.8], "up": [0.8, 2.4], "life": [0.4, 0.8], "size": [0.05, 0.10], "gravity": 9.8, "drag": 0.5, "grow": 0.0, "alpha": 0.85, "rgb": "A9BDCF", "owner": "gameplay" },
         "haze_puff":      { "look": "dot", "count": 2, "speed": [0.05, 0.25], "up": [0.05, 0.25], "life": [6.0, 9.0], "size": [1.1, 1.8], "gravity": -0.04, "drag": 0.5, "grow": 0.12, "alpha": 0.13, "rgb": "B9B2A2", "owner": "ambient" },
         "ember_glow":     { "look": "dot", "count": 1, "speed": [0.0, 0.05], "up": [0.0, 0.05], "life": [1.4, 2.6], "size": [0.05, 0.08], "gravity": 0.0, "drag": 1.0, "grow": 0.0, "alpha0": 0.9, "alpha1": 0.1, "alpha": 0.9, "additive": true, "emissive": true, "rgb": "FF8A30", "rgb0": "FFB050", "rgb1": "A02808", "light": 0.05, "owner": "ambient" },
-        "match_flare":    { "look": "spark", "count": 1, "speed": [0.0, 0.05], "up": [0.0, 0.1], "life": [0.6, 1.1], "size": [0.12, 0.2], "gravity": 0.0, "drag": 1.0, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FFD070", "rgb0": "FFF0B0", "rgb1": "FF7020", "size0": 1.0, "size1": 0.5, "light": 0.3, "owner": "ambient" }
+        "match_flare":    { "look": "spark", "count": 1, "speed": [0.0, 0.05], "up": [0.0, 0.1], "life": [0.6, 1.1], "size": [0.12, 0.2], "gravity": 0.0, "drag": 1.0, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FFD070", "rgb0": "FFF0B0", "rgb1": "FF7020", "size0": 1.0, "size1": 0.5, "light": 0.3, "owner": "ambient" },
+        "firework_rocket": { "look": "spark", "count": 1, "speed": [0.0, 0.1], "up": [19.0, 19.0], "life": [1.0, 1.0], "size": [0.25, 0.3], "gravity": 10.0, "drag": 0.0, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FFE9A8", "rgb0": "FFFFFF", "rgb1": "FF9030", "size0": 1.0, "size1": 0.4, "light": 0.5, "ghosts": 4, "ghostDt": 0.07, "owner": "gameplay" },
+        "firework_burst_gold": { "look": "spark", "count": 44, "speed": [2.0, 7.0], "up": [-5.0, 5.0], "life": [1.1, 1.8], "size": [0.18, 0.28], "gravity": 5.0, "drag": 0.8, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FFD060", "rgb0": "FFF4C0", "rgb1": "FF8A20", "size0": 1.0, "size1": 0.4, "light": 1.2, "owner": "gameplay" },
+        "firework_burst_red": { "look": "spark", "count": 44, "speed": [2.0, 7.0], "up": [-5.0, 5.0], "life": [1.1, 1.8], "size": [0.18, 0.28], "gravity": 5.0, "drag": 0.8, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FF4030", "rgb0": "FFB0A0", "rgb1": "B01010", "size0": 1.0, "size1": 0.4, "light": 1.0, "owner": "gameplay" },
+        "firework_burst_blue": { "look": "spark", "count": 44, "speed": [2.0, 7.0], "up": [-5.0, 5.0], "life": [1.1, 1.8], "size": [0.18, 0.28], "gravity": 5.0, "drag": 0.8, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "60A8FF", "rgb0": "D0E8FF", "rgb1": "1030C0", "size0": 1.0, "size1": 0.4, "light": 1.0, "owner": "gameplay" },
+        "firework_sparks": { "look": "spark", "count": 22, "speed": [0.5, 2.5], "up": [0.0, 2.0], "life": [1.2, 2.2], "size": [0.08, 0.14], "gravity": 7.0, "drag": 1.2, "grow": 0.0, "alpha0": 1.0, "alpha1": 0.0, "alpha": 1.0, "additive": true, "emissive": true, "rgb": "FFC060", "rgb0": "FFE0A0", "rgb1": "802000", "size0": 1.0, "size1": 0.4, "light": 0.2, "owner": "gameplay" }
     },
     "events": {
         "BOUNCE":   { "dry": "dust",        "wet": "mud",          "frozen": "frost" },
@@ -39,6 +44,11 @@
         "SAVE_DIVE":{ "dry": "dive_dust", "wet": "dive_splash", "frozen": "frost" },
         "HAZE":     { "dry": "haze_puff", "wet": "haze_puff", "frozen": "haze_puff" },
         "EMBER":    { "dry": "ember_glow", "wet": "ember_glow", "frozen": "ember_glow" },
-        "FLARE":    { "dry": "match_flare", "wet": "match_flare", "frozen": "match_flare" }
+        "FLARE":    { "dry": "match_flare", "wet": "match_flare", "frozen": "match_flare" },
+        "FIREWORK_ROCKET":     { "dry": "firework_rocket", "wet": "firework_rocket", "frozen": "firework_rocket" },
+        "FIREWORK_BURST_GOLD": { "dry": "firework_burst_gold", "wet": "firework_burst_gold", "frozen": "firework_burst_gold" },
+        "FIREWORK_BURST_RED":  { "dry": "firework_burst_red", "wet": "firework_burst_red", "frozen": "firework_burst_red" },
+        "FIREWORK_BURST_BLUE": { "dry": "firework_burst_blue", "wet": "firework_burst_blue", "frozen": "firework_burst_blue" },
+        "FIREWORK_SPARKS":     { "dry": "firework_sparks", "wet": "firework_sparks", "frozen": "firework_sparks" }
     }
 }

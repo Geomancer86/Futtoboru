@@ -120,6 +120,7 @@ public class ExhibitionArrangerTests extends BaseTest {
         ExhibitionArranger.attach(plain, wells, data.exhibitions().rules());
         assertEquals(150, plain.getFriendlyTerms().getGuaranteeShillings());
         assertEquals(30, plain.getFriendlyTerms().getSharePercent());
+        assertEquals("gala", plain.getOccasion(), "E-06: an exhibition night is a gala");
         assertEquals(LocalTime(19, 30), plain.getMatchDateTime().toLocalTime());
     }
 
