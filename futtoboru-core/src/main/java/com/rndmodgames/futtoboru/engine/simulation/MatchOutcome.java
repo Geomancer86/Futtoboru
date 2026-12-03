@@ -23,13 +23,25 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
  * interval's choice on each hurt man and an injury that got worse), stored on the match in place of the kick-off
  * record; null when nothing was decided about a hurt man (the match keeps its record).
  *
+ * MATCH-04: the instant result gives the toss ({@code toss}: who won it, the ends he chose and the wind), stored on
+ * the match for the report and the feed; null from an engine without one.
+ *
  * E-19d: the ECS engine names the clock it played at ({@code tickProfile}, {@code TickProfile.encode} form; null for
  * the instant result), saved on the match so "watch again" replays at that rate.
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
-        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile) {
+        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss) {
+
+    /** E-19d: without a toss (the ECS engine). */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, null);
+    }
 
     /** MATCH-03: without a tick profile (the instant result). */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
