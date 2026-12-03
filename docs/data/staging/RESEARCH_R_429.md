@@ -37,3 +37,18 @@ Dedupe and lifts are written but not applied (the fold/`staging.py dedupe`/`corr
 1. Newton Heath and West Brom pages have no table; try the clubs' own histories for full-name XIs.
 2. Everton/Notts pages carry apps: a future `apps` field would hold them.
 3. Sunderland, Sheffield United, Preston, Burnley, Blackburn, Wolves, Wednesday have no Wikipedia season page: a club-history source is needed.
+
+## Fold (R-429, 2026-12-03)
+- `incoming/R-429/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 7 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `burslem-port-vale` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)

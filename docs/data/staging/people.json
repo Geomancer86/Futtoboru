@@ -15540,19 +15540,6 @@
     "notes": "Forward; Liverpool 1892-93 (0 apps)."
   },
   {
-    "id": "bernard-pumfrey-1865",
-    "firstName": "Bernard",
-    "lastName": "Pumfrey",
-    "born": "1873-05",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
-      "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
-    ],
-    "notes": "Full back; Small Heath 1892-93 (5 apps). No birth year found, so 1865 is an estimate (placeholder)."
-  },
-  {
     "id": "bill-dunning-1865",
     "firstName": "Bill",
     "lastName": "Dunning",
@@ -16061,9 +16048,10 @@
     "lastName": "Elliott",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
     ],
     "notes": "Centre half / outside left; Everton 1892-93 (4 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16196,9 +16184,10 @@
     "lastName": "Smith",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (5 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -37055,7 +37044,7 @@
     "lastName": "Hughes",
     "born": "1865",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
@@ -37428,7 +37417,7 @@
     "lastName": "Devine",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
     ],
@@ -37453,7 +37442,7 @@
     "lastName": "Gemmell",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
     ],
@@ -37491,7 +37480,7 @@
     "lastName": "Jeffery",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
     ],
@@ -37581,7 +37570,7 @@
     "lastName": "Williams",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
     ],
@@ -37679,7 +37668,7 @@
     "lastName": "Burrows",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37692,7 +37681,7 @@
     "lastName": "Burke",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37705,7 +37694,7 @@
     "lastName": "Dixon",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37718,7 +37707,7 @@
     "lastName": "Henfrey",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37746,7 +37735,7 @@
     "lastName": "King",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37787,7 +37776,7 @@
     "lastName": "Sissons",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37800,7 +37789,7 @@
     "lastName": "Shepperson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37813,7 +37802,7 @@
     "lastName": "Wilkinson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
       "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
@@ -37869,7 +37858,7 @@
     "lastName": "Corfield",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
     ],
@@ -37908,7 +37897,7 @@
     "lastName": "Rhodes",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
     ],
@@ -38054,19 +38043,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
       "https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
-  },
-  {
-    "id": "thomas-mccairns-1865",
-    "firstName": "Thomas",
-    "lastName": "McCairns",
-    "born": "1873-12-22",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
-      "https://en.wikipedia.org/wiki/Tommy_McCairns"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
   },
@@ -38567,9 +38543,12 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
     ],
-    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess."
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Merged duplicate eric-regan-ardwick-1865. R-424: Ardwick 1893-94 (22 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: staged eric-regan-1865 is a Port Vale 1894-95 placeholder, not shown to be the same man."
   },
   {
     "id": "jack-smith-1865-2",
@@ -325991,9 +325970,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6113547",
-      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)",
+      "https://query.wikidata.org/"
     ],
-    "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+    "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check. Merged duplicate jack-jones-1869. R-409: Wikidata P54 span grimsby-town 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Jones_(footballer,_born_1869))."
   },
   {
     "id": "bob-mcfarlane-1850",
@@ -456141,9 +456121,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Bernard_Pumfrey",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
     ],
-    "notes": "R-409: Wikidata P54 span gainsborough-trinity 1894-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bernard_Pumfrey)."
+    "notes": "R-409: Wikidata P54 span gainsborough-trinity 1894-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bernard_Pumfrey). Merged duplicate bernard-pumfrey-1865. Full back; Small Heath 1892-93 (5 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
   {
     "id": "bill-gooing-1874",
@@ -456886,19 +456867,6 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-409: Wikidata P54 span preston-north-end 1888-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Gordon_(footballer,_born_1863))."
-  },
-  {
-    "id": "jack-jones-1869",
-    "firstName": "Jack",
-    "lastName": "Jones",
-    "born": "1869-01-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "R-409: Wikidata P54 span grimsby-town 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Jones_(footballer,_born_1869))."
   },
   {
     "id": "jack-pray-1872",
@@ -457651,9 +457619,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Tommy_McCairns",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
     ],
-    "notes": "R-409: Wikidata P54 span grimsby-town 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_McCairns)."
+    "notes": "R-409: Wikidata P54 span grimsby-town 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_McCairns). Merged duplicate thomas-mccairns-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
   },
   {
     "id": "wilf-toman-1874",
@@ -458906,17 +458875,51 @@
     "notes": "R-424: Ardwick 1893-94 (1 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
   },
   {
-    "id": "eric-regan-ardwick-1865",
-    "firstName": "Eric",
-    "lastName": "Regan",
+    "id": "john-whitehead-everton-1865",
+    "firstName": "John",
+    "lastName": "Whitehead",
     "born": "1865",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
-      "https://www.lfchistory.net/games/4460",
-      "https://www.lfchistory.net/games/4476"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
     ],
-    "notes": "R-424: Ardwick 1893-94 (22 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: staged eric-regan-1865 is a Port Vale 1894-95 placeholder, not shown to be the same man."
+    "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (2 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+  },
+  {
+    "id": "jack-walker-everton-1865",
+    "firstName": "Jack",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+    ],
+    "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (3 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+  },
+  {
+    "id": "harry-reay-everton-1865",
+    "firstName": "Harry",
+    "lastName": "Reay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+    ],
+    "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (1 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+  },
+  {
+    "id": "alex-sands-burslem-port-vale-1865",
+    "firstName": "Alex",
+    "lastName": "Sands",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (1 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality printed on the page. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
   }
 ]
