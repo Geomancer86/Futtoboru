@@ -412,6 +412,9 @@ public class MatchSimulator {
         match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
         // MATCH-04: the toss and the ends chosen (the instant result; null from the ECS engine)
         match.setToss(outcome.toss() != null ? outcome.toss().encode() : null);
+        // MATCH-05: the penalty kicks (from the 1891 laws), a scored one at its goal's minute; null when none
+        match.setPenalties(PenaltyKicks.encode(PenaltyKicks.withGoalMinutes(outcome.penalties(),
+                match.getHomeGoalMinutes(), match.getAwayGoalMinutes())));
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)
