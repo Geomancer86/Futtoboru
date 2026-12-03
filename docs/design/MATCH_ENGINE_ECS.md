@@ -241,7 +241,7 @@ State: position (x, y, z), velocity, spin (vertical axis for curl; topspin later
 | PASS_COMPLETED / TURNOVER | next controlled touch by a team-mate / opponent |
 | SAVE | keeper contact with a ball on a SHOT path |
 | GOAL / DISPUTED_GOAL | ball fully over the goal line between posts under the bar (swept); close call → appeal |
-| POST / BAR | ball contact with post/bar shapes |
+| POST / BAR | ball contact with post/bar shapes (EV-POST: `WOODWORK`, key; also `NEAR_MISS` for an untouched shot out within 1 m of the frame, extended, and the big-save mark of a SAVE) |
 | OUT → THROW_IN / CORNER / GOAL_KICK | line crossing + last touch |
 | OFFSIDE_POSITION, APPEAL (+ decisions of both umpires and the referee) | LawsSystem (4.2) |
 | FOUL / CHARGE / KEEPER_CHARGED | contact judgement |

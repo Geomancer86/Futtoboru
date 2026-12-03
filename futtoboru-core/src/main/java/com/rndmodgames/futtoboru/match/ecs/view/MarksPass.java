@@ -48,10 +48,27 @@ public final class MarksPass extends EntitySystem implements DrawPass {
 
     public static final int SKID = 0;
     public static final int SPLASH = 1;
+    /** A footprint in snow (placeholder numbers, D30). */
+    public static final int PRINT = 2;
+
+    /** Match seconds a footprint lasts: it fades slowly, snow keeps it far longer than mud keeps a stud mark. */
+    static final double PRINT_LIFE = 1800;
+    /** Ground distance (m) a man covers between two prints, and the sideways offset of each foot (m). */
+    static final double PRINT_STRIDE = 0.9;
+    static final double PRINT_SIDE = 0.12;
+
+    /** Puddles: level gained per second at full wetness on a fully worn cell, and one cell in this many can hold one. */
+    static final double PUDDLE_RATE = 0.05;
+    static final int PUDDLE_EVERY = 5;
+    /** A cell shows a puddle from this level; ripple length (s) after a man or the ball crosses one. */
+    static final float PUDDLE_MIN = 0.08f;
+    static final float RIPPLE_SECONDS = 1.2f;
+    private static final int WATER = 0x5E7F96;
 
     private static final int MUD = 0x3A2C1A;
     private static final int SCUFF = 0xC2B48E;
     private static final int STUD = 0x2B2014;
+    private static final int SNOW_SHADE = 0x6F7C8E;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -59,6 +76,9 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     private final TickGate gate = new TickGate(1);
 
     private float[] wear = new float[0];
+    private float[] puddle = new float[0];
+    private float[] ripple = new float[0];
+    private int puddleCellsDrawn;
     private int cols;
     private int rows;
     private double minX;
@@ -68,6 +88,11 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     private double[] lastVx = new double[32];
     private double[] lastVy = new double[32];
     private long[] lastTick = newTicks(32, 0);
+    // last footprint position and step count per transform slot
+    private double[] printX = new double[32];
+    private double[] printY = new double[32];
+    private int[] steps = new int[32];
+    private boolean[] printKnown = new boolean[32];
 
     // decal ring
     private float[] dx = new float[0];
@@ -106,6 +131,7 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     @Override
     public void draw(FrameContext frame) {
         cellsDrawn = 0;
+        puddleCellsDrawn = 0;
         collectSideMarks();
         if (view.draws()) {
             renderSideMarks();
@@ -128,12 +154,22 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         matchSeconds = view.tick() * view.tickSeconds();
         double hl = view.pitch().halfLength();
         boolean wet = wet();
+        boolean snow = view.surface() == Surface.FROZEN;
         ensureSlots(interpolation.size());
+        if (wet) {
+            growPuddles(dt, hl);
+        }
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
+            if (id != null && wet && id.role != SpawnRole.CROWD_SECTION) {
+                touchPuddle(t.x, t.y);
+            }
             if (id == null || id.role == SpawnRole.BALL || id.role == SpawnRole.CROWD_SECTION) {
                 continue;
+            }
+            if (snow) {
+                leavePrint(i, t);
             }
             int c = (int) Math.floor(t.x - minX);
             int r = (int) Math.floor(t.y - minY);
@@ -144,6 +180,64 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             if (wet) {
                 readMotion(i, t);
             }
+        }
+    }
+
+    private void leavePrint(int i, ViewTransform t) {
+        if (!printKnown[i]) {
+            printKnown[i] = true;
+            printX[i] = t.x;
+            printY[i] = t.y;
+            return;
+        }
+        double mx = t.x - printX[i];
+        double my = t.y - printY[i];
+        double d = Math.hypot(mx, my);
+        if (d < PRINT_STRIDE) {
+            return;
+        }
+        if (d < 3) { // a longer jump is a restart, not a stride
+            double heading = Math.atan2(my, mx);
+            double side = (steps[i]++ & 1) == 0 ? PRINT_SIDE : -PRINT_SIDE;
+            addDecal(PRINT, t.x - Math.sin(heading) * side, t.y + Math.cos(heading) * side, heading, 0.35);
+        }
+        printX[i] = t.x;
+        printY[i] = t.y;
+    }
+
+    private void growPuddles(double dt, double hl) {
+        float cap = (float) Math.min(1, view.wetness() * 1.5);
+        double rate = PUDDLE_RATE * dt * view.wetness();
+        for (int r = 0; r < rows; r++) {
+            for (int c = 0; c < cols; c++) {
+                int k = r * cols + c;
+                if (ripple[k] > 0) {
+                    ripple[k] = (float) Math.max(0, ripple[k] - dt);
+                }
+                if (!puddleCell(c, r)) {
+                    continue;
+                }
+                double low = 0.6 * wear[k] + 0.4 * Math.min(1, ViewWeather.playWeight(minX + c + 0.5, minY + r + 0.5, hl));
+                if (low > 0.05 && puddle[k] < cap) {
+                    puddle[k] = (float) Math.min(cap, puddle[k] + rate * low);
+                }
+            }
+        }
+    }
+
+    /** A few cells only can hold a puddle, picked by a hash of the cell so the patches stay put. */
+    private static boolean puddleCell(int c, int r) {
+        int h = c * 73856093 ^ r * 19349663;
+        h ^= h >>> 13;
+        h *= 0x5bd1e995;
+        h ^= h >>> 15;
+        return (h & 0x7FFFFFFF) % PUDDLE_EVERY == 0;
+    }
+
+    private void touchPuddle(double x, double y) {
+        int k = cell(x, y);
+        if (k >= 0 && puddle[k] >= PUDDLE_MIN) {
+            ripple[k] = RIPPLE_SECONDS;
         }
     }
 
@@ -219,6 +313,10 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             lastVx = Arrays.copyOf(lastVx, size);
             lastVy = Arrays.copyOf(lastVy, size);
             lastTick = Arrays.copyOf(lastTick, size);
+            printX = Arrays.copyOf(printX, size);
+            printY = Arrays.copyOf(printY, size);
+            steps = Arrays.copyOf(steps, size);
+            printKnown = Arrays.copyOf(printKnown, size);
             Arrays.fill(lastTick, old, size, -1L);
         }
     }
@@ -232,6 +330,8 @@ public final class MarksPass extends EntitySystem implements DrawPass {
             cols = (int) Math.ceil(2 * hl) + 2 * MARGIN + 1;
             rows = (int) Math.ceil(2 * hw) + 2 * MARGIN + 1;
             wear = new float[cols * rows];
+            puddle = new float[cols * rows];
+            ripple = new float[cols * rows];
         }
     }
 
@@ -273,14 +373,19 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         for (int k = 0; k < decalCount; k++) {
             int i = (decalHead + k) % dx.length;
             double age = matchSeconds - dBorn[i];
-            if (age > DECAL_LIFE) {
+            double life = dKind[i] == PRINT ? PRINT_LIFE : DECAL_LIFE;
+            if (age > life) {
                 continue;
             }
-            float fade = (float) (1 - age / DECAL_LIFE);
+            float fade = (float) (1 - age / life);
             float len = (float) Math.max(1, dSize[i] * cam.scale(dy[i]));
             float sx = (float) cam.screenX(dx[i], dy[i]);
             float sy = (float) cam.screenY(dy[i], 0);
-            if (dKind[i] == SKID) {
+            if (dKind[i] == PRINT) {
+                float ph = Math.max(1, len * 0.6f);
+                ViewColors.set(batch, SNOW_SHADE, 0.45f * fade);
+                batch.draw(view.art().ellipse(), sx - len / 4, sy - ph / 2, Math.max(1, len / 2), ph);
+            } else if (dKind[i] == SKID) {
                 ViewColors.set(batch, STUD, 0.5f * fade);
                 float squash = (float) (cam.height() / cam.depth(dy[i]));
                 float ang = (float) Math.toDegrees(Math.atan2(Math.sin(dAngle[i]) * squash, Math.cos(dAngle[i])));
@@ -290,8 +395,45 @@ public final class MarksPass extends EntitySystem implements DrawPass {
                 batch.draw(white, sx - len / 2, sy - len / 4, len, Math.max(1, len / 2));
             }
         }
+        renderPuddles(cam, batch);
         ViewColors.white(batch);
         batch.end();
+    }
+
+    private void renderPuddles(ViewCamera cam, Batch batch) {
+        if (!wet()) {
+            return;
+        }
+        TextureRegion ellipse = view.art().ellipse();
+        for (int r = 0; r < rows; r++) {
+            double y0 = minY + r;
+            float s0 = (float) cam.screenY(y0, 0);
+            float h = (float) cam.screenY(y0 + 1, 0) - s0;
+            if (s0 + h < 0 || s0 > cam.viewHeight()) {
+                continue;
+            }
+            for (int c = 0; c < cols; c++) {
+                int k = r * cols + c;
+                float p = puddle[k];
+                if (p < PUDDLE_MIN) {
+                    continue;
+                }
+                double x0 = minX + c;
+                float sx = (float) cam.screenX(x0, y0 + 0.5);
+                float sw = (float) (cam.screenX(x0 + 1, y0 + 0.5) - sx);
+                float grow = 0.5f + 0.5f * p;
+                ViewColors.set(batch, WATER, Math.min(0.7f, 0.25f + 0.4f * p));
+                batch.draw(ellipse, sx + sw * (1 - grow) / 2, s0 + h * (1 - grow) / 2, sw * grow, Math.max(1, h * grow));
+                puddleCellsDrawn++;
+                if (ripple[k] > 0) {
+                    float t = 1 - ripple[k] / RIPPLE_SECONDS;
+                    float rw = sw * (0.3f + 0.7f * t);
+                    float rh = Math.max(1, h * (0.3f + 0.7f * t));
+                    ViewColors.set(batch, 0xDDEBF5, 0.5f * (1 - t));
+                    batch.draw(ellipse, sx + (sw - rw) / 2, s0 + (h - rh) / 2, rw, rh);
+                }
+            }
+        }
     }
 
     /**
@@ -375,6 +517,48 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         int c = (int) Math.floor(x - minX);
         int r = (int) Math.floor(y - minY);
         return c < 0 || c >= cols || r < 0 || r >= rows ? 0 : wear[r * cols + c];
+    }
+
+    /** Puddle level 0..1 of the cell holding ground point (x, y); 0 outside the grid. */
+    public float puddleAt(double x, double y) {
+        int k = cell(x, y);
+        return k < 0 ? 0 : puddle[k];
+    }
+
+    /** Remaining ripple seconds of the cell holding (x, y). */
+    public float rippleAt(double x, double y) {
+        int k = cell(x, y);
+        return k < 0 ? 0 : ripple[k];
+    }
+
+    private int cell(double x, double y) {
+        if (wear.length == 0) {
+            return -1;
+        }
+        int c = (int) Math.floor(x - minX);
+        int r = (int) Math.floor(y - minY);
+        return c < 0 || c >= cols || r < 0 || r >= rows ? -1 : r * cols + c;
+    }
+
+    /** Sum of all puddle levels (how much standing water the pitch holds). */
+    public double puddleTotal() {
+        double sum = 0;
+        for (float p : puddle) {
+            sum += p;
+        }
+        return sum;
+    }
+
+    /** Opacity factor 0..1 of decal {@code k} (0 = oldest) now: 1 fresh, 0 gone. */
+    public float decalFade(int k) {
+        int i = (decalHead + k) % dx.length;
+        double life = dKind[i] == PRINT ? PRINT_LIFE : DECAL_LIFE;
+        return (float) Math.max(0, 1 - (matchSeconds - dBorn[i]) / life);
+    }
+
+    /** Puddle cells drawn in the last frame (0 headless). */
+    public int puddleCellsDrawn() {
+        return puddleCellsDrawn;
     }
 
     /** Decals alive in the ring. */

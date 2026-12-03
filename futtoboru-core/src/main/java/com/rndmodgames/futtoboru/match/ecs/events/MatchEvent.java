@@ -32,6 +32,12 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     public static final int CHARGE_FAIR = 1, CHARGE_FORBIDDEN = 2, BALL_WON = 3;
     /** MD-02h: PASS data bit: it found a team-mate. */
     public static final int PASS_FOUND = 1;
+    /** EV-POST: SAVE data bit: a big save (a hard shot going in under the bar). */
+    public static final int BIG_SAVE = 1 << 8;
+    /** EV-POST: NEAR_MISS data bit: it went over the bar (else wide). */
+    public static final int MISS_OVER = 1;
+    /** EV-POST: WOODWORK data: the crossbar (FrameMember.CROSSBAR ordinal); 0 and 1 are the posts. */
+    public static final int WOODWORK_BAR = 2;
     /** Injury severities. */
     public static final int KNOCK = 1, PASSENGER = 2, CARRIED_OFF = 3;
 
@@ -50,6 +56,7 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
             case SHOT:
             case SAVE:
             case HEAVY_BALL:
+            case NEAR_MISS:
                 return MatchEventLevel.EXTENDED;
             case OFFSIDE_APPEAL:
             case FOUL:
@@ -110,6 +117,31 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** SHOT: a header. */
     public boolean header() {
         return type == MatchEventType.SHOT && (data & 1) != 0;
+    }
+
+    /** EV-POST: SAVE: a big save (a hard shot going in). */
+    public boolean bigSave() {
+        return type == MatchEventType.SAVE && (data & BIG_SAVE) != 0;
+    }
+
+    /** EV-POST: WOODWORK: it struck the crossbar (else a post). */
+    public boolean hitBar() {
+        return type == MatchEventType.WOODWORK && data == WOODWORK_BAR;
+    }
+
+    /** EV-POST: NEAR_MISS: over the bar (else wide of a post). */
+    public boolean missOver() {
+        return type == MatchEventType.NEAR_MISS && (data & MISS_OVER) != 0;
+    }
+
+    /** EV-POST: NEAR_MISS: by how many centimetres it missed. */
+    public int missCm() {
+        return type == MatchEventType.NEAR_MISS ? data >>> 1 : 0;
+    }
+
+    /** EV-POST: a near thing for the crowd: the woodwork, a near miss or a big save. */
+    public boolean nearThing() {
+        return type == MatchEventType.WOODWORK || type == MatchEventType.NEAR_MISS || bigSave();
     }
 
     /** PASS: it found a team-mate. */
