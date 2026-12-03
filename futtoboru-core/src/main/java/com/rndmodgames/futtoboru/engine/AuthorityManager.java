@@ -2102,7 +2102,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * ({@code season.json} {@code calendar}, a later season pack) when the data has one, else 1 September (the rule
      * before season packs; a season without its own calendar plays on the latest earlier one's dates).
      */
-    static LocalDateTime nextSeasonStart(int startYear) {
+    public static LocalDateTime nextSeasonStart(int startYear) {
         if (com.rndmodgames.futtoboru.engine.temporal.CalendarRules.declares(startYear)) {
             return SeasonCalendar.forSeason(startYear).leagueOpening().atStartOfDay();
         }

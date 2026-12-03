@@ -308,8 +308,12 @@ public class LeagueFixtureGenerator {
         // Create a working copy
         List<Club> workingClubs = new ArrayList<>(clubs);
         
-        // Note: For odd number of clubs, one club gets a bye each round
-        // The algorithm handles this automatically by only pairing available clubs
+        // LG-14: an odd number of clubs (a vote that filled fewer places than the League grew by) gets a "bye" seat,
+        // so the circle has N rounds and every pair meets once; the club drawn against the bye rests that round
+        if (numClubs % 2 != 0) {
+            workingClubs.add(null);
+            numClubs++;
+        }
         
         int numRounds = numClubs - 1;
         int matchesPerRound = numClubs / 2;
@@ -342,8 +346,7 @@ public class LeagueFixtureGenerator {
                 Club club2 = workingClubs.get(club2Index);
                 
                 if (club1 == null || club2 == null) {
-                    Log.error(Log.ENGINE_SCHEDULING, "Null club at index " + club1Index + " or " + club2Index);
-                    continue;
+                    continue; // the bye seat (odd number of clubs)
                 }
                 
                 if (club1.getId() == null || club2.getId() == null) {
