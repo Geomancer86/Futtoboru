@@ -181237,5 +181237,89 @@
     ],
     "notes": "R-399: Genova 1893 (1937 and 1940 Coppa Italia finals, Serie A 1930s) is the staged club: the 1936-37 Coppa Italia page links the label \"Genova 1893\" to the Genoa C.F.C. article, which prints Genoa Cricket & Athletic Club from the 1893 founding, Genoa Cricket & Football Club from 1899, Genova 1893 Circolo del Calcio from 1928 (name imposed by the fascist government) and Genoa Cricket and Foot-Ball Club from 1945.",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "ferencvarosi-tc",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "ÉDOSZ SE",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      },
+      {
+        "name": "Kinizsi",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      },
+      {
+        "name": "Ferencvárosi Torna Club",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-403: EDOSz SE Budapest (1950 Austria v Hungary: Henni and Kocsis) is the staged club: the 1949-50 Nemzeti Bajnokság I page links the table label ÉDOSZ (second place) and ÉDOSZ SE (top scorers) to the Ferencvárosi TC article, whose naming history prints Ferencvárosi Torna Club 1899-1950, ÉDOSZ SE 1950-1951, Kinizsi 1951-1956 and Ferencvárosi Torna Club from 1956. The NB I page shows ÉDOSZ already in the 1949-50 table, one year before the club page's years; the club page's years are used.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "1-fc-lok-stendal",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "SG Eintracht Stendal",
+        "from": 1948,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "BSG Eintracht Hans Wendler Stendal",
+        "from": 1949,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "BSG Lokomotive Stendal",
+        "from": 1950,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "FSV Lok Altmark Stendal",
+        "from": 1990,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "1. FC Lok Stendal",
+        "from": 2002,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      }
+    ],
+    "sources": [
+      "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal",
+      "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1949/50"
+    ],
+    "notes": "R-403: Lokomotive Stendal (DDR-Oberliga events of the 1950s) is the staged club: the 1949-50 Oberliga page links BSG Eintracht Hans Wendler Stendal to the 1. FC Lok Stendal article, which prints the renaming to Lokomotive Stendal (BSG Lok Stendal) in 1950; this row set adds that 1950 name to the four already staged.",
+    "applied": true
   }
 ]

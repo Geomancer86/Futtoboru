@@ -83,3 +83,14 @@ None of the 233 strings is left with a club page unread except: Changsha Ginde (
 1. R-402B: scan the 2010-2025 events whose scope is Europe or South America for names the parser misses in prose (line-ups, scorers), and for CONCACAF / AFC / CAF cup events outside the league pages (Gold Cup clubs, AFC Champions League qualifiers).
 2. Coordinates for the 45 grounds (no page printed them in the read part).
 3. Pairs for a PM decision: Atlético San Luis v `san-luis-de-potosi`; Changsha Ginde v `guangzhou-city-fc`; `shenzhen-fc` as a new id v the 2019-2023 Shenzhen of `shenzhen-peng-city` (kept apart: the Peng City page says it was founded as Sichuan Jiuniu in 2017).
+
+## Fold (R-402, 2026-12-03)
+- `incoming/R-402/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 46 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 45 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 46 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 46 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `leones-negros-udeg` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `leones-negros-udeg` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `leones-negros-udeg` differs (the longer text kept, sources unioned)

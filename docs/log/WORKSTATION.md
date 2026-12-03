@@ -990,3 +990,4 @@
 - 2026-12-03 · MERGE · R-398 @ 27b1c371, folded · 23 clubs 1960-2009, San Marcos de Arica duplicate merged; validate 0 errors; branch deleted (D49). CLAIM R-401.
 - 2026-12-03 · MERGE · R-400 @ 19f699f0, R-399 @ 66e3fda5, folded · leg-1 host audit (Celtic–Sarajevo fixed), 15 pre-1960 clubs; validate 0 errors; branches deleted (D49). CLAIM R-402, R-403.
 - 2026-12-03 · MERGE · R-401 @ 4a4d06a8, folded · 37 clubs 1960-2009; validate 0 errors; branch deleted (D49). CLAIM R-404.
+- 2026-12-03 · MERGE · R-401 @ 4a4d06a8, R-402 @ 607079f5, R-403 @ ccc0a0c0, folded · 94 clubs; validate 0 errors; branches deleted (D49). NOTE · producer D56 packs and start seasons (chronological packs, every season new, pack folders from 1.0.x, start = first season of each pack); docs/design/PACKS_ROADMAP.md + futtoboru-private/seasons-roadmap. CLAIM MOD-01b (WS), R-405..R-407 pack A research.

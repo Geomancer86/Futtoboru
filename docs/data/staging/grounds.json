@@ -27102,5 +27102,509 @@
     ],
     "notes": "R-401: Opening year not printed. Coordinates not read.",
     "capacity": 10964
+  },
+  {
+    "id": "yurtec-stadium-sendai",
+    "name": "Yurtec Stadium Sendai",
+    "capacity": 19694,
+    "description": "Home ground of Vegalta Sendai in Izumi-ku, Sendai.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vegalta_Sendai"
+    ],
+    "notes": "R-402: Capacity 19,694 per the infobox (the text says about 19,134); opened 1997 as printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 1997
+  },
+  {
+    "id": "ekimae-real-estate-stadium-tosu",
+    "name": "Ekimae Real Estate Stadium",
+    "capacity": 24130,
+    "description": "Home ground of Sagan Tosu in Tosu, Saga.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sagan_Tosu"
+    ],
+    "notes": "R-402: Capacity 24,130 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nack5-stadium-omiya",
+    "name": "NACK5 Stadium Ōmiya",
+    "capacity": 15491,
+    "description": "Home ground of Ōmiya Ardija in Ōmiya-ku, Saitama.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RB_Omiya_Ardija"
+    ],
+    "notes": "R-402: Capacity 15,491 as printed; opening year not printed (an expansion was completed in October 2007 with a re-opening match on 11 November 2007); coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jit-recycle-ink-stadium-kofu",
+    "name": "JIT Recycle Ink Stadium",
+    "capacity": 15853,
+    "description": "Home ground of Ventforet Kofu in Kofu, Yamanashi.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ventforet_Kofu"
+    ],
+    "notes": "R-402: Capacity 15,853 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nd-soft-stadium-yamagata",
+    "name": "ND Soft Stadium Yamagata",
+    "capacity": 20315,
+    "description": "Home ground of Montedio Yamagata in Tendo, Yamagata (also called Yamagata Park Stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montedio_Yamagata"
+    ],
+    "notes": "R-402: Capacity 20,315 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "matsumoto-stadium-alwin",
+    "name": "Matsumoto Stadium (Alwin)",
+    "capacity": 20000,
+    "description": "Home ground of Matsumoto Yamaga in Matsumoto, Nagano.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matsumoto_Yamaga_FC"
+    ],
+    "notes": "R-402: Capacity 20,000 (16,000 seated, 4,000 standing) as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "crasus-dome-oita",
+    "name": "Crasus Dome Oita",
+    "capacity": 40000,
+    "description": "Home ground of Oita Trinita in Oita city, one of the venues built for the 2002 FIFA World Cup.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oita_Trinita"
+    ],
+    "notes": "R-402: Capacity 40,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mitsuzawa-stadium-yokohama",
+    "name": "Mitsuzawa Stadium",
+    "capacity": 15046,
+    "description": "Home ground of Yokohama FC in Kanagawa-ku, Yokohama.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yokohama_FC"
+    ],
+    "notes": "R-402: Capacity 15,046 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "naruto-otsuka-sports-park-pocari-sweat-stadium",
+    "name": "Naruto Otsuka Sports Park Pocari Sweat Stadium",
+    "capacity": 17924,
+    "description": "Home ground of Tokushima Vortis in Naruto, Tokushima.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokushima_Vortis"
+    ],
+    "notes": "R-402: Capacity 17,924 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "peace-stadium-nagasaki",
+    "name": "Peace Stadium Connected by SoftBank",
+    "capacity": 20000,
+    "description": "Home ground of V-Varen Nagasaki in Nagasaki.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V-Varen_Nagasaki"
+    ],
+    "notes": "R-402: Capacity 20,000; opened in 2024, first competitive match 6 October 2024, as printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 2024
+  },
+  {
+    "id": "jfe-harenokuni-stadium-okayama",
+    "name": "JFE Harenokuni Stadium",
+    "capacity": 15479,
+    "description": "Home ground of Fagiano Okayama in Okayama City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fagiano_Okayama"
+    ],
+    "notes": "R-402: Capacity 15,479; opened 2003, as printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 2003
+  },
+  {
+    "id": "sagamihara-gion-stadium",
+    "name": "Sagamihara Gion Stadium",
+    "capacity": 15300,
+    "description": "Home ground of SC Sagamihara in Minami-ku, Sagamihara, Kanagawa (also called Sagamihara Asamizo Park Stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Sagamihara"
+    ],
+    "notes": "R-402: Capacity 15,300 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "daegu-im-bank-park",
+    "name": "Daegu iM Bank Park",
+    "capacity": 12419,
+    "description": "Home ground of Daegu FC in Daegu, used from the 2019 season.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daegu_FC"
+    ],
+    "notes": "R-402: Capacity 12,419 as printed; the club moved there for 2019; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "changwon-football-center",
+    "name": "Changwon Football Center",
+    "capacity": 15071,
+    "description": "Home ground of Gyeongnam FC in Changwon, used since 2010.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gyeongnam_FC"
+    ],
+    "notes": "R-402: Capacity 15,071 as printed; the club moved there in 2010 from Changwon Civil Stadium; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "suwon-stadium-sports-complex",
+    "name": "Suwon Stadium",
+    "capacity": 11808,
+    "description": "Home ground of Suwon FC in Suwon (the Suwon Sports Complex).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Suwon_FC"
+    ],
+    "notes": "R-402: Capacity 11,808 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "shenzhen-universiade-sports-centre",
+    "name": "Shenzhen Universiade Sports Centre",
+    "capacity": 60334,
+    "description": "Home ground of Shenzhen FC in Shenzhen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shenzhen_F.C."
+    ],
+    "notes": "R-402: Capacity 60,334 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jinshan-football-stadium-shanghai",
+    "name": "Jinshan Football Stadium",
+    "capacity": 30000,
+    "description": "Home ground of Shanghai Shenxin in Shanghai.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Shenxin_F.C."
+    ],
+    "notes": "R-402: Capacity 30,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "shuangliu-sports-center-chengdu",
+    "name": "Shuangliu Sports Center",
+    "capacity": 26000,
+    "description": "Home ground of Chengdu Tiancheng in Shuangliu County, Chengdu.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chengdu_Tiancheng_F.C."
+    ],
+    "notes": "R-402: Capacity 26,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "beijing-fengtai-stadium",
+    "name": "Beijing Fengtai Stadium",
+    "capacity": 31043,
+    "description": "Home ground of Beijing Renhe / Beijing Chengfeng in Beijing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beijing_Chengfeng_F.C."
+    ],
+    "notes": "R-402: Capacity 31,043 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dongxihu-sports-centre-wuhan",
+    "name": "Dongxihu Sports Centre",
+    "capacity": 30000,
+    "description": "Home ground of Wuhan Zall / Wuhan Yangtze River in Wuhan.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_F.C."
+    ],
+    "notes": "R-402: Capacity 30,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "shaoxing-china-textile-city-sports-center",
+    "name": "Shaoxing China Textile City Sports Center",
+    "capacity": 20000,
+    "description": "Home ground of Shaoxing Keqiao Yuejia in Shaoxing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shaoxing_Keqiao_Yuejia_F.C."
+    ],
+    "notes": "R-402: Capacity 20,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "cangzhou-stadium",
+    "name": "Cangzhou Stadium",
+    "capacity": 31836,
+    "description": "Home ground of Cangzhou Mighty Lions in Yunhe District, Cangzhou.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cangzhou_Mighty_Lions_F.C."
+    ],
+    "notes": "R-402: Capacity 31,836 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "chongqing-olympic-sports-center",
+    "name": "Chongqing Olympic Sports Center",
+    "capacity": 58680,
+    "description": "Home ground of Chongqing Lifan / Chongqing Liangjiang Athletic in Chongqing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chongqing_Liangjiang_Athletic_F.C."
+    ],
+    "notes": "R-402: Capacity 58,680 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "guiyang-olympic-sports-center",
+    "name": "Guiyang Olympic Sports Center",
+    "capacity": 51636,
+    "description": "Home ground of Guizhou Hengfeng in Guiyang.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guizhou_F.C."
+    ],
+    "notes": "R-402: Capacity 51,636 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "yanji-stadium",
+    "name": "Yanji Stadium",
+    "capacity": 30000,
+    "description": "Home ground of Yanbian Funde in Yanji City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yanbian_Funde_F.C."
+    ],
+    "notes": "R-402: Capacity 30,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "huitang-stadium-wuhua",
+    "name": "Huitang Stadium",
+    "capacity": 27000,
+    "description": "Home ground of Meizhou Hakka in Wuhua, Meizhou.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meizhou_Hakka_F.C."
+    ],
+    "notes": "R-402: Capacity 27,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "rugao-olympic-sports-center",
+    "name": "Rugao Olympic Sports Center",
+    "capacity": 25000,
+    "description": "Home ground of Nantong Zhiyun in Rugao, Nantong.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nantong_Zhiyun_F.C."
+    ],
+    "notes": "R-402: Capacity 25,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "al-mahalah-stadium-abha",
+    "name": "Al-Mahalah Stadium",
+    "capacity": 20000,
+    "description": "Stadium in Abha used by Damac for high-profile matches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Damac_FC"
+    ],
+    "notes": "R-402: Capacity 20,000 as printed; opening year not printed; coordinates not read. The club's smaller ground is Damac Club Stadium in Khamis Mushait, capacity 5,000, not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "al-batin-club-stadium",
+    "name": "Al-Batin Club Stadium",
+    "capacity": 6000,
+    "description": "Home ground of Al-Batin in Hafar al-Batin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Batin_FC"
+    ],
+    "notes": "R-402: Capacity 6,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "al-hazem-club-stadium",
+    "name": "Al-Hazem Club Stadium",
+    "capacity": 8000,
+    "description": "Home ground of Al-Hazem in Ar Rass.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Hazem_F.C."
+    ],
+    "notes": "R-402: Capacity 8,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "al-majmaah-sports-city",
+    "name": "Al-Majma'ah Sports City",
+    "capacity": 6266,
+    "description": "Home ground of Al-Faisaly (Harmah) in Al-Majma'ah.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Faisaly_FC"
+    ],
+    "notes": "R-402: Capacity 6,266 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "prince-faisal-bin-fahd-sports-city-stadium-riyadh",
+    "name": "Prince Faisal bin Fahd Sports City Stadium",
+    "capacity": 22188,
+    "description": "Home ground of Al-Riyadh.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Riyadh_SC"
+    ],
+    "notes": "R-402: Capacity 22,188 as printed; city and opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "prince-hathloul-bin-abdulaziz-sports-city",
+    "name": "Prince Hathloul bin Abdulaziz Sports City",
+    "capacity": 10000,
+    "description": "Home ground of Al-Okhdood.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Okhdood_Club"
+    ],
+    "notes": "R-402: Capacity 10,000 as printed; city and opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "prince-abdullah-bin-jalawi-sport-city-al-ahsa",
+    "name": "Prince Abdullah bin Jalawi Sport City",
+    "capacity": 19550,
+    "description": "Home ground of Al-Adalah in Al-Ahsa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Adalah_FC"
+    ],
+    "notes": "R-402: Capacity 19,550 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "al-orobah-club-stadium",
+    "name": "Al-Orobah Club Stadium",
+    "capacity": 7000,
+    "description": "Home ground of Al-Orobah in Sakakah.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Orobah_FC"
+    ],
+    "notes": "R-402: Capacity 7,000 as printed; city (Sakakah is the club's base) and opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "prince-mohammad-bin-abdulaziz-stadium-medina",
+    "name": "Prince Mohammad bin Abdulaziz Stadium",
+    "capacity": 24000,
+    "description": "Home ground of Ohod in Medina.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ohod_Club"
+    ],
+    "notes": "R-402: Capacity 24,000 as printed; the city is not printed (the club is based in Medina); opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ironbark-fields-wyndham",
+    "name": "Ironbark Fields",
+    "capacity": 5000,
+    "description": "Home ground of Western United at Wyndham, Victoria.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_United_FC"
+    ],
+    "notes": "R-402: Capacity 5,000 as printed; the page says the club first played at the Wyndham facility in 2024 (not stated as an opening date); coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "campbelltown-stadium",
+    "name": "Campbelltown Stadium",
+    "capacity": 17500,
+    "description": "Home ground of Macarthur FC in Campbelltown, New South Wales.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Macarthur_FC"
+    ],
+    "notes": "R-402: Capacity 17,500 per the infobox, 20,000 per the stadium table; used since 2020; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "townsville-sports-reserve",
+    "name": "Townsville Sports Reserve",
+    "capacity": 6500,
+    "description": "Home ground of North Queensland Fury in Townsville, Queensland.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Queensland_Fury_FC"
+    ],
+    "notes": "R-402: Capacity 4,000 seated, 6,500 total as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "estadio-libertad-financiera-san-luis-potosi",
+    "name": "Estadio Libertad Financiera",
+    "capacity": 25709,
+    "description": "Home ground of Atlético San Luis in San Luis Potosí.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atlético_San_Luis"
+    ],
+    "notes": "R-402: Capacity 25,709; opened May 1999, as printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "opened": 1999
+  },
+  {
+    "id": "estadio-el-encanto-mazatlan",
+    "name": "Estadio El Encanto",
+    "capacity": 20195,
+    "description": "Ground of Dorados de Sinaloa in Mazatlán (the club moved there in 2026).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dorados_de_Sinaloa"
+    ],
+    "notes": "R-402: Capacity 20,195 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "saniat-rmel-stadium-tetouan",
+    "name": "Saniat Rmel Stadium",
+    "capacity": 7000,
+    "description": "Home ground of Moghreb Tétouan in Tétouan.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moghreb_Tétouan"
+    ],
+    "notes": "R-402: Capacity 7,000 per the infobox; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "akure-township-stadium",
+    "name": "Akure Township Stadium",
+    "capacity": 2806,
+    "description": "Home ground of Sunshine Stars in Akure, Ondo State.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunshine_Stars_F.C."
+    ],
+    "notes": "R-402: Capacity 2,806 per the infobox, 5,000 per the lead; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "png-football-stadium-port-moresby",
+    "name": "PNG Football Stadium",
+    "capacity": 14800,
+    "description": "Home ground of Hekari United in Port Moresby.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hekari_United_F.C."
+    ],
+    "notes": "R-402: Capacity 14,800 as printed; the city is the club's base; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "turkistan-arena",
+    "name": "Turkistan Arena",
+    "capacity": 7000,
+    "description": "Home ground of FC Turan in Turkistan.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Turan"
+    ],
+    "notes": "R-402: Capacity 7,000 as printed; opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "tonsberg-gressbane",
+    "name": "Tønsberg Gressbane",
+    "description": "Ground of Eik-Tønsberg in Tønsberg, Norway.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eik-T%C3%B8nsberg"
+    ],
+    "notes": "R-403: Capacity 5,600 as the club page prints it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5600
+  },
+  {
+    "id": "old-barn-way-southwick",
+    "name": "Old Barn Way",
+    "description": "Ground of Southwick F.C. in Southwick, West Sussex.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southwick_F.C."
+    ],
+    "notes": "R-403: Capacity printed as 1,950 standing plus 50 seated (no single total printed); coordinates printed 50 50 03.64 N, 0 13 33.28 W; opening year not printed; the club lost the ground lease in 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sportanlage-felsen-halle",
+    "name": "Sportanlage Felsen",
+    "description": "Felsensportplatz of Turbine Halle (Wacker Halle) in Halle (Saale).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wacker_Halle"
+    ],
+    "notes": "R-403: Capacity 1,000 (about 70 seated) today; 12,000 at its peak before stands were removed in 1999; opening year and coordinates not printed. The club played at Kurt-Wabbel-Stadion 1936-1954 (peak capacity 35,000). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "spanjaardslaan-haarlem",
+    "name": "Spanjaardslaan",
+    "description": "Ground of Koninklijke HFC in Haarlem.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koninklijke_HFC"
+    ],
+    "notes": "R-403: Capacity 1,000; in use by the club since 1899 (earlier De Koekamp); coordinates printed 52 21 49.7 N, 4 37 22.4 E (52.363806, 4.622889). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000,
+    "opened": 1899
+  },
+  {
+    "id": "stadion-am-zoo-wuppertal",
+    "name": "Stadion am Zoo",
+    "description": "Ground of Wuppertaler SV in Wuppertal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wuppertaler_SV"
+    ],
+    "notes": "R-403: Capacity 23,067 as the page prints it; opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 23067
   }
 ]

@@ -25,3 +25,12 @@ Sonnet. Fetch tool only (no curl); no bot check or refusal met. Pages read throu
 ## Next
 1. Clubs of the Oberliga Süd / Oberliga West / Oberliga Nord 1950s season pages (links first) and the Dutch Eerste Klasse 1900s pages for the red-link names.
 2. A second pass on Folkestone via a Kent League page of 1890.
+
+## Fold (R-403, 2026-12-03)
+- `incoming/R-403/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
