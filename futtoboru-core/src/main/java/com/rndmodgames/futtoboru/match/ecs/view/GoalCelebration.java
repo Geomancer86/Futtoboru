@@ -16,7 +16,11 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
  */
 public final class GoalCelebration {
 
-    public static final int MATES = 3;
+    public static final int MATES = 2;
+    /** Men of the scoring side who walk back to their half (view only), at most. */
+    public static final int WALKERS = 16;
+    /** How far the rest drift toward their own half while the others celebrate, metres (a walk, 1.6 m/s at most). */
+    public static final double WALK_BACK_M = 1.0;
     /** Distance the team-mates stop from the scorer, metres. */
     public static final double STANDOFF_M = 0.9;
     /** Seconds (view time) to reach him, to hold the handshake from there, and to release again. */
@@ -35,7 +39,7 @@ public final class GoalCelebration {
     private final int[] slot = new int[MATES];
     private final double[] angle = new double[MATES];
     private final double[] dist = new double[MATES];
-    private final int[] index = { -1, -1, -1 };
+    private final int[] index = { -1, -1 };
     private final double[] px = new double[MATES];
     private final double[] py = new double[MATES];
     private final double[] pvx = new double[MATES];
@@ -43,6 +47,10 @@ public final class GoalCelebration {
     private final double[] heading = new double[MATES];
     private final boolean[] contact = new boolean[MATES];
     private final boolean[] drawn = new boolean[MATES];
+    private final int[] backIndex = new int[WALKERS];
+    private final double[] backVx = new double[WALKERS];
+    private final double[] backVy = new double[WALKERS];
+    private int backCount;
 
     public GoalCelebration(GoalMoment moment) {
         if (moment == null) {
@@ -84,6 +92,23 @@ public final class GoalCelebration {
             return -6 * u * (1 - u) / RELEASE_S;
         }
         return 0;
+    }
+
+    /** How far a man walking back has gone, 0..1..0 over the whole celebration (smooth, back on the simulation at the end). */
+    public static double walkBack(double age) {
+        if (age <= 0 || age >= endSeconds()) {
+            return 0;
+        }
+        double s = Math.sin(Math.PI * age / endSeconds());
+        return s * s;
+    }
+
+    /** The rate of change of {@link #walkBack} per second. */
+    public static double walkBackRate(double age) {
+        if (age <= 0 || age >= endSeconds()) {
+            return 0;
+        }
+        return Math.PI / endSeconds() * Math.sin(2 * Math.PI * age / endSeconds());
     }
 
     private static double smooth(double u) {
@@ -157,6 +182,7 @@ public final class GoalCelebration {
         for (int r = 0; r < MATES; r++) {
             drawn[r] = false;
         }
+        backCount = 0;
         if (!activeAt(now)) {
             return;
         }
@@ -181,6 +207,7 @@ public final class GoalCelebration {
         if (pickedFor != moment.startSeconds()) {
             pick(pass, side, scorerSlot, scorer);
         }
+        walkBack(pass, side, scorerSlot, age, tickSeconds);
         for (int i = 0; i < pass.size(); i++) {
             ViewTransform t = pass.get(i);
             BodyComponent b = bodies.get(t.entity);
@@ -215,6 +242,58 @@ public final class GoalCelebration {
                 drawn[r] = true;
             }
         }
+    }
+
+    /** The rest of the scoring side's outfield men, up the pitch past the halfway line, drift back toward their own half. */
+    private void walkBack(InterpolationPass pass, int side, int scorerSlot, double age, double tickSeconds) {
+        double ownSign = 0;
+        for (int i = 0; i < pass.size() && ownSign == 0; i++) {
+            BodyComponent b = bodies.get(pass.get(i).entity);
+            if (b != null && b.team.ordinal() == side && b.slot == 0) {
+                ownSign = Math.signum(pass.get(i).currX());
+            }
+        }
+        if (ownSign == 0) {
+            return;
+        }
+        double w = walkBack(age);
+        double rate = walkBackRate(age);
+        for (int i = 0; i < pass.size() && backCount < WALKERS; i++) {
+            ViewTransform t = pass.get(i);
+            BodyComponent b = bodies.get(t.entity);
+            if (b == null || b.team.ordinal() != side || b.slot == 0 || b.slot == scorerSlot || b.isDown()
+                    || picked(b.slot) || t.currX() * ownSign >= 0) {
+                continue;
+            }
+            IdentityComponent id = ids.get(t.entity);
+            if (id == null) {
+                continue;
+            }
+            t.x = (float) (t.x + ownSign * WALK_BACK_M * w);
+            backIndex[backCount] = id.index;
+            backVx[backCount] = (t.currX() - t.prevX()) / tickSeconds + ownSign * WALK_BACK_M * rate;
+            backVy[backCount] = (t.currY() - t.prevY()) / tickSeconds;
+            backCount++;
+        }
+    }
+
+    private boolean picked(int teamSlot) {
+        for (int r = 0; r < count; r++) {
+            if (slot[r] == teamSlot) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Whether the man with this view key is shaking the scorer's hand now (the replay buffer records it). */
+    boolean handshaking(int entity) {
+        for (int r = 0; r < count; r++) {
+            if (drawn[r] && index[r] == entity) {
+                return contact[r];
+            }
+        }
+        return false;
     }
 
     private boolean activeAt(double now) {
@@ -262,12 +341,19 @@ public final class GoalCelebration {
             if (drawn[r] && index[r] == entity) {
                 pose.vx = pvx[r];
                 pose.vy = pvy[r];
-                pose.celebrate = contact[r];
+                pose.handshake = contact[r];
                 if (!Double.isNaN(heading[r])) {
                     pose.facing = heading[r];
                     pose.hasFacing = true;
                     pose.facingLocked = true;
                 }
+                return true;
+            }
+        }
+        for (int k = 0; k < backCount; k++) {
+            if (backIndex[k] == entity) {
+                pose.vx = backVx[k];
+                pose.vy = backVy[k];
                 return true;
             }
         }

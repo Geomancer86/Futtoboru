@@ -116,6 +116,8 @@ public interface ActorSprites {
         public boolean charge;
         /** Celebrating a goal (a view-side moment, never the simulation). */
         public boolean celebrate;
+        /** The scorer's arms are up (ANIM-05), and a team-mate shakes his hand: view moments, replayed from flags. */
+        public boolean arms, handshake;
         /** F-20: the short action pose being played (or NONE), its age in s, and the keeper's dive heading (NaN = none). */
         public PoseCues.Cue cue = PoseCues.Cue.NONE;
         public double cueAge;
@@ -147,7 +149,7 @@ public interface ActorSprites {
             role = null;
             index = 0;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
-            hasFacing = facingLocked = down = charge = celebrate = windup = stumble = dejected = holding = ballKnown = false;
+            hasFacing = facingLocked = down = charge = celebrate = arms = handshake = windup = stumble = dejected = holding = ballKnown = false;
             cue = PoseCues.Cue.NONE;
             anticipation = PoseCues.Anticipation.NONE;
             cueAge = 0;
