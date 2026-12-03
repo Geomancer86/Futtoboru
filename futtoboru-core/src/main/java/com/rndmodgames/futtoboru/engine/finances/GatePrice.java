@@ -71,8 +71,25 @@ public final class GatePrice {
      * the big day's crowd carries the step (placeholder, D30).
      */
     public static double matchPence(Club club, ClubEconomy economy, Match match) {
-        return isOccasion(match) ? occasionPence(club, economy, match.getMatchType())
+        return isOccasion(match) && occasionStep(club) ? occasionPence(club, economy, match.getMatchType())
                 : pence(club, economy, match.getMatchType());
+    }
+
+    /** GATE-02: does the club charge a step dearer on a Cup tie or holiday? Yes by default (every AI club). */
+    public static boolean occasionStep(Club club) {
+        AdmissionChoice choice = club != null ? club.getAdmissionChoice() : null;
+        return choice == null || choice.isOccasionStep();
+    }
+
+    /** GATE-02: the player's choice: the holiday and Cup step on or off. */
+    public static void setOccasionStep(Club club, boolean on) {
+        if (club == null) {
+            return;
+        }
+        if (club.getAdmissionChoice() == null) {
+            club.setAdmissionChoice(new AdmissionChoice());
+        }
+        club.getAdmissionChoice().setOccasionStep(on);
     }
 
     /** The admission in pounds the club charges for {@code matchType} on {@code day}. */

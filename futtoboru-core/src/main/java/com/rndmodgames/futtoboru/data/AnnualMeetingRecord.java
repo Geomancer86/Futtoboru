@@ -53,6 +53,9 @@ public class AnnualMeetingRecord implements Serializable {
     /** FAN-01: the supporters' mood at the meeting (0..100) and its heaviest causes (names); null in older saves. */
     private Integer supportersMood;
     private List<String> supportersCauses = new ArrayList<>();
+    /** GATE-02: next season's season-ticket price in pence set at the meeting, and why (a bundle key); null in older saves. */
+    private Integer seasonTicketPence;
+    private String seasonTicketWhy;
 
     private Long secretaryId;
     /**
@@ -401,6 +404,22 @@ public class AnnualMeetingRecord implements Serializable {
 
     public void setVote(String vote) {
         this.vote = vote;
+    }
+
+    public Integer getSeasonTicketPence() {
+        return seasonTicketPence;
+    }
+
+    public void setSeasonTicketPence(Integer seasonTicketPence) {
+        this.seasonTicketPence = seasonTicketPence;
+    }
+
+    public String getSeasonTicketWhy() {
+        return seasonTicketWhy;
+    }
+
+    public void setSeasonTicketWhy(String seasonTicketWhy) {
+        this.seasonTicketWhy = seasonTicketWhy;
     }
 
     public Integer getSupportersMood() {

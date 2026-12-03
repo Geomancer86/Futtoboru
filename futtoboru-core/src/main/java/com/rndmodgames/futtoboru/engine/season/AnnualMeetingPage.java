@@ -41,6 +41,11 @@ public final class AnnualMeetingPage {
     public final Integer secondVotesFor;
     /** FAN-01: what the supporters said at the meeting, one line; null when the record has none (an older save). */
     public final String supporters;
+    /** GATE-02: next season's season-ticket price in pence and why (a bundle key); null in an older save. */
+    public final Integer ticketPence;
+    public final String ticketWhy;
+    /** GATE-02: how many would buy at that price, as things stand (the sale is made at the 1 May rollover). */
+    public final int ticketHolders;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
     public final Integer nextTarget;
     /** The committee offers new terms. */
@@ -75,6 +80,13 @@ public final class AnnualMeetingPage {
         this.supporters = r.getSupportersMood() != null
                 ? com.rndmodgames.futtoboru.engine.fans.Supporters.line(r.getSupportersMood(), r.getSupportersCauses())
                 : null;
+        this.ticketPence = r.getSeasonTicketPence();
+        this.ticketWhy = r.getSeasonTicketWhy();
+        this.ticketHolders = ticketPence != null && club != null && game.getGameDate() != null
+                ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holders(club,
+                        com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game, club,
+                                game.getGameDate().toLocalDate()), ticketPence)
+                : 0;
         this.nextTarget = club != null ? CommitteeManager.nextTargetPosition(game, club, r.getPlace()) : null;
         this.termsOffered = r.isReengaged();
         this.settled = r.isDecided();
@@ -131,6 +143,21 @@ public final class AnnualMeetingPage {
 
     public String settledKey() {
         return accepted ? "agm_screen_settled_accepted" : "agm_screen_settled_left";
+    }
+
+    /** GATE-02: the season-ticket line: the price, why, how many would buy and the money; null in an older save. */
+    public String ticketLine() {
+        if (ticketPence == null) {
+            return null;
+        }
+        return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_line",
+                com.rndmodgames.futtoboru.data.Season.label(seasonYear + 1),
+                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.data.ClubEconomy.pounds(ticketPence)),
+                com.rndmodgames.localization.LanguageModLoader.getValue(ticketWhy != null ? ticketWhy
+                        : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.WHY_USUAL),
+                ticketHolders, com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.money(ticketHolders, ticketPence)));
     }
 
     public String leaveKey() {
