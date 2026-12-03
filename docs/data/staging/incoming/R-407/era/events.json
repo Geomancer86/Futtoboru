@@ -1,0 +1,550 @@
+[
+  {
+    "id": "press-1895-southern-league-tables-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-southern-league-tables-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "Southern League 1894-95, tables as printed by the season page (checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw, sum of wins = sum of losses and goals for = goals against in each division). Champions: Millwall Athletic (Division One, unbeaten) and New Brompton (Division Two). Division One: 1 Millwall Athletic P16 W12 D4 L0 68-19 28 pts; 2 Luton Town P16 W9 D4 L3 36-22 22 pts; 3 Southampton St. Mary's P16 W9 D2 L5 34-25 20 pts; 4 Ilford P16 W6 D3 L7 26-40 15 pts; 5 Reading P16 W6 D2 L8 33-38 14 pts; 6 Chatham Town P16 W4 D5 L7 22-25 13 pts; 7 Royal Ordnance Factories P16 W3 D6 L7 20-30 12 pts; 8 Clapton P16 W5 D1 L10 22-38 11 pts; 9 Swindon Town P16 W4 D1 L11 24-48 9 pts. Division Two: 1 New Brompton P12 W11 D0 L1 57-10 22 pts; 2 Sheppey United P12 W6 D1 L5 25-23 13 pts; 3 Old St.Stephen's P12 W6 D0 L6 26-26 12 pts; 4 Uxbridge P12 W4 D3 L5 14-20 11 pts; 5 Bromley P12 W4 D1 L7 23-30 9 pts; 6 Chesham P12 W3 D3 L6 20-42 9 pts; 7 Maidenhead P12 W2 D4 L6 19-33 8 pts.  Test matches (bottom three of Division One v top three of Division Two): Swindon Town 1-5 New Brompton; Clapton 5-1 Sheppey United; Royal Ordnance Factories 3-1 Old St.Stephen's. Only New Brompton, the Division Two champions, went up, so Division One grew to ten. Sixteen clubs in two divisions. Millwall Athletic declined an invitation to the Football League because of travel (the page prints this). No points deductions, no ground names printed."
+  },
+  {
+    "id": "press-1896-southern-league-tables-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-southern-league-tables-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "Southern League 1895-96, tables as printed by the season page (checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw, sum of wins = sum of losses and goals for = goals against in each division). Champions: Millwall Athletic (Division One, second title) and Wolverton LNWR (Division Two). Division One: 1 Millwall Athletic P18 W16 D1 L1 75-16 33 pts; 2 Luton Town P18 W13 D1 L4 68-14 27 pts; 3 Southampton St. Mary's P18 W12 D0 L6 44-23 24 pts; 4 Reading P18 W11 D1 L6 45-38 23 pts; 5 Chatham Town P18 W9 D2 L7 43-45 20 pts; 6 New Brompton P18 W7 D4 L7 30-37 18 pts; 7 Swindon Town P18 W6 D4 L8 38-41 16 pts; 8 Clapton P18 W4 D2 L12 30-67 10 pts; 9 Royal Ordnance Factories P18 W3 D3 L12 23-44 9 pts; 10 Ilford P18 W0 D0 L18 10-81 0 pts. Division Two: 1 Wolverton LNWR P16 W13 D1 L2 43-10 27 pts; 2 Sheppey United P16 W11 D3 L2 60-19 25 pts; 3 1st Scots Guards P16 W8 D5 L3 37-22 21 pts; 4 Uxbridge P16 W9 D1 L6 28-23 19 pts; 5 Old St.Stephen's P16 W6 D3 L7 34-21 15 pts; 6 Guildford P16 W7 D1 L8 29-41 15 pts; 7 Maidenhead P16 W4 D1 L11 20-49 9 pts; 8 Chesham P16 W2 D3 L11 15-48 7 pts; 9 Bromley P16 W2 D2 L12 16-49 6 pts. Windsor & Eton resigned after one match (0-0 with one loss printed, record expunged) and are not in the table checked. Test matches: Ilford 0-2 Wolverton LNWR; Royal Ordnance Factories 2-4 Sheppey United; Clapton 4-1 1st Scots Guards. Wolverton LNWR and Sheppey United were promoted; Clapton and Royal Ordnance Factories stayed up (the page says Clapton and Ilford left the league after the season, Luton Town left for the United League, Guildford, Bromley and Windsor & Eton resigned). Luton Town applied for election to Football League Division Two and was not elected (printed). No ground names printed."
+  },
+  {
+    "id": "press-1897-southern-league-tables-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-01",
+    "effective": "1897-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-southern-league-tables-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "Southern League 1896-97, tables as printed by the season page (checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw, sum of wins = sum of losses and goals for = goals against in each division). Champions: Southampton St. Mary's (Division One, unbeaten) and Dartford (Division Two, no promotion). Division One: 1 Southampton St.Mary's P20 W15 D5 L0 63-18 35 pts; 2 Millwall Athletic P20 W13 D5 L2 63-24 31 pts; 3 Chatham Town P20 W13 D1 L6 54-29 27 pts; 4 Tottenham Hotspur P20 W9 D4 L7 43-29 22 pts; 5 Gravesend United P20 W9 D4 L7 35-34 22 pts; 6 Swindon Town P20 W8 D3 L9 33-37 19 pts; 7 Reading P20 W8 D3 L9 31-49 19 pts; 8 New Brompton P20 W7 D2 L11 32-42 16 pts; 9 Northfleet P20 W5 D4 L11 24-46 14 pts; 10 Sheppey United P20 W5 D1 L14 34-47 11 pts; 11 Wolverton L&NWR P20 W2 D0 L18 17-74 4 pts; 12 Royal Ordnance Factories P7 W1 D4 L2 11-5 6 pts. Division Two: 1 Dartford P24 W16 D4 L4 83-19 36 pts; 2 RETB Chatham P24 W11 D9 L4 49-37 31 pts; 3 Freemantle P24 W12 D4 L8 58-40 28 pts; 4 Uxbridge P24 W11 D5 L8 62-37 27 pts; 5 Wycombe Wanderers P24 W10 D6 L8 37-54 26 pts; 6 Chesham P24 W11 D3 L10 41-55 25 pts; 7 Southall P24 W9 D6 L9 55-52 24 pts; 8 1st Scots Guards P24 W9 D6 L9 49-50 24 pts; 9 Warmley P24 W10 D3 L11 44-43 23 pts; 10 West Herts P24 W11 D1 L12 41-49 23 pts; 11 Old St.Stephen's P24 W5 D7 L12 36-52 17 pts; 12 Maidenhead P24 W4 D8 L12 33-64 16 pts; 13 1st Coldstream Guards P24 W3 D6 L15 30-66 12 pts.  Test matches (bottom three of Division One v top three of Division Two): Wolverton L&NWR 2-0 Dartford; Sheppey United 2-1 RETB Chatham; Freemantle 3-0 Northfleet. Freemantle won its match but withdrew from the league, so Northfleet stayed up. Royal Ordnance Factories resigned after seven matches and their record was expunged (the row is printed with 7 played; it is left out of the sums checked). Millwall Athletic and Tottenham Hotspur are said to have applied for Football League election and not been elected (the page text and its election section differ: only Millwall with one vote are listed). Southampton St. Mary's became Southampton at the end of the season. The page prints 12 clubs in Division One and 13 in Division Two. No ground names printed."
+  },
+  {
+    "id": "press-1898-southern-league-tables-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-southern-league-tables-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "Southern League 1897-98, tables as printed by the season page (checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw, sum of wins = sum of losses and goals for = goals against in each division). Champions: Southampton (Division One, second title) and Royal Artillery Portsmouth (Division Two). Division One: 1 Southampton P22 W18 D1 L3 53-18 37 pts; 2 Bristol City P22 W13 D7 L2 67-33 33 pts; 3 Tottenham Hotspur P22 W12 D4 L6 52-31 28 pts; 4 Chatham Town P22 W12 D4 L6 50-34 28 pts; 5 Reading P22 W8 D7 L7 39-31 23 pts; 6 New Brompton P22 W9 D4 L9 37-37 22 pts; 7 Sheppey United P22 W10 D1 L11 40-49 21 pts; 8 Gravesend United P22 W7 D6 L9 28-39 20 pts; 9 Millwall Athletic P22 W8 D2 L12 48-45 18 pts; 10 Swindon Town P22 W7 D2 L13 36-48 16 pts; 11 Northfleet P22 W4 D3 L15 29-60 11 pts; 12 Wolverton L&NWR P22 W3 D1 L18 28-82 7 pts. Division Two: 1 Royal Artillery Portsmouth P22 W19 D1 L2 75-22 39 pts; 2 Warmley P22 W19 D0 L3 108-15 38 pts; 3 West Herts P22 W11 D6 L5 50-48 28 pts; 4 Uxbridge P22 W11 D2 L9 39-57 24 pts; 5 St Albans P22 W9 D5 L8 47-41 23 pts; 6 Dartford P22 W11 D0 L11 68-55 22 pts; 7 Southall P22 W8 D2 L12 49-61 18 pts; 8 Chesham P22 W8 D2 L12 38-48 18 pts; 9 Old St.Stephen's P22 W7 D2 L13 47-66 16 pts; 10 Wycombe Wanderers P22 W7 D2 L13 37-55 16 pts; 11 Maidenhead P22 W4 D4 L14 27-81 12 pts; 12 RETB Chatham P22 W4 D2 L16 26-62 10 pts.  Test matches, a four-club round robin of the bottom two of Division One and the top two of Division Two: Royal Artillery Portsmouth P4 W3 D1 L0 8-4 7 pts (promoted); Warmley P4 W2 D1 L1 14-7 5 pts (promoted); Northfleet P4 W1 D0 L3 6-11 2 pts (relegated, left the league); Wolverton L&NWR P4 W0 D2 L2 5-11 2 pts. Both Division Two clubs went up. Bristol City were newly elected to Division One and applied to the Football League and were not elected (printed). Darwen, New Brighton Tower, Glossop North End and Barnsley were readmitted when the League expanded by four clubs (printed). Old St.Stephen's became Shepherd's Bush and West Herts merged with Watford St Mary's to form Watford at the end of the season; Dartford and RETB Chatham left for the Kent League (the page also calls them resigned)."
+  },
+  {
+    "id": "press-1893-argentine-league-table-1893",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-08-20",
+    "effective": "1893-08-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-argentine-league-table-1893",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Association Football League 1893 (23 April to 20 August 1893), final table as printed by the season page, checked in code (P = W+D+L, 2 points a win, 1 a draw, sum of wins = sum of losses, goals for = goals against): 1 Lomas P8 W7 D1 L0 26-2 15 pts; 2 Flores P8 W5 D0 L3 19-9 10 pts; 3 Quilmes Rovers P8 W3 D3 L2 12-11 9 pts; 4 English High School P8 W1 D2 L5 6-25 4 pts; 5 Buenos Aires and Rosario Railway P8 W0 D2 L6 3-19 2 pts. Five clubs, each meant to play the others three times; the third round was dropped after Buenos Aires and Rosario Railway and English High School retired (the page notes English High School \"retired after eight matches played\"). The page infobox says 21 matches and 67 goals; the table rows sum to 40 played (20 matches) and 66 goals for and against, and the results grid has 20 scores (one a walk-over), so the infobox is one match and one goal above the table: staged as printed, not reconciled. Top scorer William Leslie (Lomas). Biggest win Lomas 11-0 English H.S. The page prints results (home v away): BAR 0-0 ENG, BAR 1-2 FLO, BAR 0-2 LOM, BAR 2-2 QUI; ENG 2-0 BAR, ENG 2-5 FLO, ENG 0-5 LOM, ENG 2-2 QUI; FLO 6-1 BAR, FLO 2-0 ENG, FLO 0-1 LOM, FLO 2-4 QUI; LOM 3-0 BAR, LOM 11-0 ENG, LOM 1-0 FLO, LOM 2-2 QUI; QUI 2-0 BAR, QUI W.O. ENG, QUI 0-2 FLO, QUI 0-1 LOM. Table and results tagged citation needed on the page. The page's \"Quilmes Rovers\" is staged as quilmes-club (1892-94, R-30 split)."
+  },
+  {
+    "id": "press-1894-argentine-league-table-1894",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-09-09",
+    "effective": "1894-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-argentine-league-table-1894",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Association Football League 1894 (15 April to 9 September 1894), final table as printed by the season page, checked in code (P = W+D+L, 2 points a win, 1 a draw, sum of wins = sum of losses, goals for = goals against): 1 Lomas P10 W8 D2 L0 38-4 18 pts; 2 Rosario A.C. P10 W6 D2 L2 21-8 14 pts; 3 Flores P10 W6 D0 L4 27-21 12 pts; 4 Lobos P10 W3 D3 L4 14-22 9 pts; 5 St. Andrew's P10 W3 D0 L7 11-24 6 pts; 6 Retiro A.C. P10 W0 D1 L9 1-33 1 pts. Six clubs, 30 matches, 112 goals. Top scorer James Gifford (Flores). English High School dissolved (its players joined Lanus A.C. and Lobos), Buenos Aires and Rosario Railway left soon after the start; Rosario A.C. and Retiro A.C. made their debut; St. Andrew's returned. The page says most results and goal data were lost; the table is tagged citation needed."
+  },
+  {
+    "id": "press-1895-argentine-league-table-1895",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-08-30",
+    "effective": "1895-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-argentine-league-table-1895",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Association Football League 1895 (10 May to 30 August 1895), final table as printed by the season page, checked in code (P = W+D+L, 2 points a win, 1 a draw, sum of wins = sum of losses): 1 Lomas 10-8-2-0 18 pts; 2 Lomas Academy 10-6-1-3 13 pts; 3 Flores 10-6-0-4 12 pts; 4 Retiro A.C. 10-3-1-6 7 pts; 5 English High School 10-2-1-7 5 pts; 6 Quilmes Rovers 10-2-1-7 5 pts. Six clubs, 30 matches; the page prints no goals for or against. Lomas Academy, a second team of the same institution, was runner-up. This was the last tournament of Buenos Aires and Rosario Railway before its merger with Belgrano Athletic Club (it does not appear in the table). The table is tagged citation needed. English High School appears again in 1895 although the 1894 page says it dissolved: not reconciled. \"Quilmes Rovers\" is staged as rovers-athletic-club-quilmes (R-30 split, 1893-97)."
+  },
+  {
+    "id": "press-1896-argentine-league-table-1896",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-08-15",
+    "effective": "1896-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-argentine-league-table-1896",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Association Football League 1896 (10 May to 15 August 1896), final table as printed by the season page, checked in code (P = W+D+L, 2 points a win, 1 a draw, sum of wins = sum of losses, goals for = goals against): 1 Lomas Academy P8 W6 D0 L2 18-10 12 pts; 2 Flores P8 W5 D0 L3 17-8 10 pts; 3 Lomas P8 W4 D1 L3 16-11 9 pts; 4 Belgrano A.C. P8 W3 D2 L3 10-15 8 pts; 5 Retiro A.C. P8 W0 D1 L7 6-23 1 pts. Five clubs, each playing the others twice. Top scorers Thomas Fearnley Allen (Flores) and Juan Anderson (Lomas), 7 goals each. Biggest wins Lomas Academy 6-1 Belgrano A.C. and Retiro A.C. 0-5 Lomas. Lomas Academy, the second team of Lomas Athletic Club, won its first title; Lomas Athletic Club was dissolved after the tournament (printed). The table is tagged citation needed. The page's table GF/GA do not sum equal: see the check line in RESEARCH.md if it fires."
+  },
+  {
+    "id": "press-1897-argentine-league-table-1897",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-09-19",
+    "effective": "1897-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-argentine-league-table-1897",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Argentine Association Football League 1897 (1897 (league dates not printed; play-offs 8, 12 and 19 September 1897)), final table as printed by the season page, checked in code (P = W+D+L, 2 points a win, 1 a draw, sum of wins = sum of losses, goals for = goals against): 1 Lomas P12 W9 D2 L1 55-9 20 pts; 2 Lanús A.C. P12 W10 D0 L2 39-8 20 pts; 3 Belgrano A.C. P12 W9 D1 L2 47-15 19 pts; 4 Flores P12 W6 D1 L5 44-22 13 pts; 5 Palermo A.C. P12 W4 D0 L8 11-50 8 pts; 6 Belgrano A.C. \"B\" P12 W1 D1 L10 10-56 3 pts; 7 Banfield P12 W0 D1 L11 6-52 1 pts. Seven clubs. Lomas and Lanús A.C. finished level on 20 points and played a play-off: 8 September 1-1 after extra time, 12 September 0-0 after extra time, 19 September 1-0 to Lomas, who won the title. Top scorer William Stirling (Lomas), 20 goals. Belgrano A.C. registered a \"B\" team (no club record: a reserve side). Lanús A.C. is not related to Club Atlético Lanús (printed). The table is tagged citation needed."
+  },
+  {
+    "id": "press-1896-belgian-first-division-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-belgian-first-division-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1895-96 (UBSSA championship), final table as printed, checked in code (P = W+D+L, 2 points a win, 1 a draw, wins = losses, goals for = goals against; any difference is listed in RESEARCH.md): 1 F.C. Liégeois P12 W9 D2 L1 32-11 20 pts; 2 Antwerp F.C. P12 W7 D0 L5 33-13 14 pts; 3 Sporting Club de Bruxelles P12 W6 D1 L5 31-29 13 pts; 4 Léopold Club de Bruxelles P12 W6 D0 L6 31-29 12 pts; 5 Racing Club de Bruxelles P12 W6 D0 L6 32-31 12 pts; 6 F.C. Brugeois P12 W5 D1 L6 22-21 11 pts; 7 Union F.C. d'Ixelles P12 W1 D0 L11 5-51 2 pts. The first Belgian championship, seven clubs. Several results are marked \"match awarded\"; F.C. Brugeois are marked as not taking part the next season. No match dates, test matches or play-offs are printed. Check result: the printed goals for sum to 186 and goals against to 185 (one goal differs on the page, staged as printed; the match grid was not read). The date is the season placeholder, as in the earlier Belgian events."
+  },
+  {
+    "id": "press-1897-belgian-first-division-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-belgian-first-division-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1896-97 (UBSSA championship), final table as printed, checked in code (P = W+D+L, 2 points a win, 1 a draw, wins = losses, goals for = goals against; any difference is listed in RESEARCH.md): 1 Racing Club de Bruxelles P10 W8 D2 L0 45-10 18 pts; 2 F.C. Liégeois P10 W6 D2 L2 31-13 14 pts; 3 Antwerp F.C. P10 W6 D1 L3 27-10 13 pts; 4 Léopold Club de Bruxelles P10 W4 D0 L6 24-33 8 pts; 5 Athletic and Running Club de Bruxelles P10 W3 D1 L6 25-24 7 pts; 6 Sporting Club de Bruxelles P10 W0 D0 L10 2-64 0 pts. Six clubs. The table carries a note \"withdrew mid-season, remaining results awarded\" that the page does not tie to a named club. No dates are printed. The date is the season placeholder, as in the earlier Belgian events."
+  },
+  {
+    "id": "press-1898-belgian-first-division-table-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-belgian-first-division-table-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Belgian_First_Division"
+    ],
+    "notes": "Belgian First Division 1897-98 (UBSSA championship), final table as printed, checked in code (P = W+D+L, 2 points a win, 1 a draw, wins = losses, goals for = goals against; any difference is listed in RESEARCH.md): 1 F.C. Liégeois P8 W6 D2 L0 30-5 14 pts; 2 Racing Club de Bruxelles P8 W4 D2 L2 18-7 10 pts; 3 Léopold Club de Bruxelles P8 W2 D4 L2 17-23 8 pts; 4 Athletic and Running Club de Bruxelles P8 W2 D2 L4 11-17 6 pts; 5 Antwerp F.C. P8 W1 D0 L7 7-31 2 pts. Five clubs. Two results were \"match awarded\" and the Léopold v Antwerp match was cancelled after being postponed three times (printed). No dates, play-off or withdrawals are printed. The date is the season placeholder, as in the earlier Belgian events."
+  },
+  {
+    "id": "press-1898-swiss-championship-1897-98-results",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-swiss-championship-1897-98-results",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Swiss_Serie_A"
+    ],
+    "notes": "Swiss championship 1897-98 (the first), results as printed on the season page: Group A: Grasshopper Club Zürich 7-2 FC Zürich. Group B: Villa Longchamp Lausanne 1-0 FC Yverdon; Lausanne Football and Cricket Club 4-0 Maison Neuve Vevey; Lausanne Football and Cricket Club 5-2 Villa d'Ouchy (Lausanne); Villa Longchamp Lausanne 1-0 Lausanne Football and Cricket Club. Group C: Le Château de Lancy 4-0 Racing Club de Genève; La Châtelaine Genève 9-2 Le Château de Lancy. Final stage: Grasshopper Club Zürich 6-1 Villa Longchamp Lausanne; Grasshopper Club Zürich 2-0 La Châtelaine Genève. Grasshopper Club Zürich won the championship. The page prints no dates, venues or scorers. Totals checked in code: 9 matches, 46 goals (the sum of the printed scores). Complements press-1898-swiss-first-champion."
+  },
+  {
+    "id": "press-1893-world-championship-sunderland-v-queens-park",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-01",
+    "effective": "1893-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-world-championship-sunderland-v-queens-park",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial \"Football World Championship\" match, April 1893 (day not printed), Newcastle Road, Sunderland: Sunderland 4-2 Queen's Park (English champions v Scottish club). Reported by the Glasgow Herald of 4 April 1893 and the Scottish Referee of 7 April 1893. Scorers, attendance and referee are not printed by the page read. A friendly between clubs, not a League or Cup tie."
+  },
+  {
+    "id": "press-1893-world-championship-queens-park-v-wolves",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-18",
+    "effective": "1893-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-world-championship-queens-park-v-wolves",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial \"Football World Championship\" match, a fortnight after the Sunderland v Queen's Park game (played day not printed; the dated report is the Scotsman of 18 April 1893, so that date is used as the press date), Hampden Park, Glasgow: Queen's Park 5-0 Wolverhampton Wanderers (the FA Cup finalists of 1893 v the Scottish side). Also reported by the Scottish Referee, 21 April 1893. Scorers, attendance and referee are not printed. A friendly between clubs."
+  },
+  {
+    "id": "press-1894-world-championship-aston-villa-v-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-09",
+    "effective": "1894-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-world-championship-aston-villa-v-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial \"Football World Championship\" match, 9 April 1894, Perry Barr, Birmingham: Aston Villa 3-2 Celtic (the 1893-94 League champions of England and of Scotland). Reported by the Glasgow Herald and the Scotsman of 10 April 1894 and the Scottish Referee of 13 April 1894. Scorers, attendance and referee are not printed. A friendly between clubs."
+  },
+  {
+    "id": "press-1894-rangers-v-notts-county-challenge",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-05-01",
+    "effective": "1894-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-rangers-v-notts-county-challenge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial challenge match, \"a few weeks\" after the Villa v Celtic game (day not printed; the press date is the Glasgow Herald, Scotsman, The Times and Edinburgh Evening News of 1 May 1894, used here), Ibrox Park, Govan: Rangers 3-1 Notts County. Scorers, attendance and referee are not printed. A friendly between clubs."
+  },
+  {
+    "id": "press-1895-notts-county-v-rangers-return",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-16",
+    "effective": "1895-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-notts-county-v-rangers-return",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial challenge match, the return of the 1894 Rangers v Notts County game \"almost a year later\" (day and venue not printed; the press date is the Glasgow Herald of 16 April 1895, also the Scottish Referee of 19 April 1895): Notts County 1-0 Rangers. Scorers, attendance and referee are not printed. A friendly between clubs."
+  },
+  {
+    "id": "press-1895-world-championship-hearts-v-sunderland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-27",
+    "effective": "1895-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-world-championship-hearts-v-sunderland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_World_Championship_(football)",
+      "https://en.wikipedia.org/wiki/Football_World_Championship"
+    ],
+    "notes": "Unofficial \"Football World Championship\" match, 27 April 1895, Tynecastle Park, Edinburgh, attendance 15,000, referee Mr Dickson (Scotland): Heart of Midlothian 3-5 Sunderland (the Scottish champions of 1894-95 v the English champions). Scorers as printed (names with ball icons, no minutes): Hearts Taylor 1, McLaren 2; Sunderland Johnston 1, Campbell 2, Millar 1, Harvey 1. Goals checked in code: 3 and 5. Line-ups: the page prints 22 names under one heading without clearly separating the sides, so no XI is staged: Fairbairn, Battles, Mirk, A. Hall, McLaren, Hogg, Taylor, Chambers, Michael, Scott, Baird; Doig, McNeill, Gow, Dunlop, Auld, Johnston, Hannah, Gillespie, Harvey, Campbell, Millar (page order). Reported by the Glasgow Herald, 28 April 1895 (\"Saturday's Football. Heart of Mid-Lothian v. Sunderland\"), the Sunderland Daily Echo and the Scottish Referee, both 29 April 1895. The two clubs met twice more within six months (dates and scores not printed; Glasgow Herald and Scotsman, 17 September 1895). A friendly between clubs."
+  },
+  {
+    "id": "press-1896-denmark-xi-v-athens-olympic-demonstration",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-12",
+    "effective": "1896-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-denmark-xi-v-athens-olympic-demonstration",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1896_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Denmark_national_football_team"
+    ],
+    "notes": "Disputed unofficial match at the first Olympic Games, 12 April 1896, Podilatodromio (Neo Phaliron Velodrome), Athens, attendance 6,000: a Denmark XI v Podilatikos Syllogos Athinon, score printed as 0-9 or 0-15 (sources disagree) in Denmark's favour. Football is no official event of the 1896 Games; the page says the match was part of an unofficial programme or a demonstration, little reported because Crown Prince Constantine asked that non-programme sports not be reported, and that the historians Volker Kluge and Bill Mallon argue it never happened (a confusion with 1906). Two Danes are named (Eugen Schmidt, Holger Nielsen), nine are \"unknown players\". Scorers not printed. Confidence kept low."
+  },
+  {
+    "id": "press-1897-hamburg-altona-v-danish-selection",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-18",
+    "effective": "1897-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-hamburg-altona-v-danish-selection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team",
+      "https://en.wikipedia.org/wiki/Denmark_national_football_team"
+    ],
+    "notes": "Unofficial match, 18 April 1897, Hamburg (no ground named), about 5,000 spectators: a selection of the Danish Football Association beat a selection of the Hamburg-Altona Football Association 5-0 (the Germany page calls it an early international game). Scorers and newspaper are not printed by the pages read. The Danish side came as a visiting side to the German city."
+  },
+  {
+    "id": "press-1897-corinthians-south-africa-tour-details",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-corinthians-south-africa-tour-details",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Gettins",
+      "https://en.wikipedia.org/wiki/Cuthbert_Burnup",
+      "https://sahistory.org.za/article/football-south-africa-timeline-1862-2012"
+    ],
+    "notes": "Detail for press-1897-corinthians-tour-south-africa: the Corinthian squad that toured South Africa in 1897 had 14 players (Joseph Gettins is named as one, Cuthbert Burnup another; Burnup also helped the club win the London Charity Cup the same year) and was \"the first English team to play outside Europe\". The pages read print no dates, results, scorers or itinerary: staged as the tour, not as matches."
+  },
+  {
+    "id": "press-1898-orange-free-state-bantu-tour-of-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-orange-free-state-bantu-tour-of-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://sahistory.org.za/article/football-south-africa-timeline-1862-2012"
+    ],
+    "notes": "The Orange Free State Bantu Football Club toured England, becoming the first South African team to play in Europe (listed under 1898 on the South African history timeline; the same page lists a \"Kaffir Football Team\" tour of England, Wales, Scotland, Ireland and France with 50 games, captained by Joseph Twayi, under 1899, so the year is uncertain between the entries). No matches, dates or scores are printed."
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "status": "R-407 proposal: editions in the season.json `editions` shape for the Southern League 1894-95 to 1897-98. The competitions `southern-league` and `southern-league-second` are not in competitions.json yet (core from 16 Dec); the validator does not read this file. `start` is a placeholder for the season (the league opening day is not printed by the pages read). A league edition's size is checked by hand here: 9/7, 10/9 (+ Windsor & Eton who resigned), 12/13, 12/12.",
+  "seasons": [
+    {
+      "id": "1894-95",
+      "start": "1894-09-01T04:00:00",
+      "editions": [
+        {
+          "id": "southern-league-1894-95",
+          "competition": "southern-league",
+          "name": "1894-95 Southern League Division One",
+          "participants": [
+            "millwall-athletic",
+            "luton-town",
+            "southampton",
+            "ilford",
+            "reading",
+            "chatham-town",
+            "royal-ordnance-factories",
+            "clapton",
+            "swindon-town"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+          ],
+          "notes": "Division One members from the printed 1894-95 table (R-407)."
+        },
+        {
+          "id": "southern-league-second-1894-95",
+          "competition": "southern-league-second",
+          "name": "1894-95 Southern League Division Two",
+          "participants": [
+            "new-brompton",
+            "sheppey-united",
+            "old-st-stephens",
+            "uxbridge",
+            "bromley",
+            "chesham-town",
+            "maidenhead"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+          ],
+          "notes": "Division Two members from the printed 1894-95 table (R-407)."
+        }
+      ]
+    },
+    {
+      "id": "1895-96",
+      "start": "1895-09-01T04:00:00",
+      "editions": [
+        {
+          "id": "southern-league-1895-96",
+          "competition": "southern-league",
+          "name": "1895-96 Southern League Division One",
+          "participants": [
+            "millwall-athletic",
+            "luton-town",
+            "southampton",
+            "reading",
+            "chatham-town",
+            "new-brompton",
+            "swindon-town",
+            "clapton",
+            "royal-ordnance-factories",
+            "ilford"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+          ],
+          "notes": "Division One members from the printed 1895-96 table (R-407)."
+        },
+        {
+          "id": "southern-league-second-1895-96",
+          "competition": "southern-league-second",
+          "name": "1895-96 Southern League Division Two",
+          "participants": [
+            "wolverton-lnwr",
+            "sheppey-united",
+            "first-scots-guards",
+            "uxbridge",
+            "old-st-stephens",
+            "guildford",
+            "maidenhead",
+            "chesham-town",
+            "bromley"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+          ],
+          "notes": "Division Two members from the printed 1895-96 table (R-407). Windsor & Eton were elected and resigned after one match (record expunged): not listed as a member."
+        }
+      ]
+    },
+    {
+      "id": "1896-97",
+      "start": "1896-09-01T04:00:00",
+      "editions": [
+        {
+          "id": "southern-league-1896-97",
+          "competition": "southern-league",
+          "name": "1896-97 Southern League Division One",
+          "participants": [
+            "southampton",
+            "millwall-athletic",
+            "chatham-town",
+            "tottenham-hotspur",
+            "gravesend-united",
+            "swindon-town",
+            "reading",
+            "new-brompton",
+            "northfleet",
+            "sheppey-united",
+            "wolverton-lnwr",
+            "royal-ordnance-factories"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+          ],
+          "notes": "Division One members from the printed 1896-97 table (R-407). Royal Ordnance Factories resigned after seven matches (record expunged) and are listed as a member of the edition."
+        },
+        {
+          "id": "southern-league-second-1896-97",
+          "competition": "southern-league-second",
+          "name": "1896-97 Southern League Division Two",
+          "participants": [
+            "dartford",
+            "retb-chatham",
+            "freemantle",
+            "uxbridge",
+            "wycombe-wanderers",
+            "chesham-town",
+            "southall",
+            "first-scots-guards",
+            "warmley",
+            "west-herts",
+            "old-st-stephens",
+            "maidenhead",
+            "first-coldstream-guards"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+          ],
+          "notes": "Division Two members from the printed 1896-97 table (R-407)."
+        }
+      ]
+    },
+    {
+      "id": "1897-98",
+      "start": "1897-09-01T04:00:00",
+      "editions": [
+        {
+          "id": "southern-league-1897-98",
+          "competition": "southern-league",
+          "name": "1897-98 Southern League Division One",
+          "participants": [
+            "southampton",
+            "bristol-city",
+            "tottenham-hotspur",
+            "chatham-town",
+            "reading",
+            "new-brompton",
+            "sheppey-united",
+            "gravesend-united",
+            "millwall-athletic",
+            "swindon-town",
+            "northfleet",
+            "wolverton-lnwr"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+          ],
+          "notes": "Division One members from the printed 1897-98 table (R-407)."
+        },
+        {
+          "id": "southern-league-second-1897-98",
+          "competition": "southern-league-second",
+          "name": "1897-98 Southern League Division Two",
+          "participants": [
+            "royal-artillery-portsmouth",
+            "warmley",
+            "west-herts",
+            "uxbridge",
+            "st-albans",
+            "dartford",
+            "southall",
+            "chesham-town",
+            "old-st-stephens",
+            "wycombe-wanderers",
+            "maidenhead",
+            "retb-chatham"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+          ],
+          "notes": "Division Two members from the printed 1897-98 table (R-407)."
+        }
+      ]
+    }
+  ]
+}
