@@ -34,12 +34,12 @@ FORMAT = 1
 
 PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin",
                  "walk", "dribble", "tackle", "trap", "appeal", "dejected")
-KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "throwin", "celebrate", "walk", "bounce")
+KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "throwin", "celebrate", "walk", "bounce", "appeal", "trap")
 ANIM = {  # fps, loop
     "idle": (4, True), "run": (12, True), "walk": (8, True), "kick": (10, False), "header": (8, False),
     "charge": (12, True), "fall": (6, False), "injured": (3, True), "celebrate": (6, True),
     "throwin": (4, False), "catch": (8, False), "punch": (10, False), "dive": (7, False), "dribble": (12, True),
-    "tackle": (10, False), "trap": (8, False), "appeal": (4, False), "dejected": (3, True), "bounce": (6, True),
+    "tackle": (10, False), "trap": (8, False), "appeal": (4, False), "dejected": (3, True), "bounce": (6, True), "attend": (3, True),
     "flag": (2, False), "signal": (2, False),
 }
 PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impressions, not sourced records
@@ -48,7 +48,7 @@ PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impres
     "committee-b": {"role": "committee", "hat": "bowler", "jacket": (44, 40, 38), "trousers": (52, 50, 50),
                     "hatc": (28, 26, 28), "anims": ("idle", "walk")},
     "trainer": {"role": "trainer", "hat": None, "item": "bucket", "jacket": (200, 196, 184),
-                "trousers": (70, 66, 62), "anims": ("idle", "walk")},
+                "trousers": (70, 66, 62), "anims": ("idle", "walk", "attend")},
     "press": {"role": "press", "hat": "bowler", "jacket": (70, 60, 52), "trousers": (60, 56, 52),
               "hatc": (50, 44, 40), "anims": ("idle", "walk")},
     "telegraph-boy": {"role": "boy", "hat": "cap", "body": 0.8, "jacket": (90, 70, 50), "trousers": (90, 70, 50),
