@@ -112,7 +112,7 @@
   {
     "keep": "william-locker-1865",
     "drop": "arthur-locker-1865",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [
       "https://en.wikipedia.org/wiki/William_Locker"
     ],
@@ -122,7 +122,8 @@
         "club": "notts-county"
       }
     ],
-    "notes": "Staged \"Arthur Locker\" (Notts County 1889-90): Wikipedia has no Arthur Locker; William Locker was at Derby 1889-90 per his page and at Notts County 1888-89, 1890-92, so Arthur is probably a mis-name (the squad entry may belong to William in another season)."
+    "notes": "Staged \"Arthur Locker\" (Notts County 1889-90): Wikipedia has no Arthur Locker; William Locker was at Derby 1889-90 per his page and at Notts County 1888-89, 1890-92, so Arthur is probably a mis-name (the squad entry may belong to William in another season). PREP-DEDUPE: rejected, as the twin entry says: no source ties the Notts County 1889-90 Arthur Locker to William Locker.",
+    "mode": "merge"
   },
   {
     "keep": "bob-cain-1866",
@@ -290,7 +291,8 @@
       "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)",
       "https://en.wikipedia.org/wiki/Category:Third_Lanark_A.C._players"
     ],
-    "notes": "R-39: Sydney Ross b. 8 Jun 1869 (Liverpool 1892-93) is a Third Lanark category member; the page extract does not name Third Lanark seasons."
+    "notes": "R-39: Sydney Ross b. 8 Jun 1869 (Liverpool 1892-93) is a Third Lanark category member; the page extract does not name Third Lanark seasons. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "tom-mcinnes-1869",
@@ -300,16 +302,18 @@
       "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)",
       "https://en.wikipedia.org/wiki/Category:Third_Lanark_A.C._players"
     ],
-    "notes": "R-39: Third Lanark category member; Notts County/Forest man; Third Lanark 1893-94 season not shown."
+    "notes": "R-39: Third Lanark category member; Notts County/Forest man; Third Lanark 1893-94 season not shown. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "joe-cassidy-1872",
     "drop": "joseph-cassidy-1865",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [
       "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
     ],
-    "notes": "R-39: one Joe Cassidy, Motherwell, Newton Heath 1893, Celtic (1895); londonhearts prints him in Celtic XIs 1893-95, so the seasons overlap and are unresolved."
+    "notes": "R-39: one Joe Cassidy, Motherwell, Newton Heath 1893, Celtic (1895); londonhearts prints him in Celtic XIs 1893-95, so the seasons overlap and are unresolved. PREP-DEDUPE: not the same man: the drop id is a 1865 placeholder only in Ayr United 1913-14, 40 years after the 1872-born Newton Heath/Celtic man.",
+    "mode": "merge"
   },
   {
     "keep": "willie-groves-1865",
@@ -318,7 +322,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Willie_Groves"
     ],
-    "notes": "R-39: Wikipedia: Hibernian 1885-88, Celtic from Aug 1888 to 1890; the Hibernian 1889-90 entry (londonhearts) conflicts with his page, so possibly a misprint or another Groves. R-49: Patrick William Groves b. 1868-08-20, Hibernian, Celtic, WBA, Aston Villa; one Willie Groves (R-45 pair)."
+    "notes": "R-39: Wikipedia: Hibernian 1885-88, Celtic from Aug 1888 to 1890; the Hibernian 1889-90 entry (londonhearts) conflicts with his page, so possibly a misprint or another Groves. R-49: Patrick William Groves b. 1868-08-20, Hibernian, Celtic, WBA, Aston Villa; one Willie Groves (R-45 pair). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "jerry-reynolds-1867",
@@ -327,88 +332,100 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
     ],
-    "notes": "R-39: Jeremiah Reynolds b. 15 Apr 1867, Celtic; only one Jerry Reynolds footballer found; year ranges of the page unreadable. Staged ids: Celtic 1889-93 vs 1893-95."
+    "notes": "R-39: Jeremiah Reynolds b. 15 Apr 1867, Celtic; only one Jerry Reynolds footballer found; year ranges of the page unreadable. Staged ids: Celtic 1889-93 vs 1893-95. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "george-hogg-1865",
     "drop": "george-hogg-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [
       "https://en.wikipedia.org/wiki/George_Hogg_(footballer)"
     ],
-    "notes": "R-39: Hearts from 1892; page does not name St Bernard's (1891-92 entry), so only probable."
+    "notes": "R-39: Hearts from 1892; page does not name St Bernard's (1891-92 entry), so only probable. PREP-DEDUPE: not merged: the page does not name St Bernard's; the St Bernard's 1891-92 placeholder (b. 1865) differs from the Hearts man b. 1869-12-02 (twin entry rejected).",
+    "mode": "merge"
   },
   {
     "keep": "alf-smith-1865",
     "drop": "alfred-smith-1865",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [
       "https://en.wikipedia.org/wiki/Alf_Smith_(Scottish_footballer)"
     ],
-    "notes": "R-39: Dumbarton 1891-92 vs Dumbarton 1892-94, Alf/Alfred; no birth on the page."
+    "notes": "R-39: Dumbarton 1891-92 vs Dumbarton 1892-94, Alf/Alfred; no birth on the page. PREP-DEDUPE: not the same man: the drop id appears only for Hamilton Academical 1913-14; no birth date on either side.",
+    "mode": "merge"
   },
   {
     "keep": "archibald-ritchie-1868",
     "drop": "archibald-ritchie-1865-2",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-39: both East Stirlingshire 1890-91, same name, one born 1868-10; no page checked."
+    "notes": "R-39: both East Stirlingshire 1890-91, same name, one born 1868-10; no page checked. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "john-waterston-1865",
     "drop": "john-waterston-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-34/R-39: Waterston prints for St Bernard's 1889-90 and Hearts 1890-95; no Wikipedia page; same man likely."
+    "notes": "R-34/R-39: Waterston prints for St Bernard's 1889-90 and Hearts 1890-95; no Wikipedia page; same man likely. PREP-DEDUPE: not merged on name alone (both placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "thomas-lamb-1865",
     "drop": "thomas-lamb-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: Hearts 1889-91 and St Bernard's 1889-90 (neighbouring Edinburgh clubs); no page."
+    "notes": "R-39: Hearts 1889-91 and St Bernard's 1889-90 (neighbouring Edinburgh clubs); no page. PREP-DEDUPE: not merged on name alone (both placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "john-bell-1865",
     "drop": "john-bell-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: Hearts 1889-90 and St Bernard's 1889-90; no page; weak (common name)."
+    "notes": "R-39: Hearts 1889-90 and St Bernard's 1889-90; no page; weak (common name). PREP-DEDUPE: not merged on name alone (common name, both placeholders, same season in two clubs); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "bernard-crossan-1865",
     "drop": "bernard-crossan-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: Celtic 1890-91, Third Lanark 1891-92 and St Bernard's 1892-95; Barney Crossan has no Wikipedia page."
+    "notes": "R-39: Celtic 1890-91, Third Lanark 1891-92 and St Bernard's 1892-95; Barney Crossan has no Wikipedia page. PREP-DEDUPE: not merged on name alone (placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "mick-mckeown-1865",
     "drop": "mick-mckeown-1865-2",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-39: Celtic 1889-91 and Hibernian 1890-91 (Hibernian players moved to Celtic 1888-90); no page."
+    "notes": "R-39: Celtic 1889-91 and Hibernian 1890-91 (Hibernian players moved to Celtic 1888-90); no page. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "charles-kelly-1865-2",
     "drop": "charles-kelly-1865",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page."
+    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page. PREP-DEDUPE: not merged on name alone (placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "james-mcghee-1865-2",
     "drop": "james-mcghee-1865",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page."
+    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "charles-amos-1865-2",
     "drop": "charles-amos-1865",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: Hearts 1892-93 and Hibernian 1893-95; no page."
+    "notes": "R-39: Hearts 1892-93 and Hibernian 1893-95; no page. PREP-DEDUPE: not merged on name alone (placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "james-mcginn-1865",
@@ -420,16 +437,18 @@
   {
     "keep": "james-mirk-1865",
     "drop": "james-mirk-1865-2",
-    "confidence": "probable",
+    "confidence": "rejected",
     "sources": [],
-    "notes": "R-39: St Mirren 1892-94 then Hearts 1894-95, rare name; no page."
+    "notes": "R-39: St Mirren 1892-94 then Hearts 1894-95, rare name; no page. PREP-DEDUPE: not merged on name alone (placeholders, no birth, no page); twin entry rejected.",
+    "mode": "merge"
   },
   {
     "keep": "john-herbert-fyfe-1865",
     "drop": "john-herbert-fyfe-1865-2",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-39: St Mirren 1893-94 then Third Lanark 1894-95 (John Fyfe is in the Third Lanark category); no birth source."
+    "notes": "R-39: St Mirren 1893-94 then Third Lanark 1894-95 (John Fyfe is in the Third Lanark category); no birth source. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "fred-spiksley-1870",
@@ -446,7 +465,8 @@
     "drop": "thomas-mcinness-1865",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-46: lane says same man (Everton 1894-95); no source given"
+    "notes": "R-46: lane says same man (Everton 1894-95); no source given PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "dickie-boyle-1869",
@@ -495,7 +515,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Will_Gibson"
     ],
-    "notes": "R-49: Will (William) Gibson b. 1868-02-16, Sunderland and Rangers per Wikipedia; years not given, so the Rangers 1894-95 line-up is matched on name and club only (R-44 pair)."
+    "notes": "R-49: Will (William) Gibson b. 1868-02-16, Sunderland and Rangers per Wikipedia; years not given, so the Rangers 1894-95 line-up is matched on name and club only (R-44 pair). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "robert-ferrier-1865",
@@ -554,7 +575,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
     ],
-    "notes": "R-49: Leith Athletic, Blackburn 1894, Liverpool 1896-99, one man; matched on name + clubs in the category."
+    "notes": "R-49: Leith Athletic, Blackburn 1894, Liverpool 1896-99, one man; matched on name + clubs in the category. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "daniel-john-ferguson-paton-1865-2",
@@ -563,7 +585,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Daniel_Paton"
     ],
-    "notes": "R-49: Vale of Leven and St Bernard's both named on his page (Daniel John Ferguson Paton b. 1871-12-03)."
+    "notes": "R-49: Vale of Leven and St Bernard's both named on his page (Daniel John Ferguson Paton b. 1871-12-03). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "john-russell-1865-2",
@@ -572,7 +595,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
     ],
-    "notes": "R-49: Leith Athletic and St Mirren both on the page (b. 1872-12-29); name + club only."
+    "notes": "R-49: Leith Athletic and St Mirren both on the page (b. 1872-12-29); name + club only. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "james-cleland-1865-2",
@@ -581,7 +605,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
     ],
-    "notes": "R-49: St Bernard's and Abercorn categories carry one page (b. 1869-10-07)."
+    "notes": "R-49: St Bernard's and Abercorn categories carry one page (b. 1869-10-07). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "william-donnelly-1865-2",
@@ -590,7 +615,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
     ],
-    "notes": "R-49: Clyde and Liverpool 1896-97 both on his page (b. 1872, Magherafelt)."
+    "notes": "R-49: Clyde and Liverpool 1896-97 both on his page (b. 1872, Magherafelt). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "john-darroch-1865",
@@ -599,7 +625,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
-    "notes": "R-49: Vale of Leven and Dundee categories carry one page (b. 1871-01-28)."
+    "notes": "R-49: Vale of Leven and Dundee categories carry one page (b. 1871-01-28). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "robert-robinson-kelso-1865",
@@ -608,7 +635,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
     ],
-    "notes": "R-49: Renton and Dundee both on his page (Robert Robison Kelso b. 1865-10-02)."
+    "notes": "R-49: Renton and Dundee both on his page (Robert Robison Kelso b. 1865-10-02). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "harry-thickett-1865",
@@ -617,7 +645,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Harry_Thickitt"
     ],
-    "notes": "R-49: Two spellings of one Sheffield United man (Henry Thickitt, b. 1872, Hexthorpe)."
+    "notes": "R-49: Two spellings of one Sheffield United man (Henry Thickitt, b. 1872, Hexthorpe). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "john-mcvicker-1868",
@@ -666,7 +695,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/William_Blair_(Scottish_footballer)"
     ],
-    "notes": "R-66: his page gives Greenock Morton 1891-97, Third Lanark and a second Morton spell (b. 11 Mar 1872); the page does not date the second spell, so the Morton 1900-01 line-up is not shown directly."
+    "notes": "R-66: his page gives Greenock Morton 1891-97, Third Lanark and a second Morton spell (b. 11 Mar 1872); the page does not date the second spell, so the Morton 1900-01 line-up is not shown directly. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "alexander-jack-christie-1865",
@@ -795,7 +825,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Albert_Boardman"
     ],
-    "notes": "R-71: page shows Stoke only; Port Vale 1894-95 and Stoke 1895-96 staged."
+    "notes": "R-71: page shows Stoke only; Port Vale 1894-95 and Stoke 1895-96 staged. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "lucien-boullemier-1865-2",
@@ -834,7 +865,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
     ],
-    "notes": "R-71: same Port Vale half-back in 1893-94 and 1894-95 under initials."
+    "notes": "R-71: same Port Vale half-back in 1893-94 and 1894-95 under initials. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "george-eccles-1865",
@@ -942,7 +974,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Billie_Gillespie"
     ],
-    "notes": "R-71: one Manchester City Gillespie in 1896-98; spelling differs."
+    "notes": "R-71: one Manchester City Gillespie in 1896-98; spelling differs. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "jimmy-stott-1865",
@@ -951,7 +984,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Jimmy_Stott"
     ],
-    "notes": "R-71: Wikipedia lists Jimmy Stott in both the Liverpool and Newcastle categories."
+    "notes": "R-71: Wikipedia lists Jimmy Stott in both the Liverpool and Newcastle categories. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "jasper-mcluckie-1865",
@@ -970,7 +1004,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
-    "notes": "R-81: Johnny Darroch page is in both the Sheffield Wednesday and Bury categories; the extract names no club, so probable"
+    "notes": "R-81: Johnny Darroch page is in both the Sheffield Wednesday and Bury categories; the extract names no club, so probable PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "bernard-battles-1865",
@@ -1115,7 +1150,8 @@
         "club": "sheffield-united"
       }
     ],
-    "notes": "R-79: Harry Johnson is William Harrison Johnson (his page: full name William Harrison Johnson, Sheffield United from 1895, 242 League games). The London Hearts line-up of 1897-98 prints \"William Johnson\" at Sheffield United; no second Johnson is known at the club, but the match page was not re-read, so probable."
+    "notes": "R-79: Harry Johnson is William Harrison Johnson (his page: full name William Harrison Johnson, Sheffield United from 1895, 242 League games). The London Hearts line-up of 1897-98 prints \"William Johnson\" at Sheffield United; no second Johnson is known at the club, but the match page was not re-read, so probable. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "george-arthur-bridgett-1882",
@@ -1186,7 +1222,8 @@
         "club": "tottenham-hotspur"
       }
     ],
-    "notes": "R-79: Vivian Woodward of Tottenham (b. 3 Jun 1879); his Spurs career begins in 1901, so the 1900-01 entry (R-74) may be early; no other Woodward at the club."
+    "notes": "R-79: Vivian Woodward of Tottenham (b. 3 Jun 1879); his Spurs career begins in 1901, so the 1900-01 entry (R-74) may be early; no other Woodward at the club. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "jimmy-windridge-1882",
@@ -1201,7 +1238,8 @@
         "club": "small-heath"
       }
     ],
-    "notes": "R-79: Jimmy Windridge, born 21 Oct 1882, began at Small Heath (1902-05) before Chelsea; id jimmy-windridge-1882 is created by R-79 (apply after the fold)."
+    "notes": "R-79: Jimmy Windridge, born 21 Oct 1882, began at Small Heath (1902-05) before Chelsea; id jimmy-windridge-1882 is created by R-79 (apply after the fold). PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "jimmy-windridge-1882",
@@ -2577,10 +2615,11 @@
   {
     "keep": "william-townley-1866",
     "drop": "william-townley-1865",
-    "confidence": "probable",
+    "confidence": "certain",
     "core": true,
     "sources": [],
-    "notes": "R-95: staged placeholder likely the core William Townley (Blackburn; coach in Germany); unconfirmed"
+    "notes": "R-95: staged placeholder likely the core William Townley (Blackburn; coach in Germany); unconfirmed PREP-DEDUPE: same birth date 1866-02-14 as core william-townley-1866 and the source names William Townley; merged.",
+    "applied": true
   },
   {
     "keep": "john-auld-1862",
@@ -8640,7 +8679,8 @@
     "drop": "sam-johnstone-1865",
     "confidence": "probable",
     "sources": [],
-    "notes": "R-314 flag: probably the same goalkeeper (placeholder has no birth) — probable only."
+    "notes": "R-314 flag: probably the same goalkeeper (placeholder has no birth) — probable only. PREP-DEDUPE: the drop id is already merged into the keep id (people notes \"Merged duplicate\"); entry closed.",
+    "applied": true
   },
   {
     "keep": "alexander-dominguez-1987",

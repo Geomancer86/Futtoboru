@@ -281,7 +281,9 @@ public class GameData {
                 "sources", "strs!", "notes", "str");
         spec("person", "id", "str!", "firstName", "str!", "lastName", "str!", "born", "date!", "country",
                 "ref:country!", "confidence", "enum:confidence!", "sources", "strs!", "notes", "str",
-                "birthArea", "ref:area", "nicknames", "list:nickname", "knownAs", "str");
+                "birthArea", "ref:area", "nicknames", "list:nickname", "knownAs", "str",
+                // PREP-FILL (Q-1 A): a generated filler man (tools/data/fill_squad.py), always a placeholder
+                "generated", "bool");
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
                 "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",

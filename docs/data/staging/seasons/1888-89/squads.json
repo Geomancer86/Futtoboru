@@ -388,6 +388,148 @@
       "billy-mcowen-1871",
       "william-holden-1860",
       "jonty-entwistle-1868",
+      "evan-smith-1861",
+      "gilbert-griffiths-1863",
+      "harry-harrison-1857",
+      "dennis-robinson-1860",
+      "ellis-parker-1860",
+      "joshua-wood-1866",
+      "augustus-davies-1864",
+      "isaac-jackson-1863",
+      "andrew-carter-1868",
+      "paul-harris-1866",
+      "edmund-parker-1864",
+      "caleb-hall-1866"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187 ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92.",
+    "ground": "barley-bank",
+    "positions": {
+      "william-holden-1860": {
+        "position": "goalkeeper",
+        "source": "wp-player"
+      },
+      "jonty-entwistle-1868": {
+        "position": "centre-forward",
+        "source": "wp-player-line"
+      },
+      "evan-smith-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "gilbert-griffiths-1863": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "harry-harrison-1857": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-robinson-1860": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ellis-parker-1860": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joshua-wood-1866": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "augustus-davies-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "isaac-jackson-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "andrew-carter-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "paul-harris-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edmund-parker-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "caleb-hall-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "evan-smith-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gilbert-griffiths-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-harrison-1857": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-robinson-1860": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ellis-parker-1860": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joshua-wood-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "augustus-davies-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaac-jackson-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "andrew-carter-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "paul-harris-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-parker-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "caleb-hall-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "billy-mcowen-1871",
+      "william-holden-1860",
+      "jonty-entwistle-1868",
       "joe-marsden-1868"
     ],
     "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187 ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92. R-385b: Everton 2-0 Darwen, 18 May 1889, Anfield Road (friendly), Darwen team as printed in the Liverpool Mercury 20 May 1889, transcribed on the Blue Correspondent: Holden goal; Marsden (j) and Leach backs; Thornber, Owen and Marsden (t) half-backs; Hayes, Marsden (w), Haddow, Smith and Slater forwards. Source: https://bluecorrespondent.co.uk/1888-89/may1889.html. Added the men whose full name another page gives (William Holden and Jonty Entwistle were already staged; Joe Marsden also on https://www.national-football-teams.com/club/10802/1888/Darwen_Fc.html; John Leach, Richard Thornber, David Owen, Tim Marsden by the surname/initial matched to the full names of the Darwen XI of 7 Jan 1888 at https://playupliverpool.com/1888/01/07/darwen-v-blackburn-rovers-0-3-fa-cup-january-7-1888/, unverified). Not added (surname only, no full name printed): Hayes, W. Marsden, Haddow, Smith, Slater. Darwen lost 4-3 at Rossendale in the second qualifying round of the FA Cup on 27 Oct 1888 (https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds, no players named). PM: removed Tim Marsden, Leach, Thornber and Owen from 1888-89 — the 18 May 1889 report prints only surnames/initials (\"Marsden (t)\", Leach, Thornber, Owen); their full names came from a different match (Jan 1888), which is an inferred identity. Restore only with a source that prints the full name for 1888-89.",

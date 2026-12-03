@@ -255,7 +255,9 @@ SPECS = {
                # H-05: nicknames (same shape as a club's) and the display name where it differs
                "nicknames": ("list:nickname", False), "knownAs": ("str", False),
                # R-11a: his birth area, only when a source says so (else drawn from the area weights)
-               "birthArea": ("ref:area", False)},
+               "birthArea": ("ref:area", False),
+               # PREP-FILL (Q-1 A): a generated filler man (tools/data/fill_squad.py); always `placeholder`
+               "generated": ("bool", False)},
     "season": {"id": ("str", True), "name": ("str", True), "description": ("str", False),
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False)},
