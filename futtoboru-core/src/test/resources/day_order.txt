@@ -26,6 +26,7 @@ era.announce
 injuries.recover
 scripts
 authority.schedule
+alliance.founding
 committee
 preseason
 jobs.openings?

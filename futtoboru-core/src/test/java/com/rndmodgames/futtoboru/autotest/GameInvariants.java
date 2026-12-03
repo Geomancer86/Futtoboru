@@ -538,10 +538,15 @@ public final class GameInvariants {
             }
             String key = r.getPlayer() + ":" + r.getSeason();
             com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
-            if (before != null && !before.getClub().equals(r.getClub())) {
+            // a second registration needs the council's consent only where the rule asks for it (professionals from
+            // 1885); an amateur who left one club may play for another the same season
+            boolean consentRule = r.getSigned() != null && com.rndmodgames.futtoboru.engine.recruitment.Registrations
+                    .rule(com.rndmodgames.futtoboru.data.recruitment.RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT,
+                            r.getSigned().toLocalDate(), r.isProfessional()) != null;
+            if (before != null && !before.getClub().equals(r.getClub()) && consentRule) {
                 check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
                         + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
-                        + r.getSeason());
+                        + r.getSeason() + ": " + registrationsOf(game, r.getPlayer()));
             }
             first.put(key, r);
         }
@@ -924,6 +929,11 @@ public final class GameInvariants {
         if (type.startsWith(Preseason.MSG_PREFIX)) {
             return m.getActionScreen() != null ? null : "the pre-season item opens no screen";
         }
+        if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) { // ALL-01b
+            return game.getAllianceFounding() != null && m.getId() != null
+                    && m.getId().equals(game.getAllianceFounding().getLetterId()) ? null
+                    : "the Alliance invitation is not on record (no Join / Decline)";
+        }
         return null;
     }
 
@@ -942,6 +952,18 @@ public final class GameInvariants {
             }
         }
         return false;
+    }
+
+    /** The man's registrations, in order, with consent and the club he came from (a failure's detail). */
+    private static String registrationsOf(SaveGame game, Long player) {
+        List<String> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            if (player.equals(r.getPlayer())) {
+                out.add(r + (r.isConsent() ? " consent from " + r.getFromClub() : "")
+                        + (r.isProfessional() ? " pro" : " amateur") + " signed " + r.getSigned());
+            }
+        }
+        return String.join("; ", out);
     }
 
     private static String letter(Message m) {

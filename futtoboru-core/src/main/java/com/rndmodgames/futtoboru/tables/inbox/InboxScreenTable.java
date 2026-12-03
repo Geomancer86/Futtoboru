@@ -827,6 +827,12 @@ public class InboxScreenTable extends VisTable {
             }
         }
 
+        // ALL-01b: the invitation to found the Football Alliance (Join / Decline)
+        VisTable alliance = AllianceLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (alliance != null) {
+            messageDetailTable.add(alliance).left().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {
