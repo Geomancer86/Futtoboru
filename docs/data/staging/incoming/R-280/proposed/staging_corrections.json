@@ -1,0 +1,77 @@
+[
+  {
+    "kind": "person",
+    "id": "john-wright-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-02-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jocky_Wright",
+      "https://www.wikidata.org/wiki/Q6207610",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-280: Wikidata SPARQL (exact English label or altLabel, instance of human, association football player, club statements p:P54/ps:P54). Clyde (staged 1894-95, age 21); label John Wright, article Jocky Wright; Wikidata club list holds Clyde, Hamilton, Motherwell."
+  },
+  {
+    "kind": "person",
+    "id": "john-wright-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jocky_Wright",
+      "https://www.wikidata.org/wiki/Q6207610"
+    ],
+    "notes": "R-280: birth from Wikidata with a club match."
+  },
+  {
+    "kind": "person",
+    "id": "david-richmond-gardner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)",
+      "https://www.wikidata.org/wiki/Q16029908",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-280: Wikidata SPARQL (exact English label or altLabel, instance of human, association football player, club statements p:P54/ps:P54). Third Lanark 1896-99 (age 23-25); exact label David Richmond Gardner."
+  },
+  {
+    "kind": "person",
+    "id": "david-richmond-gardner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)",
+      "https://www.wikidata.org/wiki/Q16029908"
+    ],
+    "notes": "R-280: birth from Wikidata with a club match."
+  },
+  {
+    "kind": "person",
+    "id": "william-urquhart-baird-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Baird_(footballer)",
+      "https://www.wikidata.org/wiki/Q4019930",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-280: Wikidata SPARQL (exact English label or altLabel, instance of human, association football player, club statements p:P54/ps:P54). Dundee 1899-1901 (age 25-26); the staged -1 and -2 ids (St Bernard's) are other men and stay placeholders."
+  },
+  {
+    "kind": "person",
+    "id": "william-urquhart-baird-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Baird_(footballer)",
+      "https://www.wikidata.org/wiki/Q4019930"
+    ],
+    "notes": "R-280: birth from Wikidata with a club match."
+  }
+]
