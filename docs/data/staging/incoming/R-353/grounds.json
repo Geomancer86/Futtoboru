@@ -1,0 +1,211 @@
+[
+ {
+  "id": "stadio-brianteo",
+  "name": "Stadio Brianteo",
+  "description": "Stadio Brianteo, Monza ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Monza",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Monza; capacity 17,102; construction began 13 November 1982 and ended in 1986; first match 28 August 1988; named U-Power Stadium from 4 September 2020 (sponsorship); the club played at the Stadio Gino Alfonso Sada 1945-1988. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 17102
+ },
+ {
+  "id": "stadio-nicola-ceravolo",
+  "name": "Stadio Nicola Ceravolo",
+  "description": "Stadio Nicola Ceravolo, Catanzaro ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Catanzaro_1929"
+  ],
+  "notes": "R-353: Catanzaro; capacity 14,650; built 1919 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 14650
+ },
+ {
+  "id": "estadio-do-fontelo",
+  "name": "Estádio do Fontelo",
+  "description": "Estádio do Fontelo, Académico de Viseu ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acad%C3%A9mico_de_Viseu_F.C."
+  ],
+  "notes": "R-353: Viseu; capacity 6,912; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 6912
+ },
+ {
+  "id": "diyarbakir-stadium",
+  "name": "Diyarbakır Stadium",
+  "description": "Diyarbakır Stadium, Amedspor ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amed_S.F.K.",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_TFF_1._Lig"
+  ],
+  "notes": "R-353: Diyarbakır; capacity 33,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 33000
+ },
+ {
+  "id": "corum-city-stadium",
+  "name": "Çorum City Stadium",
+  "description": "Çorum City Stadium, Çorum ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%87orum_F.K.",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_TFF_1._Lig"
+  ],
+  "notes": "R-353: Çorum; capacity 15,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 15000
+ },
+ {
+  "id": "k-park-training-academy",
+  "name": "K-Park Training Academy",
+  "description": "K-Park Training Academy, East Kilbride ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/East_Kilbride_F.C."
+  ],
+  "notes": "R-353: East Kilbride; capacity 700 (400 seated); opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 700
+ },
+ {
+  "id": "mestsky-fotbalovy-stadion-srbska",
+  "name": "Městský fotbalový stadion Srbská",
+  "description": "Městský fotbalový stadion Srbská, Artis Brno ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Artis_Brno",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Czech_National_Football_League"
+  ],
+  "notes": "R-353: Brno; capacity 10,200; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 10200
+ },
+ {
+  "id": "kalamata-municipal-stadium",
+  "name": "Kalamata Municipal Stadium",
+  "description": "Kalamata Municipal Stadium, Kalamata ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalamata_F.C."
+  ],
+  "notes": "R-353: Kalamata; capacity 4,496; completed 1976 as printed (also called Kalamata Metropolitan Stadium in the text). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 4496
+ },
+ {
+  "id": "bukovyna-stadium-chernivtsi",
+  "name": "Bukovyna Stadium",
+  "description": "Bukovyna Stadium, Chernivtsi ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Bukovyna_Chernivtsi"
+  ],
+  "notes": "R-353: Chernivtsi; capacity 12,076; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 12076
+ },
+ {
+  "id": "hamoshava-stadium",
+  "name": "HaMoshava Stadium",
+  "description": "HaMoshava Stadium, Maccabi Petah Tikva ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maccabi_Petah_Tikva_F.C.",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liga_Leumit"
+  ],
+  "notes": "R-353: Petah Tikva; capacity 11,500; opening year not printed, the club moved there at the end of 2011. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 11500
+ },
+ {
+  "id": "stadio-romeo-menti",
+  "name": "Stadio Romeo Menti",
+  "description": "Stadio Romeo Menti, Juve Stabia ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S._Juve_Stabia",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Castellammare di Stabia; capacity 7,642; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 7642
+ },
+ {
+  "id": "stadio-partenio-adriano-lombardi",
+  "name": "Stadio Partenio-Adriano Lombardi",
+  "description": "Stadio Partenio-Adriano Lombardi, Avellino ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Avellino_1912",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Avellino; capacity 26,000; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 26000
+ },
+ {
+  "id": "stadio-danilo-martelli",
+  "name": "Stadio Danilo Martelli",
+  "description": "Stadio Danilo Martelli (Pata Stadium), Mantova ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mantova_F.C."
+  ],
+  "notes": "R-353: Mantua; capacity 14,884; opening year not printed; also Pata Stadium by sponsorship. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 14884
+ },
+ {
+  "id": "stadio-dei-marmi",
+  "name": "Stadio dei Marmi",
+  "description": "Stadio dei Marmi - IV Olimpionici Azzurri, Carrara ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carrarese_Calcio"
+  ],
+  "notes": "R-353: Carrara; capacity 3,520; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 3520
+ },
+ {
+  "id": "stadio-enrico-sannazzari",
+  "name": "Stadio Enrico Sannazzari",
+  "description": "Stadio Enrico Sannazzari, Virtus Entella ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Virtus_Entella"
+  ],
+  "notes": "R-353: Chiavari; capacity 5,535; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5535
+ },
+ {
+  "id": "stadio-druso",
+  "name": "Stadio Druso",
+  "description": "Stadio Druso, Südtirol ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._S%C3%BCdtirol"
+  ],
+  "notes": "R-353: Bolzano; capacity 5,500; built 1936, wholly renovated 2019-2021. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 5500
+ },
+ {
+  "id": "stadio-citta-del-tricolore",
+  "name": "Stadio Città del Tricolore",
+  "description": "Stadio Città del Tricolore (Mapei Stadium), Reggio Emilia ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Reggiana_1919",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B"
+  ],
+  "notes": "R-353: Reggio Emilia; capacity 21,584; the club moved there in 1994, site previously known as Stadio Giglio; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 21584
+ },
+ {
+  "id": "arena-livyi-bereh",
+  "name": "Arena Livyi Bereh",
+  "description": "Arena Livyi Bereh, Livyi Bereh Kyiv ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Livyi_Bereh_Kyiv",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_First_League"
+  ],
+  "notes": "R-353: Hnidyn, outside Kyiv; capacity 4,700; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 4700
+ },
+ {
+  "id": "estadio-dr-magalhaes-pessoa",
+  "name": "Estádio Dr. Magalhães Pessoa",
+  "description": "Estádio Dr. Magalhães Pessoa, União de Leiria ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.D._Leiria"
+  ],
+  "notes": "R-353: Leiria; capacity 23,888; built in 2003 for UEFA Euro 2004 per the page. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 23888
+ },
+ {
+  "id": "estadio-do-mar",
+  "name": "Estádio do Mar",
+  "description": "Estádio do Mar, Leixões ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leix%C3%B5es_S.C."
+  ],
+  "notes": "R-353: Matosinhos; capacity 6,000; inaugurated 1 January 1964. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 6000
+ }
+]
