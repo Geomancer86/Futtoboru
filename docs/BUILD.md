@@ -127,6 +127,16 @@ This is the one statement of the gate rule; CLAUDE.md "Tests: the whole rule" sa
    never move them. **Reading it:** `python tools/dev/verdict.py` prints one line (date, SHA, GREEN/RED, failing tests,
    green runs in a row toward E-06's 7); the PM reads it once each morning and a red verdict gets a fix lane first (D31).
    A daily run by hand: `python tools/ci_jenkins.py run --tier daily` (it publishes only for develop).
+6. **E-06 gate (GATE-36, D36-1):** `python tools/dev/verdict.py --gate [--last 10]` lists the last daily ECS verdicts
+   (date, build, SHA, calibration = the `ecs*` cases of `MatchEngineCalibrationContractTest` in the E-20 bands, the ECS
+   soak, determinism = `EcsDeterminismGuardTest` + `EcsPlayGoldenTest` + `JdkRandomnessGuardTest`, perf = the
+   `EcsPerfBenchTest` budget lines), each ok/FAIL with the reason, and ends with `E-06 gate: 4/7 green; next daily 03:17 UTC`
+   (exit 0 once met: the producer may flip E-06). A verdict is green only when the build passed and all four parts pass;
+   the streak counts green runs back from the newest. Storage: each daily run on develop appends one JSON line
+   (`tools/dev/ecs_gate.py collect`) to `~/.futtoboru/verdicts/ecs-daily.jsonl` on the agent, outside the workspace, so
+   neither the 2-day workspace prune nor the build discarder (40 builds, artifacts on the last 10) can lose it; every
+   Linux build of the job archives a copy as `verdicts/ecs-daily.jsonl`, which the command reads from the newest build.
+   Offline: `python tools/dev/ecs_gate.py show --file ecs-daily.jsonl`.
 
 Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen from `MenuEntries`/`GameScreenId` (plus settings tabs and letters) on the v0.6.1 save at 1280x720 and 2560x1440, and fails on an exception or `Log.error`, sideways overflow, a button with no listener, or a raw key/"null" label; a lane touching screens runs it by name.
 
