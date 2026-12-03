@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
@@ -43,6 +44,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * <li>INJURY from a contact: knock [extended], passenger or carried off [key]; LACE_CUT [key];</li>
  * <li>HEAVY_BALL once the wet leather has gained {@link #HEAVY_BALL_GAIN} of its dry mass [extended];</li>
  * <li>HALF_TIME and FULL_TIME with the score [key];</li>
+ * <li>EV-POST ({@link ChanceDetector}): WOODWORK when the ball strikes a post or the bar in play [key], NEAR_MISS
+ *     when an untouched shot goes out close to the frame [extended], and the big-save mark of a SAVE;</li>
  * <li>MD-02h, for the team stats of a match nobody watched ({@link StatsDetector}) [full, no reporter's line]: PASS,
  *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL.</li>
  * </ul>
@@ -64,6 +67,7 @@ public final class MatchEventDetector {
     private final ActionSystem actions;
     private final ContactSystem contacts;
     private final LawsSystem laws;
+    private final BallSystem ballSystem;
     private final MatchEventLog log;
     private final double heavyMassKg;
     private final long saveWindowTicks;
@@ -74,6 +78,10 @@ public final class MatchEventDetector {
     private final AthleteComponent[] athleteOf;
     /** MD-02h: the stat events. */
     private final StatsDetector stats;
+    /** EV-POST: woodwork, near misses, big saves. */
+    private final ChanceDetector chances;
+    /** The ball was in play at the end of the last tick (the start of this one). */
+    private boolean wasInPlay;
     /** The ball's possession once it exists ({@link #possession()}). */
     private PossessionComponent possession;
 
@@ -105,6 +113,7 @@ public final class MatchEventDetector {
         this.actions = world.engine().getSystem(ActionSystem.class);
         this.contacts = world.engine().getSystem(ContactSystem.class);
         this.laws = world.engine().getSystem(LawsSystem.class);
+        this.ballSystem = world.engine().getSystem(BallSystem.class);
         int tickHz = (int) Math.round(1.0 / world.tickSeconds());
         Surface surface = conditions != null ? conditions.surfaceAt(0, 0) : null;
         int wet = conditions != null ? (int) Math.round(conditions.wetness() * 1000) : 0;
@@ -131,6 +140,10 @@ public final class MatchEventDetector {
             athleteOf[index] = e.getComponent(AthleteComponent.class);
         }
         this.stats = new StatsDetector(teamOf, slotOf, log);
+        this.chances = new ChanceDetector(log, pitch.halfLength(), pitch.goalMouthHalfWidth(),
+                pitch.crossbarUndersideZ(), world.params().ballRadiusM,
+                team -> play.attackSign(com.rndmodgames.futtoboru.match.ecs.pitch.Team.values()[team]));
+        this.wasInPlay = play.inPlay();
     }
 
     /** The events so far. */
@@ -159,6 +172,11 @@ public final class MatchEventDetector {
                 }
             }
         }
+        if (ballSystem != null && ballSystem.frameContactThisTick() && ballSystem.contactMember() != null) {
+            chances.woodwork(now, ballSystem.contactX(), ballSystem.contactY(), ballSystem.contactMember().ordinal(),
+                    poss != null ? poss.lastTouchTeam : -1, poss != null ? ref(poss.lastTouchIndex) : -1, shotTeam,
+                    shotRef, wasInPlay);
+        }
         if (laws != null) {
             for (int k = 0, n = laws.recordCount(); k < n; k++) {
                 LawRecord r = laws.record(k);
@@ -171,6 +189,7 @@ public final class MatchEventDetector {
             heavyLogged = true;
             log.add(now, MatchEventType.HEAVY_BALL, -1, -1, -1, ball.x, ball.y, (int) Math.round(ball.massKg * 1000));
         }
+        wasInPlay = play.inPlay();
     }
 
     /** The ball's possession, looked up once it exists (E-19c: no class-keyed lookup per tick). */
@@ -188,11 +207,13 @@ public final class MatchEventDetector {
             return;
         }
         stats.action(r, now);
+        chances.touched();
         int ref = ref(r.actor);
         if (shotTeam >= 0) {
             AthleteComponent a = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
             if (r.team != shotTeam && a != null && a.isKeeper() && now - shotTick <= saveWindowTicks) {
-                log.add(now, MatchEventType.SAVE, r.team, ref, shotRef, r.beforeX, r.beforeY, r.outcome);
+                log.add(now, MatchEventType.SAVE, r.team, ref, shotRef, r.beforeX, r.beforeY,
+                        r.outcome | (chances.bigSave(r) ? MatchEvent.BIG_SAVE : 0));
             }
             shotTeam = -1;
         }
@@ -208,6 +229,7 @@ public final class MatchEventDetector {
             shotTeam = r.team;
             shotRef = ref;
             shotTick = now;
+            chances.shot();
         }
     }
 
@@ -267,6 +289,9 @@ public final class MatchEventDetector {
                 break;
             }
             case LawRecord.OUT_OF_PLAY:
+                if (shotTeam >= 0) {
+                    chances.outOfPlay(now, r.x, r.y, r.z, shotTeam, shotRef);
+                }
                 shotTeam = -1;
                 break;
             case LawRecord.OFFSIDE:

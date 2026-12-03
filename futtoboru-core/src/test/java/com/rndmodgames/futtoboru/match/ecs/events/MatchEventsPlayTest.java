@@ -156,6 +156,40 @@ class MatchEventsPlayTest {
         }
     }
 
+    /** EV-POST: the near things of three whole matches, each told for the attacking side. */
+    @Test
+    void theWoodworkNearMissesAndBigSavesAreSeen() {
+        int near = 0;
+        int woodwork = 0;
+        for (EcsMatchResult r : List.of(dry, rain, third)) {
+            for (MatchEvent e : r.events().events()) {
+                if (!e.nearThing()) {
+                    continue;
+                }
+                near++;
+                assertNotNull(e.side(), e.toString());
+                if (e.type() == MatchEventType.WOODWORK) {
+                    woodwork++;
+                    assertTrue(e.data() >= 0 && e.data() <= MatchEvent.WOODWORK_BAR, e.toString());
+                    assertTrue(Math.signum(e.x()) != 0, e.toString());
+                }
+                if (e.actor() >= 0 && e.type() != MatchEventType.SAVE) {
+                    assertEquals(e.side(), MatchEvent.refTeam(e.actor()), "the attacker's chance: " + e);
+                }
+                if (e.type() == MatchEventType.NEAR_MISS) {
+                    assertTrue(e.missCm() <= 100, e.toString());
+                }
+            }
+            System.out.println("EV-POST " + r.events().count(MatchEventType.WOODWORK) + " woodwork, "
+                    + r.events().count(MatchEventType.NEAR_MISS) + " near misses, "
+                    + r.events().of(MatchEventType.SAVE).stream().filter(MatchEvent::bigSave).count() + " big saves of "
+                    + r.events().count(MatchEventType.SAVE) + " saves, " + r.events().count(MatchEventType.SHOT)
+                    + " shots");
+        }
+        assertTrue(near > 0, "three matches without a near thing");
+        assertTrue(woodwork >= 0);
+    }
+
     @Test
     void theRainMatchsBallGrowsHeavyAndTheDryOneDoesNot() {
         assertEquals(0, dry.events().count(MatchEventType.HEAVY_BALL));

@@ -76,7 +76,11 @@ public final class Commentary {
             case SHOT:
                 return e.header() ? "header" : "shot";
             case SAVE:
-                return "save";
+                return e.bigSave() ? "save_big" : "save";
+            case WOODWORK: // EV-POST: "struck the bar!"; the side's name when a defender touched it last
+                return (e.hitBar() ? "bar" : "post") + (e.actor() < 0 ? "_side" : "");
+            case NEAR_MISS:
+                return e.missOver() ? "miss_over" : "miss_wide";
             case GOAL:
                 return e.ownGoal() ? "goal_own" : "goal";
             case DISPUTED_GOAL:
@@ -126,6 +130,8 @@ public final class Commentary {
             case KICK_OFF:
             case SHOT:
             case SAVE:
+            case WOODWORK:
+            case NEAR_MISS:
             case GOAL:
             case FOUL:
             case OFFSIDE_APPEAL:

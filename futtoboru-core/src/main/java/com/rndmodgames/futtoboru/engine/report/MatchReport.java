@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -79,6 +80,8 @@ public final class MatchReport {
         VARIANTS.put("report_lace_cut", 2);
         VARIANTS.put("report_sent_off", 2);
         VARIANTS.put("report_heavy_ball", 2);
+        VARIANTS.put("report_woodwork_bar", 2); // EV-POST
+        VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
         VARIANTS.put("report_motm", 4);
@@ -523,6 +526,8 @@ public final class MatchReport {
                     return i.detail() >= 3 ? 4 : 2;
                 case LACE_CUT:
                     return 3;
+                case WOODWORK: // EV-POST: told when nothing graver happened
+                    return 2;
                 default:
                     return 1; // the ball grown heavy
             }
@@ -544,6 +549,9 @@ public final class MatchReport {
                             when);
                 case LACE_CUT:
                     return format(variant("report_lace_cut"), man(i), when);
+                case WOODWORK:
+                    return format(variant(i.detail() == MatchEvent.WOODWORK_BAR ? "report_woodwork_bar"
+                            : "report_woodwork_post"), man(i), when);
                 default:
                     return format(variant("report_heavy_ball"), f.home(), f.away());
             }

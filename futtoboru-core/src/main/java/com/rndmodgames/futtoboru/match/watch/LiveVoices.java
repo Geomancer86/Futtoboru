@@ -69,6 +69,8 @@ public final class LiveVoices {
     /** Encroachment from which the crowd is said to press over the ropes, and minutes before it is said again. placeholder (D30) */
     static final double ROPES = 0.2;
     static final int ROPES_REPEAT = 15;
+    /** EV-POST: least minutes between two crowd lines at a near miss or a big save (the woodwork always speaks). placeholder (D30) */
+    static final int NEAR_GAP = 5;
     /** Minutes the crowd's samples are kept for (two halves of 45 and more). */
     static final int MAX_MINUTES = 240;
 
@@ -102,6 +104,7 @@ public final class LiveVoices {
     private int lastBand;
     private int lastCrowd = Integer.MIN_VALUE / 2;
     private int lastRopes = Integer.MIN_VALUE / 2;
+    private int lastNear = Integer.MIN_VALUE / 2;
 
     /**
      * @param matchKey the hash seed of every variant
@@ -201,11 +204,29 @@ public final class LiveVoices {
             return out;
         }
         count(e);
+        nearThing(e, out);
         if (captain != null) {
             captain(e, out);
         }
         trainer(e, out);
         return out;
+    }
+
+    /**
+     * EV-POST: the ground at a near thing (the woodwork always; a near miss or a big save once per
+     * {@link #NEAR_GAP} minutes)
+     */
+    private void nearThing(MatchEvent e, List<Line> out) {
+        if (!e.nearThing()) {
+            return;
+        }
+        int m = e.minute();
+        if (e.type() != MatchEventType.WOODWORK && m - lastNear < NEAR_GAP) {
+            return;
+        }
+        lastNear = m;
+        out.add(new Line(e.tick(), m, Voice.CROWD, Side.NONE, picker.pick("crowd_live_near", m),
+                MatchEventLevel.EXTENDED));
     }
 
     /** the captain at a whistle or a dead ball: at most one line */
