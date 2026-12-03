@@ -146,6 +146,11 @@ public final class GoalMoment {
         return roarSide;
     }
 
+    /** View time the last goal went in (negative infinity before the first). */
+    public double startSeconds() {
+        return startSeconds;
+    }
+
     public Team side() {
         return side;
     }

@@ -130,6 +130,11 @@ public final class EcsMatchEngine {
     }
 
     /** One match in progress: {@link #tick()} until {@link #finished()}, then {@link #result()}. */
+    /** Ordinals of a side's shape, style and instruction in force, and those waiting for a dead ball (-1 none). */
+    public record OrderState(int shape, int style, int instruction, int pendingShape, int pendingStyle,
+            int pendingInstruction) {
+    }
+
     public final class Live {
         private final Setup s;
         private final EcsMatchInput input;
@@ -149,6 +154,9 @@ public final class EcsMatchEngine {
         private boolean wasDead;
         /** F-12b: the live count behind the watched stats panel (the result's stats come from the log, MD-02h). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
+        /** A-02: the state hash at kick-off and after every minute (reads only, so no simulated bit moves). */
+        private final StateTrail trail;
+        private final long ticksPerMinute;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
@@ -156,6 +164,14 @@ public final class EcsMatchEngine {
             this.rng = rng;
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
             this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
+            this.ticksPerMinute = 60L * params.tickHz;
+            this.trail = new StateTrail(params.tickHz);
+            trail.add(s.world().stateHash());
+        }
+
+        /** A-02: the state hash at kick-off and after each minute played so far (see {@link StateTrail}). */
+        public StateTrail trail() {
+            return trail;
         }
 
         public MatchWorld world() {
@@ -251,6 +267,34 @@ public final class EcsMatchEngine {
             return java.util.Collections.unmodifiableList(commands);
         }
 
+        /**
+         * Read only (no sim change): what a side's orders stand at: in force now, and still waiting for a dead ball
+         * (held by the side's tactics, or logged for the next tick and not yet given). A pending entry is -1 when none.
+         */
+        public OrderState orderState(Team side) {
+            for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
+                TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+                if (tc.team != side) {
+                    continue;
+                }
+                int ps = tc.pendingShape() == null ? -1 : tc.pendingShape().ordinal();
+                int py = tc.pendingStyle() == null ? -1 : tc.pendingStyle().ordinal();
+                int pi = tc.pendingInstruction() == null ? -1 : tc.pendingInstruction().ordinal();
+                for (MatchCommand c : queued) {
+                    if (c.side() == side) {
+                        switch (c.kind()) {
+                            case SHAPE -> ps = c.arg();
+                            case STYLE -> py = c.arg();
+                            case INSTRUCTION -> pi = c.arg();
+                            default -> { }
+                        }
+                    }
+                }
+                return new OrderState(tc.shape.ordinal(), tc.style.ordinal(), tc.instruction.ordinal(), ps, py, pi);
+            }
+            return new OrderState(-1, -1, -1, -1, -1, -1);
+        }
+
         private void give(MatchCommand c) {
             for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
                 TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
@@ -336,6 +380,9 @@ public final class EcsMatchEngine {
                 }
             }
             wasDead = dead;
+            if (done % ticksPerMinute == 0) {
+                trail.add(s.world().stateHash());
+            }
             if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
                 talked = true;
                 for (Team t : autoTalks) {

@@ -103,7 +103,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     }
 
     private void step(BodyComponent b, AthleteComponent a, KitComponent kit, InjuryComponent inj, MoveCommand cmd,
-            PitchConditions pitch, double wetness, BodyParams.SurfaceBody uniform) {
+            PitchConditions conditions, double wetness, BodyParams.SurfaceBody uniform) {
         b.prevX = b.x;
         b.prevY = b.y;
         kit.soak(wetness, dt);
@@ -123,7 +123,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             ground = uniform;
             grip = uniformGrip[kit.studs.ordinal()];
         } else {
-            ground = p.surface(pitch.surfaceAt(b.x, b.y));
+            ground = p.surface(conditions.surfaceAt(b.x, b.y));
             grip = ground.grip(kit.studs) * g;
         }
         double excess = kit.pairExcessKg(p);

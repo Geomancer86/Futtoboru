@@ -296,6 +296,11 @@ public class ScriptsManager {
             leagueCompetition.setCompetitionType(Competition.COMPETITION_LEAGUE);
             currentGame.getAllLeagues().add(leagueCompetition);
         }
+        // ALL-01a: the league's stable data id (its competition record's), and the one-league rule for its clubs
+        league.setDataId(leagueCompetition.getDataId());
+        for (Club club : league.getLeagueClubs()) {
+            com.rndmodgames.futtoboru.engine.season.Leagues.leaveOthers(currentGame, league, club);
+        }
         
         // CRITICAL: Ensure all league clubs are in SaveGame.allClubs
         // This prevents the "20 matches" bug caused by invalid/missing clubs

@@ -22,10 +22,12 @@ public final class FrameProfile implements DrawObserver {
     public static final String CROWD = "crowd";
     public static final String ACTORS = "actors";
     public static final String OVERLAYS = "overlays";
+    /** C-15: the light and particle effects, held to {@code GraphicsQuality.budgetMs()} per level. */
+    public static final String EFFECTS = "effects";
     public static final String HUD = "hud";
     public static final String OTHER = "other";
     /** group order of the report */
-    public static final List<String> GROUPS = List.of(PITCH, CROWD, ACTORS, OVERLAYS, HUD, OTHER);
+    public static final List<String> GROUPS = List.of(PITCH, CROWD, ACTORS, OVERLAYS, EFFECTS, HUD, OTHER);
 
     /** One pass (or HUD section): totals over the profiled frames. */
     public static final class Slot {
@@ -232,6 +234,7 @@ public final class FrameProfile implements DrawObserver {
             case "CrowdPass", "CrowdPass.Near", "StandsPass.Near" -> CROWD;
             case "TouchlinePass", "StandsPass.Front", "ActorPass" -> ACTORS;
             case "LabelPass", "WeatherPass", "FogPass" -> OVERLAYS;
+            case "ParticlePass", "ParticlePass.Emissive" -> EFFECTS;
             default -> OTHER;
         };
     }
@@ -258,6 +261,11 @@ public final class FrameProfile implements DrawObserver {
             }
         }
         return per(n);
+    }
+
+    /** C-15: whether the effects group stayed inside the budget of the quality level. */
+    public boolean effectsWithinBudget(com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality quality) {
+        return groupMsPerFrame(EFFECTS) <= quality.budgetMs();
     }
 
     public double totalMsPerFrame() {

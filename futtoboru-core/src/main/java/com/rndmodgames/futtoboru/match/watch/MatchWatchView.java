@@ -22,6 +22,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices;
@@ -46,6 +47,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.HalfTimeScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
@@ -120,6 +122,9 @@ public final class MatchWatchView {
     private com.rndmodgames.futtoboru.ui.shell.ShellSkin shellSkin;
     private boolean shellSkinTried;
     private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
+    private final java.util.List<MatchCommand.Kind> orderKinds = new java.util.ArrayList<>();
+    private final java.util.List<Integer> orderArgs = new java.util.ArrayList<>();
+    private final java.util.List<String> orderLabels = new java.util.ArrayList<>();
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
     private final VisTable banner = new VisTable();
@@ -134,6 +139,10 @@ public final class MatchWatchView {
     /** ANIM-04: the full-time scene; set on the viewer when full time is seen, never before. */
     private PostMatchScene outro;
     private boolean outroStarted;
+    /** ANIM-05: the half-time scene, whether it started, and whether the half-time panel waits for it to end. */
+    private HalfTimeScene halfTime;
+    private boolean halfTimeStarted;
+    private boolean halfTimePanelPending;
     private final VisLabel tossLine = new VisLabel();
     private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
@@ -180,6 +189,8 @@ public final class MatchWatchView {
     private final java.util.ArrayDeque<Printed> printed = new java.util.ArrayDeque<>();
     /** MD-02g: the captain, the trainer and the crowd on the shown events */
     private final LiveVoices voices;
+    /** ECS-REF-NAMES: the fixture's referee and umpires */
+    private final MatchOfficials.Crew crew;
     /** MD-02g: the world's crowd, read (never written) for its mood; null without one */
     private final CrowdSystem crowd;
     /** MD-02g: orders of the match already passed to the captain */
@@ -245,6 +256,11 @@ public final class MatchWatchView {
         this.voices = new LiveVoices(fixture.matchKey(), managerSide,
                 MatchVoices.captainOf(match, mine, managerSide == Team.HOME), homeClub.getName(), surnameOf,
                 live.events()::minuteOf, LanguageModLoader::getValue);
+        // ECS-REF-NAMES: the fixture's officials (REF-01, a pure function of the fixture) named in the feed and over
+        // the men on the pitch
+        this.crew = MatchOfficials.of(match, homeClub, awayClub);
+        this.text.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
+        this.voices.officials(crew, awayClub.getName());
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
@@ -356,12 +372,24 @@ public final class MatchWatchView {
                 positions[i] = p == null || p.getPosition() == null ? null
                         : LanguageModLoader.getValue(p.getPosition().labelKey());
             }
+
+            @Override
+            public String official(int official) { // ECS-REF-NAMES
+                return OfficialLabels.name(crew, official, LanguageModLoader::getValue);
+            }
+
+            @Override
+            public String officialRole(int official) {
+                return OfficialLabels.role(crew, official, homeClub.getName(), awayClub.getName(),
+                        LanguageModLoader::getValue);
+            }
         });
         if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
             for (VisTextButton b : ordersButtons) {
                 b.setDisabled(true);
             }
         }
+        refreshOrders();
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
@@ -396,6 +424,8 @@ public final class MatchWatchView {
         scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
         outro = new PostMatchScene(frame.pitch());
         outro.setStands(frame.stands()); // ANIM-04: and off through it at full time
+        halfTime = new HalfTimeScene(frame.pitch());
+        halfTime.setStands(frame.stands()); // ANIM-05: the knots form beside the pavilion at the break
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
@@ -442,6 +472,31 @@ public final class MatchWatchView {
         return !started && over && !skipping && !replaying && !replayPending;
     }
 
+    /** ANIM-05: starts the half-time scene once, the tick the simulation turns the match about; live play only. */
+    private void startHalfTimeIfDue() {
+        if (halfTime == null || !halfTimeDue(halfTimeStarted, skipping, playback.phase() == ClipPlayback.Phase.LIVE)) {
+            return;
+        }
+        halfTimeStarted = true;
+        viewer.setHalfTime(halfTime);
+    }
+
+    /** ANIM-05: once, at the break, not while skipping and not while a clip is being run ahead. */
+    public static boolean halfTimeDue(boolean started, boolean skipping, boolean live) {
+        return !started && !skipping && live;
+    }
+
+    /** ANIM-05: ends the half-time scene now (Esc, SPACE, ENTER, a click, Skip). */
+    public void skipHalfTime() {
+        if (halfTime != null) {
+            halfTime.skip();
+        }
+    }
+
+    public boolean halfTimeActive() {
+        return halfTime != null && halfTimeStarted && halfTime.active();
+    }
+
     /** ANIM-04: ends the full-time scene now (Esc, SPACE, ENTER, a click, Skip). */
     public void skipOutro() {
         outroStarted = true;
@@ -481,8 +536,15 @@ public final class MatchWatchView {
         if (!live.finished()) {
             heldHome = live.homeGoals();
             heldAway = live.awayGoals();
+            boolean wasSecond = live.inSecondHalf();
             live.tick();
             sampleCrowd();
+            if (!wasSecond && live.inSecondHalf()) {
+                startHalfTimeIfDue();
+            }
+            if (live.world().tickCount() % live.events().tickHz() == 0) {
+                refreshOrders();
+            }
         }
     }
 
@@ -642,28 +704,32 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
+            t.add(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal())).growX();
         }
         t.row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal()))).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal())).colspan(2).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal())).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal())).growX().row();
         orderNote.setWrap(true);
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
         t.add(orderNote).colspan(3).growX();
         return t;
     }
 
+    private VisTextButton orderButton(String label, MatchCommand.Kind kind, int arg) {
+        VisTextButton b = orderButton(label, () -> order(kind, arg));
+        orderKinds.add(kind);
+        orderArgs.add(arg);
+        return b;
+    }
+
     private VisTextButton orderButton(String label, Runnable action) {
-        VisTextButton b = new VisTextButton(label);
+        VisTextButton b = new VisTextButton(label, UiTheme.style("button.toggle"));
+        b.setProgrammaticChangeEvents(false);
         ordersButtons.add(b);
+        orderLabels.add(label);
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -679,7 +745,20 @@ public final class MatchWatchView {
             return;
         }
         live.order(managerSide, kind, arg);
-        orderNote.setText(LanguageModLoader.getValue("watch_order_noted"));
+        refreshOrders();
+    }
+
+    /** D-12: the order buttons show what is in force and what waits for the next restart, read from the engine. */
+    void refreshOrders() {
+        EcsMatchEngine.OrderState st = live.orderState(managerSide);
+        for (int i = 0; i < ordersButtons.size() && i < orderKinds.size(); i++) {
+            OrdersMarks.Mark m = OrdersMarks.mark(st, orderKinds.get(i), orderArgs.get(i));
+            VisTextButton b = ordersButtons.get(i);
+            b.setChecked(m != OrdersMarks.Mark.OFF);
+            b.setText(m == OrdersMarks.Mark.WAITING ? orderLabels.get(i) + " ..." : orderLabels.get(i));
+        }
+        orderNote.setText(OrdersMarks.anyWaiting(st) ? LanguageModLoader.getValue("watch_order_noted")
+                : LanguageModLoader.getValue("watch_order_in_force"));
     }
 
     private VisTable controls() {
@@ -981,6 +1060,8 @@ public final class MatchWatchView {
         pauseMenu.setVisible(false);
         holdLeft = 0;
         skipOutro();
+        skipHalfTime();
+        halfTimePanelPending = false;
         skipping = true;
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
@@ -1065,6 +1146,10 @@ public final class MatchWatchView {
                     skipOutro();
                     return true;
                 }
+                if (halfTimeActive()) {
+                    skipHalfTime();
+                    return true;
+                }
                 return false;
             }
 
@@ -1073,6 +1158,11 @@ public final class MatchWatchView {
                 if (outroActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
                         || keycode == Input.Keys.ESCAPE)) {
                     skipOutro();
+                    return true;
+                }
+                if (halfTimeActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                        || keycode == Input.Keys.ESCAPE)) {
+                    skipHalfTime();
                     return true;
                 }
                 if (over()) {
@@ -1217,6 +1307,12 @@ public final class MatchWatchView {
             }
         }
         syncTicker();
+        if (halfTimePanelPending && !halfTimeActive()) {
+            halfTimePanelPending = false;
+            if (!skipping && !over()) {
+                showStats(StatsMode.HALF_TIME);
+            }
+        }
         updateBanner();
         layoutSkipLine();
         layoutMinuteCard();
@@ -1329,7 +1425,11 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
                 halfTimeShown = true;
-                showStats(StatsMode.HALF_TIME);
+                if (halfTimeActive()) {
+                    halfTimePanelPending = true; // ANIM-05: the panel comes up when the scene is over
+                } else {
+                    showStats(StatsMode.HALF_TIME);
+                }
             }
             if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
                 autoReplayTick = e.tick() + 2L * 30;
@@ -1577,7 +1677,8 @@ public final class MatchWatchView {
 
     /** D-11: Esc pauses the match and opens the menu; not before kick-off, while skipping or after full time. */
     void openPauseMenu() {
-        if (pauseMenu.isVisible() || skipping || over() || intro.active() || statsPanel.isVisible()) {
+        if (pauseMenu.isVisible() || skipping || over() || intro.active() || halfTimeActive()
+                || statsPanel.isVisible()) {
             return;
         }
         pausedBeforeMenu = viewer.paused();

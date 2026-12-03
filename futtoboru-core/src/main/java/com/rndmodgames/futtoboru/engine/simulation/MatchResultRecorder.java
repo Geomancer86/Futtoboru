@@ -277,7 +277,7 @@ public class MatchResultRecorder {
         int homeScore = match.getHomeGoals();
         int awayScore = match.getAwayGoals();
 
-        League league = findLeagueForMatch(homeClub, awayClub);
+        League league = findLeagueForMatch(match, homeClub, awayClub);
         CompetitionRules rules = league != null ? league.getRulesOrDefault() : CompetitionRules.createDefaultRules();
 
         homeClub.setMatchesPlayed(homeClub.getMatchesPlayed() + 1);
@@ -306,12 +306,21 @@ public class MatchResultRecorder {
     }
 
     /**
-     * The league that has both clubs (null if none)
+     * The match's league: the one its competition id names (ALL-01a) when that lists both clubs, else the league that
+     * has both clubs (a match saved before ALL-01a carries no id); null if none
      */
-    private League findLeagueForMatch(Club homeClub, Club awayClub) {
+    private League findLeagueForMatch(Match match, Club homeClub, Club awayClub) {
         SaveGame game = game();
         if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return null;
+        }
+        if (match.getCompetitionId() != null) {
+            League named = com.rndmodgames.futtoboru.engine.season.Leagues.ofMatchCompetition(game,
+                    match.getCompetitionId());
+            if (named != null && com.rndmodgames.futtoboru.engine.season.Leagues.lists(named, homeClub)
+                    && com.rndmodgames.futtoboru.engine.season.Leagues.lists(named, awayClub)) {
+                return named;
+            }
         }
         for (League league : game.getMainAuthority().getLeagues()) {
             if (league == null || league.getLeagueClubs() == null) {

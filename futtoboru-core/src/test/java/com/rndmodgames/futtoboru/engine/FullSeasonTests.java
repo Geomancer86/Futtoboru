@@ -259,7 +259,15 @@ class FullSeasonTests extends BaseTest {
                     assertFalse(out.contains(id), club.getName() + ": man " + id + " played while injured, match "
                             + m.getId());
                 }
-                assertEquals(Math.min(11, squad.size() - out.size()), sheet.selectedCount(),
+                // FIX-RED7: the men in the squad on the match day (a man released in mid-season, SQD-01, or signed
+                // later is in the season's men but could not play that day); injured men among them are out
+                Set<Long> thatDay = first.squadOn.getOrDefault(clubId, Map.of())
+                        .getOrDefault(m.getMatchDateTime().toLocalDate(), squad);
+                int outThatDay = 0;
+                for (Long id : out) {
+                    outThatDay += id < 0 || thatDay.contains(id) ? 1 : 0; // id < 0: gone at the rollover since
+                }
+                assertEquals(Math.min(11, thatDay.size() - outThatDay), sheet.selectedCount(),
                         club.getName() + " in match " + m.getId() + " (" + out.size() + " injured)");
                 assertTrue(squad.containsAll(sheet.selectedIds()), club.getName() + ": squad men only");
                 assertTrue(sheet.isSelected(sheet.getCaptainId()), club.getName() + ": the captain plays");
@@ -641,7 +649,11 @@ class FullSeasonTests extends BaseTest {
             }
         }
         assertTrue(clubs > 20, "clubs " + clubs);
-        assertTrue(renewed > 300, "most men were re-engaged: " + renewed);
+        // FIX-RED7: re-pinned from > 300 on purpose. FIX-DEBT (06b4132f) ties the 1 May offers to the club's last year
+        // of books (ClubBooks): a club that lost money or owes offers less and its men refuse the cut, so it signs
+        // cheaper men. Seed 1888: 260 of 594 re-engaged with the books, 365 without them (the old rule), so ~105 fewer
+        // is the books' doing, not a broken rollover; the floor still catches one (every club renewing almost no one).
+        assertTrue(renewed > 200, "many men were re-engaged: " + renewed);
         assertTrue(!first.save.getFreeAgents().isEmpty(), "men let go are free agents");
         for (com.rndmodgames.futtoboru.data.Player p : first.save.getFreeAgents()) {
             assertTrue(seen.add(p), "a free agent is in no squad");
@@ -792,6 +804,8 @@ class FullSeasonTests extends BaseTest {
         List<String> shortAfterRollover;
         /** G-04: every man of each club's squad (player ids by club id) before the 1 May contract rollover */
         Map<Long, Set<Long>> seasonMen = new HashMap<>();
+        /** FIX-RED7: each club's squad (player ids) at the start of each day, before the 1 May rollover */
+        Map<Long, Map<LocalDate, Set<Long>>> squadOn = new HashMap<>();
         /** P2-14: the day the 1888-89 FA Cup opened, and the day each of its rounds was drawn */
         LocalDate cupOpenedOn;
         Map<Integer, LocalDate> roundDrawnOn = new HashMap<>();
@@ -921,9 +935,13 @@ class FullSeasonTests extends BaseTest {
                 if (save.getContractsSeason() == null || save.getContractsSeason() < 1889) {
                     for (Club c : save.getAllClubs()) {
                         Set<Long> men = seasonMen.computeIfAbsent(c.getId(), k -> new HashSet<>());
+                        Set<Long> today = new HashSet<>();
                         for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
                             men.add(p.getId());
+                            today.add(p.getId());
                         }
+                        squadOn.computeIfAbsent(c.getId(), k -> new HashMap<>())
+                                .put(save.getGameDate().toLocalDate(), today);
                     }
                 }
                 if (isRolledOver()) {

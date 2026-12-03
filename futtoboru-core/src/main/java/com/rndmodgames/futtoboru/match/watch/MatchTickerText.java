@@ -60,6 +60,11 @@ public final class MatchTickerText {
         commentary.ground(surface, wetness);
     }
 
+    /** ECS-REF-NAMES: the officials' surnames (referee, home umpire, away umpire), named in the law and appeal lines. */
+    public void officials(String referee, String homeUmpire, String awayUmpire) {
+        commentary.officials(referee, homeUmpire, awayUmpire);
+    }
+
     /** True for the lines the ticker sets in heavier type (goals, the whistles, the woodwork). */
     public static boolean emphasised(MatchEvent e) {
         switch (e.type()) {

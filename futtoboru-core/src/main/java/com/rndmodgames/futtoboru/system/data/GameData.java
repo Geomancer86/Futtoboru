@@ -400,7 +400,10 @@ public class GameData {
         // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
         spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",
                 "num", "worthScale", "num", "ownMinutes", "num", "gapDays", "num", "replyDays", "num", "hearGain",
-                "num", "promiseGain", "num", "standGain", "num", "lapseLoss", "num", "strengthScale", "num");
+                "num", "promiseGain", "num", "standGain", "num", "lapseLoss", "num", "strengthScale", "num",
+                // DEL-01b: a man's unrest; trainer applicants
+                "mendIdeal", "num", "refuseIdeal", "num", "listIdeal", "num", "releaseIdeal", "num",
+                "homeRefusePenalty", "num", "interviewMinutes", "num", "perShilling", "num", "declineBelow", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
