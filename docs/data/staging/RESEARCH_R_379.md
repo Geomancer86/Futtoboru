@@ -26,3 +26,8 @@ Names with only a hint (a staged id contains the name as whole words, to check b
 1. Re-read the unfinished competitions after 9 Dec (Argentina Reducido and promotion, Uruguay, Colombia, Chile, Peru, Venezuela, Bolivia knockout) and stage the results as a follow-up event each.
 2. Brazil Série C and D 2026 league tables; Colombia and Peru top-scorer lists.
 3. Clubs of these seasons that have no id (list above) when club research for South America resumes.
+
+## Fold (R-379, 2026-12-03)
+- `incoming/R-379/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
