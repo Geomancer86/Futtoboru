@@ -43,6 +43,9 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * Re-pinned by ENG-SHOT (FUT-03 "shot and save", ecs-0.25): B-01 keeper dive (body dive state and the move's dive flag
  * hashed), B-02 shot aims, A-11 two contact relaxation passes; all five matches move (dry m1 now 0-0, gale 1-1,
  * unwatched dry 1-0). No tuning: goals fall until the CAL pass of this wave.
+ * Re-pinned by CAL-SHOT (FUT-03 CAL pass, ecs-0.26): keeper dive tuning in engine/ticks.json (dive reach 0.10-0.45 m,
+ * catch x0.6, dive speed 2.5-5.0 m/s); only the two unwatched matches move (unwatched dry now 1-2), play-dry/rain/gale
+ * run the engine's own defaults and keep their hashes.
  * Before: FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
  * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
  * Before: CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
@@ -54,8 +57,8 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_DRY = 0x8b16d37cca687447L;
     static final long GOLDEN_PLAY_RAIN = 0x2bab6f49e84d07e8L;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x385b34acc5a19bb2L;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x5d12da5113df7c37L;
+    static final long GOLDEN_UNWATCHED_DRY = 0x25568ab38109013fL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x4b69a71dc43ab49aL;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
