@@ -26,3 +26,12 @@ Method: every article title is a link printed on the 2025 league page (links lis
 
 ## Unsure
 - Dynamo Puerto's page names two home grounds (infobox José Antonio Anzoátegui, text Francisco Massiani). Universitario de Pando lists a Copa Simón Bolívar title for 2013/14 that the text calls the Campeonato Nacional B. Several capacities differ between infobox and text (noted in each ground record).
+
+## Fold (R-360, 2026-12-03)
+- `incoming/R-360/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
