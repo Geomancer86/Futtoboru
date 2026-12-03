@@ -1,0 +1,34 @@
+[
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "bob-barr-1865"
+    ],
+    "notes": "R-443: Bob Barr: Abercorn 1889-1894 (Wikipedia) - https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865). Year-level club span on the man's own article, not an appearance record."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "duncan-stewart-1860"
+    ],
+    "notes": "R-443: Duncan Stewart: Dumbarton 1887-1892 (Wikipedia infobox; year span) - https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860). Year-level club span on the man's own article, not an appearance record."
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "sandy-tait-1865"
+    ],
+    "notes": "R-443: Sandy Tait (Alexander Gilchrist Tait, b. 3 Dec 1871): loan spell with Rangers 1891-92, 6 League apps, debut 12 Sep 1891 at Vale of Leven (Wikipedia); the Rangers 1891-92 season page lists a surname-only Tait DF 6 apps - https://en.wikipedia.org/wiki/Sandy_Tait. Year-level club span on the man's own article, not an appearance record."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "michael-dunbar-1865"
+    ],
+    "notes": "R-443: Michael Dunbar (b. 30 Oct 1863 Glasgow): Celtic 1888-1893 per his Wikipedia infobox (year span) - https://en.wikipedia.org/wiki/Michael_Dunbar. Year-level club span on the man's own article, not an appearance record."
+  }
+]
