@@ -359,4 +359,59 @@ class TurnProfessionalTests extends BaseTest {
         assertEquals(Offer.PROFESSIONAL, o.getKind());
         assertFalse(o.isSemiProfessional());
     }
+
+    @Test
+    void aGentlemanAmateurRefusesPayOnPrincipleAndAnOrdinaryAmateurIsUnchanged() {
+        RandomSource root = RandomSource.seeded(21L);
+        SaveGame g = world(21L);
+        Club mine = mine(g, root);
+        Player gent = amateur(g, mine, "Corinth");
+        Player plain = amateur(g, mine, "Plain");
+        gent.setGentlemanAmateur(true);
+        assertEquals(TurnProfessional.GENTLEMAN, TurnProfessional.whyNot(g, mine, gent, AUG.toLocalDate()));
+        assertNull(TurnProfessional.whyNot(g, mine, plain, AUG.toLocalDate()));
+        TurnProfessional.Terms t = TurnProfessional.draft(g, mine, gent, TurnProfessional.PROFESSIONAL, AUG.toLocalDate());
+        TurnProfessional.Result r = TurnProfessional.offer(g, mine, gent, t, AUG, root);
+        assertEquals(TurnProfessional.GENTLEMAN, r.code());
+        assertTrue(contractOf(mine, gent).isAmateur());
+        assertNull(contractOf(mine, gent).getTurnedPaid());
+        assertFalse(TurnProfessional.answer(r, t).isEmpty());
+        TurnProfessional.Terms pt = TurnProfessional.draft(g, mine, plain, TurnProfessional.PROFESSIONAL, AUG.toLocalDate());
+        assertTrue(ask(g, mine, plain, pt, true).accepted());
+    }
+
+    @Test
+    void anAiClubNeverOffersAGentlemanAmateurPaidTerms() {
+        SaveGame g = world(22L);
+        RandomSource root = RandomSource.seeded(22L);
+        Club ai = g.getAllClubs().get(1);
+        CommitteeManager.ensure(g, ai, root);
+        for (int i = 0; i < 12; i++) {
+            amateur(g, ai, "Gent" + i).setGentlemanAmateur(true);
+        }
+        LocalDateTime monday = AUG;
+        for (int week = 0; week < 40; week++) {
+            TurnProfessional.aiDaily(g, monday, root);
+            monday = monday.plusWeeks(1);
+        }
+        assertEquals(0, ai.getPlayerContracts().stream().filter(c -> !c.isAmateur()).count());
+    }
+
+    @Test
+    void theGentlemanMarkSurvivesASave() {
+        RandomSource root = RandomSource.seeded(23L);
+        SaveGame g = world(23L);
+        Club mine = mine(g, root);
+        Player gent = amateur(g, mine, "Saved");
+        Player plain = amateur(g, mine, "Plain");
+        gent.setGentlemanAmateur(true);
+        LocalDateTime at = LocalDateTime.of(2026, 12, 2, 12, 0);
+        String text = SaveCodec.encode(g, "AMATEUR-PRO-2", at);
+        LoadResult loaded = SaveCodec.decode(text);
+        assertTrue(loaded.isLoaded(), loaded.toString());
+        Club c = loaded.getGame().getClubById(mine.getId());
+        assertTrue(c.getPlayers().stream().filter(p -> p.getId().equals(gent.getId())).findFirst().orElseThrow().isGentlemanAmateur());
+        assertFalse(c.getPlayers().stream().filter(p -> p.getId().equals(plain.getId())).findFirst().orElseThrow().isGentlemanAmateur());
+        assertEquals(text, SaveCodec.encode(loaded.getGame(), "AMATEUR-PRO-2", at));
+    }
 }
