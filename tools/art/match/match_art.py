@@ -34,8 +34,8 @@ FORMAT = 1
 
 PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin",
                  "walk", "dribble", "tackle", "trap", "appeal", "dejected", "pass", "limp", "sprint", "arms", "handshake",
-                 "brace", "stagger")
-KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "parry", "divedown", "throwin", "celebrate", "walk", "bounce", "appeal", "trap", "header", "injured", "punt", "dropkick", "stagger")
+                 "brace", "stagger", "jump", "land")
+KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "parry", "divedown", "throwin", "celebrate", "walk", "bounce", "appeal", "trap", "header", "injured", "punt", "dropkick", "stagger", "dive_land")
 ANIM = {  # fps, loop
     "idle": (4, True), "run": (12, True), "walk": (8, True), "kick": (10, False), "header": (8, False),
     "charge": (12, True), "fall": (6, False), "injured": (3, True), "celebrate": (6, True),
@@ -44,6 +44,7 @@ ANIM = {  # fps, loop
     "pass": (10, False), "limp": (7, True), "sprint": (14, True), "arms": (3, True), "handshake": (3, True), "flag": (2, False), "signal": (2, False),
     "punt": (10, False), "dropkick": (10, False),
     "brace": (6, False), "stagger": (8, False),
+    "jump": (7, False), "land": (8, False), "dive_land": (8, False),
 }
 PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impressions, not sourced records
     "committee": {"role": "committee", "hat": "topper", "jacket": (30, 30, 34), "trousers": (40, 40, 44),

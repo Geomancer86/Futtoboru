@@ -128,6 +128,8 @@ public final class IndexActorSprites implements ActorSprites {
     /** VIEW-DIVE: per man, view time his dive started / its ground phase started, and the heading he dived in. */
     private double[] diveSince = new double[64], diveDownSince = new double[64], diveHeading = new double[64];
     private int[] diveState = new int[64];
+    /** ANIM-08: view time a keeper stood up from his dive's landing (never: no get-up pose at kick-off). */
+    private double[] diveUpSince = negativeInfinity(64);
     private int[] lastDir = filled(64, -1);
     private boolean[] facingMove = new boolean[64];
     private boolean[] walking = new boolean[64];
@@ -379,6 +381,8 @@ public final class IndexActorSprites implements ActorSprites {
                 diveHeading[p.key] = p.facing;
             } else if (diveNow == 2) {
                 diveDownSince[p.key] = viewSeconds;
+            } else if (diveState[p.key] == 2) {
+                diveUpSince[p.key] = viewSeconds; // ANIM-08: the sim stood him up: he gets up from the landing
             }
             diveState[p.key] = diveNow;
         }
@@ -453,10 +457,18 @@ public final class IndexActorSprites implements ActorSprites {
                     of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveSince[p.key], over.info.fps(),
                             over.info.frames());
                 } else {
-                    overName = "keeper/divedown";
+                    // ANIM-08: lands on his side (the frames once, then lying) while the sim has him recovering
+                    overName = "keeper/dive_land";
                     over = sheet.animations.get(overName);
-                    of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveDownSince[p.key],
-                            over.info.fps(), over.info.frames());
+                    of = over == null ? 0 : (int) Math.min(over.info.frames() - 1,
+                            Math.floor(Math.max(0, viewSeconds - diveDownSince[p.key]) * over.info.fps()));
+                }
+            } else if (keeper && viewSeconds - diveUpSince[p.key] < PoseCues.GET_UP_S) {
+                overName = "keeper/dive_land"; // ANIM-08: the landing played backwards, as every get-up
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = gettingUpFrame(viewSeconds - diveUpSince[p.key], over.info.frames());
+                    dir = direction(diveHeading[p.key]);
                 }
             } else if (p.cue != PoseCues.Cue.NONE) {
                 overName = who + p.cue.anim;
@@ -512,6 +524,7 @@ public final class IndexActorSprites implements ActorSprites {
         frame.animation = name;
         frame.direction = dir;
         frame.frame = f;
+        frame.lift = official || down ? 0 : (float) PoseCues.hop(p.cue, p.cueAge); // ANIM-08: view-only hop
         frame.overlay = null;
         frame.overlayAlpha = 0;
         frame.hair = frame.facial = frame.cap = null;
@@ -825,6 +838,9 @@ public final class IndexActorSprites implements ActorSprites {
             diveDownSince = Arrays.copyOf(diveDownSince, n);
             diveHeading = Arrays.copyOf(diveHeading, n);
             diveState = Arrays.copyOf(diveState, n);
+            int oldUp = diveUpSince.length;
+            diveUpSince = Arrays.copyOf(diveUpSince, n);
+            Arrays.fill(diveUpSince, oldUp, n, Double.NEGATIVE_INFINITY);
             int oldDirs = lastDir.length;
             lastDir = Arrays.copyOf(lastDir, n);
             Arrays.fill(lastDir, oldDirs, n, -1);

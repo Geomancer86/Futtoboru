@@ -46,9 +46,9 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 | `touchline_1x.png` | `prop/<name>/<frame>`; `rope` and `railings` are tiles (pivot at the left post) |
 | `index.json` | everything the viewer needs (below) |
 
-Keyframed poses (kick, header, fall, throwin, catch, punch, dive, tackle, trap, appeal, bounce, attend, pass, brace, stagger) live in `poses.json`; cyclic ones are formulas in `match_doll.py`.
+Keyframed poses (kick, header, fall, throwin, catch, punch, dive, tackle, trap, appeal, bounce, attend, pass, brace, stagger, jump, land, dive_land) live in `poses.json`; cyclic ones are formulas in `match_doll.py`.
 
-Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, fall 4, injured 4, celebrate 4, pass 3 (short side-foot pass, D-01), brace 3 and stagger 4 (shoulder charge, ANIM-07; keeper: stagger), throwin 2 (two
+Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, fall 4, injured 4, celebrate 4, pass 3 (short side-foot pass, D-01), brace 3 and stagger 4 (shoulder charge, ANIM-07; keeper: stagger), jump 3 and land 3 (contested high ball, ANIM-08; no baked lift, the view hops the sprite; keeper: dive_land 4, lying on his side, played backwards to get up), throwin 2 (two
 hands from behind the head). Keeper: idle, run, walk, bounce 4, kick, fall, catch 3, punch 3, throwin, celebrate, appeal 3, trap 3. The trainer (people sheet) also has attend 3, kneeling by a downed man (ANIM-02). The ball is
 **not** drawn into player frames (the viewer draws the sim's ball).
 

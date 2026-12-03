@@ -36,7 +36,12 @@ public final class PoseCues {
         /** ANIM-06 (appended): a keeper's volley from the hands (punt) and drop-kick; keeper only. */
         PUNT("punt", 4, 10), DROPKICK("dropkick", 4, 10),
         /** ANIM-07 (appended): the shoulder charger's brace, the man charged staggering; their length is set per man. */
-        BRACE("brace", 3, 6), STAGGER("stagger", 4, 8);
+        BRACE("brace", 3, 6), STAGGER("stagger", 4, 8),
+        /**
+         * ANIM-08 (appended): a contested high ball. JUMP is the leap (arms up) with the view hop; the man who wins
+         * heads from the leap (HEADER_LEAP: the header frames, coming down from the apex) and the loser lands (LAND).
+         */
+        JUMP("jump", 3, 7), LAND("land", 3, 8), HEADER_LEAP("header", 3, 8);
 
         public final String anim;
         public final int frames;
@@ -77,6 +82,8 @@ public final class PoseCues {
     public static final int APPEALERS = 3;
     /** The referee signals this long after the decision (s). */
     public static final double SIGNAL_DELAY_S = 0.4;
+    /** ANIM-08: the highest lift of a jump's hop, m. */
+    public static final double HOP_M = 0.4;
     /** Kick cues start on the contact frame (the wind-up was shown before). */
     private static final int KICK_CONTACT_FRAME = 1;
 
@@ -85,6 +92,10 @@ public final class PoseCues {
     private double[] heading = new double[32];
     /** ANIM-07: seconds a cue is shown when it is not its natural length (0 = natural). */
     private double[] span = new double[32];
+    /** ANIM-08: the cue that follows the first one (a jump is followed by a landing), NONE when none. */
+    private Cue[] then = new Cue[32];
+    /** ANIM-08: until when a man is in the air of a contested ball (a header in that time is a leaping header). */
+    private double[] leapUntil = new double[32];
     private long lastContactTick = -1;
     private long lastActionTick = -1;
     private long lastLawTick = -1;
@@ -95,6 +106,8 @@ public final class PoseCues {
 
     public PoseCues() {
         Arrays.fill(cue, Cue.NONE);
+        Arrays.fill(then, Cue.NONE);
+        Arrays.fill(leapUntil, Double.NEGATIVE_INFINITY);
     }
 
     // ---- feeding --------------------------------------------------------------------------------------------------
@@ -143,6 +156,9 @@ public final class PoseCues {
             dribbleTeam = r.team;
             dribbleActor = r.actor;
             dribbleTick = r.tick;
+        }
+        if (c == Cue.HEADER && leaping(r.actor, now)) {
+            c = Cue.HEADER_LEAP; // ANIM-08: he went up for it: the same frames, coming down from the leap
         }
         if (c == Cue.NONE) {
             return;
@@ -246,6 +262,46 @@ public final class PoseCues {
         start[actor] = c == Cue.KICK || c == Cue.PUNT || c == Cue.DROPKICK ? now - (double) KICK_CONTACT_FRAME / c.fps : now;
         this.heading[actor] = heading;
         this.span[actor] = 0;
+        this.then[actor] = Cue.NONE;
+        this.leapUntil[actor] = Double.NEGATIVE_INFINITY;
+    }
+
+    /** ANIM-08: whether man {@code actor} is in the air of a contested ball at view time {@code now}. */
+    public boolean leaping(int actor, double now) {
+        return actor >= 0 && actor < leapUntil.length && now <= leapUntil[actor];
+    }
+
+    /**
+     * ANIM-08: man {@code actor} goes up for a contested high ball: a jump, then (if nothing replaces it, e.g. his
+     * header) a landing. Ignored while he is already jumping or landing.
+     */
+    public void contest(int actor, double now) {
+        if (actor < 0) {
+            return;
+        }
+        Cue now0 = cue(actor, now);
+        if (now0 == Cue.JUMP || now0 == Cue.LAND || now0 == Cue.HEADER_LEAP) {
+            return;
+        }
+        start(actor, Cue.JUMP, Double.NaN, now);
+        then[actor] = Cue.LAND;
+        leapUntil[actor] = now + Cue.JUMP.seconds();
+    }
+
+    /**
+     * ANIM-08: the lift of the drawn man above his sim spot, m, view only (the shadow stays on the ground): 0 at the
+     * start and the end of every cue. A jump is a hop (a sine arch); a leaping header comes down from the apex.
+     */
+    public static double hop(Cue c, double age) {
+        if (c == Cue.JUMP) {
+            double u = age / c.seconds();
+            return u <= 0 || u >= 1 ? 0 : HOP_M * Math.sin(Math.PI * u);
+        }
+        if (c == Cue.HEADER_LEAP) {
+            double u = age / c.seconds();
+            return u >= 0.5 ? 0 : HOP_M * Math.cos(Math.PI * Math.max(0, u));
+        }
+        return 0;
     }
 
     /**
@@ -265,6 +321,10 @@ public final class PoseCues {
             int old = cue.length;
             cue = Arrays.copyOf(cue, n);
             Arrays.fill(cue, old, n, Cue.NONE);
+            then = Arrays.copyOf(then, n);
+            Arrays.fill(then, old, n, Cue.NONE);
+            leapUntil = Arrays.copyOf(leapUntil, n);
+            Arrays.fill(leapUntil, old, n, Double.NEGATIVE_INFINITY);
             start = Arrays.copyOf(start, n);
             heading = Arrays.copyOf(heading, n);
             span = Arrays.copyOf(span, n);
@@ -279,8 +339,16 @@ public final class PoseCues {
             return Cue.NONE;
         }
         Cue c = actor < cue.length ? cue[actor] : Cue.NONE;
-        if (c != Cue.NONE && now >= start[actor] && Math.max(0, now - start[actor]) < length(actor, c)) {
-            return c;
+        if (c != Cue.NONE && now >= start[actor]) {
+            double a = Math.max(0, now - start[actor]);
+            double len = length(actor, c);
+            if (a < len) {
+                return c;
+            }
+            Cue n = then[actor];
+            if (n != Cue.NONE && a - len < n.seconds()) {
+                return n; // ANIM-08: the second cue of a chain
+            }
         }
         return actor == throwReady ? Cue.THROW_READY : Cue.NONE;
     }
@@ -298,6 +366,9 @@ public final class PoseCues {
             return 0;
         }
         double a = Math.max(0, now - start[actor]);
+        if (then[actor] != Cue.NONE && a >= length(actor, cue[actor])) {
+            return a - length(actor, cue[actor]); // ANIM-08: the second cue of a chain runs from its own start
+        }
         return span[actor] > 0 ? a * cue[actor].seconds() / span[actor] : a;
     }
 

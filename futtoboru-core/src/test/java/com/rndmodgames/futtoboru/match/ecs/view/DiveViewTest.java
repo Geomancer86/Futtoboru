@@ -65,7 +65,7 @@ class DiveViewTest {
             p.dived = true;
             p.down = true; // the sim counts the recovery as down
             f = sprites.actor(p);
-            assertEquals("keeper/divedown", f.animation);
+            assertEquals("keeper/dive_land", f.animation);
             assertEquals(IndexActorSprites.direction(Math.PI / 2), f.direction, "keeps the dive's side");
         } finally {
             atlas.dispose();
