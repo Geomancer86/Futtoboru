@@ -439014,5 +439014,65 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-370: Lanús current squad (27 February 2026) of the 2026 Club Atlético Lanús season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "william-chalmers-1860",
+    "firstName": "William",
+    "lastName": "Chalmers",
+    "born": "1860-07-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/10802/1892_1/Darwen_Fc.html"
+    ],
+    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
+  },
+  {
+    "id": "seth-powell-1861",
+    "firstName": "Seth",
+    "lastName": "Powell",
+    "born": "1861-11-30",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html"
+    ],
+    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
+  },
+  {
+    "id": "teddy-brayshaw-1863",
+    "firstName": "Teddy",
+    "lastName": "Brayshaw",
+    "born": "1863-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html"
+    ],
+    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
+  },
+  {
+    "id": "jack-yates-1861",
+    "firstName": "Jack",
+    "lastName": "Yates",
+    "born": "1861-01-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html"
+    ],
+    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
+  },
+  {
+    "id": "thomas-chambers-1872",
+    "firstName": "Thomas",
+    "lastName": "Chambers",
+    "born": "1872-12-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html"
+    ],
+    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
   }
 ]
