@@ -67,6 +67,8 @@ public final class ViewFrame implements FrameContext {
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
+    /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
+    private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -361,6 +363,15 @@ public final class ViewFrame implements FrameContext {
      */
     public double tossShare(int kind) {
         return tossEra[kind];
+    }
+
+    /** FUT-03 D-15: whether the goals have nets on the match's day (none before 1891-92). */
+    public boolean nets() {
+        return nets;
+    }
+
+    public void setNets(boolean nets) {
+        this.nets = nets;
     }
 
     public void setTossEra(double hats, double sticks, double handkerchiefs) {

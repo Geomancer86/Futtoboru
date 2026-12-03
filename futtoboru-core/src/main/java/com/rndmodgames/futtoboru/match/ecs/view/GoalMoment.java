@@ -25,6 +25,7 @@ public final class GoalMoment {
     private Team side;
     private int scorerRef = -1;
     private double goalX;
+    private double goalY;
     private boolean ownGoal;
     /** EV-POST: how long the roar at a near thing lasts (s), and its peak. placeholder (D30) */
     public static final double ROAR_S = 3.5;
@@ -49,6 +50,7 @@ public final class GoalMoment {
             ownGoal = e.ownGoal();
             scorerRef = ownGoal ? -1 : e.actor();
             goalX = e.x();
+            goalY = e.y();
             if (shake != null) {
                 shake.kick(3.0, 0.8);
             }
@@ -162,5 +164,15 @@ public final class GoalMoment {
 
     public boolean ownGoal() {
         return ownGoal;
+    }
+
+    /** FUT-03 D-15: metres along the pitch where the last goal went in (the end it is at). */
+    public double goalX() {
+        return goalX;
+    }
+
+    /** FUT-03 D-15: metres across where the last goal crossed the line. */
+    public double goalY() {
+        return goalY;
     }
 }
