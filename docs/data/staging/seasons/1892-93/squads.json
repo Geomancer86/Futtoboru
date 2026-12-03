@@ -935,9 +935,10 @@
       "joe-marsden-1868",
       "james-orr-1871",
       "william-chalmers-1860",
-      "joe-lofthouse-1864"
+      "joe-lofthouse-1864",
+      "john-leach-1866"
     ],
-    "notes": "R-37. footballfacts.co.uk: William McKennie, Scotland, top scorer 1892-93 (24 apps, 16 goals). No other 1892-93 Darwen man with a full name found. Sources: https://footballfacts.co.uk/clubs/england/darwen/darwen.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Campbell (1892-1893); James Haddow (1891-1896); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q8006498 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/10802/1892_1/Darwen_Fc.html",
+    "notes": "R-37. footballfacts.co.uk: William McKennie, Scotland, top scorer 1892-93 (24 apps, 16 goals). No other 1892-93 Darwen man with a full name found. Sources: https://footballfacts.co.uk/clubs/england/darwen/darwen.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Campbell (1892-1893); James Haddow (1891-1896); Jonty Entwistle (1890-1894). Items: https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q8006498 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/10802/1892_1/Darwen_Fc.html RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Leach (1891-1898). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Leach_(footballer).",
     "ground": "barley-bank"
   },
   {
@@ -947,9 +948,10 @@
       "archie-bastock-1869",
       "ted-hadley-1865",
       "seth-powell-1861",
-      "edward-may-1865"
+      "edward-may-1865",
+      "teddy-may-1865"
     ],
-    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked).",
+    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Teddy May (1892-1895). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Teddy_May.",
     "ground": "peel-croft"
   },
   {
@@ -965,9 +967,10 @@
       "james-whitehouse-1865",
       "harry-rose-1870",
       "walter-smith-grimsby-town-1865",
-      "william-fairley-1865"
+      "william-fairley-1865",
+      "jimmy-whitehouse-1865-2"
     ],
-    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked).",
+    "notes": "R-37. Wikipedia Grimsby list spans and the two player pages: Frith Grimsby 1892-99 (left Humber Rovers 1892), Fletcher Grimsby 1892-98. Spans start in 1892 and no match report was read: unverified. Core tom-frith-1866 is born 1866 while Frith's page says born 1870 (Grimsby): flagged. Sandy Higgins (list 1892-96) not added: his Wikipedia link is a different man. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Tom_Frith https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873) R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109 RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Jimmy Whitehouse (1892-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873).",
     "ground": "abbey-park"
   },
   {
@@ -1019,8 +1022,9 @@
       "harry-bradshaw-1873",
       "bob-ramsay-1863",
       "billy-meredith-1874",
-      "josh-hargreaves-1870"
+      "josh-hargreaves-1870",
+      "bob-ramsay-1865"
     ],
-    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/4216/1892_1/Northwich_Victoria.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked)."
+    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/4216/1892_1/Northwich_Victoria.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Ramsay (bob-ramsay-1865, lifted from placeholder; infobox Northwich Victoria 1892-93) (1892-1893). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)."
   }
 ]

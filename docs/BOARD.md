@@ -10,8 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| RS-SQ90 research: sourced men for the thin 1889-90..1891-92 squads (League and Alliance clubs under 11) plus Accrington and Darwen 1892-93, via Wayback club A-Z pages, englandfootballonline, Wikipedia infoboxes; staging only | BOOK3PRO | `b3/RS-SQ90` | 2026-12-03 |
-| GD-PACK2 wire the pack fields (inert until 16 Dec data): next season's cup edition `format` into CupEntry.next at the rollover (rule read, guard decision), a competition `level` field read by SecondDivision.level(), squad `moves` (with dates) in registration; tests with the staged fixtures | BOOK3PRO | `b3/GD-PACK2` | 2026-12-03 |
+| ROLL-TESTS tests GD-PACK2 left out: a rollover that builds a cup edition carrying `format` (AuthorityManager.generateNextCupStaging → CupEntry), and a squad move played through mid-season (SquadMoves.daily) with the staged fixtures | BOOK3PRO | `b3/ROLL-TESTS` | 2026-12-03 |
+| FIX-MIDRED (D31): develop red — GameplayMidTests 1888-04-16 Notts Rangers "0 weeks away cost 0, 1 training payments"; bisect the breaking merge and fix | BOOK3PRO | `b3/FIX-MIDRED` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |

@@ -97,6 +97,35 @@ class GdPackTests {
     }
 
     @Test
+    void cupFormatOfTheSeasonIsLookedUpByCompetitionAndSeason() {
+        CupFormat f = data.cupFormat("fa-cup", "1890-91");
+        assertNotNull(f, "the staged edition's format reaches the rollover lookup");
+        assertEquals(32, f.properClubs());
+        assertNull(data.cupFormat("fa-cup", "1888-89"), "core's edition has none: the old draw");
+        assertNull(data.cupFormat("fa-cup", "1999-00"));
+        assertNull(data.cupFormat((String) null, "1890-91"));
+    }
+
+    @Test
+    void levelFromTheCompetitionRecordWinsOverTheRuleFile() {
+        assertEquals(2, data.competitionLevel(SecondDivision.DATA_ID));
+        assertNull(data.competitionLevel("fa-cup"));
+        assertEquals(2, SecondDivision.level(data, 7), "data wins over a rule file's 7");
+        assertEquals(7, SecondDivision.level(GameData.loadDefault(), 7), "core has no level: the rule file decides");
+        assertEquals(7, SecondDivision.level(null, 7));
+        assertEquals(2, SecondDivision.level(null, null));
+    }
+
+    @Test
+    void sourcedMoveRegistersByDate() {
+        SquadMove m = data.squadMoves("1892-93").get(0);
+        List<SquadMove> mine = List.of(m);
+        assertEquals("sunderland-albion", SquadMove.clubOn(mine, java.time.LocalDate.of(1892, 9, 1)));
+        assertEquals("sunderland-albion", SquadMove.clubOn(mine, java.time.LocalDate.of(1892, 10, 31)));
+        assertEquals("preston-north-end", SquadMove.clubOn(mine, java.time.LocalDate.of(1892, 11, 1)));
+    }
+
+    @Test
     void absentFieldsDefaultToNothingAndCoreLoadsUnchanged() {
         GameData core = GameData.loadDefault();
         assertTrue(core.getReport().getErrors().isEmpty());

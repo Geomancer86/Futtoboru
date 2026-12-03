@@ -37,9 +37,10 @@
       "james-gillespie-1865",
       "john-scott-1865",
       "john-harvey-1865",
-      "john-oliver-1865"
+      "john-oliver-1865",
+      "john-murray-1865"
     ],
-    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified."
+    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)."
   },
   {
     "club": "burnley",
@@ -238,9 +239,10 @@
       "jimmy-ross-1866",
       "hugh-gallacher-1865",
       "william-mckennie-1865",
-      "john-drummond-1865"
+      "john-drummond-1865",
+      "billy-hendry-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Hugh Gallacher 1890-92 (Q10551136, birth 1870-05-11 matches staged hugh-gallacher-1865); William McKennie 1890-91 (Q10551137, the item the staged William McKennie record cites); John Drummond 1890-91 (Q6230188, birth 1869-03-15 matches staged john-drummond-1865). Year spans only, unverified."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Hugh Gallacher 1890-92 (Q10551136, birth 1870-05-11 matches staged hugh-gallacher-1865); William McKennie 1890-91 (Q10551137, the item the staged William McKennie record cites); John Drummond 1890-91 (Q6230188, birth 1869-03-15 matches staged john-drummond-1865). Year spans only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Hendry (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hendry."
   },
   {
     "club": "derby-county",
@@ -1136,9 +1138,11 @@
   {
     "club": "sheffield-wednesday",
     "players": [
-      "billy-ingram-1866"
+      "billy-ingram-1866",
+      "billy-betts-1864",
+      "albert-mumford-1865"
     ],
-    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy Ingram (1887-1891). Items: https://www.wikidata.org/wiki/Q22098266",
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy Ingram (1887-1891). Items: https://www.wikidata.org/wiki/Q22098266 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford.",
     "ground": "olive-grove"
   }
 ]

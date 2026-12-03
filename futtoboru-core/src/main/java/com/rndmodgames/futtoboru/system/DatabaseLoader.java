@@ -802,11 +802,27 @@ public class DatabaseLoader {
         return out;
     }
 
+    /**
+     * GD-PACK2: false when the man's moves involve {@code club} but he is registered for the other club on {@code day}
+     * (no moves, or a squad of a third club: true).
+     */
+    public static boolean registeredHere(List<com.rndmodgames.futtoboru.system.data.SquadMove> moves, String club,
+            java.time.LocalDate day) {
+        if (moves == null || moves.stream().noneMatch(m -> club.equals(m.from()) || club.equals(m.to()))) {
+            return true;
+        }
+        return club.equals(com.rndmodgames.futtoboru.system.data.SquadMove.clubOn(moves, day));
+    }
+
     private void loadSquads(GameData data, Season season, IdAllocator dataIds, RandomSource rng, int startYear,
             Set<String> leagueClubs) {
         Set<String> listed = new HashSet<>();
         Set<String> usedGrounds = new HashSet<>();
         int copies = 0;
+        Map<String, List<com.rndmodgames.futtoboru.system.data.SquadMove>> moves = new HashMap<>();
+        for (com.rndmodgames.futtoboru.system.data.SquadMove m : data.squadMoves(season.getDataId())) {
+            moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
+        }
 
         for (DataRecord sq : data.records("squad", season.getDataId())) {
             DataRecord clubRecord = data.get(GameData.CLUB, sq.ref("club"));
@@ -859,6 +875,11 @@ public class DatabaseLoader {
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
             Map<Player, String> placeholders = new LinkedHashMap<>();
             for (String personId : sq.refs("players")) {
+                // GD-PACK2: a man with a sourced move is registered for the `from` club until its date, then `to`:
+                // on the start date only that club's squad holds him (the later date moves him, SquadMoves)
+                if (!registeredHere(moves.get(personId), clubRecord.id(), season.getStartDate().toLocalDate())) {
+                    continue;
+                }
                 Person person = personsByDataId.get(personId);
                 if (!listed.add(personId)) {
                     person = copyOf(person, dataIds.nextId());

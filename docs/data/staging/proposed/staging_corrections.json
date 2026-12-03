@@ -180139,5 +180139,16 @@
     ],
     "notes": "R-380: birth date from the player's own Wikidata item, linked from the club's 2025-26 season page.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-ramsay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)"
+    ],
+    "applied": true
   }
 ]
