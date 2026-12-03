@@ -1,0 +1,43 @@
+[
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "james-parkinson-1862",
+      "james-mcnee-1865",
+      "jim-cassidy-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James McNee; James Parkinson; Jim Cassidy. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "pikes-lane"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "walter-roulstone-1864"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "ground": "racecourse-ground"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "harry-offer-1869",
+      "james-meggs-1865",
+      "humphrey-barbour-1865",
+      "bill-julian-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "william-calder-1869",
+      "ned-stringer-1865",
+      "charlie-howlett-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "bramall-lane"
+  }
+]

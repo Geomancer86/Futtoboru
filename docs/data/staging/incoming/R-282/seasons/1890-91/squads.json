@@ -1,0 +1,92 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "jimmy-warner-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Warner. Sources: https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players",
+    "ground": "wellington-road"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "james-parkinson-1862",
+      "james-mcnee-1865",
+      "harry-gardiner-1865",
+      "jimmy-munro-1865",
+      "john-somerville-1865",
+      "jim-cassidy-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Gardiner; James McNee; James Parkinson; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "pikes-lane"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "jimmy-hill-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Hill. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+    "ground": "turf-moor"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "walter-roulstone-1864",
+      "johnny-mcmillan-1871"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "ground": "racecourse-ground"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "nick-ross-1863",
+      "jack-gordon-1861"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players",
+    "ground": "deepdale"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "jack-mcbean-1865",
+      "harry-offer-1869",
+      "james-meggs-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Offer; Jack McBean; James Meggs. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "william-calder-1869",
+      "edward-cross-1865",
+      "harry-lilley-1868",
+      "ned-stringer-1865",
+      "charlie-howlett-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Edward Cross; Harry Lilley; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "bramall-lane"
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "billy-dunn-1865",
+      "wally-mcreddie-1871",
+      "wilmot-turner-1865",
+      "lewis-ballham-1864"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Dunn; Lewis Ballham; Wally McReddie; Wilmot Turner. Sources: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "victoria-ground"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "james-gillespie-1865",
+      "john-scott-1865",
+      "john-harvey-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
+    "ground": "newcastle-road"
+  }
+]

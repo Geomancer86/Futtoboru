@@ -1,0 +1,144 @@
+[
+  {
+    "id": "james-parkinson-1862",
+    "firstName": "James",
+    "lastName": "Parkinson",
+    "born": "1862-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Parkinson_(footballer)",
+      "https://www.wikidata.org/wiki/Q6140951",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Goalkeeper. Birth date from Wikidata Q6140951 (club list holds Bolton Wanderers). Years at club from the club players list."
+  },
+  {
+    "id": "davie-willocks-1865",
+    "firstName": "Davie",
+    "lastName": "Willocks",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "william-calder-1869",
+    "firstName": "William",
+    "lastName": "Calder",
+    "born": "1869",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Calder_(footballer)",
+      "https://www.wikidata.org/wiki/Q10536401",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Birth year from Wikidata Q10536401 (01-01 taken as year only; club list holds Sheffield United). Years at club from the club players list."
+  },
+  {
+    "id": "edward-cross-1865",
+    "firstName": "Edward",
+    "lastName": "Cross",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-lilley-1868",
+    "firstName": "Harry",
+    "lastName": "Lilley",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lilley",
+      "https://www.wikidata.org/wiki/Q5670629",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Birth year from Wikidata Q5670629 (01-01 taken as year only; club list holds Sheffield United). Years at club from the club players list."
+  },
+  {
+    "id": "ned-stringer-1865",
+    "firstName": "Ned",
+    "lastName": "Stringer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "johnny-mcmillan-1871",
+    "firstName": "Johnny",
+    "lastName": "McMillan",
+    "born": "1871-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan_(footballer)",
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+    ],
+    "notes": "Birth date from Wikidata Q6267262 (club list holds Derby County). Years at club from the club players list."
+  },
+  {
+    "id": "jack-mcbean-1865",
+    "firstName": "Jack",
+    "lastName": "McBean",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-offer-1869",
+    "firstName": "Harry",
+    "lastName": "Offer",
+    "born": "1869-07-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Offer",
+      "https://www.wikidata.org/wiki/Q5671361",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Wikidata Q5671361 holds two birth values, 1869-07-15 and 1871-01-01; the first is used (club list holds Arsenal). Years at club from the club players list."
+  },
+  {
+    "id": "james-meggs-1865",
+    "firstName": "James",
+    "lastName": "Meggs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-chippendale-1865",
+    "firstName": "Harry",
+    "lastName": "Chippendale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  }
+]

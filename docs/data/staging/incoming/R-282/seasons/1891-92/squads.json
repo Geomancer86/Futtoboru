@@ -1,0 +1,64 @@
+[
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "alexander-barbour-1862",
+      "james-mcnee-1865",
+      "harry-gardiner-1865",
+      "jimmy-munro-1865",
+      "handel-bentley-1865",
+      "david-mcfetteridge-1865",
+      "john-somerville-1865",
+      "jim-cassidy-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "pikes-lane"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "walter-roulstone-1864",
+      "johnny-mcmillan-1871",
+      "jimmy-methven-1868"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "ground": "racecourse-ground"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "nick-ross-1863",
+      "jack-gordon-1861",
+      "moses-sanders-1873"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players",
+    "ground": "deepdale"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "edmund-bee-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Edmund Bee; Jack McBean; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "fred-davies-1865",
+      "samuel-dobson-1865",
+      "harry-lilley-1868",
+      "will-lilley-1865",
+      "ned-stringer-1865",
+      "sandy-wallace-1865",
+      "bob-cain-1866",
+      "billy-hendry-1865",
+      "harry-hammond-1865",
+      "charlie-howlett-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Hendry; Bob Cain; Charlie Howlett; Fred Davies; Harry Hammond; Harry Lilley; Ned Stringer; Samuel Dobson; Sandy Wallace; Will Lilley. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "bramall-lane"
+  }
+]

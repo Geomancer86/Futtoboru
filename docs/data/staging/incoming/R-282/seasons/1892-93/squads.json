@@ -1,0 +1,35 @@
+[
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "harry-chippendale-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Chippendale. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+    "ground": "leamington-road"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "kenny-davenport-1862",
+      "james-mcnee-1865",
+      "harry-gardiner-1865",
+      "jimmy-munro-1865",
+      "handel-bentley-1865",
+      "david-mcfetteridge-1865",
+      "james-dickenson-1865",
+      "robert-tannahill-1865",
+      "davie-willocks-1865",
+      "jim-wilson-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): David McFetteridge; Davie Willocks; Handel Bentley; Harry Gardiner; James Dickenson; James McNee; Jim Wilson; Jimmy Munro; Kenny Davenport; Robert Tannahill. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+    "ground": "pikes-lane"
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "johnny-mcmillan-1871"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+    "ground": "racecourse-ground"
+  }
+]
