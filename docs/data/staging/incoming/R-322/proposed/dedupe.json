@@ -1,0 +1,65 @@
+[
+ {
+  "keep": "alexander-dominguez-1987",
+  "drop": "alexander-dominguez-ldu-quito-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221995-08-21T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221987-06-05T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221992-10-02T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221999-04-01T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221972-06-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221987-06-06T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221982-02-01T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221996-06-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221988-02-09T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata gives Alexánder Domínguez (born 1987-06-05) LDU Quito 2006-2016 and from 2022-07-01 (no end), which holds the finals club of the placeholder (LDU Quito, squads 2023 and 2024). Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "marcelo-1988",
+  "drop": "marcelo-fluminense-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221997-04-14T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221970-01-07T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221983-08-18T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222000-01-31T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221982-09-16T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222002-01-24T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222001-02-25T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221990-03-02T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221988-05-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata gives Marcelo Vieira (born 1988-05-12) Fluminense 2023-02-01 to 2025-01-01, which holds the finals club of the placeholder (Fluminense, squads 2023 and 2024). Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "julian-alvarez-2000",
+  "drop": "julian-alvarez-argentina-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221997-04-14T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221970-01-07T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221983-08-18T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222000-01-31T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221982-09-16T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222002-01-24T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222001-02-25T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221990-03-02T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221988-05-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata gives Julián Álvarez (born 2000-01-31) the Argentina national team from 2021 (no end), which holds the national side of the placeholder (Copa América 2024 final). Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "saul-1994",
+  "drop": "saul-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221994-11-21T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221995-04-04T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221995-04-03T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata gives Saúl Ñíguez (born 1994-11-21) Flamengo from 2025-07-01 (no end), which holds the finals club of the placeholder (Flamengo, squad 2025). The dated record's country is spain (the placeholder carried brazil from the club). Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "davinson-sanchez-1996",
+  "drop": "davinson-sanchez-colombia-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221995-08-21T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221987-06-05T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221992-10-02T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221999-04-01T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221972-06-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221987-06-06T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221982-02-01T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221996-06-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221988-02-09T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata lists Dávinson Sánchez (born 1996-06-12) on the Colombia men's national team with no start or end year (also the youth and Olympic sides), so the national side of the placeholder (Copa América 2024) fits but the year is not stated. Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "everton-ribeiro-1989",
+  "drop": "everton-ribeiro-flamengo-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221992-01-07T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221982-09-19T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221983-02-25T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221992-09-02T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221989-04-10T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222000-04-13T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222000-09-29T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222002-09-03T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221989-10-12T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata lists Everton Ribeiro (born 1989-04-10) at Flamengo with no start or end year (and Cruzeiro 2013-2014), so the finals club of the placeholder (Flamengo, squad 2023) fits but the years are not stated. Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ },
+ {
+  "keep": "pedro-1997",
+  "drop": "pedro-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fl%20%3Fb%20%3Fcl%20%3Fs%20%3Fe%20WHERE%20%7B%20VALUES%20%3Fb%20%7B%20%221997-12-19T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221986-05-15T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221995-02-09T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221988-07-25T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%222000-07-15T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221987-07-28T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221997-06-20T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221991-01-20T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%221976-10-07T00%3A00%3A00Z%22%5E%5Exsd%3AdateTime%20%7D%20%3Fp%20wdt%3AP569%20%3Fb%20%3B%20wdt%3AP106%20wd%3AQ937857%20%3B%20rdfs%3Alabel%20%3Fl%20.%20FILTER%28LANG%28%3Fl%29%3D%22en%22%29%20%3Fp%20p%3AP54%20%3Fst%20.%20%3Fst%20ps%3AP54%20%3Fc%20.%20%3Fc%20rdfs%3Alabel%20%3Fcl%20.%20FILTER%28LANG%28%3Fcl%29%3D%22en%22%20%26%26%20REGEX%28%3Fcl%2C%22Flamengo%7CMineiro%7CBotafogo%7CRacing%7CCruzeiro%7CPalmeiras%7CLan%C3%BAs%7CBoca%7CFluminense%7CFortaleza%7CQuito%7CValle%7CArgentina%7CColombia%22%29%29%20OPTIONAL%7B%3Fst%20pq%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fst%20pq%3AP582%20%3Fe%7D%20%7D"
+  ],
+  "notes": "R-322: Wikidata lists Pedro Guilherme Abreu dos Santos (born 1997-06-20) at Flamengo and Fluminense with no start or end years, so the finals club of the placeholder (Flamengo, squad 2023) fits but the years are not stated. The other staged Pedro (pedro-1987, born 1987-07-28) has no Flamengo row. Source: Wikidata SPARQL (query.wikidata.org, full club statements p:P54/ps:P54 with start/end, filtered to the finals clubs, read through the fetch tool; a small model copied the rows)."
+ }
+]
