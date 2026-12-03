@@ -28,7 +28,9 @@ public final class PoseCues {
         /** ANIM-01 (appended: the replay buffer stores the ordinal): first touch, standing tackle, appeal, keeper's bounce. */
         TRAP("trap", 3, 8), TACKLE("tackle", 4, 10), APPEAL("appeal", 3, 4, 1.0), BOUNCE("bounce", 4, 6),
         /** ANIM-02 (appended): an umpire's raised flag, the referee's signal; officials only. */
-        FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2);
+        FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2),
+        /** D-01 (appended): a short side-foot pass (under {@link #LONG_PASS_M}); outfield only. */
+        PASS("pass", 3, 10);
 
         public final String anim;
         public final int frames;
@@ -151,11 +153,15 @@ public final class PoseCues {
             case ActionRecord.CAUGHT -> keeper ? (wide ? Cue.DIVE : Cue.CATCH) : Cue.NONE;
             case ActionRecord.PARRIED -> keeper ? (wide ? Cue.DIVE : Cue.PUNCH) : Cue.NONE;
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
-            case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : Cue.NONE;
+            case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : shortPass(r) && !keeper ? Cue.PASS : Cue.NONE;
             case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;
             case ActionRecord.TOUCHED -> r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
             default -> Cue.NONE;
         };
+    }
+
+    private static boolean shortPass(ActionRecord r) {
+        return r.intent == ActionIntent.PASS && !longKick(r);
     }
 
     private static boolean longKick(ActionRecord r) {

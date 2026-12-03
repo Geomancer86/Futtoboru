@@ -12,6 +12,7 @@ python tools/art/match/match_art.py           # bake everything (~40 s), writes 
 python tools/art/match/match_art.py --check   # exit 1 if a committed file differs from a fresh bake (or is stale)
 python -m pytest -q tools/art                 # determinism, committed output, index consistency, kits
 python tools/art/match/preview_html.py <out.html>   # local animated preview page (sheets embedded; not committed)
+python tools/art/match/poses_sheet.py         # contact sheet: every pose x direction -> futtoboru-private/art-prototypes (not committed)
 ```
 
 Standard library only. Determinism: our own sine/cosine polynomials (no libm), IEEE `+ - * / sqrt` only,
@@ -45,7 +46,9 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 | `touchline_1x.png` | `prop/<name>/<frame>`; `rope` and `railings` are tiles (pivot at the left post) |
 | `index.json` | everything the viewer needs (below) |
 
-Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, fall 4, injured 4, celebrate 4, throwin 2 (two
+Keyframed poses (kick, header, fall, throwin, catch, punch, dive, tackle, trap, appeal, bounce, attend, pass) live in `poses.json`; cyclic ones are formulas in `match_doll.py`.
+
+Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, fall 4, injured 4, celebrate 4, pass 3 (short side-foot pass, D-01), throwin 2 (two
 hands from behind the head). Keeper: idle, run, walk, bounce 4, kick, fall, catch 3, punch 3, throwin, celebrate, appeal 3, trap 3. The trainer (people sheet) also has attend 3, kneeling by a downed man (ANIM-02). The ball is
 **not** drawn into player frames (the viewer draws the sim's ball).
 
