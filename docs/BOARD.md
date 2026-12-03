@@ -32,6 +32,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-MEN2: FUT-03 wave 'Between men' part 2 (result-changing, serial): B-07 steering layer, B-14 wire the 21 unread ratings + real condition (D-T3), A-07 one shared ball ranking per side | WORKSTATION | `ws/ENG-MEN2` | 2026-12-03 |
 | CAL-MEN2: FUT-03 CAL pass for Between men part 2 (ecs-0.29): goals histogram/blowouts, H/D/A, passes back in band; contract green | WORKSTATION | `ws/CAL-MEN2` | 2026-12-03 |
 | VIEW-DRAWCALLS: D31: ViewerBenchmarkTest.drawCallsStayUnderTheCeiling red on develop (ActorPass 52 vs ceiling 43) | WORKSTATION | `ws/VIEW-DRAWCALLS` | 2026-12-03 |
+| AI-S2: FUT-03 B-06H stage 2 (wave 'Team and era', serial): behaviour trees from JSON for set pieces (B-13), 1888 keeper (B-12), throw-ins, kick-off | WORKSTATION | `ws/AI-S2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

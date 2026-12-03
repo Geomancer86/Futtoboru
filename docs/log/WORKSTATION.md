@@ -842,3 +842,4 @@
 - 2026-12-03 · CLAIM · R-333 rest of world + South America late 2025 to mid 2026.
 - 2026-12-03 · MERGE · R-332 @ 8cf24c94, folded · continental Europe 2025-26 part 1 (48 events, 25 countries); validate 0 errors; branch deleted (D49). CLAIM R-334 continental Europe 2025-26 part 2.
 - 2026-12-03 · MERGE · CAL-MEN2 @ 4455d38b8 · FUT-03 CAL pass for Between men part 2 (ecs-0.30), data only: diveReachMinM 0.10->0.22 (keeper-trait spread caused runaway mismatches), appealTrip 0.20->0.17. Contract 5/5: 4.41 g/g, H/D/A 57.8/16.1/26.1, 10+ goal matches 5.1->3.0%% (real 2.3), worst 12-1; harness fouls 38.4. Open: pass completion ~28%% and MatchStatsTallyPlayTest floor 15%% need a passing change (engine defaults, no data knob reaches). Branch deleted (D49).
+- 2026-12-03 · CLAIM · AI-S2 · FUT-03 B-06H stage 2 (wave 'Team and era', serial): behaviour trees from JSON for set pieces (B-13), 1888 keeper (B-12), throw-ins, kick-off
