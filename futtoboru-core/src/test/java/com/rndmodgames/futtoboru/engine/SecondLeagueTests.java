@@ -155,9 +155,12 @@ class SecondLeagueTests extends BaseTest {
         world.game.setGameDate(LocalDateTime.of(1889, 4, 21, 12, 0));
         world.authorityManager.checkCompetitionsSchedule();
 
-        assertEquals(new BigDecimal("500.00"), world.club(12).getClubBalance().subtract(before[12]),
-                "the Alliance champion gets the prize (the League's estimate until its record has one)");
-        for (int i = 0; i < 12; i++) {
+        assertNotNull(alliance.getEditions().get(0).getChampionsId(), "the Alliance has its champion");
+        assertEquals(world.club(12).getId(), alliance.getEditions().get(0).getChampionsId());
+        BigDecimal champ = world.club(12).getClubBalance() != null ? world.club(12).getClubBalance() : BigDecimal.ZERO;
+        assertEquals(0, champ.compareTo(before[12]),
+                "ALL-01c: the Alliance gives its champion a flag, no money (its rule file: championPrize 0)");
+        for (int i = 0; i < 16; i++) {
             BigDecimal now = world.club(i).getClubBalance() != null ? world.club(i).getClubBalance() : BigDecimal.ZERO;
             assertEquals(0, now.compareTo(before[i]), "no Alliance prize for League club " + i);
         }

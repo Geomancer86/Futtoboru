@@ -647,8 +647,15 @@ public final class GameInvariants {
             for (int i = 1; i < eds.size(); i++) {
                 int before = eds.get(i - 1).getParticipantClubsIds().size();
                 int now = eds.get(i).getParticipantClubsIds().size();
-                check(now == before, where + " " + league.getName(), eds.get(i).getName() + " has " + now
-                        + " clubs, the season before " + before);
+                // ALL-01c: a league with chairs (the Alliance's twelve) fills its empty chairs or plays with byes
+                com.rndmodgames.futtoboru.engine.season.ReElectionRule rule = league.getDataId() == null ? null
+                        : com.rndmodgames.futtoboru.engine.season.ReElectionRule.of(
+                                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                                league.getDataId());
+                Integer chairs = rule != null ? rule.getChairs() : null;
+                check(chairs != null ? now <= chairs : now == before, where + " " + league.getName(),
+                        eds.get(i).getName() + " has " + now + " clubs, the season before " + before
+                                + (chairs != null ? ", chairs " + chairs : ""));
                 check(new HashSet<>(eds.get(i).getParticipantClubsIds()).size() == now,
                         where + " " + league.getName(), eds.get(i).getName() + " lists a club twice");
             }

@@ -290,6 +290,21 @@ public final class Leagues {
 
     // ------------------------------------------------------------------------------------------ prizes
 
+    /**
+     * ALL-01c: the champions' honour besides money ({@code honour}: "flag" for the Alliance's blue silk flag), from
+     * the competition record, else the league's rule file; null when none.
+     */
+    public static String honourOf(GameData data, String dataId) {
+        if (dataId == null) {
+            return null;
+        }
+        DataRecord record = data != null ? data.get(GameData.COMPETITION, dataId) : null;
+        if (record != null) {
+            return record.str("honour");
+        }
+        return RuleFile.text(RuleFile.of(dataId), "honour");
+    }
+
     /** A league's season prizes: the champion's and the runner-up's money. */
     public record Prizes(BigDecimal champion, BigDecimal runnerUp) {
     }
@@ -302,6 +317,11 @@ public final class Leagues {
         DataRecord record = data != null && dataId != null ? data.get(GameData.COMPETITION, dataId) : null;
         BigDecimal c = record != null && record.has("championPrize") ? record.decimal("championPrize") : null;
         BigDecimal r = record != null && record.has("runnerUpPrize") ? record.decimal("runnerUpPrize") : null;
+        if (record == null && dataId != null) { // ALL-01c: a league founded in play reads its rule file
+            com.badlogic.gdx.utils.JsonValue file = RuleFile.of(dataId);
+            c = RuleFile.decimal(file, "championPrize");
+            r = RuleFile.decimal(file, "runnerUpPrize");
+        }
         return new Prizes(c != null ? c : champion, r != null ? r : runnerUp);
     }
 }

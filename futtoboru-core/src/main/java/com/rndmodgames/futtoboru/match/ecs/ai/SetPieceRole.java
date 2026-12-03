@@ -8,11 +8,16 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 
 /**
  * Dead balls (B-06 split of {@link DecisionSystem}), read from the laws' {@link PlayStateComponent}: one taker of the
- * restart side (kick-off: the kicker slot; throw-in and free kick: the nearest outfielder; goal kick: the nearest
- * back; corner: the nearest forward) goes to the ball and plays it once the restart is ready; everybody else takes
- * position (kick-off: own half, the other side ten yards off; corner: forwards in the goalmouth) and plays nothing.
+ * restart side (kick-off: the kicker slot; throw-in and free kick: the nearest outfielder; penalty kick: the side's
+ * penalty man, ECS-PEN-TAKER, else the nearest outfielder; goal kick: the nearest back; corner: the nearest forward)
+ * goes to the ball and plays it once the restart is ready; everybody else takes position (kick-off: own half, the
+ * other side ten yards off; corner: forwards in the goalmouth; penalty kick: six yards behind the ball) and plays
+ * nothing.
  */
 final class SetPieceRole {
+
+    /** ECS-PEN-TAKER: the 1891 law: at a penalty kick the other men stand at least this far behind the ball (yd). */
+    static final double PENALTY_STAND_BACK_YD = 6;
 
     private final AiContext c;
     private final AiReading r;
@@ -44,6 +49,15 @@ final class SetPieceRole {
             pick = tc.playerIn(tc.shape.kickerSlot());
             if (pick >= 0 && !c.onField(c.member[team][pick])) {
                 pick = -1;
+            }
+        } else if (play.restartType() == RestartType.PENALTY_KICK) {
+            // ECS-PEN-TAKER: the sheet's penalty man, else the next of the side's order still on the field
+            for (int k : tc.penaltyOrder) {
+                int j = c.member[team][k];
+                if (j >= 0 && c.onField(j)) {
+                    pick = k;
+                    break;
+                }
             }
         }
         if (pick < 0) {
@@ -147,6 +161,16 @@ final class SetPieceRole {
                     ty = -tc.shape.slot(slot).lateral() * 12 * s;
                 }
                 break;
+            case PENALTY_KICK: {
+                // ECS-PEN-TAKER: 1891 law: everybody but the taker and the keeper stands at least six yards behind
+                // the ball (before this, men at their places stood over the spot and blocked nearly every kick)
+                int kickSign = ours ? s : -s;
+                double limit = kickSign * play.restartX - (PENALTY_STAND_BACK_YD * 0.9144 + 1.0);
+                if (kickSign * tx > limit) {
+                    tx = kickSign * limit;
+                }
+                break;
+            }
             default:
                 break;
         }

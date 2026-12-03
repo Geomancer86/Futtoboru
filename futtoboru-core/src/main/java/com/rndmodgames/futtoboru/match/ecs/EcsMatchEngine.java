@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.20";
+    public static final String ENGINE_VERSION = "ecs-0.21";
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -497,6 +497,10 @@ public final class EcsMatchEngine {
     }
 
     private static AiSetup.Side side(EcsMatchInput.Side s) {
-        return new AiSetup.Side(s.sheet().shape(), s.style());
+        int[] order = new int[s.penaltyOrder().size()];
+        for (int k = 0; k < order.length; k++) {
+            order[k] = s.penaltyOrder().get(k);
+        }
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order);
     }
 }

@@ -15,12 +15,23 @@ public final class ReElectionRule {
     private final int fromYear;
     private final int untilYear;
     private final int meetingAfterDays;
+    /** ALL-01c: the competition whose annual meeting comes first (the Alliance meets after the League's), or null. */
+    private final String afterCompetition;
+    /** ALL-01c: the clubs the league wants; empty chairs (a member gone up) are filled at the vote. Null: no rule. */
+    private final Integer chairs;
 
     public ReElectionRule(int places, int fromYear, int untilYear, int meetingAfterDays) {
+        this(places, fromYear, untilYear, meetingAfterDays, null, null);
+    }
+
+    public ReElectionRule(int places, int fromYear, int untilYear, int meetingAfterDays, String afterCompetition,
+            Integer chairs) {
         this.places = places;
         this.fromYear = fromYear;
         this.untilYear = untilYear;
         this.meetingAfterDays = meetingAfterDays;
+        this.afterCompetition = afterCompetition;
+        this.chairs = chairs;
     }
 
     /** @return the rule of a competition record, or null when it has none */
@@ -33,15 +44,31 @@ public final class ReElectionRule {
         Integer until = competition.integer("reElectionUntil");
         Integer after = competition.integer("annualMeetingAfterDays");
         return new ReElectionRule(places, from != null ? from : Integer.MIN_VALUE,
-                until != null ? until : Integer.MAX_VALUE, after != null ? after : 7);
+                until != null ? until : Integer.MAX_VALUE, after != null ? after : 7, competition.str("afterCompetition"),
+                competition.integer("chairs"));
+    }
+
+    /** ALL-01c: the rule of a league's classpath rule file ({@link RuleFile}), or null when it has none. */
+    static ReElectionRule of(com.badlogic.gdx.utils.JsonValue file) {
+        Integer places = RuleFile.integer(file, "reElectionPlaces");
+        if (places == null) {
+            return null;
+        }
+        Integer from = RuleFile.integer(file, "reElectionFrom");
+        Integer until = RuleFile.integer(file, "reElectionUntil");
+        Integer after = RuleFile.integer(file, "annualMeetingAfterDays");
+        return new ReElectionRule(places, from != null ? from : Integer.MIN_VALUE,
+                until != null ? until : Integer.MAX_VALUE, after != null ? after : 7,
+                RuleFile.text(file, "afterCompetition"), RuleFile.integer(file, "chairs"));
     }
 
     /** @return the rule of the competition with this data id in the game data, or null */
     public static ReElectionRule of(GameData data, String competitionDataId) {
-        if (data == null || competitionDataId == null) {
+        if (competitionDataId == null) {
             return null;
         }
-        return of(data.get(GameData.COMPETITION, competitionDataId));
+        ReElectionRule fromData = data != null ? of(data.get(GameData.COMPETITION, competitionDataId)) : null;
+        return fromData != null ? fromData : of(RuleFile.of(competitionDataId)); // ALL-01c: a league founded in play
     }
 
     /** @return true when the season starting in this year ends with a re-election */
@@ -55,5 +82,15 @@ public final class ReElectionRule {
 
     public int getMeetingAfterDays() {
         return meetingAfterDays;
+    }
+
+    /** @return the competition whose annual meeting is held first, or null */
+    public String getAfterCompetition() {
+        return afterCompetition;
+    }
+
+    /** @return the clubs the league wants, or null (no chairs rule: only the retiring places are voted on) */
+    public Integer getChairs() {
+        return chairs;
     }
 }
