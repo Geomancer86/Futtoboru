@@ -8,7 +8,7 @@ import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
@@ -78,12 +78,6 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
 
     public static final int MAX_RECORDS_PER_TICK = 16;
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> moveMap = ComponentMapper.getFor(MoveCommand.class);
-    private final ComponentMapper<ActionCommand> commandMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<PossessionComponent> possessionMap = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<PlayStateComponent> stateMap = ComponentMapper.getFor(PlayStateComponent.class);
@@ -108,7 +102,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private ActionSystem actions;
     private ContactSystem contacts;
     private BallSystem ballSystem;
-    private ImmutableArray<Entity> players;
+    /** A-09: the movers' shared roster slice (Locomotion and Contact read the same one). */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private ImmutableArray<Entity> officialEntities;
     private int cached = -1;
@@ -155,7 +150,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     @Override
     public void addedToEngine(Engine engine) {
         this.engine = engine;
-        players = engine.getEntitiesFor(LocomotionSystem.family());
+        players = world.roster().slice(LocomotionSystem.family());
         balls = engine.getEntitiesFor(Families.all(BallComponent.class));
         officialEntities = engine.getEntitiesFor(Families.all(OfficialComponent.class));
     }
@@ -193,7 +188,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (ballSystem == null) {
             ballSystem = engine.getSystem(BallSystem.class);
         }
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         if (officialEntities.size() != cachedOfficials) {
@@ -747,23 +742,13 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     // ---- caches, records --------------------------------------------------------------------------------------------
 
     private void cache() {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        injury = new InjuryComponent[n];
-        move = new MoveCommand[n];
-        command = new ActionCommand[n];
-        index = new int[n];
-        for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            injury[i] = injuryMap.get(e);
-            move[i] = moveMap.get(e);
-            command[i] = commandMap.get(e);
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
-        }
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        injury = players.injury;
+        move = players.move;
+        command = players.action;
+        index = players.index;
         cached = n;
     }
 

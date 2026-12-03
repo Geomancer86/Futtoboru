@@ -8,6 +8,7 @@ import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.ashley.utils.ImmutableArray;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
@@ -103,7 +104,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final int think;
     private final int thinks;
 
-    private ImmutableArray<Entity> players;
+    /** A-09: the perceivers' shared roster slice (the same one Perception reads). */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> teams;
     private ImmutableArray<Entity> balls;
 
@@ -121,14 +123,14 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        players = engine.getEntitiesFor(PerceptionSystem.family());
+        players = c.world.roster().slice(PerceptionSystem.family());
         teams = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
         balls = engine.getEntitiesFor(Families.all(BallComponent.class, PlayStateComponent.class));
     }
 
     @Override
     public void update(float ignoredFrameDelta) {
-        if (players.size() != c.cached || teams.size() != c.cachedTeams) {
+        if (players.refresh() != c.cached || teams.size() != c.cachedTeams) {
             c.cache(players, teams);
         }
         TeamTacticsComponent[] tactics = c.tactics;

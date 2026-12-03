@@ -10,7 +10,7 @@ import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
@@ -39,10 +39,6 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
 
     private static final double SQRT3 = Math.sqrt(3);
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<PerceptionComponent> perceptionMap = ComponentMapper.getFor(PerceptionComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
 
     private final MatchWorld world;
@@ -52,7 +48,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private final int reaction;
     private final int history;
 
-    private ImmutableArray<Entity> players;
+    /** A-09: the perceivers' shared roster slice (Decision reads the same one). */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private int cached = -1;
     private BodyComponent[] body = new BodyComponent[0];
@@ -90,13 +87,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        players = engine.getEntitiesFor(family());
+        players = world.roster().slice(family());
         balls = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
     @Override
     public void update(float ignoredFrameDelta) {
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         int n = cached;
@@ -214,21 +211,16 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     }
 
     private void cache() {
-        int n = players.size();
-        body = new BodyComponent[n];
-        perception = new PerceptionComponent[n];
-        injury = new InjuryComponent[n];
+        int n = players.refresh();
+        body = players.body;
+        perception = players.perception;
+        injury = players.injury;
         noise = new RandomSource[n];
         state = new long[n];
         inline = new boolean[n];
         past = new double[history][4 * n];
         for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            perception[i] = perceptionMap.get(e);
-            injury[i] = injuryMap.get(e);
-            IdentityComponent id = idMap.get(e);
-            noise[i] = world.random().fork("ai:perception:" + (id == null ? i : id.index));
+            noise[i] = world.random().fork("ai:perception:" + players.index[i]);
             inline[i] = noise[i] instanceof SplittableRandomSource; // a fresh fork: its state is its seed
             state[i] = noise[i].getSeed();
             if (perception[i].x.length != n) {
