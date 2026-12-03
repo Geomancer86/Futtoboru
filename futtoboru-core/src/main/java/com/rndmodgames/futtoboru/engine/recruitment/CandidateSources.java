@@ -741,7 +741,7 @@ public final class CandidateSources {
     }
 
     /** an inbox letter for the player's club; its men's entries remember it */
-    private static void post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
+    static void post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
             List<ShortlistEntry> entries) {
         Message m = new Message();
         m.setId(game.getIdAllocator().nextId());

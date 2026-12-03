@@ -90,6 +90,13 @@ public class TeamSheetEditor extends VisTable {
         this.clubNames = clubNames;
     }
 
+    /** RES-01b: the game whose trials the Second XI section shows; null: no trialist lines */
+    private com.rndmodgames.futtoboru.system.SaveGame game;
+
+    public void setGame(com.rndmodgames.futtoboru.system.SaveGame game) {
+        this.game = game;
+    }
+
     public TeamSheetEditor() {
         super(true);
     }
@@ -307,7 +314,7 @@ public class TeamSheetEditor extends VisTable {
                 if (onChange != null) {
                     onChange.run();
                 }
-            })).growX().top().left().padTop(UiTheme.space("sm"));
+            }).withGame(game)).growX().top().left().padTop(UiTheme.space("sm"));
         }
 
         add(main).top().left();

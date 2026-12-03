@@ -198,9 +198,11 @@ public final class InboxBudget {
     /** RES-01: "Second eleven, Sat 6 Oct: 3-1 at home to Bolton Wanderers' reserves" */
     public static String reserveLine(SaveGame game, com.rndmodgames.futtoboru.data.ReserveResult r) {
         Club other = game.getClubById(r.getOpponentId());
+        String name = r.getOpponentName() != null ? r.getOpponentName()
+                : other != null && other.getName() != null ? other.getName() : "";
         return LanguageModLoader.format(r.isHome() ? "second_xi_digest_home" : "second_xi_digest_away",
                 GameFormat.mediumDate(r.getDate()), r.getGoalsFor(), r.getGoalsAgainst(),
-                other != null && other.getName() != null ? other.getName() : "");
+                name);
     }
 
     /**

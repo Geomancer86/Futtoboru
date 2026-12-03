@@ -20,6 +20,8 @@ public class ReserveResult implements Serializable {
     private int goalsFor;
     private int goalsAgainst;
     private List<Long> playerIds = new ArrayList<>();
+    /** RES-01b: a local side's name when the opponent was not a League club (then {@link #opponentId} is null) */
+    private String opponentName;
 
     public ReserveResult() {
     }
@@ -56,5 +58,13 @@ public class ReserveResult implements Serializable {
 
     public List<Long> getPlayerIds() {
         return playerIds;
+    }
+
+    public String getOpponentName() {
+        return opponentName;
+    }
+
+    public void setOpponentName(String opponentName) {
+        this.opponentName = opponentName;
     }
 }
