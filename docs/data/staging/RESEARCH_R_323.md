@@ -30,3 +30,8 @@ Run a real alias check before writing records: AEL Limassol, Aris Limassol, Corv
 1. R-323b: the cup finals not reached (list above), with `offset` windows 200,000-280,000 for Greece, Turkey, Russia, Hungary, Sweden.
 2. Club records for champions and cup winners 2022-25 after an alias check; Euro 2024 qualifying Path A and the groups with a British side (matches without British clubs are done).
 3. Cup finals 2024-25 XIs for the countries without dedicated pages (dedicated "YYYY ... final" pages exist for some, e.g. Swiss, Austrian, Danish, Svenska Cupen finals).
+
+## Fold (R-323, 2026-12-03)
+- `incoming/R-323/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 112 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
