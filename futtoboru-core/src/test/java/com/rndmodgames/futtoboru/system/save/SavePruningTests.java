@@ -19,6 +19,10 @@ import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.messages.InboxBudget;
+import com.rndmodgames.futtoboru.engine.report.MatchManCounts;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** SAVE-02: what {@link SavePruning} sheds and, above all, what it keeps. */
@@ -141,20 +145,107 @@ class SavePruningTests {
         SavePruning.Result r = SavePruning.prune(game, TODAY);
 
         assertEquals(2, r.replays());
-        assertEquals(1, r.eventLogs());
+        assertEquals(0, r.eventLogs(), "the running season's logs stay whole (ECS-SAVE)");
         assertNull(old.getEngineSnapshot());
         assertNull(old.getOrders());
         assertNull(old.getTickProfile());
         assertNull(old.getEngineVersion());
-        assertNull(old.getEventLog());
+        assertEquals("E1:abc", old.getEventLog());
         assertEquals(1, old.getHomeGoals());
         assertEquals(List.of(9L), old.getHomeScorerIds());
         assertNotNull(old.getHomeSheet(), "HIST-01 reads the line-ups");
         assertEquals("60,61;0", old.getRatings());
         assertEquals("1:0", old.getStats());
-        assertEquals("E1:abc", noMinutes.getEventLog(), "the events are the only goal minutes it has");
+        assertEquals("E1:abc", noMinutes.getEventLog());
         assertEquals("E1:abc", recent.getEventLog());
         assertEquals("S1:abc", recent.getEngineSnapshot(), "a recent match can still be watched again");
+    }
+
+    /** ECS-SAVE: a log of every kind of event, one each (two passes), on 30 Hz halves of 45 minutes. */
+    private static MatchEventLog wholeLog() {
+        MatchEventLog log = new MatchEventLog(30, 45, 1, 250);
+        long tick = 0;
+        for (MatchEventType t : MatchEventType.values()) {
+            log.add(tick += 90, t, 0, MatchEvent.ref(0, 3), MatchEvent.ref(1, 2), 12.3, -4.5, 7);
+        }
+        log.add(tick += 90, MatchEventType.PASS, 1, MatchEvent.ref(1, 4), -1, 30.0, 10.0, 1);
+        return log;
+    }
+
+    @Test
+    void anOldEcsLogKeepsTheReportsEventsExactAndShedsTheCountedOnes() {
+        MatchEventLog whole = wholeLog();
+        MatchEventLog compact = MatchEventLog.decode(SavePruning.compactLog(whole.encode()));
+        assertNotNull(compact);
+        assertEquals(whole.tickHz(), compact.tickHz());
+        assertEquals(whole.halfMinutes(), compact.halfMinutes());
+        assertEquals(whole.surface(), compact.surface());
+        assertEquals(whole.wetness(), compact.wetness());
+        List<MatchEvent> kept = new ArrayList<>();
+        for (MatchEvent e : whole.events()) {
+            if (SavePruning.KEPT_EVENTS.contains(e.type())) {
+                kept.add(e);
+            }
+        }
+        assertEquals(kept, compact.events(), "the kept events, exact (tick, minute, side, men, place, data)");
+        for (MatchEventType t : List.of(MatchEventType.PASS, MatchEventType.CHARGE, MatchEventType.CORNER,
+                MatchEventType.FREE_KICK, MatchEventType.BALL_CONTROL)) {
+            assertEquals(0, compact.count(t), t.name());
+        }
+        assertNull(SavePruning.compactLog("E1:abc"), "an unreadable log is left as it is");
+        assertNull(SavePruning.compactLog(null));
+    }
+
+    @Test
+    void anEarlierSeasonsMatchIsCompactedOnlyOnceItsStatsAndRatingsAreStored() {
+        SaveGame game = game(); // today 20 Apr 1891: season 1890 keeps its whole logs
+        Club club = new Club();
+        game.getAllClubs().add(club);
+        String whole = wholeLog().encode();
+        Match old = played(club, LocalDateTime.of(1889, 3, 2, 15, 0)); // season 1888
+        old.setEventLog(whole);
+        Match noStats = played(club, LocalDateTime.of(1889, 3, 2, 15, 0));
+        noStats.setEventLog(whole);
+        noStats.setStats(null);
+        Match lastSeason = played(club, LocalDateTime.of(1890, 4, 2, 15, 0)); // season 1889
+        lastSeason.setEventLog(whole);
+        Match running = played(club, LocalDateTime.of(1890, 5, 3, 15, 0)); // season 1890, past the replay window
+        running.setEventLog(whole);
+        MatchManCounts counts = MatchManCounts.fromLog(wholeLog());
+
+        SavePruning.Result r = SavePruning.prune(game, TODAY);
+
+        assertEquals(2, r.eventLogs());
+        for (Match m : List.of(old, lastSeason)) {
+            assertTrue(m.getEventLog().length() < whole.length());
+            assertEquals(1, MatchEventLog.decode(m.getEventLog()).count(MatchEventType.GOAL));
+            assertEquals(counts, MatchManCounts.of(m), "every man's counts stored before the log is cut");
+            assertEquals(List.of(9L), m.getHomeScorerIds());
+            assertEquals(List.of(30), m.getHomeGoalMinutes());
+            assertEquals("60,61;0", m.getRatings());
+            assertEquals("1:0", m.getStats());
+        }
+        assertEquals(whole, noStats.getEventLog(), "its log is all that counts its stats");
+        assertNull(noStats.getManCounts());
+        assertEquals(whole, running.getEventLog(), "the running season's whole log stays");
+        assertNull(running.getManCounts());
+        assertEquals(counts, MatchManCounts.of(running), "read from the whole log");
+    }
+
+    @Test
+    void manCountsRoundTripAndCountEveryMan() {
+        MatchManCounts c = MatchManCounts.fromLog(wholeLog());
+        assertEquals(c, MatchManCounts.decode(c.encode()));
+        int passer = MatchEvent.ref(1, 4);
+        assertEquals(1, c.count(passer, MatchEventType.PASS, false, 1), "the found pass");
+        assertEquals(1, c.count(passer, MatchEventType.PASS, false));
+        int actor = MatchEvent.ref(0, 3);
+        assertEquals(1, c.count(actor, MatchEventType.SHOT, false));
+        assertEquals(1, c.count(MatchEvent.ref(1, 2), MatchEventType.CHARGE, true), "the man charged");
+        assertEquals(0, c.count(actor, MatchEventType.SHOT, true));
+        assertNull(MatchManCounts.decode("M1:!!"));
+        assertNull(MatchManCounts.decode(null));
+        assertNull(MatchManCounts.of(new Match()), "an instant match has none");
     }
 
     private static PlayerAttributeSnapshot snapshot(SaveGame game, long player, LocalDateTime when, String type) {

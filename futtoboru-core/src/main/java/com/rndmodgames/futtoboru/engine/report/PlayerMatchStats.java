@@ -8,11 +8,13 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 
 /**
  * STAT-01 (MATCH-06 consumer side): each man's count of one match, read from its stored event log (E-17, MD-02h),
- * never stored. A match the instant result played has no log: {@link #of} gives null and the screens keep their goals
- * and ratings only. Counts follow {@link MatchStats#fromEvents} rule for rule, so a side's men add up to the side's row
+ * or, once the save cut an old match's log down, from the per-man counts stored on it (ECS-SAVE,
+ * {@link MatchManCounts}). A match the instant result played has no log: {@link #of} gives null and the screens keep
+ * their goals and ratings only. Counts follow {@link MatchStats#fromEvents} rule for rule, so a side's men add up to the side's row
  * whenever every event names its man.
  *
  * <p>Index {@code i} is home slot {@code i} for 0..10 and away slot {@code i - 11} for 11..21, as in
@@ -99,10 +101,49 @@ public final class PlayerMatchStats {
         return out;
     }
 
-    /** @return the men's counts of a played match, null when it has no stored events (instant result, older save) */
+    /**
+     * @return the men's counts of a played match, null when it has no stored events (instant result, older save).
+     *         ECS-SAVE: an old match whose log the save cut down reads the counts stored on it
+     *         ({@link MatchManCounts#of}), so it shows the same numbers as when it was played.
+     */
     public static PlayerMatchStats of(Match match) {
+        MatchManCounts stored = match == null ? null : MatchManCounts.decode(match.getManCounts());
+        if (stored != null) {
+            return fromCounts(stored);
+        }
         MatchEventLog log = MatchEvents.of(match);
         return log == null || log.size() == 0 ? null : fromEvents(log);
+    }
+
+    /** ECS-SAVE: the same counts as {@link #fromEvents}, from every man's stored event counts. */
+    public static PlayerMatchStats fromCounts(MatchManCounts c) {
+        PlayerMatchStats s = new PlayerMatchStats();
+        s.passesKept = c.has(MatchEventType.PASS) || c.has(MatchEventType.CHARGE);
+        for (int i = 0; i < N; i++) {
+            int ref = MatchEvent.ref(i / TeamShape.SLOTS, i % TeamShape.SLOTS);
+            int[] row = s.counts[i];
+            int goals = c.count(ref, MatchEventType.GOAL, false, 0); // own goals are bucket 1
+            row[Count.SHOTS.ordinal()] = c.count(ref, MatchEventType.SHOT, false);
+            row[Count.SAVES.ordinal()] = c.count(ref, MatchEventType.SAVE, false);
+            row[Count.ON_TARGET.ordinal()] = c.count(ref, MatchEventType.SAVE, true) + goals;
+            row[Count.GOALS.ordinal()] = goals;
+            row[Count.FOULS.ordinal()] = given(c, ref, MatchEventType.FOUL);
+            row[Count.OFFSIDES.ordinal()] = given(c, ref, MatchEventType.OFFSIDE_APPEAL);
+            row[Count.PASSES.ordinal()] = c.count(ref, MatchEventType.PASS, false);
+            row[Count.PASSES_FOUND.ordinal()] = c.count(ref, MatchEventType.PASS, false, 1);
+            row[Count.FAIR_CHARGES.ordinal()] = c.count(ref, MatchEventType.CHARGE, false, MatchEvent.CHARGE_FAIR);
+            row[Count.TACKLES.ordinal()] = c.count(ref, MatchEventType.CHARGE, false, MatchEvent.BALL_WON);
+        }
+        return s;
+    }
+
+    /** The appeals of {@code type} given against the man: the odd buckets ({@link MatchManCounts#bucketOf}). */
+    private static int given(MatchManCounts c, int ref, MatchEventType type) {
+        int sum = 0;
+        for (int kind = 0; kind < 16; kind++) {
+            sum += c.count(ref, type, false, kind * 2 + 1);
+        }
+        return sum;
     }
 
     /** Counts every man named in the log. */
