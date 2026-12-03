@@ -1,0 +1,446 @@
+[
+  {
+    "id": "jaguares-de-chiapas",
+    "name": "Jaguares de Chiapas",
+    "fullName": "Jaguares de Chiapas Fútbol Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+    ],
+    "notes": "R-291: Announced on 27 June 2002 at the Centro de Convenciones del Polifórum Mesoamericano in Tuxtla Gutiérrez by Grupo Pegaso (president Alejandro Burillo Azcárraga); first Primera División match 3 August 2002, lost 3-1 to Tigres; sold in December 2003 to local businessmen led by Antonio Leonardo Castañón and in May 2010 to Grupo Salinas and Interticket; qualified for the 2011 Copa Libertadores, beat Alianza Lima in the preliminary round, topped its group ahead of Internacional, Emelec and Wilstermann and lost the quarter-final to Cerro Porteño. Orange and black; nickname Jaguares (the text also says Naranjas). Home ground Estadio Víctor Manuel Reyna (opened 1982). After the 2013 franchise transfer the team was named Chiapas Fútbol Club keeping the Jaguares nickname, crest and colours; disaffiliated by Liga MX on 8 June 2017 over debts; the infobox gives a refounding date of 28 June 2024. The honours section was cut off in the text read (first 100,000 of 222,324 characters); the only title printed is the Copa Chiapas 2003 (4-1 v Atlante). The founding place and founders are not printed beyond the announcement.",
+    "founded": 2002,
+    "nicknames": [
+      {
+        "name": "Jaguares",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+        ]
+      },
+      {
+        "name": "Naranjas",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Jaguares de Chiapas Fútbol Club",
+        "from": 2002,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+        ]
+      },
+      {
+        "name": "Chiapas Fútbol Club",
+        "from": 2013,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Jaguares_de_Chiapas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xolos-de-tijuana",
+    "name": "Club Tijuana",
+    "fullName": "Club Tijuana Xoloitzcuintles de Caliente",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+    ],
+    "notes": "R-291: Infobox founding 14 January 2007; the lead credits Jorge Hank Rhon, the history says Tijuana businessmen led by a betting company rented the Gallos Blancos reserve side; the place of founding is not printed. Names: Club Tijuana (2005-06, after the Pioneros de Obregón franchise moved), Gallos de Caliente (2006-07), Club Celaya (Clausura 2007), then Club Tijuana again after Guerreros de Tabasco was bought and renamed, with the nickname Xoloitzcuintles. Estadio Caliente opened 11 November 2007 (infobox capacity 27,753, history section 22,333, the page does not explain the difference). Won the Apertura 2010 Liga de Ascenso and the 2011 promotion final against Irapuato; first Liguilla in 2012; under Antonio Mohamed won the Apertura 2012 beating Toluca in the final, its only league title in the infobox; in the 2013 Copa Libertadores beat Palmeiras in the round of 16 and lost to Atlético Mineiro in the quarter-finals. Nicknames Xolos, La Jauría, Xolaje, Rojinegros; red shirt with black shorts and socks. The Palmarés section was cut off (first 100,000 of 169,059 characters read).",
+    "founded": 2007,
+    "nicknames": [
+      {
+        "name": "Xolos",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "La Jauría",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "Xolaje",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "Rojinegros",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Tijuana",
+        "from": 2005,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "Gallos de Caliente",
+        "from": 2006,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "Club Celaya",
+        "from": 2007,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      },
+      {
+        "name": "Club Tijuana Xoloitzcuintles de Caliente",
+        "from": 2007,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Tijuana_Xoloitzcuintles_de_Caliente"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "real-garcilaso",
+    "name": "Real Garcilaso",
+    "fullName": "Asociación Civil Real Atlético Garcilaso",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Garcilaso"
+    ],
+    "notes": "R-291: Page title Cusco Fútbol Club; founded 16 July 2009 in Cusco as Asociación Civil Real Atlético Garcilaso (known as Real Garcilaso), the page names only Julio Vásquez Granilla as leading the initiative; renamed Cusco Fútbol Club to avoid confusion with Deportivo Garcilaso (the page gives 23 December 2019 for the decision in one section and 19 January 2020 for the name and crest change in another). Won the 2011 Copa Perú and the district, provincial and departmental titles of Cusco in 2010; national runner-up (Descentralizado) in 2012, 2013 and 2017, and of the Liga1 in 2025 per the chronology; Liga2 champion 2022. In 2013 it reached the Libertadores quarter-finals, beating Nacional of Montevideo on penalties in the round of 16 and losing to Independiente Santa Fe. Home ground Estadio Inca Garcilaso de la Vega (42,000 infobox, 42,056 text); the Estadio Municipal de Urcos was used in 2013-2014. Gold and black; nicknames Guerreros dorados, La máquina dorada, El Imperio dorado, Los cusqueños, Los dorados. The honours section was cut off (first 100,000 of 183,979 characters). The page prints no 2013 Copa Sudamericana result.",
+    "founded": 2009,
+    "nicknames": [
+      {
+        "name": "Guerreros dorados",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Garcilaso"
+        ]
+      },
+      {
+        "name": "La máquina dorada",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Garcilaso"
+        ]
+      },
+      {
+        "name": "Los cusqueños",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Garcilaso"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Real Atlético Garcilaso",
+        "from": 2009,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Garcilaso"
+        ]
+      },
+      {
+        "name": "Cusco Fútbol Club",
+        "from": 2020,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Garcilaso"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deportivo-anzoategui",
+    "name": "Deportivo Anzoátegui",
+    "fullName": "Deportivo Anzoátegui Sport Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Anzo%C3%A1tegui_Sport_Club"
+    ],
+    "notes": "R-291: Founded 9 November 2002 (the page names Lic. Juan Pereira as one founder; place of founding not stated), home city Puerto La Cruz. Went unbeaten to win the third division in its first season; promoted to the top flight in 2007; Copa Venezuela 2008 and 2012; Torneo Apertura 2012 (the first Venezuelan team to take that league and cup double); Segunda División western group Apertura 2006-07. Third in the league earned a 2009 Libertadores qualifying place and the 2008 Copa Venezuela a 2009 Sudamericana place. Withdrew from the 2019 Clausura and Copa Venezuela for economic reasons; the page dates its disappearance to 23 July 2019. Ground Estadio José Antonio Anzoátegui (capacity 40,000, opened 4 July 2007); Estadio Salvador de la Plaza as training or alternate venue. Red (aurirrojo) with white and grey kits; nicknames DANZ, Acorazado Oriental, Fuerza Auriroja, Aurirojos. First 100,000 of 127,732 characters read.",
+    "founded": 2002,
+    "nicknames": [
+      {
+        "name": "DANZ",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Anzo%C3%A1tegui_Sport_Club"
+        ]
+      },
+      {
+        "name": "Acorazado Oriental",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Anzo%C3%A1tegui_Sport_Club"
+        ]
+      },
+      {
+        "name": "Aurirojos",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Anzo%C3%A1tegui_Sport_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deportivo-lara",
+    "name": "Deportivo Lara",
+    "fullName": "Asociación Civil Deportivo Lara",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+    ],
+    "notes": "R-291: Founded 2 July 2009 as Club Deportivo Lara to keep Lara state in the top flight after Guaros FC collapsed financially (founders not printed; Barquisimeto, Lara state); renamed Asociación Civil Deportivo Lara in 2012. Top four in the aggregate table of its first season, then the 2010 Copa Sudamericana (lost to Independiente Santa Fe); under Eduardo Saragó won the Torneo Apertura 2011 unbeaten and the Clausura 2012, the 2011-12 Primera División title with a record 83 points; Clausura 2017 won through a playoff with Mineros de Guayana (Copa Libertadores 2018). Disaffiliated by the federation on 15 February 2023 for lack of a licence; a return in the Segunda División for 2026 was announced on 17 December 2025. Grounds: Estadio Farid Richa, Barquisimeto (14,000, opening not printed) and Estadio Metropolitano de Lara, Cabudare (infobox 40,312 and opened 2009; the text says built in 2006 for the Copa América 2007 and holding about 48,000, maximum 49,000: the page is inconsistent). Nicknames Rojinegro, Crepusculares; red and black. The Palmarés section was cut off (first 100,000 of 124,640 characters).",
+    "founded": 2009,
+    "nicknames": [
+      {
+        "name": "Rojinegro",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+        ]
+      },
+      {
+        "name": "Crepusculares",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Deportivo Lara",
+        "from": 2009,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+        ]
+      },
+      {
+        "name": "Asociación Civil Deportivo Lara",
+        "from": 2012,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Deportivo_Lara"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "independiente-del-valle",
+    "name": "Independiente del Valle",
+    "fullName": "Club Deportivo Profesional Independiente del Valle",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+    ],
+    "notes": "R-291: Founded 1 March 1958 as Club Deportivo Independiente by José \"Pepe\" Terán and friends (carpenters, tailors, shoemakers), the founding place is not stated (Sangolquí); renamed Independiente José Terán in 1977 after Terán died in 1975; Independiente del Valle adopted as the commercial name in 2006 per the history section (the lead says the Terán name lasted until 2009: inconsistent); official name from 2014 Club Especializado de Alto Rendimiento Independiente del Valle. Restructured from 2007 under Michel Deller with youth development and the black and blue colours; Serie B champion 2009, Serie A debut 2010; second in 2013 behind Emelec and qualified for the Libertadores; Libertadores finalist 2016 (lost to Atlético Nacional 2-1 on aggregate); Serie A 2021 and 2025, Copa Sudamericana 2019 and 2022, Recopa 2023; Estadio Banco Guayaquil opened 20 March 2021 (the earlier ground is not named on the page). Nicknames El Matagigantes, El Negriazul, Los Rayados del Valle, IDV. First 100,000 of 299,216 characters read.",
+    "founded": 1958,
+    "nicknames": [
+      {
+        "name": "El Matagigantes",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      },
+      {
+        "name": "El Negriazul",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      },
+      {
+        "name": "Los Rayados del Valle",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      },
+      {
+        "name": "IDV",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Deportivo Independiente",
+        "from": 1958,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      },
+      {
+        "name": "Independiente José Terán",
+        "from": 1977,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      },
+      {
+        "name": "Independiente del Valle",
+        "from": 2006,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_del_Valle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "san-luis-de-potosi",
+    "name": "San Luis",
+    "fullName": "San Luis Fútbol Club",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+    ],
+    "notes": "R-291: Mexican club of San Luis Potosí (not the Chilean San Luis de Quillota and not the Argentine rugby club). Registered 7 July 1957 (infobox; founding place and founders not stated, the idea arose in San Luis Potosí); revived in the Tercera División in 1966; Tercera División 1969-70, Segunda División 1970-71 (first team of its region in the Primera División); relegated 1974, promoted 1976, franchise moved to Tampico after 1976-77; names Santos de San Luis (early 1990s), Auriazules (1966 revival), Real San Luis (after the 1997 transfer), Club San Luis (about 2005), San Luis Fútbol Club (2007); sold to Televisa in late 2001, promoted 2002; Primera División runner-up Clausura 2006 (lost the final to Pachuca); round of 16 of the 2010 Copa Libertadores, losing 0-1 at home and 3-1 away to Estudiantes de La Plata; Primera División A Verano 2002 and Apertura 2004. Grounds Estadio Plan de San Luis (inaugurated December 1957, capacity not stated) and Estadio Alfonso Lastras Ramírez (opened 25 May 1999, 25,511 in the infobox). Dissolved when the franchise moved to Chiapas (text 28 May 2013, infobox 25 May 2013); Atlético San Luis was formed in 2013 from the Veracruz franchise. Nicknames Tuneros, Auriazules, Santos, El Real, Gladiadores, Reales, Potosinos. Colours not stated in text. First 100,000 of 118,013 characters read.",
+    "founded": 1957,
+    "nicknames": [
+      {
+        "name": "Tuneros",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+        ]
+      },
+      {
+        "name": "Auriazules",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+        ]
+      },
+      {
+        "name": "Potosinos",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Real San Luis",
+        "from": 1997,
+        "sources": [
+          "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+        ]
+      },
+      {
+        "name": "San Luis Fútbol Club",
+        "from": 2007,
+        "sources": [
+          "https://es.wikipedia.org/wiki/San_Luis_F%C3%BAtbol_Club_(M%C3%A9xico)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "universitario-de-sucre",
+    "name": "Universitario de Sucre",
+    "fullName": "Club Deportivo Universitario San Francisco Xavier",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+    ],
+    "notes": "R-291: Founded 5 April 1961 as Club Deportivo Universidad at the Cancha del Seminario (now the Complejo Deportivo Universitario) of Sucre, at the initiative of Alfredo Sandi Navarro with the support of the rector, lawyer Óscar Frerking Salas (the lead also names J. Roberto Padilla Gonzales); the page gives conflicting dates for the name changes (Club Deportivo Universitario San Francisco Xavier from 1962; Club Universitario in 1969). Promoted to Primera B, where it stayed until 1968, entered national professional football in 1969 and returned to the top flight in 1986-1989; Primera División Apertura 2008 and Clausura 2014 (secured with a 1-1 draw away to Sport Boys in Warnes on the last matchday); Copa Simón Bolívar 2005; 10 Chuquisaca association titles. The page does not mention the 2011 Apertura runner-up finish (staged on the Wikipedia 2011-12 league page). Estadio Olímpico Patria (32,700, opened 14 December 1992). Nicknames La U, El Docto, El Capitalino; blue and red. First 100,000 of 194,626 characters read.",
+    "founded": 1961,
+    "nicknames": [
+      {
+        "name": "La U",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+        ]
+      },
+      {
+        "name": "El Docto",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+        ]
+      },
+      {
+        "name": "El Capitalino",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Deportivo Universidad",
+        "from": 1961,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+        ]
+      },
+      {
+        "name": "Club Deportivo Universitario San Francisco Xavier",
+        "from": 1962,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Universitario_de_Sucre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deportivo-italia-caracas",
+    "name": "Deportivo Italia",
+    "fullName": "Deportivo Italia Fútbol Club",
+    "founded": 1948,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club",
+      "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-243: founded 18 August 1948 in Caracas as Deportivo Italia Fútbol Club by Carlo Pescifeltri, Lorenzo Tommasi, Bruno Bianchi, Giordano Valentini, Samuel Rovatti, Angelo Bragaglia, Giovanni de Stefano, Giuseppe Pane, Alfredo Sacchi and Romano Consolini (no first president named); the page title is Deportivo Miranda Fútbol Club (2023-). Names as printed: Deportivo Italia 1948-1996, Deportivo Chacao 1996-1998, Deportivo Italchacao 1998-2006 (the name of the champion of 1998-99 in the R-243 Venezuela event), Deportivo Italia 2006-2010, Deportivo Petare 2010-2015, Petare 2015-2018, Deportivo Petare 2018-2023, Deportivo Miranda 2023-. Blue and white (the page says matching the Italian national team); nicknames Rojiazules and Estatales (infobox), Los Azules in the Deportivo Italia era. Titles as printed: 1961, 1963, 1966, 1972 (as Deportivo Italia), 1998-99 (as Deportivo Italchacao) and the Apertura 2008. Under D'Ambrosio (1958-1978) it was the first Venezuelan side in the Copa Libertadores; in 1996 the franchise was ceded to Chacao's municipal government and later backed by Parmalat. Ground Estadio Brígido Iriarte, El Paraíso, Caracas. Only the first 100,000 of 125,627 characters were read; the club id uses its founding name, as the staged early-name clubs do. R-291: the es page \"Deportivo Miranda Fútbol Club\" (title Deportivo Petare Fútbol Club) shows the same club under later names: Deportivo Italia FC 1948-1996, Deportivo Chacao FC 1996-1998, Deportivo Italchacao FC 1998-2006, Deportivo Italia FC 2006-2010, Deportivo Petare FC 2010-2015, Petare FC 2015-2018, Deportivo Petare FC 2018-2023, Deportivo Miranda FC from 2023; founded 18 August 1948 in Caracas by Italian immigrants (Carlo Pescifeltri, Lorenzo Tommasi, Bruno Bianchi, Giordano Valentini, Samuel Rovatti, Angelo Bragaglia, Giovanni de Stefano, Giuseppe Pane, Alfredo Sacchi, Romano Consolini); Primera División 1961, 1963, 1966, 1972 and 1998-99 (as Italchacao); Copa Venezuela 1961, 1962, 1970; in 2010 renamed Deportivo Petare as a social project of the Sucre municipality, Libertadores 2010 and the 2011 preliminary round v Cerro Porteño, then the 2011 Pre-Sudamericana (beat Monagas, lost to Yaracuyanos); ground Estadio Brígido Iriarte (10,000 infobox, 9,800 section; opening 4 July 2007 in the infobox against 1937 as Estadio Nacional in the section). No second club id is made: Deportivo Petare is `deportivo-italia-caracas`. First 100,000 of 125,627 characters read.",
+    "nameHistory": [
+      {
+        "name": "Deportivo Chacao Fútbol Club",
+        "from": 1996,
+        "to": 1998,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Deportivo Italchacao Fútbol Club",
+        "from": 1998,
+        "to": 2006,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
+  }
+]
