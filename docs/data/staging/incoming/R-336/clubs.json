@@ -1284,5 +1284,647 @@
     ],
     "notes": "R-336: page prints founded 24 April 1924 in Haifa; no former names printed. Israeli champions 1998-99, State Cup 1962-63, 1965-66, 1973-74 and 2017-18, Toto Cup 2000-01 and 2012-13, Super Cup 2018; 2025-26 Israeli Premier League 10th of 14. Sammy Ofer Stadium capacity 30,950, opening not printed. Page read to 100,000 of 129,973 characters.",
     "founded": 1924
+  },
+  {
+    "id": "eyupspor",
+    "name": "Eyüpspor",
+    "fullName": "Eyüpspor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ey%C3%BCpspor"
+    ],
+    "notes": "R-336: page prints founded 1919 in the Eyupsultan district of Istanbul; no former names, mergers or refoundation. 1. Lig 2023-24, 2. Lig 2020-21, 3. Lig 1986-87 and 2014-15; first top-flight season 2024-25; 2025-26 Super Lig 15th of 18. Esenyurt Necmi Kadioglu Stadium capacity 4,274, opening not printed (the text names Eyup Stadyumu as the traditional home).",
+    "founded": 1919
+  },
+  {
+    "id": "fatih-karagumruk-sk",
+    "name": "Fatih Karagümrük",
+    "fullName": "Fatih Karagümrük Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fatih_Karag%C3%BCmr%C3%BCk_S.K."
+    ],
+    "notes": "R-336: page prints founded in the spring of 1926 as Karagumruk Idman Yurdu by joining the youth groups Acicesme Genclari and Karagumruk Genclari; Karagumruk Genclik Kulubu restarted 14 July 1946; Fatih Karagumruk adopted 28 April 1985. No honours list; the text cites an Istanbul professional league title (1957-58), a Regional Amateur League title (2011-12) and a Third League play-off championship (2013-14); 2025-26 Super Lig 18th of 18, relegated (infobox; the season table says TBD). Atatürk Olympic Stadium capacity 77,563, opening not printed; the traditional ground is Vefa Stadium (about 4,500). Page read to 100,000 of 118,830 characters.",
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "Karagümrük İdman Yurdu",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fatih_Karag%C3%BCmr%C3%BCk_S.K."
+        ]
+      },
+      {
+        "name": "Karagümrük Gençlik Kulübü",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fatih_Karag%C3%BCmr%C3%BCk_S.K."
+        ]
+      },
+      {
+        "name": "Fatih Karagümrük",
+        "from": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fatih_Karag%C3%BCmr%C3%BCk_S.K."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "goztepe-sk",
+    "name": "Göztepe",
+    "fullName": "Göztepe Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G%C3%B6ztepe_S.K."
+    ],
+    "notes": "R-336: page prints founded 14 June 1925 as Goztepe Genclik Kulubu in Izmir; Doganspor 1937-39 (a short-lived merger of Goztepe, Izmirspor and Egespor, per contemporary match reports); the Goztepe name formally restored in 1940 (members' congress 12 September 1940). Turkish champions 1950, Turkish Cup 1968-69 and 1969-70, Super Cup 1970, First League 1977-78, 1980-81, 1998-99 and 2000-01; 2025-26 Super Lig 6th of 18. Gursel Aksel Stadium capacity 23,376 (infobox) or 19,713 (stadium table), opened 26 January 2020. Page read to 100,000 of 246,888 characters.",
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "Göztepe Gençlik Kulübü",
+        "from": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/G%C3%B6ztepe_S.K."
+        ]
+      },
+      {
+        "name": "Doğanspor",
+        "from": 1937,
+        "to": 1939,
+        "sources": [
+          "https://en.wikipedia.org/wiki/G%C3%B6ztepe_S.K."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gaziantep-fk",
+    "name": "Gaziantep FK",
+    "fullName": "Gaziantep Futbol Kulübü A.Ş.",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+    ],
+    "notes": "R-336: page prints founded 1988 as Sankospor; Gaziantep Buyuksehir Belediyespor 1999; Gazisehir Gaziantep 2017; Gaziantep Futbol Kulubu 2019. The page says it is a distinct entity from Gaziantepspor (dissolved 2020) with no legal connection to its debts or history: not the staged Gaziantepspor. Third League 1996-97, Second League 2004-05, First League play-off winners 2018-19; 2025-26 Super Lig 12th of 18 (infobox; the past-seasons table shows 8th after 20 matches, not reconciled). Gaziantep Stadium capacity 30,320 (infobox) or about 33,502 (text), opened 2017. Page read to 100,000 of 130,549 characters.",
+    "founded": 1988,
+    "nameHistory": [
+      {
+        "name": "Sankospor",
+        "from": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+        ]
+      },
+      {
+        "name": "Gaziantep Büyükşehir Belediyespor",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+        ]
+      },
+      {
+        "name": "Gazişehir Gaziantep Futbol Kulübü",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+        ]
+      },
+      {
+        "name": "Gaziantep Futbol Kulübü",
+        "from": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaziantep_F.K."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apo-levadiakos",
+    "name": "Levadiakos",
+    "fullName": "APO Levadiakos Football Club",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Levadiakos_F.C."
+    ],
+    "notes": "R-336: page prints founded 20 July 1961 in Livadeia when the local clubs Trofonios and Pallevadiaki merged; no later names. Super League 2 2021-22 and 2023-24, Gamma Ethniki 1965-66 and 1981-82, Delta Ethniki 2001-02; 2025-26 Super League 6th of 14, cup semi-final. Levadia Municipal Stadium capacity 5,915, built in 1952 (the page does not separately print an opening year).",
+    "founded": 1961
+  },
+  {
+    "id": "panetolikos-gfs",
+    "name": "Panetolikos",
+    "fullName": "Panetolikos Gymnastikos Filekpaideftikos Syllogos",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panetolikos_F.C."
+    ],
+    "notes": "R-336: page prints founded 9 March 1926 in Agrinio; no former names or mergers. Second Division 1974-75 and 2010-11, Gamma Ethniki 1984-85, 1991-92 and 1995-96, Delta Ethniki 1988-89 and 2003-04; 2025-26 Super League 12th of 14. Panetolikos Stadium capacity 7,321 (infobox) or 7,500 (text); the ground has been used for football since 1930 (opening year not printed). Page read to 100,000 of 286,543 characters.",
+    "founded": 1926
+  },
+  {
+    "id": "volos-nfc",
+    "name": "Volos",
+    "fullName": "Neos Podosfairikos Syllogos Volos",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Volos_N.F.C."
+    ],
+    "notes": "R-336: page prints founded 2 June 2017 in Volos (Magnesia): no completed merger (earlier attempts to merge Niki Volos and Olympiakos failed); Pydna Kitros was dissolved and renamed to create the club. Gamma Ethniki 2017-18, Football League 2018-19; 2025-26 Super League 8th of 14 (32 points, 9-5-18). Panthessaliko Stadium capacity 22,700, built for the 2004 Olympic Games (opening year not printed). Page read to 100,000 of 154,526 characters.",
+    "founded": 2017
+  },
+  {
+    "id": "fc-blau-weiss-linz",
+    "name": "Blau-Weiß Linz",
+    "fullName": "Fußball Club Blau-Weiß Linz",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blau-Wei%C3%9F_Linz"
+    ],
+    "notes": "R-336: page prints founded 2 July 1997 by taking over the traditions of the defunct FC Linz (dissolved over financial difficulties); the page also notes a merger with rival LASK Linz (not described further); town not printed in the part read (Linz in the name). Austrian 2. Liga 2020-21 and 2022-23; 2025-26 Bundesliga 12th of 12, relegated. Hofmann Personal Stadion capacity 5,595, opening not printed.",
+    "founded": 1997
+  },
+  {
+    "id": "wsg-tirol",
+    "name": "WSG Tirol",
+    "fullName": "Wattener Sportgemeinschaft Tirol",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/WSG_Tirol"
+    ],
+    "notes": "R-336: page prints founded 1930 in Wattens (Tyrol) with names SC Wattens 1930-53, SV Wattens 1953-71, WSG Wattens 1984-2019 and WSG Swarovski Tirol 2019-2021 (per a logo caption); it also says the club merged with FC Wacker Innsbruck between 1971 and 1984 to form SSW Innsbruck and kept its identity with distinct youth teams (not described further). Not the staged `fc-swarovski-tirol` (the 1992 club). Second Division 2018-19, Second Division West 1968; 2025-26 Bundesliga 11th of 12. The page is inconsistent on the ground: the infobox names the Tivoli Stadion Tirol in Innsbruck (capacity 16,008), the stadium section names the Gernot Langes Stadion in Wattens (capacity 5,500). Opening years not printed.",
+    "founded": 1930,
+    "nameHistory": [
+      {
+        "name": "SC Wattens",
+        "from": 1930,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/WSG_Tirol"
+        ]
+      },
+      {
+        "name": "SV Wattens",
+        "from": 1953,
+        "to": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/WSG_Tirol"
+        ]
+      },
+      {
+        "name": "WSG Wattens",
+        "from": 1984,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/WSG_Tirol"
+        ]
+      },
+      {
+        "name": "WSG Swarovski Tirol",
+        "from": 2019,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/WSG_Tirol"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-pardubice",
+    "name": "Pardubice",
+    "fullName": "Fotbalový klub Pardubice a.s.",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Pardubice"
+    ],
+    "notes": "R-336: page prints founded 2008 by the merger of TJ Tesla Pardubice (named as the predecessor) and FC Loko Pardubice; no former names with years, no honours. 2025-26 Czech First League 9th of 16 (32 played, 12 won, 8 drawn, 12 lost, 44 points). CFIG Arena capacity 4,620, opening not printed.",
+    "founded": 2008
+  },
+  {
+    "id": "bruk-bet-termalica-nieciecza",
+    "name": "Bruk-Bet Termalica Nieciecza",
+    "fullName": "Bruk-Bet Termalica Nieciecza Klub Sportowy Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+    ],
+    "notes": "R-336: page prints founded 1922 in the village of Nieciecza (population 750); names LZS Nieciecza from 1946, LKS Nieciecza from 2004, LKS Bruk-Bet Nieciecza in the spring round of 2004-05, Bruk-Bet Nieciecza in 2009-10, Termalica Bruk-Bet Nieciecza KS from 17 June 2010, Bruk-Bet Termalica Nieciecza KS from 2016-17 (the end years of the rows are the next printed start); no merger printed. I liga runners-up 2014-15, 2020-21 and 2024-25, II liga 2009-10; 2025-26 Ekstraklasa 18th of 18, relegated (34 points, goals 43-65). Stadion Sportowy Bruk-Bet Termalica capacity 4,595, opening not printed.",
+    "founded": 1922,
+    "nameHistory": [
+      {
+        "name": "LZS Nieciecza",
+        "from": 1946,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      },
+      {
+        "name": "LKS Nieciecza",
+        "from": 2004,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      },
+      {
+        "name": "LKS Bruk-Bet Nieciecza",
+        "from": 2005,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      },
+      {
+        "name": "Bruk-Bet Nieciecza",
+        "from": 2009,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      },
+      {
+        "name": "Termalica Bruk-Bet Nieciecza KS",
+        "from": 2010,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      },
+      {
+        "name": "Bruk-Bet Termalica Nieciecza KS",
+        "from": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bruk-Bet_Termalica_Nieciecza"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "motor-lublin",
+    "name": "Motor Lublin",
+    "fullName": "Motor Lublin Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motor_Lublin"
+    ],
+    "notes": "R-336: page prints founded December 1950 in Lublin with names Metalowiec (till 1950), Stal FSC Lublin (from 1950), RKS Motor Lublin (from 1957), Lubelski Klub Pilkarski (from 1998), LKP Motor Lublin (from 2001) and Motor Lublin SA (from 2010, when the joint-stock company was formed; a merger with Spartakus Szarowola is mentioned, no refoundation). 12 seasons in the top division and 23 in the second; Polish Cup quarter-finals 1978-79, 1981-82 and 2022-23; 2025-26 Ekstraklasa 12th of 18. Arena Lublin capacity 15,247 (infobox) or 15,500 (text), opened 2014.",
+    "founded": 1950,
+    "nameHistory": [
+      {
+        "name": "Stal FSC Lublin",
+        "from": 1950,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Motor_Lublin"
+        ]
+      },
+      {
+        "name": "Robotniczy Klub Sportowy Motor Lublin",
+        "from": 1957,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Motor_Lublin"
+        ]
+      },
+      {
+        "name": "Lubelski Klub Piłkarski",
+        "from": 1998,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Motor_Lublin"
+        ]
+      },
+      {
+        "name": "LKP Motor Lublin",
+        "from": 2001,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Motor_Lublin"
+        ]
+      },
+      {
+        "name": "Motor Lublin SA",
+        "from": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Motor_Lublin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radomiak-radom",
+    "name": "Radomiak Radom",
+    "fullName": "Radomiak Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radomiak_Radom"
+    ],
+    "notes": "R-336: page prints founded 1910 as the football section of the Radomskie Towarzystwo Sportowe; the team ceased to exist during the Second World War and returned in April 1945 as Sports Club Bata, renamed Radomiak Sports Club in July 1945; in 1967 it merged with the Radom Sports Association to form the Radom Sports Club Radomiak. No honours section (promotion to the Ekstraklasa after winning the second division in 2020-21; a Warsaw championship year not printed); 2025-26 Ekstraklasa 10th of 18. Stadion im. Braci Czachorow capacity 14,440, opening not printed.",
+    "founded": 1910,
+    "nameHistory": [
+      {
+        "name": "Radomskie Towarzystwo Sportowe",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Radomiak_Radom"
+        ]
+      },
+      {
+        "name": "Sports Club Bata",
+        "from": 1945,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Radomiak_Radom"
+        ]
+      },
+      {
+        "name": "Radomiak Sports Club",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Radomiak_Radom"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-fredericia",
+    "name": "Fredericia",
+    "fullName": "Fodbold Club Fredericia af 1991",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Fredericia"
+    ],
+    "notes": "R-336: page prints founded 1 January 1991 in the infobox (officially established 3 January 1991, effective 1 January) from Fredericia fF and Fredericia KFUM; Fredericia fF withdrew in 2002, leaving FC Fredericia as KFUM's professional branch; no former names. Danish 1st Division runners-up 2024-25, 2nd Division runners-up 1998-99 and 2000-01, cup semi-finals 2017-18 and 2023-24; 2025-26 Superliga 11th of 12 (34 points), relegated. Monjasa Park (Fredericia Stadium) capacity 6,000, based there since 2006.",
+    "founded": 1991
+  },
+  {
+    "id": "nk-varazdin",
+    "name": "Varaždin",
+    "fullName": "Nogometni klub Varaždin",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Vara%C5%BEdin_(2012)"
+    ],
+    "notes": "R-336: page prints founded 1 July 2012 as FC Varazdin Football School (NK Varazdin Skola nogometa), a phoenix club of the older NK Varazdin (1931-2015) after its suspension; the older club is not staged. No honours printed; 2025-26 HNL 3rd of 10. Stadion Varteks capacity 8,818, opening not printed.",
+    "founded": 2012,
+    "nameHistory": [
+      {
+        "name": "FC Varaždin Football School",
+        "from": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Vara%C5%BEdin_(2012)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-tatran-presov",
+    "name": "Tatran Prešov",
+    "fullName": "1. FC Tatran Prešov",
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+    ],
+    "notes": "R-336: page prints founded 25 May 1898 as Eperjesi Torna es Vivo Egyesulet (ETVE Presov); names with years as listed (TVE 1920, Slavia 1931, PTS 1945, DSO Slavia Presov a DSO Snaha Presov 1947, Sparta Dukla 1948, Dukla 1950, Dukla CSSZ 1951, CSSZ 1952, DSO Tatran 1953, TJ Tatran 1960, Tatran Agro 1989, FC Tatran 1991, FC Tatran Bukoza 1996, FC Tatran 1998, 1.FC Tatran 2005, FC Tatran 2022; each row ends at the next listed year; the 1947 name is not a row). Czechoslovak First League runners-up 1964-65 and 1972-73, Czechoslovak Cup runners-up 1965-66 and 1991-92, Slovak Cup 1992, InterCup 1978, Mitropa Cup 1981, 2. liga 2007-08, 2015-16 and 2024-25; 2025-26 Niké liga 12th of 12, relegated. Futbal Tatran Arena capacity 6,500, opening not printed. Page read to 100,000 of 147,060 characters.",
+    "founded": 1898,
+    "nameHistory": [
+      {
+        "name": "ETVE Prešov",
+        "from": 1898,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "TVE Prešov",
+        "from": 1920,
+        "to": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "Slávia Prešov",
+        "from": 1931,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "PTS Prešov",
+        "from": 1945,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "Sparta Dukla Prešov",
+        "from": 1948,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "Dukla Prešov",
+        "from": 1950,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "Dukla ČSSZ Prešov",
+        "from": 1951,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "ČSSZ Prešov",
+        "from": 1952,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "DSO Tatran Prešov",
+        "from": 1953,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "TJ Tatran Prešov",
+        "from": 1960,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "Tatran Agro Prešov",
+        "from": 1989,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "FC Tatran Prešov",
+        "from": 1991,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "FC Tatran Bukóza Prešov",
+        "from": 1996,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "FC Tatran Prešov",
+        "from": 1998,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "1.FC Tatran Prešov",
+        "from": 2005,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      },
+      {
+        "name": "FC Tatran Prešov",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Tatran_Pre%C5%A1ov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kisvarda-fc",
+    "name": "Kisvárda",
+    "fullName": "Kisvárda Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC"
+    ],
+    "notes": "R-336: page prints founded 1911 as Kisvardai Sport Egyesulet (KSE); Varda SE (year not printed); Kisvarda-Master Good FC as the official name from 2013-14 (the 2013 year is the season start). NB I runners-up 2021-22, NB II 2024-25, NB III 1948-49, 2011-12, 2012-13 and 2014-15; 2025-26 NB I 8th of 16. Varkerti Stadion capacity 2,750, opened 11 August 2018.",
+    "founded": 1911,
+    "nameHistory": [
+      {
+        "name": "Kisvárdai Sport Egyesület",
+        "from": 1911,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC"
+        ]
+      },
+      {
+        "name": "Kisvárda-Master Good FC",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kisv%C3%A1rda_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nyiregyhaza-spartacus-fc",
+    "name": "Nyíregyháza",
+    "fullName": "Nyíregyháza Spartacus Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ny%C3%ADregyh%C3%A1za_Spartacus_FC"
+    ],
+    "notes": "R-336: page prints founded 1928 in Nyiregyhaza; refounded in 1959 by a fusion of Spartacus and Epitok; no former names printed. NB II 1979-80, 1997-98, 2006-07, 2013-14 and 2023-24, NB III 1940-41, 1949-50, 1959-60 and 2015-16; 2025-26 NB I 9th of 12. Varosi Stadion capacity 10,500, opened 25 August 2024. Page read to 100,000 of 114,585 characters.",
+    "founded": 1928
+  },
+  {
+    "id": "fk-novi-pazar",
+    "name": "Novi Pazar",
+    "fullName": "Fudbalski Klub Novi Pazar",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Novi_Pazar"
+    ],
+    "notes": "R-336: page prints founded 1928 as FK Sandzak, later FK Dezeva (year not printed); in 1962 FK Dezeva and FK Ras merged under the name FK Novi Pazar. No honours list (the text mentions a 1983-84 Serbian Republic League title); 2025-26 SuperLiga 5th of 16. Novi Pazar City Stadium capacity 10,000 (infobox) or 12,000 at full capacity (text), opened 12 April 2012. Page read to 100,000 of 128,210 characters.",
+    "founded": 1928,
+    "nameHistory": [
+      {
+        "name": "FK Sandžak",
+        "from": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Novi_Pazar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-spartak-subotica",
+    "name": "Spartak Subotica",
+    "fullName": "Fudbalski klub Spartak Subotica",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Spartak_Subotica"
+    ],
+    "notes": "R-336: page prints founded 21 April 1945 in Subotica; after a 2008 merger with FK Zlatibor Voda of Horgos (following the 2007-08 Serbian League Vojvodina season) the club played as Spartak Zlatibor Voda, and the original name was restored in 2013 (one id for both names). People's Republic of Serbia League (Vojvodina group) 1945-46, Yugoslav Second League 1952, 1971-72, 1985-86 (West) and 1987-88 (West), Yugoslav Cup runners-up 1961-62 and 1993-94; 2025-26 SuperLiga 15th of 16, relegated. Subotica City Stadium capacity 13,000, opening not printed (used since 1945).",
+    "founded": 1945
+  },
+  {
+    "id": "nk-domzale",
+    "name": "Domžale",
+    "fullName": "Nogometni klub Domžale",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Dom%C5%BEale"
+    ],
+    "notes": "R-336: page prints founded 7 November 1920 as SK Disk; no mergers printed. Slovenian PrvaLiga 2006-07 and 2007-08 (runners-up 2004-05, 2005-06 and 2010-11), Slovenian Cup 2010-11 and 2016-17, Supercup 2007 and 2011; 2025-26: the page shows 10th with 12 points after 18 rounds, with a footnote that the club withdrew from the competition after 18 rounds (not reconciled with the staged table events). Domzale Sports Park capacity 3,100, built 1948.",
+    "founded": 1920,
+    "nameHistory": [
+      {
+        "name": "SK Disk",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Dom%C5%BEale"
+        ]
+      }
+    ]
   }
 ]
