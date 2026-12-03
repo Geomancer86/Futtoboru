@@ -63,3 +63,9 @@ Model: Sonnet 5.5. Files: `proposed/staging_corrections.json` (born, confidence,
 ## Next
 - The same method for the rest: Fluminense, Ceara, Bahia, Vitoria, Sport, Fortaleza, Mirassol, Bragantino, the Argentine clubs (Independiente, Huracan, Estudiantes, Rosario Central, San Lorenzo, Tigre, Platense...), Sunderland (the fetch did not return the table), Bundesliga/La Liga/Serie A/Ligue 1/Portugal/Netherlands clubs.
 - Pages longer than 100000 characters were read only to that offset; names after it came back as no link and stay placeholders.
+
+## Fold (R-351, 2026-12-03)
+- `incoming/R-351/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 972 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
