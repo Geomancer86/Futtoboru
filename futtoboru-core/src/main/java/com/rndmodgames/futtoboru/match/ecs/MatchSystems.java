@@ -12,6 +12,8 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
 import com.rndmodgames.futtoboru.match.ecs.ai.DecisionSystem;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.PerceptionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
@@ -38,6 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PitchPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PoseSource;
 import com.rndmodgames.futtoboru.match.ecs.view.ShadowPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LightPass;
+import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
@@ -87,7 +90,12 @@ public final class MatchSystems {
             TeamTacticsComponent.class,
             PerceptionComponent.class,
             // E-18 crowd sections
-            CrowdComponent.class);
+            CrowdComponent.class,
+            // B-06H stage 1: player behaviour records and team phases
+            BrainComponent.class,
+            TeamPhaseComponent.class,
+            // B-19 voices on the pitch
+            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
 
     private MatchSystems() {
     }
@@ -103,13 +111,21 @@ public final class MatchSystems {
      */
     public static void installSimulation(MatchWorld world, PitchGeometry pitch) {
         world.addSimulation(new PerceptionSystem(world));
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voice =
+                world.addSimulation(new com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem(world));
+        voice.setPitch(pitch);
         world.addSimulation(new DecisionSystem(world, pitch));
         world.addSimulation(new OfficialSystem(world));
         world.addSimulation(new LocomotionSystem(world)).setPitch(pitch);
         world.addSimulation(new ActionSystem(world));
         world.addSimulation(new BallSystem(world)).setPitch(pitch);
         world.addSimulation(new ContactSystem(world));
-        world.addSimulation(new LawsSystem(world)).setPitch(pitch);
+        LawsSystem laws = world.addSimulation(new LawsSystem(world));
+        laws.setPitch(pitch);
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = world.params().voice;
+        if (vp.enabled) {
+            laws.setVoice(voice, vp.pressureGain, vp.refereePressureGain, vp.maxLeanFactor); // B-19 appeals
+        }
         CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
         world.engine().getSystem(ActionSystem.class).setCrowd(crowd);
@@ -145,6 +161,7 @@ public final class MatchSystems {
         world.addDrawPass(new TouchlinePass.Buildings(frame));
         world.addDrawPass(new StandsPass(frame));
         frame.setCrowd(world.engine().getSystem(CrowdSystem.class));
+        frame.setVoices(world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)); // B-19
         world.addDrawPass(new CrowdPass(frame));
         world.addDrawPass(new TouchlinePass(frame));
         world.addDrawPass(new StandsPass.Front(frame));
@@ -154,10 +171,13 @@ public final class MatchSystems {
         world.addDrawPass(new StandsPass.Near(frame));
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));
-        world.addDrawPass(new ParticlePass(frame));
-        world.addDrawPass(new FogPass(frame));
-        world.addDrawPass(new LightPass(frame));
+        ParticlePass particles = world.addDrawPass(new ParticlePass(frame));
+        world.addDrawPass(new FogPass(frame, interpolation));
+        world.addDrawPass(new PostPass.Grade(frame));
+        world.addDrawPass(new LightPass(frame, particles));
         world.addDrawPass(new FlashPass(frame));
+        world.addDrawPass(new ParticlePass.Emissive(frame, particles));
+        world.addDrawPass(new PostPass.Plate(frame));
     }
 
     /**

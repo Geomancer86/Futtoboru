@@ -10,6 +10,8 @@ public final class SystemPriority {
     // Simulation systems: one engine.update() = one tick.
     public static final int INPUT_COMMAND = 10;
     public static final int PERCEPTION = 20;
+    /** B-19: voices on the pitch (shouts, hearing, the captain's relay), between perception and decision. */
+    public static final int VOICE = 25;
     public static final int DECISION = 30;
     public static final int OFFICIALS = 40;
     public static final int LOCOMOTION = 50;
@@ -65,13 +67,18 @@ public final class SystemPriority {
     public static final int DRAW_ATMOSPHERE = 1500;
     /** Shake, grade, flashes. */
     public static final int DRAW_CAMERA_FX = 1800;
+    /** C-13: weather and hour grade and vignette, before the dusk map; the labels and flashes stay clear of it. */
+    public static final int DRAW_POST_GRADE = 1799;
     /** Daylight grade by the match clock and date (E-21i), over everything including weather and fog. */
     public static final int DRAW_GRADE = 1801;
     /** C-14: the goalmouth flash of a goal, after the dusk grade so the grade never dims it. */
     public static final int DRAW_FLASH = 1802;
     /** Name labels over the players (F-02) and the ball's outline: after the dusk grade (C-14), so they stay legible. */
     public static final int DRAW_LABELS = 1803;
+    /** C-06: emissive particles (sparks, flames), after the dusk grade so it never dims them. */
+    public static final int DRAW_EMISSIVE = 1810;
     public static final int DRAW_DEBUG = 1850;
+    /** D-10: the replay plate (sepia, frame) over everything, while a goal replay is on screen. */
     public static final int DRAW_POST = 1900;
 
     private SystemPriority() {

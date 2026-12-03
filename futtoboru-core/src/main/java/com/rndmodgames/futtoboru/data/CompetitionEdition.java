@@ -64,6 +64,26 @@ public class CompetitionEdition implements Serializable {
     // G-08: the re-election vote after this season (null when the League's rule has none for it)
     private ReElection reElection;
 
+    /** LG-1892f: the test matches after this First Division season (null when none were played, older saves) */
+    private TestMatchSeries testMatches;
+
+    /**
+     * CUP-02: the entrants that skip the qualifying rounds (by last season's run in this save, engine/cup/CupEntry);
+     * empty for an edition from the data (its list is the first round proper) and in older saves.
+     */
+    private List<Long> exemptClubsIds = new ArrayList<>();
+
+    /** CUP-02: the qualifying rounds before the first round proper (null or 0: none, every older edition) */
+    private Integer qualifyingRounds;
+
+    public TestMatchSeries getTestMatches() {
+        return testMatches;
+    }
+
+    public void setTestMatches(TestMatchSeries testMatches) {
+        this.testMatches = testMatches;
+    }
+
     public ReElection getReElection() {
         return reElection;
     }
@@ -218,5 +238,25 @@ public class CompetitionEdition implements Serializable {
 
     public void setDrawPool(List<Long> drawPool) {
         this.drawPool = drawPool;
+    }
+
+    public List<Long> getExemptClubsIds() {
+        if (exemptClubsIds == null) {
+            exemptClubsIds = new ArrayList<>();
+        }
+        return exemptClubsIds;
+    }
+
+    public void setExemptClubsIds(List<Long> exemptClubsIds) {
+        this.exemptClubsIds = exemptClubsIds;
+    }
+
+    /** @return the qualifying rounds before the first round proper (0 when none) */
+    public int getQualifyingRounds() {
+        return qualifyingRounds == null ? 0 : qualifyingRounds;
+    }
+
+    public void setQualifyingRounds(Integer qualifyingRounds) {
+        this.qualifyingRounds = qualifyingRounds;
     }
 }

@@ -2,23 +2,60 @@ package com.rndmodgames.futtoboru.match.ecs.ai;
 
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
+import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.bt.BtLeaves;
+import com.rndmodgames.futtoboru.match.ecs.ai.bt.BtLibrary;
+import com.rndmodgames.futtoboru.match.ecs.ai.bt.BtRunner;
+import com.rndmodgames.futtoboru.match.ecs.ai.bt.BtTree;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
+import com.rndmodgames.futtoboru.match.ecs.laws.RulesProfile;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 
 /**
  * Dead balls (B-06 split of {@link DecisionSystem}), read from the laws' {@link PlayStateComponent}: one taker of the
- * restart side (kick-off: the kicker slot; throw-in and free kick: the nearest outfielder; goal kick: the nearest
- * back; corner: the nearest forward) goes to the ball and plays it once the restart is ready; everybody else takes
- * position (kick-off: own half, the other side ten yards off; corner: forwards in the goalmouth) and plays nothing.
+ * restart side (kick-off: the kicker slot; throw-in and free kick: the nearest outfielder; penalty kick: the side's
+ * penalty man, ECS-PEN-TAKER, else the nearest outfielder; goal kick: the nearest back; corner: the nearest forward)
+ * goes to the ball and plays it once the restart is ready; everybody else takes position (kick-off: own half, the
+ * other side ten yards off; corner: forwards in the goalmouth; penalty kick: six yards behind the ball) and plays
+ * nothing.
+ *
+ * <p><b>B-06H stage 2 (MATCH_AI_HYBRID 5).</b> Where {@code AiParams#trees} has a tree for the restart and side, the
+ * man plays it instead ({@link BtRunner}; this class is the leaf host): the restart side's tree may pick the taker by
+ * a rating among slot lines near the ball (B-13); both sides' trees send their best men by a rating to named
+ * positions (two corner balls to near and far post, the goalmouth at an indirect free kick); the other side stands
+ * the season's distance from the ball ({@link RulesProfile#restartDistanceYd}). A tree that fails (an era gate off)
+ * leaves the man to the built-in routine for that think; one that succeeds starts over at his next think while the
+ * ball is dead (an armed kick is kept). The keeper holding the ball plays the keeper's tree each tick
+ * ({@link #keeperHolding}, B-12).
  */
-final class SetPieceRole {
+final class SetPieceRole implements BtLeaves.Host {
+
+    /** ECS-PEN-TAKER: the 1891 law: at a penalty kick the other men stand at least this far behind the ball (yd). */
+    static final double PENALTY_STAND_BACK_YD = 6;
+    /** 1891 law: the keeper may advance no more than six yards from his goal line at a penalty kick (yd). */
+    static final double PENALTY_KEEPER_MAX_YD = 6;
+    private static final double YARD = 0.9144;
 
     private final AiContext c;
     private final AiReading r;
     private final OffBallRole offBall;
     private final KeeperRole keeper;
     private final AiParams p;
+    private final BtLibrary trees;
+    private final BtRunner runner;
+    private final RulesProfile rules;
+
+    // the man a tree runs for in this call, and the aim of his kick (scratch, no allocation)
+    private int curSlot;
+    private int curSign;
+    private long curTick;
+    private BtTree curTree;
+    private ActionIntent aIntent = ActionIntent.NONE;
+    private double aTx, aTy, aTz, aPower;
+    /** A named position in the world ({@link #spot}). */
+    private double spotX, spotY;
 
     SetPieceRole(AiContext c, AiReading r, OffBallRole offBall, KeeperRole keeper) {
         this.c = c;
@@ -26,9 +63,12 @@ final class SetPieceRole {
         this.offBall = offBall;
         this.keeper = keeper;
         this.p = c.p;
+        this.trees = c.p.trees;
+        this.runner = new BtRunner(c.world.params().tickHz);
+        this.rules = c.world.params().rules;
     }
 
-    /** Once per tick at a dead ball: the restart side's taker for this restart. */
+    /** Once per tick at a dead ball: the restart side's taker for this restart, and the trees' named positions. */
     void pickTaker() {
         PlayStateComponent play = c.play;
         if (play.restartTeam() == null) {
@@ -45,6 +85,20 @@ final class SetPieceRole {
             if (pick >= 0 && !c.onField(c.member[team][pick])) {
                 pick = -1;
             }
+        } else if (play.restartType() == RestartType.PENALTY_KICK) {
+            // ECS-PEN-TAKER: the sheet's penalty man, else the next of the side's order still on the field
+            for (int k : tc.penaltyOrder) {
+                int j = c.member[team][k];
+                if (j >= 0 && c.onField(j)) {
+                    pick = k;
+                    break;
+                }
+            }
+        }
+        int forTree = trees.find(play.restartType, BtTree.SIDE_FOR);
+        if (pick < 0 && forTree >= 0 && trees.tree(forTree).takerRating != null
+                && play.restartType() != RestartType.KICK_OFF) {
+            pick = ratedTaker(trees.tree(forTree), team, tc); // B-13: by rating among his lines near the ball
         }
         if (pick < 0) {
             double best = AiGeometry.INF;
@@ -82,6 +136,122 @@ final class SetPieceRole {
         }
         tc.restartTaker = pick;
         tc.takerForRestart = play.readyTick;
+        assign(team, forTree, play.readyTick);
+        assign(1 - team, trees.find(play.restartType, BtTree.SIDE_AGAINST), play.readyTick);
+    }
+
+    /**
+     * B-13: the restart side's taker by the tree's rating: the best of its slot lines within {@code nearM} of the
+     * ball (ties: the nearer, then the lower sheet place); -1 none (the built-in rule picks).
+     */
+    private int ratedTaker(BtTree tree, int team, TeamTacticsComponent tc) {
+        PlayStateComponent play = c.play;
+        int pick = -1;
+        double bestU = -1;
+        double bestD = AiGeometry.INF;
+        for (int k = 0; k < 11; k++) {
+            int j = c.member[team][k];
+            if (j < 0 || !c.onField(j)) {
+                continue;
+            }
+            int slot = tc.slotOf[k];
+            if (slot == TeamTacticsComponent.NO_SLOT || !inPool(tree, tc.shape.slot(slot).position().getLine())) {
+                continue;
+            }
+            double d = AiGeometry.dist(c.body[j].x, c.body[j].y, play.restartX, play.restartY);
+            if (d > tree.takerNearM) {
+                continue;
+            }
+            double u = rating(c.skill[j], tree.takerRating);
+            if (u > bestU || u == bestU && d < bestD) {
+                bestU = u;
+                bestD = d;
+                pick = k;
+            }
+        }
+        return pick;
+    }
+
+    private static boolean inPool(BtTree tree, Position.Line line) {
+        for (int k = 0; k < tree.takerPool.size(); k++) {
+            if (tree.takerPool.get(k).equals(line.name())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * New restart: every man of side {@code team} leaves his old tree; if the side has a tree with named positions,
+     * each position (in file order) takes the best outfielder left by its rating (ties: the lower sheet place), never
+     * the taker or the keeper.
+     */
+    private void assign(int team, int treeIndex, long readyTick) {
+        TeamTacticsComponent tc = c.tactics[team];
+        for (int k = 0; k < 11; k++) {
+            int j = c.member[team][k];
+            if (j >= 0) {
+                c.brain[j].btEnd();
+                c.brain[j].btRestart = readyTick;
+            }
+        }
+        if (treeIndex < 0 || tc == null) {
+            return;
+        }
+        BtTree tree = trees.tree(treeIndex);
+        boolean ours = c.play.restartTeam == team;
+        for (int q = 0; q < tree.positions.size(); q++) {
+            int best = -1;
+            double bestU = -1;
+            for (int k = 0; k < 11; k++) {
+                int j = c.member[team][k];
+                if (j < 0 || !c.onField(j) || tc.slotOf[k] == 0 || tc.slotOf[k] == TeamTacticsComponent.NO_SLOT
+                        || c.brain[j].btSpot >= 0 || ours && tc.restartTaker == k) {
+                    continue;
+                }
+                double u = rating(c.skill[j], tree.assign.get(q));
+                if (u > bestU) {
+                    bestU = u;
+                    best = j;
+                }
+            }
+            if (best >= 0) {
+                c.brain[best].btSpot = q;
+            }
+        }
+    }
+
+    /** A rating of {@code BtCompiler#RATINGS} by name (names checked at load; no allocation). */
+    static double rating(SkillComponent s, String name) {
+        switch (name) {
+            case "kicking": return s.kicking;
+            case "technique": return s.technique;
+            case "heading": return s.heading;
+            case "handling": return s.handling;
+            case "dribbling": return s.dribbling;
+            case "tackling": return s.tackling;
+            case "concentration": return s.concentration;
+            case "jumping": return s.jumping;
+            case "courage": return s.courage;
+            case "determination": return s.determination;
+            case "leadership": return s.leadership;
+            case "perception": return s.perception;
+            case "positioning": return s.positioning;
+            case "teamwork": return s.teamwork;
+            case "longShots": return s.longShots;
+            case "trickShots": return s.trickShots;
+            case "oneTwos": return s.oneTwos;
+            case "freeKicks": return s.freeKicks;
+            case "cornerKicks": return s.cornerKicks;
+            case "penaltyKicks": return s.penaltyKicks;
+            case "throwIns": return s.throwIns;
+            case "marking": return s.marking;
+            case "areaControl": return s.areaControl;
+            case "punching": return s.punching;
+            case "rushingOut": return s.rushingOut;
+            case "areaPositioning": return s.areaPositioning;
+            default: throw new IllegalArgumentException("unknown rating " + name);
+        }
     }
 
     /** Once per tick at a dead ball: nobody but the taker keeps an armed action. */
@@ -104,19 +274,54 @@ final class SetPieceRole {
     }
 
     void deadBall(int i, int slot, long tick) {
-        BodyComponent b = c.body[i];
         PlayStateComponent play = c.play;
-        TeamTacticsComponent tc = c.tactics[c.side[i]];
-        int s = tc.attackSign;
         boolean ours = play.restartTeam == c.side[i];
+        int t = trees.find(play.restartType, ours ? BtTree.SIDE_FOR : BtTree.SIDE_AGAINST);
+        if (t >= 0) {
+            BtTree tree = trees.tree(t);
+            int root = isTaker(i) ? tree.takerRoot : tree.othersRoot;
+            if (root >= 0) {
+                BrainComponent br = c.brain[i];
+                if (br.btRestart != play.readyTick) {
+                    br.btEnd(); // defensive: pickTaker resets both sides at each new restart
+                    br.btRestart = play.readyTick;
+                }
+                curSlot = slot;
+                curSign = c.tactics[c.side[i]].attackSign;
+                curTick = tick;
+                curTree = tree;
+                if (runner.tick(tree, t, root, br, this, i, tick, c.btRng[i]) != BtLeaves.FAILURE) {
+                    return;
+                }
+                // an era gate off, or a routine that gave up: the built-in routine this think
+            }
+        }
+        builtIn(i, slot, tick);
+    }
+
+    /** The routines before trees: the taker takes it, the keeper keeps goal, the rest take position. */
+    private void builtIn(int i, int slot, long tick) {
         if (isTaker(i)) {
-            takeRestart(i, s, tick);
+            takeRestart(i, c.tactics[c.side[i]].attackSign, tick);
             return;
         }
         if (slot == 0) {
             keeper.keeperPosition(i);
             return;
         }
+        position(i, slot, false);
+    }
+
+    /**
+     * A man not taking the restart, outfield: his built-in place for this restart; {@code retreat}: kept the season's
+     * distance from the ball when he is of the other side at a free kick or corner (stage 2).
+     */
+    private void position(int i, int slot, boolean retreat) {
+        BodyComponent b = c.body[i];
+        PlayStateComponent play = c.play;
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        int s = tc.attackSign;
+        boolean ours = play.restartTeam == c.side[i];
         offBall.anchor(i, slot, ours, play.restartX, play.restartY);
         double tx = c.ax;
         double ty = c.ay;
@@ -147,14 +352,60 @@ final class SetPieceRole {
                     ty = -tc.shape.slot(slot).lateral() * 12 * s;
                 }
                 break;
+            case PENALTY_KICK: {
+                // ECS-PEN-TAKER: 1891 law: everybody but the taker and the keeper stands at least six yards behind
+                // the ball (before this, men at their places stood over the spot and blocked nearly every kick)
+                int kickSign = ours ? s : -s;
+                double limit = kickSign * play.restartX - (PENALTY_STAND_BACK_YD * 0.9144 + 1.0);
+                if (kickSign * tx > limit) {
+                    tx = kickSign * limit;
+                }
+                break;
+            }
             default:
                 break;
+        }
+        if (retreat) {
+            goRetreating(i, tx, ty);
+            return;
         }
         c.go(i, tx, ty, AiGeometry.dist(b.x, b.y, tx, ty) > 15 ? 0.8 * c.athlete[i].topSpeed : c.cruise(i));
     }
 
-    private void takeRestart(int i, int s, long tick) {
+    /**
+     * Stage 2: to (tx, ty), but a man of the other side at a free kick or corner stays the season's restart distance
+     * from the ball (out along the line from the ball; straight back toward his goal when on the spot).
+     */
+    private void goRetreating(int i, double tx, double ty) {
+        PlayStateComponent play = c.play;
+        RestartType rt = play.restartType();
+        if (play.restartTeam != c.side[i] && (rt == RestartType.FREE_KICK || rt == RestartType.CORNER_KICK)) {
+            double ring = rules.restartDistanceYd() * YARD + p.retreatMarginM;
+            double dx = tx - play.restartX;
+            double dy = ty - play.restartY;
+            double d = Math.sqrt(dx * dx + dy * dy);
+            if (d < ring) {
+                if (d < 1e-6) {
+                    tx = play.restartX - c.tactics[c.side[i]].attackSign * ring;
+                } else {
+                    tx = play.restartX + dx / d * ring;
+                    ty = play.restartY + dy / d * ring;
+                }
+                tx = c.clampX(tx);
+                ty = c.clampY(ty);
+            }
+        }
         BodyComponent b = c.body[i];
+        c.go(i, tx, ty, AiGeometry.dist(b.x, b.y, tx, ty) > 15 ? 0.8 * c.athlete[i].topSpeed : c.cruise(i));
+    }
+
+    private void takeRestart(int i, int s, long tick) {
+        aimBuiltIn(i, s);
+        strike(i, tick);
+    }
+
+    /** The built-in aim of the restart (before trees), into the scratch aim. */
+    private void aimBuiltIn(int i, int s) {
         PerceptionComponent pc = c.perception[i];
         PlayStateComponent play = c.play;
         double hl = c.hl;
@@ -170,16 +421,16 @@ final class SetPieceRole {
             case KICK_OFF: {
                 intent = ActionIntent.PASS;
                 int mate = nearestMate(i, sx, sy, 4, 25);
-                tx = mate >= 0 ? pc.x[mate] + s * 3 : sx + s * 8;
-                ty = mate >= 0 ? pc.y[mate] : 6;
+                tx = mate >= 0 ? pc.x(mate) + s * 3 : sx + s * 8;
+                ty = mate >= 0 ? pc.y(mate) : 6;
                 break;
             }
             case THROW_IN: {
                 intent = ActionIntent.THROW_IN;
                 int mate = throwMate(i, sx, sy, 25);
                 // no open man: up the line, out of his own corner
-                tx = mate >= 0 ? pc.x[mate] : c.clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
-                ty = mate >= 0 ? pc.y[mate] : sy * 0.7;
+                tx = mate >= 0 ? pc.x(mate) : c.clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
+                ty = mate >= 0 ? pc.y(mate) : sy * 0.7;
                 power = 0.6;
                 break;
             }
@@ -208,12 +459,12 @@ final class SetPieceRole {
                     intent = ActionIntent.CROSS;
                     tx = s * (hl - 7);
                     ty = 0;
-                    tz = 1.7;
+                    tz = c.crossZ(c.side[i], tx, ty); // B-11: lower when the side heads little
                 } else {
                     intent = ActionIntent.PASS;
                     int mate = openMate(i, sx, sy, 30);
-                    tx = mate >= 0 ? pc.x[mate] : c.clampX(sx + s * 15);
-                    ty = mate >= 0 ? pc.y[mate] : sy;
+                    tx = mate >= 0 ? pc.x(mate) : c.clampX(sx + s * 15);
+                    ty = mate >= 0 ? pc.y(mate) : sy;
                 }
                 break;
             }
@@ -221,9 +472,32 @@ final class SetPieceRole {
                 intent = ActionIntent.CROSS;
                 tx = s * (hl - 6);
                 ty = sy > 0 ? -1.5 : 1.5;
-                tz = 1.7;
+                tz = c.crossZ(c.side[i], tx, ty); // B-11
                 break;
         }
+        aim(intent, tx, ty, tz, power);
+    }
+
+    private void aim(ActionIntent intent, double tx, double ty, double tz, double power) {
+        aIntent = intent;
+        aTx = tx;
+        aTy = ty;
+        aTz = tz;
+        aPower = power;
+    }
+
+    /**
+     * Plays the aimed restart: stand just behind the ball facing the target and, once the laws say the restart is
+     * ready, arm the kick. RUNNING while he gets there or waits, SUCCESS once armed.
+     */
+    private int strike(int i, long tick) {
+        BodyComponent b = c.body[i];
+        PlayStateComponent play = c.play;
+        double sx = play.restartX;
+        double sy = play.restartY;
+        ActionIntent intent = aIntent;
+        double tx = aTx;
+        double ty = aTy;
         // stand just behind the ball, facing the target
         double ux = tx - sx;
         double uy = ty - sy;
@@ -234,11 +508,253 @@ final class SetPieceRole {
         double d = AiGeometry.dist(b.x, b.y, px, py);
         if (!play.restartReady(tick) || d > 0.6) {
             c.go(i, px, py, d > 8 ? 0.85 * c.athlete[i].topSpeed : Math.max(1.0, c.cruise(i)));
-            return;
+            return BtLeaves.RUNNING;
         }
         c.go(i, sx, sy, 1.5);
         if (!c.act[i].armed()) {
-            c.act[i].set(intent, tx, ty, tz, power, c.armTicks);
+            c.act[i].set(intent, tx, ty, aTz, aPower, c.armTicks).setPiece = play.restartType().ordinal(); // B-14
+        }
+        return BtLeaves.SUCCESS;
+    }
+
+    // ---- the leaves (B-06H stage 2) ------------------------------------------------------------------------------
+
+    @Override
+    public int leaf(int leaf, int arg, int i) {
+        PlayStateComponent play = c.play;
+        switch (leaf) {
+            case BtLeaves.C_RESTART_READY:
+                return ok(play.restartReady(curTick));
+            case BtLeaves.C_PENALTIES:
+                return ok(rules.penalties());
+            case BtLeaves.C_HANDS_OWN_HALF:
+                return ok(rules.keeperHandsOwnHalf());
+            case BtLeaves.C_CHARGE_PROTECTED:
+                return ok(rules.keeperChargeProtected());
+            case BtLeaves.C_DIRECT_FREE_KICK:
+                return ok(rules.directFreeKicks());
+            case BtLeaves.C_MATE_FREE:
+                return ok(mateFree(i, arg));
+            case BtLeaves.C_ZONE:
+                return ok(zone() == arg);
+            case BtLeaves.C_GOAL_DIRECT:
+                return ok(play.restartGoalDirect && curSign * play.restartX > c.hl - 25);
+            case BtLeaves.C_IS_KEEPER:
+                return ok(curSlot == 0);
+            case BtLeaves.C_OPPONENT_CLOSE:
+                return ok(nearestOpponent(i) < p.keeperChargeM);
+            case BtLeaves.C_SPACE_AHEAD:
+                // nobody near and well inside his own half, where he may handle in 1888
+                return ok(nearestOpponent(i) >= p.keeperSpaceM && curSign * c.body[i].x < -p.keeperSpaceM);
+            case BtLeaves.C_HOLD_DUE:
+                return ok(keeper.releaseDue(i, curTick));
+            case BtLeaves.C_BOUNCES_BELOW:
+                return ok(c.brain[i].btBounces < arg); // the value list is "0".."4": index = count
+            case BtLeaves.A_TAKE:
+                aimBuiltIn(i, curSign);
+                return strike(i, curTick);
+            case BtLeaves.A_GO_TO_BALL:
+                return goToBall(i);
+            case BtLeaves.A_KICK:
+                aimKick(i, arg);
+                return strike(i, curTick);
+            case BtLeaves.A_CORNER_TO:
+            case BtLeaves.A_CROSS_TO:
+                spot(arg, true, curSign);
+                aim(ActionIntent.CROSS, spotX, spotY, c.crossZ(c.side[i], spotX, spotY), 0.5); // B-11
+                return strike(i, curTick);
+            case BtLeaves.A_HOLD_POSITION:
+                holdPosition(i);
+                return BtLeaves.RUNNING;
+            case BtLeaves.A_HOLD_SHAPE:
+                if (curSlot == 0) {
+                    keeper.keeperPosition(i);
+                } else {
+                    position(i, curSlot, true);
+                }
+                return BtLeaves.RUNNING;
+            case BtLeaves.A_KEEPER_STAND:
+                keeper.keeperPosition(i);
+                return BtLeaves.RUNNING;
+            case BtLeaves.A_PENALTY_STAND:
+                penaltyStand(i);
+                return BtLeaves.RUNNING;
+            case BtLeaves.A_RELEASE:
+                if (!keeper.releaseDue(i, curTick)) {
+                    return BtLeaves.RUNNING;
+                }
+                keeper.release(i);
+                c.brain[i].btBounces = 0;
+                return BtLeaves.SUCCESS;
+            case BtLeaves.A_RELEASE_NOW:
+                keeper.release(i);
+                c.brain[i].btBounces = 0;
+                return BtLeaves.SUCCESS;
+            case BtLeaves.A_BOUNCE:
+                return bounce(i);
+            default:
+                throw new IllegalStateException("leaf " + leaf);
+        }
+    }
+
+    private static int ok(boolean b) {
+        return b ? BtLeaves.SUCCESS : BtLeaves.FAILURE;
+    }
+
+    /** Where the free kick is, in the kicking side's frame (the built-in buckets), for either side's tree. */
+    private int zone() {
+        PlayStateComponent play = c.play;
+        double fwd = c.tactics[play.restartTeam].attackSign * play.restartX;
+        if (fwd > c.hl - 35) {
+            return BtLeaves.ZONE_NEAR;
+        }
+        return fwd < -c.hl / 3 ? BtLeaves.ZONE_OWN : BtLeaves.ZONE_MID;
+    }
+
+    /**
+     * Named position {@code q} of the current tree in the world, into {@link #spotX}/{@link #spotY}: out from the goal
+     * the side attacks ({@code attacking}) or defends, across toward the ball's flank. {@code s} the side's sign.
+     */
+    private void spot(int q, boolean attacking, int s) {
+        double gx = attacking ? s * c.hl : -s * c.hl;
+        double out = curTree.posOut[q];
+        spotX = attacking ? gx - s * out : gx + s * out;
+        spotY = curTree.posAcross[q] * (c.play.restartY >= 0 ? 1 : -1);
+    }
+
+    /** The man sent to position {@code q} (his believed place, as the taker sees it) is there and unmarked. */
+    private boolean mateFree(int i, int q) {
+        int j = -1;
+        for (int k = 0; k < c.cached; k++) {
+            if (c.side[k] == c.side[i] && c.brain[k].btSpot == q && c.onField(k)) {
+                j = k;
+                break;
+            }
+        }
+        if (j < 0) {
+            return false;
+        }
+        spot(q, curTree.side == BtTree.SIDE_FOR, curSign);
+        PerceptionComponent pc = c.perception[i];
+        return AiGeometry.dist(pc.x(j), pc.y(j), spotX, spotY) < p.spotReachedM
+                && r.nearestOpponent(pc, c.side[i], pc.x(j), pc.y(j)) > p.mateFreeM;
+    }
+
+    /** To just behind the ball facing the goal he attacks; SUCCESS there. */
+    private int goToBall(int i) {
+        BodyComponent b = c.body[i];
+        PlayStateComponent play = c.play;
+        double sx = play.restartX;
+        double sy = play.restartY;
+        double ux = curSign * c.hl - sx;
+        double uy = -sy;
+        double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
+        double back = b.radius + 0.25;
+        double px = sx - ux / n * back;
+        double py = sy - uy / n * back;
+        double d = AiGeometry.dist(b.x, b.y, px, py);
+        if (d <= 0.6) {
+            return BtLeaves.SUCCESS;
+        }
+        c.go(i, px, py, d > 8 ? 0.85 * c.athlete[i].topSpeed : Math.max(1.0, c.cruise(i)));
+        return BtLeaves.RUNNING;
+    }
+
+    /** The aims of {@code kick:}, as the built-in free kick buckets aim them. */
+    private void aimKick(int i, int which) {
+        PlayStateComponent play = c.play;
+        int s = curSign;
+        double sx = play.restartX;
+        double sy = play.restartY;
+        switch (which) {
+            case BtLeaves.AIM_SHOT:
+            case BtLeaves.AIM_PENALTY:
+                aim(ActionIntent.SHOT, s * c.hl, r.keeperSideAim(i), 0.6, 0.9);
+                break;
+            case BtLeaves.AIM_CROSS:
+                aim(ActionIntent.CROSS, s * (c.hl - 7), 0, c.crossZ(c.side[i], s * (c.hl - 7), 0), 0.5); // B-11
+                break;
+            case BtLeaves.AIM_PASS: {
+                PerceptionComponent pc = c.perception[i];
+                int mate = openMate(i, sx, sy, 30);
+                aim(ActionIntent.PASS, mate >= 0 ? pc.x(mate) : c.clampX(sx + s * 15), mate >= 0 ? pc.y(mate) : sy,
+                        0, 0.5);
+                break;
+            }
+            default: // goal kick, clear
+                aim(ActionIntent.CLEAR, c.clearX(sx + s * 45, s), sy >= 0 ? c.hw * 0.5 : -c.hw * 0.5, 0, 1);
+                break;
+        }
+    }
+
+    /** His named position if the tree gave him one, else his built-in place (the keeper keeps goal). */
+    private void holdPosition(int i) {
+        int q = c.brain[i].btSpot;
+        if (q >= 0 && q < curTree.positions.size()) {
+            spot(q, curTree.side == BtTree.SIDE_FOR, curSign);
+            goRetreating(i, spotX, spotY);
+            return;
+        }
+        if (curSlot == 0) {
+            keeper.keeperPosition(i);
+            return;
+        }
+        position(i, curSlot, true);
+    }
+
+    /** 1891 law: at a penalty kick the keeper stands on his line, out at most six yards (B-13). */
+    private void penaltyStand(int i) {
+        BodyComponent b = c.body[i];
+        double out = Math.min(p.penaltyKeeperOutM, PENALTY_KEEPER_MAX_YD * YARD);
+        double tx = -curSign * (c.hl - out);
+        c.go(i, tx, 0, Math.min(c.athlete[i].topSpeed * 0.7, 0.5 + 2 * AiGeometry.dist(b.x, b.y, tx, 0)));
+    }
+
+    /**
+     * B-12: the keeper with space walks the ball forward and bounces it before his steps run out (the 1883 law: the
+     * bounce starts his steps again). FAILURE if an opponent closes meanwhile; SUCCESS once the bounce is armed.
+     */
+    private int bounce(int i) {
+        if (nearestOpponent(i) < p.keeperChargeM) {
+            return BtLeaves.FAILURE;
+        }
+        BodyComponent b = c.body[i];
+        if (c.poss.carrySteps(c.ap.stepLengthM) >= p.keeperReleaseSteps - 0.2) {
+            c.move[i].stop();
+            c.act[i].set(ActionIntent.DRIBBLE_TOUCH, b.x + curSign * 3, b.y, 0, 0.3, c.armTicks);
+            c.brain[i].btBounces++;
+            return BtLeaves.SUCCESS;
+        }
+        c.go(i, b.x + curSign * 4, b.y, Math.max(1.0, 0.5 * c.cruise(i)));
+        return BtLeaves.RUNNING;
+    }
+
+    private double nearestOpponent(int i) {
+        BodyComponent b = c.body[i];
+        return r.nearestOpponent(c.perception[i], c.side[i], b.x, b.y);
+    }
+
+    /** Once per tick: the keeper holding the ball plays the keeper's tree if there is one (B-12), else the built-in. */
+    void keeperHolding(long tick) {
+        int t = trees.keeper();
+        if (t < 0) {
+            keeper.keeperHolding(tick);
+            return;
+        }
+        int h = keeper.holdingKeeper();
+        if (h < 0) {
+            return;
+        }
+        BtTree tree = trees.tree(t);
+        TeamTacticsComponent tc = c.tactics[c.side[h]];
+        curSlot = tc.slotOf[c.body[h].slot];
+        curSign = tc.attackSign;
+        curTick = tick;
+        curTree = tree;
+        if (runner.tick(tree, t, tree.takerRoot, c.brain[h], this, h, tick, c.btRng[h]) == BtLeaves.FAILURE
+                && keeper.releaseDue(h, tick)) {
+            keeper.release(h);
+            c.brain[h].btBounces = 0;
         }
     }
 
@@ -250,7 +766,7 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d >= min && d < bd) {
                 bd = d;
                 best = j;
@@ -272,15 +788,15 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double fwdJ = s * pc.x[j];
+            double fwdJ = s * pc.x(j);
             if (fwdJ < -c.hl + p.throwOwnLineMarginM || s * x < 0 && fwdJ < s * x - p.throwBackM) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d < 4 || d > max) {
                 continue;
             }
-            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x(j), pc.y(j)) / 6) * (1 - d / (max + 10));
             if (score > bs) {
                 bs = score;
                 best = j;
@@ -297,11 +813,11 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d < 4 || d > max) {
                 continue;
             }
-            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x(j), pc.y(j)) / 6) * (1 - d / (max + 10));
             if (score > bs) {
                 bs = score;
                 best = j;

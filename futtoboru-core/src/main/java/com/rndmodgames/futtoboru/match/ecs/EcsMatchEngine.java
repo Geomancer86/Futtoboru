@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.19";
+    public static final String ENGINE_VERSION = "ecs-0.35"; // ENG-VOICES (FUT-03 B-19): shouts heard in the crowd's noise, captain relay, appeals heard + crowd pressure on umpires, era bench orders
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -130,6 +130,11 @@ public final class EcsMatchEngine {
     }
 
     /** One match in progress: {@link #tick()} until {@link #finished()}, then {@link #result()}. */
+    /** Ordinals of a side's shape, style and instruction in force, and those waiting for a dead ball (-1 none). */
+    public record OrderState(int shape, int style, int instruction, int pendingShape, int pendingStyle,
+            int pendingInstruction) {
+    }
+
     public final class Live {
         private final Setup s;
         private final EcsMatchInput input;
@@ -142,6 +147,13 @@ public final class EcsMatchEngine {
         private final List<MatchCommand> queued = new ArrayList<>();
         /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
         private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
+        /** B-17: these sides' captains give the period orders at dead balls (logged), until their manager orders. */
+        private final java.util.Set<Team> autoCaptains = java.util.EnumSet.noneOf(Team.class);
+        /** B-17: sides whose manager has given an instruction: their captain leaves the orders to him. */
+        private final java.util.Set<Team> managed = java.util.EnumSet.noneOf(Team.class);
+        /** B-17: the captains' leadership (the best on each sheet at kick-off), by team ordinal. */
+        private final double[] captainLead = new double[2];
+        private boolean captainOrdering;
         private boolean talked;
         /** A-14A: ticks with the ball dead (restart pending) and throw-ins awarded; read after each tick, never hashed. */
         private long deadBallTicks;
@@ -162,6 +174,12 @@ public final class EcsMatchEngine {
             this.ticksPerMinute = 60L * params.tickHz;
             this.trail = new StateTrail(params.tickHz);
             trail.add(s.world().stateHash());
+            for (Entity e : s.world().engine().getEntitiesFor(
+                    Families.all(BodyComponent.class, com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class))) {
+                int t = e.getComponent(BodyComponent.class).team.ordinal();
+                double lead = e.getComponent(com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class).leadership;
+                captainLead[t] = Math.max(captainLead[t], lead);
+            }
         }
 
         /** A-02: the state hash at kick-off and after each minute played so far (see {@link StateTrail}). */
@@ -224,6 +242,9 @@ public final class EcsMatchEngine {
             }
             queued.add(at, c);
             commands.add(c);
+            if (c.kind() == MatchCommand.Kind.INSTRUCTION && !captainOrdering) {
+                managed.add(c.side()); // B-17: the manager has taken the orders over from his captain
+            }
         }
 
         /** An order given now, at the next tick to play. */
@@ -236,6 +257,38 @@ public final class EcsMatchEngine {
         /** F-16: the engine gives these sides' half-time talks by {@link TeamTalk#aiChoice} (headless matches). */
         public void autoTalks(Team... sides) {
             autoTalks.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /**
+         * B-17: these sides' captains pick the period orders at each dead ball by the score and the minute
+         * ({@link com.rndmodgames.futtoboru.match.ecs.ai.Captain#order}); each change is ordered now, so it is logged and
+         * replays. A side whose manager gives an instruction keeps his orders from then on.
+         */
+        public void autoCaptains(Team... sides) {
+            autoCaptains.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /** B-17: the captains' calls at the start of a dead ball (reads the state, orders through the log). */
+        private void captainsCall() {
+            double minute = com.rndmodgames.futtoboru.match.ecs.ai.Captain.minute(done, halfTicks);
+            for (Team side : autoCaptains) {
+                if (managed.contains(side)) {
+                    continue;
+                }
+                int diff = side == Team.HOME ? homeGoals() - awayGoals() : awayGoals() - homeGoals();
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction call =
+                        com.rndmodgames.futtoboru.match.ecs.ai.Captain.order(diff, minute, captainLead[side.ordinal()]);
+                OrderState st = orderState(side);
+                int effective = st.pendingInstruction() >= 0 ? st.pendingInstruction() : st.instruction();
+                if (call.ordinal() != effective) {
+                    captainOrdering = true;
+                    try {
+                        order(side, MatchCommand.Kind.INSTRUCTION, call.ordinal());
+                    } finally {
+                        captainOrdering = false;
+                    }
+                }
+            }
         }
 
         /** True once the break has come (second half). */
@@ -262,6 +315,34 @@ public final class EcsMatchEngine {
             return java.util.Collections.unmodifiableList(commands);
         }
 
+        /**
+         * Read only (no sim change): what a side's orders stand at: in force now, and still waiting for a dead ball
+         * (held by the side's tactics, or logged for the next tick and not yet given). A pending entry is -1 when none.
+         */
+        public OrderState orderState(Team side) {
+            for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
+                TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+                if (tc.team != side) {
+                    continue;
+                }
+                int ps = tc.pendingShape() == null ? -1 : tc.pendingShape().ordinal();
+                int py = tc.pendingStyle() == null ? -1 : tc.pendingStyle().ordinal();
+                int pi = tc.pendingInstruction() == null ? -1 : tc.pendingInstruction().ordinal();
+                for (MatchCommand c : queued) {
+                    if (c.side() == side) {
+                        switch (c.kind()) {
+                            case SHAPE -> ps = c.arg();
+                            case STYLE -> py = c.arg();
+                            case INSTRUCTION -> pi = c.arg();
+                            default -> { }
+                        }
+                    }
+                }
+                return new OrderState(tc.shape.ordinal(), tc.style.ordinal(), tc.instruction.ordinal(), ps, py, pi);
+            }
+            return new OrderState(-1, -1, -1, -1, -1, -1);
+        }
+
         private void give(MatchCommand c) {
             for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
                 TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
@@ -276,9 +357,10 @@ public final class EcsMatchEngine {
             return done;
         }
 
-        /** Ticks of the whole match (two halves). */
+        /** Ticks of the whole match (two halves), or up to the minute the referee abandons it (E-05, S10). */
         public long totalTicks() {
-            return halfTicks * 2;
+            long full = halfTicks * 2;
+            return input.abandonAtMinute() > 0 ? Math.min(full, input.abandonAtMinute() * ticksPerMinute) : full;
         }
 
         public boolean finished() {
@@ -340,6 +422,9 @@ public final class EcsMatchEngine {
             tally.afterTick();
             done++;
             boolean dead = play.phase == PlayStateComponent.STOPPED;
+            if (dead && !wasDead && !autoCaptains.isEmpty()) {
+                captainsCall();
+            }
             if (dead) {
                 deadBallTicks++;
                 if (!wasDead && play.restartType() == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN) {
@@ -379,7 +464,7 @@ public final class EcsMatchEngine {
             PlayStateComponent play = s.play();
             long actions = s.world().engine().getSystem(ActionSystem.class).totalActions();
             return new EcsMatchResult(input.matchKey(), ENGINE_VERSION, rng.getSeed(), s.world().tickCount(),
-                    s.world().stateHash(), halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
+                    s.world().stateHash(), halfTimeMass == 0 ? s.ball().massKg : halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
                     // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
                     com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
@@ -420,6 +505,8 @@ public final class EcsMatchEngine {
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
+        world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
+                .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din
 
         int[] teamOf = new int[world.engine().getEntities().size()];
         int[] slotOf = new int[teamOf.length];
@@ -431,7 +518,8 @@ public final class EcsMatchEngine {
             slotOf[index] = body.slot;
         }
 
-        MatchEventDetector events = new MatchEventDetector(world, pitch, ballEntity, play, input.pitch(),
+        PitchConditions day = input.pitch() instanceof PatchPitch patched ? patched.day() : input.pitch(); // A-10
+        MatchEventDetector events = new MatchEventDetector(world, pitch, ballEntity, play, day,
                 input.halfMinutes(), params.ballDryMassKg);
         events.logToss(tossWinner, winnerDefends);
         return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events);
@@ -458,11 +546,22 @@ public final class EcsMatchEngine {
         } else {
             sign = rng.fork("wind").nextBoolean() ? 1 : -1;
         }
-        world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).physics()
-                .setWind(wind.across() ? 0.0 : sign * speed, wind.across() ? sign * speed : 0.0);
+        double ax = wind.across() ? 0.0 : sign * speed;
+        double ay = wind.across() ? sign * speed : 0.0;
+        // A-10: the gusts' phases from their own fork, so no other draw moves
+        RandomSource weather = rng.fork("weather");
+        double phaseA = 2 * Math.PI * weather.nextDouble();
+        double phaseB = 2 * Math.PI * weather.nextDouble();
+        world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).setWind(ax, ay, phaseA,
+                phaseB);
+        world.engine().getSystem(ActionSystem.class).setWind(ax, ay); // A-10: kicks aim through the day's wind
     }
 
     private static AiSetup.Side side(EcsMatchInput.Side s) {
-        return new AiSetup.Side(s.sheet().shape(), s.style());
+        int[] order = new int[s.penaltyOrder().size()];
+        for (int k = 0; k < order.length; k++) {
+            order[k] = s.penaltyOrder().get(k);
+        }
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order);
     }
 }

@@ -134,6 +134,18 @@ public class SaveGame implements Serializable {
         return preseason;
     }
 
+    /** ALL-01b: the Football Alliance's founding (invitations, answers, outcome). Optional: null in older saves. */
+    private com.rndmodgames.futtoboru.data.LeagueFounding allianceFounding;
+
+    /** @return the Alliance's founding, or null before it was first tried */
+    public com.rndmodgames.futtoboru.data.LeagueFounding getAllianceFounding() {
+        return allianceFounding;
+    }
+
+    public void setAllianceFounding(com.rndmodgames.futtoboru.data.LeagueFounding allianceFounding) {
+        this.allianceFounding = allianceFounding;
+    }
+
     /**
      * Scripts Support
      */
@@ -255,6 +267,8 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> world = new java.util.TreeMap<>();
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
+    /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -416,6 +430,18 @@ public class SaveGame implements Serializable {
 
     public void setDelegationPolicies(List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies) {
         this.delegationPolicies = delegationPolicies;
+    }
+
+    /** DEL-01d: how each delegate's past picks turned out, per club and kind (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.DelegateRecord> getDelegateRecords() {
+        if (delegateRecords == null) {
+            delegateRecords = new ArrayList<>();
+        }
+        return delegateRecords;
+    }
+
+    public void setDelegateRecords(List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords) {
+        this.delegateRecords = delegateRecords;
     }
 
     /** @return the seed of the game's root random source, or null before the game is made current */

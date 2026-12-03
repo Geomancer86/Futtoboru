@@ -1,4 +1,4 @@
-# Playtest script: 1888-89 in four sittings (PT-01, D36)
+# Playtest script: 1888-89 in four sittings, seasons 2-4 in four more (PT-01, PT-02, D36)
 
 A 0.x.0 release needs this script played by hand (D36-1): it is the third net, after the fast tier and the daily
 verdict. Targets are in [VISION.md](VISION.md): first kick-off within 15 minutes of a new career, a game week in
@@ -90,6 +90,86 @@ the first League Saturday is 8 Sep, so use Continue to event and the pre-season 
 | 4.7 | Continue into August and September 1889. | New fixtures, a new cup edition (opens in October), training and sheet still yours. | No fixtures, or the sheet or plan is lost. |
 | 4.8 | Play the first 1889-90 League match. Save Game (`sitting4`), load it. | The season label, table (zeroed) and squads are right; the load matches. | A carry-over of last year's table, or a load failure. |
 
+## Seasons 2-5: sittings 5-8 and two variants (PT-02, updated 3 Dec for LG-14, ALL-01a-f, CUP-02, POST-01, RES-01, FIX-DISMISS, FIX-AIMONEY, LG-1892b/d)
+Play these after sitting 4 on the same save (seed 1888, same club). Each sitting loads the save of the one before and ends
+with a save named after it (`sitting5`, ...). Use Continue to event in the dull weeks; the steps are the checks. Decisions
+(D50): **D-1 A'** (the 1892 meeting runs the sourced rule; 1892-93 is played in two divisions, then "beyond the packs") and
+**D-3 C** (the Football Alliance is a second league the secretary may play in). Steps marked **(from 16 Dec)** need the era
+data of LG-1892a/f and the packs: before then do not report them as bugs, only note what you saw. Letter names are the
+headings in Inbox. Play 5-8 as a League club; the Alliance path is variant B.
+
+## Sitting 5: the 1889 rollover (late Apr - Dec 1889)
+**Goal:** the first 1 May leaves a sound save; men come and go and the books stay honest.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 5.1 | Load `sitting4`. Inbox on 1 May 1889: letter "Engagements for 1889-90". | Lists Re-engaged / Left the club / Retired / Signed by the committee / Not retained elsewhere. Retired men are 30+ and show "Retired" on their page. | A man under 30 retires, a list is empty with no cause, or the label stays 1888-89. |
+| 5.2 | Squad and Candidates after 1 May. | Men who left are in Candidates (free to sign); the committee's signings are in the Squad; a man who refused re-engagement has a reason. | A retained man is gone, a man has no contract, or a refusal has no why. |
+| 5.3 | Registrations (left menu), May-Aug: sign one free man. | A line "Sent to the Association: may play from ..." or "Taking up residence ..."; he cannot be fielded before that date and can after. Last season's men need no new registration. | A man plays before his date, or a re-engaged man is stuck "pending". |
+| 5.4 | Sign a man at a wage the club cannot pay in hand (low balance, wage inside the band). | Letter "Committee vote: the terms for ..." saying the club "has not his season's wage in hand"; For/Against named; a No means no new man. | He joins at once with no vote, or the vote has no why line. |
+| 5.5 | Save Game (`rollover1889`), Quit to Menu, Load. | Same date, squad, balance, inbox, sheet and zeroed table. | The load fails or anything differs. |
+| 5.6 | Aug-Oct: letter "Cup entry: FA Cup"; Competitions > FA Cup. | Says exempt (last season's last sixteen go straight to round one) or qualifying with the number of rounds; the Cup page shows "N exempt · M qualifying rounds"; your club is in the draw or the letter says why not. | No entry letter, your club missing with no why, or a qualifying round on a non-midweek date. |
+| 5.7 | A hard-frost week (Dec-Jan; Continue until a letter "Match postponed: A v B"). | The letter says frost or flood, who called it off (club or referee) and "rearranged for <date>" (League), "next day both clubs are free" (cup) or "cancelled" (friendly); Calendar shows "Rearranged (put off ...)" on the new date; no gate that day. | A League match is lost or played twice, or the new date is not on the Calendar. |
+| 5.8 | Squad > Team Sheet: section "Second eleven (Saturdays)"; Match Preview shows it too. | "Picked by the committee" and "Who needs minutes" (Back from injury / Out of sorts / A young man, a word and stars); "Pick it myself" lets you name men; no man on both sheets. | A man is on both sheets, or the section is missing. |
+| 5.9 | After a Saturday, Inbox "Also this week". | A digest line "Second eleven, <date>: N-N at home to <club>" (or away). | One letter per second-eleven match, or an injury from one. |
+| 5.10 | Settings > Gameplay: money as £sd, then decimal. Finances. | Every amount flips; wage boxes accept £sd. | One screen keeps the other format. |
+| 5.11 | Save Game (`sitting5`). | As before. | Save fails. |
+
+## Sitting 6: 1889-90 and the 1890 meeting (Jan - Sep 1890)
+**Goal:** the League's re-election with an Alliance beside it; the delegation desk.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 6.1 | Load `sitting5`. Competitions. | Both the Football League and the Football Alliance are listed, yours named; the league page switches between them with their own tables, results and fixtures; Club Info names each club's league. | The Alliance is missing, or a club is in both. |
+| 6.2 | The weekly paper (Home or Inbox). | A top three for the other league; Alliance results appear from Sep 1889. | No Alliance news by October 1889. |
+| 6.3 | Inbox: open a recruitment or friendly letter, Hand to; then the filter "Desk". | Answered by him next day; the Desk shows his stars, policy, this month; Answer myself sticks. | A letter stays unanswered, or Answer myself does not stick. |
+| 6.4 | April 1890: letters "Re-election: <League>", "<club> must seek re-election" (if bottom four), "Canvass report", "Annual meeting: <League>". | Bottom four named; the canvass says good, close or poor; the vote names the elected clubs and "Votes received". The Alliance's meeting follows the League's ("held after the League meeting"). | A vote before its letter, a club in both leagues, or no Alliance meeting. |
+| 6.5 | If your club is voted out: "Re-election result", then the offer "Seek a place" / "Not this year" for the Alliance. | The offer names the Alliance meeting date and says the committee puts the name forward if you do not answer. | Voted out and no Alliance offer comes. |
+| 6.6 | Annual meeting screen (button on the letter): "Annual meeting, <club>". | Accounts, three questions with three answers each, the League result line, next season's target, Accept the terms / Look elsewhere. | Accept works before all three are answered. |
+| 6.7 | 1 May 1890: Save Game (`rollover1890`), Quit, Load; repeat 5.1-5.2. | Both leagues roll over; the Alliance meets after the League; few secretaries are sacked (2-3 a year, not a dozen). | Load differs, a dozen sackings, or a club in two leagues. |
+| 6.8 | Finances "Prices since 1888". | A small rise (about 2% a year). | A jump of more than a few per cent. |
+| 6.9 | Save Game (`sitting6`). | As before. | Save fails. |
+
+## Sitting 7: 1891, a League of fourteen and the new laws (Sep 1890 - Dec 1891)
+**Goal:** the 1891 meeting grows the League; penalty kicks, nets and the referee come from 1 Sep 1891.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 7.1 | Load `sitting6`; play to April 1891. Letter "Re-election: <League>" and the meeting. | "The League is to have 14 clubs next season ... also elect clubs to 6 new places" (4 retiring + 2); after the vote "The League grows to 14 clubs"; the Annual meeting screen says the same. | Twelve clubs again, or the new places are not named. |
+| 7.2 | 1 May 1891: Save Game (`rollover1891`), Quit, Load; Schedule for 1891-92. | As 5.5; 14 clubs, 26 League rounds, every pair meets twice, no two matches on one day. | A pair meets once, or a club plays twice a day. |
+| 7.3 | Competitions, spring 1891: the Alliance table and its meeting letter. | Its bottom four seek re-election and may not vote; League losers can apply; the champion gets a flag, no money. | Champion paid money, or too few clubs with no "not founded / lapsed" letter. |
+| 7.4 | Team Sheet in Aug 1891, then after 1 Sep 1891. | No "Penalty kicks" picker before 1 Sep 1891; after it a picker (default "- (the best on the day)"), your choice kept. | Picker earlier, or it forgets the man. |
+| 7.5 | League matches on the instant result, Sep-Dec 1891; Match Result reports. | Now and then "<club> were given a penalty kick under the new law ..." scored, saved or wide; about one match in four, rarely two. | Penalties before Sep 1891, or several in most matches. |
+| 7.6 | Settings > Match engine: New (beta). Match Preview "The officials" card, Watch match. | The referee is on the pitch, umpires flag, goals have nets, your taker takes the penalty and the others stand back. | No referee, no nets, or another man takes your kick. |
+| 7.7 | Alliance club only (variant B): arrange a Saturday friendly on an Alliance date. | Schedule warns "Your Alliance match against ... is that day"; if sent, letter "The Alliance fines the club" (£10) and the match is put back. | A fine with no letter, or an AI club books over a fixture. |
+| 7.8 | Save Game (`sitting7`). | As before. | Save fails. |
+
+## Sitting 8: the end of 1891-92 and the 1892 meeting (Jan - Sep 1892)
+**Goal:** the 1892 vote shapes two divisions. Steps 8.2-8.4 **(from 16 Dec)**: until LG-1892a/f the meeting runs on the 1891 rule with no Second
+Division; play it and report only a crash, a club in no league or a missing 1892-93 fixture list.
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| 8.1 | Load `sitting7`; play to the last League Saturday of 1891-92. | Final table of 14, each club 26 games; prize and review letters as in 4.1-4.2. | A club played other than 26. |
+| 8.2 | If your club is outside the League: Inbox "Apply to the <League>?" before the meeting. | Our chances as a word with stars, "Why: X speaks for us; Y against us", what the committee does if you do not answer; Apply / Not this year. With a Second Division: "First, else Second" and "First only" with the Liverpool why line. | No letter, no stars, or Apply does nothing. |
+| 8.3 | April 1892 meeting letters. | First Division of 16 by ballot one (the Cup holder "excused"), Second Division of 12 by ballot two ("Second Division ballot"); then "The League forms its Second Division". | A club in both divisions, or under 8 for the Second with no "No Second Division" letter. |
+| 8.4 | Competitions, May-Sep 1892. | Two divisions with their own tables and fixtures; the Alliance lapses ("The Alliance lapses") or goes on a level lower. | A club in no division with no letter. |
+| 8.5 | 1 May 1892 and Sep 1892: Save Game (`rollover1892`), Quit, Load. | As 5.5; no crash. | Crash, freeze or load failure. |
+| 8.6 | Closing line: would you play on to 1893? | | |
+
+## Variant A: a Second Division club (1892-93, from 16 Dec)
+From `rollover1892` if your club is in the Second Division. Check on Competitions its own table and fixtures; the Committee's target for it; its
+re-election meeting after the First's (bottom four); the April 1893 test matches **(LG-1892f, if built)**; gates and wages lower than the First's.
+
+## Variant B: start as a non-League club (the Alliance path)
+New Game, seed 1888, a club outside the League (for example Nottingham Forest or Sheffield Wednesday; the picker offers every club). Play 1888-89 on friendlies and the cup, then:
+| # | Do | Pass | Report if |
+|---|---|---|---|
+| B.1 | April 1889: Inbox "Apply to the <League>?". | Chances as word + stars with reasons; Apply / Not this year; no answer: the committee decides, and the letter says how. | No letter, or the default is not stated. |
+| B.2 | Early May 1889: letter "An invitation: the Football Alliance" ("A new league: stand for a place?" if not on the founders' list). | Names the meeting date and the clubs asked; buttons Join the Alliance / Stand for a place / Decline; with no answer the committee accepts. | A League club is invited, or the club gets no letter. |
+| B.3 | Letter "The Football Alliance is founded". | Founders, ballot winners and decliners; the first season's date; "plays in the Football Alliance" or "is not among them: friendlies and the cup". Under 6 clubs: "not founded", tried next spring. | A club is in two leagues, or founders are missing. |
+| B.4 | 1889-90: Competitions, Committee, Finances. | The Alliance table with your club named; target top half and "finish high enough in the Alliance to apply for a place in the Football League"; gates about 0.7 of a League gate; rent at most 40% of the takings. | The balance falls without a cause. |
+| B.5 | A Saturday friendly on an Alliance date. | Warning on the Schedule; if sent, the £10 fine letter. | No warning, or an AI club clashes. |
+| B.6 | April 1890: Alliance meeting letters. | Bottom four may not vote; a League club voted out is offered the Alliance; an Alliance club elected to the League leaves the Alliance at once. | An elected club still on the Alliance table. |
+| B.7 | Alliance champion (if you win). | A flag letter, no money; History has the Alliance's own entry. | Prize money paid, or History shows only the League. |
+| B.8 | Save Game (`variantB`) each 1 May, Quit, Load. | As 5.5. | Load differs. |
+
 ## How to report
 Copy the template below to `docs/playtest/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
 in the same day and commit it with the fixes it started. Each "Report if" is one line: **date in game**, **screen and
@@ -139,3 +219,9 @@ Reports go in `docs/playtest/`. The bot's season (A-01) and the playthrough
 | 2 Autumn | | | [ ] | |
 | 3 Winter and spring | | | [ ] | |
 | 4 Close season and 1889-90 | | | [ ] | |
+| 5 1889 rollover | | | [ ] | |
+| 6 1889-90 and the 1890 meeting | | | [ ] | |
+| 7 1891 laws, League of 14 | | | [ ] | |
+| 8 End of 1891-92 and the 1892 meeting | | | [ ] | |
+| A Second Division club (from 16 Dec) | | | [ ] | |
+| B Non-League start, the Alliance | | | [ ] | |

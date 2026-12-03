@@ -93,12 +93,15 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.runSeeds(new EcsMatchEngineAdapter(), ECS_SEEDS, 1));
     }
 
-    /** E-19d: the watched clock (30 Hz, the reference) lands inside the bands too. */
+    /**
+     * E-19d: the watched clock lands inside the bands too. CAL-WATCHED: the data's own {@code watched} profile with
+     * its tuning (30 Hz, AI 7.5 Hz as the unwatched clock), not the engine's 10 Hz reference clock.
+     */
     @Test
     @Tag("slow")
     void ecsWatchedClockLandsInsideTheBands() throws Exception {
         assertInsideBands(MatchEngineCalibration.runSeeds(
                 new EcsMatchEngineAdapter(new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(),
-                        TickProfiles.full()), ECS_SEEDS, 1));
+                        TickProfiles.loadDefault().watchedEverywhere()), ECS_SEEDS, 1));
     }
 }

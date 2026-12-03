@@ -65,12 +65,19 @@ public final class IndexActorSprites implements ActorSprites {
 
     /** What an actor is doing, as far as the pictures go. */
     public enum Motion {
-        IDLE, RUN, CHARGE, WALK, DRIBBLE, FALL, INJURED, CELEBRATE
+        IDLE, RUN, CHARGE, WALK, DRIBBLE, FALL, INJURED, CELEBRATE,
+        /** FUT-03 D-08: a hurt man (injury 1-2) still playing; a flat-out run; the scorer's arms up; a team-mate's handshake. */
+        LIMP, SPRINT, ARMS, HANDSHAKE
     }
 
     /** ANIM-01: a man walks below this speed ({@link #WALK_MAX_MPS}), and keeps walking until {@link #WALK_LEAVE_MPS}. */
     public static final double WALK_MAX_MPS = 1.8;
     public static final double WALK_LEAVE_MPS = 2.4;
+    /** D-08: a man sprints from this speed, and keeps sprinting down to {@link #SPRINT_LEAVE_MPS}. */
+    public static final double SPRINT_MIN_MPS = 7.0;
+    public static final double SPRINT_LEAVE_MPS = 6.4;
+    /** Speed at which the sprint cycle plays at its baked rate. */
+    public static final double SPRINT_REFERENCE_MPS = 8.0;
     /** ANIM-01: a runner with the ball this close (m) and no higher than {@link #DRIBBLE_MAX_Z_M} is dribbling. */
     public static final double DRIBBLE_REACH_M = 1.0;
     public static final double DRIBBLE_MAX_Z_M = 0.6;
@@ -113,11 +120,18 @@ public final class IndexActorSprites implements ActorSprites {
     private boolean paused;
     private double wetness;
     private double[] phase = new double[64];
+    private double[] turnRef = new double[64];
+    private double[] turnRefAt = negativeInfinity(64);
+    private double[] plantUntil = negativeInfinity(64);
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
+    /** VIEW-DIVE: per man, view time his dive started / its ground phase started, and the heading he dived in. */
+    private double[] diveSince = new double[64], diveDownSince = new double[64], diveHeading = new double[64];
+    private int[] diveState = new int[64];
     private int[] lastDir = filled(64, -1);
     private boolean[] facingMove = new boolean[64];
     private boolean[] walking = new boolean[64];
+    private boolean[] sprinting = new boolean[64];
     /** ANIM-01 (E-21j-FIX leftover): the facing state kept apart while a replay plays, restored when it ends. */
     private boolean inReplay;
     private int[] savedDir;
@@ -331,6 +345,7 @@ public final class IndexActorSprites implements ActorSprites {
             Arrays.fill(lastDir, -1);
             Arrays.fill(facingMove, false);
             Arrays.fill(walking, false);
+            Arrays.fill(sprinting, false);
             Arrays.fill(phase, 0);
             System.arraycopy(savedDir, 0, lastDir, 0, savedDir.length);
             System.arraycopy(savedFacing, 0, facingMove, 0, savedFacing.length);
@@ -356,7 +371,22 @@ public final class IndexActorSprites implements ActorSprites {
                 p.viewPixelsPerMetre);
         Loaded sheet = set[SpriteScale.sheet(choice)];
         ensure(p.key);
-        boolean down = !official && (p.down || p.injury == 3);
+        boolean diveKeeper = !official && p.index == 0 && (p.diving || p.dived);
+        int diveNow = !diveKeeper ? 0 : p.diving ? 1 : 2;
+        if (diveNow != diveState[p.key]) {
+            if (diveNow == 1) {
+                diveSince[p.key] = viewSeconds;
+                diveHeading[p.key] = p.facing;
+            } else if (diveNow == 2) {
+                diveDownSince[p.key] = viewSeconds;
+            }
+            diveState[p.key] = diveNow;
+        }
+        if (diveNow == 1 && p.speed() > 0.3) {
+            diveHeading[p.key] = Math.atan2(p.vy, p.vx); // the committed launch direction
+        }
+        // the sim's "down" covers the getting up after a dive: that has its own frames, not the fall
+        boolean down = !official && (p.down || p.injury == 3) && diveNow != 2;
         if (down && !wasDown[p.key]) {
             downSince[p.key] = viewSeconds;
         }
@@ -366,10 +396,13 @@ public final class IndexActorSprites implements ActorSprites {
         wasDown[p.key] = down;
         double speed = p.speed();
         boolean keeper = !official && p.index == 0;
-        Motion m = p.celebrate && !official && !down ? Motion.CELEBRATE
+        Motion m = p.handshake && !official && !down ? Motion.HANDSHAKE
+                : p.arms && !official && !down ? Motion.ARMS
+                : p.celebrate && !official && !down ? Motion.CELEBRATE
                 : motion(official, speed, down, p.injury, p.charge, viewSeconds - downSince[p.key],
-                        fallSeconds(sheet, keeper), !keeper && dribbling(p), walking[p.key]);
+                        fallSeconds(sheet, keeper), !keeper && dribbling(p), walking[p.key], sprinting[p.key]);
         walking[p.key] = !official && walking(speed, walking[p.key]);
+        sprinting[p.key] = !official && sprinting(speed, sprinting[p.key]);
         String name = animationName(m, official, keeper, p.index);
         Anim anim = sheet.animations.get(name);
         if (anim == null) {
@@ -378,18 +411,20 @@ public final class IndexActorSprites implements ActorSprites {
         int frames = anim.info.frames();
         int f;
         switch (m) {
-            case RUN, CHARGE, WALK, DRIBBLE -> {
-                double ref = m == Motion.WALK ? WALK_REFERENCE_MPS : RUN_REFERENCE_MPS;
-                phase[p.key] += frameSeconds * anim.info.fps() * rate(speed, ref);
+            case RUN, CHARGE, WALK, DRIBBLE, LIMP, SPRINT -> {
+                double ref = m == Motion.WALK || m == Motion.LIMP ? WALK_REFERENCE_MPS
+                        : m == Motion.SPRINT ? SPRINT_REFERENCE_MPS : RUN_REFERENCE_MPS;
+                phase[p.key] += stride(speed, frameSeconds, anim.info.fps(), ref);
                 f = (int) Math.floor(phase[p.key]) % frames;
             }
             case FALL -> f = (int) Math.min(frames - 1, Math.floor((viewSeconds - downSince[p.key]) * anim.info.fps()));
-            case INJURED -> f = keeper ? frames - 1 : loopFrame(viewSeconds, anim.info.fps(), frames, 0);
+            case INJURED -> f = loopFrame(viewSeconds, anim.info.fps(), frames, 0);
             default -> f = loopFrame(viewSeconds, anim.info.fps(), frames, offset(p.key));
         }
         int dir = direction(p, lastDir[p.key], facingMove[p.key]);
         lastDir[p.key] = dir;
         facingMove[p.key] = speed > (facingMove[p.key] ? IDLE_SPEED_MPS : FACE_MOVE_MPS);
+        boolean plant = !official && !down && p.cue == PoseCues.Cue.NONE && turnPlant(p.key, p, speed);
         if (official && p.cue != PoseCues.Cue.NONE) {
             // ANIM-02: an umpire's flag, the referee's signal (a missing frame set, e.g. a flag for the referee, is ignored)
             String overName = OFFICIALS[Math.floorMod(p.index, OFFICIALS.length)] + "/" + p.cue.anim;
@@ -406,7 +441,24 @@ public final class IndexActorSprites implements ActorSprites {
             String overName = null;
             int of = 0;
             String who = keeper ? "keeper/" : "player/";
-            if (p.cue != PoseCues.Cue.NONE) {
+            if (diveNow != 0) {
+                dir = direction(diveHeading[p.key]);
+                if (diveNow == 1 && p.cue == PoseCues.Cue.PARRY) {
+                    overName = "keeper/parry";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(p.cue, p.cueAge, over.info.fps(), over.info.frames());
+                } else if (diveNow == 1) {
+                    overName = "keeper/dive";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveSince[p.key], over.info.fps(),
+                            over.info.frames());
+                } else {
+                    overName = "keeper/divedown";
+                    over = sheet.animations.get(overName);
+                    of = over == null ? 0 : cueFrame(PoseCues.Cue.DIVE, viewSeconds - diveDownSince[p.key],
+                            over.info.fps(), over.info.frames());
+                }
+            } else if (p.cue != PoseCues.Cue.NONE) {
                 overName = who + p.cue.anim;
                 over = sheet.animations.get(overName);
                 if (over != null) {
@@ -424,6 +476,15 @@ public final class IndexActorSprites implements ActorSprites {
             } else if (p.windup) {
                 overName = who + "kick";
                 over = sheet.animations.get(overName);
+            } else if (anticipate(p.anticipation, keeper) != null) {
+                String[] a = anticipate(p.anticipation, keeper);
+                overName = who + a[0];
+                over = sheet.animations.get(overName);
+                of = over == null ? 0 : Math.min(Integer.parseInt(a[1]), over.info.frames() - 1);
+            } else if (plant && !keeper) {
+                overName = who + "trap"; // placeholder plant frame: the trap's braced first frame
+                over = sheet.animations.get(overName);
+                of = 0;
             } else if (p.stumble) {
                 overName = who + "fall";
                 over = sheet.animations.get(overName);
@@ -524,6 +585,11 @@ public final class IndexActorSprites implements ActorSprites {
         return speed > IDLE_SPEED_MPS && speed < (was ? WALK_LEAVE_MPS : WALK_MAX_MPS);
     }
 
+    /** D-08: whether a man at {@code speed} sprints, with hysteresis ({@code was} = he sprinted last frame). */
+    public static boolean sprinting(double speed, boolean was) {
+        return speed >= (was ? SPRINT_LEAVE_MPS : SPRINT_MIN_MPS);
+    }
+
     /** Whether an outfield man has the ball at his feet (the ball close to him and on the ground). */
     public static boolean dribbling(ActorSprites.Pose p) {
         double dx = p.ballX - p.x;
@@ -534,6 +600,12 @@ public final class IndexActorSprites implements ActorSprites {
     /** As above with ANIM-01's walking pace and the man in possession ({@code dribbling}, running with the ball). */
     public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
             double downSeconds, double fallSeconds, boolean dribbling, boolean wasWalking) {
+        return motion(official, speed, down, injury, charge, downSeconds, fallSeconds, dribbling, wasWalking, false);
+    }
+
+    /** As above with D-08: a hurt man (injury 1-2) limps, a fast one sprints ({@code wasSprinting}: hysteresis). */
+    public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
+            double downSeconds, double fallSeconds, boolean dribbling, boolean wasWalking, boolean wasSprinting) {
         if (official) {
             return speed > IDLE_SPEED_MPS ? Motion.WALK : Motion.IDLE;
         }
@@ -544,7 +616,13 @@ public final class IndexActorSprites implements ActorSprites {
             if (charge) {
                 return Motion.CHARGE;
             }
-            return walking(speed, wasWalking) ? Motion.WALK : dribbling ? Motion.DRIBBLE : Motion.RUN;
+            if (walking(speed, wasWalking)) {
+                return injury == 1 || injury == 2 ? Motion.LIMP : Motion.WALK;
+            }
+            if (injury == 1 || injury == 2) {
+                return Motion.LIMP;
+            }
+            return dribbling ? Motion.DRIBBLE : sprinting(speed, wasSprinting) ? Motion.SPRINT : Motion.RUN;
         }
         return Motion.IDLE;
     }
@@ -557,10 +635,11 @@ public final class IndexActorSprites implements ActorSprites {
         }
         if (keeper) {
             return switch (m) {
-                case RUN, CHARGE, DRIBBLE -> "keeper/run";
-                case WALK -> "keeper/walk";
-                case FALL, INJURED -> "keeper/fall";
-                case CELEBRATE -> "keeper/celebrate";
+                case RUN, CHARGE, DRIBBLE, SPRINT -> "keeper/run";
+                case WALK, LIMP -> "keeper/walk";
+                case FALL -> "keeper/fall";
+                case INJURED -> "keeper/injured";
+                case CELEBRATE, ARMS, HANDSHAKE -> "keeper/celebrate";
                 default -> "keeper/idle";
             };
         }
@@ -572,8 +651,59 @@ public final class IndexActorSprites implements ActorSprites {
             case FALL -> "player/fall";
             case INJURED -> "player/injured";
             case CELEBRATE -> "player/celebrate";
+            case LIMP -> "player/limp";
+            case SPRINT -> "player/sprint";
+            case ARMS -> "player/arms";
+            case HANDSHAKE -> "player/handshake";
             default -> "player/idle";
         };
+    }
+
+    /** D-09: run-cycle frames advanced by {@code seconds} at {@code speed}: by distance travelled, so the feet hold the ground. */
+    public static double stride(double speed, double seconds, double fps, double referenceMps) {
+        return speed * seconds * fps / referenceMps;
+    }
+
+    /** D-02: baked animation and frame of an anticipation (placeholders from existing poses); null for none. */
+    static String[] anticipate(PoseCues.Anticipation a, boolean keeper) {
+        return switch (a) {
+            case PLANT -> keeper ? null : new String[] { "pass", "0" };
+            case CROUCH -> keeper ? null : new String[] { "header", "0" };
+            case KEEPER_SET -> keeper ? new String[] { "catch", "0" } : null;
+            default -> null;
+        };
+    }
+
+    /** D-09: a heading change of at least this many rad inside {@link #TURN_WINDOW_S} while running plants a foot. */
+    public static final double SHARP_TURN_RAD = Math.toRadians(100);
+    public static final double TURN_WINDOW_S = 0.3;
+    public static final double PLANT_S = 0.18;
+    public static final double PLANT_MIN_MPS = 2.5;
+
+    /** D-09: updates the turn tracker of {@code key}; true while a sharp turn's plant frame shows. */
+    private boolean turnPlant(int key, Pose p, double speed) {
+        if (paused || inReplay) {
+            return viewSeconds < plantUntil[key];
+        }
+        if (speed >= PLANT_MIN_MPS) {
+            double h = Math.atan2(p.vy, p.vx);
+            if (viewSeconds - turnRefAt[key] > TURN_WINDOW_S || turnRefAt[key] > viewSeconds) {
+                turnRef[key] = h;
+                turnRefAt[key] = viewSeconds;
+            } else if (sharpTurn(turnRef[key], h)) {
+                plantUntil[key] = viewSeconds + PLANT_S;
+                turnRef[key] = h;
+                turnRefAt[key] = viewSeconds;
+            }
+        } else {
+            turnRefAt[key] = Double.NEGATIVE_INFINITY;
+        }
+        return viewSeconds < plantUntil[key];
+    }
+
+    /** D-09: whether the heading change from {@code before} to {@code after} (rad) is a sharp turn. */
+    public static boolean sharpTurn(double before, double after) {
+        return Math.abs(Math.IEEEremainder(after - before, 2 * Math.PI)) >= SHARP_TURN_RAD;
     }
 
     /** Frame of an action cue {@code age} seconds in: frames at the baked rate, the last held. */
@@ -691,14 +821,24 @@ public final class IndexActorSprites implements ActorSprites {
             phase = Arrays.copyOf(phase, n);
             downSince = Arrays.copyOf(downSince, n);
             wasDown = Arrays.copyOf(wasDown, n);
+            diveSince = Arrays.copyOf(diveSince, n);
+            diveDownSince = Arrays.copyOf(diveDownSince, n);
+            diveHeading = Arrays.copyOf(diveHeading, n);
+            diveState = Arrays.copyOf(diveState, n);
             int oldDirs = lastDir.length;
             lastDir = Arrays.copyOf(lastDir, n);
             Arrays.fill(lastDir, oldDirs, n, -1);
             facingMove = Arrays.copyOf(facingMove, n);
             walking = Arrays.copyOf(walking, n);
+            sprinting = Arrays.copyOf(sprinting, n);
             int old = upSince.length;
             upSince = Arrays.copyOf(upSince, n);
             Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);
+            turnRef = Arrays.copyOf(turnRef, n);
+            turnRefAt = Arrays.copyOf(turnRefAt, n);
+            Arrays.fill(turnRefAt, old, n, Double.NEGATIVE_INFINITY);
+            plantUntil = Arrays.copyOf(plantUntil, n);
+            Arrays.fill(plantUntil, old, n, Double.NEGATIVE_INFINITY);
         }
     }
 

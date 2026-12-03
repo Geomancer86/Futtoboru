@@ -303,7 +303,7 @@ class GameDataTests {
                 .replace("\"fred-dewhurst-1863\": { \"position\": \"inside-right\"",
                         "\"fred-dewhurst-1863\": { \"position\": \"striker\"")
                 .replace("\"jack-edwards-1867\": {", "\"someone-else-1860\": {")
-                .replace("\"value\": 18,", "\"value\": 30,");
+                .replaceAll("(?<k>\"archie-hunter-1859\": \\{\\s*\"value\": )18,", "${k}30,"); // the dribbling entry only, not footballIq values
         GameData data = GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {

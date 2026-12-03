@@ -44,6 +44,11 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public int restartTaker = -1;
     /** Ready tick of the restart {@link #restartTaker} was picked for (identifies the dead ball). */
     public long takerForRestart = Long.MIN_VALUE;
+    /**
+     * ECS-PEN-TAKER: original slots in the order they take a penalty kick (the sheet's penalty man first); the first
+     * still on the field takes it. Empty: the nearest outfielder. Fixed before kick-off (an input, not hashed).
+     */
+    public int[] penaltyOrder = new int[0];
 
     public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends) {
         if (team == null || shape == null || style == null || ends == null) {
@@ -56,6 +61,21 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         for (int k = 0; k < 11; k++) {
             slotOf[k] = k;
         }
+    }
+
+    /** Read only (view): the shape held for the next dead ball, null when none. */
+    public Shape pendingShape() {
+        return pendingShape;
+    }
+
+    /** Read only (view): the style held for the next dead ball, null when none. */
+    public TeamStyle pendingStyle() {
+        return pendingStyle;
+    }
+
+    /** Read only (view): the instruction held for the next dead ball, null when none. */
+    public TeamInstruction pendingInstruction() {
+        return pendingInstruction;
     }
 
     /** A manager's order (F-01), held until the next dead ball. */
@@ -84,6 +104,21 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** Puts the held orders in force (called at a dead ball). A new shape keeps who is off and who is a passenger. */
     public void applyPending() {
+        applyPending(true);
+    }
+
+    /**
+     * B-19 V9: puts the held instruction in force, and the held style and shape only when {@code shapeAndStyle} (the
+     * 1888 bench changes those only at the interval).
+     */
+    public void applyPending(boolean shapeAndStyle) {
+        if (!shapeAndStyle) {
+            if (pendingInstruction != null) {
+                instruction = pendingInstruction;
+                pendingInstruction = null;
+            }
+            return;
+        }
         if (pendingStyle != null) {
             style = pendingStyle;
             pendingStyle = null;

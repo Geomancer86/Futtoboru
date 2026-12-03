@@ -35,6 +35,13 @@ public class Player implements Serializable {
     private Float dribbling;
 
     /**
+     * FUT-03 Football sense (MATCH_AI_HYBRID.md section 10): mental group, 3-23 scale; the sourced squad value where
+     * there is one, else derived from perception, positioning, teamwork and concentration by
+     * {@code PlayerAttributeGenerator.deriveFootballIq} (no dice). Not trainable.
+     */
+    private Float footballIq;
+
+    /**
      * Base Physical Attributes (before profession bonuses)
      * These are the player's natural attributes
      */
@@ -178,8 +185,53 @@ public class Player implements Serializable {
         this.awayUntil = awayUntil;
     }
 
+    /**
+     * CALL-UP (D44): the day of the international he is chosen for, and its data id; set when the letter goes out,
+     * cleared the day after the match by {@code CallUps.daily}. Optional in saves.
+     */
+    private java.time.LocalDateTime callUpDate;
+    private String callUpMatch;
+    /** CALL-UP: true on the match day itself (he is away with his country and cannot play). Optional in saves. */
+    private Boolean callUpActive;
+
+    public java.time.LocalDateTime getCallUpDate() {
+        return callUpDate;
+    }
+
+    public String getCallUpMatch() {
+        return callUpMatch;
+    }
+
+    /** Chooses him for the international {@code match} on {@code date} (both null clear the call-up). */
+    public void setCallUp(java.time.LocalDateTime date, String match) {
+        this.callUpDate = date;
+        this.callUpMatch = match;
+        if (date == null) {
+            this.callUpActive = null;
+        }
+    }
+
+    public boolean isCallUpActive() {
+        return Boolean.TRUE.equals(callUpActive);
+    }
+
+    public void setCallUpActive(boolean active) {
+        this.callUpActive = active ? Boolean.TRUE : null;
+    }
+
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
     private java.time.LocalDateTime lastWordOn;
+
+    /** RES-01: the day his last injury or illness ended (he needs minutes in the second eleven); optional in saves. */
+    private java.time.LocalDateTime fitAgainOn;
+
+    public java.time.LocalDateTime getFitAgainOn() {
+        return fitAgainOn;
+    }
+
+    public void setFitAgainOn(java.time.LocalDateTime fitAgainOn) {
+        this.fitAgainOn = fitAgainOn;
+    }
 
     public java.time.LocalDateTime getLastWordOn() {
         return lastWordOn;
@@ -251,6 +303,14 @@ public class Player implements Serializable {
 
     public void setDribbling(Float dribbling) {
         this.dribbling = dribbling;
+    }
+
+    public Float getFootballIq() {
+        return footballIq;
+    }
+
+    public void setFootballIq(Float footballIq) {
+        this.footballIq = footballIq;
     }
 
     public Float getAcceleration() {

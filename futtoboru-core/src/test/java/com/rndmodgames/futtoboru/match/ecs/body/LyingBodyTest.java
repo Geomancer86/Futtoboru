@@ -78,6 +78,18 @@ class LyingBodyTest {
     }
 
     @Test
+    void aManInjuredOffWithNoPitchGeometryLiesWhereHeFellAndNothingCrashes() {
+        MatchWorld w = runWorld(null);
+        Entity down = Bodies.add(w, 0, 3);
+        InjuryComponent inj = down.getComponent(InjuryComponent.class);
+        inj.state = InjuryComponent.OFF;
+        int carry = (int) Math.ceil(w.params().body.carryOffSeconds / w.tickSeconds());
+        w.runTicks(carry + 30);
+        assertTrue(!inj.carriedOff, "no pitch, no carry-off");
+        assertEquals(3, Bodies.body(down).y, 0, "he lies where he fell");
+    }
+
+    @Test
     void aSlidingFallerStopsWhenHeMeetsAStandingManAndDoesNotShoveHim() {
         MatchWorld w = runWorld(null);
         Entity faller = Bodies.add(w, -1.0, 0);

@@ -28,8 +28,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  *
  * <p>One function, {@link #offer}, for the player's club (the button on his page) and the AI clubs
  * ({@link #aiDaily}, D31). It goes through the rules of any offer: the registration of professionals is in force
- * ({@link Registrations#professionalsAllowed}); the wage goes to {@link Committee#approveWage} (the band and the
- * ground's means, {@link StartingTerms#meansOf}; the player's club gets the vote by letter); and the man answers by
+ * ({@link Registrations#professionalsAllowed}); the wage goes to {@link Committee#approveSigning} (the band, the
+ * club's means, {@link StartingTerms#engagingMeans}, and the money in hand, FIX-AIMONEY; the player's club gets the
+ * vote by letter); and the man answers by
  * the same odds as a retained man ({@link ContractTerms#odds}). A man who accepts is registered as a professional
  * ({@link Registrations#register}; the FA's wait keeps him out of the side until it is approved). A man who refuses
  * is not asked again for {@link #COOLDOWN_DAYS} days.
@@ -162,7 +163,7 @@ public final class TurnProfessional {
     /** For the button: the committee's vote as it would go today and his chance, nothing made or stored. */
     public static Forecast forecast(SaveGame game, Club club, Player p, String kind, LocalDate day) {
         Terms t = draft(game, club, p, kind, day);
-        Committee.WageDecision vote = Committee.previewWage(game, club, t.weekly(), true);
+        Committee.WageDecision vote = Committee.previewSigning(game, club, t.weekly());
         return new Forecast(t, vote, odds(game, club, p, t, day).chance());
     }
 
@@ -189,7 +190,8 @@ public final class TurnProfessional {
             return new Result(NOT_AMATEUR, null, 0, 0);
         }
         PlayerContract c = club.getContractForPlayer(p.getId());
-        Committee.WageDecision vote = Committee.approveWage(game, club, t.weekly());
+        // FIX-AIMONEY (D31): paid terms are a new wage, voted as a signing is: the means and the money in hand
+        Committee.WageDecision vote = Committee.approveSigning(game, club, t.weekly());
         if (vote.voted() && Shortlists.isHuman(game, club)) {
             Signings.post(game, club, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
@@ -299,6 +301,14 @@ public final class TurnProfessional {
             Terms pro = draft(game, club, best, PROFESSIONAL, day);
             Terms put = Signings.affords(club, Signings.pence(pro.weekly())) ? pro
                     : draft(game, club, best, SEMI_PROFESSIONAL, day);
+            // FIX-AIMONEY: the secretary knows his committee: no terms it would vote down (beyond the club's means
+            // or the money in hand), so a club in debt turns nobody paid
+            if (paid(put) && !Committee.previewSigning(game, club, put.weekly()).approved()) {
+                put = put.semi() ? null : draft(game, club, best, SEMI_PROFESSIONAL, day);
+                if (put != null && !Committee.previewSigning(game, club, put.weekly()).approved()) {
+                    put = null;
+                }
+            }
             if (paid(put)) {
                 offer(game, club, best, put, now, root);
             }

@@ -74,9 +74,10 @@ public final class SaveCodec {
 
     /**
      * The format written by this version of the game (2: players have {@code position} and {@code dribbling}, E-01;
-     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a).
+     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a;
+     * 4: players have {@code footballIq}, FUT-03 IQ-02).
      */
-    public static final int SAVE_VERSION = 3;
+    public static final int SAVE_VERSION = 4;
 
     static final String SAVE_VERSION_FIELD = "saveVersion";
 
@@ -131,6 +132,8 @@ public final class SaveCodec {
     public static String encode(SaveGame game, String saveName, LocalDateTime savedAt) {
         // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
+        // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
+        SavePruning.beforeSave(game);
         Writing w = new Writing(game);
         Json json = w.json;
 

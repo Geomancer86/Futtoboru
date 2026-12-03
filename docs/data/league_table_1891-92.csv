@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1891-92,1,sunderland,26,21,0,5,93,36,42,champions,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,2,preston-north-end,26,18,1,7,61,31,37,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,3,bolton-wanderers,26,17,2,7,51,37,36,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,4,aston-villa,26,15,0,11,89,56,30,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,5,everton,26,12,4,10,49,49,28,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,6,wolverhampton-wanderers,26,11,4,11,59,46,26,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,7,burnley,26,11,4,11,49,45,26,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,8,notts-county,26,11,4,11,55,51,26,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,9,blackburn-rovers,26,10,6,10,58,65,26,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,10,derby-county,26,10,4,12,46,52,24,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,11,accrington,26,8,4,14,40,78,20,re-elected (7 votes),SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,12,west-bromwich-albion,26,6,6,14,51,58,18,FA Cup holders: spared re-election,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,13,stoke,26,5,4,17,38,61,14,re-elected (6 votes),SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League
+1891-92,14,darwen,26,4,3,19,38,112,11,failed re-election; Second Division 1892-93,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League

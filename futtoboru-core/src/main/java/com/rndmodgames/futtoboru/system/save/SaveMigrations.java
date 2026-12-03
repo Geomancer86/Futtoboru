@@ -34,6 +34,7 @@ public final class SaveMigrations {
     static {
         STEPS.put(1, SaveMigrations::addPositionAndDribbling);
         STEPS.put(2, SaveMigrations::addLanguages);
+        STEPS.put(3, SaveMigrations::addFootballIq);
     }
 
     private SaveMigrations() {
@@ -164,6 +165,54 @@ public final class SaveMigrations {
             put(p, "homeLanguage", person.getHomeLanguage());
             put(p, "birthArea", person.getBirthArea());
             put(p, "parentsOrigin", person.getParentsOrigin());
+        }
+        return root;
+    }
+
+    /**
+     * v3 -> v4 (FUT-03 IQ-02): every player gets {@code footballIq}, the squad's sourced value where the data has
+     * one, else derived from his saved perception, positioning, teamwork and concentration exactly as a new game
+     * derives it. No dice: the random stream and every other attribute stay as saved.
+     */
+    static JsonValue addFootballIq(JsonValue root) {
+        return addFootballIq(root, DatabaseLoader.getInstance().getGameData());
+    }
+
+    /** The v3 -> v4 step with the data given (public for tests; null data = derive every value). */
+    public static JsonValue addFootballIq(JsonValue root, GameData data) {
+        Map<Long, String> personDataId = new HashMap<>();
+        for (JsonValue p = child(root, "persons"); p != null; p = p.next) {
+            if (p.has("id") && p.has("dataId") && p.get("dataId").isString()) {
+                personDataId.put(p.getLong("id"), p.getString("dataId"));
+            }
+        }
+        Map<Long, DataRecord> squadOfPlayer = new HashMap<>();
+        if (data != null) {
+            for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+                DataRecord squad = c.has("dataId") && c.get("dataId").isString() ? data.squadOf(c.getString("dataId")) : null;
+                for (JsonValue id = squad == null ? null : child(c, "players"); id != null; id = id.next) {
+                    if (id.isLong()) {
+                        squadOfPlayer.put(id.asLong(), squad);
+                    }
+                }
+            }
+        }
+        Map<DataRecord, Map<String, Integer>> sourcedBySquad = new HashMap<>();
+        for (JsonValue p = child(root, "players"); p != null; p = p.next) {
+            if (p.has("footballIq")) {
+                continue;
+            }
+            Long id = p.has("id") && p.get("id").isLong() ? p.getLong("id") : null;
+            Long personId = p.has("person") && p.get("person").isLong() ? p.getLong("person") : null;
+            DataRecord squad = id == null ? null : squadOfPlayer.get(id);
+            String person = data == null || personId == null ? null
+                    : data.resolve(GameData.PERSON, personDataId.get(personId));
+            Integer sourced = squad == null || person == null ? null
+                    : sourcedBySquad.computeIfAbsent(squad, data::squadFootballIq).get(person);
+            float value = sourced != null ? sourced
+                    : PlayerAttributeGenerator.deriveFootballIq(attr(p, "perception"), attr(p, "positioning"),
+                            attr(p, "teamwork"), attr(p, "concentration"));
+            p.addChild("footballIq", new JsonValue((long) value));
         }
         return root;
     }

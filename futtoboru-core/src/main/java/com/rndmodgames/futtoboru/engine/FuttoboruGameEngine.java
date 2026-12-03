@@ -775,6 +775,21 @@ public class FuttoboruGameEngine {
         }
         LocalDateTime current = day.current;
         step("matches.apply", () -> finishMatches(day, outcomes));
+        // RES-01: on a Saturday every club's second eleven plays its first eleven's opponent's, the ground reversed
+        step("reserves.play", () -> {
+            List<com.rndmodgames.futtoboru.engine.team.SecondEleven.Played> played =
+                    com.rndmodgames.futtoboru.engine.team.SecondEleven.playDay(gameInstance.getCurrentGame(),
+                            current.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                            com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
+                                    gameInstance.getSession().database()));
+            Club mine = gameInstance.getCurrentGame().getCurrentClub();
+            for (com.rndmodgames.futtoboru.engine.team.SecondEleven.Played p : played) {
+                if (mine != null && (p.home() == mine || p.away() == mine)) {
+                    com.rndmodgames.futtoboru.engine.messages.InboxBudget.reservesPlayed(
+                            gameInstance.getCurrentGame(), current.toLocalDate());
+                }
+            }
+        });
 
 /**
          * Increment By Required Unit
@@ -791,13 +806,29 @@ public class FuttoboruGameEngine {
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // FLU-01: an influenza wave in a club's region lays men abed, every club; the player's club gets the letters
+        step("injuries.influenza", () -> com.rndmodgames.futtoboru.engine.injuries.Influenza.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // CALL-UP (D44): a Home Championship day takes the chosen men of every club away; letter a week before
+        step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);
 
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
-        
+
+        // POST-01: the morning of the new day: a frozen or flooded ground puts its match off (every club alike); the
+        // League match is rearranged, the cup tie played on the next free day, a friendly cancelled
+        step("matches.postpone", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                messageManager != null ? messageManager::deliverMessage : null));
+
+        // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
+        step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
+                newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(
@@ -878,6 +909,9 @@ public class FuttoboruGameEngine {
         // DELEG-01: the player's standing delegation policies answer the matching letters of the day (design §6.3)
         step("inbox.delegation", () -> com.rndmodgames.futtoboru.engine.inbox.InboxDelegate.applyStandingPolicies(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
+        // DEL-01d: delegated answers whose outcome is now plain join their delegate's record (trust drift)
+        step("inbox.trust", () -> com.rndmodgames.futtoboru.engine.inbox.DelegateTrust.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate()));
         // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
         step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));

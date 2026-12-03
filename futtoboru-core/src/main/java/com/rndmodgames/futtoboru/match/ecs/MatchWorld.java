@@ -8,7 +8,6 @@ import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.ui.gfx.ArtGuard;
 
@@ -40,8 +39,8 @@ public final class MatchWorld {
     private final List<DrawPass> drawPasses = new ArrayList<>();
     private final List<Integer> drawPriorities = new ArrayList<>();
     private final List<Integer> simPriorities = new ArrayList<>();
-    private final ComponentMapper<? extends Component>[] hashedMappers;
     private final StateHash hash = new StateHash();
+    private final MatchRoster roster;
     private final PlainFrame plainFrame = new PlainFrame();
 
     private long tick;
@@ -63,10 +62,11 @@ public final class MatchWorld {
         this.random = random;
         this.tickSeconds = params.tickSeconds();
         List<Class<? extends Component>> hashed = MatchSystems.HASHED_COMPONENTS;
-        hashedMappers = new ComponentMapper[hashed.size()];
+        ComponentMapper<? extends Component>[] hashedMappers = new ComponentMapper[hashed.size()];
         for (int i = 0; i < hashedMappers.length; i++) {
             hashedMappers[i] = ComponentMapper.getFor(hashed.get(i));
         }
+        this.roster = new MatchRoster(engine, hashedMappers);
     }
 
     // ---- entities -------------------------------------------------------------------------------------------------
@@ -248,15 +248,10 @@ public final class MatchWorld {
     private long computeHash(StringBuilder describe) {
         hash.begin(describe);
         hash.mix("tick", tick);
-        ImmutableArray<Entity> entities = engine.getEntities();
-        for (int i = 0; i < entities.size(); i++) {
-            Entity e = entities.get(i);
-            for (int c = 0; c < hashedMappers.length; c++) {
-                Component component = hashedMappers[c].get(e);
-                if (component != null) {
-                    ((HashedComponent) component).hashInto(hash);
-                }
-            }
+        // A-03: the roster's flat list, same components in the same order as the per-entity mapper walk it replaced.
+        HashedComponent[] hashed = roster.hashed();
+        for (int i = 0; i < hashed.length; i++) {
+            hashed[i].hashInto(hash);
         }
         return hash.value();
     }
@@ -265,6 +260,11 @@ public final class MatchWorld {
 
     public Engine engine() {
         return engine;
+    }
+
+    /** A-09: the shared per-match roster the simulation systems read their members' components from. */
+    public MatchRoster roster() {
+        return roster;
     }
 
     public PhysicsParams params() {

@@ -154,6 +154,34 @@ public final class Leagues {
         return lists(footballLeague(game), club);
     }
 
+    /**
+     * ALL-01e: the league below the Football League the club plays in (the Alliance), or null for a League club or a
+     * club in no league.
+     */
+    public static League otherLeagueOf(SaveGame game, Club club) {
+        League l = of(game, club);
+        return l != null && !isFootballLeague(game, l) ? l : null;
+    }
+
+    /**
+     * LG-1892d: the league's level: 1 for the Football League (its First Division), else its own level (the Second
+     * Division 2, the Alliance 2 until the Second Division forms, then 3), 2 when it declares none.
+     */
+    public static int levelOf(SaveGame game, League league) {
+        if (league == null || isFootballLeague(game, league)) {
+            return 1;
+        }
+        return league.getLevel() != null ? league.getLevel() : 2;
+    }
+
+    /**
+     * LG-1892d: may a club playing in {@code from} (null: in no league) apply to {@code to}? Only from a league
+     * below it (an Alliance club to the Second Division or the League), or from none.
+     */
+    public static boolean mayApplyFrom(SaveGame game, League from, League to) {
+        return from == null || (from != to && levelOf(game, from) > levelOf(game, to));
+    }
+
     /** @return true when the Football League has its clubs (it is formed) */
     public static boolean footballLeagueFormed(SaveGame game) {
         League fl = footballLeague(game);
@@ -290,6 +318,21 @@ public final class Leagues {
 
     // ------------------------------------------------------------------------------------------ prizes
 
+    /**
+     * ALL-01c: the champions' honour besides money ({@code honour}: "flag" for the Alliance's blue silk flag), from
+     * the competition record, else the league's rule file; null when none.
+     */
+    public static String honourOf(GameData data, String dataId) {
+        if (dataId == null) {
+            return null;
+        }
+        DataRecord record = data != null ? data.get(GameData.COMPETITION, dataId) : null;
+        if (record != null) {
+            return record.str("honour");
+        }
+        return RuleFile.text(RuleFile.of(dataId), "honour");
+    }
+
     /** A league's season prizes: the champion's and the runner-up's money. */
     public record Prizes(BigDecimal champion, BigDecimal runnerUp) {
     }
@@ -302,6 +345,11 @@ public final class Leagues {
         DataRecord record = data != null && dataId != null ? data.get(GameData.COMPETITION, dataId) : null;
         BigDecimal c = record != null && record.has("championPrize") ? record.decimal("championPrize") : null;
         BigDecimal r = record != null && record.has("runnerUpPrize") ? record.decimal("runnerUpPrize") : null;
+        if (record == null && dataId != null) { // ALL-01c: a league founded in play reads its rule file
+            com.badlogic.gdx.utils.JsonValue file = RuleFile.of(dataId);
+            c = RuleFile.decimal(file, "championPrize");
+            r = RuleFile.decimal(file, "runnerUpPrize");
+        }
         return new Prizes(c != null ? c : champion, r != null ? r : runnerUp);
     }
 }

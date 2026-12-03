@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
+import com.rndmodgames.futtoboru.match.ecs.view.GroundPlaces;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
@@ -51,6 +52,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.HalfTimeScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
+import com.rndmodgames.futtoboru.match.ecs.view.ReplayPlate;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.GameOptions;
@@ -122,6 +124,9 @@ public final class MatchWatchView {
     private com.rndmodgames.futtoboru.ui.shell.ShellSkin shellSkin;
     private boolean shellSkinTried;
     private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
+    private final java.util.List<MatchCommand.Kind> orderKinds = new java.util.ArrayList<>();
+    private final java.util.List<Integer> orderArgs = new java.util.ArrayList<>();
+    private final java.util.List<String> orderLabels = new java.util.ArrayList<>();
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
     private final VisTable banner = new VisTable();
@@ -129,6 +134,10 @@ public final class MatchWatchView {
     private final VisLabel bannerSub = new VisLabel();
     /** E-21n: "Playing the rest of the match..." over the frozen pitch while skipping. */
     private final VisTable skipBox = new VisTable();
+    /** D-10: the caption of the goal replay ("HOW THE GOAL CAME: Ross, 30 min."), a strip of newsprint at the foot */
+    private final VisTable replayCard = new VisTable();
+    private final VisLabel replayCaption = new VisLabel();
+    private String goalCaption = "";
     private final VisLabel skipLine = new VisLabel(LanguageModLoader.getValue("watch_skip_playing"));
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
@@ -173,6 +182,8 @@ public final class MatchWatchView {
     private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
     /** MD-02a: the scoreboard strip over the pitch */
     private final Scoreboard scoreboard;
+    /** FUT-03 D-13: the match timeline under the scoreboard */
+    private final MatchTimeline timeline;
     /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
     private final StatPanelLayout panelLayout;
     private StatPanels panels;
@@ -278,6 +289,10 @@ public final class MatchWatchView {
         frame.setCupClimax(com.rndmodgames.futtoboru.match.ecs.view.CrowdMoments.bigCupTie(match.getRound(),
                 lastRoundOf(game.getCurrentGame(), match),
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
+        setTossEra(frame, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
+        // FUT-03 D-15: goal nets from the era table (League clubs from 1891-92), none before
+        java.time.LocalDateTime netDay = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
+        frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate()));
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
@@ -302,12 +317,15 @@ public final class MatchWatchView {
             }
         });
         frame.setLabelMode(GameOptions.labelMode());
-        // E-21i: the daylight grade from the kick-off; grounds store no place coordinates yet (northern England)
-        frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(), Double.NaN,
-                Double.NaN);
+        // E-21i / FUT-03 C-02: the daylight and the sun from the kick-off and the home club's town (NaN: northern
+        // England); the pitch's compass bearing is not stored, so the view hashes one from the ground seed (placeholder)
+        frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(),
+                GroundPlaces.latitude(homeClub.getDataId()), GroundPlaces.longitude(homeClub.getDataId()));
+        frame.setPlace(homeClub.getDataId()); // C-11 / E-07: the town's smoke level (view only)
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        feedAtmosphere(frame, homeClub, lastRoundOf(game.getCurrentGame(), match));
         // SET-QOL: the match starts at the speed the player left the last one at
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
                 : preferences.getWatchSpeed();
@@ -333,13 +351,17 @@ public final class MatchWatchView {
         scoreboard = new Scoreboard(homeClub.getName(), Scoreboard.chipColour(sprites.shirtColour(0)),
                 awayClub.getName(), Scoreboard.chipColour(sprites.shirtColour(1)));
         stage.addActor(scoreboard);
+        timeline = new MatchTimeline(live.events()); // FUT-03 D-13: goals, cards, injuries and the interval under it
+        stage.addActor(timeline);
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
+        buildReplayCard();
         buildMinuteCard();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
         pauseMenu.setVisible(false);
+        frame.setVoiceWords(LanguageModLoader::getValue); // B-19 V5: the speech lines' words
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
             private final String[] positions = new String[32];
@@ -386,6 +408,7 @@ public final class MatchWatchView {
                 b.setDisabled(true);
             }
         }
+        refreshOrders();
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
@@ -537,6 +560,9 @@ public final class MatchWatchView {
             sampleCrowd();
             if (!wasSecond && live.inSecondHalf()) {
                 startHalfTimeIfDue();
+            }
+            if (live.world().tickCount() % live.events().tickHz() == 0) {
+                refreshOrders();
             }
         }
     }
@@ -697,28 +723,48 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
+            t.add(intervalTip(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
         }
         t.row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"),
-                () -> order(MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal()))).growX();
-        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"),
-                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal()))).growX().row();
+        t.add(intervalTip(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
+        t.add(intervalTip(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal())).growX().row();
+        // B-17: the period orders (line height, long kicks, man for man)
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_backs_up"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.BACKS_UP.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_stay_home"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.STAY_HOME.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_long"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.LONG_KICKS.ordinal())).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_man"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.MAN_FOR_MAN.ordinal())).colspan(3).growX().row();
         orderNote.setWrap(true);
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
         t.add(orderNote).colspan(3).growX();
         return t;
     }
 
+    /** B-19 V9: the era's bench rule lets shape and style change only at the interval (1888: no touchline orders). */
+    private boolean intervalOnly() {
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = live.world().params().voice;
+        return vp.enabled && vp.benchOrders == 0;
+    }
+
+    /** B-19 V9: a shape or style button says, on hover, that the era keeps such changes for the interval. */
+    private VisTextButton intervalTip(VisTextButton b) {
+        return intervalOnly() ? com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "watch_order_interval_tip") : b;
+    }
+
+    private VisTextButton orderButton(String label, MatchCommand.Kind kind, int arg) {
+        VisTextButton b = orderButton(label, () -> order(kind, arg));
+        orderKinds.add(kind);
+        orderArgs.add(arg);
+        return b;
+    }
+
     private VisTextButton orderButton(String label, Runnable action) {
-        VisTextButton b = new VisTextButton(label);
+        VisTextButton b = new VisTextButton(label, UiTheme.style("button.toggle"));
+        b.setProgrammaticChangeEvents(false);
         ordersButtons.add(b);
+        orderLabels.add(label);
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -734,7 +780,19 @@ public final class MatchWatchView {
             return;
         }
         live.order(managerSide, kind, arg);
-        orderNote.setText(LanguageModLoader.getValue("watch_order_noted"));
+        refreshOrders();
+    }
+
+    /** D-12: the order buttons show what is in force and what waits for the next restart, read from the engine. */
+    void refreshOrders() {
+        EcsMatchEngine.OrderState st = live.orderState(managerSide);
+        for (int i = 0; i < ordersButtons.size() && i < orderKinds.size(); i++) {
+            OrdersMarks.Mark m = OrdersMarks.mark(st, orderKinds.get(i), orderArgs.get(i));
+            VisTextButton b = ordersButtons.get(i);
+            b.setChecked(m != OrdersMarks.Mark.OFF);
+            b.setText(m == OrdersMarks.Mark.WAITING ? orderLabels.get(i) + " ..." : orderLabels.get(i));
+        }
+        orderNote.setText(LanguageModLoader.getValue(OrdersMarks.noteKey(st, intervalOnly())));
     }
 
     private VisTable controls() {
@@ -834,6 +892,43 @@ public final class MatchWatchView {
         skipBox.setVisible(false);
         skipBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
         stage.addActor(skipBox);
+    }
+
+    private void buildReplayCard() {
+        replayCaption.setFontScale(UiTheme.fontScale("subheading"));
+        replayCaption.setColor(UiTheme.color("ticker.ink"));
+        replayCard.setBackground(tinted("ticker.paper"));
+        replayCard.pad(UiTheme.space("xs"));
+        replayCard.add(replayCaption);
+        replayCard.setVisible(false);
+        replayCard.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(replayCard);
+    }
+
+    /** D-10: the caption is up while a goal replay (not a lead-in clip) is on screen. */
+    static boolean showsReplayCaption(boolean replaying, boolean leadInPlaying, String caption) {
+        return replaying && !leadInPlaying && caption != null && !caption.isEmpty();
+    }
+
+    /** D-10: the caption of the goal replay, centred at the foot of the pitch. */
+    private void layoutReplayCard() {
+        boolean on = showsReplayCaption(viewer.replaying(), leadInPlaying, goalCaption);
+        replayCard.setVisible(on);
+        if (!on) {
+            return;
+        }
+        replayCaption.setText(goalCaption);
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        replayCard.pack();
+        replayCard.setPosition(Math.round((worldW - UiTheme.size("ticker.w")) / 2f - replayCard.getWidth() / 2f),
+                Math.round(worldH * 0.09f));
+    }
+
+    /** D-10: the caption text of a goal; an own goal names no scorer. */
+    static String goalCaptionText(String surname, int minute) {
+        return surname == null ? LanguageModLoader.format("watch_replay_caption_own", minute)
+                : LanguageModLoader.format("watch_replay_caption", surname, minute);
     }
 
     /** E-21n: shows the skip line, centred over the pitch, while the rest of the match is being played. */
@@ -1069,10 +1164,10 @@ public final class MatchWatchView {
 
     private void startReplay(boolean fresh) {
         if (fresh) {
-            clip.copyFrom(viewer.recorder());
+            clip.copyLast(viewer.recorder(), ReplayPlate.ticks(live.world().tickSeconds()));
             hasClip = true;
         }
-        viewer.startReplay(clip);
+        viewer.startGoalReplay(clip, ReplayPlate.speed(ShellOptions.reducedMotion()));
         refreshReplayButton();
     }
 
@@ -1291,6 +1386,7 @@ public final class MatchWatchView {
         }
         updateBanner();
         layoutSkipLine();
+        layoutReplayCard();
         layoutMinuteCard();
         layoutIntro();
         layoutStats();
@@ -1333,6 +1429,31 @@ public final class MatchWatchView {
     }
 
     /** The last round of a cup match's edition (0 for a league match or when unknown). */
+    /** C-09: what the crowd may throw on the match's day, from the era table (default deny: no day, no data, no throw). */
+    private void setTossEra(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, java.time.LocalDateTime kickOff) {
+        var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        if (data == null || kickOff == null) {
+            return;
+        }
+        var era = data.atmosphere();
+        java.time.LocalDate day = kickOff.toLocalDate();
+        java.util.Set<String> kinds = java.util.Set.of(match.getRound() != null ? "cup" : "league");
+        view.setTossEra(era.share("goal-toss-hats", day, "england", kinds),
+                era.share("goal-toss-sticks", day, "england", kinds),
+                era.share("goal-toss-handkerchiefs", day, "england", kinds));
+    }
+
+    /** E-03: the era gate's view of this match (day, kind, ground) for the haze, embers, flares and breath. */
+    private void feedAtmosphere(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, Club homeClub, int lastRound) {
+        var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        if (data == null || match.getMatchDateTime() == null) {
+            return;
+        }
+        var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), "england",
+                view.crowdCapacity(), lastRound);
+        viewer.setAtmosphere(ctx, data.atmosphere());
+    }
+
     static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {
         if (game == null || match == null || match.getRound() == null || match.getCompetitionEditionId() == null
                 || game.getAllClubs() == null) {
@@ -1398,6 +1519,7 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
+                goalCaption = goalCaptionText(e.ownGoal() ? null : surnameOf.apply(e.actor()), e.minute());
             }
             if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
                 halfTimeShown = true;
@@ -1467,10 +1589,19 @@ public final class MatchWatchView {
                         : arg == TeamStyle.COMBINATION.ordinal() ? LanguageModLoader.getValue("watch_style_combination")
                                 : null;
             case INSTRUCTION:
-                return arg == TeamInstruction.PRESS.ordinal() ? LanguageModLoader.getValue("watch_order_press")
-                        : arg == TeamInstruction.KEEP_TIGHT.ordinal() ? LanguageModLoader.getValue("watch_order_tight")
-                                : arg == TeamInstruction.WINGS.ordinal() ? LanguageModLoader.getValue("watch_order_wings")
-                                        : null;
+                if (arg < 0 || arg >= TeamInstruction.values().length) {
+                    return null;
+                }
+                return switch (TeamInstruction.values()[arg]) {
+                    case PRESS -> LanguageModLoader.getValue("watch_order_press");
+                    case KEEP_TIGHT -> LanguageModLoader.getValue("watch_order_tight");
+                    case WINGS -> LanguageModLoader.getValue("watch_order_wings");
+                    case BACKS_UP -> LanguageModLoader.getValue("watch_order_backs_up"); // B-17
+                    case STAY_HOME -> LanguageModLoader.getValue("watch_order_stay_home");
+                    case LONG_KICKS -> LanguageModLoader.getValue("watch_order_long");
+                    case MAN_FOR_MAN -> LanguageModLoader.getValue("watch_order_man");
+                    default -> null;
+                };
             default:
                 return null;
         }
@@ -1787,6 +1918,9 @@ public final class MatchWatchView {
         scoreboard.pack();
         scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
                 Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));
+        timeline.sync(eventsRead);
+        timeline.setSize(scoreboard.getWidth(), timeline.getPrefHeight());
+        timeline.setPosition(scoreboard.getX(), scoreboard.getY() - timeline.getHeight());
     }
 
     /** STAT-WIDGETS: saves where the panels are (the preferences, never the save) */

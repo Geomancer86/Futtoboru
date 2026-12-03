@@ -196,6 +196,13 @@ public class MatchResultRecorder {
             }
         }
 
+        // E-05 S11: a night under the lamps: the rest of the hire is paid, the lamps and the night are reported
+        if (match.getExhibition() != null) {
+            com.rndmodgames.futtoboru.engine.temporal.ExhibitionLetters.afterMatch(game,
+                    com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(), messageManager,
+                    match, homeClub, awayClub);
+        }
+
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager);
 

@@ -78,6 +78,18 @@ class EcsActionBandsTest {
                             t[i], lo, hi, m));
                 }
             }
+            // ENG-MEN1 (B-04, B-16): tackles and the new fouls, printed with the line (advisory, no band yet)
+            com.rndmodgames.futtoboru.match.ecs.action.ActionSystem as = live.world().engine()
+                    .getSystem(com.rndmodgames.futtoboru.match.ecs.action.ActionSystem.class);
+            com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem ls = live.world().engine()
+                    .getSystem(com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem.class);
+            line.append(" tackles=").append(as.tackles()).append(" tackleMisses=").append(as.tackleMisses())
+                    .append(" trips=").append(ls.tripsGiven()).append(" pushes=").append(ls.pushesGiven())
+                    .append(" handballs=").append(as.handballs()).append('/').append(ls.handballsGiven());
+            // FUT-03 "team and era" (B-08 to B-11): every header, aerial duels, chest controls, crosses, completion
+            line.append(" allHeaders=").append(as.headers()).append(" duels=").append(as.aerialDuels())
+                    .append(" chest=").append(as.chestControls()).append(" crosses=").append(as.crosses())
+                    .append(" completion=").append(t[0] == 0 ? 0 : Math.round(100.0 * t[1] / t[0])).append('%');
             System.out.println(line + " | " + live.tickStats());
             assertTrue(live.deadBallTicks() > 0 && live.deadBallTicks() < live.result().ticks(), live.tickStats());
         }

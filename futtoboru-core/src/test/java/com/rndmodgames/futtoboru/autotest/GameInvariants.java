@@ -590,7 +590,9 @@ public final class GameInvariants {
                     records++;
                 }
             }
-            check(records == weeks.size() && paid.compareTo(booked) == 0, w, weeks.size() + " weeks away cost "
+            // SAVE-03: a save rolls old one-offs into months, so one record may hold several payments
+            check(records <= weeks.size() && (records > 0) == !weeks.isEmpty() && paid.compareTo(booked) == 0, w,
+                    weeks.size() + " weeks away cost "
                     + booked + ", " + records + " training payments of " + paid);
         }
     }
@@ -644,11 +646,24 @@ public final class GameInvariants {
     static void reElectionFillsPlaces(String where, SaveGame game) {
         for (League league : game.getMainAuthority().getLeagues()) {
             List<CompetitionEdition> eds = league.getEditions();
+            if (league.isLapsed() || eds.isEmpty()) {
+                continue; // LG-1892e: a lapsed league keeps its seasons but has no clubs
+            }
             for (int i = 1; i < eds.size(); i++) {
                 int before = eds.get(i - 1).getParticipantClubsIds().size();
                 int now = eds.get(i).getParticipantClubsIds().size();
-                check(now == before, where + " " + league.getName(), eds.get(i).getName() + " has " + now
-                        + " clubs, the season before " + before);
+                // ALL-01c: a league with chairs (the Alliance's twelve) fills its empty chairs or plays with byes
+                com.rndmodgames.futtoboru.engine.season.ReElectionRule rule = league.getDataId() == null ? null
+                        : com.rndmodgames.futtoboru.engine.season.ReElectionRule.of(
+                                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                                league.getDataId());
+                Integer chairs = rule != null ? rule.getChairs() : null;
+                // LG-14/LG-1892b: a League that grows by the era's rule has the new size
+                com.rndmodgames.futtoboru.data.ReElection vote = eds.get(i - 1).getReElection();
+                int expected = vote != null && vote.getGrowsTo() != null ? vote.getGrowsTo() : before;
+                check(chairs != null ? now <= chairs : now == expected, where + " " + league.getName(),
+                        eds.get(i).getName() + " has " + now + " clubs, the season before " + before
+                                + (chairs != null ? ", chairs " + chairs : ""));
                 check(new HashSet<>(eds.get(i).getParticipantClubsIds()).size() == now,
                         where + " " + league.getName(), eds.get(i).getName() + " lists a club twice");
             }
@@ -938,6 +953,11 @@ public final class GameInvariants {
         if (type.startsWith(Preseason.MSG_PREFIX)) {
             return m.getActionScreen() != null ? null : "the pre-season item opens no screen";
         }
+        if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) { // ALL-01b
+            return game.getAllianceFounding() != null && m.getId() != null
+                    && m.getId().equals(game.getAllianceFounding().getLetterId()) ? null
+                    : "the Alliance invitation is not on record (no Join / Decline)";
+        }
         return null;
     }
 
@@ -956,6 +976,18 @@ public final class GameInvariants {
             }
         }
         return false;
+    }
+
+    /** The man's registrations, in order, with consent and the club he came from (a failure's detail). */
+    private static String registrationsOf(SaveGame game, Long player) {
+        List<String> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            if (player.equals(r.getPlayer())) {
+                out.add(r + (r.isConsent() ? " consent from " + r.getFromClub() : "")
+                        + (r.isProfessional() ? " pro" : " amateur") + " signed " + r.getSigned());
+            }
+        }
+        return String.join("; ", out);
     }
 
     private static String letter(Message m) {

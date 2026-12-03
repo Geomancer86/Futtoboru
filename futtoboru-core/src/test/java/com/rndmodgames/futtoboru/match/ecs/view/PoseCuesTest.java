@@ -33,10 +33,16 @@ class PoseCuesTest {
     }
 
     @Test
-    void shortPassesKeepRunningLongOnesKick() {
+    void shortPassesPlayTheSideFootPassLongOnesKick() {
         ActionRecord pass = action(ActionRecord.KICKED, ActionIntent.PASS, 3);
         pass.targetX = 8;
-        assertEquals(Cue.NONE, PoseCues.forAction(pass, false, 0));
+        assertEquals(Cue.PASS, PoseCues.forAction(pass, false, 0));
+        assertEquals(Cue.NONE, PoseCues.forAction(pass, true, 0)); // the keeper has no pass frames
+        pass.targetX = PoseCues.LONG_PASS_M - 0.1;
+        assertEquals(Cue.PASS, PoseCues.forAction(pass, false, 0));
+        assertEquals(Cue.PASS.ordinal(), Cue.SIGNAL.ordinal() + 1); // appended: replays store the ordinal
+        assertEquals("pass", Cue.PASS.anim);
+        assertEquals(3, Cue.PASS.frames);
         pass.targetX = PoseCues.LONG_PASS_M + 1;
         assertEquals(Cue.KICK, PoseCues.forAction(pass, false, 0));
     }
@@ -49,7 +55,7 @@ class PoseCuesTest {
         assertEquals(Cue.DIVE, PoseCues.forAction(caught, true, -1.5));
         assertEquals(Cue.PUNCH, PoseCues.forAction(action(ActionRecord.PUNCHED, ActionIntent.KEEPER_PUNCH, 0), true, 3));
         assertEquals(Cue.PUNCH, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 0));
-        assertEquals(Cue.DIVE, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 2));
+        assertEquals(Cue.PARRY, PoseCues.forAction(action(ActionRecord.PARRIED, ActionIntent.KEEPER_CATCH, 0), true, 2));
         assertEquals(Cue.THROW, PoseCues.forAction(action(ActionRecord.THROWN, ActionIntent.THROW_IN, 0), true, 0));
     }
 

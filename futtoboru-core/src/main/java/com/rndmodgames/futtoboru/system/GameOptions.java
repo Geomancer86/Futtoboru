@@ -445,7 +445,8 @@ public final class GameOptions {
         if (Poaching.MSG_APPROACH.equals(type) || Poaching.MSG_OUTCOME.equals(type) || Signings.MSG_OFFER.equals(type)
                 || Signings.MSG_VOTE.equals(type) || Registrations.MSG_REGISTERED.equals(type)
                 || Registrations.MSG_COUNCIL.equals(type) || TeamSheets.MSG_SWAP.equals(type)
-                || TeamSheets.MSG_COMMITTEE_NIGHT.equals(type)) {
+                || TeamSheets.MSG_COMMITTEE_NIGHT.equals(type)
+                || com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP.equals(type)) {
             return StopRule.PLAYERS;
         }
         if (ContractManager.MESSAGE_RETAINED_LIST.equals(type) || ContractManager.MESSAGE_REPLIES.equals(type)
@@ -458,7 +459,9 @@ public final class GameOptions {
             return StopRule.CANDIDATES;
         }
         if (InjuryManager.MSG_INJURY.equals(type) || InjuryManager.MSG_FIT_AGAIN.equals(type)
-                || Training.MSG_TRAINING_INJURY.equals(type)) {
+                || Training.MSG_TRAINING_INJURY.equals(type)
+                || com.rndmodgames.futtoboru.engine.injuries.Influenza.MSG_ARRIVED.equals(type)
+                || com.rndmodgames.futtoboru.engine.injuries.Influenza.MSG_CASES.equals(type)) {
             return StopRule.INJURIES;
         }
         return null;

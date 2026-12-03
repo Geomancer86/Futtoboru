@@ -113,6 +113,19 @@ public final class AnnualMeeting {
                 : AnnualMeetingRecord.VOTE_ELECTED;
     }
 
+    /** LG-1892b: what ballot two made of a club the First turned down: elected, out, or out for striking the clause. */
+    public static String secondOutcome(ReElection vote, Long clubId) {
+        if (vote == null || clubId == null || !vote.hasSecondBallot()) {
+            return null;
+        }
+        if (vote.getSecondCandidateIds().contains(clubId)) {
+            return vote.getSecondElectedIds().contains(clubId) ? AnnualMeetingRecord.VOTE_ELECTED
+                    : AnnualMeetingRecord.VOTE_OUT;
+        }
+        return vote.getFirstOnlyIds().contains(clubId) && vote.getApplicantIds().contains(clubId)
+                && !vote.getElectedIds().contains(clubId) ? AnnualMeetingRecord.VOTE_FIRST_ONLY : null;
+    }
+
     // ------------------------------------------------------------------------------------------------ accounts
 
     /**
@@ -215,6 +228,11 @@ public final class AnnualMeeting {
             if (at >= 0 && at < vote.getVotes().size()) {
                 r.setVotesFor(vote.getVotes().get(at));
             }
+            if (vote.hasSecondBallot()) { // LG-1892b: the meeting also filled a Second Division
+                r.setSecondDivisionClubs(vote.getSecondPlaces());
+                r.setSecondBallot(secondOutcome(vote, club.getId()));
+                r.setSecondVotesFor(vote.secondVotesOf(club.getId()));
+            }
             if (vote.getExtraPlaces() > 0) { // LG-14: the meeting grew the League
                 r.setLeagueGrowsTo(vote.getGrowsTo());
                 r.setExtraPlaces(vote.getExtraPlaces());
@@ -278,13 +296,19 @@ public final class AnnualMeeting {
                 clubs.putIfAbsent(c.getId(), c);
             }
         }
+        for (LeagueStandingRow row : table) { // ALL-01c: a club of this season that has since gone to another league
+            Club c = row != null && row.getClubId() != null ? game.getClubById(row.getClubId()) : null;
+            if (c != null) {
+                clubs.putIfAbsent(c.getId(), c);
+            }
+        }
         Club own = game.getCurrentClub();
         if (own != null && own.getId() != null) {
             clubs.putIfAbsent(own.getId(), own);
         }
         for (Club club : clubs.values()) {
             ClubCommittee committee = club.getCommittee();
-            if (committee == null || find(game, club.getId(), year) != null) {
+            if (committee == null || find(game, club.getId(), year) != null || meetsLater(game, league, club, now)) {
                 continue;
             }
             Integer place = null;
@@ -296,6 +320,7 @@ public final class AnnualMeeting {
             AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
             boolean ours = club == own;
             r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
+            r.setLeagueName(league.getName()); // ALL-01c: whose meeting it was
             if (!ours) {
                 r.setDecided(true);
                 if (!r.isReengaged() && committee.getSecretaryId() != null) {
@@ -311,6 +336,27 @@ public final class AnnualMeeting {
         }
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", league.getName() + " " + year + ": " + made.size() + " clubs held their meeting");
         return made;
+    }
+
+    /**
+     * ALL-01c: a club of another league that has not yet held its own meeting (the Alliance, still playing or waiting
+     * for its vote) has its annual meeting there, with its own table, not at this league's.
+     */
+    static boolean meetsLater(SaveGame game, League league, Club club, LocalDateTime now) {
+        League own = Leagues.of(game, club);
+        if (own == null || own == league) {
+            return false;
+        }
+        if (ReElectionManager.hasPendingMeeting(own)) {
+            return true;
+        }
+        for (CompetitionEdition e : own.getEditions()) {
+            if (e != null && e.getFinalStandings().isEmpty() && e.getStartDate() != null
+                    && !e.getStartDate().isAfter(now)) {
+                return true; // its season is still being played
+            }
+        }
+        return false;
     }
 
     // --------------------------------------------------------------------------------------- the player's scene

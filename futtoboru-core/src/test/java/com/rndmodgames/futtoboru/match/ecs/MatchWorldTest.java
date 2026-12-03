@@ -247,7 +247,7 @@ class MatchWorldTest {
      * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
      * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x509049221cffae45L; // FIX-CAL-DRAWS (ecs-0.18): shot weight 1.45 to 1.5
+    static final long GOLDEN_SHORT_PLAY = 0x26dc6dcf4085d1aeL; // ENG-TEAM1 (ecs-0.33): unit defending, support spots, goalmouth, aerial play (brain jockey, phase spots hashed)
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

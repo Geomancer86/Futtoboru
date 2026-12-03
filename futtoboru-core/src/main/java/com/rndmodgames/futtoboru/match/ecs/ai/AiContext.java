@@ -4,7 +4,12 @@ import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
@@ -28,15 +33,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
  */
 final class AiContext {
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> moveMap = ComponentMapper.getFor(MoveCommand.class);
-    private final ComponentMapper<ActionCommand> actMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<SkillComponent> skillMap = ComponentMapper.getFor(SkillComponent.class);
-    private final ComponentMapper<PerceptionComponent> perceptionMap = ComponentMapper.getFor(PerceptionComponent.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<TeamTacticsComponent> tacticsMap = ComponentMapper.getFor(TeamTacticsComponent.class);
+    private final ComponentMapper<TeamPhaseComponent> phaseMap = ComponentMapper.getFor(TeamPhaseComponent.class);
 
     final MatchWorld world;
     final AiParams p;
@@ -45,9 +43,30 @@ final class AiContext {
     final PitchGeometry pitch;
     /** E-19d: the tick counts and per-think chance at this match's tick rate (tuned at 30 Hz, 10 Hz AI). */
     final int armTicks, keeperHoldTicks;
-    final double runStartChance;
     final double hl, hw, postY;
+    /** B-02: underside of the crossbar, m. */
+    final double barZ;
     final double cruiseShare;
+    /** B-06H stage 1: phase thresholds, confirm and recover time. */
+    final TeamPhase.Limits phaseLimits;
+    final long confirmTicks, recoverTicks;
+    /** B-14: the one-two window in ticks. */
+    final long oneTwoWindowTicks;
+    /** B-07: the steering combiner is on (a weight above 0). */
+    final boolean steering;
+    /** B-07: the largest body radius (a far-body reject that never drops a man steering would see). */
+    private final double maxRadius;
+    /**
+     * B-06H S1-07: the brain profiles of {@link AiParams#brains} resolved at this tick rate (holds, hysteresis, stick,
+     * dribble hold, utility), by profile index, and the engine defaults for a man no profile serves.
+     */
+    private final BrainTuning[] tunings;
+    private final BrainTuning baseTuning;
+    /** B-06H S1-03: each team phase's shape knobs ({@code BrainProfiles.KNOBS} order), by phase ordinal. */
+    final double[][] knobs = new double[TeamPhase.values().length][BrainProfiles.KNOBS.size()];
+    /** The phase's extra chasers and per-think run start chance, by phase ordinal. */
+    final int[] extraChasers = new int[TeamPhase.values().length];
+    final double[] runStartByPhase = new double[TeamPhase.values().length];
 
     int cached = -1;
     int cachedTeams = -1;
@@ -58,12 +77,20 @@ final class AiContext {
     ActionCommand[] act = new ActionCommand[0];
     SkillComponent[] skill = new SkillComponent[0];
     PerceptionComponent[] perception = new PerceptionComponent[0];
+    /** B-06H: each player's behaviour record (detached, unhashed, if the world has none). */
+    BrainComponent[] brain = new BrainComponent[0];
     RandomSource[] whims = new RandomSource[0];
+    /** B-06H stage 2: each player's {@code ai:bt:<index>} fork, the draws of his trees' {@code chance} nodes. */
+    RandomSource[] btRng = new RandomSource[0];
+    /** A-07: the seed of each player's {@code ai:rank:<index>} fork, the key of his counter-based self-misjudgement. */
+    long[] rankSeed = new long[0];
     /** The offside snapshot tick each player last judged himself on, and what he concluded (E-16b). */
     long[] judgedSnapshot = new long[0];
     boolean[] believesOffside = new boolean[0];
     /** A forward's run beyond the line lasts until this tick. */
     long[] runUntil = new long[0];
+    /** B-08: each man's marking duty (AI player order of the opponent he takes), -1 none ({@link UnitDefence}). */
+    int[] duty = new int[0];
     int[] index = new int[0];
     /** E-21-PUSH: the men on the ground this tick ({@link #gatherLying}). */
     private int[] lying = new int[0];
@@ -72,10 +99,14 @@ final class AiContext {
     /** [team][original slot] -> AI player order, -1 none. */
     final int[][] member = new int[2][11];
     final TeamTacticsComponent[] tactics = new TeamTacticsComponent[2];
+    /** B-06H: each side's phase of play, by team ordinal. */
+    final TeamPhaseComponent[] phases = new TeamPhaseComponent[2];
 
     BallComponent ball;
     PossessionComponent poss;
     PlayStateComponent play;
+    /** B-19: the voices' state on the ball entity, null with the layer off (every read then plays as before). */
+    com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent voice;
 
     // scratch results of one think (no allocation)
     /** Where player i meets the believed ball ({@link AiReading#intercept}). */
@@ -87,6 +118,14 @@ final class AiContext {
     double onside;
     /** Team-mates quicker to the ball than player i ({@link AiReading#ranking}). */
     int rank;
+    /**
+     * B-06H Football sense of player i this think ({@link #sense}): effective sense (0..1) and band (0 low, 1 mid,
+     * 2 high). With sense off: his rating and the high band (every option seen, depth 3).
+     */
+    double senseEff = 0.5;
+    int senseBand = 2;
+    /** B-06H stage 3: the GOAP plans (set by the decision system). */
+    PlanRole plans;
 
     AiContext(MatchWorld world, PitchGeometry pitch) {
         this.world = world;
@@ -96,11 +135,156 @@ final class AiContext {
         this.pitch = pitch;
         this.armTicks = world.params().ticks(ap.armTicks);
         this.keeperHoldTicks = world.params().ticks(p.keeperHoldTicks);
-        this.runStartChance = world.params().perThink(p.runStartChance);
         this.hl = pitch.halfLength();
         this.hw = pitch.halfWidth();
         this.postY = pitch.postCentreY();
+        this.barZ = pitch.crossbarUndersideZ();
         this.cruiseShare = Math.sqrt(bp.aerobicPowerShare) * 0.95;
+        BrainProfiles brains = p.brains;
+        this.tunings = new BrainTuning[brains.profiles().size()];
+        for (int k = 0; k < tunings.length; k++) {
+            tunings[k] = new BrainTuning(brains.profiles().get(k), p, world.params().tickHz);
+        }
+        this.baseTuning = new BrainTuning(null, p, world.params().tickHz);
+        double[] base = {p.shiftAttack, p.shiftDefendBacks, p.shiftDefendHalves, p.shiftDefendForwards, p.pushAttackM,
+                p.dropDefendM, p.spreadCombination, p.spreadDribbling, p.spreadDefend, p.lateralPull, p.markWeight, 0,
+                p.runStartChance};
+        for (TeamPhase ph : TeamPhase.values()) {
+            for (int k = 0; k < base.length; k++) {
+                knobs[ph.ordinal()][k] = brains.knob(ph, k, base[k]);
+            }
+            extraChasers[ph.ordinal()] = (int) Math.round(knobs[ph.ordinal()][BrainProfiles.K_EXTRA_CHASERS]);
+            runStartByPhase[ph.ordinal()] = world.params().perThink(knobs[ph.ordinal()][BrainProfiles.K_RUN_START]);
+        }
+        this.phaseLimits = new TeamPhase.Limits(secondsToTicks(p.thirdHoldS), secondsToTicks(p.lostBallS),
+                secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
+        this.confirmTicks = secondsToTicks(p.possessionConfirmS);
+        this.recoverTicks = secondsToTicks(p.recoverS);
+        this.oneTwoWindowTicks = secondsToTicks(p.oneTwoWindowS);
+        this.steering = p.separationWeight > 0 || p.avoidWeight > 0;
+        double rMax = 0;
+        for (double r : bp.radiusByPosition) {
+            rMax = Math.max(rMax, r);
+        }
+        this.maxRadius = rMax;
+    }
+
+    /** B-14 / B-17: the best leadership share among side {@code team}'s men on the field (0 with nobody). */
+    double bestLeadership(int team) {
+        double lead = 0;
+        for (int i = 0; i < cached; i++) {
+            if (side[i] == team && onField(i) && skill[i].leadership > lead) {
+                lead = skill[i].leadership;
+            }
+        }
+        return lead;
+    }
+
+    /** The shape knobs of side {@code team}'s current phase (S1-03). */
+    double[] knobs(int team) {
+        return knobs[phases[team].phase];
+    }
+
+    /**
+     * B-19 V8: the phase player i acts on (TeamPhase ordinal): the side's phase as the captain's relay brought it to
+     * him; the side's own with the voice layer off.
+     */
+    int phaseOf(int i) {
+        int sidePhase = phases[side[i]].phase;
+        return voice == null ? sidePhase : voice.phaseOf(i, sidePhase);
+    }
+
+    /** B-19 V8: the shape knobs of the phase player i acts on. */
+    double[] knobsOf(int i) {
+        return knobs[phaseOf(i)];
+    }
+
+    /** Player j's resolved brain profile (S1-07): from {@link BrainComponent#profile}, set by {@link #profiles}. */
+    BrainTuning tuning(int j) {
+        int k = brain[j].profile;
+        return k < 0 ? baseTuning : tunings[k];
+    }
+
+    /**
+     * S1-07: each man's brain profile from the line of the shape slot he plays now and his club's style (again when he
+     * changes slot); -1 (the engine defaults) off the field or when no profile serves him. Once per tick, no draws.
+     */
+    void profiles() {
+        BrainProfiles brains = p.brains;
+        for (int i = 0; i < cached; i++) {
+            TeamTacticsComponent tc = tactics[side[i]];
+            int k = body[i].slot;
+            int slot = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
+            brain[i].profile = slot == TeamTacticsComponent.NO_SLOT ? -1
+                    : brains.indexOf(tc.shape.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
+        }
+    }
+
+    /** B-06H IQ-07: player i's effective Football sense and band for this think, into {@link #senseEff}. */
+    void sense(int i) {
+        SkillComponent sk = skill[i];
+        if (!p.sense) {
+            senseEff = sk.sense;
+            senseBand = 2;
+            return;
+        }
+        senseEff = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.effective(sk.sense, athlete[i].reserve,
+                sk.condition, sk.concentration, p.senseConcentrationLoss);
+        senseBand = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.band(senseEff, p.senseLow, p.senseHigh);
+    }
+
+    /**
+     * B-11 heading readiness: whether player j heads a dropping ball at (x, y) rather than bring it down: the season's
+     * readiness ({@code RulesProfile#headingReadiness}) x {@link AiParams#headingReadinessScale} x his heading and his
+     * courage, lower with a wet heavy ball, a little higher in either box; willing at {@link AiParams#headWillAt}.
+     * Character, not a dice roll: the same man in the same spot always chooses the same.
+     */
+    boolean willHead(int j, double x, double y) {
+        SkillComponent sk = skill[j];
+        double u = world.params().rules.headingReadiness() * p.headingReadinessScale * (0.6 + 0.8 * sk.heading)
+                * (0.7 + 0.6 * sk.courage) * (1 - p.wetHeadingLoss * ball.saturation);
+        if (Math.abs(x) > hl - ap.penaltyAreaDepthM && Math.abs(y) < ap.penaltyAreaHalfWidthM) {
+            u += p.headBoxBonus;
+        }
+        return u >= p.headWillAt;
+    }
+
+    /**
+     * B-11: the height a cross or corner from a set piece comes in at, aimed at (tx, ty) by side {@code team}: header
+     * height when a man of the side who heads ({@link #willHead}) is within 6 m of it, lower when none is.
+     */
+    double crossZ(int team, double tx, double ty) {
+        if (!p.aerial) {
+            return 1.7;
+        }
+        for (int j = 0; j < cached; j++) {
+            if (side[j] == team && onField(j) && !athlete[j].isKeeper()
+                    && AiGeometry.dist(body[j].x, body[j].y, tx, ty) < 6 && willHead(j, tx, ty)) {
+                return p.crossHighZ;
+            }
+        }
+        return p.crossLowZ;
+    }
+
+    long secondsToTicks(double s) {
+        return Math.round(s * world.params().tickHz);
+    }
+
+    /**
+     * B-06H exit hysteresis: the head start, in seconds of time-to-ball, that player j has in the ranking because he
+     * is already going for the ball (ON_BALL until he plays it, or FIRST_DEFENDER). 0 with holds off.
+     */
+    double incumbentLead(int j) {
+        int r = brain[j].role;
+        if (r == Role.ON_BALL.ordinal()) {
+            return kicked(j) ? 0 : tuning(j).onBallLead;
+        }
+        return r == Role.FIRST_DEFENDER.ordinal() ? tuning(j).firstLead : 0;
+    }
+
+    /** Player j has played the ball since his current role began. */
+    boolean kicked(int j) {
+        return poss.lastTouchIndex == index[j] && poss.lastTouchTick >= brain[j].roleSince;
     }
 
     // ---- housekeeping ------------------------------------------------------------------------------------------------
@@ -162,7 +346,10 @@ final class AiContext {
 
     // ---- moving ------------------------------------------------------------------------------------------------------
 
-    /** Move toward (x, y) at up to {@code speed}, slowing on arrival; round a man lying in the way (E-21-PUSH). */
+    /**
+     * Move toward (x, y) at up to {@code speed}, slowing on arrival; round a man lying in the way (E-21-PUSH); B-07:
+     * steered off team-mates close by and round a man standing on his path ({@link #steer}).
+     */
     void go(int i, double x, double y, double speed) {
         BodyComponent b = body[i];
         double d = AiGeometry.dist(b.x, b.y, x, y);
@@ -174,14 +361,97 @@ final class AiContext {
         if (lyingCount > 0 && steerRound(i, x, y, d, s)) {
             return;
         }
+        if (steering && steer(i, x, y, d, s)) {
+            return;
+        }
         move[i].toward(b.x, b.y, x, y, s);
+    }
+
+    /**
+     * B-07 (FUT-03, option A): a small steering combiner before the move command. The wanted heading (unit, toward
+     * the target) plus separation from each team-mate closer than {@link AiParams#separationM} (away from him,
+     * stronger as they close, {@link AiParams#separationWeight}) plus a sidestep from the nearest man standing on the
+     * straight path within {@link AiParams#avoidLookM} and short of the target (team-mate or opponent; the man at the
+     * target itself is never avoided), {@link AiParams#avoidWeight}. Only off the ball: a target within
+     * {@link AiParams#steerFromBallM} of the ball (going for it, pressing, the man on it) runs straight. The sum is renormalised
+     * and played at the same pace: the main target keeps priority. True bodies (a reflex, as {@link #steerRound}); no
+     * draws, no allocation. True if it changed his heading.
+     */
+    private boolean steer(int i, double x, double y, double d, double speed) {
+        BodyComponent b = body[i];
+        double ux = (x - b.x) / d;
+        double uy = (y - b.y) / d;
+        double sx = 0;
+        double sy = 0;
+        double sepM = p.separationM;
+        double sep2 = sepM * sepM;
+        double look = Math.min(d, p.avoidLookM);
+        double bestT = AiGeometry.INF;
+        double bestCross = 0;
+        double bestClear = 0;
+        int team = side[i];
+        // only off the ball: going for the ball or the man on it, the contest is the point (the 1888 scrimmage)
+        double bdx = x - ball.x;
+        double bdy = y - ball.y;
+        if (bdx * bdx + bdy * bdy <= p.steerFromBallM * p.steerFromBallM) {
+            return false;
+        }
+        // beyond this nobody can be separated from or stepped round (|t| <= look and |cross| < clear)
+        double reach = Math.max(sepM, look + b.radius + maxRadius + p.avoidClearM);
+        double reach2 = reach * reach;
+        for (int j = 0; j < cached; j++) {
+            BodyComponent o = body[j];
+            double rx = o.x - b.x;
+            double ry = o.y - b.y;
+            double r2 = rx * rx + ry * ry;
+            if (r2 > reach2 || j == i || o.onGround() || injury[j] != null && injury[j].isOff()) {
+                continue; // far, himself, lying down (steerRound's) or gone off
+            }
+            if (side[j] == team && r2 < sep2 && r2 > 1e-12) {
+                double r = Math.sqrt(r2);
+                double w = (1 - r / sepM) / r; // unit away from him, times the closeness
+                sx -= rx * w;
+                sy -= ry * w;
+            }
+            double t = rx * ux + ry * uy;
+            if (t <= 0 || t > look || t >= bestT) {
+                continue;
+            }
+            double clear = b.radius + o.radius + p.avoidClearM;
+            if (t > d - clear) {
+                continue; // he stands at the target: the man he goes for
+            }
+            double cross = ux * ry - uy * rx; // > 0: he stands to the left of the line
+            if (cross >= clear || cross <= -clear) {
+                continue;
+            }
+            bestT = t;
+            bestCross = cross;
+            bestClear = clear;
+        }
+        double vx = ux + p.separationWeight * sx;
+        double vy = uy + p.separationWeight * sy;
+        if (bestT < AiGeometry.INF) {
+            double side = bestCross > 0 ? -1 : 1; // step to the side away from him: left normal is (-uy, ux)
+            double w = p.avoidWeight * (1 - bestT / (look + 1e-9)) * (1 - Math.abs(bestCross) / bestClear);
+            vx += -side * uy * w;
+            vy += side * ux * w;
+        } else if (sx == 0 && sy == 0) {
+            return false;
+        }
+        double n = Math.sqrt(vx * vx + vy * vy);
+        if (n < 1e-6 || vx * ux + vy * uy <= 0) {
+            return false; // never steered backwards off his target: keep the straight line
+        }
+        move[i].toward(b.x, b.y, b.x + vx / n * d, b.y + vy / n * d, speed);
+        return true;
     }
 
     /** The men on the ground this tick (knocked down, or injured off and not yet helped off). */
     void gatherLying() {
         lyingCount = 0;
         for (int j = 0; j < cached; j++) {
-            if (body[j].isDown() || injury[j] != null && injury[j].liesOnField()) {
+            if (body[j].onGround() || injury[j] != null && injury[j].liesOnField()) {
                 lying[lyingCount++] = j;
             }
         }
@@ -236,9 +506,11 @@ final class AiContext {
         return a.stamina < 0.2 ? 0.8 * a.topSpeed : a.topSpeed;
     }
 
+    /** Cruising pace: falls as the match reserve empties; B-14: a determined man keeps more of it. */
     double cruise(int i) {
         AthleteComponent a = athlete[i];
-        return a.topSpeed * cruiseShare * (0.75 + 0.25 * a.reserve);
+        double loss = 0.25 * (1 - a.reserve) * (1 - p.determinationPaceGain * (skill[i].determination - 0.5));
+        return a.topSpeed * cruiseShare * (1 - loss);
     }
 
     // ---- small helpers -----------------------------------------------------------------------------------------------
@@ -272,16 +544,20 @@ final class AiContext {
 
     // ---- cache -------------------------------------------------------------------------------------------------------
 
-    void cache(ImmutableArray<Entity> players, ImmutableArray<Entity> teams) {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        injury = new InjuryComponent[n];
-        move = new MoveCommand[n];
-        act = new ActionCommand[n];
-        skill = new SkillComponent[n];
-        perception = new PerceptionComponent[n];
+    /** A-09: the components come from the perceivers' shared roster slice; only the AI's own state is built here. */
+    void cache(MatchRoster.Slice players, ImmutableArray<Entity> teams) {
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        injury = players.injury;
+        move = players.move;
+        act = players.action;
+        skill = players.skill;
+        perception = players.perception;
+        brain = new BrainComponent[n];
         whims = new RandomSource[n];
+        btRng = new RandomSource[n];
+        rankSeed = new long[n];
         judgedSnapshot = new long[n];
         java.util.Arrays.fill(judgedSnapshot, -1);
         believesOffside = new boolean[n];
@@ -293,25 +569,22 @@ final class AiContext {
         for (int t = 0; t < 2; t++) {
             java.util.Arrays.fill(member[t], -1);
             tactics[t] = null;
+            phases[t] = null;
         }
         for (int t = 0; t < teams.size(); t++) {
             TeamTacticsComponent tc = tacticsMap.get(teams.get(t));
             tactics[tc.team.ordinal()] = tc;
+            TeamPhaseComponent ph = phaseMap.get(teams.get(t));
+            phases[tc.team.ordinal()] = ph != null ? ph : new TeamPhaseComponent(tc.team.ordinal());
         }
         for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            injury[i] = injuryMap.get(e);
-            move[i] = moveMap.get(e);
-            act[i] = actMap.get(e);
-            SkillComponent s = skillMap.get(e);
-            skill[i] = s != null ? s : SkillComponent.AVERAGE;
-            perception[i] = perceptionMap.get(e);
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
+            BrainComponent br = players.brain[i];
+            brain[i] = br != null ? br : new BrainComponent();
+            index[i] = players.index[i];
             side[i] = body[i].team.ordinal();
             whims[i] = world.random().fork("ai:decision:" + index[i]);
+            btRng[i] = world.random().fork("ai:bt:" + index[i]);
+            rankSeed[i] = world.random().fork("ai:rank:" + index[i]).getSeed();
             if (athlete[i] == null || move[i] == null || act[i] == null) {
                 throw new IllegalStateException("an AI player needs athlete, move and action components");
             }

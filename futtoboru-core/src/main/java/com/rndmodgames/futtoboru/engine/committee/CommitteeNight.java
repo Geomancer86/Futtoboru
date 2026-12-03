@@ -122,13 +122,22 @@ public final class CommitteeNight {
         if (random.fork(streamName(club.getId(), matchKey)).nextDouble() >= rate) {
             return null;
         }
-        return bestChange(club, sheet, rules.get(MIN_GAIN));
+        // RES-01: a man on the player's second-eleven sheet that day is not the first eleven's to take
+        return bestChange(club, sheet, rules.get(MIN_GAIN),
+                com.rndmodgames.futtoboru.engine.team.SecondEleven.chosenOn(club,
+                        day != null ? day.toLocalDate() : null));
     }
 
     /** The place where a fit man off the sheet beats the named man by most (at least {@code minGain}), or null. */
     static CommitteeChange bestChange(Club club, TeamSheet sheet, double minGain) {
+        return bestChange(club, sheet, minGain, java.util.Set.of());
+    }
+
+    /** As {@link #bestChange(Club, TeamSheet, double)} without the men in {@code kept} (RES-01: the second eleven). */
+    static CommitteeChange bestChange(Club club, TeamSheet sheet, double minGain, java.util.Set<Long> kept) {
         Map<Long, Player> squad = TeamSheets.squadById(club);
-        List<Player> fit = TeamSheets.available(club);
+        List<Player> fit = new java.util.ArrayList<>(TeamSheets.available(club));
+        fit.removeIf(p -> kept.contains(p.getId()));
         double bestGain = minGain;
         CommitteeChange best = null;
         for (int s = 0; s < TeamShape.SLOTS; s++) {

@@ -34,6 +34,7 @@ public final class ViewFrame implements FrameContext {
     private PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
     private PitchArt.Style pitchStyle = PitchArt.Style.of1888();
     private long groundSeed = DEFAULT_COSMETIC_SEED;
+    private com.rndmodgames.futtoboru.match.ecs.PatchPitch patches;
     private ActorSprites sprites = ActorSprites.NONE;
     private ViewCamera viewCamera = new ViewCamera(pitch);
     private ViewArt art;
@@ -45,12 +46,17 @@ public final class ViewFrame implements FrameContext {
     private double matchSpeed = 1;
     private boolean paused;
     private boolean replaying;
+    private boolean plate;
     private double wetness;
+    private double windX = Double.NaN;
+    private double windY = Double.NaN;
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
+    private String place;
+    private double groundBearing = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
     private GroundStands.Layout stands;
@@ -65,6 +71,11 @@ public final class ViewFrame implements FrameContext {
     private boolean fullTime;
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
+    private final double[] tossEra = { 1, 0, 0 };
+    private AtmosphereContext atmosphere;
+    private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
+    private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -82,6 +93,8 @@ public final class ViewFrame implements FrameContext {
     private PostMatchScene outro;
     private HalfTimeScene halfTime;
     private final GoalCelebration celebration;
+    private boolean exhibition;
+    private com.rndmodgames.futtoboru.data.ExhibitionPlan plan;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -181,6 +194,15 @@ public final class ViewFrame implements FrameContext {
         this.replaying = replaying;
     }
 
+    /** D-10: whether the goal replay's plate (sepia, newsprint frame) is on; false for live play and lead-in clips. */
+    public boolean plate() {
+        return plate;
+    }
+
+    void setPlate(boolean plate) {
+        this.plate = plate;
+    }
+
     void setPaused(boolean paused) {
         this.paused = paused;
     }
@@ -192,6 +214,20 @@ public final class ViewFrame implements FrameContext {
 
     public void setWetness(double wetness) {
         this.wetness = wetness;
+    }
+
+    /** FUT-03 C-12: the air over the ground this frame, m/s (the sim's ball wind, read only); NaN until set. */
+    public double windX() {
+        return windX;
+    }
+
+    public double windY() {
+        return windY;
+    }
+
+    public void setWind(double windX, double windY) {
+        this.windX = windX;
+        this.windY = windY;
     }
 
     /** Ground surface this frame (the match's {@code PitchConditions} at the centre spot; picks snow vs rain). */
@@ -223,6 +259,15 @@ public final class ViewFrame implements FrameContext {
         this.kickOff = kickOff;
         this.latitude = latitude;
         this.longitude = longitude;
+    }
+
+    /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
+    public String place() {
+        return place;
+    }
+
+    public void setPlace(String clubDataId) {
+        this.place = clubDataId;
     }
 
     /** Length of one simulation tick (velocities from two captured positions). */
@@ -352,6 +397,47 @@ public final class ViewFrame implements FrameContext {
         return Double.isNaN(whistleAt) ? Double.NaN : viewSeconds - whistleAt;
     }
 
+    /**
+     * C-09: the era's gate of what the crowd throws at a goal, 0..1 (AtmosphereEra rows goal-toss-hats, -sticks,
+     * -handkerchiefs for the match's day). {@code kind}: 0 hats, 1 sticks and umbrellas, 2 handkerchiefs. Hats only,
+     * until a match feeds {@link #setTossEra}.
+     */
+    public double tossShare(int kind) {
+        return tossEra[kind];
+    }
+
+    /** FUT-03 D-15: whether the goals have nets on the match's day (none before 1891-92). */
+    public boolean nets() {
+        return nets;
+    }
+
+    public void setNets(boolean nets) {
+        this.nets = nets;
+    }
+
+    public void setTossEra(double hats, double sticks, double handkerchiefs) {
+        tossEra[0] = hats;
+        tossEra[1] = sticks;
+        tossEra[2] = handkerchiefs;
+    }
+
+    /**
+     * E-02/E-03: what the era gate needs to know about this match and the table to ask; null until the match screen
+     * feeds them (every era-gated atmosphere look then stays off, default deny).
+     */
+    public AtmosphereContext atmosphere() {
+        return atmosphere;
+    }
+
+    public AtmosphereEra atmosphereEra() {
+        return atmosphereEra;
+    }
+
+    public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
+        this.atmosphere = atmosphere;
+        this.atmosphereEra = era == null ? AtmosphereEra.EMPTY : era;
+    }
+
     /** CROWD-MOMENTS: a cup final or semi-final (the winners' crowd runs on at the final whistle). */
     public boolean cupClimax() {
         return cupClimax;
@@ -359,6 +445,29 @@ public final class ViewFrame implements FrameContext {
 
     public void setCupClimax(boolean cupClimax) {
         this.cupClimax = cupClimax;
+    }
+
+    /** C-04 / E-05: the match is a lamp-lit exhibition night; only then do lamps stand on the pitch. */
+    public boolean exhibition() {
+        return exhibition;
+    }
+
+    public void setExhibition(boolean exhibition) {
+        this.exhibition = exhibition;
+        if (!exhibition) {
+            plan = null;
+        }
+    }
+
+    /** C-05: the lamp plan of the night (null on a normal match, or an exhibition with no plan: the default lamps). */
+    public com.rndmodgames.futtoboru.data.ExhibitionPlan exhibitionPlan() {
+        return plan;
+    }
+
+    /** Sets the plan and so the exhibition flag (a null plan clears both). */
+    public void setExhibitionPlan(com.rndmodgames.futtoboru.data.ExhibitionPlan plan) {
+        this.plan = plan;
+        this.exhibition = plan != null;
     }
 
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
@@ -406,6 +515,27 @@ public final class ViewFrame implements FrameContext {
     /** Where the name labels get their words; null (the default) draws none. */
     public ActorLabels.Names names() {
         return names;
+    }
+
+    /** B-19 V5: the simulation's voices (what was said), null when none. */
+    private com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices;
+    /** B-19 V5: bundle lookup for the speech lines ({@code voice_<kind>_<n>}), null (the default) draws none. */
+    private java.util.function.UnaryOperator<String> voiceWords;
+
+    public com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices() {
+        return voices;
+    }
+
+    public void setVoices(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices) {
+        this.voices = voices;
+    }
+
+    public java.util.function.UnaryOperator<String> voiceWords() {
+        return voiceWords;
+    }
+
+    public void setVoiceWords(java.util.function.UnaryOperator<String> voiceWords) {
+        this.voiceWords = voiceWords;
     }
 
     public void setNames(ActorLabels.Names names) {
@@ -500,9 +630,40 @@ public final class ViewFrame implements FrameContext {
         disposeArt();
     }
 
+    /**
+     * A-10: the sim's patched ground for this match (read only; {@code null} on a firm day or a bare world), set each
+     * frame by {@link MatchViewer}. The patch cells are drawn from it and the viewer's own mud is seeded from the same
+     * ground ({@link #mudSeed()}).
+     */
+    public com.rndmodgames.futtoboru.match.ecs.PatchPitch patches() {
+        return patches;
+    }
+
+    public void setPatches(com.rndmodgames.futtoboru.match.ecs.PatchPitch patches) {
+        this.patches = patches;
+    }
+
+    /** The seed of the mud and puddles: the sim's ground seed when the match has patches, else {@link #groundSeed()}. */
+    public long mudSeed() {
+        return patches != null ? patches.groundSeed() : groundSeed;
+    }
+
     /** Seed of the ground's look (mud patches repeat from it). */
     public long groundSeed() {
         return groundSeed;
+    }
+
+    /**
+     * FUT-03 C-02: compass bearing (degrees clockwise from north) of the pitch's +x axis, for the sun's shadows. No
+     * ground stores one yet, so it is hashed from {@link #groundSeed()} ({@link CastShadow#groundBearing}, placeholder).
+     */
+    public double groundBearing() {
+        return Double.isNaN(groundBearing) ? CastShadow.groundBearing(groundSeed) : groundBearing;
+    }
+
+    /** Sets the ground's bearing from data; NaN goes back to the hashed placeholder. */
+    public void setGroundBearing(double degrees) {
+        this.groundBearing = degrees;
     }
 
     public PitchArt.Style pitchStyle() {

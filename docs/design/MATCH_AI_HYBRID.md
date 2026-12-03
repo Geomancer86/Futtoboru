@@ -247,6 +247,19 @@ law allows (`rushingOut` sets range, `areaPositioning` depth off his line).
 The trees for kick-off and throw-in first reproduce today's logic (S2-03) so the runner is proven before the routines
 change anything.
 
+**Shipped (AI-S2, `ecs-0.31`).** `match/ecs/ai/bt/` (`BtLeaves` registry, `BtCompiler`, `BtRunner` with parent links,
+`BtLibrary` reading every `engine/trees/*.json` the core `pack.json` lists); `SetPieceRole` is the leaf host. Ten trees:
+`kick_off`, `throw_in` (S2-03 plays the pre-tree match bit for bit when the throw-in names no taker rating),
+`goal_kick`, `corner_for`/`corner_against`, `free_kick_for`/`free_kick_against`, `penalty_for`/`penalty_against`,
+`keeper_1888`. As built: `when.restart` uses the `RestartType` names; positions are `[out, across]` (metres out from
+the goal line the side attacks, or defends for an `against` tree; across with + toward the ball's flank); a `wait`
+that reaches `maxS` succeeds; a tree that fails (an era gate off) hands the man to the built-in routine for that
+think, one that succeeds starts over at his next think while the ball is dead. Extra leaves beyond the sketch:
+`take:kickOff|throwIn` (the built-in routine), `kick:<aim>`, `crossTo`, `holdShape`, `zone`, `goalDirect`,
+`isKeeper`, keeper `opponentClose`/`spaceAhead`/`bouncesBelow`/`bounce`/`release`/`releaseNow`. S2-08 (the long-ball
+rush in his own half) is Java in `KeeperRole`, on while the keeper may handle in his own half and a keeper tree is
+loaded. Numbers in `AiParams` (stage 2 block) are placeholders for CAL-C.
+
 ## 6. GOAP short plans (stage 3, with B-09)
 
 Port of DarkBlade's `Planner` (forward A*, heuristic = goal symbols still missing, ties by action order then
@@ -305,6 +318,36 @@ plan is dropped when: possession is lost, the partner leaves the board or the fi
 support-spot grid instead of raw positions, and `RECEIVE` partners run to the chosen spot. Dribbling sides keep their
 backers-up and use one spot.
 
+**Shipped (AI-S3, `ecs-0.32`).** `match/ecs/ai/plan/` (`Planner`: node pool 128, heap by (f, g, insertion), closed
+table 256 with a generation stamp, depth <= 3; `FootballActions`: symbols, the 11 actions, plan masks from the
+profiles' `plans`; `PlanBoard` on `TeamPhaseComponent`: 2 slots, the token, counters) and `ai/PlanRole` (sensing,
+scheduler, bonus, invalidation). As built: the goal `CHANCE` is also set by a pass to feet facing upfield and by a
+returned one-two; `SHOOT` is never planned (the shot is utility's and breaks a plan); only plans of 2-3 steps are kept
+(a one-step plan is utility's own pick); planners are the man on the ball or the ball coming to him, rank <=
+`planMaxRank` (2); a man with no plan re-plans at his review period; a partner (`RECEIVE`) runs to his spot
+(`planTx/planTy`), the one-two giver to the space 12 m ahead for `planRunS`. Counters `PlanBoard.plans` (planner runs),
+`made`, `madeBy[]`, `done[]` (hashed); the bench prints planner runs a match. Numbers in `AiParams` (stage 3 and
+sense blocks) are placeholders for CAL-C.
+
+**Shipped (ENG-TEAM1, `ecs-0.33`): S3-07 and B-08 to B-11.** `ai/SupportSpots` (B-09): once a tick each side tracks
+its man on the ball and since when; while it has confirmed possession it rebuilds its spots every `spotEveryS` from
+the shared lagged snapshot: a 7 x 7 grid ahead of the ball kept onside, scored by pass safety (a race) x a passing
+distance, openness, progress, a shot and (combination) the wing triangle; the best three (one for a dribbling side,
+whose backers-up stay) go to the nearest forwards, who keep a spot that moves less than `spotKeepM`. Spots, kinds, men,
+carrier and rusher live on `TeamPhaseComponent` (hashed). Runs in behind fire on the carrier facing upfield and his
+time on the ball (scaled by sense), at most `maxRunners` a side; no coin. S3-07: with live spots `MATE_SHORT_OPEN`,
+`MATE_RETURN_READY` and `CUTBACK_MATE` read only the spot men, at their spots, and a plan partner runs to his spot.
+B-10: wide in the last third the spots are the near and far post plus one forward sent to rush the keeper (charges him
+as he gathers or holds; from 1892 only while he plays it); the crosser scores near post, far post and a low ball across
+by who is and will be there, defenders and the keeper. B-11: the man going for an aerial ball walks its arc for the
+first point he can reach and play it (head if willing by `RulesProfile.headingReadiness` x heading x courage, less wet;
+chest as it drops; feet), arms the header or the chest control there; `ActionSystem` reaches the chest band for a
+dropping ball and decides a header contest by jump reach; crosses and set-piece crosses come in lower when nobody near
+the target heads. B-08: `ai/UnitDefence` assigns marking duties from the `marking` block of `brains.json` (wing halves
+on the wingers, centre half on the centre forward, backs on the inside forwards, placeholder for lane T); the first
+defender jockeys goal-side unless his commit score (base, tackling, a covering mate) says go in; the cover man holds
+the ball-goal line. All new numbers are `AiParams` / `ActionParams` placeholders for the wave's CAL pass.
+
 ## 7. Football sense in the engine
 
 `SkillComponent.sense` is the attribute on the unit scale (same `unit` mapping as the other skills, 3..23 -> 0..1).
@@ -340,6 +383,15 @@ senseEff   = sense * focus
 
 Sense never changes the physics of a kick or a touch: technique still does that. It changes what he sees, when, and
 what he chooses.
+
+**Shipped (AI-S3, `ecs-0.32`).** IQ-06: `footballIq` is the twentieth `Traits` rating (`AthleteInputs.footballIq()`,
+`SkillComponent.sense`, hashed with the kick-off `condition`); the adapter reads `Player.footballIq` or derives it;
+engine snapshot `S4:` (an `S3:` snapshot derives it from its saved perception, positioning, teamwork, concentration).
+IQ-07 noise multiplier as built: 1.5 at 0, 1.0 at 0.5 (the average man reads as before), 0.75 at 1, linear each side.
+IQ-08 extra ticks round half down (+1 for the fresh average man). IQ-09 options seen in `OnBallRole.markSeen`; era
+simplicity on dribble, clear and lofted passes over 30 m (`eraSimplicity` 1.0 until the E-02 era table). IQ-10 ball pull
+in `OffBallRole.defend`; reviews gate changes between `MARK`, `SHAPE` and `RECOVER` only. IQ-11 depth 0/2/3 and
+`partnerMinSense`. `AiParams.sense` / `AiParams.plans` switch each part off.
 
 ## 8. Determinism
 

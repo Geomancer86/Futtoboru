@@ -83,6 +83,30 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return restartLaws.goalDirectFromGoalKick();
     }
 
+    /**
+     * B-13: how near the ball the other side may stand at a free kick or corner, yards: six until 1913, ten after
+     * (IFAB 1913; M).
+     */
+    public double restartDistanceYd() {
+        return seasonStartYear >= 1913 ? 10 : 6;
+    }
+
+    /**
+     * B-11 heading readiness (FUT-03 "team and era"): how ready the men of the season are to head a dropping ball
+     * rather than bring it down with foot or chest, 0..1. Heading was a minority skill in 1888 and grew through the
+     * 1890s: 0.45 in 1888-89 rising 0.03 a season to 0.85 (E, placeholder D30: lane T researches how common heading was
+     * by 1888 and by 1900).
+     */
+    public double headingReadiness() {
+        double r = 0.45 + 0.03 * (seasonStartYear - 1888);
+        return r < 0.45 ? 0.45 : r > 0.85 ? 0.85 : r;
+    }
+
+    /** B-12: the keeper may handle anywhere in his own half (until 1912). */
+    public boolean keeperHandsOwnHalf() {
+        return keeperHandling == KeeperHandling.OWN_HALF;
+    }
+
     /** Whether a player can be offside from {@code type} (throw-in until 1920; never from a corner or goal kick). */
     public boolean offsideFrom(RestartType type) {
         return restartLaws.offsideFrom(type);

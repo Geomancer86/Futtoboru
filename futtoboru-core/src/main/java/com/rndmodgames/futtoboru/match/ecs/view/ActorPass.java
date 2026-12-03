@@ -87,7 +87,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private int[] kinds = new int[64];
     private int[] refs = new int[64];
     private int[] kits = new int[64];
+    /** FUT-03 C-01: the frame chosen for each ACTOR entry this frame (a copy; null = placeholder), and its direction. */
+    private ActorSprites.Frame[] frames = new ActorSprites.Frame[64];
+    private boolean[] hasFrame = new boolean[64];
+    private int[] directions = new int[64];
     private int count;
+    private boolean prepared;
 
     public ActorPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_ACTORS);
@@ -98,18 +103,18 @@ public final class ActorPass extends EntitySystem implements DrawPass {
 
     @Override
     public void draw(FrameContext frame) {
-        collect();
+        prepare();
+        prepared = false; // the next frame sorts and chooses again
         if (!view.draws()) {
             return;
         }
         ViewArt art = view.art();
-        art.sprites().begin(view);
         Batch batch = view.batch();
         batch.begin();
         for (int i = 0; i < sort.size(); i++) {
             int e = sort.order(i);
             switch (kinds[e]) {
-                case ACTOR -> actor(batch, art, interpolation.get(refs[e]), kits[e]);
+                case ACTOR -> actor(batch, art, e);
                 case BALL -> ball(batch, art, interpolation.get(refs[e]));
                 case POST -> post(batch, art.white(), refs[e]);
                 case TRAINER -> trainer(batch, art, refs[e]);
@@ -118,6 +123,44 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         }
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * FUT-03 C-01 (the pose hoist): sorts this frame's entries and chooses each man's frame once, before any pass of
+     * the frame needs it. {@link ShadowPass} calls it to throw the same silhouette that {@link #draw} then draws (the
+     * chooser keeps facing state, so it must not run twice a frame). Idempotent until this pass draws. Headless (no
+     * batch) it only sorts: frames need the art.
+     */
+    public void prepare() {
+        if (prepared) {
+            return;
+        }
+        collect();
+        prepared = true;
+        if (!view.draws()) {
+            return;
+        }
+        ViewArt art = view.art();
+        art.sprites().begin(view);
+        ViewCamera cam = view.viewCamera();
+        for (int e = 0; e < count; e++) {
+            hasFrame[e] = false;
+            if (kinds[e] != ACTOR) {
+                continue;
+            }
+            ViewTransform t = interpolation.get(refs[e]);
+            ActorSprites.Pose p = pose(t, ids.get(t.entity), kits[e], cam.scale(t.y));
+            ActorSprites.Frame chosen = art.sprites().actor(p);
+            if (chosen != null) {
+                if (frames[e] == null) {
+                    frames[e] = new ActorSprites.Frame();
+                }
+                frames[e].copyFrom(chosen);
+                hasFrame[e] = true;
+            } else {
+                directions[e] = IndexActorSprites.direction(p);
+            }
+        }
     }
 
     /** Sorts this frame's entries back to front. */
@@ -390,6 +433,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             kinds = java.util.Arrays.copyOf(kinds, count * 2);
             refs = java.util.Arrays.copyOf(refs, count * 2);
             kits = java.util.Arrays.copyOf(kits, count * 2);
+            frames = java.util.Arrays.copyOf(frames, count * 2);
+            hasFrame = java.util.Arrays.copyOf(hasFrame, count * 2);
+            directions = java.util.Arrays.copyOf(directions, count * 2);
         }
         kinds[count] = kind;
         refs[count] = ref;
@@ -413,19 +459,19 @@ public final class ActorPass extends EntitySystem implements DrawPass {
 
     // ---- drawing --------------------------------------------------------------------------------------------------
 
-    private void actor(Batch batch, ViewArt art, ViewTransform t, int kit) {
+    private void actor(Batch batch, ViewArt art, int e) {
+        ViewTransform t = interpolation.get(refs[e]);
+        int kit = kits[e];
         IdentityComponent id = ids.get(t.entity);
         ViewCamera cam = view.viewCamera();
         double scale = cam.scale(t.y);
-        ActorSprites.Pose p = pose(t, id, kit, scale);
         double sx = cam.screenX(t.x, t.y);
         double sy = cam.screenY(t.y, Math.max(0, t.z));
-        ActorSprites.Frame sprite = art.sprites().actor(p);
-        if (sprite != null) {
-            drawFrame(batch, sprite, sx, sy, p.magnification);
+        if (hasFrame[e]) {
+            drawFrame(batch, frames[e], sx, sy, cam.magnification());
             return;
         }
-        int direction = IndexActorSprites.direction(p);
+        int direction = directions[e];
         int step = (int) Math.floor((t.x + t.y) * 2.5);
         placeholder(batch, art.white(), id.role, kit, Math.round(sx), Math.round(sy), scale, direction, step);
     }
@@ -505,14 +551,26 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.cueAge = cues.age(id.index, view.viewSeconds());
             p.cueHeading = cues.heading(id.index);
             p.stumble = !p.down && body.stumbleTicks > 0;
+            p.diving = body.diveTicks > 0;
+            p.dived = body.diveTicks <= 0 && body.diveRecoverTicks > 0;
             ActionCommand armed = actionCommands.get(t.entity);
             if (armed != null && ballView != null) {
                 double dx = ballView.x - t.x;
                 double dy = ballView.y - t.y;
-                p.windup = PoseCues.windup(armed.intent, armed.result == ActionCommand.RESULT_PENDING,
-                        Math.sqrt(dx * dx + dy * dy));
+                double dist = Math.sqrt(dx * dx + dy * dy);
+                boolean pending = armed.result == ActionCommand.RESULT_PENDING;
+                p.windup = PoseCues.windup(armed.intent, pending, dist);
+                p.anticipation = PoseCues.anticipation(armed.intent, pending, dist);
             }
-            p.celebrate = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
+            if (id.index == 0 && ballView != null && p.anticipation == PoseCues.Anticipation.NONE) {
+                BallComponent flight = balls.get(ballView.entity);
+                PossessionComponent own = possessions.get(ballView.entity);
+                if (flight != null && PoseCues.keeperSet(t.x, t.y, ballView.x, ballView.y, flight.vx, flight.vy,
+                        own != null && own.held)) {
+                    p.anticipation = PoseCues.Anticipation.KEEPER_SET;
+                }
+            }
+            p.arms = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
             p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
             PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
             p.holding = poss != null && poss.held && poss.holderIndex == id.index;
@@ -686,6 +744,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         float w = post[2];
         float top = post[3];
         ViewColors.set(batch, FRAME_PAINT, 1f);
+        if (k % 2 == 1 && view.nets()) {
+            net(batch, white, k);
+        }
+        ViewColors.set(batch, FRAME_PAINT, 1f);
         batch.draw(white, x, bottom, w, top - bottom);
         if (k % 2 == 0) {
             // the near post carries the crossbar back to the far post's top
@@ -712,6 +774,64 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         float x = (float) Math.floor(cam.screenX(gx, footY) - w / 2f + 0.5f);
         float top = (float) Math.round(cam.screenY(gy, barTop));
         return new float[] { x, bottom, w, top };
+    }
+
+    private static final int NET_PAINT = 0xD8D4C4;
+    private static final int NET_COLS = 8;
+    private static final int NET_ROWS = 5;
+    private static final int NET_STEPS = 6;
+
+    /**
+     * FUT-03 D-15: the net of the goal at the end {@code k} belongs to, drawn once (with its far post, so the men in the
+     * goalmouth and the near post and bar come over it): a slack mesh behind the frame, ripple and all.
+     */
+    private void net(Batch batch, TextureRegion white, int k) {
+        PitchGeometry p = view.pitch();
+        ViewCamera cam = view.viewCamera();
+        double sign = k < 2 ? -1 : 1;
+        double gx = sign * p.halfLength();
+        double hw = p.postCentreY();
+        double bar = p.crossbarUndersideZ();
+        GoalMoment gm = view.moment();
+        double age = Math.signum(gm.goalX()) == sign ? gm.secondsSince(view.viewSeconds()) : Double.NaN;
+        double y0 = Math.max(-hw, Math.min(hw, gm.goalY()));
+        ViewColors.set(batch, NET_PAINT, 0.55f);
+        for (int c = 0; c <= NET_COLS; c++) {
+            double y = -hw + 2 * hw * c / NET_COLS;
+            strand(batch, white, cam, gx, sign, new double[] { 1, y, 0, 1, y, 1 }, bar, age, y0); // up the back
+            strand(batch, white, cam, gx, sign, new double[] { 0, y, 1, 1, y, 1 }, bar, age, y0); // over the top
+        }
+        for (int r = 0; r <= NET_ROWS; r++) {
+            double zf = (double) r / NET_ROWS;
+            strand(batch, white, cam, gx, sign, new double[] { 1, -hw, zf, 1, hw, zf }, bar, age, y0); // across the back
+            strand(batch, white, cam, gx, sign, new double[] { 0, -hw, zf, 1, -hw, zf }, bar, age, y0); // near side
+            strand(batch, white, cam, gx, sign, new double[] { 0, hw, zf, 1, hw, zf }, bar, age, y0); // far side
+        }
+        ViewColors.white(batch);
+    }
+
+    /**
+     * One strand of the net, {@code {frac, y, zFrac}} at each end, sampled so the bulge bends it ({@link GoalNet}).
+     */
+    private void strand(Batch batch, TextureRegion white, ViewCamera cam, double gx, double sign, double[] ends,
+            double bar, double age, double y0) {
+        double px = 0;
+        double py = 0;
+        for (int s = 0; s <= NET_STEPS; s++) {
+            double t = (double) s / NET_STEPS;
+            double frac = ends[0] + (ends[3] - ends[0]) * t;
+            double y = ends[1] + (ends[4] - ends[1]) * t;
+            double zf = ends[2] + (ends[5] - ends[2]) * t;
+            double z = GoalNet.heightAt(frac, zf, bar);
+            double x = gx + sign * GoalNet.depthAt(frac, age, y, z, y0);
+            double sx = cam.screenX(x, y);
+            double sy = cam.screenY(y, z);
+            if (s > 0) {
+                line(batch, white, (float) px, (float) py, (float) sx, (float) sy, 1);
+            }
+            px = sx;
+            py = sy;
+        }
     }
 
     /** A pixel line (Bresenham) of square dots {@code size} wide. */
@@ -763,6 +883,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     // ---- inspection -------------------------------------------------------------------------------------------------
 
     /** Entries sorted in the last frame. */
+    /** FUT-03 C-01: the frame {@link #prepare} chose for the entry drawn in place {@code i} (null: placeholder or not an actor). */
+    public ActorSprites.Frame frameAt(int i) {
+        int e = sort.order(i);
+        return kinds[e] == ACTOR && hasFrame[e] ? frames[e] : null;
+    }
+
     public int size() {
         return sort.size();
     }

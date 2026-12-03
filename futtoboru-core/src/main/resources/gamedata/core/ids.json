@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1168,
+  "next": 1191,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1109,6 +1109,31 @@
       "fa-kind-abusive": 1160,
       "fa-kind-rough": 1161,
       "fa-club-fine": 1162
+    },
+    "finance-rule": {
+      "ground-upkeep-share": 1168,
+      "pitch-upkeep-share": 1169,
+      "default-ground-value": 1170,
+      "default-ground-capacity": 1171,
+      "kit-min": 1172,
+      "kit-max": 1173,
+      "trainer-min": 1174,
+      "trainer-max": 1175,
+      "groundsman-min": 1176,
+      "groundsman-max": 1177,
+      "capacity-per-groundsman": 1178,
+      "secretary-wage": 1179,
+      "close-season-admin": 1180,
+      "admin-min": 1181,
+      "admin-max": 1182,
+      "medical-min": 1183,
+      "medical-max": 1184,
+      "insurance-min": 1185,
+      "insurance-max": 1186,
+      "training-min": 1187,
+      "training-max": 1188,
+      "entertainment-min": 1189,
+      "entertainment-max": 1190
     },
     "advice-rule": {
       "form-good-from": 1112,

@@ -33,10 +33,11 @@ public class StoredStatsTests extends BaseTest {
         assertEquals(100, stored.value(MatchStats.Row.POSSESSION, true) + stored.value(MatchStats.Row.POSSESSION, false));
         assertTrue(stored.value(MatchStats.Row.CORNERS, true) >= 0, "corners are counted live, not a dash");
 
-        // the unwatched path (same seed, same clock: E-19d) stores the same
+        // the unwatched path (same seed, same clock: E-19d; CAL-WATCHED: the data's watched clock with its tuning)
+        // stores the same
         EngineTestWorld world2 = new EngineTestWorld(application, 4);
         MatchSimulator sim2 = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter(
-                new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(), TickProfiles.full()));
+                new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(), TickProfiles.loadDefault().watchedEverywhere()));
         MatchResultRecorder recorder = new MatchResultRecorder(application, world2.engine.getMessageManager());
         Match match2 = world2.leagueMatch(world2.club(0), world2.club(1));
         assertTrue(recorder.play(match2, sim2));

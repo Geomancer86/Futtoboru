@@ -61,6 +61,13 @@ public final class PhysicsParams {
      * (band 4.45 +- 0.25), so it starts at 0.35.
      */
     public double windDriftShare = 0.35;
+    /**
+     * A-10 wind (FUT-03, option C, wind first): slow gusts on top of the day's wind. The speed the ball feels is the
+     * base times {@code 1 + windGustShare * (0.6 sin(2 pi t / windGustPeriodAS + a) + 0.4 sin(2 pi t / windGustPeriodBS
+     * + b))}, the phases drawn once on the match's {@code "weather"} fork. The kicker allows for the day's wind (the
+     * launch solver flies it), not for the gust. Placeholder (D30): 0 turns gusts off.
+     */
+    public double windGustShare = 0.3, windGustPeriodAS = 19, windGustPeriodBS = 53;
 
     // ---- ball (BKP §1) -------------------------------------------------------------------------------------------
 
@@ -158,6 +165,12 @@ public final class PhysicsParams {
     /** Officials' placement, perception and partisanship; appeal and restart tuning. */
     public LawsParams laws = new LawsParams();
 
+    // ---- voices on the pitch (B-19, MATCH_VOICES) --------------------------------------------------------------------
+
+    /** Shouts, hearing in the crowd's noise, the captain's relay, appeals heard and the crowd's pressure, bench orders. */
+    public com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams voice =
+            new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams();
+
     /** The parameters of a surface. */
     public SurfaceParams surface(Surface s) {
         switch (s) {
@@ -210,6 +223,8 @@ public final class PhysicsParams {
         p.action.laceStrikeShare = era.getDouble("ball.laceStrikeShare");
         p.body = shallow(body, new BodyParams());
         p.body.shinPadInjuryScale = era.getDouble("kit.shinPadInjuryScale");
+        p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
+        p.voice.benchOrders = era.getInt("rules.benchOrders"); // B-19 V9: what the bench may order in play
         return p.validate();
     }
 
@@ -241,6 +256,7 @@ public final class PhysicsParams {
         p.action = shallow(action, new ActionParams());
         p.ai = shallow(ai, new AiParams());
         p.laws = shallow(laws, new LawsParams());
+        p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
         for (java.util.Map.Entry<String, Double> e : tuning.entrySet()) {
             set(p, e.getKey(), e.getValue());
         }
@@ -321,6 +337,7 @@ public final class PhysicsParams {
         require(thinksPerCycle > 0 && thinksPerCycle <= thinkEveryTicks, "thinks per cycle");
         require(gravity > 0 && airDensity >= 0, "gravity/air");
         require(windDriftShare >= 0 && windDriftShare <= 1, "wind drift share");
+        require(windGustShare >= 0 && windGustShare < 1 && windGustPeriodAS > 0 && windGustPeriodBS > 0, "wind gusts");
         require(ballRadiusM > 0 && ballDryMassKg > 0, "ball size/mass");
         require(ballDragCoefficient >= 0 && ballMagnusLiftSlope >= 0, "ball aero");
         require(ballWaterUptakeMax >= 0 && ballUptakeTauMin > 0, "ball soak");
@@ -341,6 +358,8 @@ public final class PhysicsParams {
         require(rules != null, "rules profile");
         require(laws != null, "laws params");
         laws.validate();
+        require(voice != null, "voice params");
+        voice.validate();
         return this;
     }
 

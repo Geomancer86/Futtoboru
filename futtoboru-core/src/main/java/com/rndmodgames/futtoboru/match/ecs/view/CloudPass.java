@@ -33,6 +33,8 @@ public final class CloudPass extends EntitySystem implements DrawPass {
     /** Wind speed at cloud height (m/s), lowest and highest. placeholder (D30) */
     static final double WIND_MIN = 1.5;
     static final double WIND_MAX = 4.0;
+    /** Cloud height wind over the ball-level wind. placeholder (D30) */
+    static final double WIND_GAIN = 2.5;
     /** Cloud radius along the wind (m), smallest and largest. placeholder (D30) */
     static final double RADIUS_MIN = 9;
     static final double RADIUS_MAX = 22;
@@ -54,6 +56,8 @@ public final class CloudPass extends EntitySystem implements DrawPass {
     private final double[] cx = new double[MAX_CLOUDS];
     private final double[] cy = new double[MAX_CLOUDS];
     private long builtSeed;
+    private double seedWindX;
+    private double seedWindY;
     private boolean built;
     private double windX;
     private double windY;
@@ -133,6 +137,7 @@ public final class CloudPass extends EntitySystem implements DrawPass {
             return;
         }
         active = Math.min(MAX_CLOUDS, Math.max(0, Math.round(q.knob(MODULE, "count") * (float) Math.min(1, 0.4 + cover))));
+        wind();
         double t = (view.tick() + view.alpha() - 1) * view.tickSeconds();
         double hl = view.pitch().halfLength() + WRAP_MARGIN;
         double hw = view.pitch().halfWidth() + WRAP_MARGIN;
@@ -140,6 +145,24 @@ public final class CloudPass extends EntitySystem implements DrawPass {
             cx[i] = wrap(startX[i] + windX * t, hl);
             cy[i] = wrap(startY[i] + windY * t, hw);
         }
+    }
+
+    /**
+     * Clouds drift with the sim's wind (read only): the ball-level wind times {@link #WIND_GAIN}, at least
+     * {@link #WIND_MIN} so a still day still drifts, along the wind's heading; seeded drift when the view has none.
+     */
+    private void wind() {
+        double wx = view.windX();
+        double wy = view.windY();
+        double m = Math.hypot(wx, wy);
+        if (Double.isNaN(m) || m < 1e-9) {
+            windX = seedWindX;
+            windY = seedWindY;
+            return;
+        }
+        double speed = Math.min(WIND_MAX * 2, Math.max(WIND_MIN, m * WIND_GAIN));
+        windX = wx / m * speed;
+        windY = wy / m * speed;
     }
 
     /**
@@ -164,8 +187,10 @@ public final class CloudPass extends EntitySystem implements DrawPass {
         double heading = unit(s) * 2 * Math.PI;
         s = VfxEvents.mix(s);
         double speed = WIND_MIN + unit(s) * (WIND_MAX - WIND_MIN);
-        windX = Math.cos(heading) * speed;
-        windY = Math.sin(heading) * speed * 0.6;
+        seedWindX = Math.cos(heading) * speed;
+        seedWindY = Math.sin(heading) * speed * 0.6;
+        windX = seedWindX;
+        windY = seedWindY;
         double hl = view.pitch().halfLength() + WRAP_MARGIN;
         double hw = view.pitch().halfWidth() + WRAP_MARGIN;
         for (int i = 0; i < MAX_CLOUDS; i++) {

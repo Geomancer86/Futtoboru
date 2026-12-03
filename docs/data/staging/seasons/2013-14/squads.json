@@ -92,9 +92,10 @@
       "oscar-ustari-1986",
       "ondrej-celustka-1989",
       "santiago-vergini-1988",
-      "ignacio-scocco-1985"
+      "ignacio-scocco-1985",
+      "marcos-alonso-1990"
     ],
-    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2014-0302-league-cup-final-manchester-city-sunderland as printed on https://en.wikipedia.org/wiki/2014_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels."
+    "notes": "R-270: the XI, substitutes used and named unused substitutes of the match(es) 2014-0302-league-cup-final-manchester-city-sunderland as printed on https://en.wikipedia.org/wiki/2014_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only were resolved from staged men or Wikidata exact labels. R-294: marcos-alonso-1990 (b. 1990-12-28; Wikidata club list holds Sunderland) in place of marcos-alonso-1959 removed in squad_age_review.json (R-270); placed by the 2014 League Cup final line-up."
   },
   {
     "club": "fc-bayern-muenchen",
@@ -160,7 +161,7 @@
       "gareth-bale-1989",
       "karim-benzema-1987",
       "cristiano-ronaldo-1985",
-      "marcelo-real-madrid-1865",
+      "marcelo-1988",
       "isco-1992",
       "alvaro-morata-1992",
       "diego-lopez-1981",

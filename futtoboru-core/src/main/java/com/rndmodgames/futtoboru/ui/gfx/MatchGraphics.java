@@ -32,9 +32,11 @@ public final class MatchGraphics {
     public static final String BALL_AIDS = "gfx_ball_aids";
     public static final String CARRIER_RING = "gfx_carrier_ring";
     public static final String SHAKE = "gfx_shake";
+    /** FUT-03 D-10 / C-13: the sepia and newsprint frame of the goal replay (on by default; replays only) */
+    public static final String PLATE = "gfx_plate";
 
     public static final List<String> SWITCHES = List.of(CROWD, WEATHER, SHADOWS, MARKS, GROUND, SHAKE, BALL_AIDS,
-            CARRIER_RING);
+            CARRIER_RING, PLATE);
     public static final List<String> QUALITY_CHOICES = List.of(AUTO, GraphicsQuality.LOW, GraphicsQuality.MEDIUM,
             GraphicsQuality.HIGH);
     public static final List<String> CAMERA_CHOICES = List.of(CLOSE, WIDE);
@@ -67,6 +69,8 @@ public final class MatchGraphics {
             return List.of("ball_aids");
         case CARRIER_RING:
             return List.of("carrier_ring");
+        case PLATE:
+            return List.of("plate");
         default:
             throw new IllegalArgumentException("not a match graphics switch: " + switchId);
         }

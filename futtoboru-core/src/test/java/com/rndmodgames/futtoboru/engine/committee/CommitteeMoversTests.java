@@ -79,13 +79,16 @@ class CommitteeMoversTests extends BaseTest {
             club.setClubBalance(BigDecimal.valueOf(100));
 
             List<CommitteeMover> movers = week(club, new ClubCommittee());
-            assertEquals(2, movers.size(), club.getName() + ": " + movers.size());
+            // FIX-AIMONEY: £100 in hand above the season's start (none set) pleases them too, after the gate
+            assertEquals(3, movers.size(), club.getName() + ": " + movers.size());
             assertEquals(CommitteeMover.HEAVY_DEFEAT, movers.get(0).getCause());
             assertFalse(movers.get(0).isUp());
             assertEquals(5, movers.get(0).getWeight());
             assertEquals(901L, movers.get(0).getMatchId());
             assertEquals(CommitteeMover.BIG_GATE, movers.get(1).getCause());
             assertTrue(movers.get(1).isUp());
+            assertEquals(CommitteeMover.MONEY_IN_HAND, movers.get(2).getCause());
+            assertTrue(movers.get(2).isUp());
         }
     }
 

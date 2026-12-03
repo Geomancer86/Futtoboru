@@ -1,0 +1,107 @@
+[
+  {
+    "kind": "person",
+    "id": "lucas-melano-1993",
+    "field": "country",
+    "old": "argentina",
+    "new": "paraguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3560220",
+      "https://en.wikipedia.org/wiki/Lucas_Melano"
+    ],
+    "notes": "R-316 nationality pass: Wikidata Q3560220 gives one citizenship (P27): Paraguay; matched by exact English label (or alias) and birth date 1993-03-01 equal to the staged one (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows; the club list was not part of the query, the birth date carries the identity); the staged country was the club's country (nationality not read). Flag: Wikidata alone says Paraguay for Lucas Melano; check against a page before relying on it. PM: held — Wikidata alone gives Paraguay; staged sources place him with Argentina. Needs a page check before applying."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-05-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 S%C3%A3o Paulo FC season on en.wikipedia; Wikidata Q111936083 prints the birth date 2004-05-21 (day precision). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: Wikidata Q111936083: country for sport (P1532) Portugal; the staged country was the club's country (nationality not read). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page. PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "club",
+    "id": "bangor",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Bangor City",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+    ],
+    "notes": "R-348: the Bangor City page prints 1876 as Bangor Football Club and the Welsh Cup win of 1888-89, the same club as staged `bangor` (page does not print the year of the rename; dissolved 5 January 2025); later name, so no second id. PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "llanelli",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Llanelli AFC",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+    ],
+    "notes": "R-348: the Llanelli Town page treats Llanelli AFC (Southern League and Welsh League from 1912) and Llanelli Town (re-formed 2013 as a phoenix; the FAW treats it as a direct continuation) as one club; later name, so no second id. PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "newry-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Newry City",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+    ],
+    "notes": "R-348: the Newry City AFC page prints the 1918 Newry Town renamed Newry City when Newry became a city (year not printed), dissolved September 2012; the 2013 Newry City AFC is a phoenix with no legal link, a separate id (`newry-city-afc`). PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  }
+]

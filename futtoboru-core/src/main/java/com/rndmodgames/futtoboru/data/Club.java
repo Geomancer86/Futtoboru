@@ -75,6 +75,15 @@ public class Club implements Serializable {
     private TeamSheet teamSheet;
 
     /**
+     * RES-01: the player's own second-eleven sheet for Saturday reserve matches; null = the committee picks it
+     * ({@code engine.team.SecondEleven}). AI clubs leave it null. Optional in saves.
+     */
+    private TeamSheet secondSheet;
+
+    /** RES-01: the second eleven's last matches, newest last (a few only). Optional in saves. */
+    private List<ReserveResult> reserveResults = new ArrayList<>();
+
+    /**
      * G-05: the club's committee (members, the season's expectations, its confidence in the secretary). Made at the
      * new game's setup and on loading a save without one (FIX-RED2, {@code CommitteeManager.ensureAll});
      * optional in saves.
@@ -343,6 +352,23 @@ public class Club implements Serializable {
 
     public void setTeamSheet(TeamSheet teamSheet) {
         this.teamSheet = teamSheet;
+    }
+
+    /** RES-01: the player's second-eleven sheet, null when the committee picks it. */
+    public TeamSheet getSecondSheet() {
+        return secondSheet;
+    }
+
+    public void setSecondSheet(TeamSheet secondSheet) {
+        this.secondSheet = secondSheet;
+    }
+
+    /** RES-01: the second eleven's last matches (never null). */
+    public List<ReserveResult> getReserveResults() {
+        if (reserveResults == null) {
+            reserveResults = new ArrayList<>();
+        }
+        return reserveResults;
     }
 
     /** G-05: the committee (every club has one from the new game's setup; null only in a bare test club). */

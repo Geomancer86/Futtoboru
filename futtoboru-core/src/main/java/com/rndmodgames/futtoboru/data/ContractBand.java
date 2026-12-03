@@ -19,6 +19,8 @@ public class ContractBand {
     public static final String LEAGUE = "league";
     public static final String OTHER = "other";
     public static final String AMATEUR = "amateur";
+    /** ALL-01e: a club of the league below the Football League (the Football Alliance, from 1889) */
+    public static final String ALLIANCE = "alliance";
 
     private static final BigDecimal SHILLINGS_PER_POUND = BigDecimal.valueOf(20);
 
@@ -59,6 +61,7 @@ public class ContractBand {
         out.add(band(LEAGUE, 0.85, 20, 50, 10, 20, 0.5, 2, 16, 20));
         out.add(band(OTHER, 0.5, 5, 25, 2, 10, 0.25, 2, 12, 16));
         out.add(band(AMATEUR, 0, 0, 0, 0, 0, 0, 2, 12, 16));
+        out.add(allianceBand()); // ALL-01e, last: the first three keep their places
         return Collections.unmodifiableList(out);
     }
 
@@ -80,10 +83,27 @@ public class ContractBand {
     }
 
     /**
+     * ALL-01e: the Alliance band, between {@code other} and {@code league}: Alliance clubs paid professionals (Stoke,
+     * Forest, Wednesday) but drew smaller gates than the League (docs/design/ALLIANCE.md §1). Every figure is a
+     * placeholder (D30) until RS-89 sources it; a data season with an {@code alliance} band wins (ALL-01g).
+     */
+    static ContractBand allianceBand() {
+        return band(ALLIANCE, 0.7, 10, 35, 5, 15, 0.35, 2, 14, 18); // placeholder (D30)
+    }
+
+    /**
      * The band of a club: the {@code amateur} band when it lists the club, else {@code league} for a club of a league
      * this season, else {@code other}. Falls back to the built-in bands when {@code bands} lacks one.
      */
     public static ContractBand forClub(List<ContractBand> bands, String clubDataId, boolean leagueClub) {
+        return forStanding(bands, clubDataId, leagueClub ? LEAGUE : OTHER);
+    }
+
+    /**
+     * ALL-01e: the band of a club of {@code standing} ({@link #LEAGUE}, {@link #ALLIANCE}, {@link #OTHER}): the
+     * {@code amateur} band when it lists the club, else the band of that standing, from {@code bands} or built in.
+     */
+    public static ContractBand forStanding(List<ContractBand> bands, String clubDataId, String standing) {
         List<ContractBand> all = bands == null || bands.isEmpty() ? defaults() : bands;
         if (clubDataId != null) {
             for (ContractBand b : all) {
@@ -92,7 +112,7 @@ public class ContractBand {
                 }
             }
         }
-        String wanted = leagueClub ? LEAGUE : OTHER;
+        String wanted = standing != null ? standing : OTHER;
         for (ContractBand b : all) {
             if (wanted.equals(b.standing)) {
                 return b;

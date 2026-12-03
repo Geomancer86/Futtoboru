@@ -4,6 +4,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
+import java.util.List;
 
 /**
  * Message v1
@@ -47,6 +48,12 @@ public class Message implements Serializable {
     private String handledByRole;    // "trainer"/"committee" when the delegate was a role, for the label
     private String handledChoiceKey; // the chosen option's bundle key, for the "why" line
     private String handledWhy;       // DEL-01a: the delegate's one-line reason (a WhyLine spec), null when none
+    private LocalDateTime handledOn; // DEL-01c: the day the delegate answered (the undo window), null when none
+    private List<String> handledWeighed; // DEL-01c: the options he weighed (InboxDelegate.Weighed), null when none
+    private Boolean delegationTakenBack; // DEL-01c: the secretary took the answer back (no policy answers it again)
+    private List<Long> handledMen;   // DEL-01d: the men his answer settled (recruitment) or engaged (trainer), null when none
+    private Integer handledMark;     // DEL-01d: the fact his answer is later judged against (supporters' mood), null when none
+    private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -258,6 +265,63 @@ public class Message implements Serializable {
 
     public void setHandledWhy(String handledWhy) {
         this.handledWhy = handledWhy;
+    }
+
+    /** DEL-01c: the day the delegate answered this letter (its undo window runs to the next day step); null if none. */
+    public LocalDateTime getHandledOn() {
+        return handledOn;
+    }
+
+    public void setHandledOn(LocalDateTime handledOn) {
+        this.handledOn = handledOn;
+    }
+
+    /**
+     * DEL-01c: the options the delegate weighed, each a language-free {@code engine.inbox.InboxDelegate.Weighed}
+     * (words + stars, and whether he took it), for the "Why he chose" expander; null when none was stored.
+     */
+    public List<String> getHandledWeighed() {
+        return handledWeighed;
+    }
+
+    public void setHandledWeighed(List<String> handledWeighed) {
+        this.handledWeighed = handledWeighed;
+    }
+
+    /** DEL-01c: true when the secretary took a delegated answer back (a standing policy leaves the letter to him). */
+    public Boolean getDelegationTakenBack() {
+        return delegationTakenBack;
+    }
+
+    public void setDelegationTakenBack(Boolean delegationTakenBack) {
+        this.delegationTakenBack = delegationTakenBack;
+    }
+
+    /** DEL-01d: the men the delegate's answer settled (a recruitment letter) or engaged (trainer applicants). */
+    public List<Long> getHandledMen() {
+        return handledMen;
+    }
+
+    public void setHandledMen(List<Long> handledMen) {
+        this.handledMen = handledMen;
+    }
+
+    /** DEL-01d: the fact the answer is later judged against (the supporters' mood when he answered), or null. */
+    public Integer getHandledMark() {
+        return handledMark;
+    }
+
+    public void setHandledMark(Integer handledMark) {
+        this.handledMark = handledMark;
+    }
+
+    /** DEL-01d: how the delegate's answer turned out (an outcome code of {@code DelegateTrust}), null until judged. */
+    public String getHandledVerdict() {
+        return handledVerdict;
+    }
+
+    public void setHandledVerdict(String handledVerdict) {
+        this.handledVerdict = handledVerdict;
     }
 
     /** DELEG-01: true when a delegate (not the player) answered this letter. */

@@ -83,6 +83,9 @@ public class PlayerAttributeGenerator {
         // a sourced squad value replaces it at load (DatabaseLoader)
         player.setDribbling(deriveDribbling(player.getDexterity(), player.getAcceleration(), player.getTrickShots(),
                 player.getSpeed()));
+        // FUT-03 Football sense: derived the same way, no dice
+        player.setFootballIq(deriveFootballIq(player.getPerception(), player.getPositioning(), player.getTeamwork(),
+                player.getConcentration()));
 
         Log.debug(Log.DATA_GENERATION, "PlayerAttributeGenerator", "Generated attributes for: " + person.getName() + 
                      " (Age: " + age + ", Age Adj: " + ageAdjustment + ")");
@@ -98,6 +101,20 @@ public class PlayerAttributeGenerator {
      */
     public static float deriveDribbling(Float dexterity, Float acceleration, Float trickShots, Float speed) {
         int sum = 35 * whole(dexterity) + 25 * whole(trickShots) + 25 * whole(acceleration) + 15 * whole(speed);
+        int value = (sum + 50) / 100;
+        return Math.min(23, Math.max(3, value));
+    }
+
+    /**
+     * FUT-03 Football sense (MATCH_AI_HYBRID.md section 10) where no source gives it: reading the game (perception
+     * 35 %), being in the right place (positioning 25 %), playing for the side (teamwork 20 %) and keeping the head
+     * (concentration 20 %), rounded half up, clamped to the 3-23 scale. Whole-number arithmetic; a missing attribute
+     * counts as 10.
+     *
+     * @return the football sense value, a whole number 3-23
+     */
+    public static float deriveFootballIq(Float perception, Float positioning, Float teamwork, Float concentration) {
+        int sum = 35 * whole(perception) + 25 * whole(positioning) + 20 * whole(teamwork) + 20 * whole(concentration);
         int value = (sum + 50) / 100;
         return Math.min(23, Math.max(3, value));
     }

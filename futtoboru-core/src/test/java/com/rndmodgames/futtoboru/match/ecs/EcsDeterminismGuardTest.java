@@ -103,15 +103,18 @@ class EcsDeterminismGuardTest {
 
     /**
      * E-19d: determinism holds per tick profile. The same match at the same profile gives the same state hash, score
-     * and events (twice, and with another match played in between on the same engine); the two profiles of the data
-     * are two different matches, and the watched one keeps the reference clock's tick counts.
+     * and events (twice, and with another match played in between on the same engine), and the watched one keeps the
+     * reference clock's tick counts. ENG-30HZ (A-12 C): the data has one clock, so watched and unwatched are one match.
      */
     @Test
     void theSameMatchAtTheSameProfileIsTheSameMatch() {
         com.rndmodgames.futtoboru.engine.simulation.TickProfiles data =
                 com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault();
         TickProfile[] profiles = { data.watched(), data.unwatched(null) };
-        assertEquals(TickProfile.FULL, profiles[0], "a watched match keeps the 30 Hz clock");
+        // CAL-WATCHED: the watched clock keeps the reference 30 Hz bodies and 60 Hz ball; its AI thinks at 7.5 Hz
+        assertEquals(PhysicsParams.REFERENCE_HZ, profiles[0].tickHz(), "a watched match keeps the 30 Hz clock");
+        assertEquals(TickProfile.FULL.ballHz(), profiles[0].ballHz(), "and the 60 Hz ball");
+        assertEquals(profiles[1].thinkHz(), profiles[0].thinkHz(), 0, "both clocks think at the same rate");
         long[] hashes = new long[profiles.length];
         for (int k = 0; k < profiles.length; k++) {
             EcsMatchEngine engine = new EcsMatchEngine(data.apply(new PhysicsParams(), profiles[k]));
@@ -126,7 +129,9 @@ class EcsDeterminismGuardTest {
             assertEquals(profiles[k].tickHz(), a.events().tickHz(), "the log keeps its clock");
             hashes[k] = a.finalStateHash();
         }
-        assertNotEquals(hashes[0], hashes[1], "another clock is another match");
+        assertEquals(profiles[0], profiles[1], "ENG-30HZ: one clock for watched and unwatched");
+        assertEquals(hashes[0], hashes[1], "ENG-30HZ: watched or not, the same match");
+        assertNotEquals(TickProfile.FULL, profiles[0], "the engine's 10 Hz reference AI is another clock");
         assertEquals(profiles[1], TickProfile.decode(profiles[1].encode()), "the saved form round-trips");
         assertEquals(TickProfile.FULL, TickProfile.decode(null), "a match saved before E-19d played at 30 Hz");
     }

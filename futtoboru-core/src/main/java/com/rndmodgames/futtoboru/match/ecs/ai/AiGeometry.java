@@ -74,6 +74,22 @@ final class AiGeometry {
         return v < lo ? lo : (v > hi ? hi : v);
     }
 
+    /** Distance from (px, py) to the segment from (x0, y0) to (x1, y1). */
+    static double segmentDist(double px, double py, double x0, double y0, double x1, double y1) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        double t = len2 > 1e-12 ? ((px - x0) * sx + (py - y0) * sy) / len2 : 0;
+        t = t < 0 ? 0 : (t > 1 ? 1 : t);
+        double qx = x0 + sx * t - px;
+        double qy = y0 + sy * t - py;
+        return Math.sqrt(qx * qx + qy * qy);
+    }
+
+    static double lerp(double a, double b, double t) {
+        return a + (b - a) * t;
+    }
+
     static double clamp01(double v) {
         return clamp(v, 0, 1);
     }

@@ -2,45 +2,83 @@ package com.rndmodgames.futtoboru.match.ecs.ai;
 
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 
 /**
  * The keeper, or the outfielder who took over in goal (B-06 split of {@link DecisionSystem}): on the line between ball
  * and goal centre a few metres out; across to a shot's line arming a catch (a punch when the ball is high and an
  * opponent close); out for a loose ball near goal when he gets there first. Holding the ball he stands still and
  * releases it in time (the 1883 two-step law) with a throw to a free man, else a punt.
+ *
+ * <p><b>B-01 the dive.</b> A shot that will cross his depth within {@link AiParams#keeperDiveLeadS}, on target or
+ * near it, beyond what he reaches standing: he throws himself at the crossing point ({@link MoveCommand#dive}) with a
+ * catch armed for the flight. Committed: in the air and on the ground after it he decides nothing (the flight, the
+ * longer hand reach and the time to get up are the body's and the action's, B-01 in LocomotionSystem and
+ * ActionSystem). Reads only his beliefs; no draws.
  */
 final class KeeperRole {
 
     private final AiContext c;
     private final AiReading r;
     private final AiParams p;
+    private final ActionParams ap;
+    /**
+     * S2-08 (B-12): he comes further for long balls into his half (hands anywhere in his own half, and the stage 2
+     * keeper tree loaded; without trees the pre-stage-2 keeper).
+     */
+    private final boolean longRush;
 
     KeeperRole(AiContext c, AiReading r) {
         this.c = c;
         this.r = r;
         this.p = c.p;
+        this.longRush = c.world.params().rules.keeperHandsOwnHalf() && c.p.trees.keeper() >= 0;
+        this.ap = c.ap;
     }
 
     /** A keeper holding the ball stands still and lets it go in time (the 1883 two-step law). Once per tick. */
     void keeperHolding(long tick) {
+        int h = holdingKeeper();
+        if (h >= 0 && releaseDue(h, tick)) {
+            release(h);
+        }
+    }
+
+    /**
+     * The keeper holding the ball, stopped, if he is free to decide this tick (no release armed, not diving); -1
+     * otherwise. Once per tick.
+     */
+    int holdingKeeper() {
         PossessionComponent poss = c.poss;
         if (!poss.held) {
-            return;
+            return -1;
         }
         int h = c.byIndex(poss.holderIndex);
         if (h < 0) {
-            return;
+            return -1;
         }
         c.move[h].stop();
         if (c.act[h].armed() && c.act[h].intent != ActionIntent.KEEPER_CATCH) {
-            return;
+            return -1;
         }
+        if (c.body[h].isDiving()) {
+            return -1; // B-01: caught in a dive, he gets up before he lets it go
+        }
+        return h;
+    }
+
+    /** He has held the ball long enough, or his steps are nearly up. */
+    boolean releaseDue(int h, long tick) {
+        PossessionComponent poss = c.poss;
         double steps = poss.carrySteps(c.ap.stepLengthM);
-        if (tick - poss.lastTouchTick < c.keeperHoldTicks && steps < p.keeperReleaseSteps) {
-            return;
-        }
+        return tick - poss.lastTouchTick >= c.keeperHoldTicks || steps >= p.keeperReleaseSteps;
+    }
+
+    /** Lets the ball go now: a throw to a free back or half, else a punt. */
+    void release(int h) {
         BodyComponent b = c.body[h];
         PerceptionComponent pc = c.perception[h];
         int s = c.tactics[c.side[h]].attackSign;
@@ -50,11 +88,11 @@ final class KeeperRole {
             if (j == h || c.side[j] != c.side[h] || !c.onField(j)) {
                 continue;
             }
-            double d = AiGeometry.dist(b.x, b.y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(b.x, b.y, pc.x(j), pc.y(j));
             if (d < 8 || d > 30) {
                 continue;
             }
-            double open = r.nearestOpponent(pc, c.side[h], pc.x[j], pc.y[j]);
+            double open = r.nearestOpponent(pc, c.side[h], pc.x(j), pc.y(j));
             double score = Math.min(1, open / 10) * (1 - d / 40);
             if (open > 7 && score > bestScore) {
                 bestScore = score;
@@ -62,7 +100,7 @@ final class KeeperRole {
             }
         }
         if (best >= 0) {
-            c.act[h].set(ActionIntent.THROW_IN, pc.x[best], pc.y[best], 0, 0.6, c.armTicks);
+            c.act[h].set(ActionIntent.THROW_IN, pc.x(best), pc.y(best), 0, 0.6, c.armTicks);
         } else {
             double ty = b.y >= 0 ? c.hw * 0.5 : -c.hw * 0.5;
             c.act[h].set(ActionIntent.CLEAR, c.clearX(b.x + s * 50, s), ty, 0, 1, c.armTicks);
@@ -74,6 +112,10 @@ final class KeeperRole {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         ActionCommand ac = c.act[i];
+        if (b.isDiving()) {
+            c.move[i].stop(); // B-01: committed to the dive, in the air or getting up
+            return;
+        }
         double hl = c.hl;
         double postY = c.postY;
         int s = c.tactics[c.side[i]].attackSign;
@@ -89,6 +131,9 @@ final class KeeperRole {
             double tg = depth / toward;
             double yl = by + pc.ballVy * tg;
             if (tg < 2.5 && Math.abs(yl) < postY + 2) {
+                if (dive(i, depth, toward, s, hl, postY)) {
+                    return;
+                }
                 c.go(i, gx + s * 0.6, AiGeometry.clamp(yl, -postY + 0.3, postY - 0.3), c.athlete[i].topSpeed);
                 if (d < 7 && !ac.armed()) {
                     armSave(i, d);
@@ -96,10 +141,15 @@ final class KeeperRole {
                 return;
             }
         }
-        // come out for a loose ball near goal when he is there first
-        double tKeeper = loose && depth < p.keeperRushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
-        if (loose && depth < p.keeperRushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
-                && tKeeper < c.tOppBest - 0.2) {
+        // come out for a loose ball near goal when he is there first; S2-08 (B-12): where he may handle in his own
+        // half (until 1912), a long ball played into his half from the other side brings him further out
+        double rushM = p.keeperRushM;
+        if (longRush && !ourBall && toward > p.keeperLongBallMps && depth < hl) {
+            rushM = Math.max(rushM, AiGeometry.lerp(p.keeperLongRushMinM, p.keeperLongRushMaxM, c.skill[i].rushingOut));
+        }
+        double tKeeper = loose && depth < rushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
+        if (loose && depth < rushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
+                && tKeeper < c.tOppBest - AiGeometry.lerp(p.rushMarginWorstS, p.rushMarginBestS, c.skill[i].rushingOut)) {
             c.go(i, c.ix, c.iy, c.sprint(i));
             if (d < 3 && pc.ballZ < 2.5 && !ac.armed()) {
                 armSave(i, d);
@@ -112,11 +162,49 @@ final class KeeperRole {
         keeperPosition(i);
     }
 
+    /**
+     * B-01: dive now if the shot (believed) crosses his depth within the lead time, on target or near it, low enough to
+     * reach, and wider of him than his standing reach. True if he dived.
+     */
+    private boolean dive(int i, double depth, double toward, int s, double hl, double postY) {
+        BodyComponent b = c.body[i];
+        PerceptionComponent pc = c.perception[i];
+        double myDepth = s * b.x + hl;
+        double t = (depth - myDepth) / toward; // the ball reaches his depth
+        if (t <= 0 || t > p.keeperDiveLeadS) {
+            return false;
+        }
+        double yAt = pc.ballY + pc.ballVy * t;
+        double zAt = pc.ballZ + pc.ballVz * t - 0.5 * c.world.params().gravity * t * t;
+        double tLine = depth / toward;
+        double yLine = pc.ballY + pc.ballVy * tLine;
+        if (Math.abs(yLine) > postY + 0.5 || zAt > ap.handMaxZ + ap.keeperJumpMaxM) {
+            return false; // going wide or over: let it go
+        }
+        double lateral = yAt - b.y;
+        double gap = Math.abs(lateral);
+        if (gap <= b.radius + ap.handReachM) {
+            return false; // he takes it standing
+        }
+        double fwd = AiGeometry.clamp(depth - myDepth, 0, 1) * 0.3; // a little toward the ball, never back
+        c.move[i].set(s * fwd, lateral >= 0 ? 1 : -1);
+        c.move[i].dive = true;
+        c.act[i].set(ActionIntent.KEEPER_CATCH, 0, 0, 0, 0, Math.max(c.armTicks, diveArmTicks()));
+        return true;
+    }
+
+    /** A catch armed for the whole flight and a tick more. */
+    private int diveArmTicks() {
+        return (int) Math.round(c.world.params().body.diveFlightS * c.world.params().tickHz) + 2;
+    }
+
     private void armSave(int i, double d) {
         PerceptionComponent pc = c.perception[i];
         BodyComponent b = c.body[i];
         int s = c.tactics[c.side[i]].attackSign;
-        boolean crowded = r.nearestOpponent(pc, c.side[i], b.x, b.y) < 2.5;
+        // B-14: a keeper who commands his area catches among bodies; a timid one punches
+        boolean crowded = r.nearestOpponent(pc, c.side[i], b.x, b.y)
+                < p.areaControlCrowdM * (1.5 - c.skill[i].areaControl);
         if (pc.ballZ > 1.9 && crowded) {
             c.act[i].set(ActionIntent.KEEPER_PUNCH, c.clampX(b.x + s * 25), pc.ballY >= 0 ? c.hw * 0.7 : -c.hw * 0.7,
                     0, 1, c.armTicks);
@@ -134,7 +222,8 @@ final class KeeperRole {
         double ux = pc.ballX - gx;
         double uy = pc.ballY;
         double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-        double out = AiGeometry.clamp(0.12 * n, 0.8, 5);
+        double out = AiGeometry.clamp(0.12 * n * (1 + p.areaPositioningGain * (c.skill[i].areaPositioning - 0.5)),
+                0.8, 5); // B-14: area positioning narrows the angle
         double tx = gx + ux / n * out;
         double ty = AiGeometry.clamp(uy / n * out, -c.postY, c.postY);
         c.go(i, tx, ty, Math.min(c.athlete[i].topSpeed * 0.7, 0.5 + 2 * AiGeometry.dist(b.x, b.y, tx, ty)));

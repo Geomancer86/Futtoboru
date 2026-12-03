@@ -23,6 +23,9 @@ public final class ViewArt implements Disposable {
     public static final int BALL_MAX = 8;
     public static final int ELLIPSE_W = 16;
     public static final int ELLIPSE_H = 8;
+    /** C-13: size of the pre-baked vignette piece, stretched over the view. */
+    public static final int VIGNETTE_W = 64;
+    public static final int VIGNETTE_H = 40;
 
     private final PitchGeometry pitch;
     private final PitchArt.Style style;
@@ -36,6 +39,8 @@ public final class ViewArt implements Disposable {
     private TextureRegion pitchRegion;
     private TextureRegion skylineRegion;
     private TextureRegion ellipse;
+    private TextureRegion vignette;
+    private final TextureRegion[] looks = new TextureRegion[VfxCatalog.Look.values().length];
     private final TextureRegion[] balls = new TextureRegion[BALL_MAX - BALL_MIN + 1];
 
     public ViewArt(PitchGeometry pitch, PitchArt.Style style, long groundSeed, ActorSprites sprites) {
@@ -48,21 +53,53 @@ public final class ViewArt implements Disposable {
         this.sprites = sprites;
     }
 
+    /** VIEW-DRAWCALLS: one big page keeps the actors' sheets together (few draw calls); 2048 where 4096 is not supported. */
+    static final int WIDE_PAGE = 4096;
+
+    /** The atlas page size for a GPU texture limit; a limit of 0 or less (unknown, no GL context) keeps the wide page. */
+    static int atlasPage(int maxTextureSize) {
+        return maxTextureSize > 0 && maxTextureSize < WIDE_PAGE ? RuntimeAtlas.PAGE : WIDE_PAGE;
+    }
+
+    private static int glMaxTextureSize() {
+        try {
+            if (com.badlogic.gdx.Gdx.gl == null) {
+                return 0;
+            }
+            java.nio.IntBuffer size = com.badlogic.gdx.utils.BufferUtils.newIntBuffer(16);
+            com.badlogic.gdx.Gdx.gl.glGetIntegerv(com.badlogic.gdx.graphics.GL20.GL_MAX_TEXTURE_SIZE, size);
+            return size.get(0);
+        } catch (RuntimeException | UnsatisfiedLinkError e) {
+            return 0;
+        }
+    }
+
     /** Generates and uploads everything (once; later calls are free). */
     public void load() {
         ArtGuard.check("match viewer art");
         if (atlas != null) {
             return;
         }
-        atlas = new RuntimeAtlas();
+        int page = atlasPage(glMaxTextureSize());
+        com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH, "ViewArt",
+                "match atlas page " + page + "x" + page);
+        atlas = new RuntimeAtlas(com.badlogic.gdx.graphics.Texture.TextureFilter.Nearest, page, page);
         white = atlas.white();
         pitchArt = new PitchArt(pitch, style);
         pitchRegion = upload(pitchArt.rgb, pitchArt.width, pitchArt.height);
         skylineArt = new SkylineArt(groundSeed);
         skylineRegion = upload(skylineArt.rgb, skylineArt.width, skylineArt.height);
         ellipse = upload(ellipsePixels(ELLIPSE_W, ELLIPSE_H), ELLIPSE_W, ELLIPSE_H, true);
+        vignette = upload(vignettePixels(VIGNETTE_W, VIGNETTE_H), VIGNETTE_W, VIGNETTE_H, true);
         for (int d = BALL_MIN; d <= BALL_MAX; d++) {
             balls[d - BALL_MIN] = upload(ballPixels(d), d, d, true);
+        }
+        int[] size = new int[2];
+        for (VfxCatalog.Look look : VfxCatalog.Look.values()) {
+            int[] px = lookPixels(look, size);
+            if (px != null) {
+                looks[look.ordinal()] = upload(px, size[0], size[1], true);
+            }
         }
         sprites.load(atlas);
     }
@@ -114,6 +151,22 @@ public final class ViewArt implements Disposable {
         return px;
     }
 
+    /** C-13: a black radial piece, clear in the middle and opaque at the corners (0xAARRGGBB; tinted by its alpha). */
+    static int[] vignettePixels(int w, int h) {
+        int[] px = new int[w * h];
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                double dx = (x + 0.5 - w / 2.0) / (w / 2.0);
+                double dy = (y + 0.5 - h / 2.0) / (h / 2.0);
+                double d = Math.sqrt(dx * dx + dy * dy) / Math.sqrt(2);
+                double t = Math.max(0, Math.min(1, (d - 0.4) / 0.6));
+                double a = t * t * (3 - 2 * t);
+                px[y * w + x] = (int) Math.round(a * 255) << 24;
+            }
+        }
+        return px;
+    }
+
     /** BA2 ball: a leather circle lit from the top left with a cream lace (0xAARRGGBB). */
     static int[] ballPixels(int d) {
         int[] px = new int[d * d];
@@ -137,6 +190,62 @@ public final class ViewArt implements Disposable {
             px[(d / 2 - 1) * d + cx] = 0xFF000000 | ArtMath.CREAM;
         }
         return px;
+    }
+
+    /** C-06: the white particle looks (0xAARRGGBB), tinted by the emitter: soft dot, flake, scrap, spark. */
+    static int[] lookPixels(VfxCatalog.Look look, int[] size) {
+        int w;
+        int h;
+        switch (look) {
+            case DOT -> {
+                w = 8;
+                h = 8;
+            }
+            case FLAKE -> {
+                w = 5;
+                h = 5;
+            }
+            case SCRAP -> {
+                w = 4;
+                h = 2;
+            }
+            case SPARK -> {
+                w = 6;
+                h = 2;
+            }
+            default -> {
+                return null; // SQUARE is the white piece
+            }
+        }
+        size[0] = w;
+        size[1] = h;
+        int[] px = new int[w * h];
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                double dx = (x + 0.5 - w / 2.0) / (w / 2.0);
+                double dy = (y + 0.5 - h / 2.0) / (h / 2.0);
+                double a;
+                switch (look) {
+                    case DOT -> a = Math.max(0, 1 - Math.sqrt(dx * dx + dy * dy));
+                    case FLAKE -> a = Math.abs(dx) + Math.abs(dy) <= 1.0 ? 1 : 0;
+                    case SPARK -> a = Math.max(0, 1 - Math.abs(dx) * 0.9) * 0.9;
+                    default -> a = 1;
+                }
+                px[y * w + x] = ((int) Math.round(Math.min(1, a) * 255) << 24) | 0xFFFFFF;
+            }
+        }
+        return px;
+    }
+
+    /** The vignette piece (C-13); after {@link #load()}. */
+    public TextureRegion vignette() {
+        return vignette;
+    }
+
+    /** The atlas piece of a particle look (the white square for {@code SQUARE}); after {@link #load()}. */
+    public TextureRegion look(VfxCatalog.Look look) {
+        TextureRegion r = looks[look.ordinal()];
+        return r != null ? r : white;
     }
 
     // ---- pieces --------------------------------------------------------------------------------------------------

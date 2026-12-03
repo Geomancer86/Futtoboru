@@ -65,6 +65,13 @@ public final class LawsParams {
     public double appealFoul = 0.85, appealFairChargeDown = 0.15;
     /** Handball by a player who reached for the ball where hands are not allowed. */
     public double appealHandball = 0.95;
+    /**
+     * B-16 (FUT-03 "between men", D, placeholder D30): appeal on a trip (a tackle's lunge into the man), and on a man
+     * upset from behind without a charge (a push) when the ball is within {@code pushBallRangeM} of the contact.
+     * CAL-MEN1 (placeholder D30): the data's clock (engine/ticks.json) plays trip 0.2, push 0.1 (fouls 82 to ~37 a match);
+     * CAL-MEN2: trip 0.17 (fouls ~40 to ~38 after ENG-MEN2).
+     */
+    public double appealTrip = 0.9, appealPush = 0.5, pushBallRangeM = 4.0;
     /** A keeper forced to let the ball go at the carrying limit. */
     public double appealCarry = 0.3;
 
@@ -93,7 +100,8 @@ public final class LawsParams {
         req(goalSigmaBaseM >= 0 && goalSigmaPerM >= 0 && goalLeanM >= 0, "goal noise");
         req(carrySigmaSteps >= 0 && carryLeanSteps >= 0, "carry noise");
         req(p(appealOffside) && p(appealNearOffside) && p(appealFoul) && p(appealFairChargeDown)
-                && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0, "appeals");
+                && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
+                && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0, "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
         return this;
     }

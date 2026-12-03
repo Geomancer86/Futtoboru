@@ -47,6 +47,8 @@ public class AnnualMeetingRecord implements Serializable {
     /** LG-14: the League's size next season when the meeting grew it, and the new places; null otherwise. */
     private Integer leagueGrowsTo;
     private Integer extraPlaces;
+    /** ALL-01c: the league whose meeting this was (the Football League, the Alliance); null in older saves. */
+    private String leagueName;
 
     /** FAN-01: the supporters' mood at the meeting (0..100) and its heaviest causes (names); null in older saves. */
     private Integer supportersMood;
@@ -466,6 +468,59 @@ public class AnnualMeetingRecord implements Serializable {
 
     public Integer getLeagueGrowsTo() {
         return leagueGrowsTo;
+    }
+
+    /** LG-1892b: the club struck out the Second Division clause and the First turned it down. */
+    public static final String VOTE_FIRST_ONLY = "first_only";
+
+    /** LG-1892b: the chairs of the Second Division the meeting filled by a second ballot; null when it formed none. */
+    private Integer secondDivisionClubs;
+    /** LG-1892b: what ballot two made of the club ({@link #VOTE_ELECTED}, {@link #VOTE_OUT}, {@link #VOTE_FIRST_ONLY}); null otherwise. */
+    private String secondBallot;
+    /** LG-1892b: the club's votes in ballot two; null when it was not a candidate there. */
+    private Integer secondVotesFor;
+
+    public Integer getSecondDivisionClubs() {
+        return secondDivisionClubs;
+    }
+
+    public void setSecondDivisionClubs(Integer secondDivisionClubs) {
+        this.secondDivisionClubs = secondDivisionClubs;
+    }
+
+    public String getSecondBallot() {
+        return secondBallot;
+    }
+
+    public void setSecondBallot(String secondBallot) {
+        this.secondBallot = secondBallot;
+    }
+
+    public Integer getSecondVotesFor() {
+        return secondVotesFor;
+    }
+
+    public void setSecondVotesFor(Integer secondVotesFor) {
+        this.secondVotesFor = secondVotesFor;
+    }
+
+    /** LG-1892b: the division the meeting put the club in for next season (1, 2), or null when it said nothing new. */
+    public Integer nextDivision() {
+        if (secondDivisionClubs == null) {
+            return null;
+        }
+        if (VOTE_ELECTED.equals(secondBallot)) {
+            return 2;
+        }
+        return VOTE_REELECTED.equals(getVote()) || VOTE_ELECTED.equals(getVote()) ? Integer.valueOf(1) : null;
+    }
+
+    public String getLeagueName() {
+        return leagueName;
+    }
+
+    public void setLeagueName(String leagueName) {
+        this.leagueName = leagueName;
     }
 
     public void setLeagueGrowsTo(Integer leagueGrowsTo) {

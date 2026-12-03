@@ -1,0 +1,25 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1889-90,1,preston-north-end,22,15,3,4,71,30,33,champions,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,2,everton,22,14,3,5,65,40,31,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,3,blackburn-rovers,22,12,3,7,78,41,27,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,4,wolverhampton-wanderers,22,10,5,7,51,38,25,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,5,west-bromwich-albion,22,11,3,8,47,50,25,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,6,accrington,22,9,6,7,53,56,24,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,7,derby-county,22,9,3,10,43,55,21,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,8,aston-villa,22,7,5,10,43,51,19,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,9,bolton-wanderers,22,9,1,12,54,65,19,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,10,notts-county,22,6,5,11,43,51,17,re-elected without a vote,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,11,burnley,22,4,5,13,36,65,13,re-elected without a vote,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1889-90,12,stoke,22,3,4,15,27,69,10,not re-elected; replaced by Sunderland; to the Alliance,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League
+1890-91,1,everton,22,14,1,7,63,29,29,champions,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,2,preston-north-end,22,12,3,7,44,23,27,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,3,notts-county,22,11,4,7,52,35,26,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,4,wolverhampton-wanderers,22,12,2,8,39,50,26,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,5,bolton-wanderers,22,12,1,9,47,34,25,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,6,blackburn-rovers,22,11,2,9,52,43,24,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,7,sunderland,22,10,5,7,51,31,23,two points deducted (unregistered player),SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,8,burnley,22,9,3,10,52,63,21,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,9,aston-villa,22,7,4,11,45,58,18,re-elected,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,10,accrington,22,6,4,12,28,50,16,re-elected,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,11,derby-county,22,7,1,14,47,81,15,re-elected,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League
+1890-91,12,west-bromwich-albion,22,5,2,15,34,57,12,re-elected,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League

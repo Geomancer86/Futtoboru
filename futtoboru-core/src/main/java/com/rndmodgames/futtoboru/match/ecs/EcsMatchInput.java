@@ -20,9 +20,10 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * @param wind           ECS-WIND: the wind of the day ({@link Wind#CALM}: the ball flies as before it existed)
  * @param toss           ECS-WIND: the toss the game drew (MATCH-04, {@code MatchToss}); null: the engine tosses its own
  *                       coin (E-23)
+ * @param abandonAtMinute E-05 (S10): the match is stopped at this minute (the referee abandons it), 0 = played out
  */
 public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
-        Side away, boolean neutral, int attendance, Wind wind, Toss toss) {
+        Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute) {
 
     /**
      * ECS-WIND: the wind over the ground, constant through the match. Down the ground it blows along the pitch toward
@@ -71,13 +72,30 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
         }
     }
 
-    /** One side: its eleven in their shape and its style (E-15). */
-    public record Side(TeamSheet sheet, TeamStyle style) {
+    /**
+     * One side: its eleven in their shape and its style (E-15).
+     *
+     * @param penaltyOrder ECS-PEN-TAKER: the sheet slots (0..10) in the order they take a penalty kick (the sheet's
+     *                     penalty man first, then the fallback by the game's rule); the first man of it still on the
+     *                     field takes the kick. Empty: the nearest outfielder takes it, as before the order existed.
+     */
+    public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
 
         public Side {
             if (sheet == null || style == null) {
                 throw new IllegalArgumentException("sheet and style are required");
             }
+            penaltyOrder = penaltyOrder == null ? java.util.List.of() : java.util.List.copyOf(penaltyOrder);
+            for (int s : penaltyOrder) {
+                if (s < 0 || s > 10) {
+                    throw new IllegalArgumentException("penalty slot " + s);
+                }
+            }
+        }
+
+        /** A side with no penalty order (the nearest outfielder takes a penalty kick). */
+        public Side(TeamSheet sheet, TeamStyle style) {
+            this(sheet, style, java.util.List.of());
         }
 
         /** Eleven average players in 2-3-5 playing the dribbling game: the stub until E-17 brings real squads. */
@@ -96,6 +114,21 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
         if (wind == null) {
             wind = Wind.CALM;
         }
+        if (abandonAtMinute < 0) {
+            throw new IllegalArgumentException("abandon " + abandonAtMinute);
+        }
+    }
+
+    /** Played out (no abandonment). */
+    public EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
+            Side away, boolean neutral, int attendance, Wind wind, Toss toss) {
+        this(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind, toss, 0);
+    }
+
+    /** E-05 (S10): the same match stopped at {@code minute} (0 = played out). */
+    public EcsMatchInput withAbandon(int minute) {
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
+                toss, minute);
     }
 
     /** On a still day, the engine tossing its own coin (E-23). */
@@ -106,7 +139,8 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
 
     /** ECS-WIND: the same match with this wind and toss. */
     public EcsMatchInput withWind(Wind w, Toss t) {
-        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t);
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t,
+                abandonAtMinute);
     }
 
     /** With the default attendance. */

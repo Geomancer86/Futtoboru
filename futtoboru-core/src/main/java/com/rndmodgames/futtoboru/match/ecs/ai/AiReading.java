@@ -1,5 +1,8 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.engine.random.SplittableRandomSource;
+import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 
@@ -35,7 +38,7 @@ final class AiReading {
             if (c.side[j] == c.side[i] || !c.onField(j)) {
                 continue;
             }
-            double x = s * pc.x[j];
+            double x = s * pc.x(j);
             if (x > a) {
                 cc = b;
                 b = a;
@@ -52,21 +55,99 @@ final class AiReading {
         return Math.max(line, ball);
     }
 
+    /** A-07: the lagged snapshot's source (null: the present truth, for worlds without perception). */
+    private PerceptionSystem perceptionSystem;
+    /** A-07: think period in ticks (one ranking per side per round of thinks). */
+    private int think = 1;
+
+    /** B-09: this tick's shared lagged snapshot of the men (x, y, vx, vy each, AI order), null before perception. */
+    double[] snapPlayers() {
+        return perceptionSystem != null ? perceptionSystem.laggedPlayers() : null;
+    }
+
+    /** B-09: this tick's shared lagged ball (x, y, z, vx, vy, ...), null before perception. */
+    double[] snapBall() {
+        return perceptionSystem != null ? perceptionSystem.laggedBall() : null;
+    }
+
+    void setPerception(PerceptionSystem ps, int thinkEveryTicks) {
+        this.perceptionSystem = ps;
+        this.think = Math.max(1, thinkEveryTicks);
+    }
+
     /**
-     * Quick time-to-ball for every player from i's beliefs: sets {@link AiContext#rank} (team-mates quicker than him,
-     * keeper left out of the outfield ranking), and for the keeper only {@link AiContext#tMateBest} and
-     * {@link AiContext#tOppBest}; his own run target in ix, iy.
+     * A-07 (FUT-03, producer option B): once per think round, one time to the ball per man for each side, from the
+     * shared lagged snapshot (the one perception reads this tick, without any man's noise): one quadratic per man
+     * instead of one per man per thinker. Each man's own time as he misjudges it adds counter-based noise
+     * ({@link AiParams#rankSelfSigmaS} times his {@link AiParams#perceptionScale}) keyed on his {@code ai:rank} fork
+     * and the round, so two men may go for one ball, or none. Stored on each {@link BrainComponent} (hashed). No draws.
+     */
+    void shareRanking(long tick) {
+        long round = tick / think;
+        int n = c.cached;
+        if (n == 0 || c.brain[0].rankRound == round) {
+            return;
+        }
+        double[] snap = perceptionSystem != null ? perceptionSystem.laggedPlayers() : null;
+        double[] sb = perceptionSystem != null ? perceptionSystem.laggedBall() : null;
+        double bx;
+        double by;
+        double bz;
+        double vx;
+        double vy;
+        if (snap != null && sb != null && snap.length >= 4 * n) {
+            bx = sb[0];
+            by = sb[1];
+            bz = sb[2];
+            vx = sb[3];
+            vy = sb[4];
+        } else {
+            snap = null;
+            bx = c.ball.x;
+            by = c.ball.y;
+            bz = c.ball.z;
+            vx = c.ball.vx;
+            vy = c.ball.vy;
+        }
+        double scale = bz > 0.3 ? 0.85 : 0.7; // the ball slows: plan with part of its speed (as quickTime)
+        double bvx = vx * scale;
+        double bvy = vy * scale;
+        double bvv = bvx * bvx + bvy * bvy;
+        for (int j = 0; j < n; j++) {
+            BrainComponent br = c.brain[j];
+            br.rankRound = round;
+            if (!c.onField(j)) {
+                br.rankTime = AiGeometry.INF;
+                br.rankSelf = AiGeometry.INF;
+                continue;
+            }
+            double px = snap != null ? snap[4 * j] : c.body[j].x;
+            double py = snap != null ? snap[4 * j + 1] : c.body[j].y;
+            double t = p.startDelayS + AiGeometry.solve(bx - px, by - py, bvx, bvy, bvv, c.sprint(j), 0.8);
+            br.rankTime = t;
+            if (t >= AiGeometry.INF) {
+                br.rankSelf = t;
+                continue;
+            }
+            SkillComponent sk = c.skill[j];
+            double sigma = p.rankSelfSigmaS * p.perceptionScale(sk.perception, sk.concentration, c.athlete[j].reserve);
+            long k = SplittableRandomSource.mix64(c.rankSeed[j] + (round + 1) * SplittableRandomSource.GOLDEN_GAMMA);
+            br.rankSelf = t + sigma * PerceptionSystem.unit(k >>> 11);
+        }
+    }
+
+    /**
+     * Who of his side gets to the ball first, from the side's shared ranking (A-07, {@link #shareRanking}): sets
+     * {@link AiContext#rank} (team-mates quicker than his own misjudged time, keeper left out of the outfield
+     * ranking), and for the keeper only {@link AiContext#tMateBest} and {@link AiContext#tOppBest}; his own run
+     * target in ix, iy from his beliefs.
      */
     void ranking(int i, boolean keeper) {
         PerceptionComponent pc = c.perception[i];
-        // E-19b-b: the believed ball's planning velocity and its square are the same for every man i ranks: computed
-        // once per ranking with the very operations quickTime/solve use, so every time is bit-identical
-        double scale = pc.ballZ > 0.3 ? 0.85 : 0.7;
-        double bvx = pc.ballVx * scale;
-        double bvy = pc.ballVy * scale;
-        double bvv = bvx * bvx + bvy * bvy;
-        double tMe = quickTime(pc, pc.x[i], pc.y[i], c.sprint(i), bvx, bvy, bvv);
+        shareRanking(c.world.tickCount());
+        double tMe = c.brain[i].rankSelf;
         intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
+        double tMeR = tMe - c.incumbentLead(i);
         int rank = 0;
         double tMateBest = AiGeometry.INF;
         double tOppBest = AiGeometry.INF;
@@ -88,9 +169,11 @@ final class AiReading {
                     continue;
                 }
             }
-            double t = quickTime(pc, pc.x[j], pc.y[j], c.sprint(j), bvx, bvy, bvv);
+            double t = c.brain[j].rankTime;
             if (c.side[j] == c.side[i]) {
-                if (t < tMe - p.rankMarginS || t <= tMe + p.rankMarginS && j < i) {
+                // B-06H exit hysteresis: a man already going for the ball ranks with his head start
+                double tr = t - c.incumbentLead(j);
+                if (tr < tMeR - p.rankMarginS || tr <= tMeR + p.rankMarginS && j < i) {
                     rank++;
                 }
                 if (t < tMateBest) {
@@ -123,7 +206,7 @@ final class AiReading {
         c.judgedSnapshot[i] = play.snapshotTick;
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
-        double toLine = Math.abs(c.onside - s * pc.x[i]);
+        double toLine = Math.abs(c.onside - s * pc.x(i));
         double sigma = p.offsideJudgeSigmaM + p.playerSigmaPerM * toLine;
         double believed = play.margin[q] + sigma * c.whims[i].nextGaussian() - p.offsideJudgeLeanM;
         c.believesOffside[i] = believed > 0;
@@ -140,9 +223,45 @@ final class AiReading {
         TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
         int k = opp.playerIn(0);
         int j = k < 0 ? -1 : c.member[1 - c.side[i]][k];
-        double ky = j < 0 ? 0 : pc.y[j];
+        double ky = j < 0 ? 0 : pc.y(j);
         double inside = c.postY - 0.7;
         return ky > 0 ? -inside : inside;
+    }
+
+    /** B-02: the opposing keeper (AI player order) as {@code i} counts him, -1 when the slot is empty. */
+    int opponentKeeper(int i) {
+        TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
+        int k = opp.playerIn(0);
+        return k < 0 ? -1 : c.member[1 - c.side[i]][k];
+    }
+
+    /**
+     * B-02: {@link #laneGathered} leaving out the gathered opponent standing exactly at (skipX, skipY) (the keeper, as
+     * the same belief gave his place): only the bodies that can block a shot before he can.
+     */
+    double laneGatheredSkip(double x0, double y0, double x1, double y1, double skipX, double skipY) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            if (ox == skipX && oy == skipY) {
+                continue;
+            }
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
+            if (t <= 0 || t > 1.05) {
+                continue;
+            }
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double d2 = qx * qx + qy * qy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return AiGeometry.rootOrInf(best);
     }
 
     // ---- estimates ---------------------------------------------------------------------------------------------------
@@ -151,15 +270,6 @@ final class AiReading {
     double quickTime(PerceptionComponent pc, double px, double py, double speed) {
         double scale = pc.ballZ > 0.3 ? 0.85 : 0.7; // the ball slows: plan with part of its speed
         return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, pc.ballVx * scale, pc.ballVy * scale, speed, 0.8);
-    }
-
-    /**
-     * {@link #quickTime(PerceptionComponent, double, double, double)} with the ball's planning velocity
-     * ({@code bvx, bvy} = ball velocity x scale) and {@code bvv = bvx * bvx + bvy * bvy} hoisted by the caller: the same
-     * operations in the same order, so the same result bit for bit.
-     */
-    double quickTime(PerceptionComponent pc, double px, double py, double speed, double bvx, double bvy, double bvv) {
-        return p.startDelayS + AiGeometry.solve(pc.ballX - px, pc.ballY - py, bvx, bvy, bvv, speed, 0.8);
     }
 
     /** Where (ix, iy) and when he meets the believed ball, with constant deceleration (three refinements). */
@@ -194,8 +304,8 @@ final class AiReading {
             if (c.side[j] == team || !c.onField(j)) {
                 continue;
             }
-            double dx = x - pc.x[j];
-            double dy = y - pc.y[j];
+            double dx = x - pc.x(j);
+            double dy = y - pc.y(j);
             double d2 = dx * dx + dy * dy;
             if (d2 < best) {
                 best = d2;
@@ -215,8 +325,8 @@ final class AiReading {
             if (c.side[j] == team || !c.onField(j)) {
                 continue;
             }
-            oppX[n] = pc.x[j];
-            oppY[n] = pc.y[j];
+            oppX[n] = pc.x(j);
+            oppY[n] = pc.y(j);
             n++;
         }
         oppN = n;
@@ -234,6 +344,61 @@ final class AiReading {
             }
         }
         return AiGeometry.rootOrInf(best);
+    }
+
+    /** B-05: how many opponents {@link #gatherOpponents} gathered, and the believed place of the k-th. */
+    int gatheredCount() {
+        return oppN;
+    }
+
+    double gatheredX(int k) {
+        return oppX[k];
+    }
+
+    double gatheredY(int k) {
+        return oppY[k];
+    }
+
+    /**
+     * B-03 pass safety as a race: for a ground pass from (x0, y0) to (x1, y1) planned to arrive at {@code arrival}
+     * m/s, rolling at {@link AiParams#rollDecelBelief}, each gathered opponent races the ball to the point of its path
+     * nearest him (the target for a man beyond it; none behind the passer): his time is
+     * {@link AiParams#startDelayS} plus the gap beyond his reach at {@link AiParams#passRaceOppSpeedMps}. Returns the
+     * smallest margin (his time minus the ball's), s; {@link AiGeometry#INF} when none races. Beliefs only, no draws.
+     */
+    double raceGathered(double x0, double y0, double x1, double y1, double arrival) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        if (len2 < 1e-12) {
+            return AiGeometry.INF;
+        }
+        double len = Math.sqrt(len2);
+        double a = p.rollDecelBelief;
+        double v0sq = arrival * arrival + 2 * a * len;
+        double v0 = Math.sqrt(v0sq);
+        double best = AiGeometry.INF;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
+            if (t <= 0) {
+                continue;
+            }
+            if (t > 1) {
+                t = 1;
+            }
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double q = Math.sqrt(qx * qx + qy * qy);
+            double tBall = (v0 - Math.sqrt(Math.max(0, v0sq - 2 * a * t * len))) / a;
+            double tOpp = p.startDelayS + Math.max(0, q - p.passRaceReachM) / p.passRaceOppSpeedMps;
+            double m = tOpp - tBall;
+            if (m < best) {
+                best = m;
+            }
+        }
+        return best;
     }
 
     /**

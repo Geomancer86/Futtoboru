@@ -1,0 +1,41 @@
+[
+  {
+    "club": "northwich-victoria",
+    "ground": "drill-field-northwich",
+    "players": [
+      "ike-brookes-1865",
+      "jesse-stanley-1865"
+    ],
+    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list)."
+  },
+  {
+    "club": "burton-swifts",
+    "ground": "peel-croft",
+    "players": [
+      "archie-bastock-1869",
+      "ted-hadley-1865"
+    ],
+    "notes": "RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed."
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "harry-withington-1868"
+    ],
+    "notes": "RS-92, unverified: Wikipedia Harry Withington (full back, b. Q2 1868 Cannock), Walsall Town Swifts 1890-93."
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "sandy-higgins-1865"
+    ],
+    "notes": "RS-92, unverified: Wikipedia 'List of Grimsby Town F.C. players' gives Sandy Higgins (centre back) 1892-96 and 1911 (126 apps). Birth year not found, 1865 stays a placeholder. Tom Frith (1892-98) and Harry Fletcher (1892-97) were already staged; Jimmy Whitehouse (GK 1892-95 in the same list) is not added, the staged namesake is a 1904-05 Hull man."
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "edwin-williams-1868"
+    ],
+    "notes": "RS-92, unverified: Edwin Williams was capped for Wales on 13 and 18 Mar 1893 while at Crewe Alexandra (British Home Championship 1892-93, via the staged people note)."
+  }
+]

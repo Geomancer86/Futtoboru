@@ -13,7 +13,11 @@ public final class LawRecord {
     /** Foul kinds. */
     public static final int FOUL_NONE = 0, FOUL_FROM_BEHIND = 1, FOUL_KEEPER_CHARGE = 2,
             /** A fair charge that floored a man, claimed as a foul. */
-            FOUL_ROUGH = 3;
+            FOUL_ROUGH = 3,
+            /** B-16: a tackle's lunge that took the man's legs instead of the ball (tripping: a foul since 1863). */
+            FOUL_TRIP = 6,
+            /** B-16: a man of the other side put down or upset from behind in the play for the ball (pushing). */
+            FOUL_PUSH = 7;
     /** Votes. */
     public static final int NO_VOTE = -1, VOTE_NO = 0, VOTE_YES = 1;
 
@@ -46,11 +50,15 @@ public final class LawRecord {
     public double restartX, restartY;
     /** GOAL / DISPUTED_GOAL: the side credited with the goal, -1 no goal. */
     public int scoringTeam = -1;
+    /** B-19: an appeal no official heard (not decided, play went on). */
+    public boolean unheard;
+    /** B-19 (MATCH_VOICES 5.1): the lean changed the decision; and the crowd's part of it did. */
+    public boolean leanDecided, crowdSwayed;
 
     void clear() {
         tick = 0;
         type = foulKind = 0;
-        appealed = refereeCalled = given = false;
+        appealed = refereeCalled = given = unheard = leanDecided = crowdSwayed = false;
         appealingTeam = offender = victim = restartType = restartTeam = scoringTeam = -1;
         x = y = z = evidence = restartX = restartY = 0;
         homeUmpireVote = awayUmpireVote = refereeVote = NO_VOTE;

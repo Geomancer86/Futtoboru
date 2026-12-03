@@ -229,7 +229,10 @@ public final class TeamSheets {
         TeamSheet frozen;
         if (isManaged(club, game)) {
             frozen = standing(club).copy();
-            List<Player> fit = available(club);
+            // RES-01: the men on the player's second-eleven sheet that day are not the first eleven's
+            LocalDateTime on = match.getMatchDateTime() != null ? match.getMatchDateTime()
+                    : game != null ? game.getGameDate() : null;
+            List<Player> fit = SecondEleven.firstTeamCandidates(club, on != null ? on.toLocalDate() : null);
             Map<Long, Player> fitById = new LinkedHashMap<>();
             for (Player p : fit) {
                 fitById.put(p.getId(), p);
@@ -285,6 +288,9 @@ public final class TeamSheets {
         }
         if (p.getAwayUntil() != null) {
             return Availability.Reason.AWAY; // MOR-02
+        }
+        if (p.isCallUpActive()) {
+            return Availability.Reason.CALLED_UP; // CALL-UP
         }
         return p.getInjury() != null ? Availability.Reason.INJURED : Availability.Reason.AVAILABLE;
     }

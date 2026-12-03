@@ -16,7 +16,9 @@ import com.rndmodgames.futtoboru.match.ecs.TickProfile;
  * E-19d (D14): which {@link TickProfile} a match runs, from {@code gamedata/core/engine/ticks.json}. A watched match
  * runs the {@code watched} profile; a match nobody watches runs its competition's {@code unwatched} profile, or the
  * default {@code unwatched} one (no {@code competition}) when its competition has none, a friendly included.
- * Without the file (or a record) the engine's full clock ({@link TickProfile#FULL}) is used.
+ * ENG-30HZ (FUT-03 A-12 option C): with no default {@code unwatched} record, a match nobody watches runs the
+ * {@code watched} clock and its tuning, so one clock plays every match (the core pack today).
+ * Without the file (or any record) the engine's full clock ({@link TickProfile#FULL}) is used.
  *
  * A profile may carry its own calibration ({@code tuning}: parameter path to value, e.g. {@code "ai.shotRangeM": 25}),
  * applied on top of the engine's parameters whenever a match runs at that clock, a replay included (§6: a coarser
@@ -66,10 +68,18 @@ public final class TickProfiles {
         return new TickProfiles(TickProfile.FULL, TickProfile.FULL, Map.of());
     }
 
+    /**
+     * CAL-WATCHED: these profiles with every match on the watched clock and its tuning, as if someone watched each one
+     * (calibration of the watched profile).
+     */
+    public TickProfiles watchedEverywhere() {
+        return new TickProfiles(watched, watched, Map.of(), tuning);
+    }
+
     /** Profiles from the text of a {@code ticks.json} (null or empty: the full clock everywhere). */
     public static TickProfiles parse(String json) {
         TickProfile watched = TickProfile.FULL;
-        TickProfile unwatched = TickProfile.FULL;
+        TickProfile unwatched = null;
         Map<String, TickProfile> byCompetition = new LinkedHashMap<>();
         Map<TickProfile, Map<String, Double>> tuning = new LinkedHashMap<>();
         if (json != null && !json.isBlank()) {
@@ -110,7 +120,8 @@ public final class TickProfiles {
                 }
             }
         }
-        return new TickProfiles(watched, unwatched, byCompetition, tuning);
+        // ENG-30HZ: no default unwatched record, the one clock (the watched one) for every match
+        return new TickProfiles(watched, unwatched != null ? unwatched : watched, byCompetition, tuning);
     }
 
     /** The clock of a match someone watches. */

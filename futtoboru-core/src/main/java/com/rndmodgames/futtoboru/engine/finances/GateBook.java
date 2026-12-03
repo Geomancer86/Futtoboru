@@ -93,7 +93,9 @@ public final class GateBook {
         int capacity = ground.getCapacity();
         int ceiling = capacity;
         // the sale a day: the model's share of the ground, a friendly's own share, the crowd's answer to the price (GATE-01)
-        double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy);
+        double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy)
+                * ExhibitionGate.crowdFactorOf(game, match, false) // E-05: the curiosity of a night under the lamps
+                * LeagueGate.crowdFactor(game, match); // ALL-01e: an Alliance match draws its league's share
         int maxPerDay = (int) ((capacity / 7) * share);
         int minPerDay = Math.max((int) ((friendly ? 5 : 20) * share), 1);
         if (friendly && economy.getFriendlyCrowdMax() > 0) {
@@ -103,7 +105,8 @@ public final class GateBook {
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
         int days = (int) Math.min(SELLING_DAYS, until + 1);
-        BigDecimal admission = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match));
+        BigDecimal admission = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match))
+                .multiply(BigDecimal.valueOf(ExhibitionGate.admissionFactorOf(match))); // E-05: admission x2
         int least = Math.min(ceiling, days * minPerDay);
         int most = Math.min(ceiling, days * maxPerDay);
         return new ExpectedGate(pounds(admission, least), pounds(admission, most));
@@ -155,6 +158,21 @@ public final class GateBook {
         return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
     }
 
+    /** E-05: the same forecast for a night under the lamps at the ground of {@code home} on {@code day} (evening, x gate, x admission). */
+    public static ExpectedGate forecastExhibition(SaveGame game, Club home, LocalDate day,
+            com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds.Kind kind) {
+        if (game == null || home == null || day == null || kind == null) {
+            return null;
+        }
+        Match probe = new Match();
+        probe.setMatchType(Match.FRIENDLY_MATCH);
+        probe.setHomeClubId(home.getId());
+        probe.setMatchDateTime(day.atTime(19, 30));
+        probe.setExhibition(new com.rndmodgames.futtoboru.data.ExhibitionPlan(kind.id(), kind.lampCount(),
+                kind.hireShillings()));
+        return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+    }
+
     /**
      * GATE-01: what a full week of sale should bring for a home match of {@code matchType} at the price the club
      * charges now, for the price panel beside each step. The next home match of that kind names the opponent (the
@@ -178,8 +196,13 @@ public final class GateBook {
                     && home.getId().equals(m.getHomeClubId()) && m.getMatchDateTime() != null
                     && !m.getMatchDateTime().toLocalDate().isBefore(today)) {
                 probe.setAwayClubId(m.getAwayClubId());
+                probe.setCompetitionId(m.getCompetitionId()); // ALL-01e: its league's crowd
                 break;
             }
+        }
+        if (probe.getCompetitionId() == null && matchType == Match.LEAGUE_MATCH) { // ALL-01e: the club's own league
+            probe.setCompetitionId(com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(game,
+                    com.rndmodgames.futtoboru.engine.season.Leagues.of(game, home)));
         }
         return forecast(game, probe, today);
     }

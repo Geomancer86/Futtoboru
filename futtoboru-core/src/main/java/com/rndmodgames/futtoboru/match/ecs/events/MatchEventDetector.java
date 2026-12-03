@@ -47,7 +47,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * <li>EV-POST ({@link ChanceDetector}): WOODWORK when the ball strikes a post or the bar in play [key], NEAR_MISS
  *     when an untouched shot goes out close to the frame [extended], and the big-save mark of a SAVE;</li>
  * <li>MD-02h, for the team stats of a match nobody watched ({@link StatsDetector}) [full, no reporter's line]: PASS,
- *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL.</li>
+ *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL;</li>
+ * <li>ECS-PEN-TAKER: PENALTY once a penalty kick (from 1891) is settled: scored, saved by the keeper, or missed (out,
+ *     the woodwork and back, any other touch first) [key].</li>
  * </ul>
  */
 public final class MatchEventDetector {
@@ -96,6 +98,11 @@ public final class MatchEventDetector {
     private int shotTeam = -1;
     private int shotRef = -1;
     private long shotTick;
+    /** ECS-PEN-TAKER: a penalty kick taken and not settled yet: its side (-1 none), taker ref, tick, spot. */
+    private int penTeam = -1;
+    private int penRef = -1;
+    private long penTick;
+    private double penX, penY;
 
     /**
      * Call once the world is fully set up (players, ball, officials, play state, AI) and before the first tick.
@@ -209,6 +216,10 @@ public final class MatchEventDetector {
         stats.action(r, now);
         chances.touched();
         int ref = ref(r.actor);
+        if (penTeam >= 0 && now > penTick) {
+            AthleteComponent k = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
+            boolean saved = r.team != penTeam && k != null && k.isKeeper();            settlePenalty(now, saved ? MatchEvent.PENALTY_SAVED : MatchEvent.PENALTY_MISSED, saved ? ref : -1);
+        }
         if (shotTeam >= 0) {
             AthleteComponent a = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
             if (r.team != shotTeam && a != null && a.isKeeper() && now - shotTick <= saveWindowTicks) {
@@ -273,14 +284,22 @@ public final class MatchEventDetector {
                     log.add(now, MatchEventType.KICK_OFF, r.restartTeam, ref(r.offender), -1, r.x, r.y,
                             nextKickOffOpens ? 1 : 0);
                     nextKickOffOpens = false;
+                } else if (r.restartType == RestartType.PENALTY_KICK.ordinal()) {
+                    penTeam = r.restartTeam;
+                    penRef = ref(r.offender);
+                    penTick = now;
+                    penX = r.x;
+                    penY = r.y;
                 }
                 break;
             case LawRecord.GOAL:
                 shotTeam = -1;
+                settlePenaltyAtGoal(r, now);
                 goal(r, now, false);
                 break;
             case LawRecord.DISPUTED_GOAL: {
                 shotTeam = -1;
+                settlePenaltyAtGoal(r, now);
                 int data = votes(r, 0) | (r.scoringTeam >= 0 ? MatchEvent.GOAL_STOOD : 0);
                 log.add(now, MatchEventType.DISPUTED_GOAL, r.appealingTeam, -1, -1, r.x, r.y, data);
                 if (r.scoringTeam >= 0) {
@@ -289,6 +308,7 @@ public final class MatchEventDetector {
                 break;
             }
             case LawRecord.OUT_OF_PLAY:
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
                 if (shotTeam >= 0) {
                     chances.outOfPlay(now, r.x, r.y, r.z, shotTeam, shotRef);
                 }
@@ -315,16 +335,33 @@ public final class MatchEventDetector {
                 break;
             case LawRecord.HALF_TIME:
                 shotTeam = -1;
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
                 nextKickOffOpens = true;
                 log.add(now, MatchEventType.HALF_TIME, -1, -1, -1, 0, 0, score());
                 break;
             case LawRecord.FULL_TIME:
                 shotTeam = -1;
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
                 log.add(now, MatchEventType.FULL_TIME, -1, -1, -1, 0, 0, score());
                 break;
             default:
                 break;
         }
+    }
+
+    /** ECS-PEN-TAKER: a goal (or a disputed one) settles a pending kick: scored when it counts for the kicking side. */
+    private void settlePenaltyAtGoal(LawRecord r, long now) {
+        settlePenalty(now, r.scoringTeam >= 0 && r.scoringTeam == penTeam ? MatchEvent.PENALTY_SCORED
+                : MatchEvent.PENALTY_MISSED, -1);
+    }
+
+    /** ECS-PEN-TAKER: logs the pending penalty kick (if any) with its result and clears it. */
+    private void settlePenalty(long now, int result, int keeperRef) {
+        if (penTeam < 0) {
+            return;
+        }
+        log.add(now, MatchEventType.PENALTY, penTeam, penRef, keeperRef, penX, penY, result);
+        penTeam = -1;
     }
 
     private void goal(LawRecord r, long now, boolean disputed) {
@@ -338,7 +375,8 @@ public final class MatchEventDetector {
     }
 
     private static int votes(LawRecord r, int kind) {
-        return MatchEvent.appeal(r.homeUmpireVote, r.awayUmpireVote, r.refereeCalled, r.refereeVote, r.given, kind);
+        return MatchEvent.appeal(r.homeUmpireVote, r.awayUmpireVote, r.refereeCalled, r.refereeVote, r.given, kind)
+                | (r.leanDecided ? MatchEvent.LEAN_DECIDED : 0) | (r.crowdSwayed ? MatchEvent.CROWD_SWAYED : 0);
     }
 
     private int score() {

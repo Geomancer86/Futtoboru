@@ -28,7 +28,11 @@ public final class PoseCues {
         /** ANIM-01 (appended: the replay buffer stores the ordinal): first touch, standing tackle, appeal, keeper's bounce. */
         TRAP("trap", 3, 8), TACKLE("tackle", 4, 10), APPEAL("appeal", 3, 4, 1.0), BOUNCE("bounce", 4, 6),
         /** ANIM-02 (appended): an umpire's raised flag, the referee's signal; officials only. */
-        FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2);
+        FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2),
+        /** D-01 (appended): a short side-foot pass (under {@link #LONG_PASS_M}); outfield only. */
+        PASS("pass", 3, 10),
+        /** VIEW-DIVE (appended): a keeper's hand-off in a dive (parry): the arm pushes the ball away. */
+        PARRY("parry", 3, 10);
 
         public final String anim;
         public final int frames;
@@ -149,13 +153,17 @@ public final class PoseCues {
             case ActionRecord.HEADED -> Cue.HEADER;
             case ActionRecord.THROWN -> keeper ? Cue.THROW : Cue.NONE; // a throw-in comes with its law record
             case ActionRecord.CAUGHT -> keeper ? (wide ? Cue.DIVE : Cue.CATCH) : Cue.NONE;
-            case ActionRecord.PARRIED -> keeper ? (wide ? Cue.DIVE : Cue.PUNCH) : Cue.NONE;
+            case ActionRecord.PARRIED -> keeper ? (wide ? Cue.PARRY : Cue.PUNCH) : Cue.NONE;
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
-            case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : Cue.NONE;
+            case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : shortPass(r) && !keeper ? Cue.PASS : Cue.NONE;
             case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;
             case ActionRecord.TOUCHED -> r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
             default -> Cue.NONE;
         };
+    }
+
+    private static boolean shortPass(ActionRecord r) {
+        return r.intent == ActionIntent.PASS && !longKick(r);
     }
 
     private static boolean longKick(ActionRecord r) {
@@ -255,6 +263,49 @@ public final class PoseCues {
     /** Dive heading (rad), or NaN to keep the facing. */
     public double heading(int actor) {
         return actor < 0 || actor >= heading.length ? Double.NaN : heading[actor];
+    }
+
+    /** D-02: a pass armed with the ball this close shows the plant frame (m). */
+    public static final double PLANT_REACH_M = 1.8;
+    /** D-02: a header armed with the ball this close shows the crouch (m). */
+    public static final double CROUCH_REACH_M = 3.5;
+    /** D-02: a ball this fast (m/s), flying toward the keeper, sets him. */
+    public static final double KEEPER_SET_SPEED_MPS = 7.0;
+    /** D-02: the keeper sets when the ball is within this range of him (m). */
+    public static final double KEEPER_SET_RANGE_M = 28.0;
+    /** D-02: the ball's flight must point within this angle of the keeper (rad). */
+    public static final double KEEPER_SET_CONE_RAD = Math.toRadians(20);
+
+    /** D-02: the anticipation frame of an armed intent, view-side only (no cue ordinal: nothing is stored in replays). */
+    public enum Anticipation { NONE, PLANT, CROUCH, KEEPER_SET }
+
+    /** D-02: plant for a pass, crouch for a header, armed with the ball near; {@link Anticipation#NONE} otherwise. */
+    public static Anticipation anticipation(ActionIntent armed, boolean pending, double ballDistance) {
+        if (!pending) {
+            return Anticipation.NONE;
+        }
+        if (armed == ActionIntent.PASS && ballDistance <= PLANT_REACH_M) {
+            return Anticipation.PLANT;
+        }
+        if (armed == ActionIntent.HEADER && ballDistance <= CROUCH_REACH_M) {
+            return Anticipation.CROUCH;
+        }
+        return Anticipation.NONE;
+    }
+
+    /**
+     * D-02: whether the keeper takes his "set" stance: the ball (position and velocity, m, m/s) flies fast, close enough
+     * and toward him (within {@link #KEEPER_SET_CONE_RAD} of the line to him), and he does not hold it.
+     */
+    public static boolean keeperSet(double kx, double ky, double bx, double by, double bvx, double bvy, boolean holding) {
+        double speed = Math.sqrt(bvx * bvx + bvy * bvy);
+        double dx = kx - bx;
+        double dy = ky - by;
+        double dist = Math.sqrt(dx * dx + dy * dy);
+        if (holding || speed < KEEPER_SET_SPEED_MPS || dist > KEEPER_SET_RANGE_M || dist < 0.5) {
+            return false;
+        }
+        return (bvx * dx + bvy * dy) / (speed * dist) >= Math.cos(KEEPER_SET_CONE_RAD);
     }
 
     /** Whether the wind-up is shown: a shot, clearance or cross armed with the ball at his feet. */

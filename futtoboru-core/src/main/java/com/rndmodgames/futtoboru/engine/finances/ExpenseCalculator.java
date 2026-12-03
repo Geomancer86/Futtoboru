@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.finances;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDateTime;
+import java.util.Map;
 import java.util.Random;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -29,54 +30,46 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public class ExpenseCalculator {
     
     private final Futtoboru game;
-    
+
+    /** CAL-01e: fixed running-cost figures (tests), or null to read {@link FinanceRules#rules()} at each call */
+    private final Map<String, BigDecimal> fixedRules;
+
     /** @param game owns the random source the monthly variation is forked from (null: the database loader's) */
     public ExpenseCalculator(Futtoboru game) {
-        this.game = game;
+        this(game, null);
     }
-    
-    // Historical expense percentages (from Everton 1888-89)
-    private static final double STADIUM_MAINTENANCE_PERCENTAGE = 0.05; // 5% of stadium value annually
-    private static final double PITCH_MAINTENANCE_PERCENTAGE = 0.02;   // 2% of stadium value annually
-    
-    // Equipment costs per player (weekly)
-    private static final BigDecimal MIN_EQUIPMENT_PER_PLAYER = new BigDecimal("0.025"); // £0.025/week
-    private static final BigDecimal MAX_EQUIPMENT_PER_PLAYER = new BigDecimal("0.060"); // £0.060/week
-    
-    // Staff wages (weekly)
-    private static final BigDecimal MIN_TRAINER_WAGE = new BigDecimal("1.00");  // £1.00/week
-    private static final BigDecimal MAX_TRAINER_WAGE = new BigDecimal("2.00");  // £2.00/week
-    private static final BigDecimal MIN_GROUNDSMAN_WAGE = new BigDecimal("0.50"); // £0.50/week per groundsman
-    private static final BigDecimal MAX_GROUNDSMAN_WAGE = new BigDecimal("1.00"); // £1.00/week per groundsman
-    private static final int GROUNDSMEN_PER_CAPACITY = 5000; // 1 groundsman per 5000 capacity
+
+    /** @param rules the running-cost figures to use (null: the loaded game data's, {@link FinanceRules#rules()}) */
+    ExpenseCalculator(Futtoboru game, Map<String, BigDecimal> rules) {
+        this.game = game;
+        this.fixedRules = rules;
+    }
 
     /**
      * BUG-10: the club secretary's weekly salary before the club's overhead share (placeholder, D30: listed for
      * review; nothing sourced on 1888 secretaries' pay yet). An amateur club's small share stands for an honorary
-     * secretary's expenses.
+     * secretary's expenses. CAL-01e: the code default; the game reads {@code secretary-wage} of
+     * {@code finances/rules.json}.
      */
-    static final BigDecimal SECRETARY_WAGE = new BigDecimal("1.50");
+    static final BigDecimal SECRETARY_WAGE = FinanceRules.defaults().get(FinanceRules.SECRETARY_WAGE);
 
     /**
      * FIX-ECO: the share of the administrative costs (printing, postage, advertising) that runs on in the close
-     * season: the annual meeting, next season's fixtures and engagements (placeholder, D30).
+     * season: the annual meeting, next season's fixtures and engagements (placeholder, D30). CAL-01e: the code
+     * default; the game reads {@code close-season-admin}.
      */
-    static final BigDecimal CLOSE_SEASON_ADMIN = new BigDecimal("0.5");
+    static final BigDecimal CLOSE_SEASON_ADMIN = FinanceRules.defaults().get(FinanceRules.CLOSE_SEASON_ADMIN);
 
-    // Administrative expenses (weekly)
-    private static final BigDecimal MIN_ADMIN_EXPENSE = new BigDecimal("0.50");  // £0.50/week
-    private static final BigDecimal MAX_ADMIN_EXPENSE = new BigDecimal("2.00"); // £2.00/week
-    
-    // Other expenses (weekly)
-    private static final BigDecimal MIN_MEDICAL = new BigDecimal("0.20");
-    private static final BigDecimal MAX_MEDICAL = new BigDecimal("0.50");
-    private static final BigDecimal MIN_INSURANCE = new BigDecimal("0.10");
-    private static final BigDecimal MAX_INSURANCE = new BigDecimal("0.30");
-    private static final BigDecimal MIN_TRAINING = new BigDecimal("0.30");
-    private static final BigDecimal MAX_TRAINING = new BigDecimal("0.80");
-    private static final BigDecimal MIN_ENTERTAINMENT = new BigDecimal("0.10");
-    private static final BigDecimal MAX_ENTERTAINMENT = new BigDecimal("0.30");
-    
+    private Map<String, BigDecimal> rules() {
+        return fixedRules != null ? fixedRules : FinanceRules.rules();
+    }
+
+    /** A rule value between min and max at the draw {@code u} in [0, 1) */
+    private static BigDecimal between(Map<String, BigDecimal> rules, String min, String max, double u) {
+        BigDecimal lo = rules.get(min);
+        return lo.add(rules.get(max).subtract(lo).multiply(BigDecimal.valueOf(u)));
+    }
+
     /**
      * Calculate weekly expenses for a club
      * 
@@ -97,13 +90,15 @@ public class ExpenseCalculator {
         expenses.setPeriodEnd(gameDate.plusWeeks(1));
         expenses.setPeriodType("WEEKLY");
         
+        Map<String, BigDecimal> rules = rules();
+
         // Get club attributes for scaling
         int rosterSize = club.getPlayers() != null ? club.getPlayers().size() : 20;
         Stadium stadium = club.getStadium();
-        BigDecimal stadiumValue = stadium != null && stadium.getValue() != null ? 
-            stadium.getValue() : BigDecimal.valueOf(5000);
-        int stadiumCapacity = stadium != null && stadium.getCapacity() != null ? 
-            stadium.getCapacity() : 10000;
+        BigDecimal stadiumValue = stadium != null && stadium.getValue() != null ?
+            stadium.getValue() : rules.get(FinanceRules.DEFAULT_GROUND_VALUE);
+        int stadiumCapacity = stadium != null && stadium.getCapacity() != null ?
+            stadium.getCapacity() : rules.get(FinanceRules.DEFAULT_GROUND_CAPACITY).intValue();
         
         expenses.setRosterSize(rosterSize);
         expenses.setStadiumValue(stadiumValue);
@@ -128,21 +123,23 @@ public class ExpenseCalculator {
         boolean tenant = stadium != null && !stadium.isOwned();
 
         // Calculate each expense category
-        BigDecimal stadiumUpkeep = calculateStadiumMaintenance(stadiumValue, monthlyRandom);
-        BigDecimal pitchUpkeep = calculatePitchMaintenance(stadiumValue, gameDate, monthlyRandom);
-        BigDecimal equipment = calculateMaterialsEquipment(rosterSize, monthlyRandom);
-        BigDecimal[] staff = calculateStaffWages(stadiumCapacity, monthlyRandom);
+        BigDecimal stadiumUpkeep = calculateStadiumMaintenance(rules, stadiumValue, monthlyRandom);
+        BigDecimal pitchUpkeep = calculatePitchMaintenance(rules, stadiumValue, gameDate, monthlyRandom);
+        BigDecimal equipment = calculateMaterialsEquipment(rules, rosterSize, monthlyRandom);
+        BigDecimal[] staff = calculateStaffWages(rules, stadiumCapacity, monthlyRandom);
         // TRN-01: a trainer the committee engaged is paid the wage it agreed (the draw above is still made)
         Integer agreedPence = game != null && game.getCurrentGame() != null
                 ? game.getCurrentGame().getTrainerWages().get(String.valueOf(club.getId())) : null;
         if (agreedPence != null) {
             staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
         }
-        BigDecimal admin = calculateAdministrativeExpenses(rosterSize, monthlyRandom);
-        BigDecimal[] other = calculateOtherExpenses(monthlyRandom);
+        BigDecimal admin = calculateAdministrativeExpenses(rules, rosterSize, monthlyRandom);
+        BigDecimal[] other = calculateOtherExpenses(rules, monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);
         BigDecimal otherCosts = other[0].add(other[1]).add(other[2]).add(other[3]);
-        BigDecimal rent = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(calculateStadiumRent(stadium), level);
+        // ALL-01e: the rent the club's gates can bear (GroundRent), a playing week's share of it
+        BigDecimal rent = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(calculateStadiumRent(
+                GroundRent.annual(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())), level);
         if (closeSeason) {
             // a tenant's ground goes back to its summer use (most 1888 League grounds were cricket grounds let to
             // the football club for the winter): no rent, upkeep or groundsman of his; an owner keeps one man on it.
@@ -154,7 +151,7 @@ public class ExpenseCalculator {
             rent = BigDecimal.ZERO;
             staffWages = tenant ? BigDecimal.ZERO : staff[2];
             equipment = BigDecimal.ZERO;
-            admin = admin.multiply(CLOSE_SEASON_ADMIN);
+            admin = admin.multiply(rules.get(FinanceRules.CLOSE_SEASON_ADMIN));
             otherCosts = other[1];
         }
         expenses.setStadiumMaintenance(scaled(stadiumUpkeep, share));
@@ -162,7 +159,8 @@ public class ExpenseCalculator {
         expenses.setMaterialsEquipment(scaled(equipment, share));
         expenses.setStaffWages(scaled(staffWages.setScale(2, RoundingMode.HALF_UP), share));
         // BUG-10: every club pays its secretary (the player at his own club), no draw (the month's draws stay put)
-        expenses.setSecretaryWage(secretaryWage(game != null ? game.getCurrentGame() : null, club, share));
+        expenses.setSecretaryWage(secretaryWage(game != null ? game.getCurrentGame() : null, club, share,
+                rules.get(FinanceRules.SECRETARY_WAGE)));
         expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share));
         expenses.setStadiumRent(rent);
         expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share));
@@ -186,14 +184,14 @@ public class ExpenseCalculator {
     
     /**
      * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#secretaryOf}: the player at his own club,
-     * an AI club's secretary), {@link #SECRETARY_WAGE} times the club's overhead share; nothing while the post is
-     * empty (the day after a dismissal).
+     * an AI club's secretary), {@code wage} ({@code secretary-wage}, CAL-01e) times the club's overhead share;
+     * nothing while the post is empty (the day after a dismissal).
      */
-    static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share) {
+    static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share, BigDecimal wage) {
         if (save == null || club == null || StaffRoles.secretaryOf(save, club) == null) {
             return BigDecimal.ZERO;
         }
-        return scaled(SECRETARY_WAGE, share);
+        return scaled(wage, share);
     }
 
     /** A base overhead times the club's share of it, to the penny */
@@ -206,9 +204,10 @@ public class ExpenseCalculator {
      * Base: 5% of stadium value annually
      * Variation: ±20% monthly
      */
-    private BigDecimal calculateStadiumMaintenance(BigDecimal stadiumValue, Random random) {
+    private BigDecimal calculateStadiumMaintenance(Map<String, BigDecimal> rules, BigDecimal stadiumValue,
+            Random random) {
         // Annual: 5% of stadium value
-        BigDecimal annualMaintenance = stadiumValue.multiply(BigDecimal.valueOf(STADIUM_MAINTENANCE_PERCENTAGE));
+        BigDecimal annualMaintenance = stadiumValue.multiply(rules.get(FinanceRules.GROUND_UPKEEP_SHARE));
         BigDecimal weeklyBase = annualMaintenance.divide(BigDecimal.valueOf(52), 4, RoundingMode.HALF_UP);
         
         // Monthly variation: ±20% (0.8 to 1.2)
@@ -223,9 +222,10 @@ public class ExpenseCalculator {
      * Variation: ±30% monthly
      * Seasonal: Higher in winter (wet weather)
      */
-    private BigDecimal calculatePitchMaintenance(BigDecimal stadiumValue, LocalDateTime gameDate, Random random) {
+    private BigDecimal calculatePitchMaintenance(Map<String, BigDecimal> rules, BigDecimal stadiumValue,
+            LocalDateTime gameDate, Random random) {
         // Annual: 2% of stadium value
-        BigDecimal annualMaintenance = stadiumValue.multiply(BigDecimal.valueOf(PITCH_MAINTENANCE_PERCENTAGE));
+        BigDecimal annualMaintenance = stadiumValue.multiply(rules.get(FinanceRules.PITCH_UPKEEP_SHARE));
         BigDecimal weeklyBase = annualMaintenance.divide(BigDecimal.valueOf(52), 4, RoundingMode.HALF_UP);
         
         // Monthly variation: ±30% (0.7 to 1.3)
@@ -256,12 +256,9 @@ public class ExpenseCalculator {
      * Per player: £0.025-0.060/week
      * Variation: ±25% monthly
      */
-    private BigDecimal calculateMaterialsEquipment(int rosterSize, Random random) {
+    private BigDecimal calculateMaterialsEquipment(Map<String, BigDecimal> rules, int rosterSize, Random random) {
         // Per player weekly cost
-        BigDecimal perPlayerRange = MAX_EQUIPMENT_PER_PLAYER.subtract(MIN_EQUIPMENT_PER_PLAYER);
-        BigDecimal perPlayerCost = MIN_EQUIPMENT_PER_PLAYER.add(
-            perPlayerRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        );
+        BigDecimal perPlayerCost = between(rules, FinanceRules.KIT_MIN, FinanceRules.KIT_MAX, random.nextDouble());
         
         // Monthly variation: ±25% (0.75 to 1.25)
         double variation = 0.75 + (random.nextDouble() * 0.5);
@@ -278,19 +275,15 @@ public class ExpenseCalculator {
      *
      * @return the trainer's wage, all the groundsmen's wages, one groundsman's wage (unrounded)
      */
-    private BigDecimal[] calculateStaffWages(int stadiumCapacity, Random random) {
+    private BigDecimal[] calculateStaffWages(Map<String, BigDecimal> rules, int stadiumCapacity, Random random) {
         // Trainer wage
-        BigDecimal trainerRange = MAX_TRAINER_WAGE.subtract(MIN_TRAINER_WAGE);
-        BigDecimal trainerWage = MIN_TRAINER_WAGE.add(
-            trainerRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        );
+        BigDecimal trainerWage = between(rules, FinanceRules.TRAINER_MIN, FinanceRules.TRAINER_MAX,
+                random.nextDouble());
 
         // Groundsmen (1 per 5000 capacity, minimum 1)
-        int numGroundsmen = Math.max(1, stadiumCapacity / GROUNDSMEN_PER_CAPACITY);
-        BigDecimal groundsmanRange = MAX_GROUNDSMAN_WAGE.subtract(MIN_GROUNDSMAN_WAGE);
-        BigDecimal groundsmanWage = MIN_GROUNDSMAN_WAGE.add(
-            groundsmanRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        );
+        int numGroundsmen = Math.max(1, stadiumCapacity / rules.get(FinanceRules.CAPACITY_PER_GROUNDSMAN).intValue());
+        BigDecimal groundsmanWage = between(rules, FinanceRules.GROUNDSMAN_MIN, FinanceRules.GROUNDSMAN_MAX,
+                random.nextDouble());
         return new BigDecimal[] { trainerWage, groundsmanWage.multiply(BigDecimal.valueOf(numGroundsmen)),
                 groundsmanWage };
     }
@@ -301,12 +294,9 @@ public class ExpenseCalculator {
      * Scales with roster size
      * Variation: ±15% monthly
      */
-    private BigDecimal calculateAdministrativeExpenses(int rosterSize, Random random) {
+    private BigDecimal calculateAdministrativeExpenses(Map<String, BigDecimal> rules, int rosterSize, Random random) {
         // Base weekly cost
-        BigDecimal adminRange = MAX_ADMIN_EXPENSE.subtract(MIN_ADMIN_EXPENSE);
-        BigDecimal baseAdmin = MIN_ADMIN_EXPENSE.add(
-            adminRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        );
+        BigDecimal baseAdmin = between(rules, FinanceRules.ADMIN_MIN, FinanceRules.ADMIN_MAX, random.nextDouble());
         
         // Scale with roster size (20 players = 1.0x, 30 players = 1.2x)
         double clubSizeMultiplier = 0.8 + ((double)rosterSize / 20.0 * 0.4);
@@ -324,12 +314,7 @@ public class ExpenseCalculator {
      * From Stadium data: annualRent / 35 (FIX-ECO: the year's rent is paid over the playing weeks, when the club
      * has the ground; nothing in the close season)
      */
-    private BigDecimal calculateStadiumRent(Stadium stadium) {
-        if (stadium == null || stadium.isOwned()) {
-            return BigDecimal.ZERO;
-        }
-
-        BigDecimal annualRent = stadium.getAnnualRent();
+    private BigDecimal calculateStadiumRent(BigDecimal annualRent) {
         if (annualRent == null || annualRent.compareTo(BigDecimal.ZERO) <= 0) {
             return BigDecimal.ZERO;
         }
@@ -344,34 +329,20 @@ public class ExpenseCalculator {
      *
      * @return medical, insurance, training, entertainment (unrounded)
      */
-    private BigDecimal[] calculateOtherExpenses(Random random) {
+    private BigDecimal[] calculateOtherExpenses(Map<String, BigDecimal> rules, Random random) {
 
         // Monthly variation: ±20% (0.8 to 1.2)
-        double variation = 0.8 + (random.nextDouble() * 0.4);
-        
-        // Medical expenses
-        BigDecimal medicalRange = MAX_MEDICAL.subtract(MIN_MEDICAL);
-        BigDecimal medical = MIN_MEDICAL.add(
-            medicalRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        ).multiply(BigDecimal.valueOf(variation));
-        
-        // Insurance
-        BigDecimal insuranceRange = MAX_INSURANCE.subtract(MIN_INSURANCE);
-        BigDecimal insurance = MIN_INSURANCE.add(
-            insuranceRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        ).multiply(BigDecimal.valueOf(variation));
-        
-        // Training expenses
-        BigDecimal trainingRange = MAX_TRAINING.subtract(MIN_TRAINING);
-        BigDecimal training = MIN_TRAINING.add(
-            trainingRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        ).multiply(BigDecimal.valueOf(variation));
-        
-        // Entertainment
-        BigDecimal entertainmentRange = MAX_ENTERTAINMENT.subtract(MIN_ENTERTAINMENT);
-        BigDecimal entertainment = MIN_ENTERTAINMENT.add(
-            entertainmentRange.multiply(BigDecimal.valueOf(random.nextDouble()))
-        ).multiply(BigDecimal.valueOf(variation));
+        BigDecimal variation = BigDecimal.valueOf(0.8 + (random.nextDouble() * 0.4));
+
+        // Medical, insurance, training, entertainment (draws in this order)
+        BigDecimal medical = between(rules, FinanceRules.MEDICAL_MIN, FinanceRules.MEDICAL_MAX, random.nextDouble())
+                .multiply(variation);
+        BigDecimal insurance = between(rules, FinanceRules.INSURANCE_MIN, FinanceRules.INSURANCE_MAX,
+                random.nextDouble()).multiply(variation);
+        BigDecimal training = between(rules, FinanceRules.TRAINING_MIN, FinanceRules.TRAINING_MAX,
+                random.nextDouble()).multiply(variation);
+        BigDecimal entertainment = between(rules, FinanceRules.ENTERTAINMENT_MIN, FinanceRules.ENTERTAINMENT_MAX,
+                random.nextDouble()).multiply(variation);
 
         return new BigDecimal[] { medical, insurance, training, entertainment };
     }

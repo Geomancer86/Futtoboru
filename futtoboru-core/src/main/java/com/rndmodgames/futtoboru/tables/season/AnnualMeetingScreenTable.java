@@ -36,6 +36,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class AnnualMeetingScreenTable extends VisTable {
 
+    /** LG-1892b: the second ballot's line (tests find it by name). */
+    public static final String SECOND_BALLOT_NAME = "agm-second-ballot";
+
     private final Futtoboru game;
     private MainMenuManager menuManager;
     /** The club the meeting belongs to, kept after the player leaves it (he has no club then). */
@@ -70,6 +73,11 @@ public class AnnualMeetingScreenTable extends VisTable {
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "agm_heading"); // QOL-06
         this.add(title).left().row();
+        if (page.leagueName != null) { // ALL-01c: whose meeting (the Football League or the Alliance)
+            VisLabel league = new VisLabel(LanguageModLoader.format("agm_screen_league", page.leagueName));
+            league.setColor(UiTheme.color("text.secondary"));
+            this.add(league).left().row();
+        }
         this.addSeparator();
         this.row();
 
@@ -131,7 +139,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             l.setColor(UiTheme.color(page.targetPosition == null ? "text.primary" : met ? "state.positive" : "state.negative"));
             body.add(l).left().row();
         }
-        VisLabel vote = new VisLabel(text(page.voteKey())
+        VisLabel vote = new VisLabel(page.voteLine()
                 + (page.votesFor != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)
                         ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
         vote.setWrap(true);
@@ -142,6 +150,15 @@ public class AnnualMeetingScreenTable extends VisTable {
                     page.extraPlaces));
             grows.setWrap(true);
             body.add(grows).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+        }
+        String second = page.secondBallotLine();
+        if (second != null) { // LG-1892b: the second ballot, for the Second Division
+            VisLabel ballot = new VisLabel(second);
+            ballot.setName(SECOND_BALLOT_NAME);
+            ballot.setWrap(true);
+            ballot.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot) ? "state.positive"
+                    : page.secondBallot != null ? "state.negative" : "text.primary"));
+            body.add(ballot).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
         }
         if (page.supporters != null) { // FAN-01: the supporters are heard
             VisLabel heard = new VisLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));

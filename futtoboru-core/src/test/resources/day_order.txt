@@ -22,10 +22,15 @@ matches.simulate
 matches.compute?
 # finishDay: today's outcomes, then date + 1 and every daily system on the new date
 matches.apply
+reserves.play
 era.announce
 injuries.recover
+injuries.influenza
+internationals.callups
 scripts
 authority.schedule
+matches.postpone
+alliance.founding
 committee
 preseason
 jobs.openings?
@@ -49,6 +54,7 @@ messages.deliver
 messages.paper
 messages.replyMarks
 inbox.delegation
+inbox.trust
 inbox.budget
 attributes.daily
 attributes.snapshots

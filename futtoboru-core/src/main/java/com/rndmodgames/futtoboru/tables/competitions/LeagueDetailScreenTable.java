@@ -120,6 +120,25 @@ public class LeagueDetailScreenTable extends VisTable {
         info.append(LanguageModLoader.format("league_clubs", clubCount));
         contentTable.add(CompetitionUi.dim(info.toString())).padLeft(pad).padTop(UiTheme.space("xxs")).row();
 
+        // ALL-01f: with more than one league, a link to each of the others (the table, results and fixtures switch)
+        List<League> all = com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame);
+        if (all.size() > 1) {
+            VisTable others = new VisTable(true);
+            others.add(CompetitionUi.dim(LanguageModLoader.getValue("league_switch"))).left();
+            for (League other : all) {
+                if (other == selectedLeague || other.getName() == null || other.isLapsed()) { // LG-1892e
+                    continue;
+                }
+                com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(other.getName());
+                link.setListener(url -> {
+                    selectedLeague = other;
+                    updateDynamicComponents();
+                });
+                others.add(link).left();
+            }
+            contentTable.add(others).padLeft(pad).padTop(UiTheme.space("xs")).row();
+        }
+
         // Standings (F-14): position, movement, kit swatch, club, P W D L F A GAv Pts, form
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_standings"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<LeagueTableData.Row> table = LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub());
@@ -257,13 +276,19 @@ public class LeagueDetailScreenTable extends VisTable {
         standings.add(header).row();
 
         LocalDate seasonDate = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+        java.util.Map<Integer, LeagueZones.Kind> zones = LeagueZones.marks(currentGame, selectedLeague, table.size()); // LG-1892g
         for (LeagueTableData.Row r : table) {
             Club club = r.club();
             VisTable row = new VisTable();
             if (r.own()) {
                 row.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("table.row.own")));
             }
-            row.add(new VisLabel(String.valueOf(r.position()), Align.right)).width(UiTheme.size("table.league.pos")).right().padRight(UiTheme.space("xs"));
+            VisLabel place = new VisLabel(String.valueOf(r.position()), Align.right);
+            LeagueZones.Kind zone = zones.get(r.position());
+            if (zone != null) {
+                place.setColor(UiTheme.color(zone.colourToken)); // LG-1892g: a word and a colour, the legend names it
+            }
+            row.add(place).width(UiTheme.size("table.league.pos")).right().padRight(UiTheme.space("xs"));
             row.add(movementLabel(r.movement())).width(UiTheme.size("table.league.move"));
             row.add(new Image(VisUI.getSkin().newDrawable("white", MatchPreviewScreenTable.kitColour(club, seasonDate))))
                 .size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
@@ -293,6 +318,29 @@ public class LeagueDetailScreenTable extends VisTable {
             standings.add(row).padTop(CompetitionUi.HAIRLINE).row();
         }
         contentTable.add(standings).padLeft(pad).padRight(pad).fill(false, false).row();
+        if (!zones.isEmpty()) {
+            VisTable legend = new VisTable(true);
+            legend.add(CompetitionUi.dim(LanguageModLoader.getValue("league_zone_legend"))).left();
+            for (LeagueZones.Kind kind : LeagueZones.Kind.values()) {
+                if (zones.containsValue(kind)) {
+                    VisLabel word = new VisLabel(LanguageModLoader.getValue(kind.wordKey));
+                    word.setColor(UiTheme.color(kind.colourToken));
+                    legend.add(word).left();
+                }
+            }
+            contentTable.add(legend).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+        }
+        addTestMatchCard(pad); // LG-1892g
+    }
+
+    /** LG-1892g: the test-match card of the two divisions, on either league's page once a series exists. */
+    private void addTestMatchCard(float pad) {
+        com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series series =
+                com.rndmodgames.futtoboru.engine.season.TestMatchReport.latest(currentGame);
+        if (series == null || selectedLeague != series.firstDivision() && selectedLeague != series.secondDivision()) {
+            return;
+        }
+        contentTable.add(TestMatchCard.build(series)).padLeft(pad).padRight(pad).padTop(UiTheme.space("md")).left().growX().row();
     }
 
     /** no standings yet: the clubs of the league, two columns */

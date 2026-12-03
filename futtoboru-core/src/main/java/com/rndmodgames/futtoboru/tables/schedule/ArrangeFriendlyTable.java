@@ -8,6 +8,7 @@ import java.util.List;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.widget.VisCheckBox;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -15,6 +16,8 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.GateBook;
+import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
+import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
@@ -49,6 +52,13 @@ public class ArrangeFriendlyTable extends VisTable {
     private final VisLabel statusLabel = new VisLabel();
     /** FC-01c: what the fixture should bring at the gate, once the day and the ground are known */
     private final VisLabel expectedLabel = new VisLabel("", UiTheme.style("label.small"));
+    /** E-05 S11: "Under lamps": shown only when every gate of {@link ExhibitionArranger#check} passes for the day */
+    private final VisTable lampsTable = new VisTable();
+    private final VisCheckBox lampsBox = new VisCheckBox(text("friendly_lamps_label"));
+    private final VisSelectBox<String> lampsKindBox = new VisSelectBox<>();
+    private final VisLabel lampsLabel = new VisLabel("", UiTheme.style("label.small"));
+    private final List<ExhibitionKinds.Kind> lampKinds = new ArrayList<>();
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> lampsCell;
     private final VisTextButton sendButton = new VisTextButton(text("friendly_send"),
             UiTheme.style("button.primary"));
 
@@ -116,6 +126,18 @@ public class ArrangeFriendlyTable extends VisTable {
         opponentSelectBox.addListener(validate);
         groundSelectBox.addListener(validate);
 
+        lampsTable.add(lampsBox).left();
+        lampsTable.add(lampsKindBox).growX().padLeft(UiTheme.space("sm"));
+        lampsTable.row();
+        lampsLabel.setWrap(true);
+        lampsLabel.setColor(UiTheme.color("text.secondary"));
+        lampsTable.add(lampsLabel).colspan(2).left().growX();
+        lampsBox.addListener(validate);
+        lampsKindBox.addListener(validate);
+        lampsTable.setVisible(false);
+        this.row();
+        lampsCell = this.add(lampsTable).colspan(2).left().growX().height(UiTheme.space("none"));
+
         expectedLabel.setWrap(true);
         expectedLabel.setColor(UiTheme.color("text.secondary"));
         this.row();
@@ -172,16 +194,87 @@ public class ArrangeFriendlyTable extends VisTable {
 
     private void updateSendButton() {
         sendButton.setDisabled(currentClub == null || selectedDate == null || selectedOpponent() == null);
+        updateLamps();
         updateExpected();
+    }
+
+    /**
+     * E-05 S11: the "Under lamps" line. It shows only when the lamp kinds in range pass every gate of
+     * {@link ExhibitionArranger#check} for the picked day and the club at home (era, month and weekday, notice, one a
+     * season, the League cap, the hire in the purse); the failure risk is in words, never a number.
+     */
+    private void updateLamps() {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        com.rndmodgames.futtoboru.system.data.GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance().getGameData();
+        List<ExhibitionKinds.Kind> now = new ArrayList<>();
+        if (save != null && data != null && currentClub != null && selectedDate != null
+                && groundSelectBox.getSelectedIndex() == 0) {
+            for (ExhibitionKinds.Kind k : data.exhibitions().availableOn(selectedDate.toLocalDate())) {
+                if (ExhibitionArranger.check(save, data, currentClub, selectedOpponent(),
+                        selectedDate.toLocalDate(), k, true) == ExhibitionArranger.Refusal.NONE) {
+                    now.add(k);
+                }
+            }
+        }
+        boolean same = now.size() == lampKinds.size();
+        for (int i = 0; same && i < now.size(); i++) {
+            same = now.get(i).id().equals(lampKinds.get(i).id());
+        }
+        if (!same) {
+            lampKinds.clear();
+            lampKinds.addAll(now);
+            String[] names = new String[now.size()];
+            for (int i = 0; i < names.length; i++) {
+                names[i] = now.get(i).name();
+            }
+            lampsKindBox.setItems(names);
+        }
+        boolean show = !lampKinds.isEmpty();
+        if (!show) {
+            lampsBox.setChecked(false);
+        }
+        lampsTable.setVisible(show);
+        lampsCell.height(show ? lampsTable.getPrefHeight() : UiTheme.space("none"));
+        if (show) {
+            ExhibitionKinds.Kind kind = lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex()));
+            lampsLabel.setText(FriendlyArranger.fill(text("friendly_lamps_cost"),
+                    com.rndmodgames.futtoboru.engine.finances.Money.format(ExhibitionArranger.hirePounds(kind)))
+                    + " " + text("friendly_lamps_risk"));
+        }
+        invalidateHierarchy();
     }
 
     /** FC-01c: the gate book's forecast for the picked day and ground (read only; nothing is stored here). */
     private void updateExpected() {
         com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
         Club home = groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
-        com.rndmodgames.futtoboru.data.ExpectedGate gate = selectedDate != null
-                ? GateBook.forecastFriendly(save, home, selectedDate.toLocalDate()) : null;
-        expectedLabel.setText(GateBook.describe(gate));
+        ExhibitionKinds.Kind lamps = lampsBox.isChecked() && lampsTable.isVisible() && !lampKinds.isEmpty()
+                ? lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex())) : null;
+        com.rndmodgames.futtoboru.data.ExpectedGate gate = selectedDate == null ? null
+                : lamps != null && home != null
+                        ? GateBook.forecastExhibition(save, home, selectedDate.toLocalDate(), lamps)
+                        : GateBook.forecastFriendly(save, home, selectedDate.toLocalDate());
+        String expected = GateBook.describe(gate);
+        String clash = allianceClashLine(save);
+        expectedLabel.setText(expected.isEmpty() ? clash.trim() : expected + clash);
+    }
+
+    /** ALL-01e: the warning when the picked day is the club's Alliance match day (a friendly then is fined). */
+    private String allianceClashLine(com.rndmodgames.futtoboru.system.SaveGame save) {
+        if (save == null || currentClub == null || selectedDate == null) {
+            return "";
+        }
+        Match fixture = new FriendlyArranger(game).allianceClashOn(currentClub, selectedDate.toLocalDate());
+        if (fixture == null) {
+            return "";
+        }
+        Long rivalId = currentClub.getId().equals(fixture.getHomeClubId()) ? fixture.getAwayClubId()
+                : fixture.getHomeClubId();
+        Club rival = save.getClubById(rivalId);
+        return "\n" + FriendlyArranger.fill(text("friendly_alliance_clash"), rival != null ? rival.getName() : "?",
+                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.engine.discipline.AllianceFines.CLASH_FINE));
     }
 
     private void send() {
@@ -197,7 +290,11 @@ public class ArrangeFriendlyTable extends VisTable {
             return;
         }
         boolean atHome = groundSelectBox.getSelectedIndex() == 0;
-        Match match = arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome);
+        ExhibitionKinds.Kind lamps = atHome && lampsBox.isChecked() && lampsTable.isVisible() && !lampKinds.isEmpty()
+                ? lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex())) : null;
+        Match match = lamps != null
+                ? arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, lamps)
+                : arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome);
         if (match == null) {
             return;
         }

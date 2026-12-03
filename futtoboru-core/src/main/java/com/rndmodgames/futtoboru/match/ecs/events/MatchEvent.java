@@ -25,6 +25,8 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     static final int REFEREE_CALLED = 1 << 6, GIVEN = 1 << 7, KIND_SHIFT = 8;
     /** DISPUTED_GOAL: the goal counted in the end. */
     public static final int GOAL_STOOD = 1 << 12;
+    /** B-19 (MATCH_VOICES 5.1) appeals: the umpires' lean decided it; the crowd's part of the lean did. */
+    public static final int LEAN_DECIDED = 1 << 13, CROWD_SWAYED = 1 << 14;
 
     /** FOUL kinds beyond the LawRecord foul kinds (1 from behind, 2 keeper charge, 3 rough charge). */
     public static final int FOUL_HANDBALL = 4, FOUL_CARRYING = 5;
@@ -38,6 +40,8 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     public static final int MISS_OVER = 1;
     /** EV-POST: WOODWORK data: the crossbar (FrameMember.CROSSBAR ordinal); 0 and 1 are the posts. */
     public static final int WOODWORK_BAR = 2;
+    /** ECS-PEN-TAKER: PENALTY results. */
+    public static final int PENALTY_SCORED = 0, PENALTY_SAVED = 1, PENALTY_MISSED = 2;
     /** Injury severities. */
     public static final int KNOCK = 1, PASSENGER = 2, CARRIED_OFF = 3;
 
@@ -104,6 +108,16 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
         return (data >> KIND_SHIFT) & 15;
     }
 
+    /** B-19 appeals: the home umpire's lean (or the crowd through it) changed the decision. */
+    public boolean leanDecided() {
+        return (data & LEAN_DECIDED) != 0;
+    }
+
+    /** B-19 appeals: the crowd's pressure changed the decision. */
+    public boolean crowdSwayed() {
+        return (data & CROWD_SWAYED) != 0;
+    }
+
     /** DISPUTED_GOAL: the goal counted in the end. */
     public boolean goalStood() {
         return (data & GOAL_STOOD) != 0;
@@ -152,6 +166,11 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** CHARGE: {@link #CHARGE_FAIR}, {@link #CHARGE_FORBIDDEN} or {@link #BALL_WON}; 0 for other events. */
     public int chargeKind() {
         return type == MatchEventType.CHARGE ? data : 0;
+    }
+
+    /** ECS-PEN-TAKER: PENALTY: {@link #PENALTY_SCORED}, {@link #PENALTY_SAVED} or {@link #PENALTY_MISSED}; -1 otherwise. */
+    public int penaltyResult() {
+        return type == MatchEventType.PENALTY ? data : -1;
     }
 
     /** INJURY: {@link #KNOCK}, {@link #PASSENGER} or {@link #CARRIED_OFF}. */

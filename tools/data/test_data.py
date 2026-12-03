@@ -141,7 +141,9 @@ def test_removed_record_keeps_its_number_reserved(pack):
          lambda d: [sq.update(players=[p for p in sq["players"] if p != "fred-dewhurst-1863"],
                               positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"},
-                              ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"})
+                              ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"},
+                              footballIq={k: v for k, v in sq.get("footballIq", {}).items()
+                                          if k != "fred-dewhurst-1863"})
                     for sq in d])
     for lang in ("en", "es"):
         edit(pack / "core" / "text" / lang / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
@@ -275,6 +277,24 @@ def test_position_and_dribbling_typos_are_errors(pack):
     assert "`someone-else-1860` is not a player of this squad" in out
     assert "value 30 is outside 3-23" in out
     assert "empty source" in out
+
+
+def test_football_iq_rows_are_checked(pack):
+    """FUT-03 IQ-03: a squad's footballIq row is on the attribute scale, sourced, with a confidence."""
+    shipped = json.loads(ROOT.joinpath(*SQUADS).read_text(encoding="utf-8"))
+    rows = [(sq["club"], pid, x) for sq in shipped for pid, x in sq.get("footballIq", {}).items()]
+    assert rows and all(x["confidence"] == "placeholder" and x["source"].strip() for _, _, x in rows)
+
+    def bad(d):
+        first = d[0]["players"][0]
+        d[0]["footballIq"] = {first: {"value": 24, "source": "", "confidence": "guess"},
+                              "someone-else-1860": {"value": 12, "source": "x", "confidence": "placeholder"}}
+    edit(pack.joinpath(*SQUADS), bad)
+    out = errors(pack)
+    assert "footballIq" in out and "value 24 is outside 3-23" in out
+    assert "empty source" in out
+    assert "guess" in out
+    assert "`someone-else-1860` is not a player of this squad" in out
 
 
 def test_player_without_position_is_a_warning(pack):
@@ -1033,3 +1053,110 @@ def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
 def test_atmosphere_unlisted_file_is_an_error(pack):
     edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/atmosphere.json"))
     assert "not listed in `files`" in errors(pack)
+
+# E-05 exhibition kinds and rules (era/exhibitions.json)
+def exh_edit(pack, fn):
+    edit(pack / "core" / "era" / "exhibitions.json", fn)
+
+
+def test_exhibition_bad_kind_fields_are_errors(pack):
+    def f(d):
+        d["kinds"][0].update({"lampCount": 0, "failChance": 1.5, "colourRgb": "red"})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "must be at least 1" in out and "must be between 0 and 1" in out and "six hex digits" in out
+
+
+def test_exhibition_duplicate_kind_and_reversed_years_are_errors(pack):
+    def f(d):
+        d["kinds"].append(dict(d["kinds"][0]))
+        d["kinds"][0].update({"from": 1900, "to": 1888})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "duplicate kind id" in out and "`to` is before `from`" in out
+
+
+def test_exhibition_bad_rules_are_errors(pack):
+    def f(d):
+        d["rules"].update({"months": [13], "weekdays": [], "failureMix": {"FLICKER": 1, "PARTIAL": 1, "TOTAL": 1},
+                           "failureMinuteMin": 90, "failureMinuteMax": 10})
+    exh_edit(pack, f)
+    out = errors(pack)
+    assert "months 1..12" in out and "weekdays" in out and "adding to 1" in out and "failure minutes" in out
+
+
+def test_brains_profile_coverage_and_known_names(pack):
+    """B-06H S1-07: engine/brains.json needs a profile per slot line and club style, known plans, roles and knobs."""
+    path = pack / "core" / "engine" / "brains.json"
+
+    def bad(d):
+        del d["profiles"]["back"]
+        d["profiles"]["half-back"]["plans"].append("tiki-taka")
+        d["profiles"]["keeper"]["hold"]["SWEEPER"] = 1.0
+        d["phases"]["PRESS"]["pressHeight"] = 3
+        d["profiles"]["keeper"]["stick"] = 2
+    edit(path, bad)
+    out = errors(pack)
+    assert "no profile for BACK dribbling" in out
+    assert "unknown plan `tiki-taka`" in out
+    assert "hold: unknown key `SWEEPER`" in out
+    assert "unknown knob `pressHeight`" in out
+    assert "`stick` must be a number 0..1" in out
+
+
+def test_brains_two_profiles_for_one_line_is_an_error(pack):
+    path = pack / "core" / "engine" / "brains.json"
+    edit(path, lambda d: d["profiles"]["back"]["lines"].append("HALF"))
+    assert "a second profile for HALF" in errors(pack)
+
+
+def test_brains_marking_duties_need_known_positions(pack):
+    """B-08 (ENG-TEAM1): the marking block of engine/brains.json names known positions and a share in range."""
+    path = pack / "core" / "engine" / "brains.json"
+
+    def bad(d):
+        d["marking"]["duties"]["HALF_BACK"].append("WINGER")
+        d["marking"]["duties"]["LIBERO"] = ["CENTRE_FORWARD"]
+        d["marking"]["lateralShare"] = 5
+    edit(path, bad)
+    out = errors(pack)
+    assert "duties.HALF_BACK must be a list of" in out
+    assert "unknown position `LIBERO`" in out
+    assert "`lateralShare` must be a number" in out
+
+
+def test_tree_unknown_leaf_position_and_kind_are_errors(pack):
+    """B-06H stage 2: engine/trees/*.json: an unknown leaf, position, rating or a condition used as an action fails."""
+    path = pack / "core" / "engine" / "trees" / "corner_for.json"
+
+    def bad(d):
+        d["taker_tree"]["seq"][0] = {"act": "dance"}
+        d["taker_tree"]["seq"][2]["sel"][1] = {"act": "cornerTo:penalty-spot"}
+        d["taker"]["rating"] = "charisma"
+        d["others_tree"] = {"act": "restartReady"}
+        d["positions"]["edge"] = [99, 0]
+    edit(path, bad)
+    out = errors(pack)
+    assert "unknown leaf `dance`" in out
+    assert "unknown position `penalty-spot` for `cornerTo`" in out
+    assert "taker.rating: unknown rating `charisma`" in out
+    assert "`restartReady` is a condition, not an action" in out
+    assert "`positions.edge[0]` must be a number 0..60" in out
+
+
+def test_tree_two_trees_for_one_moment_is_an_error(pack):
+    path = pack / "core" / "engine" / "trees" / "corner_against.json"
+    edit(path, lambda d: d["when"].update({"side": "for"}))
+    assert "runs at the same moment as" in errors(pack)
+
+
+def test_tree_wait_and_arguments(pack):
+    path = pack / "core" / "engine" / "trees" / "keeper_1888.json"
+
+    def bad(d):
+        d["taker_tree"]["sel"][1]["seq"][2] = {"cond": "bouncesBelow:9"}
+        d["taker_tree"]["sel"][2] = {"wait": {"until": "release", "maxS": 2}}
+    edit(path, bad)
+    out = errors(pack)
+    assert "unknown argument `9` for `bouncesBelow`" in out
+    assert "`release` is an action, not a condition" in out

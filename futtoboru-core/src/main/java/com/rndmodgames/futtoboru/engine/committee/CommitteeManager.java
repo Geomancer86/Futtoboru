@@ -85,6 +85,8 @@ public final class CommitteeManager {
     static final int DISMISS_BELOW = 25;
     static final int DISMISS_AFTER_DAYS = 14;
     static final int RELIEVED_AT = 45;
+    /** FIX-AIMONEY: what a week with money in hand ({@link #moneyInHand}) adds to the confidence (placeholder, D30) */
+    static final int MONEY_IN_HAND_WEIGHT = 1;
     /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
     static final int NEW_MAN_DAYS = 56;
     static final int PRAISE_AT = 80;
@@ -317,7 +319,7 @@ public final class CommitteeManager {
             int sizeRank = sizeRank(club, members);
             Integer last = lastPosition(league, club, year - 1);
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
-            c.setTargetPosition(Math.max(1, Math.min(n, base + 2)));
+            c.setTargetPosition(target(game, league, n, base, sizeRank));
             c.setLeagueSize(n);
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
@@ -370,7 +372,26 @@ public final class CommitteeManager {
         int n = league.getLeagueClubs().size();
         int sizeRank = sizeRank(club, league.getLeagueClubs());
         int base = place != null ? (int) Math.round((sizeRank + place) / 2.0) : sizeRank;
-        return Math.max(1, Math.min(n, base + 2));
+        return target(game, league, n, base, sizeRank);
+    }
+
+    /**
+     * The place asked of a club of {@code league} ({@code n} clubs) whose size and last place give {@code base}: two
+     * below it; ALL-01e: in the league below the Football League (the Alliance) a club of the top half by size is
+     * asked for the top half, the place it needs to make its case for election to the League (placeholder, D30); a
+     * small club is asked what its size allows, as in the League.
+     */
+    static int target(SaveGame game, League league, int n, int base, int sizeRank) {
+        int target = Math.max(1, Math.min(n, base + 2));
+        if (isAllianceLeague(game, league) && sizeRank * 2 <= n) {
+            target = Math.min(target, Math.max(1, n / 2));
+        }
+        return target;
+    }
+
+    /** ALL-01e: true for a league below the Football League (the Alliance) */
+    static boolean isAllianceLeague(SaveGame game, League league) {
+        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isFootballLeague(game, league);
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
@@ -528,6 +549,9 @@ public final class CommitteeManager {
             mover(movers, to, CommitteeMover.DEBT, false, debt, null); // BOOK3PRO: whenever the debt level weighs
         } else if (balance > 0) {
             mover(movers, to, CommitteeMover.BROKEN_PROMISE, false, balance, null);
+        } else if (moneyInHand(club, c)) {
+            up += MONEY_IN_HAND_WEIGHT;
+            mover(movers, to, CommitteeMover.MONEY_IN_HAND, true, MONEY_IN_HAND_WEIGHT, null);
         }
         return (int) Math.round(up - down * severity(c));
     }
@@ -560,6 +584,17 @@ public final class CommitteeManager {
         }
         int broken = c.isKeepBalancePositive() && balance(club).signum() < 0 ? 1 : 0;
         return Math.max(broken, weight);
+    }
+
+    /**
+     * FIX-AIMONEY: a balance in credit and above the season's start pleases the committee as a debt displeases it:
+     * before it only bad money news counted, and a club with 2,000 pounds in hand dismissed its secretary for a League
+     * place four below its target. Placeholder weight (D30).
+     */
+    static boolean moneyInHand(Club club, ClubCommittee c) {
+        BigDecimal balance = balance(club);
+        BigDecimal start = c.getStartBalance() != null ? c.getStartBalance() : BigDecimal.ZERO;
+        return balance.signum() > 0 && balance.compareTo(start) > 0;
     }
 
     /** BUG-08: what the club's debt level costs in a week's confidence (0 to 2), read directly, for every club. */
@@ -674,6 +709,25 @@ public final class CommitteeManager {
 
     // ------------------------------------------------------------------------------------------ the season
 
+    /** The cup ties a club played in a season: {played, won}. Test matches (LG-1892g) are not cup ties. */
+    static int[] cupTally(Club club, LocalDateTime from, LocalDateTime today) {
+        int played = 0;
+        int won = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH || m.isTestMatch()
+                    || m.getMatchDateTime() == null || m.getMatchDateTime().isBefore(from)
+                    || m.getMatchDateTime().isAfter(today) || m.getHomeGoals() == null || m.getAwayGoals() == null) {
+                continue;
+            }
+            played++;
+            boolean home = club.getId().equals(m.getHomeClubId());
+            if (home ? m.getHomeGoals() > m.getAwayGoals() : m.getAwayGoals() > m.getHomeGoals()) {
+                won++;
+            }
+        }
+        return new int[] { played, won };
+    }
+
     /** The season's expectations judged: confidence moves, the player's club gets the review. */
     static void review(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
             MessageManager messages) {
@@ -700,20 +754,9 @@ public final class CommitteeManager {
         lines.append(LanguageModLoader.format(balanceMet ? "committee_review_balance_met" : "committee_review_balance_missed",
                 Money.format(balance))).append('\n');
         if (c.getCupTiesExpected() > 0) {
-            int played = 0;
-            int won = 0;
-            for (Match m : club.getPlayedMatches()) {
-                if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH
-                        || m.getMatchDateTime() == null || m.getMatchDateTime().isBefore(from)
-                        || m.getMatchDateTime().isAfter(today) || m.getHomeGoals() == null || m.getAwayGoals() == null) {
-                    continue;
-                }
-                played++;
-                boolean home = club.getId().equals(m.getHomeClubId());
-                if (home ? m.getHomeGoals() > m.getAwayGoals() : m.getAwayGoals() > m.getHomeGoals()) {
-                    won++;
-                }
-            }
+            int[] tally = cupTally(club, from, today);
+            int played = tally[0];
+            int won = tally[1];
             if (played > 0) {
                 boolean met = won >= c.getCupTiesExpected();
                 delta += met ? 3 : -4;
@@ -765,6 +808,9 @@ public final class CommitteeManager {
                 : "committee_exp_balance_debt", Money.format(c.getStartBalance())));
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
+        }
+        if (isAllianceLeague(game, league)) { // ALL-01e: an Alliance committee wants the League
+            lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 Money.format(Committee.bandWeekly(club))));

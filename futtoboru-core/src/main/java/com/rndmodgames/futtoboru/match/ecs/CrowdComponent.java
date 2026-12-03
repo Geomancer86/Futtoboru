@@ -19,6 +19,13 @@ public final class CrowdComponent implements Component, HashedComponent {
     public final double[] homeShare;
     public final double[] mood;
     public final double[] encroach;
+    /**
+     * B-19: the crowd's noise over the ground (MATCH_VOICES section 2), null when the voice layer is off (then the
+     * crowd hashes as before B-19). Written by {@link CrowdSystem}.
+     */
+    public com.rndmodgames.futtoboru.match.ecs.voice.NoiseField noise;
+    /** B-19: the grid cell of each section in {@link #noise}. */
+    public int[] noiseCell;
 
     public CrowdComponent(int count) {
         if (count < 1) {
@@ -42,6 +49,9 @@ public final class CrowdComponent implements Component, HashedComponent {
             hash.mix("crowd.homeShare", homeShare[i]);
             hash.mix("crowd.mood", mood[i]);
             hash.mix("crowd.encroach", encroach[i]);
+        }
+        if (noise != null) {
+            noise.hashInto(hash);
         }
     }
 }

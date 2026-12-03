@@ -72,12 +72,22 @@ public final class DelegationCatalog {
      */
     public static double weight(String ruleId, String name, double def) {
         for (DataRecord r : rules()) {
-            if (ruleId.equals(r.id()) && r.has("weights")) {
+            if (ruleId.equals(idOf(r)) && r.has("weights")) {
                 com.badlogic.gdx.utils.JsonValue w = r.raw("weights");
                 return w != null && w.has(name) ? w.getDouble(name) : def;
             }
         }
         return def;
+    }
+
+    /**
+     * DEL-01c: a rule's id ({@code recruitment}, {@code discipline}...). The {@code delegation_rule} kind has no data
+     * ids in {@link GameData} ({@link DataRecord#id()} is null for it), so the id is read as a plain field. This also
+     * fixes {@link #weight}, which matched on {@code id()} and so always fell back to its defaults (the same values as
+     * the data today, so no result moves).
+     */
+    public static String idOf(DataRecord rule) {
+        return rule == null ? null : rule.str("id");
     }
 
     /** @return every delegation rule (recruitment, friendlies, discipline, supporters' petitions), in load order */

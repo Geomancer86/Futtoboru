@@ -56,6 +56,17 @@ public class ShortlistEntry implements Serializable {
     private Long letter;
     /** an agent's fee for this man, in pence */
     private Integer feePence;
+    /**
+     * DEL-RIV: the pool region he came from (a {@code recruitment/pools.json} id) while he was still a candidate, or
+     * null. Optional on the save (no bump): what a rival's desk line says of where its men come from.
+     */
+    private String region;
+    /**
+     * DEL-RIV: an AI club lists a man at once, its recruitment letter answered by its desk's man: his record key
+     * ({@code p<personId>} or his office, {@code engine.inbox.DelegateTrust#keyOf}); null for the player's club or when
+     * the club's secretary kept it. Optional on the save (no bump).
+     */
+    private String listedBy;
 
     public ShortlistEntry() {
     }
@@ -146,6 +157,22 @@ public class ShortlistEntry implements Serializable {
 
     public void setFeePence(Integer feePence) {
         this.feePence = feePence;
+    }
+
+    public String getRegion() {
+        return region;
+    }
+
+    public void setRegion(String region) {
+        this.region = region;
+    }
+
+    public String getListedBy() {
+        return listedBy;
+    }
+
+    public void setListedBy(String listedBy) {
+        this.listedBy = listedBy;
     }
 
     @Override

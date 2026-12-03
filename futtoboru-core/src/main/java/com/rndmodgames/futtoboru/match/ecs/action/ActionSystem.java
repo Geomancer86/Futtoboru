@@ -10,7 +10,7 @@ import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams.SurfaceParams;
@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.KitComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -72,13 +73,6 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private static final int NOT_IN_REACH = -1;
     private static final int ILLEGAL = -2;
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<KitComponent> kitMap = ComponentMapper.getFor(KitComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<ActionCommand> commandMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<SkillComponent> skillMap = ComponentMapper.getFor(SkillComponent.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<PossessionComponent> possessionMap = ComponentMapper.getFor(PossessionComponent.class);
 
@@ -94,6 +88,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private double bodyShare = 1;
     private final RandomSource noise;
     private final RandomSource lace;
+    /** B-16: the instinctive handball draws. */
+    private final RandomSource hands;
+    /** B-04: ticks a missed tackle leaves the tackler wrong-footed. */
+    private final int tackleMissTicks;
+    private long tackles;
+    private long tackleMisses;
+    private long handballs;
     private MatchEnds ends = new MatchEnds(Team.HOME);
     private boolean homeGround;
     private CrowdSystem crowd;
@@ -104,9 +105,12 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private long dropped;
     private long totalActions;
     private long laceStrikes;
+    /** B-10 / B-11 counters ({@link #headers()}). */
+    private long headers, aerialDuels, chestControls, crosses;
     private long laceCuts;
 
-    private ImmutableArray<Entity> players;
+    /** A-09: the actors' shared roster slice. */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private int cached = -1;
     private BodyComponent[] body = new BodyComponent[0];
@@ -135,6 +139,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         this.reachSamples = pp.reachSamples();
         this.noise = world.random().fork("action:noise");
         this.lace = world.random().fork("action:lace");
+        this.hands = world.random().fork("action:hands");
+        this.tackleMissTicks = pp.ticks(a.tackleMissTicks);
         for (int i = 0; i < records.length; i++) {
             records[i] = new ActionRecord();
         }
@@ -147,7 +153,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        players = engine.getEntitiesFor(family());
+        players = world.roster().slice(family());
         balls = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
@@ -157,6 +163,11 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
      */
     public void setHomeGround(boolean homeGround) {
         this.homeGround = homeGround;
+    }
+
+    /** A-10 wind: the day's wind the kickers allow for (the launch solver flies it), m/s; not the gust. */
+    public void setWind(double airVx, double airVy) {
+        solver.setWind(airVx, airVy);
     }
 
     /** The crowd whose mood gives a small confidence effect on the noise (E-18); null: none. */
@@ -183,7 +194,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     @Override
     public void update(float ignoredFrameDelta) {
         recordCount = 0;
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         if (balls.size() == 0) {
@@ -218,7 +229,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             BodyComponent hb = body[holder];
             double mx = hb.x - poss.holderLastX;
             double my = hb.y - poss.holderLastY;
-            poss.carriedM += Math.sqrt(mx * mx + my * my);
+            if (!hb.isDiving()) { // B-01: flying and sliding with a dive's catch are no steps
+                poss.carriedM += Math.sqrt(mx * mx + my * my);
+            }
             poss.holderLastX = hb.x;
             poss.holderLastY = hb.y;
             pin(ball, hb);
@@ -274,6 +287,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             int i = cand[k];
             executed[i] = true;
             if (played) {
+                missed(i);
+                if (command[i].intent == ActionIntent.HEADER) {
+                    aerialDuels++; // B-11: out-jumped
+                }
                 finish(command[i], ActionCommand.RESULT_CONTESTED, tick);
                 continue;
             }
@@ -282,8 +299,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             played = true;
         }
 
-        // 3b. nobody played it: a body of the other side in its path stops or deflects it
-        if (!played && !poss.held) {
+        // 3b. nobody played it: an outfielder it comes at may handle it (B-16), else a body of the other side in its
+        // path stops or deflects it
+        if (!played && !poss.held && !handball(ball, poss, tick)) {
             block(ball, poss, tick);
         }
 
@@ -305,9 +323,69 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         for (int i = 0; i < n; i++) {
             ActionCommand cmd = command[i];
             if (!executed[i] && cmd.armed() && --cmd.armTicksLeft <= 0) {
+                missed(i);
                 finish(cmd, ActionCommand.RESULT_EXPIRED, tick);
             }
         }
+    }
+
+    /**
+     * B-04: a tackle that did not win the ball (beaten to it, or the lunge spent) leaves him wrong-footed: the lunge
+     * is over and he stumbles. Only a lunge still going for the ball can meet the man (a trip, B-16).
+     */
+    private void missed(int i) {
+        if (command[i].intent == ActionIntent.TACKLE) {
+            tackleMisses++;
+            body[i].lungeTicks = 0;
+            body[i].stumbleTicks = Math.max(body[i].stumbleTicks, tackleMissTicks);
+        }
+    }
+
+    /**
+     * B-16: an outfielder on his feet going for the ball (a touch or a header armed) that it comes at between foot and
+     * head height, within his hand reach, where neither his foot nor his head can play it, has once per armed action
+     * a chance to handle it by instinct ({@link ActionParams#handballChanceMax} to {@code Min} by concentration; one
+     * draw on the {@code action:hands} fork per check, in player order). Handled, the ball drops at his feet and the
+     * laws hear the appeal. True if someone handled it.
+     */
+    private boolean handball(BallComponent ball, PossessionComponent poss, long tick) {
+        if (ball.z <= a.footMaxZ || ball.z >= a.headMinZ || ball.state != BallComponent.AIR) {
+            return false;
+        }
+        for (int i = 0; i < cached; i++) {
+            ActionCommand cmd = command[i];
+            if (executed[i] || cmd.handChecked
+                    || cmd.intent != ActionIntent.DRIBBLE_TOUCH && cmd.intent != ActionIntent.HEADER) {
+                continue;
+            }
+            BodyComponent b = body[i];
+            if (athlete[i].isKeeper() || b.isDown() || b.isDiving() || injury[i] != null && injury[i].isOff()) {
+                continue;
+            }
+            double dx = ball.x - b.x;
+            double dy = ball.y - b.y;
+            double reach = b.radius + a.handReachM;
+            if (dx * dx + dy * dy > reach * reach || dx * (ball.vx - b.vx) + dy * (ball.vy - b.vy) >= 0) {
+                continue; // out of his hands' reach, or going away from him
+            }
+            cmd.handChecked = true;
+            double chance = lerp(a.handballChanceMax, a.handballChanceMin, skill[i].concentration);
+            if (hands.nextDouble() >= chance) {
+                continue;
+            }
+            handballs++;
+            executed[i] = true;
+            beginRecord(i, cmd.intent, ball, tick);
+            ball.vx = b.vx;
+            ball.vy = b.vy;
+            ball.vz = 0;
+            ball.spin = 0;
+            endRecord(ActionRecord.HANDLED, ball, 0, 0, true, 0);
+            poss.touch(index[i], b.team.ordinal(), ActionIntent.NONE, tick);
+            finish(cmd, ActionCommand.RESULT_DONE, tick);
+            return true;
+        }
+        return false;
     }
 
     /**
@@ -330,6 +408,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             if (d == NOT_IN_REACH) {
                 continue;
             }
+            if (cmd.intent == ActionIntent.TACKLE) {
+                d -= lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling); // B-04: the lunging foot
+            } else if (cmd.intent == ActionIntent.HEADER) {
+                // B-11 the aerial duel: won by reach at the meeting tick, not by who stands nearest: each metre of
+                // jump above the ball's height counts as aerialReachWeight metres nearer (body contact: ContactSystem)
+                d -= a.aerialReachWeight * Math.max(0, jumpTop(i) - ball.z);
+            }
             int at = c++;
             while (at > 0 && candDist[at - 1] > d) {
                 cand[at] = cand[at - 1];
@@ -343,7 +428,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     private void expireAll() {
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         for (int i = 0; i < cached; i++) {
@@ -355,29 +440,17 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     private void cache() {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        kit = new KitComponent[n];
-        injury = new InjuryComponent[n];
-        command = new ActionCommand[n];
-        skill = new SkillComponent[n];
-        index = new int[n];
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        kit = players.kit;
+        injury = players.injury;
+        command = players.action;
+        skill = players.skill;
+        index = players.index;
         cand = new int[n];
         candDist = new double[n];
         executed = new boolean[n];
-        for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            kit[i] = kitMap.get(e);
-            injury[i] = injuryMap.get(e);
-            command[i] = commandMap.get(e);
-            SkillComponent s = skillMap.get(e);
-            skill[i] = s != null ? s : SkillComponent.AVERAGE;
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
-        }
         cached = n;
     }
 
@@ -418,6 +491,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             return NOT_IN_REACH;
         }
         boolean mine = poss.held && poss.holderIndex == index[i];
+        if (b.diveRecoverTicks > 0 && !mine) {
+            return NOT_IN_REACH; // B-01: down after a dive
+        }
         double f = b.stumbleTicks > 0 ? a.stumbleReachFactor : 1;
         double bx = bodyShare >= 1 ? b.x : b.prevX + (b.x - b.prevX) * bodyShare;
         double by = bodyShare >= 1 ? b.y : b.prevY + (b.y - b.prevY) * bodyShare;
@@ -436,7 +512,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
-                return d <= b.radius + a.handReachM * f
+                double hands = a.handReachM
+                        + (b.diveTicks > 0 ? lerp(a.diveReachMinM, a.diveReachMaxM, skill[i].handling) : 0);
+                return d <= b.radius + hands * f
                         && ball.z <= a.handMaxZ + lerp(a.keeperJumpMinM, a.keeperJumpMaxM, skill[i].handling) * f
                                 ? d : NOT_IN_REACH;
             case THROW_IN:
@@ -451,8 +529,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
-                double top = a.headMaxZ + lerp(a.jumpMinM, a.jumpMaxM, skill[i].heading) * f;
+                double top = a.headMaxZ + (jumpTop(i) - a.headMaxZ) * f;
                 return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
+            case TACKLE: // B-04: only while lunging, with the longer foot
+                if (poss.held || b.lungeTicks <= 0) {
+                    return NOT_IN_REACH;
+                }
+                double lunge = a.footReachM + lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling);
+                return d <= b.radius + lunge * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
             default: // feet: kicks and touches
                 if (mine) {
                     return 0;
@@ -460,8 +544,52 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
+                if (intent == ActionIntent.DRIBBLE_TOUCH && ball.state == BallComponent.AIR && ball.vz < 0
+                        && ball.z > a.footMaxZ * f && !athlete[i].isKeeper()) {
+                    // B-11: a dropping ball between foot and head brought down on the chest (Dini's dead band)
+                    return d <= b.radius + a.chestReachM * f && ball.z <= a.chestMaxZ * f ? d : NOT_IN_REACH;
+                }
                 return d <= b.radius + a.footReachM * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
         }
+    }
+
+    /**
+     * B-11: the top of player i's header reach standing tall and jumping, m: the head band's top plus his jump
+     * (worst to best by heading, {@link ActionParams#jumpingShare} of it by jumping).
+     */
+    private double jumpTop(int i) {
+        SkillComponent hs = skill[i];
+        return a.headMaxZ + lerp(a.jumpMinM, a.jumpMaxM, hs.heading + (hs.jumping - hs.heading) * a.jumpingShare);
+    }
+
+    private static final int THROW_IN_RESTART = RestartType.THROW_IN.ordinal();
+    private static final int FREE_KICK_RESTART = RestartType.FREE_KICK.ordinal();
+    private static final int CORNER_RESTART = RestartType.CORNER_KICK.ordinal();
+    private static final int PENALTY_RESTART = RestartType.PENALTY_KICK.ordinal();
+
+    /**
+     * B-14: the skill a kick is played with: technique for a pass or cross, kicking otherwise; a restart's taker shares
+     * his free-kick, corner or penalty rating in it ({@link ActionParams#setPieceShare}); a shot at a ball off the
+     * ground shares trickShots, a shot from beyond {@link ActionParams#longShotFromM} longShots.
+     */
+    private double kickSkill(SkillComponent s, ActionCommand cmd, BallComponent ball) {
+        ActionIntent intent = cmd.intent;
+        double sk = intent == ActionIntent.PASS || intent == ActionIntent.CROSS ? s.technique : s.kicking;
+        int sp = cmd.setPiece;
+        if (sp >= 0) {
+            double r = sp == FREE_KICK_RESTART ? s.freeKicks
+                    : sp == CORNER_RESTART ? s.cornerKicks : sp == PENALTY_RESTART ? s.penaltyKicks : -1;
+            return r < 0 ? sk : sk + (r - sk) * a.setPieceShare;
+        }
+        if (intent == ActionIntent.SHOT) {
+            if (ball.z > a.trickShotMinZ) {
+                return sk + (s.trickShots - sk) * a.trickShotShare;
+            }
+            if (horizontal(ball, cmd.targetX, cmd.targetY) > a.longShotFromM) {
+                return sk + (s.longShots - sk) * a.longShotShare;
+            }
+        }
+        return sk;
     }
 
     /** May a keeper of {@code team} use his hands at (x, y) under this season's law? */
@@ -503,15 +631,18 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 ball.vy = b.vy;
                 ball.vz = 0;
             }
-            double sk = intent == ActionIntent.PASS || intent == ActionIntent.CROSS ? s.technique : s.kicking;
+            double sk = kickSkill(s, cmd, ball);
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
+            if (intent == ActionIntent.SHOT) {
+                factor *= lerp(a.shotNoiseAtSoft, 1, cmd.power); // B-02: placed is truer than struck
+            }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             double kRef = pp.footEffectiveMassKg * (1 + pp.footKickRestitution) / (pp.footEffectiveMassKg + planMass);
             double footMax = lerp(a.footSpeedMin, a.footSpeedMax, s.kicking);
             if (intent == ActionIntent.PASS && cmd.targetZ <= 0 && ball.z <= 0) {
                 double plannedRoll = pp.dry.rollDrag + a.groundReading * (surface.rollDrag - pp.dry.rollDrag);
-                solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.passArrivalMps, plannedRoll);
+                solver.ground(ball.x, ball.y, cmd.targetX, cmd.targetY, a.groundArrival(cmd.power), plannedRoll); // B-03: the weight
             } else {
                 double t0;
                 double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
@@ -533,6 +664,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz, t0, cmd.spin, planMass, surface);
             }
             kick(i, ball, sk, factor, kRef, footMax, cmd.spin);
+            if (intent == ActionIntent.CROSS) {
+                crosses++;
+            }
             endRecord(ActionRecord.KICKED, ball, lastFoot, lastImpulse, mine, steps);
         } else if (intent == ActionIntent.DRIBBLE_TOUCH) {
             if (mine) {
@@ -543,9 +677,15 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 ball.state = BallComponent.AIR;
                 endRecord(ActionRecord.BOUNCED, ball, 0, ball.massKg * a.bounceSpeedMps, true, steps);
             } else {
+                if (ball.z > a.footMaxZ) {
+                    chestControls++; // B-11: brought down on the chest
+                }
                 touch(i, ball, cmd, sat, incoming);
                 endRecord(ActionRecord.TOUCHED, ball, 0, lastImpulse, false, 0);
             }
+        } else if (intent == ActionIntent.TACKLE) {
+            tackle(i, ball, cmd, sat);
+            endRecord(ActionRecord.TACKLED, ball, 0, lastImpulse, false, 0);
         } else if (intent == ActionIntent.HEADER) {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
             double drive = lerp(a.headDriveMin, a.headDriveMax, s.heading);
@@ -555,6 +695,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz, d / maxOut, 0, ball.massKg, surface);
             capSolved(maxOut);
             redirect(ball, s.heading, factor, 0);
+            headers++;
             ActionRecord r = endRecord(ActionRecord.HEADED, ball, 0, lastImpulse, false, 0);
             laceCheck(i, sat, r);
         } else if (intent == ActionIntent.KEEPER_CATCH) {
@@ -562,7 +703,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 endRecord(ActionRecord.CAUGHT, ball, 0, 0, true, steps); // already holding
             } else {
                 double factor = noiseFactor(i, ball, ball.x - rvx, ball.y - rvy, sat);
-                double catchable = lerp(a.catchSpeedMin, a.catchSpeedMax, s.handling) * (1 - a.wetCatchPenalty * sat);
+                double catchable = lerp(a.catchSpeedMin, a.catchSpeedMax, s.handling) * (1 - a.wetCatchPenalty * sat)
+                        * (b.diveTicks > 0 ? a.diveCatchFactor : 1);
                 // the hands meet the ball well or badly: noise on the cushioning, not a dice roll on the catch
                 double hands = 1 + noise.nextGaussian() * a.noiseScale * factor
                         * lerp(a.speedSigmaWorst, a.speedSigmaBest, s.handling);
@@ -585,13 +727,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             }
         } else if (intent == ActionIntent.KEEPER_PUNCH) {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
-            double maxOut = lerp(a.punchDriveMin, a.punchDriveMax, s.handling) + a.punchRestitution * incoming;
+            double ps = s.handling + (s.punching - s.handling) * a.punchingShare; // B-14
+            double maxOut = lerp(a.punchDriveMin, a.punchDriveMax, ps) + a.punchRestitution * incoming;
             double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz,
                     solver.loftTime(d, ball.z, tz, a.lobLoft), 0, ball.massKg, surface);
             capSolved(maxOut);
-            redirect(ball, s.handling, factor, 0);
+            redirect(ball, ps, factor, 0);
             endRecord(ActionRecord.PUNCHED, ball, 0, lastImpulse, true, 0);
         } else if (intent == ActionIntent.THROW_IN) {
             if (mine) {
@@ -607,13 +750,15 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             ball.spin = 0;
             ball.state = BallComponent.AIR;
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
-            double maxOut = lerp(a.throwSpeedMin, a.throwSpeedMax, s.technique);
+            double ts = cmd.setPiece == THROW_IN_RESTART ? s.technique + (s.throwIns - s.technique) * a.setPieceShare
+                    : s.technique; // B-14: a throw-in by throwIns, the keeper's throw by technique
+            double maxOut = lerp(a.throwSpeedMin, a.throwSpeedMax, ts);
             double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz,
                     solver.loftTime(d, ball.z, tz, a.lobLoft), 0, ball.massKg, surface);
             capSolved(maxOut);
-            redirect(ball, s.technique, factor, 0);
+            redirect(ball, ts, factor, 0);
             endRecord(ActionRecord.THROWN, ball, 0, lastImpulse, mine, steps);
         }
         poss.touch(index[i], b.team.ordinal(), intent, tick);
@@ -840,6 +985,43 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         redirect(ball, control, factor, 0);
     }
 
+    /**
+     * B-04: the lunging foot pokes the ball toward the target at the tackler's poke speed (worst to best tackling);
+     * the whole incoming pace is taken off it (a tackle meets the ball, it does not cushion it); input noise as a
+     * touch. His lunge is over: he won the ball, so it cannot become a trip.
+     */
+    private void tackle(int i, BallComponent ball, ActionCommand cmd, double sat) {
+        BodyComponent b = body[i];
+        SkillComponent s = skill[i];
+        double tx = cmd.targetX - ball.x;
+        double ty = cmd.targetY - ball.y;
+        double d = Math.sqrt(tx * tx + ty * ty);
+        double ux = d > 1e-9 ? tx / d : b.fx;
+        double uy = d > 1e-9 ? ty / d : b.fy;
+        double speed = lerp(a.tacklePokeMin, a.tacklePokeMax, s.tackling);
+        solver.vx = ux * speed;
+        solver.vy = uy * speed;
+        solver.vz = 0;
+        double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
+        redirect(ball, s.tackling, factor, 0);
+        b.lungeTicks = 0;
+        tackles++;
+    }
+
+    /** B-04: tackles that won the ball, and tackles missed (expired or beaten to the ball), so far this match. */
+    public long tackles() {
+        return tackles;
+    }
+
+    public long tackleMisses() {
+        return tackleMisses;
+    }
+
+    /** B-16: balls an outfielder handled by instinct so far this match. */
+    public long handballs() {
+        return handballs;
+    }
+
     /** Scales the solved velocity down to {@code maxOut}. */
     private void capSolved(double maxOut) {
         double v = Math.sqrt(solver.vx * solver.vx + solver.vy * solver.vy + solver.vz * solver.vz);
@@ -1040,5 +1222,26 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
 
     public long laceCuts() {
         return laceCuts;
+    }
+
+    /**
+     * B-10 / B-11 (FUT-03 "team and era"): headers played, aerial duels (a header beaten to the ball by another man's
+     * jump the same tick), balls brought down on the chest and crosses kicked, so far this match. Counters only
+     * (advisory bands), never read by the simulation.
+     */
+    public long headers() {
+        return headers;
+    }
+
+    public long aerialDuels() {
+        return aerialDuels;
+    }
+
+    public long chestControls() {
+        return chestControls;
+    }
+
+    public long crosses() {
+        return crosses;
     }
 }

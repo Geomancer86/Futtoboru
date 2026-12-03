@@ -210,6 +210,8 @@
     "scoreboard.name.w": 220,
     "scoreboard.chip": 18,
     "scoreboard.centre.w": 150,
+    "timeline.h": 12,
+    "timeline.tick.w": 2,
     "menu.column.w": 300,
     "menu.card.w": 380,
     "menu.margin.x": 80,

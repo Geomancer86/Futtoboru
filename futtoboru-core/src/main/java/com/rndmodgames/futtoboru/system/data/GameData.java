@@ -21,6 +21,7 @@ import java.util.regex.Pattern;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.badlogic.gdx.utils.SerializationException;
+import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
 
 /**
@@ -96,6 +97,8 @@ public class GameData {
     public static final String SPIRITS_RULE = "spirits-rule";
     // DIS-01 discipline rules
     public static final String DISCIPLINE_RULE = "discipline-rule";
+    // CAL-01e club running-cost figures
+    public static final String FINANCE_RULE = "finance-rule";
     // RET-02b retained-list advice weights
     public static final String ADVICE_RULE = "advice-rule";
     // DATA-INST founding institutions and patrons of clubs (loading is a no-op until a pack ships the files)
@@ -106,7 +109,7 @@ public class GameData {
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            ADVICE_RULE, INSTITUTION, CLUB_LINK);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -296,10 +299,12 @@ public class GameData {
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
                 "notes", "str", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
-                "ratings", "map:squad_rating");
+                "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
         spec("squad_rating", "tier", "int!", "roles", "enums:rating_role!", "source", "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
+        // FUT-03 IQ-03: a sourced football sense value (most are placeholders per D30 until research gives evidence)
+        spec("squad_footballIq", "value", "int!", "source", "str!", "confidence", "enum:confidence!", "notes", "str");
         spec("nationality_modifier", "country", "ref:country!", "modifiers", "attrs!", "notes", "str",
                 "footballingStrength", "num");
         spec("region", "id", "str!", "name", "str!", "country", "ref:country!", "modifiers", "attrs!",
@@ -405,8 +410,20 @@ public class GameData {
                 "homeRefusePenalty", "num", "interviewMinutes", "num", "perShilling", "num", "declineBelow", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
+        spec("finance_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
+                "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
+        spec("influenza_wave", "id", "str!", "name", "str!", "arrivals", "list:influenza_arrival!", "weeks", "int!",
+                "share", "num!", "minDays", "int!", "maxDays", "int!", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
+        spec("influenza_arrival", "region", "str!", "date", "date!");
+        // CALL-UP (D44): an international match day; a capped man is called away from his club that day
+        spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
+                "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -463,7 +480,10 @@ public class GameData {
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
+        PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
+        PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
+        PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
@@ -513,6 +533,10 @@ public class GameData {
     private final List<String> atmosphereFiles = new ArrayList<>();
     private final List<String> atmosphereWhere = new ArrayList<>();
     private AtmosphereEra atmosphere = AtmosphereEra.EMPTY;
+    /** E-05: era/exhibitions.json of every pack in load order, parsed after them. */
+    private final List<String> exhibitionFiles = new ArrayList<>();
+    private final List<String> exhibitionWhere = new ArrayList<>();
+    private ExhibitionKinds exhibitions = ExhibitionKinds.EMPTY;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -620,6 +644,22 @@ public class GameData {
     public Map<String, Integer> squadDribbling(DataRecord squad) {
         Map<String, Integer> out = new LinkedHashMap<>();
         for (Map.Entry<String, JsonValue> e : squadTable(squad, "dribbling").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            JsonValue v = e.getValue().get("value");
+            if (person != null && v != null && v.isLong()) {
+                out.put(person, v.asInt());
+            }
+        }
+        return out;
+    }
+
+    /**
+     * FUT-03 IQ-03: a squad's sourced football sense values by canonical person id (most players have none:
+     * derived by {@code PlayerAttributeGenerator.deriveFootballIq}).
+     */
+    public Map<String, Integer> squadFootballIq(DataRecord squad) {
+        Map<String, Integer> out = new LinkedHashMap<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "footballIq").entrySet()) {
             String person = resolve(PERSON, e.getKey());
             JsonValue v = e.getValue().get("value");
             if (person != null && v != null && v.isLong()) {
@@ -865,8 +905,8 @@ public class GameData {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
                 continue;
             }
-            if (f.equals("engine/ticks.json")) {
-                continue; // E-19d: the match engine's tick profiles, read by TickProfiles (checked by validate.py)
+            if (f.equals("engine/ticks.json") || f.equals("engine/brains.json") || f.startsWith("engine/trees/")) {
+                continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);
@@ -947,12 +987,23 @@ public class GameData {
         } else if (f.equals("era/atmosphere.json")) {
             atmosphereFiles.add(text);
             atmosphereWhere.add(where);
+        } else if (f.equals("era/exhibitions.json")) {
+            exhibitionFiles.add(text);
+            exhibitionWhere.add(where);
         } else {
-            report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json)");
+            report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
+                    + "era/exhibitions.json)");
         }
     }
 
     private void buildEra() {
+        if (!exhibitionFiles.isEmpty()) {
+            try {
+                exhibitions = ExhibitionKinds.parse(exhibitionFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", exhibitionWhere), "exhibitions: " + e.getMessage());
+            }
+        }
         if (!atmosphereFiles.isEmpty()) {
             try {
                 atmosphere = AtmosphereEra.parse(atmosphereFiles);
@@ -980,6 +1031,11 @@ public class GameData {
      */
     public EraProfile era() {
         return era;
+    }
+
+    /** E-05: the exhibition lamp kinds and rules; empty (no exhibition is ever offered) when absent or failed to load. */
+    public ExhibitionKinds exhibitions() {
+        return exhibitions;
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */
@@ -1462,7 +1518,7 @@ public class GameData {
                 players.add(x.asString());
             }
         }
-        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings" }) {
+        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings", "footballIq" }) {
             JsonValue table = sq.get(field);
             if (table == null || !table.isObject()) {
                 continue;
@@ -1481,15 +1537,15 @@ public class GameData {
                         report.error(where + ".ratings." + x.name, "empty source (a rating needs its source)");
                     }
                 }
-                if ("dribbling".equals(field) && x.isObject()) {
+                if (("dribbling".equals(field) || "footballIq".equals(field)) && x.isObject()) {
                     JsonValue val = x.get("value");
                     JsonValue src = x.get("source");
                     if (val != null && val.isLong() && (val.asLong() < ATTR_MIN || val.asLong() > ATTR_MAX)) {
-                        report.error(where + ".dribbling." + x.name,
+                        report.error(where + "." + field + "." + x.name,
                                 "value " + val.asLong() + " is outside " + ATTR_MIN + "-" + ATTR_MAX);
                     }
                     if (src != null && src.isString() && src.asString().trim().isEmpty()) {
-                        report.error(where + ".dribbling." + x.name, "empty source (a sourced value needs its source)");
+                        report.error(where + "." + field + "." + x.name, "empty source (a sourced value needs its source)");
                     }
                 }
             }
@@ -1615,9 +1671,20 @@ public class GameData {
             checkSourced(v, where);
             checkInjury(v, where);
             return;
+        case "influenza_wave":
+            checkSourced(v, where);
+            checkInfluenza(v, where);
+            return;
+        case "international_match":
+            checkSourced(v, where);
+            if (v.getString("home", "").equals(v.getString("away", null))) {
+                report.error(where, "a side cannot play itself");
+            }
+            return;
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
+        case "finance_rule":
         case "advice_rule":
             checkSourced(v, where);
             return;
@@ -1943,6 +2010,33 @@ public class GameData {
             JsonValue x = v.get(f);
             if (x != null && x.isNumber() && (x.asDouble() < 0 || x.asDouble() > 1)) {
                 report.error(where + "." + f, "must be from 0 to 1");
+            }
+        }
+    }
+
+    /** FLU-01 (same as validate.py check_influenza): weeks >= 1, share 0..1, 1 <= minDays <= maxDays, a region once. */
+    private void checkInfluenza(JsonValue v, String where) {
+        if (v.getInt("weeks", 1) < 1) {
+            report.error(where + ".weeks", "must be at least 1");
+        }
+        JsonValue share = v.get("share");
+        if (share != null && share.isNumber() && (share.asDouble() < 0 || share.asDouble() > 1)) {
+            report.error(where + ".share", "must be from 0 to 1");
+        }
+        int lo = v.getInt("minDays", 1);
+        int hi = v.getInt("maxDays", lo);
+        if (lo < 1) {
+            report.error(where + ".minDays", "must be at least 1");
+        }
+        if (lo > hi) {
+            report.error(where, "minDays " + lo + " is above maxDays " + hi);
+        }
+        Set<String> regions = new HashSet<>();
+        JsonValue arrivals = v.get("arrivals");
+        for (JsonValue a = arrivals != null ? arrivals.child : null; a != null; a = a.next) {
+            String region = a.isObject() ? a.getString("region", null) : null;
+            if (region != null && !regions.add(region)) {
+                report.error(where + ".arrivals", "region `" + region + "` arrives twice");
             }
         }
     }

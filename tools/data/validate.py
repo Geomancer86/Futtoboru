@@ -74,6 +74,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "spirits-rule",
          # DIS-01 discipline rules
          "discipline-rule",
+         # CAL-01e club running-cost figures
+         "finance-rule",
          # RET-02b retained-list advice weights
          "advice-rule",
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
@@ -187,6 +189,21 @@ SPECS = {
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
+    "exhibition_kind": {"id": ("str", True), "name": ("str", True), "from": ("any", True), "to": ("any", True),
+                        "lampCount": ("int", True), "hireShillings": ("int", True), "failChance": ("num", True),
+                        "ballColour": ("str", True), "colourRgb": ("str", True), "flicker": ("num", True),
+                        "smoke": ("bool", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True)},
+    "exhibition_rules": {"months": ("any", True), "weekdays": ("any", True), "kickOffHour": ("int", True),
+                         "kickOffMinute": ("int", True), "noticeDays": ("int", True),
+                         "perClubPerSeason": ("int", True), "leaguePerSeason": ("int", True),
+                         "smallGroundCapacity": ("int", True), "aiAcceptBonus": ("num", True),
+                         "gateMultiplier": ("num", True), "admissionMultiplier": ("num", True),
+                         "guaranteeMultiplier": ("num", True), "noveltyDecay": ("num", True),
+                         "noveltySeasons": ("int", True), "rainHalvesBonus": ("bool", True),
+                         "depositShare": ("num", True), "aiChance": ("num", True), "failureMix": ("any", True),
+                         "failureMinuteMin": ("int", True), "failureMinuteMax": ("int", True),
+                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True)},
     "era_scope": {"countries": ("refs:country", False), "competitions": ("refs:competition", False)},
     "era_effect": {"param": ("str", True), "op": ("enum:era_op", True), "value": ("any", True), "adoption": ("obj:era_adoption", False)},
     "era_adoption": {"seasons": ("int", True), "from": ("num", False)},
@@ -266,10 +283,14 @@ SPECS = {
               # H-05: the club's fans' tier (0-5) of a player at the start of the season; missing = derived default
               "fanTiers": ("tiers:person", False),
               # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
-              "ratings": ("map:squad_rating", False)},
+              "ratings": ("map:squad_rating", False),
+              # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
+              "footballIq": ("map:squad_footballIq", False)},
     "squad_rating": {"tier": ("int", True), "roles": ("enums:rating_role", True), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
+    "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
+                         "notes": ("str", False)},
     "nationality_modifier": {"country": ("ref:country", True), "modifiers": ("attrs", True), "notes": ("str", False),
                              "footballingStrength": ("num", False)},
     "region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
@@ -416,8 +437,22 @@ SPECS = {
                      "sources": ("strs", True), "notes": ("str", False)},
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
+    # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
+    "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                     "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
+    "influenza_wave": {"id": ("str", True), "name": ("str", True), "arrivals": ("list:influenza_arrival", True),
+                       "weeks": ("int", True), "share": ("num", True), "minDays": ("int", True),
+                       "maxDays": ("int", True), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
+    "influenza_arrival": {"region": ("str", True), "date": ("date", True)},
+    # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
+    "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
+                            "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
+                            "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                            "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -444,7 +479,10 @@ PACK_FILES = {
     "morale/rules.json": ("spirits_rule", "spirits-rule"),
     "inbox/delegation.json": ("delegation_rule", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
+    "finances/rules.json": ("finance_rule", "finance-rule"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
+    "health/influenza.json": ("influenza_wave", None),
+    "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -741,7 +779,7 @@ def check_squad_roles(sq, where: str, rep: Report):
     if not isinstance(sq, dict):
         return
     players = sq.get("players") if isinstance(sq.get("players"), list) else []
-    for field in ("positions", "dribbling", "fanTiers", "ratings"):
+    for field in ("positions", "dribbling", "fanTiers", "ratings", "footballIq"):
         table = sq.get(field)
         if not isinstance(table, dict):
             continue
@@ -754,12 +792,12 @@ def check_squad_roles(sq, where: str, rep: Report):
                     rep.error(f"{where}.ratings.{pid}", f"tier {tier} is outside {RATING_TIER_MIN}-{RATING_TIER_MAX}")
                 if isinstance(src, str) and not src.strip():
                     rep.error(f"{where}.ratings.{pid}", "empty source (a rating needs its source)")
-            if field == "dribbling" and isinstance(x, dict):
+            if field in ("dribbling", "footballIq") and isinstance(x, dict):
                 val, src = x.get("value"), x.get("source")
                 if isinstance(val, int) and not isinstance(val, bool) and not ATTR_MIN <= val <= ATTR_MAX:
-                    rep.error(f"{where}.dribbling.{pid}", f"value {val} is outside {ATTR_MIN}-{ATTR_MAX}")
+                    rep.error(f"{where}.{field}.{pid}", f"value {val} is outside {ATTR_MIN}-{ATTR_MAX}")
                 if isinstance(src, str) and not src.strip():
-                    rep.error(f"{where}.dribbling.{pid}", "empty source (a sourced value needs its source)")
+                    rep.error(f"{where}.{field}.{pid}", "empty source (a sourced value needs its source)")
     positions = sq.get("positions") if isinstance(sq.get("positions"), dict) else {}
     for pid in players:
         if isinstance(pid, str) and pid not in positions:
@@ -917,6 +955,44 @@ def check_rates(data, where: str, rep: Report):
                     spans[(t, f)].append((lo, hi, w))
     if isinstance(data, list) and data and not has_default:
         rep.error(where, "no default row (no area, no countries) with `signsMen`: a man born abroad has no rate")
+
+
+def check_influenza(data, where: str, rep: Report):
+    """FLU-01: ids once; weeks >= 1; share in 0..1; 1 <= minDays <= maxDays; a region once per wave; a source or
+    `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"wave `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if is_num(r.get("weeks")) and r["weeks"] < 1:
+            rep.error(f"{w}.weeks", "must be at least 1")
+        if is_num(r.get("share")) and not 0 <= r["share"] <= 1:
+            rep.error(f"{w}.share", "must be from 0 to 1")
+        lo, hi = r.get("minDays"), r.get("maxDays")
+        if is_num(lo) and lo < 1:
+            rep.error(f"{w}.minDays", "must be at least 1")
+        if is_num(lo) and is_num(hi) and lo > hi:
+            rep.error(w, f"minDays {lo} is above maxDays {hi}")
+        regions = set()
+        for a in r.get("arrivals") or []:
+            if isinstance(a, dict) and a.get("region") in regions:
+                rep.error(f"{w}.arrivals", f"region `{a.get('region')}` arrives twice")
+            if isinstance(a, dict):
+                regions.add(a.get("region"))
+
+
+def check_internationals(data, where: str, rep: Report):
+    """CALL-UP: ids once; two different sides; a source or `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"match `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("home") is not None and r.get("home") == r.get("away"):
+            rep.error(w, f"`{r.get('home')}` cannot play itself")
 
 
 def check_injuries(data, where: str, rep: Report):
@@ -1138,6 +1214,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
+               "health/influenza.json": check_influenza,
+               "internationals/home_championship.json": check_internationals,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
@@ -1284,6 +1362,60 @@ def atmo_bound(v, last: bool):
     if len(p) == 2:
         return datetime.date(p[0], p[1], calendar.monthrange(p[0], p[1])[1] if last else 1)
     return datetime.date(*p)
+
+
+def check_exhibitions(files: list, rep: Report, refs: list):
+    """E-05: era/exhibitions.json: lamp kinds (unique ids, a year range, a lamp count above 0, chances 0..1, a hex
+    colour, a source unless estimate/placeholder) and the rules (months 1..12, weekdays 1..7, a failure mix of
+    FLICKER/PARTIAL/TOTAL that adds to 1, a minute range inside 1..90)."""
+    seen: set = set()
+    for data, where in files:
+        if not isinstance(data, dict) or not isinstance(data.get("kinds"), list):
+            rep.error(where, "expected an object with a `kinds` list")
+            continue
+        for i, k in enumerate(data["kinds"]):
+            w = f"{where}.kinds[{i}]" + (f" `{k['id']}`" if isinstance(k, dict) and isinstance(k.get("id"), str) else "")
+            check_record(k, "exhibition_kind", w, rep, refs)
+            if not isinstance(k, dict):
+                continue
+            if isinstance(k.get("id"), str):
+                if k["id"] in seen:
+                    rep.error(w, f"duplicate kind id `{k['id']}`")
+                seen.add(k["id"])
+            frm, to = atmo_bound(k.get("from"), False), atmo_bound(k.get("to"), True)
+            if frm is None or to is None:
+                rep.error(w, "`from` and `to` must be years or dates")
+            elif to < frm:
+                rep.error(w, "`to` is before `from`")
+            if is_int(k.get("lampCount")) and k["lampCount"] < 1:
+                rep.error(f"{w}.lampCount", "must be at least 1")
+            for f in ("failChance", "flicker"):
+                if is_num(k.get(f)) and not 0 <= k[f] <= 1:
+                    rep.error(f"{w}.{f}", "must be between 0 and 1")
+            if isinstance(k.get("colourRgb"), str) and not re.fullmatch(r"[0-9A-Fa-f]{6}", k["colourRgb"]):
+                rep.error(f"{w}.colourRgb", "expected six hex digits RRGGBB")
+            check_sourced(k, w, rep)
+        r = data.get("rules")
+        rw = f"{where}.rules"
+        check_record(r, "exhibition_rules", rw, rep, refs)
+        if isinstance(r, dict):
+            if not (isinstance(r.get("months"), list) and r["months"]
+                    and all(is_int(m) and 1 <= m <= 12 for m in r["months"])):
+                rep.error(f"{rw}.months", "expected a list of months 1..12")
+            if not (isinstance(r.get("weekdays"), list) and r["weekdays"]
+                    and all(is_int(d) and 1 <= d <= 7 for d in r["weekdays"])):
+                rep.error(f"{rw}.weekdays", "expected a list of weekdays 1 (Monday) .. 7")
+            mix = r.get("failureMix")
+            if not (isinstance(mix, dict) and set(mix) == {"FLICKER", "PARTIAL", "TOTAL"}
+                    and all(is_num(v) and v >= 0 for v in mix.values()) and abs(sum(mix.values()) - 1) < 1e-6):
+                rep.error(f"{rw}.failureMix", "expected FLICKER, PARTIAL and TOTAL shares adding to 1")
+            if is_int(r.get("failureMinuteMin")) and is_int(r.get("failureMinuteMax")) and not (
+                    1 <= r["failureMinuteMin"] <= r["failureMinuteMax"] <= 90):
+                rep.error(f"{rw}.failureMinuteMin", "the failure minutes must satisfy 1 <= min <= max <= 90")
+            for f in ("aiAcceptBonus", "noveltyDecay", "depositShare", "aiChance"):
+                if is_num(r.get(f)) and not 0 <= r[f] <= 1:
+                    rep.error(f"{rw}.{f}", "must be between 0 and 1")
+            check_sourced(r, rw, rep)
 
 
 def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
@@ -1489,8 +1621,9 @@ TICK_USES = {"watched", "unwatched"}
 
 
 def check_engine_ticks(data, where: str, rep: Report, refs: list):
-    """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, one default `unwatched` (no
-    competition), at most one `unwatched` per competition; whole positive rates; a confidence (placeholder ok)."""
+    """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, at most one default `unwatched` (no
+    competition; ENG-30HZ: none means every match runs the watched clock), at most one `unwatched` per competition;
+    whole positive rates; a confidence (placeholder ok)."""
     if not isinstance(data, list):
         rep.error(where, "expected a list of tick profiles")
         return
@@ -1552,9 +1685,299 @@ def check_engine_ticks(data, where: str, rep: Report, refs: list):
             if k not in ("use", "competition", "tickHz", "ballSubsteps", "thinkEveryTicks", "thinksPerCycle", "confidence",
                          "sources", "notes", "tuning", "aiBands"):
                 rep.error(w, f"unknown field `{k}`")
-    for need in (("watched", None), ("unwatched", None)):
+    for need in (("watched", None),):
         if need not in seen:
             rep.error(where, f"no `{need[0]}` profile without a competition")
+
+
+BRAIN_PHASES = ["BUILD_UP", "FINAL_THIRD", "LOST_BALL", "DEFEND_SHAPE", "PRESS", "SET_PIECE_FOR",
+                "SET_PIECE_AGAINST", "DEAD_BALL"]
+# knob -> (low, high); same ranges as BrainProfiles.java
+BRAIN_KNOBS = {"shiftAttack": (0, 1.5), "shiftDefendBacks": (0, 1.5), "shiftDefendHalves": (0, 1.5),
+               "shiftDefendForwards": (0, 1.5), "pushAttackM": (0, 30), "dropDefendM": (0, 30),
+               "spreadCombination": (0, 1.5), "spreadDribbling": (0, 1.5), "spreadDefend": (0, 1.5),
+               "lateralPull": (0, 1), "markWeight": (0, 1), "extraChasers": (-2, 3), "runStartChance": (0, 1)}
+BRAIN_ROLES = {"ON_BALL", "SUPPORT", "RECEIVE", "FIRST_DEFENDER", "COVER", "MARK", "SHAPE", "RECOVER", "KEEPER"}
+BRAIN_HYSTERESIS = {"onBallLeaveS", "firstLeaveS", "markLeaveM", "markSwitchM"}
+BRAIN_UTILITY = {"pass", "dribble", "shot", "cross", "clear", "loft"}
+BRAIN_PLANS = {"receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback"}
+BRAIN_LINES = ["GOAL", "BACK", "HALF", "FORWARD"]
+BRAIN_STYLES = ["dribbling", "combination"]
+BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
+                   "INSIDE_LEFT", "LEFT_WING"]
+
+
+def check_engine_brains(data, where: str, rep: Report):
+    """B-06H (docs/design/MATCH_AI_HYBRID.md 3.1, 4): engine/brains.json, the phase parameter sets and the brain
+    profiles of the match AI: known phases, knobs, roles, plans and utility keys, numbers in range, and every slot line
+    with exactly one profile for each club style. Same rules as BrainProfiles.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+
+    def num(v, lo, hi, w, what):
+        if not is_num(v) or not lo <= v <= hi:
+            rep.error(w, f"`{what}` must be a number {lo}..{hi}")
+
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    for k in data:
+        if k not in ("version", "phases", "profiles", "marking", "confidence", "sources", "notes"):
+            rep.error(where, f"unknown field `{k}`")
+    marking = data.get("marking")
+    if marking is not None:
+        w = f"{where} marking"
+        if not isinstance(marking, dict):
+            rep.error(w, "expected an object")
+        else:
+            for k in marking:
+                if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
+                    rep.error(w, f"unknown field `{k}`")
+            if "lateralShare" in marking:
+                num(marking["lateralShare"], 0.01, 2, w, "lateralShare")
+            duties = marking.get("duties", {})
+            if not isinstance(duties, dict):
+                rep.error(w, "`duties` must map positions to lists of opposing positions")
+            else:
+                for pos, takes in duties.items():
+                    if pos not in BRAIN_POSITIONS:
+                        rep.error(w, f"unknown position `{pos}` (one of {BRAIN_POSITIONS})")
+                    if not isinstance(takes, list) or not all(t in BRAIN_POSITIONS for t in takes):
+                        rep.error(w, f"duties.{pos} must be a list of {BRAIN_POSITIONS}")
+            if "confidence" in marking and marking["confidence"] not in DATA_CONFIDENCE:
+                rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    phases = data.get("phases", {})
+    if not isinstance(phases, dict):
+        rep.error(where, "`phases` must map team phases to knob sets")
+        phases = {}
+    for ph, knobs in phases.items():
+        w = f"{where} phases.{ph}"
+        if ph not in BRAIN_PHASES:
+            rep.error(w, f"unknown phase (one of {BRAIN_PHASES})")
+        if not isinstance(knobs, dict):
+            rep.error(w, "expected an object of knobs")
+            continue
+        for k, v in knobs.items():
+            if k not in BRAIN_KNOBS:
+                rep.error(w, f"unknown knob `{k}`")
+            else:
+                num(v, *BRAIN_KNOBS[k], w, k)
+    profiles = data.get("profiles", {})
+    if not isinstance(profiles, dict):
+        rep.error(where, "`profiles` must map profile ids to profiles")
+        return
+    served = {}
+    for pid, p in profiles.items():
+        w = f"{where} profiles.{pid}"
+        if not isinstance(p, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in p:
+            if k not in ("lines", "style", "hold", "hysteresis", "stick", "dribbleHoldS", "utility", "plans", "duty",
+                         "confidence", "sources", "notes"):
+                rep.error(w, f"unknown field `{k}`")
+        lines = p.get("lines")
+        if not isinstance(lines, list) or not lines or not all(x in BRAIN_LINES for x in lines):
+            rep.error(w, f"`lines` must be a non-empty list of {BRAIN_LINES}")
+            lines = []
+        style = p.get("style", "any")
+        if style != "any" and style not in BRAIN_STYLES:
+            rep.error(w, f"`style` must be one of {BRAIN_STYLES} or `any`")
+        for line in lines:
+            for s in BRAIN_STYLES:
+                if style in ("any", s):
+                    if (line, s) in served:
+                        rep.error(w, f"a second profile for {line} {s} (also `{served[(line, s)]}`)")
+                    served[(line, s)] = pid
+        for block, keys, lo, hi in (("hold", BRAIN_ROLES, 0, 10), ("hysteresis", BRAIN_HYSTERESIS, 0, 10),
+                                    ("utility", BRAIN_UTILITY, 0, 3), ("duty", {"trackBack"}, 0, 1)):
+            b = p.get(block, {})
+            if not isinstance(b, dict):
+                rep.error(w, f"`{block}` must be an object")
+                continue
+            for k, v in b.items():
+                if k not in keys:
+                    rep.error(w, f"{block}: unknown key `{k}`")
+                else:
+                    num(v, lo, hi, w, f"{block}.{k}")
+        if "stick" in p:
+            num(p["stick"], 0, 1, w, "stick")
+        if "dribbleHoldS" in p:
+            num(p["dribbleHoldS"], 0, 3, w, "dribbleHoldS")
+        plans = p.get("plans", [])
+        if not isinstance(plans, list):
+            rep.error(w, "`plans` must be a list")
+        else:
+            for x in plans:
+                if x not in BRAIN_PLANS:
+                    rep.error(w, f"unknown plan `{x}`")
+        if p.get("confidence") not in DATA_CONFIDENCE:
+            rep.error(w, "`confidence` missing or unknown")
+        check_sourced(p, w, rep)
+    if profiles:
+        for line in BRAIN_LINES:
+            for s in BRAIN_STYLES:
+                if (line, s) not in served:
+                    rep.error(where, f"no profile for {line} {s}")
+
+
+# B-06H stage 2 behaviour trees: same lists as BtLeaves.java / BtCompiler.java
+TREE_CONDITIONS = {"restartReady": None, "rules.penalties": None, "rules.keeperHandsOwnHalf": None,
+                   "rules.keeperChargeProtected": None, "rules.directFreeKick": None, "mateFree": "position",
+                   "zone": ["near", "mid", "own"], "goalDirect": None, "isKeeper": None, "opponentClose": None,
+                   "spaceAhead": None, "holdDue": None, "bouncesBelow": ["0", "1", "2", "3", "4"]}
+TREE_ACTIONS = {"take": ["kickOff", "throwIn"], "goToBall": None,
+                "kick": ["goalKick", "shot", "clear", "cross", "pass", "penalty"], "cornerTo": "position",
+                "crossTo": "position", "holdPosition": None, "keeperStand": None, "penaltyStand": None,
+                "release": None, "releaseNow": None, "bounce": None, "holdShape": None}
+TREE_RATINGS = {"kicking", "technique", "heading", "handling", "dribbling", "tackling", "concentration", "jumping",
+                "courage", "determination", "leadership", "perception", "positioning", "teamwork", "longShots",
+                "trickShots", "oneTwos", "freeKicks", "cornerKicks", "penaltyKicks", "throwIns", "marking",
+                "areaControl", "punching", "rushingOut", "areaPositioning"}
+TREE_RESTARTS = {"KICK_OFF", "THROW_IN", "GOAL_KICK", "CORNER_KICK", "FREE_KICK", "PENALTY_KICK"}
+
+
+def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
+    """B-06H stage 2 (docs/design/MATCH_AI_HYBRID.md 5): one engine/trees/<id>.json behaviour tree: id = file name,
+    `when` (a restart type and side, or the keeper holding), taker (rating, slot lines, radius), named positions and
+    their `best:<rating>` assignment, and the node trees: known node kinds, leaves, arguments and positions,
+    conditions vs actions, numbers in range. At most one tree per moment. Same rules as BtCompiler.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("id", "when", "taker", "positions", "assign", "taker_tree", "others_tree", "confidence",
+                     "sources", "notes"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("id") != file_id:
+        rep.error(where, f"`id` must be the file name `{file_id}`")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, "`confidence` missing or unknown")
+    check_sourced(data, where, rep)
+    when = data.get("when")
+    keeper = False
+    side = None
+    if not isinstance(when, dict):
+        rep.error(where, "`when` must be an object")
+        when = {}
+    if "keeper" in when:
+        keeper = True
+        if when.get("keeper") != "holding":
+            rep.error(where, "`when.keeper` must be `holding`")
+        moment = "keeper"
+    else:
+        if when.get("restart") not in TREE_RESTARTS:
+            rep.error(where, f"`when.restart` must be one of {sorted(TREE_RESTARTS)}")
+        side = when.get("side")
+        if side not in ("for", "against"):
+            rep.error(where, "`when.side` must be `for` or `against`")
+        moment = (when.get("restart"), side)
+    if moment in slots:
+        rep.error(where, f"runs at the same moment as `{slots[moment]}`")
+    slots[moment] = file_id
+
+    def num(v, lo, hi, what):
+        if not is_num(v) or not lo <= v <= hi:
+            rep.error(where, f"`{what}` must be a number {lo}..{hi}")
+
+    taker = data.get("taker")
+    if taker is not None:
+        if keeper or side != "for":
+            rep.error(where, "only a restart side's tree names a taker")
+        if not isinstance(taker, dict):
+            rep.error(where, "`taker` must be an object")
+        else:
+            if taker.get("rating") not in TREE_RATINGS:
+                rep.error(where, f"taker.rating: unknown rating `{taker.get('rating')}`")
+            pool = taker.get("pool")
+            if not isinstance(pool, list) or not pool or not all(x in BRAIN_LINES for x in pool):
+                rep.error(where, f"`taker.pool` must list slot lines of {BRAIN_LINES}")
+            num(taker.get("nearM"), 1, 200, "taker.nearM")
+    positions = data.get("positions", {})
+    if not isinstance(positions, dict):
+        rep.error(where, "`positions` must map names to [out, across]")
+        positions = {}
+    for name, xy in positions.items():
+        if not isinstance(xy, list) or len(xy) != 2:
+            rep.error(where, f"position `{name}` must be [out, across]")
+            continue
+        num(xy[0], 0, 60, f"positions.{name}[0]")
+        num(xy[1], -45, 45, f"positions.{name}[1]")
+    assign = data.get("assign", {})
+    if not isinstance(assign, dict):
+        rep.error(where, "`assign` must be an object")
+        assign = {}
+    for name in positions:
+        a = assign.get(name)
+        if not isinstance(a, str) or not a.startswith("best:"):
+            rep.error(where, f"position `{name}` needs `assign` \"best:<rating>\"")
+        elif a[5:] not in TREE_RATINGS:
+            rep.error(where, f"assign.{name}: unknown rating `{a[5:]}`")
+    for name in assign:
+        if name not in positions:
+            rep.error(where, f"assign names unknown position `{name}`")
+
+    def leaf(text, cond: bool, w: str):
+        if not isinstance(text, str):
+            rep.error(w, "a leaf name is a string")
+            return
+        name, _, arg = text.partition(":")
+        table = TREE_CONDITIONS if name in TREE_CONDITIONS else TREE_ACTIONS if name in TREE_ACTIONS else None
+        if table is None:
+            rep.error(w, f"unknown leaf `{name}`")
+            return
+        if (table is TREE_CONDITIONS) != cond:
+            rep.error(w, f"`{text}` is {'an action' if cond else 'a condition'}, not "
+                         f"{'a condition' if cond else 'an action'}")
+        kind = table[name]
+        if kind is None:
+            if arg:
+                rep.error(w, f"leaf `{name}` takes no argument")
+        elif not arg:
+            rep.error(w, f"leaf `{name}` needs an argument")
+        elif kind == "position":
+            if arg not in positions:
+                rep.error(w, f"unknown position `{arg}` for `{name}`")
+        elif arg not in kind:
+            rep.error(w, f"unknown argument `{arg}` for `{name}`")
+
+    def node(v, w: str):
+        if not isinstance(v, dict) or len(v) != 1:
+            rep.error(w, "a node is an object with one key (seq, sel, not, cond, act, wait, chance)")
+            return
+        (k, body), = v.items()
+        if k in ("seq", "sel"):
+            if not isinstance(body, list) or not body:
+                rep.error(w, f"`{k}` needs a non-empty list")
+                return
+            for n, c in enumerate(body):
+                node(c, f"{w}.{k}[{n}]")
+        elif k == "not":
+            node(body, f"{w}.not")
+        elif k in ("cond", "act"):
+            leaf(body, k == "cond", w)
+        elif k == "wait":
+            if not isinstance(body, dict):
+                rep.error(w, "`wait` needs `s` or `until` + `maxS`")
+            elif "s" in body:
+                num(body["s"], 0, 60, "wait.s")
+            elif "until" in body:
+                leaf(body["until"], True, w)
+                num(body.get("maxS"), 0, 60, "wait.maxS")
+            else:
+                rep.error(w, "`wait` needs `s` or `until` + `maxS`")
+        elif k == "chance":
+            num(body.get("p") if isinstance(body, dict) else None, 0, 1, "chance.p")
+        else:
+            rep.error(w, f"unknown node kind `{k}`")
+
+    if "taker_tree" not in data and "others_tree" not in data:
+        rep.error(where, "a tree needs `taker_tree` or `others_tree`")
+    if keeper and "others_tree" in data:
+        rep.error(where, "the keeper's tree has only `taker_tree` (the man holding the ball)")
+    for root in ("taker_tree", "others_tree"):
+        if root in data:
+            node(data[root], f"{where} {root}")
 
 
 def load_json(path: Path, rep: Report, where: str):
@@ -1592,8 +2015,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     squads_by_season = s.squads_by_season
     results: list[tuple[list, str, str]] = []  # (records, where, season): checked once every season.json is read
     era_baselines: list[tuple[object, str]] = []
+    tree_slots: dict = {}
     era_events: list[tuple[object, str]] = []
     era_atmo: list[tuple[object, str]] = []
+    era_exh: list[tuple[object, str]] = []
 
     index = root / "index.txt"
     if not index.exists():
@@ -1647,8 +2072,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                     era_events.append((data, where))
                 elif f == "era/atmosphere.json":
                     era_atmo.append((data, where))
+                elif f == "era/exhibitions.json":
+                    era_exh.append((data, where))
                 else:
-                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json)")
+                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -1656,8 +2083,12 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
             if parts[0] == "engine":
                 if f == "engine/ticks.json":
                     check_engine_ticks(data, where, rep, refs)
+                elif f == "engine/brains.json":
+                    check_engine_brains(data, where, rep)
+                elif len(parts) == 3 and parts[1] == "trees" and parts[2].endswith(".json"):
+                    check_engine_tree(data, where, rep, parts[2][:-5], tree_slots)
                 else:
-                    rep.error(where, "unknown engine file (ticks.json)")
+                    rep.error(where, "unknown engine file (ticks.json, brains.json, trees/<id>.json)")
                 continue
             if f == "aliases.json":
                 if not isinstance(data, dict):
@@ -1730,6 +2161,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs)
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
+    check_exhibitions(era_exh, rep, refs)
 
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():

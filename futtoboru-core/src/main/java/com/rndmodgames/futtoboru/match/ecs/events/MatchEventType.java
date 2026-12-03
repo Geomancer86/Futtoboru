@@ -75,7 +75,14 @@ public enum MatchEventType {
      * shooting side, actor = the shooter; x, y = where it crossed; data bit 0 = over the bar (else wide), bits 1.. =
      * by how many centimetres it missed.
      */
-    NEAR_MISS(21);
+    NEAR_MISS(21),
+    /**
+     * ECS-PEN-TAKER: a penalty kick (from 1891) settled: side = the side that took it, actor = the taker, other = the
+     * keeper who saved it (-1 otherwise); x, y = the spot; data = {@link MatchEvent#PENALTY_SCORED},
+     * {@link MatchEvent#PENALTY_SAVED} or {@link MatchEvent#PENALTY_MISSED}. Logged when settled: a scored kick just
+     * before its GOAL, a saved one just before its SAVE.
+     */
+    PENALTY(22);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {

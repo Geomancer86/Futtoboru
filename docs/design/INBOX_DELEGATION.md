@@ -270,12 +270,29 @@ playtest — without needing a new judgement model for discipline or unrest.
    category standing policy no longer sweeps up a letter that has its own message-type rule (the trainer letter sits in
    RECRUITMENT). AI clubs get neither letter (`UnrestRequests.settle`, `TrainerHiring.aiChoose` answer at once).
 7. The full **secretary's-desk overview** page, the undo window everywhere the engine allows, and per-letter "why he
-   chose" expandable reasoning.
+   chose" expandable reasoning. **DEL-01c built** all three: the Inbox **Desk** view (`DeskRows` → `DeskOverview`: per
+   category who answers, his judging stars for that kind as the secretary sees them, the standing order, this month's
+   letters by him / by you, Hand to / Answer them myself); **"Answer it myself instead"** (`DelegateUndo`) until the
+   next day step (placeholder) where the engine can truly undo it (recruitment while the men are to be had; trainer
+   applicants declined while a man is free), else the reason (friendly answered, discipline entered, petition read,
+   unrest answered, trainer engaged); and **"Why he chose"** (the options he weighed in words + stars, stored on the
+   letter as optional `handledWeighed`/`handledOn`/`delegationTakenBack`, no save bump). AI clubs keep no desk.
 8. A **`negotiator` role / committee delegate** for contract and approach haggling (needs the role to exist first).
 9. **Rival-club desks** as a scouting surface (who runs a rival's recruitment, how good his eye is) — `PerceptionStars`
    spread already widens with distance.
+   **DEL-RIV built** it: a club page's "Their desk" card (`RivalDesk` → `RivalDeskCard`) names who answers a rival's
+   recruitment letters and friendly invitations (its policy, else the data default role; its secretary when the office
+   is empty), with his office and his eye in words + stars through a range wider the less the secretary knows the club
+   (meetings on the field, the same district; `placeholder`), and a "lately" line from its registrations and the men its
+   desk listed (optional `ShortlistEntry.region`/`listedBy`, no save bump). The player's own page links to the Desk.
 10. Delegation **trust drift**: a delegate who picks well narrows the player's view of his judging stars over a season
     (he reads his own man closely), and a run of poor picks widens it — ties into `Perception` exposure.
+    **DEL-01d built** it: the day step `inbox.trust` (`DelegateTrust.daily`) judges each delegated letter once when its
+    outcome is plain (a signing who holds a place / is released or never plays; a repeat offence or a clean spell; the
+    supporters' mood after a petition answer; an unhappy man staying or leaving; the engaged trainer's points share).
+    Outcomes go to a per-club, per-delegate, per-kind `DelegateRecord` (optional save list, newest six kept); good ones
+    narrow his judging range on the Desk, the Responsibilities card and the "Hand to" picker, poor ones widen it and pull
+    it down (`placeholder`, D30); the Desk row adds the one-line why. The undo now puts back only the men he settled.
 
 ## 11. Decisions for the producer (recommended defaults)
 

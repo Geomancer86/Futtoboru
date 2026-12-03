@@ -23,6 +23,8 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
@@ -56,7 +58,10 @@ class AiSystemsTest {
         final TeamTacticsComponent away;
 
         Match(long seed, TeamStyle hs, TeamStyle as, double halfMinutes) {
-            PhysicsParams params = new PhysicsParams();
+            this(seed, hs, as, halfMinutes, new PhysicsParams());
+        }
+
+        Match(long seed, TeamStyle hs, TeamStyle as, double halfMinutes, PhysicsParams params) {
             w = new MatchWorld(params, new UniformPitch(Surface.DRY, PitchConditions.DRY),
                     RandomSource.seeded(seed).fork("match:ai"));
             MatchSystems.installSimulation(w, PITCH);
@@ -122,9 +127,42 @@ class AiSystemsTest {
 
     // ---- perception ---------------------------------------------------------------------------------------------
 
+    /** A-06: counter-based noise, so a belief's value does not depend on which beliefs were read before it. */
+    @Test
+    void lazyBeliefsDoNotDependOnReadOrder() {
+        AiParams ap = new PhysicsParams().ai;
+        double[] snap = new double[4 * 4];
+        for (int j = 0; j < snap.length; j++) {
+            snap[j] = j * 1.5 - 7;
+        }
+        double[] ball = {3, -2, 0.1, 4, 1, 0};
+        PerceptionComponent a = new PerceptionComponent(4);
+        PerceptionComponent b = new PerceptionComponent(4);
+        a.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 100L, ball);
+        b.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 100L, ball);
+        double ax3 = a.vx(3);
+        double ay0 = a.y(0);
+        for (int j = 3; j >= 0; j--) {
+            assertEquals(b.vy(j), a.vy(j), 0);
+            assertEquals(b.x(j), a.x(j), 0);
+        }
+        assertEquals(b.vx(3), ax3, 0);
+        assertEquals(b.y(0), ay0, 0);
+        assertEquals(0.5, a.x(1), 0, "his own entry is the truth");
+        assertEquals(2, a.vy(1), 0);
+        assertNotEquals(snap[0], a.x(0), "others are seen with noise");
+        assertEquals(a.ballX, b.ballX, 0);
+        b.refresh(ap, 1, snap, 0.5, 0.25, 1, 2, 1, 0, 42L, 101L, ball);
+        assertNotEquals(a.x(0), b.x(0), "a new snapshot tick draws new noise");
+    }
+
     @Test
     void perceptionIsDelayedNoisyAndStaggered() {
-        Match m = new Match(7, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45);
+        // the base reaction time: Football sense off (with it on, each man reads late by his own extra ticks, IQ-08)
+        PhysicsParams base = new PhysicsParams();
+        base.ai = new AiParams();
+        base.ai.sense = false;
+        Match m = new Match(7, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45, base);
         PhysicsParams p = m.w.params();
         m.w.runTicks(600);
         int refreshed = 0;
@@ -142,7 +180,7 @@ class AiSystemsTest {
             if (pc.seenTick == tick - p.ai.reactionTicks) {
                 refreshed++;
                 BodyComponent me = m.players[i].getComponent(BodyComponent.class);
-                assertEquals(me.prevX, pc.x[i], 0, "his own position is the truth (as perception saw it, before moving)");
+                assertEquals(me.prevX, pc.x(i), 0, "his own position is the truth (as perception saw it, before moving)");
             } else {
                 long age = tick - p.ai.reactionTicks - pc.seenTick;
                 assertTrue(age > 0 && age < p.thinkEveryTicks, "refreshed at the think rate: age " + age);
@@ -243,5 +281,62 @@ class AiSystemsTest {
                         / 1000, bytes, ticks));
         // Only the laws' out-of-play sweep allocates (a few records per ball out of play).
         assertTrue(bytes < 512 * 1024, "allocated " + bytes + " bytes over " + ticks + " ticks");
+    }
+
+    // ---- B-06H brains (S1-03, S1-07) ------------------------------------------------------------------------------
+
+    private static int profileOf(Match m, int player) {
+        return m.players[player].getComponent(BrainComponent.class).profile;
+    }
+
+    private static String profileId(Match m, int player) {
+        return m.w.params().ai.brains.profiles().get(profileOf(m, player)).id;
+    }
+
+    @Test
+    void eachManPlaysTheBrainProfileOfHisSlotLineAndClubStyle() {
+        Match m = new Match(3, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45);
+        m.w.runTicks(100);
+        assertEquals("keeper", profileId(m, 0));
+        assertEquals("back", profileId(m, 1));
+        assertEquals("half-back", profileId(m, 4));
+        assertEquals("dribbling-forward", profileId(m, 8));
+        assertEquals("combination-forward", profileId(m, 11 + 8));
+        m.players[2].getComponent(InjuryComponent.class).state = InjuryComponent.OFF; // home left back
+        m.w.runTicks(3);
+        int filler = m.home.playerIn(2);
+        assertEquals("back", profileId(m, filler), "the forward who drops back plays as a back");
+        assertEquals(-1, profileOf(m, 2), "off the field: no profile");
+    }
+
+    /** The football of a few minutes, without the hashed brain fields: ball, touches and every man's position. */
+    private static long play(PhysicsParams params) {
+        Match m = new Match(5, TeamStyle.COMBINATION, TeamStyle.DRIBBLING, 45, params);
+        m.w.runTicks(30 * 60 * 3);
+        long h = Double.doubleToLongBits(m.ball.x) * 31 + Double.doubleToLongBits(m.ball.y) + m.poss.touches;
+        for (Entity e : m.players) {
+            BodyComponent b = e.getComponent(BodyComponent.class);
+            h = h * 1_000_003L + Double.doubleToLongBits(b.x) + 7 * Double.doubleToLongBits(b.y);
+        }
+        return h;
+    }
+
+    private static PhysicsParams withBrains(BrainProfiles brains) {
+        PhysicsParams p = new PhysicsParams();
+        p.ai = new AiParams();
+        p.ai.brains = brains;
+        p.ai.plans = false; // stage 3 plans come from the profiles' plan lists (GoapPlansTest)
+        p.ai.unitDefending = false; // B-08 duties come from the file's marking block (TeamAndEraTest)
+        return p;
+    }
+
+    @Test
+    void stageOneBrainsPlayTheEngineDefaultsAndAPhaseSetMovesTheShape() {
+        long shipped = play(withBrains(BrainProfiles.loadDefault()));
+        assertEquals(play(withBrains(BrainProfiles.NONE)), shipped,
+                "brains.json ships every phase set and profile at the engine's values");
+        BrainProfiles pushed = BrainProfiles.parse(("{'version': 1, 'phases': {'BUILD_UP': {'pushAttackM': 16},"
+                + " 'DEFEND_SHAPE': {'dropDefendM': 12}}}").replace('\'', '"'));
+        assertNotEquals(shipped, play(withBrains(pushed)), "the shape reads its knobs through the team phase");
     }
 }

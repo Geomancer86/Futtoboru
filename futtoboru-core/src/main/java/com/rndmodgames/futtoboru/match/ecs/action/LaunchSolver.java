@@ -41,6 +41,14 @@ final class LaunchSolver {
         this.maxSteps = (int) Math.ceil(a.solverMaxSeconds / substepSeconds);
     }
 
+    /**
+     * A-10 wind: the air the kicker allows for (the day's wind, not the gust), m/s; the scratch ball flies through it
+     * so a lofted kick is aimed into the wind. (0, 0): a still day, every solve as before.
+     */
+    void setWind(double airVx, double airVy) {
+        physics.setWind(airVx, airVy);
+    }
+
     /** Ground ball from (x, y) arriving at (tx, ty) with {@code arrival} m/s, planning roll drag {@code rollDrag}. */
     void ground(double x, double y, double tx, double ty, double arrival, double rollDrag) {
         double dx = tx - x;

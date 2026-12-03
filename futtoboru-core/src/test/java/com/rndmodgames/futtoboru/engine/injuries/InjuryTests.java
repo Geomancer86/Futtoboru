@@ -47,6 +47,10 @@ class InjuryTests {
         assertTrue(data.getReport().getErrors().isEmpty(), data.getReport().getErrors().toString());
         InjuryRules rules = InjuryRules.from(data);
         for (InjuryKind k : InjuryKind.values()) {
+            if (k.isIllness()) {
+                assertNull(rules.get(k), "FLU-01: an illness has no match rule");
+                continue;
+            }
             InjuryRules.Rule r = rules.get(k);
             assertNotNull(r, k.name());
             assertTrue(r.chancePerMatch > 0 && r.chancePerMatch < 0.1, k + " " + r.chancePerMatch);

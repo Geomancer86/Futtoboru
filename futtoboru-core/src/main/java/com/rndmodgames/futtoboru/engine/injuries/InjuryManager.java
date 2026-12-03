@@ -126,15 +126,35 @@ public final class InjuryManager {
                     continue;
                 }
                 p.setInjury(null);
+                p.setFitAgainOn(today); // RES-01: back from injury, he needs minutes in the second eleven
                 if (messages != null && club == game.getCurrentClub()) {
+                    // FLU-01: a man up from influenza is told apart from one over an injury
+                    boolean ill = injury.getKindEnum() != null && injury.getKindEnum().isIllness();
                     messages.deliverMessage(letter(MSG_FIT_AGAIN,
                             LanguageModLoader.format("msg_injury_fit_title", nameOf(p),
                                     GameFormat.mediumDate(today.toLocalDate())),
-                            LanguageModLoader.format("msg_injury_fit_text", nameOf(p),
+                            LanguageModLoader.format(ill ? "msg_flu_fit_text" : "msg_injury_fit_text", nameOf(p),
                                     injury.getDaysOut() != null ? injury.getDaysOut() : 0)));
                 }
             }
         }
+    }
+
+    /**
+     * FIX-AIMONEY: a man joining a club from no club ends an injury whose last day is over: {@link #recoverDaily} only
+     * sees men at clubs, and a man engaged after the day's recovery carried an injury long healed (out until February,
+     * engaged in September) into his new club's squad.
+     *
+     * @return true when an injury was ended
+     */
+    public static boolean overOnJoining(Player p, LocalDateTime now) {
+        PlayerInjury injury = p != null ? p.getInjury() : null;
+        if (injury == null || now == null
+                || injury.getUntil() != null && injury.getUntil().toLocalDate().isAfter(now.toLocalDate())) {
+            return false;
+        }
+        p.setInjury(null);
+        return true;
     }
 
     private static Message letter(String type, String title, String text) {

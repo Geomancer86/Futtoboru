@@ -116,12 +116,18 @@ public interface ActorSprites {
         public boolean charge;
         /** Celebrating a goal (a view-side moment, never the simulation). */
         public boolean celebrate;
+        /** The scorer's arms are up (ANIM-05), and a team-mate shakes his hand: view moments, replayed from flags. */
+        public boolean arms, handshake;
         /** F-20: the short action pose being played (or NONE), its age in s, and the keeper's dive heading (NaN = none). */
         public PoseCues.Cue cue = PoseCues.Cue.NONE;
         public double cueAge;
         public double cueHeading = Double.NaN;
         /** A kick is armed with the ball at his feet (wind-up), and he is stumbling (not yet down). */
         public boolean windup, stumble;
+        /** VIEW-DIVE: the keeper is in the air of a dive / on the ground after it (the sim's dive state, read only). */
+        public boolean diving, dived;
+        /** D-02: anticipation frame from an armed intent or the ball's flight (view-side). */
+        public PoseCues.Anticipation anticipation = PoseCues.Anticipation.NONE;
         /** ANIM-01: his side just conceded (view moment); the keeper is holding the ball in his hands. */
         public boolean dejected, holding;
         /** The ball's position is known ({@link #ballX} ...): a pose without it never has the ball at his feet. */
@@ -145,8 +151,9 @@ public interface ActorSprites {
             role = null;
             index = 0;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = ballZ = 0;
-            hasFacing = facingLocked = down = charge = celebrate = windup = stumble = dejected = holding = ballKnown = false;
+            hasFacing = facingLocked = down = charge = celebrate = arms = handshake = windup = stumble = dejected = holding = ballKnown = false;
             cue = PoseCues.Cue.NONE;
+            anticipation = PoseCues.Anticipation.NONE;
             cueAge = 0;
             cueHeading = Double.NaN;
             injury = 0;
@@ -187,5 +194,24 @@ public interface ActorSprites {
         public String animation;
         public int direction;
         public int frame;
+
+        /** Copies every field of {@code o} into this frame (FUT-03 C-01: the chooser reuses its one frame). */
+        public Frame copyFrom(Frame o) {
+            sprite = o.sprite;
+            texel = o.texel;
+            overlay = o.overlay;
+            overlayAlpha = o.overlayAlpha;
+            hair = o.hair;
+            facial = o.facial;
+            cap = o.cap;
+            hairRgb = o.hairRgb;
+            capRgb = o.capRgb;
+            widthScale = o.widthScale;
+            look = o.look;
+            animation = o.animation;
+            direction = o.direction;
+            frame = o.frame;
+            return this;
+        }
     }
 }

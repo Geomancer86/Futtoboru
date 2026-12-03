@@ -1,0 +1,358 @@
+[
+  {
+    "id": "hc-1889-02-23-england-v-wales",
+    "date": "1889-02-23",
+    "home": "england",
+    "away": "wales",
+    "venue": "Victoria Ground, Stoke",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-03-02-england-v-ireland",
+    "date": "1889-03-02",
+    "home": "england",
+    "away": "ireland",
+    "venue": "Anfield, Liverpool",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-03-09-scotland-v-ireland",
+    "date": "1889-03-09",
+    "home": "scotland",
+    "away": "ireland",
+    "venue": "Ibrox Park, Glasgow",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-scotland-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-13-england-v-scotland",
+    "date": "1889-04-13",
+    "home": "england",
+    "away": "scotland",
+    "venue": "Kennington Oval, London",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-15-wales-v-scotland",
+    "date": "1889-04-15",
+    "home": "wales",
+    "away": "scotland",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-wales-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-27-ireland-v-wales",
+    "date": "1889-04-27",
+    "home": "ireland",
+    "away": "wales",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-ireland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-02-08-wales-v-ireland",
+    "date": "1890-02-08",
+    "home": "wales",
+    "away": "ireland",
+    "venue": "Old Racecourse, Shrewsbury",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-wales-ireland-shrewsbury` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-15-ireland-v-england",
+    "date": "1890-03-15",
+    "home": "ireland",
+    "away": "england",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-ireland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-15-wales-v-england",
+    "date": "1890-03-15",
+    "home": "wales",
+    "away": "england",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-wales-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-22-scotland-v-wales",
+    "date": "1890-03-22",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Underwood Park, Paisley",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-scotland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-29-ireland-v-scotland",
+    "date": "1890-03-29",
+    "home": "ireland",
+    "away": "scotland",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-ireland-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-04-05-scotland-v-england",
+    "date": "1890-04-05",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-scotland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-02-07-ireland-v-wales",
+    "date": "1891-02-07",
+    "home": "ireland",
+    "away": "wales",
+    "venue": "Ulsterville, Belfast",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-ireland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-07-england-v-ireland",
+    "date": "1891-03-07",
+    "home": "england",
+    "away": "ireland",
+    "venue": "Molineux Grounds, Wolverhampton",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-07-england-v-wales",
+    "date": "1891-03-07",
+    "home": "england",
+    "away": "wales",
+    "venue": "Newcastle Road, Sunderland",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-21-wales-v-scotland",
+    "date": "1891-03-21",
+    "home": "wales",
+    "away": "scotland",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-wales-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-28-scotland-v-ireland",
+    "date": "1891-03-28",
+    "home": "scotland",
+    "away": "ireland",
+    "venue": "Celtic Park, Glasgow",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910328.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-scotland-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-04-06-england-v-scotland",
+    "date": "1891-04-06",
+    "home": "england",
+    "away": "scotland",
+    "venue": "Ewood Park, Blackburn",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-02-27-wales-v-ireland",
+    "date": "1892-02-27",
+    "home": "wales",
+    "away": "ireland",
+    "venue": "Penrhyn Park, Bangor",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-wales-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-05-ireland-v-england",
+    "date": "1892-03-05",
+    "home": "ireland",
+    "away": "england",
+    "venue": "Solitude, Belfast",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-ireland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-05-wales-v-england",
+    "date": "1892-03-05",
+    "home": "wales",
+    "away": "england",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-wales-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-19-ireland-v-scotland",
+    "date": "1892-03-19",
+    "home": "ireland",
+    "away": "scotland",
+    "venue": "Solitude, Belfast",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18920319.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-ireland-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-26-scotland-v-wales",
+    "date": "1892-03-26",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Tynecastle Park, Edinburgh",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-scotland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-04-02-scotland-v-england",
+    "date": "1892-04-02",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Ibrox Park, Glasgow",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-scotland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  }
+]

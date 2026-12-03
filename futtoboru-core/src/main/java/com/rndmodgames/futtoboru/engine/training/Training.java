@@ -514,6 +514,11 @@ public final class Training {
         side(game.getClubById(match.getAwayClubId()), match.getAwaySheet(), rules);
     }
 
+    /** RES-01: a second-eleven match costs its men condition like any match ({@code condition-match}). */
+    public static void afterSheet(Club club, TeamSheet sheet, TrainingRules rules) {
+        side(club, sheet, rules);
+    }
+
     private static void side(Club club, TeamSheet sheet, TrainingRules rules) {
         if (club == null || sheet == null) {
             return;
@@ -537,6 +542,7 @@ public final class Training {
         }
         for (Match m : club.getScheduledMatches()) {
             if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH
+                    || m.isTestMatch() // LG-1892g: a test match is not a cup tie
                     || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null || !in(m, club)
                     || m.getHomeClubId() == null || m.getAwayClubId() == null) {
                 continue;
