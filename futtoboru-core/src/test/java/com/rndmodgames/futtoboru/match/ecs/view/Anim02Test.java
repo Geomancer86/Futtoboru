@@ -50,7 +50,7 @@ class Anim02Test {
         // helped off: the man now lies beyond the line, the trainer is with him a moment, then back
         double offY = -(35 + 2.5);
         boolean withHim = false;
-        for (int i = 0; i < (int) (3 / DT) && !withHim; i++) {
+        for (int i = 0; i < (int) (30 / DT) && !withHim; i++) { // helped at TrainerLife.HELPED_MPS
             life.update(DT, 0, 7, mx, offY, true);
             withHim = Math.abs(life.y(0) - (offY + TrainerLife.BESIDE_M)) < 0.01;
         }

@@ -46,6 +46,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private ReplayBuffer replay;
     private double replayAt;
     private PreMatchScene intro;
+    private TrainerLife trainers;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -107,6 +108,16 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
                 t.y = replay.sample(replayAt, i, 1);
                 t.z = replay.sample(replayAt, i, 2);
             }
+            if (replay.hasTrainers()) {
+                for (int team = 0; team < 2; team++) {
+                    int key = (int) replay.trainerAt(replayAt, team, ReplayBuffer.T_MAN);
+                    ViewTransform t = key < 0 || key >= slots.length ? null : slots[key];
+                    if (t != null) {
+                        t.x = replay.trainerAt(replayAt, team, ReplayBuffer.T_MX);
+                        t.y = replay.trainerAt(replayAt, team, ReplayBuffer.T_MY);
+                    }
+                }
+            }
             return;
         }
         capture();
@@ -120,6 +131,27 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         }
         if (intro != null && intro.active()) {
             intro.apply(this);
+        }
+        placeHelped();
+    }
+
+    /** ANIM-03: the trainers' view state (set by {@link ActorPass}); the man being helped off is drawn where it says. */
+    void setTrainers(TrainerLife trainers) {
+        this.trainers = trainers;
+    }
+
+    /** Puts the man a trainer is helping off at his drawn spot (the simulation has already laid him beyond the line). */
+    void placeHelped() {
+        if (trainers == null || replay != null) {
+            return;
+        }
+        for (int team = 0; team < 2; team++) {
+            int key = trainers.helpKey(team);
+            ViewTransform t = key < 0 || key >= slots.length ? null : slots[key];
+            if (t != null) {
+                t.x = (float) trainers.helpX(team);
+                t.y = (float) trainers.helpY(team);
+            }
         }
     }
 
