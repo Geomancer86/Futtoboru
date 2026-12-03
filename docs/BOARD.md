@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| ECS-PEN-TAKER: the ECS engine's 1891 penalty kicks are taken by MATCH-05's team-sheet taker (same best-man fallback, AI same), with the named taker in the watched feed | WORKSTATION | `ws/ECS-PEN-TAKER` | 2026-12-03 |
 | E-19b-35: ECS cost on one core: perception refresh limited to the attention radius + batched noise (E-19b-3) and half-rate locomotion for far steady bodies / cheaper atan2 (E-19b-5), per ECS_PROFILE_2026-12-02; re-pin + keep E-20 bands | WORKSTATION | `ws/E-19b-35` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
