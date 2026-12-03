@@ -75,6 +75,8 @@ class MenuEntriesTests {
         });
         assertEquals(GameScreenId.COMPETITIONS, MenuEntries.entryScreenFor(GameScreenId.CUP_PLAYOFFS));
         assertEquals(GameScreenId.INBOX, MenuEntries.entryScreenFor(GameScreenId.INBOX));
+        // UI-LINKS-A (LINK-03): the country page highlights the Personal details entry (its usual source)
+        assertEquals(GameScreenId.PERSON_DETAILS, MenuEntries.entryScreenFor(GameScreenId.COUNTRY));
     }
 
     @Test
