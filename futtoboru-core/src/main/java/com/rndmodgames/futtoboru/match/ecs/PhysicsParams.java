@@ -61,6 +61,13 @@ public final class PhysicsParams {
      * (band 4.45 +- 0.25), so it starts at 0.35.
      */
     public double windDriftShare = 0.35;
+    /**
+     * A-10 wind (FUT-03, option C, wind first): slow gusts on top of the day's wind. The speed the ball feels is the
+     * base times {@code 1 + windGustShare * (0.6 sin(2 pi t / windGustPeriodAS + a) + 0.4 sin(2 pi t / windGustPeriodBS
+     * + b))}, the phases drawn once on the match's {@code "weather"} fork. The kicker allows for the day's wind (the
+     * launch solver flies it), not for the gust. Placeholder (D30): 0 turns gusts off.
+     */
+    public double windGustShare = 0.3, windGustPeriodAS = 19, windGustPeriodBS = 53;
 
     // ---- ball (BKP §1) -------------------------------------------------------------------------------------------
 
@@ -321,6 +328,7 @@ public final class PhysicsParams {
         require(thinksPerCycle > 0 && thinksPerCycle <= thinkEveryTicks, "thinks per cycle");
         require(gravity > 0 && airDensity >= 0, "gravity/air");
         require(windDriftShare >= 0 && windDriftShare <= 1, "wind drift share");
+        require(windGustShare >= 0 && windGustShare < 1 && windGustPeriodAS > 0 && windGustPeriodBS > 0, "wind gusts");
         require(ballRadiusM > 0 && ballDryMassKg > 0, "ball size/mass");
         require(ballDragCoefficient >= 0 && ballMagnusLiftSlope >= 0, "ball aero");
         require(ballWaterUptakeMax >= 0 && ballUptakeTauMin > 0, "ball soak");

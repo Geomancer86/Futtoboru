@@ -45,6 +45,13 @@ public final class PerceptionComponent implements Component, HashedComponent {
     private double scale = 1;
     /** Scratch: the distance of the last {@link #look}. */
     private double lookD;
+    /**
+     * B-15 belief-update hook (for B-19 voices): a man told about player j sees him with at most the noise factor
+     * {@code heardK[j]} while the snapshot tick is not past {@code heardUntil[j]}. Long.MIN_VALUE: never told.
+     */
+    private final long[] heardUntil;
+    private final double[] heardK;
+    private int heardCount;
 
     public PerceptionComponent(int players) {
         n = players;
@@ -55,6 +62,33 @@ public final class PerceptionComponent implements Component, HashedComponent {
         bvy = new double[players];
         posGen = new int[players];
         velGen = new int[players];
+        heardUntil = new long[players];
+        heardK = new double[players];
+        java.util.Arrays.fill(heardUntil, Long.MIN_VALUE);
+    }
+
+    /**
+     * B-15 belief-update hook: someone told this man where player {@code j} is (B-19: a shout, "man on!"). Until his
+     * snapshot tick passes {@code untilTick} his belief of j carries at most the noise factor {@code factor} (1 = an
+     * average man looking straight at him), wherever j stands: a blind spot filled by a voice. Deterministic state,
+     * hashed. Nothing calls it before B-19, so every match plays as without it.
+     */
+    public void heard(int j, long untilTick, double factor) {
+        if (j < 0 || j >= n || !(factor >= 0)) {
+            throw new IllegalArgumentException("heard " + j + " " + factor);
+        }
+        if (heardUntil[j] == Long.MIN_VALUE) {
+            heardCount++;
+        }
+        heardUntil[j] = untilTick;
+        heardK[j] = factor;
+        posGen[j] = gen - 1; // the next read recomputes his belief
+        velGen[j] = gen - 1;
+    }
+
+    /** B-15: the noise factor a voice capped for player j at this refresh, or {@code k} when nobody told him. */
+    private double heardCap(int j, double k) {
+        return heardCount > 0 && heardUntil[j] >= seenTick && heardK[j] < k ? heardK[j] : k;
     }
 
     /** Players this component holds beliefs about. */
@@ -106,6 +140,15 @@ public final class PerceptionComponent implements Component, HashedComponent {
 
     void refresh(AiParams params, int i, double[] snap, double meX, double meY, double meVx, double meVy,
             double meFx, double meFy, long seed, long seen, double[] sb, double scale) {
+        refresh(params, i, snap, meX, meY, meVx, meVy, meFx, meFy, seed, seen, sb, scale, params.behindFactor);
+    }
+
+    /**
+     * B-15: as above with the noise factor behind his back ({@code behind}, from his perception:
+     * {@link AiParams#behindScale}); his own noise factor multiplies both sides.
+     */
+    void refresh(AiParams params, int i, double[] snap, double meX, double meY, double meVx, double meVy,
+            double meFx, double meFy, long seed, long seen, double[] sb, double scale, double behind) {
         p = params;
         self = i;
         seenTick = seen;
@@ -123,7 +166,7 @@ public final class PerceptionComponent implements Component, HashedComponent {
 
         this.scale = scale;
         kSide[0] = scale; // B-14: his perception and concentration (tiring) scale every belief's noise
-        kSide[1] = p.behindFactor * scale;
+        kSide[1] = behind * scale; // B-15: a perceptive man glances over his shoulder
         lim = p.viewCosLimit;
         lim2 = lim * lim;
         double k = look(sb[0], sb[1]);
@@ -149,7 +192,7 @@ public final class PerceptionComponent implements Component, HashedComponent {
             by[j] = oy;
             return;
         }
-        double kj = look(ox, oy);
+        double kj = heardCap(j, look(ox, oy));
         double s = (p.playerSigmaBaseM + p.playerSigmaPerM * lookD) * kj;
         bx[j] = ox + u(SLOTS * j) * s;
         by[j] = oy + u(SLOTS * j + 1) * s;
@@ -164,7 +207,7 @@ public final class PerceptionComponent implements Component, HashedComponent {
             bvy[j] = truth[SLOTS * j + 3];
             return;
         }
-        double kj = look(ox, oy);
+        double kj = heardCap(j, look(ox, oy));
         double v = (p.velSigmaBase + p.velSigmaPerM * lookD) * kj;
         bvx[j] = truth[SLOTS * j + 2] + u(SLOTS * j + 2) * v;
         bvy[j] = truth[SLOTS * j + 3] + u(SLOTS * j + 3) * v;
@@ -210,6 +253,12 @@ public final class PerceptionComponent implements Component, HashedComponent {
         h.mix("per.scale", scale);
         for (int j = 0; j < truth.length; j++) {
             h.mix("per.t", truth[j]);
+        }
+        if (heardCount > 0) { // B-15: a match nobody shouted in hashes as without the hook
+            for (int j = 0; j < n; j++) {
+                h.mix("per.heardUntil", heardUntil[j]);
+                h.mix("per.heardK", heardK[j]);
+            }
         }
     }
 }

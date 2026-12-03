@@ -162,6 +162,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         TickProfile profile = unwatchedProfile(fixture);
         EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
+        live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
         while (!live.finished()) {
             live.tick();
         }
@@ -179,6 +180,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // F-16: as headless, both sides get the AI's talk at the break (the manager's assistant); a pick made in the
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
+        live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
         return new WatchedMatch(live,
                 () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss));
     }
@@ -306,10 +308,27 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return order;
     }
 
+    /**
+     * A-10: the seed of a ground's patches: the home club's (its ground), so a ground keeps its patches all season;
+     * the match key when the club has no id yet (placeholder D30 until grounds are records of their own).
+     */
+    static long groundSeed(MatchFixture fixture) {
+        Long id = fixture.home() == null ? null : fixture.home().getId();
+        long key = id != null ? id : fixture.matchKey().hashCode();
+        return com.rndmodgames.futtoboru.engine.random.SplittableRandomSource.mix64(key ^ 0x6772_6f75_6e64L); // "ground"
+    }
+
     /** The engine's input for the fixture with these two sides, on a still day with the engine's own coin. */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
-        return new EcsMatchInput(fixture.matchKey(),
-                new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), 0.0, HALF_MINUTES,
+        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams size = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
+                .forSeason(Math.max(1888, seasonStartYear(fixture.kickOff())),
+                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
+                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
+        // A-10: the day's surface with the home ground's patches (worn goalmouths, hollows, crowns)
+        com.rndmodgames.futtoboru.match.ecs.PitchConditions ground = com.rndmodgames.futtoboru.match.ecs.PatchPitch.of(
+                new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
+                size.lengthM() / 2, size.widthM() / 2);
+        return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder),
                 fixture.neutral(), home.attendance);

@@ -561,7 +561,7 @@ final class OnBallRole {
             }
             consider(u + wGround + stickJ + pb, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
             if (dp > 15) {
-                double ul = p.wLoft * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
+                double ul = p.wLoft * tc.instruction.loftGain() * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
                         * (believedOnside ? 1 : p.offsidePassFactor) + (dp > 30 ? simple : 0);
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
@@ -618,7 +618,7 @@ final class OnBallRole {
         // clear from the own third
         double wClear = rnd.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
-            double u = p.wClear * t.uClear * (0.25 + pressure) + simple;
+            double u = p.wClear * tc.instruction.loftGain() * t.uClear * (0.25 + pressure) + simple;
             consider(u + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1), ActionIntent.CLEAR, -1, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
             // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
