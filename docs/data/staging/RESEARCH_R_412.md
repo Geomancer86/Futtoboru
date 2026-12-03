@@ -24,3 +24,10 @@ Blue Correspondent text after character 200000 of Sep/Oct/Nov 1892 and 300000 of
 ## Next
 1. Remaining Blue Correspondent chunks for Everton 1889-91 (sendings-off of opponents) and 1892-93.
 2. A live day-by-day source for non-Everton clubs (Sunderland statcat is dead by certificate; try Wolves/Villa/Burnley history sites).
+
+## Fold (R-412, 2026-12-03)
+- `incoming/R-412/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1892-93/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)

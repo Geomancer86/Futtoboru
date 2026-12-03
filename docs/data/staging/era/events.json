@@ -607859,5 +607859,406 @@
       "https://en.wikipedia.org/wiki/Football_World_Championship"
     ],
     "notes": "Friendly, Monday 16 September 1895, Tynecastle Park, Edinburgh, attendance 5,000, half-time 1-1, referee Mr James Baillie (St Bernards): Heart of Midlothian 1-2 Sunderland (London Hearts match page). Scorers: McKee (Hearts, 1-0); Gillespie (1-1) and Campbell (1-2) for Sunderland. Hearts XI: Gardner, Mirk, Keir, A. Hall, Russell, Hogg (captain), W. Taylor, McLaren, McKee, King, Baird; Sunderland XI: Doig, McNeill, Gibson, Dunlop, McCreadie, H. Wilson, Gillespie, Hannah, Campbell, McKenzie, Scott (manager Tom Watson). The Wikipedia Football World Championship page says the clubs met twice more within six months after the April 1895 game and cites the Glasgow Herald and the Scotsman of 17 September 1895 (the press date used here; the match day is the 16th); the page prints no scores or venues. The second of the two games is not found in any page read (no London Hearts page for another 1895 game with Sunderland): not staged. A friendly between clubs."
+  },
+  {
+    "id": "press-1889-sending-off-everton-blackburn-parry",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-07",
+    "effective": "1889-09-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-sending-off-everton-blackburn-parry",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html",
+      "https://bluecorrespondent.co.uk/Everton%20Players%20sent%20off.htm"
+    ],
+    "notes": "League, Everton 3-2 Blackburn Rovers at Anfield, Sat 7 Sep 1889, referee Mr Crump (Birmingham). Charlie Parry (Everton) ordered off in the closing stages for persistently fouling (Liverpool Mercury 9 Sep: 'Parry was ordered off the field'; Athletic News 9 Sep: Mr. Crump 'promptly ordered him off the field' after Parry fouled and back-kicked Forrest). The first sending-off of an Everton player; Blue Correspondent's list gives no date, the date is from the report. League match, 1889-90."
+  },
+  {
+    "id": "press-1889-sending-off-wolves-everton-doyle-wykes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-16",
+    "effective": "1889-09-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-sending-off-wolves-everton-doyle-wykes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html",
+      "https://bluecorrespondent.co.uk/Everton%20Players%20sent%20off.htm"
+    ],
+    "notes": "League, Wolverhampton Wanderers 2-1 Everton at Wolverhampton (the new ground), played Mon 16 Sep 1889 ('yesterday' in the Liverpool Courier of 17 Sep), referee Mr C. Crump. Danny Doyle (Everton) and Wykes (Wolves; printed Wyles elsewhere) ordered off after 'a round of fisticuffs' (Athletic News 23 Sep); Courier: 'the referee exercised his prerogative in ordering Doyle and Wykes off the field'. Cricket and Football Field (21 Sep) has a different account (Doyle protecting Smalley, Wykes took offence). League match, 1889-90."
+  },
+  {
+    "id": "press-1892-sending-off-everton-stoke-evans",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-11-12",
+    "effective": "1892-11-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-sending-off-everton-stoke-evans",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/november1892.html",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season"
+    ],
+    "notes": "League, Everton 2-2 Stoke at Goodison Park, Sat 12 Nov 1892, referee Mr J. McIntyre (Manchester). Ted Evans (Stoke) ordered off after kicking Holt (Liverpool Daily Post and Mercury 14 Nov, Athletic News, Lancashire Evening Post 12 Nov). Wikipedia: 'Ted Evans became the first Stoke player to be sent-off in the league'. League match, 1892-93."
+  },
+  {
+    "id": "press-1892-sending-off-sheffield-wednesday-small-heath-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-01-30",
+    "effective": "1892-01-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-sending-off-sheffield-wednesday-small-heath-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    ],
+    "notes": "FA Cup second round, Sheffield Wednesday 2-0 Small Heath at Olive Grove, 30 Jan 1892. Wikipedia (Small Heath season): 'Wednesday players Duncan Gemmell and Richardson were sent off, for kicking and striking an opponent respectively' (two sent off in one match). Not a League match."
+  },
+  {
+    "id": "press-1892-sending-off-woolwich-arsenal-sheffield-united-cain",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-10-20",
+    "effective": "1892-10-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-sending-off-woolwich-arsenal-sheffield-united-cain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+    ],
+    "notes": "Woolwich Arsenal v Sheffield United, 20 Oct 1892 (competition not read; Arsenal were not in the League). Wikipedia (Sheffield United season, note 12): Bob Cain 'was sent off but was allowed to return to the field after apologising to the referee'. Not a League match as far as read."
+  },
+  {
+    "id": "press-1890-sending-off-rotherham-sheffield-united-robertson",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-03-22",
+    "effective": "1890-03-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-sending-off-rotherham-sheffield-united-robertson",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Sheffield_United_F.C._season"
+    ],
+    "notes": "Sheffield and Hallamshire Cup final replay, Rotherham Town 1-0 Sheffield United at The Holmes, 22 Mar 1890. The Wikipedia season table marks W. Robertson with a sent-off (straight red) icon; the page prints no text and no minute (side of W. Robertson not stated). Not a League match."
+  },
+  {
+    "id": "press-1891-sending-off-small-heath-aston-villa-friendly",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-02-14",
+    "effective": "1891-02-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-sending-off-small-heath-aston-villa-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+    ],
+    "notes": "Friendly, Aston Villa v Small Heath, 14 Feb 1891. Wikipedia (Small Heath season): 'former policeman Caesar Jenkyns and Villa's Tom McKnight were sent off' after 'an unseemly and violent bout of fisticuffs'. Friendly, not a League match."
+  },
+  {
+    "id": "press-1892-sending-off-stoke-port-vale-mcginnis",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-05-07",
+    "effective": "1892-05-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-sending-off-stoke-port-vale-mcginnis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "North Staffordshire Challenge Cup final, Stoke v Burslem Port Vale, 7 May 1892. Wikipedia (Port Vale season): 'despite McGinnis being sent off for foul charging' (McGinnis, printed McGinnes in the tables; Port Vale). Not a League match."
+  },
+  {
+    "id": "press-1891-penalty-port-vale-doncaster-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-26",
+    "effective": "1891-09-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-port-vale-doncaster-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "Midland League, Burslem Port Vale 4-0 Doncaster Rovers, 26 Sep 1891: 'McGinnis missing the first ever penalty shot awarded at the Athletic Ground' (Wikipedia, Port Vale season). Not a League match."
+  },
+  {
+    "id": "press-1891-penalty-newton-heath-ardwick-farman",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-10-10",
+    "effective": "1891-10-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-newton-heath-ardwick-farman",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
+    ],
+    "notes": "Football Alliance, Newton Heath 3-1 Ardwick, 10 Oct 1891: Farman marked '(pen.)' among the scorers in the Ardwick season table (a penalty scored; side by the score order, Newton Heath). Not a League match."
+  },
+  {
+    "id": "press-1891-penalty-nottingham-forest-ardwick-russell",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-11-19",
+    "effective": "1891-11-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-nottingham-forest-ardwick-russell",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
+    ],
+    "notes": "Football Alliance, Nottingham Forest 4-0 Ardwick, 19 Nov 1891: Russell marked '(pen.)' among the scorers (a penalty scored; Forest's scorer by the score order). Not a League match."
+  },
+  {
+    "id": "press-1892-penalty-bootle-ardwick",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-01-23",
+    "effective": "1892-01-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-bootle-ardwick",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
+    ],
+    "notes": "Football Alliance, Bootle 2-1 Ardwick, 23 Jan 1892: a scorer cell '(pen.)' with the name given as Unknown (a penalty scored; the side is not printed). Not a League match."
+  },
+  {
+    "id": "press-1892-penalty-ardwick-crewe-milne",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-03-01",
+    "effective": "1892-03-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-ardwick-crewe-milne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
+    ],
+    "notes": "Football Alliance, Ardwick 4-0 Crewe Alexandra, 1 Mar 1892: Milne marked '(pen.)' among the scorers (a penalty scored, Ardwick). Not a League match."
+  },
+  {
+    "id": "press-1892-penalty-bolton-everton-geary-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-11-05",
+    "effective": "1892-11-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-bolton-everton-geary-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/november1892.html"
+    ],
+    "notes": "League, Bolton Wanderers v Everton at Pikes Lane, Sat 5 Nov 1892, referee Mr Lewis. Cricket and Football Field: 'a penalty was given against the Wanderers' after a dispute involving Matthews and Geary; Geary's kick was missed; Lancashire Evening Post: Mr. Lewis gave 'a penalty kick against the Wanderers'. Fred Geary (Everton), missed. League match, 1892-93."
+  },
+  {
+    "id": "press-1892-penalty-everton-burnley-geary-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-12-24",
+    "effective": "1892-12-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-everton-burnley-geary-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+    ],
+    "notes": "League, Everton 0-1 Burnley at Goodison Park, Sat 24 Dec 1892, referee Mr Lewis. Five reports (Cricket and Football Field, Mercury, Athletic News, Daily Post, Evening Post): a penalty kick to Everton, 'Geary took it, but failed to score, the shot striking the upright'. Fred Geary, missed. League match, 1892-93."
+  },
+  {
+    "id": "press-1893-penalty-everton-sheffield-wednesday-kelso",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-18",
+    "effective": "1893-02-18",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-everton-sheffield-wednesday-kelso",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+    ],
+    "notes": "FA Cup quarter-final, Everton 3-0 Sheffield Wednesday at Goodison Park, 18 Feb 1893: the Wikipedia Everton season table prints 'Fred Geary, Bob Kelso (penalty), Edgar Chadwick' among the scorers. Bob Kelso, scored. Not a League match."
+  },
+  {
+    "id": "press-1893-penalty-accrington-everton-kelso",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-02-25",
+    "effective": "1893-02-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-accrington-everton-kelso",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+      "https://bluecorrespondent.co.uk/1892-93/march1893.html"
+    ],
+    "notes": "League, Accrington 0-3 Everton, 25 Feb 1893 (Wikipedia Everton table: 'Edgar Chadwick (2), Bob Kelso (penalty)'). Cricket and Football Field (Blue Correspondent March 1893 page): 'a penalty kick against Ditchfield gave them their third'. Bob Kelso, scored. League match, 1892-93."
+  },
+  {
+    "id": "press-1893-penalty-port-vale-small-heath-walton",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-03-25",
+    "effective": "1893-03-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-port-vale-small-heath-walton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "League Second Division, Burslem Port Vale 0-3 Small Heath, 25 Mar 1893: 'Billy Walton opening the scoring just before half-time with a penalty kick' (both season articles). Billy Walton (Small Heath), scored. League match, 1892-93."
+  },
+  {
+    "id": "press-1893-penalty-sheffield-united-ironopolis-hill-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-04",
+    "effective": "1893-04-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-sheffield-united-ironopolis-hill-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+    ],
+    "notes": "Sheffield United v Middlesbrough Ironopolis, 4 Apr 1893: Wikipedia (Sheffield United season, note 13): Bob Hill 'missed a penalty'. Competition not read (both clubs were in the Second Division that year). Bob Hill (Sheffield United), missed."
+  },
+  {
+    "id": "press-1893-penalty-small-heath-newton-heath-test-farman",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-27",
+    "effective": "1893-04-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-small-heath-newton-heath-test-farman",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+    ],
+    "notes": "Test match replay, Newton Heath 5-2 Small Heath at Olive Grove, Sheffield, 27 Apr 1893: 'Farman equalised after 37 minutes with a penalty awarded against Bayley for handball' (Wikipedia, Small Heath season). Alf Farman (Newton Heath), scored; Tom Bayley (Small Heath) conceded. Test matches were League fixtures."
+  },
+  {
+    "id": "press-1893-penalty-aintree-everton-saved",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1893-04-12",
+    "effective": "1893-04-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-penalty-aintree-everton-saved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "Liverpool Senior Cup semi-final, Aintree Church v Everton, 12 Apr 1893 (Liverpool Mercury: 'the everton custodian saving this spot kick'; Cricket and Football Field: Aintree 'mulled that penalty kick'). Penalty for Aintree Church saved by Everton's goalkeeper. Not a League match."
+  },
+  {
+    "id": "press-1892-penalty-heywood-central-liverpool-jones",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-12-31",
+    "effective": "1892-12-31",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-heywood-central-liverpool-jones",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Lancashire League, Heywood Central v Liverpool, 31 Dec 1892: 'E. Jones' marked '(pen.)' among the scorers in the Liverpool season table (a penalty scored). Not a League match."
   }
 ]
