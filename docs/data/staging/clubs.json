@@ -68610,26 +68610,6 @@
     "notes": "R-431: Hartford, Cheshire. Founded 1876. Ground: Red Lion Hotel, Hartford. Black and white. Nickname the Saints. After the 1888-89 season it merged with Davenham FC as Hartford & Davenham United (see hartford-davenham-united); a new Hartford St John's was revived in 1896."
   },
   {
-    "id": "irwell-springs",
-    "name": "Irwell Springs",
-    "country": "england",
-    "founded": 1879,
-    "nicknames": [
-      {
-        "name": "The Borough",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Irwell_Springs_F.C."
-        ]
-      }
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Irwell_Springs_F.C.",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
-    ],
-    "notes": "R-431: Bacup, Lancashire. Founded 1879 as Irwell Springs FC; Bacup (1892); Bacup Borough (by 1920). Ground West View. Active today as Bacup Borough (North West Counties League). Colours not printed."
-  },
-  {
     "id": "astley-bridge",
     "name": "Astley Bridge",
     "country": "england",
@@ -69802,5 +69782,392 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
     ],
     "notes": "R-431: Leadgate (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+  },
+  {
+    "id": "ashton-north-end",
+    "name": "Ashton North End",
+    "country": "england",
+    "founded": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_North_End_F.C.",
+      "https://www.rsssf.org/tablese/engcombinationhist.html",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "R-433: Ashton-under-Lyne. Wikipedia: formed in 1886 when the junior club Smallshaw changed its name and moved into adult football; stepped up to the Combination in 1894 and won the title in its first season; joined the Lancashire League in 1895 for four seasons; dissolved in 1899 after its president withdrew funding (an application to join the Football League had failed). The page does not mention a 1897-98 title. Ground and colours not printed. Not Ashton United (Hurst) and not Ashton-under-Lyne."
+  },
+  {
+    "id": "bacup-borough",
+    "name": "Bacup Borough",
+    "country": "england",
+    "founded": 1879,
+    "nameHistory": [
+      {
+        "name": "Irwell Springs",
+        "from": 1879,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bacup_Borough_F.C."
+        ]
+      },
+      {
+        "name": "Bacup",
+        "from": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bacup_Borough_F.C."
+        ]
+      },
+      {
+        "name": "Bacup Borough",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bacup_Borough_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bacup_Borough_F.C.",
+      "https://www.rsssf.org/tablese/englancashirehist.html",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://en.wikipedia.org/wiki/Irwell_Springs_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+    ],
+    "notes": "R-433: Bacup, Lancashire. Wikipedia (Bacup Borough F.C.): founded 1879 as Irwell Springs Football Club, a works team of the Irwell Springs Dyeing Works; renamed Bacup in 1892; joined the Lancashire League 1893-94 and withdrew in 1897-98 without completing its fixtures; returned to the league in 1901; renamed Bacup Borough after rejoining the league in 1920. The page treats the 1890s Lancashire League side as this club under an earlier name, so the R-430 rows 'Bacup' are linked here. R-428 lists the slug irwell-springs (R-431): it is this club (link, do not create). Dissolution not printed. R-431: Bacup, Lancashire. Founded 1879 as Irwell Springs FC; Bacup (1892); Bacup Borough (by 1920). Ground West View. Active today as Bacup Borough (North West Counties League). Colours not printed. PM: merged parallel-lane duplicate `irwell-springs`.",
+    "nicknames": [
+      {
+        "name": "The Borough",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irwell_Springs_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "britannia-rovers",
+    "name": "Britannia Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League Division Two 1897-98 (R-430 event). Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "brotton",
+    "name": "Brotton",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League 1897-98 (R-430 event). Brotton is a place name in the club name; town not otherwise stated. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "chorley",
+    "name": "Chorley",
+    "country": "england",
+    "founded": 1883,
+    "nicknames": [
+      {
+        "name": "The Magpies",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chorley_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chorley_F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "R-433: Chorley, Lancashire. Wikipedia: 'formed in 1883 after switching from rugby to football' (originally a rugby union club founded 1875, blue and white probably in hoops); joined the Lancashire League in 1894 and won it 1896-97 and 1898-99; Dole Lane Ground (notice to quit in 1898-99); nickname the Magpies (black and white stripes, 'at least since 1898'). No name change printed. The page prints no 1897-98 result."
+  },
+  {
+    "id": "crook-town",
+    "name": "Crook Town",
+    "country": "england",
+    "founded": 1889,
+    "nicknames": [
+      {
+        "name": "The Black and Ambers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crook_Town_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crook_Town_A.F.C.",
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Crook, County Durham. Wikipedia: 'formed in 1889 by a merger of Crook and Crook Excelsior'; played in the Bishop Auckland and District League, joined the Northern League at the end of 1895-96 and was placed in Division One in 1897-98; nickname the Black and Ambers; ground now the Sir Tom Cowie Millfield Ground. Later: 1930 'Crook' (North Eastern League), 1936 'Crook Town' again; 1943 Crook Colliery Welfare formed (a merger of others) and took the name Crook Town in 1949. The page does not say whether the 1889 club and the later holders of the name are one club; no continuity is claimed here. Colours not printed."
+  },
+  {
+    "id": "darlington-rise-carr-rangers",
+    "name": "Darlington Rise Carr Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League Division Two 1897-98 (R-430 event). Darlington is in the name; Rise Carr not stated as a place. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "garston-copper-works",
+    "name": "Garston Copper Works",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "R-433: The Combination 1897-98 (R-430 event). Garston (Liverpool) in the name. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "halliwell-rovers",
+    "name": "Halliwell Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halliwell_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/Halliwell_F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "R-433: Halliwell, north-west Bolton. Wikipedia (Halliwell Rovers F.C.): earliest record a friendly win over Swiss Rangers in October 1887 (founding year not printed, so none given); joined the Lancashire League in 1895 and finished its first season runners-up, nine points behind Nelson; forced to disband in May 1899, some players joining Astley Bridge Wanderers. NOT the core club `halliwell` (founded 1877): the Halliwell F.C. page says that club ended (last FA Cup campaign 1892-93, revival for 1893-94 never happened) and 'a junior club, Halliwell Rovers, eventually stepped up to represent the borough at senior level'. Two clubs, two records; no continuity claimed."
+  },
+  {
+    "id": "hanley-town",
+    "name": "Hanley Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hanley_Town_F.C.",
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "R-433: Hanley, Stoke-on-Trent. Wikipedia: the original Hanley Town dates to the 19th century (first recorded game 1882; no founding year printed); it joined the Combination in 1894 and left after one season, then folded; later clubs of the same name followed, the last folding in 1912. The modern Hanley Town (1966) is a separate club and is not this record."
+  },
+  {
+    "id": "horwich",
+    "name": "Horwich",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://en.wikipedia.org/wiki/Leigh_Genesis_F.C."
+    ],
+    "notes": "R-433: Lancashire League 1897-98 (R-430 event); Horwich, Lancashire. Wikipedia lists 'Horwich' as a Lancashire League member (years not printed). Horwich RMI was founded 1896 (Leigh Genesis page), but no page equates the two; no continuity claimed. Confidence: placeholder. Founding year, ground, colours: not printed."
+  },
+  {
+    "id": "howden-rangers",
+    "name": "Howden Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League 1894-95 (R-430 event). Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "howden-le-wear",
+    "name": "Howden-le-Wear",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League Division Two, champions 1897-98 (printed once in the Northern League page's champions table) and in the 1895-96 event; Howden-le-Wear, County Durham, as the name says. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "hurst-ramblers",
+    "name": "Hurst Ramblers",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html",
+      "https://en.wikipedia.org/wiki/Ashton_United_F.C."
+    ],
+    "notes": "R-433: The Combination 1894-95 (R-430 event). Wikipedia's Ashton United page prints a 'Hurst' (1878) that folded in 1892 and was re-formed in 1909 but never 'Hurst Ramblers'; no page equates them, so no link. R-428 lists the slug `hurst` (R-431). Confidence: placeholder. Founding year, ground, colours: not printed."
+  },
+  {
+    "id": "ilkeston-town-1882",
+    "name": "Ilkeston Town",
+    "country": "england",
+    "founded": 1882,
+    "nicknames": [
+      {
+        "name": "The Reds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ilkeston_Town_F.C._(1882)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilkeston_Town_F.C._(1882)",
+      "https://en.wikipedia.org/wiki/Ilkeston_Town_F.C._(1945)",
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "R-433: Ilkeston, Derbyshire. Wikipedia (Ilkeston Town F.C. (1882)): founded 1882, Manor Ground, nickname the Reds, red shirts, last listed Midland League season 1901-02 (14th), dissolved 1903. RSSSF: newly admitted to the Midland League 1893-94. The 1945 club (Ilkeston Town F.C. (1945)) is a separate club formed after the earlier one's demise and is not this record."
+  },
+  {
+    "id": "leadgate-exiles",
+    "name": "Leadgate Exiles",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League 1897-98 (R-430 event). Leadgate in the name (County Durham not stated). Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "liverpool-south-end",
+    "name": "Liverpool South End",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "R-433: Lancashire League 1895-96 (R-430 event); Liverpool in the name. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "mansfield-greenhalghs",
+    "name": "Mansfield Greenhalgh's",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "R-433: Mansfield, Nottinghamshire. RSSSF prints 'Mansfield Greenhaigh's' with the note '(Greenhalgh's ?)'; 1893-94 Midland League, 9th of 11 (noted 'merge'). RSSSF note (b): 'Mansfield Town FC and Mansfield Greenhaigh's merged to form Mansfield Town FC from 1894-95 onward'. See `mansfield-town-1890s`. Confidence: placeholder. Founding year, ground, colours not printed."
+  },
+  {
+    "id": "mansfield-town-1890s",
+    "name": "Mansfield Town",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-433: Mansfield, Nottinghamshire; Midland League 1893-96 as 'Mansfield Town FC' (RSSSF; 1893-94 last of 11 noted 'merge'; per RSSSF note (b) it merged with Mansfield Greenhaigh's to form Mansfield Town FC from 1894-95; 1895-96 noted 'left', RSSSF directory '(folded)'). NOT linked to staged `mansfield-town` (Wikipedia: 'formed in 1897 as Mansfield Wesleyans', renamed Mansfield Wesley 1906 and Mansfield Town 1910; the page prints no earlier Mansfield Town club and no continuity). Decision: separate club. Confidence: placeholder (founding year, ground, colours not printed)."
+  },
+  {
+    "id": "mexborough",
+    "name": "Mexborough",
+    "country": "england",
+    "founded": 1876,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexborough_F.C.",
+      "https://www.rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+    ],
+    "notes": "R-433: Mexborough, South Yorkshire. Wikipedia (Mexborough F.C.): founded 1876; Recreation Ground; colours originally red and white, blue and red jerseys by 1890; Midland League champions 1897-98; wound up for financial reasons after 1899-1900; name often printed Mexbro' or Mexboro (no years). RSSSF: newly admitted 1895-96; became Mexborough Athletic from 1926-27 (a later club, not this record). Not Mexborough Town (1962)."
+  },
+  {
+    "id": "middleton-fc",
+    "name": "Middleton",
+    "country": "england",
+    "founded": 1878,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middleton_F.C.",
+      "https://www.rsssf.org/tablese/engcombinationhist.html",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "R-433: Middleton, Greater Manchester. Wikipedia: formed 1878; joined the Combination for 1896-97 (mid-table), the Lancashire League in 1897-98 for three seasons (bottom in 1899-1900); disbanded January 1902 over debts and unpaid rent."
+  },
+  {
+    "id": "north-skelton-rovers",
+    "name": "North Skelton Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League 1893-95 (R-430 events). North Skelton in the name. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "oldham-county",
+    "name": "Oldham County",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "R-433: Lancashire League 1895-98 and Combination 1895-96 (R-430 events). Oldham in the name; not Oldham Athletic (staged, 1895). Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "rochdale-afc-1896",
+    "name": "Rochdale",
+    "country": "england",
+    "founded": 1896,
+    "fullName": "Rochdale A.F.C. (1896)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C._(1896)",
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C.",
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "R-433: Rochdale, Lancashire. Wikipedia (Rochdale A.F.C. (1896)): founded 1896 by the Rochdale Athletic Club and the Rochdale Athletic Ground Company; Lancashire Combination 1896-97 (6th), then the Lancashire League (12th of 14 in 1897-98); Rochdale Athletic Grounds 1896-1900, then Spotland (1900-01); royal blue jerseys; folded 1 January 1901, succeeded by Rochdale Town A.F.C. (1901). Wikipedia says it has 'no connection with the present day Rochdale A.F.C. other than the name and ground'; the present club (staged `rochdale`, 1907) is separate."
+  },
+  {
+    "id": "rock-ferry",
+    "name": "Rock Ferry",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "R-433: The Combination 1896-98 (R-430 events). Rock Ferry (Birkenhead) is the place in the name. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "rushden-town",
+    "name": "Rushden Town",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rushden_Town_F.C.",
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "R-433: Rushden, Northamptonshire. Wikipedia: 'founded in 1889 as Rushden F.C.'; joined the Midland League in 1894 and left in 1901 for the Northamptonshire League 'as Rushden Town'; dissolved 1992 on merging with Irthlingborough Diamonds to form Rushden & Diamonds (staged `rushden-and-diamonds`, 1992, the merged club, kept separate). RSSSF: newly admitted 1893-94 and 'already known as Town during midland league years' (the two pages differ on the year of the name). R-428's slug `rushden` (R-431) is this club: link, do not create."
+  },
+  {
+    "id": "saltburn-swifts",
+    "name": "Saltburn Swifts",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League"
+    ],
+    "notes": "R-433: Northern League 1895-97 (R-430 events; 1896-97 zero played, record expunged). Saltburn in the name. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "shildon-united",
+    "name": "Shildon United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Shildon_A.F.C."
+    ],
+    "notes": "R-433: Northern League 1897-98 (R-430 event). Wikipedia's Shildon A.F.C. page prints Shildon Town (1890), Shildon Athletic (1903), Shildon (1923) and no 'Shildon United'; no link claimed. Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "stalybridge-rovers",
+    "name": "Stalybridge Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
+      "https://www.rsssf.org/tablese/engcombinationhist.html",
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-433: Stalybridge, Cheshire. Combination 1894-95 and Lancashire League 1895-98 (R-430 events); Wikipedia lists 'Stalybridge Rovers' as a Lancashire League member and champions 1900-01 (no membership years). Decision: separate from staged `stalybridge-celtic`: the Celtic page says 'formation is usually given as 1909', possibly 1905 for an amateur club of the same name, and prints no Stalybridge Rovers. No continuity claimed. Confidence: placeholder (founding year, ground, colours not printed)."
+  },
+  {
+    "id": "white-star-wanderers",
+    "name": "White Star Wanderers",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "R-433: The Combination 1897-98 (R-430 event). Confidence: placeholder (name as printed in the R-430 table events; no club page read: Wikipedia has no page under the names tried). Founding year, ground, colours, dissolution: not printed."
+  },
+  {
+    "id": "worksop-town",
+    "name": "Worksop Town",
+    "country": "england",
+    "founded": 1861,
+    "nicknames": [
+      {
+        "name": "The Tigers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Worksop_Town_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Worksop_Town_F.C.",
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "R-433: Worksop, Nottinghamshire. Wikipedia: founding 1861 'disputed' (no contemporary evidence; historian Martin Westby suggests 1873; earliest football in Worksop 1875); the 'Town' suffix first recorded 1882; one unsuccessful Midland League year, 14th of 15 in 1896-97 (RSSSF: newly admitted 1895-96, 1896-97 'left') before the Sheffield & District League; rejoined the Midland League 1900; ground Sandy Lane; nickname the Tigers. The page says that club withdrew and disbanded in 1930 and 'a new club of this name' was formed a week later (and Worksop Town Athletic after 1946); this record is the pre-1930 club, no continuity claimed with the later holders of the name. Colours not printed."
   }
 ]

@@ -26,3 +26,9 @@ Event notes only, `old` copied by script: buxton (5), dresden-united (5), fairfi
 ## Next
 1. Northern League and Combination minor clubs (placeholders) from club-history sites when a free page opens.
 2. After R-431 folds, correction rows for the five skipped clubs.
+
+## Fold (R-433, 2026-12-03)
+- `incoming/R-433/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
