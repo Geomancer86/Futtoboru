@@ -14,6 +14,7 @@ import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.engine.AuthorityManager;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
@@ -238,6 +240,7 @@ public class ReElectionManager {
         }
         vote.setCupHolderExcusedId(excused);
         Club ownBefore = ownClub();
+        List<Club> floor = new ArrayList<>();
         for (Club club : eligibleApplicants(league)) {
             if (ownBefore != null && ownBefore.getId().equals(club.getId())) {
                 vote.setOwnClubId(club.getId()); // ALL-01d: the secretary decides, by letter; no dice
@@ -247,13 +250,21 @@ public class ReElectionManager {
             double reach = vote.hasSecondBallot() ? SECOND_REACH : 0.0; // LG-1892b: the same weights as the committee's
             double chance = APPLY_BASE + APPLY_PER_STANDING * Math.min(1.0, standing + reach);
             RandomSource dice = game.random().fork("reelection:apply:" + season.getId() + ":" + club.getId());
-            if (dice.nextDouble() < chance) {
+            boolean rolled = dice.nextDouble() < chance;
+            boolean strikes = vote.hasSecondBallot() && firstOnly(standing, dice);
+            if (rolled) {
                 vote.getApplicantIds().add(club.getId());
-                if (vote.hasSecondBallot() && firstOnly(standing, dice)) {
+                if (strikes) {
                     vote.setFirstOnly(club.getId(), true); // LG-1892b: the clause struck out
                 }
+            } else if (vote.hasSecondBallot() && solvent(club)) {
+                floor.add(club);
             }
         }
+        // LG-1892h + FIX-APPLICANTS: the Alliance resolved to form the Second Division (Mar 1892): when the dice leave
+        // fewer candidates than the meeting's places and chairs, solvent clubs that did not roll apply too, best
+        // standing first, until there are enough; the rest stay where they are (the Alliance carries on at level 3)
+        floorApplicants(vote, floor, league, season, now);
         season.setReElection(vote);
         Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": " + retiring + " clubs seek re-election, "
                 + extra + " new places, " + vote.getApplicantIds().size() + " applicants, meeting "
@@ -280,6 +291,64 @@ public class ReElectionManager {
             }
         }
         return true;
+    }
+
+    /** LG-1892h: a club deeper in debt than this is insolvent and does not apply as of right (D30: placeholder). */
+    static final java.math.BigDecimal INSOLVENT_DEBT = new java.math.BigDecimal("200");
+
+    /** LG-1892h: true unless the club owes more than {@link #INSOLVENT_DEBT} (1892: St George's did not apply). */
+    static boolean solvent(Club club) {
+        return club.getClubBalance() == null || club.getClubBalance().compareTo(INSOLVENT_DEBT.negate()) >= 0;
+    }
+
+    /**
+     * FIX-APPLICANTS: the floor of the meeting that forms the Second Division: while the retiring clubs and the
+     * applicants are fewer than the places plus the chairs, the next of {@code floor} (the eligible solvent clubs that
+     * did not roll, best standing first, then id) applies.
+     */
+    private void floorApplicants(ReElection vote, List<Club> floor, League league, CompetitionEdition season,
+            LocalDateTime now) {
+        int wanted = vote.getPlaces() + (vote.getSecondPlaces() != null ? vote.getSecondPlaces() : 0);
+        if (!vote.hasSecondBallot() || floor.isEmpty()
+                || vote.getRetiringIds().size() + vote.getApplicantIds().size() >= wanted) {
+            return;
+        }
+        Map<Long, Double> s = new LinkedHashMap<>();
+        for (Club c : floor) {
+            s.put(c.getId(), standing(c, league, season, now, false));
+        }
+        floor.sort(Comparator.comparing((Club c) -> -s.get(c.getId())).thenComparing(Club::getId));
+        for (Club c : floor) {
+            if (vote.getRetiringIds().size() + vote.getApplicantIds().size() >= wanted) {
+                break;
+            }
+            vote.getApplicantIds().add(c.getId());
+        }
+    }
+
+    /**
+     * FIX-APPLICANTS: a club of amateurs does not apply to a league of professionals: one of the data's {@code amateur}
+     * wage band (the old boys' clubs and the southern and Sheffield amateurs, who stood against professionalism) with
+     * no professional on its books. A club of that band that has turned professional may; a club that engages only
+     * amateurs for want of money (FIX-DEBT) is not of that stance and may apply.
+     */
+    static boolean amateurClub(Club club, int year) {
+        if (club.getDataId() == null || !ContractBand.AMATEUR.equals(ContractBand.forStanding(
+                DatabaseLoader.getInstance().getContractBands(year), club.getDataId(), ContractBand.OTHER).getStanding())) {
+            return false;
+        }
+        if (club.getPlayerContracts() != null) {
+            for (PlayerContract c : club.getPlayerContracts()) {
+                if (c != null && !Boolean.FALSE.equals(c.getIsActive()) && !c.isAmateur()) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    private int bandYear() {
+        return save() != null && save().getGameDate() != null ? save().getGameDate().getYear() : 1888;
     }
 
     /** LG-1892b: an AI applicant strikes out the Second Division clause only when very sure of the First (seeded). */
@@ -498,7 +567,8 @@ public class ReElectionManager {
         if (Leagues.lists(league, c) || (lower && !Leagues.mayApplyFrom(save(), Leagues.of(save(), c), league))) {
             return false;
         }
-        return c.getPlayers() != null && c.getPlayers().size() >= 11 && c.getStadium() != null;
+        return c.getPlayers() != null && c.getPlayers().size() >= 11 && c.getStadium() != null
+                && !amateurClub(c, bandYear()); // FIX-APPLICANTS
     }
 
     /** Clubs outside the League, in its country, with a squad that can field an XI; by id. */
@@ -518,6 +588,7 @@ public class ReElectionManager {
             return new ArrayList<>();
         }
         boolean lower = !Leagues.isFootballLeague(save(), league);
+        int year = bandYear();
         for (Club c : save().getAllClubs()) {
             if (c == null || c.getId() == null || members.contains(c.getId()) || out.containsKey(c.getId())) {
                 continue;
@@ -530,6 +601,9 @@ public class ReElectionManager {
             }
             if (c.getPlayers() == null || c.getPlayers().size() < 11 || c.getStadium() == null) {
                 continue;
+            }
+            if (amateurClub(c, year)) {
+                continue; // FIX-APPLICANTS: amateurs stood against the professional League
             }
             out.put(c.getId(), c);
         }
@@ -818,9 +892,25 @@ public class ReElectionManager {
      */
     record Parts(double record, double gates, double strength, double money, double bonus, League otherLeague) {
         double total() {
-            return 0.05 + 0.35 * record + 0.25 * gates + 0.20 * strength + 0.10 * money + bonus;
+            return 0.05 + W_RECORD * record + W_GATES * gates + W_STRENGTH * strength + W_MONEY * money + bonus;
         }
     }
+
+    /**
+     * FIX-APPLICANTS: the weights of a case (D30: placeholders; they still sum to 0.90). The League chose clubs that
+     * drew crowds to a good ground (the gate money it shared); a record run up in friendlies against juniors weighed
+     * less (was 0.35 record, 0.25 gates, 0.20 strength).
+     */
+    static final double W_RECORD = 0.25;
+    static final double W_GATES = 0.40;
+    static final double W_STRENGTH = 0.15;
+    static final double W_MONEY = 0.10;
+    /** FIX-APPLICANTS: the gates part: this share the season's average gate, the rest the ground's size (D30). */
+    static final double GATE_SHARE = 0.6;
+    /** FIX-APPLICANTS: a ground this big counts in full (D30: placeholder; was 20,000 for a club without gates). */
+    static final double FULL_GROUND = 15000.0;
+    /** The average home gate that counts in full. */
+    static final double FULL_GATE = 8000.0;
 
     Parts parts(Club club, League league, CompetitionEdition season, LocalDateTime now, boolean member) {
         League other = member ? null : otherLeague(club, league);
@@ -910,8 +1000,11 @@ public class ReElectionManager {
         return (from == null || !date.isBefore(from)) && (now == null || !date.isAfter(now));
     }
 
-    /** Average home gate this season against 8,000; without gates the ground's size against 20,000 (scaled). */
-    private static double gates(Club club, CompetitionEdition season) {
+    /**
+     * FIX-APPLICANTS: {@link #GATE_SHARE} of the average home gate this season against {@link #FULL_GATE}, the rest the
+     * ground's size against {@link #FULL_GROUND}; without gates the ground alone, scaled by 0.7 (unknown crowds).
+     */
+    static double gates(Club club, CompetitionEdition season) {
         long total = 0;
         int n = 0;
         if (club.getMatchIncomes() != null) {
@@ -924,13 +1017,13 @@ public class ReElectionManager {
                 }
             }
         }
+        Double ground = club.getStadium() != null && club.getStadium().getCapacity() != null
+                ? Math.min(1.0, club.getStadium().getCapacity() / FULL_GROUND) : null;
         if (n > 0) {
-            return Math.min(1.0, total / (double) n / 8000.0);
+            double gate = Math.min(1.0, total / (double) n / FULL_GATE);
+            return ground == null ? gate : GATE_SHARE * gate + (1.0 - GATE_SHARE) * ground;
         }
-        if (club.getStadium() != null && club.getStadium().getCapacity() != null) {
-            return 0.7 * Math.min(1.0, club.getStadium().getCapacity() / 20000.0);
-        }
-        return 0.1;
+        return ground != null ? 0.7 * ground : 0.1;
     }
 
     /** Average of the main attributes over the squad, on the 3-23 scale, as 0..1. */

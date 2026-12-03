@@ -345,6 +345,51 @@ class SecondDivisionBallotTests extends BaseTest {
         }
     }
 
+    /** LG-1892h: the last six outsiders form an Alliance with poor cases (small grounds, no money). */
+    private List<Club> weakAlliance() {
+        com.rndmodgames.futtoboru.data.League alliance = new com.rndmodgames.futtoboru.data.League();
+        alliance.setId(world.game.getIdAllocator().nextId());
+        alliance.setName("Football Alliance");
+        alliance.setDataId(FoundingRule.ALLIANCE);
+        alliance.setLevel(2);
+        alliance.setRules(com.rndmodgames.futtoboru.data.CompetitionRules.createHistoricalRules());
+        alliance.setLeagueClubs(new ArrayList<>());
+        world.game.getMainAuthority().getLeagues().add(alliance);
+        List<Club> out = new ArrayList<>(world.clubs.subList(world.clubs.size() - 6, world.clubs.size()));
+        for (Club c : out) {
+            weaken(c);
+            Leagues.join(world.game, alliance, c);
+        }
+        return out;
+    }
+
+    @Test
+    void everySolventAllianceClubAppliesWhenTheMeetingFormsTheSecondDivision() {
+        // LG-1892h bug: on the dice alone a weak Alliance gave too few candidates and no Second Division formed
+        boolean someStayedOut = false;
+        for (long seed = 1; seed <= 3; seed++) {
+            build(seed, 10, new Divisions(12, false), null);
+            List<Club> alliance = weakAlliance();
+            Club insolvent = alliance.get(0);
+            insolvent.setClubBalance(new BigDecimal("-500"));
+            ReElection vote = open();
+            for (Club c : alliance.subList(1, alliance.size())) {
+                assertTrue(vote.getApplicantIds().contains(c.getId()), c.getName() + " applies (seed " + seed + ")");
+            }
+            assertFalse(ReElectionManager.solvent(insolvent), "£500 in debt is insolvent");
+
+            build(seed, 10, null, null);
+            rm().setSizes((l, d) -> 16);
+            rm().setDivisions((l, d) -> Divisions.NONE);
+            List<Club> again = weakAlliance();
+            ReElection one = open();
+            for (Club c : again) {
+                someStayedOut |= !one.getApplicantIds().contains(c.getId());
+            }
+        }
+        assertTrue(someStayedOut, "one division: the Alliance's clubs still apply by the dice");
+    }
+
     // -------------------------------------------------------------------------------------- no era params: as today
 
     @Test
