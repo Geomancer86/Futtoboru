@@ -1,0 +1,50 @@
+[
+  {
+    "id": "barton-stadium-winsford",
+    "name": "Barton Stadium",
+    "description": "Barton Stadium, off Kingsway in Wharton, Winsford, Cheshire; capacity 3,000 (103 seated); home of Winsford United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+    ],
+    "notes": "R-393: Opening date not printed; the ground was earlier the Bean Latham and Great Western playing fields (the page is inconsistent); renamed after R. G. Barton; once had a greyhound track. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "estadio-libertarios-unidos-florida-oeste",
+    "name": "Estadio Libertarios Unidos",
+    "description": "Estadio Libertarios Unidos, Florida Oeste, Vicente López, Buenos Aires province; capacity 8,500 after a 2005 stand; pitch 92 x 65 m; home of Colegiales since 1948.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+    ],
+    "notes": "R-393: Used since 1948 (page); opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8500
+  },
+  {
+    "id": "buzanszky-jeno-stadion-dorog",
+    "name": "Buzánszky Jenő Stadion",
+    "description": "Buzánszky Jenő Stadion, Dorog, Hungary; capacity 4,000; home of Dorogi FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dorogi_FC"
+    ],
+    "notes": "R-393: Opening date and earlier grounds not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4000
+  },
+  {
+    "id": "abbey-hey-park-gorton",
+    "name": "Abbey Hey Park",
+    "description": "Abbey Hey Park, Gorton, Manchester; ground of Gorton Villa in 1890-91, opened with a win over Hyde before 3,000 spectators.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorton_Villa_F.C."
+    ],
+    "notes": "R-393: Capacity not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "park-lane-gateshead",
+    "name": "Park Lane",
+    "description": "Park Lane, Gateshead, ground of Gateshead NER (the Ellison Arms served for facilities).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_NER_F.C."
+    ],
+    "notes": "R-393: Capacity and opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]

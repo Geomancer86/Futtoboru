@@ -1,0 +1,189 @@
+[
+  {
+    "id": "cork-celtic",
+    "name": "Cork Celtic",
+    "fullName": "Cork Celtic F.C.",
+    "country": "ireland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cork_Celtic_F.C.",
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "nameHistory": [
+      {
+        "name": "Cork Celtic",
+        "from": 1959,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cork_Celtic_F.C."
+        ]
+      }
+    ],
+    "notes": "R-393: Cork; originally Evergreen United, renamed Cork Celtic in 1959 (the page gives no reason); Evergreen United is the name in the FAI Cup and league tables before 1959 (unsure pair decided: same club). Founding date and place not printed; earliest FAI Cup appearance 1936-37. Evergreen lost the 1953 all-Cork FAI Cup final to Cork Athletic after a replay and were League of Ireland runners-up in 1954 and 1959. League of Ireland member 1951 to 1979: champions 1973-74, best finish 1st, lowest 16th (1978-79); League of Ireland Shield 1960-61; Dublin City Cup 1961-62; Top Four Cup four times; Munster Senior Cup six times. Ground Turners Cross (staged turners-cross-cork). Colours not printed in words. Expelled from the league in summer 1979, Munster FA refused its entry to the Munster Senior League, trustees gave up the Turners Cross lease in 1980 and the club ended. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "winsford-united",
+    "name": "Winsford United",
+    "fullName": "Winsford United F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+    ],
+    "founded": 1883,
+    "nameHistory": [
+      {
+        "name": "Over Wanderers",
+        "from": 1883,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-393: Winsford, Cheshire; founded 1883 as Over Wanderers (printed 1883 founding name; unsure pair decided: Over Wanderers of the 1890-91 FA Cup is Winsford United) and renamed Winsford United \"a few years later\" when it moved to its current ground (year not printed). Nickname the Blues; colours not printed in words. Early leagues include the Welsh Combination; Cheshire League founder member after the First World War (champions 1920-21 and 1976-77); North West Counties from 1982; Northern Premier League Division One 1987, runners-up Premier Division 1992-93; best FA Cup first round proper (1975-76, 1991-92, 1997-98); FA Trophy quarter-final 1977-78. Ground Barton Stadium (capacity 3,000, 103 seated; opening date not printed; named after R. G. Barton, who led the post-war re-establishment). Neville Southall played there in the late 1970s. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-atletico-colegiales-argentina",
+    "name": "Colegiales",
+    "fullName": "Club Atlético Colegiales",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Club Atlético Libertarios Unidos",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      },
+      {
+        "name": "Sportivo del Norte",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      },
+      {
+        "name": "Club Atlético Colegiales",
+        "from": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      }
+    ],
+    "notes": "R-393: Buenos Aires; founded 1 April 1908 by a group of anarchists as Club Atlético Libertarios Unidos (first president José Garrone), renamed Sportivo del Norte in 1919 after the government banned anarchist expression (some sources blame Police Chief Ramón Falcón), and Club Atlético Colegiales in 1925, named for the district it moved to in 1924 (unsure pair decided: Sportivo del Norte in the 1922-23 Primera tables links to this club). Colours originally red with a black stripe, from 1924 blue, red and gold. First Primera División season 1920 (8th); promoted again in 1928; 1926 disaffiliated with five other AAmF clubs. Ground Estadio Libertarios Unidos, Florida Oeste (Vicente López), used since 1948, capacity 8,500 (2005 stand). Primera B 1928 and 2024; Primera C 1913, 1914, 1947, 1955, 1992-93, 2002-03, 2007-08. Not the staged Paraguayan colegiales-lambare. Date of the first rename not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dorogi-fc",
+    "name": "Dorogi FC",
+    "fullName": "Dorogi Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dorogi_FC",
+      "https://en.wikipedia.org/wiki/England_v_Hungary_(1953)"
+    ],
+    "founded": 1914,
+    "nameHistory": [
+      {
+        "name": "Dorogi AC",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi Tárna",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi Bányász",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi SE",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Budalakk Konzorcium FC Dorog",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi FC",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      }
+    ],
+    "notes": "R-393: Dorog, Komárom-Esztergom County; founded 1914 (name for 1914-19 not printed). Names by season table: Dorogi AC 1919-20 to 1949 (and 1971-84), Dorogi Tárna 1949-50, Dorogi Bányász 1951-52, 1956-62 and others, Dorogi Bányász SK 1953-55, Dorogi Bányász SC 1960-61 and 1985-95 (and other seasons), Dorogi SE 1995-97, Budalakk Konzorcium FC Dorog 1997-98, Dorogi FC from 1998-99 (the events print Dorogi Bányász and Dorogi). Top flight 1945-46 to 1966 with gaps and 1973-74, 1976-77 (22 distinct seasons); Nemzeti Bajnokság II 1945 and 1948-49; Magyar Kupa runner-up 1951-52. Colours home blue with yellow collar, light blue shorts (kit image text). Ground Buzánszky Jenő Stadion, capacity 4,000 (opening not printed). Page read to 100,000 of 115,767 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gorton-villa",
+    "name": "Gorton Villa",
+    "fullName": "Gorton Villa Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorton_Villa_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1883,
+    "notes": "R-393: Gorton, Manchester (the page names no district); founded 1883 (some reports say 1879), nicknames the Villa and the Villans; black and white shirts with blue knickers. Grounds in turn: Reddish Lane 1883-87, Bull's Head Hotel Reddish 1887-88, Church Lane 1888-90, Abbey Hey Park 1890-91 (opened with a win over Hyde before 3,000), Chapman Lane 1891-93. Founder member of the Combination, champions 1890-91 (awarded though Burton Swifts had the better goal average), 9th 1891-92, last 1892-93; applied to the Lancashire League in 1891 and June 1893 and was rejected. FA Cup qualifying rounds 1888-89 to 1892-93, never past the second; Manchester Senior Cup quarter-final 1886-87. Dissolved August 1893 by a vote of nine committee men, each in £21 of debt; supporters went to Ardwick and Fairfield (Ardwick is staged as the early Manchester City; the page does not call it a successor). Capacities not printed. Secretaries T. Buckley, W. G. Struthers, Tom Penny. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nantwich-town",
+    "name": "Nantwich Town",
+    "fullName": "Nantwich Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nantwich_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1884,
+    "notes": "R-393: Nantwich, Cheshire; founded 1884 as Nantwich F.C. (renamed Nantwich Town, year not printed; the page does not say whether the 1884 club is the same entity; the events print Nantwich). Nickname the Dabbers. Earliest recorded match 1892 at home to Liverpool (Liverpool's first FA Cup tie); Shropshire and District League 1891-92 (runners-up), then the Combination; Cheshire County League founder member after the First World War; FA Vase winners 2005-06; Cheshire County League champions 1980-81; FA Cup best first round (2011-12, 2017-18, 2019-20). Grounds: Jackson Avenue (last game 28 Apr 2007; opening not printed), Kingsley Fields temporary c. 1921 (record gate 5,121 on 19 Feb 1921), Swansway Stadium opened 2007 (capacity 3,500). Colours not described in the text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "whitburn-fc-england",
+    "name": "Whitburn",
+    "fullName": "Whitburn Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitburn_F.C._(England)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1882,
+    "notes": "R-393: Whitburn, near Sunderland, County Durham; founded September 1882 at a meeting at Mr Tinkler's; nickname the Village Team; amber and black stripes, white shorts. Grounds Seabank (Jolly Sailor for facilities) and an unnamed ground between Lizard Lane and Bryers Street, opened 1 Oct 1887 with a 12-1 win over Hebburn (capacity not printed). North-Eastern League 1889-90 (collapsed), founder member of the Northern Football Alliance July 1890 (bottom two, not re-elected 1892-93), Wearside League from May 1894 (champions 1896-97). FA Cup qualifying rounds to 1891-92, never the first round proper; last tie lost 10-4 to Gateshead NER after 4-4. Durham Senior Cup semi-final 1886-87. Dissolved June 1932 (debt, ground uncertainty); a new Whitburn club of 1949 is a separate entity. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gateshead-ner",
+    "name": "Gateshead NER",
+    "fullName": "Gateshead North Eastern Railway Works F.C.",
+    "country": "england",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_NER_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1888,
+    "notes": "R-393: Gateshead, County Durham; founded 1888 as the works side of the North Eastern Railway (Gateshead North Eastern Railway Works F.C.; exact date not printed); nickname the Railwaymen; colours black and white, black and red by 1894, red and white by 1902. Ground Park Lane (facilities at the Ellison Arms; capacity and opening not printed). Founder member of the Northern Football Alliance, resigned 1903. FA Cup qualifying rounds to 1902-03, never the first round proper; best third qualifying round 1891-92 (7-2 over Ashington, 10-4 at Whitburn after 4-4, lost 3-1 at Bishop Auckland). Wound up June 1903; no honours listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  }
+]

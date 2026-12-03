@@ -1,0 +1,92 @@
+{
+  "club": {
+    "cork-celtic": {
+      "hook": "El equipo de Cork que nació como Evergreen United, se llamó Cork Celtic desde 1959 y ganó la Liga de Irlanda en 1973-74.",
+      "history": [
+        "El Evergreen United ya jugaba la Copa de la FAI en 1936-37 (no consta la fecha de fundación). Perdió la final de 1953, entre equipos de Cork, contra el Cork Athletic tras un partido de desempate, y fue subcampeón de la Liga de Irlanda en 1954 y 1959.",
+        "En 1959 el club pasó a llamarse Cork Celtic y jugó en Turners Cross. Ganó la Liga de Irlanda en 1973-74 y el Shield y la Dublin City Cup a comienzos de los años sesenta. Expulsado de la liga en 1979, perdió el arrendamiento de Turners Cross en 1980 y desapareció."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cork_Celtic_F.C.",
+        "https://en.wikipedia.org/wiki/FAI_Cup"
+      ]
+    },
+    "winsford-united": {
+      "hook": "Un club de la ciudad salinera de Winsford, en Cheshire, fundado en 1883 como Over Wanderers.",
+      "history": [
+        "El Over Wanderers se fundó en 1883 y pocos años después pasó a llamarse Winsford United (no consta el año) y se mudó al campo que hoy es el Barton Stadium. Tras la Primera Guerra Mundial el club se reconstituyó bajo la dirección de R. G. Barton.",
+        "Ganó la Cheshire League en 1920-21 y 1976-77 y llegó a la primera ronda de la Copa de Inglaterra en tres ocasiones: 1975-76, 1991-92 y 1997-98."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+      ]
+    },
+    "club-atletico-colegiales-argentina": {
+      "hook": "Un club de Buenos Aires fundado por anarquistas en 1908 que jugó en los años veinte como Sportivo del Norte.",
+      "history": [
+        "El Colegiales nació el 1 de abril de 1908 como Club Atlético Libertarios Unidos, fundado por un grupo de anarquistas con José Garrone como primer presidente. En 1919, tras la prohibición gubernamental de toda expresión anarquista, adoptó el nombre Sportivo del Norte y llegó a Primera División en 1920, donde terminó octavo.",
+        "En 1924 se trasladó al barrio de Colegiales y en 1925 pasó a llamarse Club Atlético Colegiales. Ganó la Primera B en 1928 y más tarde se asentó en el Estadio Libertarios Unidos, en Florida Oeste."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
+        "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "dorogi-fc": {
+      "hook": "Un club minero de Dorog, Hungría, que jugó la mayor parte de 1945 a 1966 en primera como Dorogi Bányász.",
+      "history": [
+        "El Dorogi FC se fundó en Dorog en 1914 y jugó como Dorogi AC desde 1919. En 1949 pasó a llamarse Dorogi Tárna y desde 1951 casi siempre Dorogi Bányász, el nombre minero que llevó durante casi toda su etapa en primera.",
+        "Jugó en la primera división de 1945-46 a 1966 con breves interrupciones y perdió la final de la Copa húngara de 1951-52. El nombre actual data de 1998-99 y su campo es el Buzánszky Jenő Stadion."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dorogi_FC",
+        "https://en.wikipedia.org/wiki/England_v_Hungary_(1953)"
+      ]
+    },
+    "gorton-villa": {
+      "hook": "Un club de Mánchester que ganó la Combination en 1890-91 y se disolvió en 1893 con nueve directivos endeudados.",
+      "history": [
+        "El Gorton Villa se formó en 1883 y cambió de campo varias veces en el este de Mánchester hasta instalarse en Chapman Lane. Jugó la fase previa de la Copa de Inglaterra todos los años desde 1888-89 sin pasar nunca de la segunda ronda.",
+        "Fue socio fundador de la Combination y la ganó en 1890-91. Cuando la Lancashire League lo rechazó en 1893, los nueve directivos disolvieron el club en agosto, cada uno con una deuda de 21 libras; sus aficionados se repartieron entre el Ardwick y el Fairfield."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gorton_Villa_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "nantwich-town": {
+      "hook": "Un club de Cheshire de 1884, los Dabbers de Nantwich, que recibió al Liverpool en su primer partido de Copa.",
+      "history": [
+        "El Nantwich se formó en 1884 y jugó al fútbol local antes de entrar en la Shropshire League en 1891-92 y luego en la Combination. Su primer partido destacado, en 1892, fue en casa contra el Liverpool, en el debut del club de Anfield en la Copa de Inglaterra.",
+        "Más tarde fue el Nantwich Town, ayudó a fundar la Cheshire County League tras la Primera Guerra Mundial y ganó la FA Vase en 2005-06. Jugó en Jackson Avenue hasta 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nantwich_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "whitburn-fc-england": {
+      "hook": "Un equipo de aldea de Durham fundado en 1882, de ámbar y negro, que jugó en la primera Northern Alliance y desapareció en 1932.",
+      "history": [
+        "El Whitburn se fundó en septiembre de 1882 y jugó en Seabank hasta que en 1887 se trasladó a un terreno entre Lizard Lane y Bryers Street, inaugurado con un 12-1 al Hebburn. Fue socio fundador de la Northern Football Alliance en 1890 pero no fue reelegido en 1893.",
+        "El equipo del pueblo ganó la Wearside League en 1896-97, su único título, y se disolvió en junio de 1932 por deudas y por la incertidumbre sobre su campo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whitburn_F.C._(England)",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "gateshead-ner": {
+      "hook": "El equipo de los talleres del North Eastern Railway en Gateshead, socio fundador de la Northern Alliance.",
+      "history": [
+        "El Gateshead NER se formó en 1888 por la North Eastern Railway en sus talleres de Gateshead y jugaba en Park Lane. Fue socio fundador de la Northern Football Alliance y habitual de las rondas previas de la Copa de Inglaterra.",
+        "Su mejor recorrido fue el de 1891-92, cuando ganó 7-2 al Ashington y 10-4 en Whitburn antes de caer en Bishop Auckland. Dimitió de la Alliance en 1903 y se liquidó ese junio."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gateshead_NER_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    }
+  },
+  "person": {}
+}
