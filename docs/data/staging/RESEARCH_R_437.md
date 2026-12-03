@@ -23,3 +23,20 @@ Wikipedia (born 1863): Hearts July 1888 to June 1891 (loan back May-Aug 1892), F
 ## Next
 1. Blue Correspondent months other than June-August (Everton only; signings of other clubs appear as notes), 1893-94 boundary moves (Stewart Everton to Forest June 1893, Groves to Everton disputed).
 2. Wikipedia pages of the 1891 and 1892 Everton/Liverpool newcomers (Boyle, Bell, Collins) for the exact month.
+
+## Fold (R-437, 2026-12-03)
+- `incoming/R-437/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `accrington` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)

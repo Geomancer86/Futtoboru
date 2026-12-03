@@ -11390,5 +11390,34 @@
     ],
     "notes": "R-438: the same article ends at Arbroath in 1900; the staged Arbroath 1900-01 and 1901-02 squad entries name no other Willocks, but 1901-02 is past the printed span, so probable.",
     "applied": false
+  },
+  {
+    "keep": "robert-smillie-1866",
+    "drop": "robert-smellie-1867",
+    "mode": "remove-squad-entries-only",
+    "confidence": "certain",
+    "squads": [
+      {
+        "season": "1892-93",
+        "club": "sunderland"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie",
+      "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)"
+    ],
+    "notes": "R-437: Bob Smellie (b. 1867, Queen's Park) was never at Sunderland; Smillie (b. 1866 Annbank) was there in 1892-93. robert-smellie-1867 stays in the Queen's Park squads.",
+    "applied": true
+  },
+  {
+    "keep": "robert-smillie-1866",
+    "drop": "robert-smellie-walsall-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)",
+      "https://www.lfchistory.net/games/4458"
+    ],
+    "notes": "R-437: Smillie, Walsall Town Swifts 1893-94, last appearance December 1893; the staged Walsall man is printed Robert Smellie in the Walsall line-ups of 11 Nov and 9 Dec 1893. Name, club and dates only, so probable.",
+    "applied": false
   }
 ]

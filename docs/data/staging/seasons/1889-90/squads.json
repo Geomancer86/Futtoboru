@@ -14,9 +14,26 @@
       "jimmy-ross-1866",
       "nick-ross-1863",
       "sam-thomson-1862",
-      "jock-inglis-1859"
+      "jock-inglis-1859",
+      "billy-hendry-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md). R-437: Kelso (May 1889) and Hendry (January 1890) added to the squad: their Wikipedia pages place them at Preston from those dates.",
+    "moves": [
+      {
+        "person": "bob-kelso-1863",
+        "from": "everton",
+        "to": "preston-north-end",
+        "date": "1889-05",
+        "source": "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+      },
+      {
+        "person": "billy-hendry-1865",
+        "from": "stoke",
+        "to": "preston-north-end",
+        "date": "1890-01",
+        "source": "https://en.wikipedia.org/wiki/Billy_Hendry"
+      }
+    ]
   },
   {
     "club": "everton",
@@ -58,6 +75,34 @@
         "to": "everton",
         "date": "1889",
         "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "dan-doyle-1864",
+        "from": "bolton-wanderers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "alec-brady-1865",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "fred-geary-1868",
+        "from": "notts-rangers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
       }
     ]
   },

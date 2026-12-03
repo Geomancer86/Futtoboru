@@ -1004,9 +1004,19 @@
       "sammy-holmes-1865",
       "walter-mcwhinnie-1865",
       "joe-obrien-walsall-1865",
-      "billy-dunn-1865"
+      "billy-dunn-1865",
+      "robert-smillie-1866"
     ],
-    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Walsall XIs of Liverpool v Walsall 11 Nov and 9 Dec 1893 (lfchistory.net 4458, 4484), full names only; Billy Dunn reuses billy-dunn-1865 (Wikidata span Walsall 1893)."
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Walsall XIs of Liverpool v Walsall 11 Nov and 9 Dec 1893 (lfchistory.net 4458, 4484), full names only; Billy Dunn reuses billy-dunn-1865 (Wikidata span Walsall 1893). R-437: Robert Smillie (Walsall Town Swifts 1893-94, 14 apps, last appearance December 1893) added.",
+    "moves": [
+      {
+        "person": "robert-smillie-1866",
+        "from": "sunderland",
+        "to": "walsall",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)"
+      }
+    ]
   },
   {
     "club": "darwen",

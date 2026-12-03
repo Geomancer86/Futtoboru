@@ -6,7 +6,6 @@
       "ned-doig-1866",
       "john-gillespie-1865",
       "tom-porteous-1865",
-      "robert-smellie-1867",
       "john-auld-1862",
       "will-gibson-1865",
       "jimmy-hannah-1868",
@@ -16,9 +15,11 @@
       "john-campbell-1869",
       "john-scott-1865",
       "james-gillespie-1865",
-      "david-hannah-1867"
+      "david-hannah-1867",
+      "robert-smillie-1866"
     ],
-    "notes": "League champions 1892-93: 48 points, 100 goals (John Campbell 32, the League record to that date); FA Cup third round. 15 men of the Wikipedia squad table. John Harvey taken to be staged john-harvey-1865 (name match only); Robert Smellie to be staged robert-smellie-1867. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189304221.html"
+    "notes": "League champions 1892-93: 48 points, 100 goals (John Campbell 32, the League record to that date); FA Cup third round. 15 men of the Wikipedia squad table. John Harvey taken to be staged john-harvey-1865 (name match only); Robert Smellie to be staged robert-smellie-1867. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189304221.html R-437: Robert Smillie (Annbank; Sunderland 1892-93, 22 apps) added; the staged robert-smellie-1867 entry of this squad is removed by proposed/dedupe.json (Wikipedia Bob Smellie: Queen's Park 1885-95, no Sunderland spell).",
+    "moves": []
   },
   {
     "club": "everton",
@@ -72,6 +73,20 @@
         "to": "everton",
         "date": "1892",
         "source": "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      },
+      {
+        "person": "jack-bell-1868",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "dickie-boyle-1869",
+        "from": "dumbarton",
+        "to": "everton",
+        "date": "1892-08",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/august1892.html"
       }
     ]
   },
@@ -98,7 +113,16 @@
       "wilmot-turner-1865",
       "leon-boullemier-1865"
     ],
-    "notes": "7th in the First Division, 29 points; FA Cup out in round 1 at Accrington. Wikipedia squad table (Boullemier: no appearances). Ted Evans first Stoke League player sent off (12 Nov 1892, at Everton)."
+    "notes": "7th in the First Division, 29 points; FA Cup out in round 1 at Accrington. Wikipedia squad table (Boullemier: no appearances). Ted Evans first Stoke League player sent off (12 Nov 1892, at Everton).",
+    "moves": [
+      {
+        "person": "alf-edge-1865",
+        "from": "newton-heath",
+        "to": "stoke",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Alf_Edge"
+      }
+    ]
   },
   {
     "club": "wolverhampton-wanderers",
@@ -361,6 +385,41 @@
         "to": "liverpool",
         "date": "1892",
         "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "tom-wylie-1865",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "sydney-ross-1865",
+        "from": "cambuslang",
+        "to": "liverpool",
+        "date": "1892-06",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/june1892.html"
+      },
+      {
+        "person": "duncan-mclean-1868",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1892-07",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/july1892.html"
+      },
+      {
+        "person": "malcolm-mcvean-1871",
+        "from": "third-lanark",
+        "to": "liverpool",
+        "date": "1892-07",
+        "source": "https://www.bluecorrespondent.co.uk/1892-93/july1892.html"
       }
     ]
   },
@@ -833,7 +892,16 @@
       "albert-woolley-1865",
       "arthur-stokes-1865"
     ],
-    "notes": "1892-93 (4th, 35 pts; FA Cup first round). The 20 men named in the text of the Wikipedia season page https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season (no squad table or line-ups there) plus Walter Evans (16 apps), Daniel Paton (1) and the apps of Roberts, Cowan, Dowds, Devey, Hodgetts, Athersmith, Logan on the national-football-teams.com table https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html. avfchistory.co.uk (now avdb.co.uk) player pages confirm Roberts (4 apps), Stokes (13), Fleming (4), Logan (15, 7 goals), Dowds (20, 2 goals) and Burton (joined from Walsall Town 1892); its match pages show no line-ups. Fleming and Ramsay played their last game in the 0-5 defeat at Bolton (avdb.co.uk/game/150). Bob Roberts is taken to be core `bob-roberts-1859` (NFT: 25 Apr 1859; core: 9 Apr 1859), unsure. Howard Spencer is not here (joined 1894, despite the Wikipedia list span). PM: Evans and Paton (sourced only from national-football-teams.com, reached around its bot check) removed."
+    "notes": "1892-93 (4th, 35 pts; FA Cup first round). The 20 men named in the text of the Wikipedia season page https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season (no squad table or line-ups there) plus Walter Evans (16 apps), Daniel Paton (1) and the apps of Roberts, Cowan, Dowds, Devey, Hodgetts, Athersmith, Logan on the national-football-teams.com table https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html. avfchistory.co.uk (now avdb.co.uk) player pages confirm Roberts (4 apps), Stokes (13), Fleming (4), Logan (15, 7 goals), Dowds (20, 2 goals) and Burton (joined from Walsall Town 1892); its match pages show no line-ups. Fleming and Ramsay played their last game in the 0-5 defeat at Bolton (avdb.co.uk/game/150). Bob Roberts is taken to be core `bob-roberts-1859` (NFT: 25 Apr 1859; core: 9 Apr 1859), unsure. Howard Spencer is not here (joined 1894, despite the Wikipedia list span). PM: Evans and Paton (sourced only from national-football-teams.com, reached around its bot check) removed.",
+    "moves": [
+      {
+        "person": "will-devey-1866",
+        "from": "wolverhampton-wanderers",
+        "to": "aston-villa",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Will_Devey"
+      }
+    ]
   },
   {
     "club": "stenhousemuir",
@@ -1120,10 +1188,20 @@
       "john-b-kirkham-1869",
       "john-lindsay-1862",
       "john-mclellan-1863",
-      "james-tattersall-1864"
+      "james-tattersall-1864",
+      "sam-thomson-1862"
     ],
-    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Walter Bowman (1892-1893); David Alexander (1892-1893); John B. Kirkham (1888-1893); John Lindsay (1889-1893); John McLellan (1888-1893); James Tattersall (1888-1893). Items: https://www.wikidata.org/wiki/Q2543724 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6244882 https://www.wikidata.org/wiki/Q6248086",
-    "ground": "thorneyholme-road"
+    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Walter Bowman (1892-1893); David Alexander (1892-1893); John B. Kirkham (1888-1893); John Lindsay (1889-1893); John McLellan (1888-1893); James Tattersall (1888-1893). Items: https://www.wikidata.org/wiki/Q2543724 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6244882 https://www.wikidata.org/wiki/Q6248086 R-437: Sam Thomson added: Wikipedia infobox Accrington 1892.",
+    "ground": "thorneyholme-road",
+    "moves": [
+      {
+        "person": "sam-thomson-1862",
+        "from": "everton",
+        "to": "accrington",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/Sammy_Thomson"
+      }
+    ]
   },
   {
     "club": "darwen",
@@ -1232,7 +1310,16 @@
       "tom-pangborn-1865"
     ],
     "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): William Siddons (1892-1893). Items: https://www.wikidata.org/wiki/Q16062243 RS-92, unverified: Wikipedia Harry Withington (full back, b. Q2 1868 Cannock), Walsall Town Swifts 1890-93. RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked).",
-    "ground": "chuckery-ground"
+    "ground": "chuckery-ground",
+    "moves": [
+      {
+        "person": "billy-siddons-1864",
+        "from": "darwen",
+        "to": "walsall",
+        "date": "1892",
+        "source": "https://en.wikipedia.org/wiki/William_Siddons"
+      }
+    ]
   },
   {
     "club": "northwich-victoria",

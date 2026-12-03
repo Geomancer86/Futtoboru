@@ -62,6 +62,20 @@
         "to": "everton",
         "date": "1891",
         "source": "https://en.wikipedia.org/wiki/Bob_Howarth"
+      },
+      {
+        "person": "bob-kelso-1863",
+        "from": "preston-north-end",
+        "to": "everton",
+        "date": "1891-05",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/may1891.html"
+      },
+      {
+        "person": "sam-thomson-1862",
+        "from": "wolverhampton-wanderers",
+        "to": "everton",
+        "date": "1891-08",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/august1891.html"
       }
     ]
   },
@@ -258,7 +272,16 @@
       "will-devey-1866",
       "tommy-dunn-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892); George Swift (1891-1894); Billy Heath (1891-1892); Charles Baker (1891-1893); Will Devey (1891-1892); Tommy Dunn (1891-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Heath, https://en.wikipedia.org/wiki/Charles_Baker_(footballer), https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/George_Swift_(footballer), https://en.wikipedia.org/wiki/Jim_Burleigh, https://en.wikipedia.org/wiki/Tommy_Dunn, https://en.wikipedia.org/wiki/Will_Devey."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892); George Swift (1891-1894); Billy Heath (1891-1892); Charles Baker (1891-1893); Will Devey (1891-1892); Tommy Dunn (1891-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Heath, https://en.wikipedia.org/wiki/Charles_Baker_(footballer), https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/George_Swift_(footballer), https://en.wikipedia.org/wiki/Jim_Burleigh, https://en.wikipedia.org/wiki/Tommy_Dunn, https://en.wikipedia.org/wiki/Will_Devey.",
+    "moves": [
+      {
+        "person": "will-devey-1866",
+        "from": "small-heath",
+        "to": "wolverhampton-wanderers",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Will_Devey"
+      }
+    ]
   },
   {
     "club": "notts-county",
@@ -406,6 +429,13 @@
         "to": "nottingham-forest",
         "date": "1891",
         "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
+      },
+      {
+        "person": "john-mcpherson-1863",
+        "from": "heart-of-midlothian",
+        "to": "nottingham-forest",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)"
       }
     ]
   },
@@ -489,7 +519,16 @@
       "jack-owen-1866",
       "willie-stewart-1870"
     ],
-    "notes": "mufcinfo 1891/92 squad page + season page scorers. mufcinfo also lists a Joseph Davies, left out: his Wikipedia page ends at Newton Heath in 1890."
+    "notes": "mufcinfo 1891/92 squad page + season page scorers. mufcinfo also lists a Joseph Davies, left out: his Wikipedia page ends at Newton Heath in 1890.",
+    "moves": [
+      {
+        "person": "alf-edge-1865",
+        "from": "stoke",
+        "to": "newton-heath",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Alf_Edge"
+      }
+    ]
   },
   {
     "club": "small-heath",
@@ -555,7 +594,16 @@
       "archie-ferguson-1865",
       "bob-milarvie-1864"
     ],
-    "notes": "Appearances table of the 1891-92 Ardwick season page; Joe Davies, Jack Angus, Charlie Parry, and surname-only entries not added (identity unclear). | PREP-DEDUPE3: removed john-mcvicker-1868 (wrong listing for 1891-92: infobox: Accrington 1891-92, Ardwick 1892-94). Source: https://en.wikipedia.org/wiki/John_McVicker"
+    "notes": "Appearances table of the 1891-92 Ardwick season page; Joe Davies, Jack Angus, Charlie Parry, and surname-only entries not added (identity unclear). | PREP-DEDUPE3: removed john-mcvicker-1868 (wrong listing for 1891-92: infobox: Accrington 1891-92, Ardwick 1892-94). Source: https://en.wikipedia.org/wiki/John_McVicker",
+    "moves": [
+      {
+        "person": "bob-milarvie-1864",
+        "from": "newton-heath",
+        "to": "ardwick",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Bob_Milarvie"
+      }
+    ]
   },
   {
     "club": "walsall",
@@ -629,6 +677,20 @@
         "to": "celtic",
         "date": "1891",
         "source": "https://en.wikipedia.org/wiki/Dan_Doyle_(footballer)"
+      },
+      {
+        "person": "dan-doyle-1864",
+        "from": "everton",
+        "to": "celtic",
+        "date": "1891-08",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/august1891.html"
+      },
+      {
+        "person": "alec-brady-1865",
+        "from": "everton",
+        "to": "celtic",
+        "date": "1891-08",
+        "source": "https://www.bluecorrespondent.co.uk/1891-92/august1891.html"
       }
     ]
   },
@@ -753,6 +815,13 @@
         "to": "renton",
         "date": "1891",
         "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "everton",
+        "to": "renton",
+        "date": "1891-05",
+        "source": "https://www.bluecorrespondent.co.uk/1890-91/may1891.html"
       }
     ]
   },
@@ -999,7 +1068,16 @@
       "robert-smith-1865-2",
       "michael-mcavoy-1865"
     ],
-    "notes": "William Siddons, full back, from St George's: Darwen 1891-92, 16 league apps, 1 goal (Wikipedia). Sources: https://en.wikipedia.org/wiki/William_Siddons R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Haddow (1891-1896); David Alexander (1891-1892); Jonty Entwistle (1890-1894); Joseph Walton (1891-1892); Richard Thornber (1891-1892); William Siddons (1891-1892). Items: https://www.wikidata.org/wiki/Q16062243 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6287761 https://www.wikidata.org/wiki/Q7329466 ALL-00: Darwen men whose Wikidata/Wikipedia infobox years cover 1891-92 (McOwen 1889-92; T. Marsden 1891-94; W. Marsden 1891-92; Leach 1891-98; Nightingale 1891-92; D. Owen 1891-94; R. Smith 1891-94; McAvoy 1891-96 per https://en.wikipedia.org/wiki/Michael_McAvoy)."
+    "notes": "William Siddons, full back, from St George's: Darwen 1891-92, 16 league apps, 1 goal (Wikipedia). Sources: https://en.wikipedia.org/wiki/William_Siddons R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James Haddow (1891-1896); David Alexander (1891-1892); Jonty Entwistle (1890-1894); Joseph Walton (1891-1892); Richard Thornber (1891-1892); William Siddons (1891-1892). Items: https://www.wikidata.org/wiki/Q16062243 https://www.wikidata.org/wiki/Q5230693 https://www.wikidata.org/wiki/Q6135341 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6287761 https://www.wikidata.org/wiki/Q7329466 ALL-00: Darwen men whose Wikidata/Wikipedia infobox years cover 1891-92 (McOwen 1889-92; T. Marsden 1891-94; W. Marsden 1891-92; Leach 1891-98; Nightingale 1891-92; D. Owen 1891-94; R. Smith 1891-94; McAvoy 1891-96 per https://en.wikipedia.org/wiki/Michael_McAvoy).",
+    "moves": [
+      {
+        "person": "billy-siddons-1864",
+        "from": "birmingham-st-georges",
+        "to": "darwen",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/William_Siddons"
+      }
+    ]
   },
   {
     "club": "sheffield-wednesday",
