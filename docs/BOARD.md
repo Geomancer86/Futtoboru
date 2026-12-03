@@ -16,11 +16,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | PITCH-01b feed per-ground pitch + Turf.cells into EcsMatchEngineAdapter (E-12, result-changing; WS OK) — starts after ws/CAL-E merges, own CAL check vs CAL-E per-season bands | BOOK3PRO | `b3/PITCH-01b` | 2026-12-03 |
+| FIX-CLUBMSG (playtest 12-03, **CRITICAL**, D31): a Preston career got an inbox/message saying "your club Sunderland Albion plays Wrexham" — club-identity mix-up, likely an Alliance/AI-club fixture message mis-attributed as the player's club. Find root + fix; regression test | WORKSTATION | `ws/FIX-CLUBMSG` | 2026-12-03 |
+| UI-SCHED (playtest 12-03, producer "man priority"): Schedule and Calendar are the same UI duplicated — collapse to one screen/source; fix the calendar UI overflow at the current graphics setting; headless layout test | WORKSTATION | `ws/UI-SCHED` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
+| WORKSTATION | FIX-CLUBMSG | message/inbox + fixture-attribution path (`engine/**` messages, season/Alliance fixture messages) — read-heavy; until it merges |
+| WORKSTATION | UI-SCHED | `tables/schedule/**` + the Calendar screen/table — until UI-SCHED merges |
 | WORKSTATION | UI-LINKS-A (D54) | `menu/MainMenuManager`, `menu/GameScreenId`, `menu/MenuEntries`(+Tests), `tables/widgets/PlayerLink`(→EntityLink), `tables/person/PersonDetailsScreenTable`, new `tables/country/*` — until UI-LINKS-A merges |
 
 ## Ready to take: December season (2026-12-01, SEASON-DEC)
