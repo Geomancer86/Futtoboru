@@ -1,0 +1,142 @@
+[
+  {
+    "club": "northwich-victoria",
+    "players": [
+      "george-hornby-1865",
+      "william-george-postles-1865",
+      "thomas-scanlan-1865",
+      "gerald-preston-1865",
+      "jack-mates-northwich-victoria-1865",
+      "pat-finnerhan-1872",
+      "george-hatton-1865",
+      "billy-meredith-1874",
+      "alf-edge-1865"
+    ],
+    "notes": "R-420: men printed with full names in the Northwich XIs of Liverpool v Northwich 3 Feb 1894 and 28 Mar 1894 (lfchistory.net game pages 4479, 4467); initial-only entries (W Guest, T Barlow, T Clarke, GA Drinkwater, C Eyres, H Gallimore, T Bailey) skipped. Pat Finnerhan reuses pat-finnerhan-1872."
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "harry-stafford-1869",
+      "alfred-cope-1865",
+      "herbert-crawford-1865",
+      "walter-cartwright-crewe-alexandra-1865",
+      "james-peake-crewe-alexandra-1865",
+      "john-jones-crewe-alexandra-1865"
+    ],
+    "notes": "R-420: Crewe XIs of Liverpool v Crewe 28 Dec 1893 and 24 Mar 1894 (lfchistory.net 4466, 4478), full names only; initials (E Hickton, J Burrows, S Barnett, A Hall, R Roberts, D McDonald, A Bayman, JB Sproston, J Woolfe, IB Sandham) skipped."
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "tom-hawkins-1865",
+      "tom-bayley-1868",
+      "robert-smellie-walsall-1865",
+      "norman-forsyth-1865",
+      "sammy-holmes-1865",
+      "walter-mcwhinnie-1865",
+      "david-copeland-1865",
+      "joe-obrien-walsall-1865",
+      "jimmy-warner-1865",
+      "joe-lofthouse-1864",
+      "charlie-leatherbarrow-1865",
+      "billy-dunn-1865"
+    ],
+    "notes": "R-420: Walsall XIs of Liverpool v Walsall 11 Nov and 9 Dec 1893 (lfchistory.net 4458, 4484), full names only; Billy Dunn reuses billy-dunn-1865 (Wikidata span Walsall 1893)."
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "jimmy-lundie-1861",
+      "tom-frith-1866",
+      "sandy-higgins-1865",
+      "harry-rose-1870",
+      "james-graham-grimsby-town-1865",
+      "james-russell-grimsby-town-1865",
+      "dave-riddoch-1865",
+      "john-ackroyd-1868",
+      "jimmy-whitehouse-1865-2",
+      "harry-fletcher-1865",
+      "jack-jones-1869",
+      "tommy-mccairns-1873"
+    ],
+    "notes": "R-420: Grimsby XIs of Liverpool v Grimsby 30 Dec 1893 and 31 Mar 1894 (lfchistory.net 4481, 4469); existing Grimsby ids reused."
+  },
+  {
+    "club": "rotherham-town",
+    "players": [
+      "arthur-wharton-1865",
+      "walter-hobson-rotherham-town-1865",
+      "fred-turner-1865",
+      "john-barr-rotherham-town-1865",
+      "horace-simmonite-1865",
+      "bill-longden-1865",
+      "peter-rae-1865",
+      "john-mccormick-1865",
+      "alf-pickering-1865",
+      "percy-watson-1865"
+    ],
+    "notes": "R-420: Rotherham XIs of Liverpool v Rotherham 6 and 13 Jan 1894 (lfchistory.net 4470, 4473), full names only; Hobson, Longden and Watson also by Wikipedia infobox 1893-94."
+  },
+  {
+    "club": "burton-swifts",
+    "players": [
+      "walter-perry-1865",
+      "archie-bastock-1869",
+      "alexander-rowan-1865",
+      "arthur-stokes-1865",
+      "tommy-walker-1865",
+      "samuel-jones-burton-swifts-1865",
+      "jack-berry-1865",
+      "john-west-burton-swifts-1865",
+      "william-mason-burton-swifts-1865",
+      "ted-birch-1865",
+      "alex-boggie-burton-swifts-1865",
+      "joseph-dewey-1865",
+      "george-ekins-1871",
+      "jimmy-munro-1870"
+    ],
+    "notes": "R-420: Burton Swifts XIs of Liverpool v Burton Swifts 21 Oct 1893 and 3 Mar 1894 (lfchistory.net 4463, 4480), full names only; Frederick Ekins (printed) is not merged with George Ekins. Wikipedia infoboxes: Stokes 1893-94 (Burton Swifts), Bastock from 1893, Rowan 1893-94, Walker 1893-95, Perry 1891-94."
+  },
+  {
+    "club": "middlesbrough-ironopolis",
+    "players": [
+      "james-nixon-1865",
+      "george-millar-ironopolis-1865",
+      "mark-upton-1865",
+      "donald-mcnair-1865",
+      "henry-allport-1873",
+      "walter-adams-1865",
+      "robert-cooper-grimsby-town-1865",
+      "thomas-hunter-ironopolis-1865",
+      "roger-ord-1865",
+      "jimmy-grewer-1865",
+      "john-oliver-1865",
+      "sandy-wallace-1865",
+      "philip-bach-1865",
+      "thomas-seymour-1865",
+      "wallace-mcreddie-1865"
+    ],
+    "notes": "R-420: Ironopolis XIs of Liverpool v Ironopolis 2 Sep and 7 Oct 1893 (lfchistory.net 4462, 4483), full names only; Grewer, Oliver, Wallace and Cooper by Wikipedia infobox 1893-94; Bach, Seymour, McReddie from the club article squad list."
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "david-owen-1865",
+      "malcolm-sutherland-darwen-1865",
+      "robert-smith-1865-2",
+      "john-mcknight-darwen-1865",
+      "johnny-horne-1862"
+    ],
+    "notes": "R-420: Darwen 1891-94 spans (Owen, Sutherland, Smith: Wikidata + Wikipedia), McKnight (Wikipedia, Darwen 1893-94) and John Kay Horne (Wikipedia: Darwen 1893-94, 1 League app)."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "dan-allsopp-1865",
+      "john-brodie-nottingham-forest-1865",
+      "william-smith-1868"
+    ],
+    "notes": "R-420: Dan Allsopp (Wikipedia players list, Forest 1892-1900), John Brodie (Wikidata span 1893-94), William Smith (Wikipedia infobox: Nottingham Forest 1890-94; staged as william-smith-1868, same man as william-smith-1868-2 b. 1868-11-10 probable)."
+  }
+]
