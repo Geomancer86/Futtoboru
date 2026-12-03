@@ -23,3 +23,11 @@ Persis (1933 v 1935 name year), Medeama (founded 2002 v 2008), Mash'al (1984 v 1
 ## Next
 1. R-374B: the 12 gap names via another league or cup page that links them (Canadian Soccer League successor page, Malagasy cup pages).
 2. Coordinates for the grounds (only a few pages printed them).
+
+## Fold (R-374, 2026-12-03)
+- `incoming/R-374/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 117 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 117 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 117 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
