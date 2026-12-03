@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "press-20160424-netherlands-knvb-cup-final-2015-16-feyenoord-fc-utrecht",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-04-24",
+  "effective": "2016-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160424-netherlands-knvb-cup-final-2015-16-feyenoord-fc-utrecht",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_KNVB_Cup_Final"
+  ],
+  "notes": "R-303: 2015-16 KNVB Cup final, single match: Feyenoord 2-1 FC Utrecht (24 April 2016, 18:00 CEST, De Kuip, Rotterdam, attendance 45,592, referee Bjorn Kuipers). Scorers: Kramer 42', Elia 75' (Feyenoord); Leeuwin 51' (Utrecht). Half-time score, extra time and shoot-out not printed. Feyenoord XI (manager Giovanni van Bronckhorst): Vermeer, Karsdorp, van Beek, Botteghin, Kongolo, El Ahmadi, Vilhena, Kuyt (c), Toornstra, Elia, Kramer. FC Utrecht XI (manager Erik ten Hag): Bednarek, van der Maarel (c), Leeuwin, Letschert, Kum, Janssen, Ramselaar, Strieder, Ludwig, Barazite, Haller. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170430-netherlands-knvb-cup-final-2016-17-az-vitesse",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-04-30",
+  "effective": "2017-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170430-netherlands-knvb-cup-final-2016-17-az-vitesse",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_KNVB_Cup_Final"
+  ],
+  "notes": "R-303: 2016-17 KNVB Cup final, single match: AZ 0-2 Vitesse (30 April 2017, 18:00 CEST, De Kuip, Rotterdam, attendance 46,105, referee Danny Makkelie). Scorer: Ricky van Wolfswinkel 81' and 88' (Vitesse). Half-time score, extra time and shoot-out not printed. XIs not staged: the page prints two XIs with managers John van den Brom and Henk Fraser, and the club headings do not match the players, so the club of each XI is not certain. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180422-netherlands-knvb-cup-final-2017-18-az-feyenoord",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-04-22",
+  "effective": "2018-04-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180422-netherlands-knvb-cup-final-2017-18-az-feyenoord",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_KNVB_Cup_Final"
+  ],
+  "notes": "R-303: 2017-18 KNVB Cup final, single match: AZ 0-3 Feyenoord (22 April 2018, 18:00 CEST, De Kuip, Rotterdam, attendance 46,084, referee Bjorn Kuipers). Scorers (all Feyenoord): Jorgensen 28', van Persie 57', Toornstra 90+4'. Half-time score, extra time and shoot-out not printed. XIs not staged: the club headings on the page contradict the managers and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160522-portugal-taca-de-portugal-final-2015-16-braga-porto",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-22",
+  "effective": "2016-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160522-portugal-taca-de-portugal-final-2015-16-braga-porto",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Ta%C3%A7a_de_Portugal_Final"
+  ],
+  "notes": "R-303: 2015-16 Taca de Portugal final, single match: Sporting Braga v FC Porto 2-2 after extra time, Braga won 4-2 on penalties (22 May 2016, 17:15 WEST, Estadio Nacional, Oeiras, attendance 35,390, referee Artur Soares Dias). Scorers as printed: Andre Silva 61' and 90+1', Rui Fonte 12', Josue 58' (the scorer list carries no club labels). First-half statistics show 0-1; extra time had no goals. XIs not staged: club headings on the page do not match the players. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160502-russia-russian-cup-final-2015-16-cska-moscow-zenit",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-02",
+  "effective": "2016-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160502-russia-russian-cup-final-2015-16-cska-moscow-zenit",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Russian_Cup_Final"
+  ],
+  "notes": "R-303: 2015-16 Russian Cup final, single match: CSKA Moscow 1-4 Zenit St Petersburg (2 May 2016, 16:00 MSK, Kazan Arena, Kazan, attendance 36,500, referee Aleksandr Yegorov), half-time 1-1. Scorers: Olanare 36' (CSKA); Hulk 34' (pen) and 63' (pen), Kokorin 55', Yusupov 69' (Zenit). Extra time and shoot-out not stated. CSKA XI (manager Leonid Slutsky): Akinfeev (c), Mario Fernandes, V. Berezutski, Ignashevich, A. Berezutski, Natkho, Dzagoev, Golovin, Ahmed Musa, Eremenko, Aaron Samuel. Zenit XI (manager Andre Villas-Boas): Kerzhakov, Criscito (c), Garay, Luis Neto, Smolnikov, Javi Garcia, Yusupov, Shatov, Hulk, Witsel, Kokorin. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170528-portugal-taca-de-portugal-final-2016-17-benfica-vitoria-guimaraes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-28",
+  "effective": "2017-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170528-portugal-taca-de-portugal-final-2016-17-benfica-vitoria-guimaraes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Ta%C3%A7a_de_Portugal_Final"
+  ],
+  "notes": "R-303: 2016-17 Taca de Portugal final, single match: Benfica 2-1 Vitoria de Guimaraes (28 May 2017, 17:15 WEST, Estadio Nacional, Oeiras, attendance 35,390, referee Hugo Miguel). Scorers: Jimenez 48', Salvio 53' (Benfica); Zungu 78' (Guimaraes). Half-time score, extra time, shoot-out, XIs and managers not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180520-portugal-taca-de-portugal-final-2017-18-desportivo-das-aves-sporting-cp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-20",
+  "effective": "2018-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180520-portugal-taca-de-portugal-final-2017-18-desportivo-das-aves-sporting-cp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Ta%C3%A7a_de_Portugal_Final"
+  ],
+  "notes": "R-303: 2017-18 Taca de Portugal final, single match: Desportivo das Aves 2-1 Sporting CP (20 May 2018, 17:15 WEST, Estadio Nacional, Oeiras, attendance 35,890, referee Tiago Martins). Scorers: Alexandre Guedes 16' and 72' (Aves); Fredy Montero 85' (Sporting). Half-time score not printed; no extra time or shoot-out indicated. Aves XI (manager Jose Mota): Quim (c), Rodrigo Soares, Ponck, Diego Galo, Lenho, Tissone, Vitor Gomes, Bruno Braga, Amilton, Nildo Petrolina, Alexandre Guedes. Sporting XI (manager Jorge Jesus): Rui Patricio (c), Ristovski, Coates, Mathieu, Coentrao, William Carvalho, Battaglia, Bruno Fernandes, Gelson Martins, Acuna, Bas Dost (the page's club headings sit above the wrong blocks; matched by managers and the printed scorers). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170502-russia-russian-cup-final-2016-17-ural-lokomotiv-moscow",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-02",
+  "effective": "2017-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170502-russia-russian-cup-final-2016-17-ural-lokomotiv-moscow",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Russian_Cup_Final"
+  ],
+  "notes": "R-303: 2016-17 Russian Cup final, single match: Ural Yekaterinburg 0-2 Lokomotiv Moscow (2 May 2017, 18:45 MSK, Fisht Olympic Stadium, Sochi, attendance 24,500, referee Aleksei Nikolaev). Scorers (Lokomotiv): Igor Denisov 76', Aleksei Miranchuk 90'. Half-time score and shoot-out not printed; a substitution at 108' is shown but the page does not say whether extra time was played. XIs not staged (club headings do not match the managers). The page carries an accuracy-dispute banner. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180509-russia-russian-cup-final-2017-18-tosno-avangard-kursk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-09",
+  "effective": "2018-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180509-russia-russian-cup-final-2017-18-tosno-avangard-kursk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Russian_Cup_Final"
+  ],
+  "notes": "R-303: 2017-18 Russian Cup final, single match: Tosno 2-1 Avangard Kursk (9 May 2018, 19:00 local time, Volgograd Arena, Volgograd, attendance 40,373, referee Sergei Karasev). Scorers: Aleksei Skvortsov 10', Reziuan Mirzov 80' (Tosno); Igor Kireyev 16' (Avangard). Half-time score, extra time, shoot-out, XIs and managers not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160320-belgium-belgian-cup-final-2015-16-club-brugge-standard-liege",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-03-20",
+  "effective": "2016-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160320-belgium-belgian-cup-final-2015-16-club-brugge-standard-liege",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Belgian_Cup_final"
+  ],
+  "notes": "R-303: 2015-16 Belgian Cup final, single match: Club Brugge 1-2 Standard Liege (20 March 2016, 16:00, King Baudouin Stadium, Brussels, attendance 50,093, referee Johan Verbist). Scorers as the scorer table prints: Refaelov 27' (Club Brugge); Dompe 17', Santini 88' (Standard); the page's lineup blocks conflict with that table, so no XI is staged. Half-time score, extra time and shoot-out not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170318-belgium-belgian-cup-final-2016-17-oostende-zulte-waregem",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-03-18",
+  "effective": "2017-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170318-belgium-belgian-cup-final-2016-17-oostende-zulte-waregem",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Belgian_Cup_final"
+  ],
+  "notes": "R-303: 2016-17 Belgian Cup final: Oostende 3-3 Zulte Waregem after extra time (2-2 after 90 minutes, half-time 1-1), Zulte Waregem won 4-2 on penalties (18 March 2017, 20:45, King Baudouin Stadium, Brussels, attendance 35,000, referee Sebastien Delferiere). Scorers: Dimata 19' and 54', Musona 116' (pen) (Oostende); Derijck 25', Coopman 64', Gueye 111' (Zulte Waregem). Shoot-out: Oostende Siani scored, Canesin missed, Marusic scored, Musona missed; Zulte Waregem Derijck, Muhren, Meite, Hamalainen all scored. Oostende XI (manager Yves Vanderhaeghe): Dutoit, Capon, Rozehnal, Godeau, Marusic, Siani, Jonckheere, Berrier, Vandendriessche, Dimata, Musona. Zulte Waregem XI (manager Francky Dury): Bossut, Dalsgaard, Derijck, Baudry, Hamalainen, Lerager, Lepoint, Meite, Cordaro, Leye, Kaya. Man of the match Sammy Bossut. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180317-belgium-belgian-cup-final-2017-18-genk-standard-liege",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-03-17",
+  "effective": "2018-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180317-belgium-belgian-cup-final-2017-18-genk-standard-liege",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Belgian_Cup_final"
+  ],
+  "notes": "R-303: 2017-18 Belgian Cup final, single match: Genk 0-1 Standard Liege after extra time (17 March 2018, 20:45, King Baudouin Stadium, Brussels, attendance 44,807, referee Jonathan Lardot). Scorer: Renaud Emond 92' (Standard). Half-time score not printed; no shoot-out. Man of the match Renaud Emond. Genk's Bojan Nastic was sent off (second booking) at 120+1'. XIs not staged (club headings unclear on the page). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160517-greece-greek-cup-final-2015-16-olympiacos-aek-athens",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-17",
+  "effective": "2016-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160517-greece-greek-cup-final-2015-16-olympiacos-aek-athens",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Greek_Football_Cup"
+  ],
+  "notes": "R-303: 2015-16 Greek Cup final, single match: Olympiacos 1-2 AEK Athens (17 May 2016, 20:30 EEST, Olympic Stadium, Marousi, behind closed doors, referee Anastasios Sidiropoulos). Scorers as printed under each club's row: Dominguez 84' (Olympiacos); Mantalos 38', Djebbour 51' (AEK). XIs, half-time score, extra time and shoot-out not printed (page read from character 140,000 of 213,541). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170506-greece-greek-cup-final-2016-17-paok-aek-athens",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-06",
+  "effective": "2017-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170506-greece-greek-cup-final-2016-17-paok-aek-athens",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Greek_Football_Cup"
+  ],
+  "notes": "R-303: 2016-17 Greek Cup final, single match: PAOK 2-1 AEK Athens (6 May 2017, 21:00 EEST, Panthessaliko Stadium, Volos, attendance 19,236, referee Giorgos Kominis). Scorers as printed: Biseswar 24' (PAOK), Christodoulopoulos 26' (AEK), Henrique 81' (PAOK). XIs, half-time score, extra time and shoot-out not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180512-greece-greek-cup-final-2017-18-aek-athens-paok",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-12",
+  "effective": "2018-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180512-greece-greek-cup-final-2017-18-aek-athens-paok",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Greek_Football_Cup"
+  ],
+  "notes": "R-303: 2017-18 Greek Cup final, single match: AEK Athens 0-2 PAOK (12 May 2018, 20:30 EEST, Olympic Stadium, Marousi, attendance 35,545, referee David Fernandez Borbalan of Spain). Scorers as printed (no club labels): Vieirinha 65', Dimitrios Pelkas 90+2'. XIs, half-time score, extra time and shoot-out not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160521-ukraine-ukrainian-cup-final-2015-16-zorya-luhansk-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-21",
+  "effective": "2016-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160521-ukraine-ukrainian-cup-final-2015-16-zorya-luhansk-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Ukrainian_Cup"
+  ],
+  "notes": "R-303: 2015-16 Ukrainian Cup final, single match: Zorya Luhansk 0-2 Shakhtar Donetsk (21 May 2016, 17:00 local time, Arena Lviv, Lviv, attendance 21,720, referee Yevhen Aranovskiy). Scorer as printed (no club label): Oleksandr Hladkyy 42' and 57'. XIs, half-time score, extra time and shoot-out not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170517-ukraine-ukrainian-cup-final-2016-17-shakhtar-donetsk-dynamo-kyiv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-17",
+  "effective": "2017-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170517-ukraine-ukrainian-cup-final-2016-17-shakhtar-donetsk-dynamo-kyiv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Ukrainian_Cup"
+  ],
+  "notes": "R-303: 2016-17 Ukrainian Cup final, single match: Shakhtar Donetsk 1-0 Dynamo Kyiv (17 May 2017, 21:00 local time, Metalist Stadium, Kharkiv, attendance 25,000, referee Kostyantyn Trukhanov). Scorer: Marlos 81' (Shakhtar). XIs, half-time score, extra time and shoot-out not printed (none listed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180509-ukraine-ukrainian-cup-final-2017-18-dynamo-kyiv-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-09",
+  "effective": "2018-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180509-ukraine-ukrainian-cup-final-2017-18-dynamo-kyiv-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ukrainian_Cup"
+  ],
+  "notes": "R-303: 2017-18 Ukrainian Cup final, single match: Dynamo Kyiv 0-2 Shakhtar Donetsk (9 May 2018, Dnipro Arena, Dnipro, attendance 28,155, referee Yuriy Mozharovskyi). Scorers as printed (no club labels): Ferreyra 48', Rakytskyi 61'. XIs, kick-off, half-time score, extra time and shoot-out not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160526-turkey-turkish-cup-final-2015-16-galatasaray-fenerbahce",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-26",
+  "effective": "2016-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160526-turkey-turkish-cup-final-2015-16-galatasaray-fenerbahce",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Turkish_Cup"
+  ],
+  "notes": "R-303: 2015-16 Turkish Cup final, single match: Galatasaray 1-0 Fenerbahce (26 May 2016, 21:15 EEST, Antalya Stadium, Antalya, attendance 32,539, referee Mete Kalkavan). Scorer as printed: Podolski 31' (no club label; the score line makes it Galatasaray's). Man of the match Podolski. No extra time or penalties listed. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170531-turkey-turkish-cup-final-2016-17-istanbul-basaksehir-konyaspor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-31",
+  "effective": "2017-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170531-turkey-turkish-cup-final-2016-17-istanbul-basaksehir-konyaspor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Turkish_Cup"
+  ],
+  "notes": "R-303: 2016-17 Turkish Cup final, single match: Istanbul Basaksehir 0-0 Konyaspor after extra time, Konyaspor won 4-1 on penalties (31 May 2017, 21:30 TRT, New Eskisehir Stadium, Eskisehir, referee Firat Aydinus; attendance not printed). The page prints two unlabelled penalty lists: Belozoglu scored, Epureanu missed, Under missed; and Hora, Bajic, Vukovic, Skubic all scored; which list belongs to which club is not stated. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180510-turkey-turkish-cup-final-2017-18-akhisarspor-fenerbahce",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-10",
+  "effective": "2018-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180510-turkey-turkish-cup-final-2017-18-akhisarspor-fenerbahce",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Turkish_Cup"
+  ],
+  "notes": "R-303: 2017-18 Turkish Cup final, single match: Akhisarspor 3-2 Fenerbahce (10 May 2018, 20:30 TRT, Diyarbakir Stadium, Diyarbakir, referee Cuneyt Cakir; attendance not printed). Scorers: Lopes 32', Sissoko 70', Barbosa 81' (Akhisarspor); Fernandao 56', Souza 86' (Fenerbahce). Man of the match Mugdat Celik. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160518-czech-republic-czech-cup-final-2015-16-mlada-boleslav-jablonec",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-18",
+  "effective": "2016-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160518-czech-republic-czech-cup-final-2015-16-mlada-boleslav-jablonec",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Czech_Cup"
+  ],
+  "notes": "R-303: 2015-16 Czech Cup final, single match: Mlada Boleslav 2-0 Jablonec (18 May 2016, 18:15, Na Stinadlech, Teplice, attendance 2,543, referee Karel Hrubes). Scorers as printed under Mlada Boleslav: Chramosta 71', Scuk 74'. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170517-czech-republic-czech-cup-final-2016-17-opava-fastav-zlin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-17",
+  "effective": "2017-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170517-czech-republic-czech-cup-final-2016-17-opava-fastav-zlin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Czech_Cup"
+  ],
+  "notes": "R-303: 2016-17 Czech Cup final, single match: SFC Opava 0-1 Fastav Zlin (17 May 2017, 17:30, Andruv stadion, Olomouc, attendance 11,219, referee Radek Prihoda). Scorer: Robert Bartolomeu 20' (club not labelled on the page; the score makes it Zlin's). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180509-czech-republic-czech-cup-final-2017-18-slavia-prague-jablonec",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-09",
+  "effective": "2018-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180509-czech-republic-czech-cup-final-2017-18-slavia-prague-jablonec",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Czech_Cup"
+  ],
+  "notes": "R-303: 2017-18 Czech Cup final, single match: Slavia Prague 3-1 Jablonec (9 May 2018, 21:15 CEST, Mestsky stadion, Mlada Boleslav, attendance 4,625, referee Miroslav Zelinka). Scorers as printed without club labels: Tecl 14' and 39', Stoch 90', Pernica 34'. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170501-slovakia-slovak-cup-final-2016-17-skalica-slovan-bratislava",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-01",
+  "effective": "2017-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170501-slovakia-slovak-cup-final-2016-17-skalica-slovan-bratislava",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Slovak_Cup"
+  ],
+  "notes": "R-303: 2016-17 Slovak Cup final, single match: MFK Skalica 0-3 Slovan Bratislava (1 May 2017, 16:20 CEST, NTC Poprad, Poprad, attendance 2,432, referee Pavol Chmura). Scorers as laid out under Slovan: Milan Rundic 20', Aleksandar Cavric 62', Seydouba Soumah 76' (pen). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180501-slovakia-slovak-cup-final-2017-18-slovan-bratislava-ruzomberok",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-01",
+  "effective": "2018-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180501-slovakia-slovak-cup-final-2017-18-slovan-bratislava-ruzomberok",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Slovak_Cup"
+  ],
+  "notes": "R-303: 2017-18 Slovak Cup final, single match: Slovan Bratislava 3-1 Ruzomberok, printed as after extra time (1 May 2018, 17:25 CEST, Anton Malatinsky Stadium, Trnava, attendance 4,405, referee Patrik Hrcka). Scorers as printed without club labels: Sporar 25', Bozhikov 48', Holman 60', Gal-Andrezly 58'. The printed minutes show no goal in extra time; the page's detail is left as printed. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160429-slovakia-slovak-cup-final-2015-16-slovan-bratislava-trencin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-04-29",
+  "effective": "2016-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160429-slovakia-slovak-cup-final-2015-16-slovan-bratislava-trencin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Slovak_Cup"
+  ],
+  "notes": "R-303: 2015-16 Slovak Cup final, single match: Slovan Bratislava 1-3 Trencin (29 April 2016, 20:30 CEST, Anton Malatinsky Stadium, Trnava, attendance 8,547, referee Dusan Sedlak). Scorers with clubs as printed: Zrelak 53' (Slovan); Maierhofer 78', van Kessel 86' and 90' (Trencin). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20150501-slovakia-slovak-cup-final-2014-15-trencin-senica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-01",
+  "effective": "2015-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150501-slovakia-slovak-cup-final-2014-15-trencin-senica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Slovak_Cup"
+  ],
+  "notes": "R-303: 2014-15 Slovak Cup final: AS Trencin v Senica 2-2 after extra time, penalties printed 3-2 (1 May 2015, 18:15 CEST, NTC Poprad, Poprad, attendance 3,473, referee Richard Trutz). Scorers as printed without club labels: Ibrahim 36', van Kessel 110', Cogley 4' (own goal), Kalabiska 115'. Shoot-out as printed in two unlabelled lists: van Kessel missed, Lobotka, Mondek, Rundic scored; Majtan missed, Hlohovsky and Opiela scored, Kona missed, Kalabiska missed. The page does not name which club each list or the own goal belongs to; the winner is not named in the part read. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20150523-greece-greek-cup-final-2014-15-olympiacos-xanthi",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-23",
+  "effective": "2015-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150523-greece-greek-cup-final-2014-15-olympiacos-xanthi",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Greek_Football_Cup"
+  ],
+  "notes": "R-303: 2014-15 Greek Cup final, single match: Olympiacos 3-1 Skoda Xanthi (23 May 2015, 20:30 EEST, Olympic Stadium, Marousi, attendance 26,300, referee Michael Koukoulakis). Scorers as printed: Franco Jara 45+1', Alejandro Dominguez 63', Kostas Fortounis 80' (Olympiacos; Jara and Fortounis per the top-scorers table), Pantelis Kapetanos 87' (Xanthi). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20150521-russia-russian-cup-final-2014-15-lokomotiv-moscow-kuban-krasnodar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-21",
+  "effective": "2015-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150521-russia-russian-cup-final-2014-15-lokomotiv-moscow-kuban-krasnodar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Russian_Cup"
+  ],
+  "notes": "R-303: 2014-15 Russian Cup final, single match: Lokomotiv Moscow 3-1 Kuban Krasnodar after extra time (21 May 2015, 19:00 MSK, Central Stadium, Astrakhan, attendance 14,300, referee Vladislav Bezborodov). Scorers: Niasse 73', Boussoufa 104', Al. Miranchuk 111' (Lokomotiv); Ignatyev 28' (Kuban). XIs, half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20150604-ukraine-ukrainian-cup-final-2014-15-dynamo-kyiv-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-06-04",
+  "effective": "2015-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150604-ukraine-ukrainian-cup-final-2014-15-dynamo-kyiv-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Ukrainian_Cup"
+  ],
+  "notes": "R-303: 2014-15 Ukrainian Cup final: Dynamo Kyiv v Shakhtar Donetsk 0-0, Dynamo won 5-4 on penalties as printed (4 June 2015, 21:00, NSC Olimpiyskiy, Kyiv, attendance 53,455, referee Yuriy Mozharovsky). No goals. Shoot-out in two unlabelled lists: Veloso missed, Dragovic scored, Antunes missed, Husyev, Yarmolenko, Belhanda, Khacheridi scored; Srna, Luiz Adriano, Douglas Costa scored, Taison missed, Rakytskiy missed, Teixeira scored, Hladkyy missed (which list is which club is not printed). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160510-croatia-croatian-cup-final-2015-16-dinamo-zagreb-slaven-belupo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-10",
+  "effective": "2016-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160510-croatia-croatian-cup-final-2015-16-dinamo-zagreb-slaven-belupo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Croatian_Football_Cup"
+  ],
+  "notes": "R-303: 2015-16 Croatian Cup final, single match: Dinamo Zagreb 2-1 Slaven Belupo (10 May 2016, 18:00, Stadion Gradski vrt, Osijek, attendance 2,282, referee Ante Vucemilovic-Simunovic). Scorers: Marko Pjaca 31' (pen), Marko Rog 77' (Dinamo); Muzafer Ejupi 61' (Slaven Belupo). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160511-serbia-serbian-cup-final-2015-16-javor-partizan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-11",
+  "effective": "2016-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160511-serbia-serbian-cup-final-2015-16-javor-partizan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Serbian_Cup"
+  ],
+  "notes": "R-303: 2015-16 Serbian Cup final, single match: Javor 0-2 Partizan (11 May 2016, 19:00, Stadion Metalac, Gornji Milanovac, attendance 4,500, referee Milorad Mazic). Scorers as printed without club labels: Jovanovic 35', Vlahovic 90+7'. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20150603-turkey-turkish-cup-final-2014-15-galatasaray-bursaspor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-06-03",
+  "effective": "2015-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150603-turkey-turkish-cup-final-2014-15-galatasaray-bursaspor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Turkish_Cup"
+  ],
+  "notes": "R-303: 2014-15 Turkish Cup final, single match: Galatasaray 3-2 Bursaspor (3 June 2015, 20:30 EEST, Bursa Ataturk Stadium, Bursa, attendance 24,500, referee Bulent Yildirim). Scorers as laid out in two blocks (club names not printed on the blocks): Burak Yilmaz 40', 48', 60' (Galatasaray); Fernandao 27' (pen), Sen 58' (Bursaspor). Man of the match Burak Yilmaz. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170531-croatia-croatian-cup-final-2016-17-dinamo-zagreb-rijeka",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-31",
+  "effective": "2017-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170531-croatia-croatian-cup-final-2016-17-dinamo-zagreb-rijeka",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Croatian_Football_Cup"
+  ],
+  "notes": "R-303: 2016-17 Croatian Cup final, single match: Dinamo Zagreb 1-3 Rijeka (31 May 2017, 20:15, Stadion Varteks, Varazdin, attendance 8,183, referee Ante Vucemilovic-Simunovic). Scorers: Olmo 37' (Dinamo); Gavranovic 24' and 46', Zuparic 73' (Rijeka). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180523-croatia-croatian-cup-final-2017-18-dinamo-zagreb-hajduk-split",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-23",
+  "effective": "2018-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180523-croatia-croatian-cup-final-2017-18-dinamo-zagreb-hajduk-split",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Croatian_Football_Cup"
+  ],
+  "notes": "R-303: 2017-18 Croatian Cup final, single match: Dinamo Zagreb 1-0 Hajduk Split (23 May 2018, 19:00, Stadion HNK Cibalia, Vinkovci, attendance 8,208, referee Mario Zebec). Scorer: Gavranovic 55' (listed under Dinamo's side). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170527-serbia-serbian-cup-final-2016-17-partizan-red-star-belgrade",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-27",
+  "effective": "2017-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170527-serbia-serbian-cup-final-2016-17-partizan-red-star-belgrade",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Serbian_Cup"
+  ],
+  "notes": "R-303: 2016-17 Serbian Cup final, single match: Partizan 1-0 Red Star Belgrade (27 May 2017, 18:00, Stadion Partizana, Belgrade, attendance 20,000, referee Milorad Mazic). Scorer as printed: Milenkovic 42' (club label not printed; the layout places it under Partizan). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180523-serbia-serbian-cup-final-2017-18-mladost-lucani-partizan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-23",
+  "effective": "2018-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180523-serbia-serbian-cup-final-2017-18-mladost-lucani-partizan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Serbian_Cup"
+  ],
+  "notes": "R-303: 2017-18 Serbian Cup final, single match: Mladost Lucani 1-2 Partizan (23 May 2018, 19:00 CEST, City Stadium, Surdulica, attendance 3,000, referee Majo Vujovic). Scorers as printed without club labels: Tumbasevic 21', Jankovic 31', Zdjelar 62'. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160517-romania-cupa-romaniei-final-2015-16-dinamo-bucuresti-cfr-cluj",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-17",
+  "effective": "2016-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160517-romania-cupa-romaniei-final-2015-16-dinamo-bucuresti-cfr-cluj",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-303: 2015-16 Cupa Romaniei final, single match: Dinamo Bucuresti v CFR Cluj 2-2 after extra time, penalties printed 4-5 (17 May 2016, 21:30, Arena Nationala, Bucharest, attendance 40,000, referee Ovidiu Hategan). Scorers as printed without club labels: Gnohere 23' (pen), Bicfalvi 36', Juan Carlos 47', Cristian 89'. Shoot-out in two unlabelled lists: Bicfalvi, Gnohere, Anton, Lazar scored, Rotariu missed; Cristian, Lopes, Beleck, Petrucci, Juan Carlos scored. The page does not name the winner in the part read (the winning side is shown in bold). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170527-romania-cupa-romaniei-final-2016-17-voluntari-astra-giurgiu",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-27",
+  "effective": "2017-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170527-romania-cupa-romaniei-final-2016-17-voluntari-astra-giurgiu",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-303: 2016-17 Cupa Romaniei final, single match: Voluntari 1-1 Astra Giurgiu after extra time, Voluntari won 5-3 on penalties as printed (27 May 2017, Ilie Oana Stadium, Ploiesti, attendance 9,274, referee Istvan Kovacs). Goals as printed without club labels: Marinescu 84' (pen), Ionita 35'. Shoot-out (unlabelled): Balan, Marinescu, Vodut, Ivanovici, Achim, Fabricio, Sapunaru, Seto scored, Stan missed. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180527-romania-cupa-romaniei-final-2017-18-hermannstadt-universitatea-craiova",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-27",
+  "effective": "2018-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180527-romania-cupa-romaniei-final-2017-18-hermannstadt-universitatea-craiova",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cupa_Rom%C3%A2niei"
+  ],
+  "notes": "R-303: 2017-18 Cupa Romaniei final, single match: Hermannstadt 0-2 Universitatea Craiova (27 May 2018, 21:00, Arena Nationala, Bucharest, attendance 30,642, referee Marcel Birsan). Scorers as printed without club labels: Gustavo 30', Mitrita 58'. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170531-hungary-magyar-kupa-final-2016-17-vasas-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-31",
+  "effective": "2017-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170531-hungary-magyar-kupa-final-2016-17-vasas-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Magyar_Kupa"
+  ],
+  "notes": "R-303: 2016-17 Magyar Kupa final, single match: Vasas 1-1 Ferencvaros after extra time, Ferencvaros won on penalties (the page prints 4-5; 31 May 2017, 20:30 CEST, Groupama Arena, Budapest, attendance 14,970, referee Peter Solymosi). Goals as printed without club labels: Kulcsar 47', Varga 26'. Shoot-out as printed: Vasas Remili, Berecz scored, Ristevski missed, Vida, Gaal scored (4); Ferencvaros Varga, Leandro, Rado, Sternberg, Cukic scored (5). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160524-bulgaria-bulgarian-cup-final-2015-16-montana-cska-sofia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-24",
+  "effective": "2016-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160524-bulgaria-bulgarian-cup-final-2015-16-montana-cska-sofia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Bulgarian_Cup"
+  ],
+  "notes": "R-303: 2015-16 Bulgarian Cup final, single match: Montana 0-1 CSKA Sofia (24 May 2016, 20:00 EEST, Vasil Levski National Stadium, Sofia, attendance 33,345, referee Stanislav Todorov). Scorer: Stanislav Malamov 12' (CSKA Sofia). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170524-bulgaria-bulgarian-cup-final-2016-17-ludogorets-botev-plovdiv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-24",
+  "effective": "2017-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170524-bulgaria-bulgarian-cup-final-2016-17-ludogorets-botev-plovdiv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Bulgarian_Cup"
+  ],
+  "notes": "R-303: 2016-17 Bulgarian Cup final, single match: Ludogorets Razgrad 1-2 Botev Plovdiv (24 May 2017, 18:30 EEST, Vasil Levski National Stadium, Sofia, attendance 9,800, referee Nikola Popov). Scorers: Keseru 80' (Ludogorets); Kossoko 44', Vutov 52' (Botev). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160507-hungary-magyar-kupa-final-2015-16-ujpest-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-07",
+  "effective": "2016-05-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160507-hungary-magyar-kupa-final-2015-16-ujpest-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Magyar_Kupa"
+  ],
+  "notes": "R-303: 2015-16 Magyar Kupa final, single match: Ujpest 0-1 Ferencvaros (7 May 2016, 20:30 CEST, Groupama Arena, Budapest, attendance 19,000, referee Zoltan Ivanyi). Scorer: Gera 79' (Ferencvaros). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180523-hungary-magyar-kupa-final-2017-18-puskas-akademia-ujpest",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-23",
+  "effective": "2018-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180523-hungary-magyar-kupa-final-2017-18-puskas-akademia-ujpest",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Magyar_Kupa"
+  ],
+  "notes": "R-303: 2017-18 Magyar Kupa final: Puskas Akademia 2-2 Ujpest after extra time, Ujpest won 5-4 on penalties (the page prints 4-5 for Puskas Akademia) (23 May 2018, 20:00 CEST, Groupama Arena, Budapest, attendance 11,270, referee Sandor Ando-Szabo). Goals without club labels on the page: Knezevic 38', Perosevic 66', Zsoter 55', Bojovic 63'. Shoot-out as printed: Puskas Akademia Perosevic, Bacelic-Grgic, Diallo scored, Henty missed, Balogh scored, J. Hegedus missed; Ujpest Onovo, Litauszki, Diallo scored, Balazs missed, Zsoter, Bojovic scored. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180509-bulgaria-bulgarian-cup-final-2017-18-slavia-sofia-levski-sofia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-09",
+  "effective": "2018-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180509-bulgaria-bulgarian-cup-final-2017-18-slavia-sofia-levski-sofia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Bulgarian_Cup"
+  ],
+  "notes": "R-303: 2017-18 Bulgarian Cup final: Slavia Sofia 0-0 Levski Sofia after extra time, penalties 4-2 as printed (9 May 2018, 19:30 EEST, Vasil Levski National Stadium, Sofia, attendance 29,779, referee Nikola Popov). No goals. Shoot-out in two unlabelled lists: Minchev, Angelov, Dimitrov (missed), Velev, Yomov; Nascimento, Thiam (missed), Prochazka (missed), Vutov. The page does not say which list is which club or name the winner in the part read. XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20160518-cyprus-cypriot-cup-final-2015-16-apollon-limassol-omonia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-18",
+  "effective": "2016-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160518-cyprus-cypriot-cup-final-2015-16-apollon-limassol-omonia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Cypriot_Cup"
+  ],
+  "notes": "R-303: 2015-16 Cypriot Cup final, single match: Apollon Limassol 2-1 Omonia (18 May 2016, 18:30 EEST, Tsirion Stadium, Limassol, attendance 12,076, referee Ante Vucemilovic-Simunovic of Croatia). Scorers as printed under each club column: Papoulis 5', Angeli 72' (Apollon); Margaca 51' (Omonia). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20170524-cyprus-cypriot-cup-final-2016-17-apoel-apollon-limassol",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-24",
+  "effective": "2017-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170524-cyprus-cypriot-cup-final-2016-17-apoel-apollon-limassol",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cypriot_Cup"
+  ],
+  "notes": "R-303: 2016-17 Cypriot Cup final, single match: APOEL 0-1 Apollon Limassol (24 May 2017, 18:30 EEST, GSP Stadium, Nicosia, attendance 13,906, referee Loukas Soteriou). Scorer: Vinicius 79' (Apollon; the page also prints a Vinicius in the APOEL XI, so the scorer is the Apollon player by the score). APOEL XI (manager Sofronis Avgousti): Pardo, Milanov, Merkis, N. Ioannou, Lago, Nuno Morais (c), Vinicius, Aloneftis, Gianniotas, Efrem, P. Sotiriou. Apollon XI (manager Thomas Christiansen): Bruno Vale, Paulo Vinicius, Roberge, Vasiliou, Joao Pedro, Sachetti, Alex da Silva, Kyriakou, Papoulis (c), Sardinero, Maglica. Half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20180516-cyprus-cypriot-cup-final-2017-18-aek-larnaca-apollon-limassol",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-16",
+  "effective": "2018-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180516-cyprus-cypriot-cup-final-2017-18-aek-larnaca-apollon-limassol",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cypriot_Cup"
+  ],
+  "notes": "R-303: 2017-18 Cypriot Cup final, single match: AEK Larnaca 2-1 Apollon Limassol (16 May 2018, 18:30 EEST, GSP Stadium, Nicosia, attendance 11,800, referee Loukas Soteriou). Scorers: Taulemesse 69', Acoran 71' (AEK Larnaca); Schembri 45' (Apollon). XIs not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-20161120-norway-norwegian-cup-final-2016-kongsvinger-rosenborg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-11-20",
+  "effective": "2016-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161120-norway-norwegian-cup-final-2016-kongsvinger-rosenborg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Norwegian_Football_Cup_Final"
+  ],
+  "notes": "R-303: 2016 Norwegian Cup final, single match: Kongsvinger 0-4 Rosenborg (20 November 2016, 13:15 CET, Ullevaal Stadion, Oslo, attendance 26,912, referee Tore Hansen). Scorers: Helland 12', 63', 65', Reginiussen 50' (Rosenborg). Kongsvinger XI (coach Luis Pimenta): Fredrikson, Palerud, Ovlien, Suslov, Richardsen, Royrane, Ellingsen, Holter, Helio Pinto, Guven (c), Maikel. Rosenborg XI (coach Kare Ingebrigtsen): Hansen, Svensson, Reginiussen, Holmar Orn Eyjolfsson, Skjelvik, Mike Jensen (c), Konradsen, Midtsjo, Helland, Gytkjaer, Bakenga. Half-time score not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ }
+]
