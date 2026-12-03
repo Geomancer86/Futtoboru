@@ -338,6 +338,14 @@ public class MainMenuManager {
                 && engine.getNextGameAction() == com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.MATCH_PREVIEW_ACTION;
     }
 
+    /** DEL-RIV: the Inbox on its secretary's-desk overview (from the "Their desk" card of the player's own club). */
+    public void openDesk() {
+        openMenuEntry(GameScreenId.INBOX);
+        if (navigation.current() == GameScreenId.INBOX && inboxScreenTable != null) {
+            inboxScreenTable.showDesk(true);
+        }
+    }
+
     /** G-01: the Squad screen on its Team Sheet tab. */
     public void openTeamSheet() {
         if (navigation.current() == GameScreenId.MATCH_PREVIEW) {
