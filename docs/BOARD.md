@@ -31,7 +31,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | E-21-CROWD deltas vs docs/design/MATCH_CROWD_POLISH.md (WS route item 2; view-only, StateHash on/off invariant) | BOOK3PRO | `b3/CROWD-D` | 2026-12-02 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
-| TXT-ES proof-read the Spanish (sp_sp, sp_la) strings B3 added this week: accents, period wording, consistency, \u escapes | BOOK3PRO | `b3/TXT-ES` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
