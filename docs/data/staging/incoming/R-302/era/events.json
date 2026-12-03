@@ -1,0 +1,4990 @@
+[
+ {
+  "id": "press-20150109-asian-cup-2015-australia-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-09",
+  "effective": "2015-01-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150109-asian-cup-2015-australia-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-09: Australia 4-1 Kuwait. Group A. Goals: Australia: Cahill 33', Luongo 45', Jedinak 62' (pen.), Troisi 90+2'; Kuwait: Fadhel 8'. Melbourne Rectangular Stadium, Melbourne. Att. 25,231. Ref. Ravshan Irmatov (Uzbekistan)."
+ },
+ {
+  "id": "press-20150110-asian-cup-2015-saudi-arabia-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-10",
+  "effective": "2015-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150110-asian-cup-2015-saudi-arabia-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-10: Saudi Arabia 0-1 China. Group B. Goals: China: Yu Hai 81'. Brisbane Stadium, Brisbane. Att. 12,557. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20150110-asian-cup-2015-south-korea-oman",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-10",
+  "effective": "2015-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "oman",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150110-asian-cup-2015-south-korea-oman",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-10: South Korea 1-0 Oman. Group A. Goals: South Korea: Cho Young-cheol 45+1'. Canberra Stadium, Canberra. Att. 12,552. Ref. Peter O'Leary (New Zealand)."
+ },
+ {
+  "id": "press-20150110-asian-cup-2015-uzbekistan-north-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-10",
+  "effective": "2015-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "north-korea",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150110-asian-cup-2015-uzbekistan-north-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-10: Uzbekistan 1-0 North Korea. Group B. Goals: Uzbekistan: Sergeev 62'. Stadium Australia, Sydney. Att. 12,078. Ref. Nawaf Shukralla (Bahrain)."
+ },
+ {
+  "id": "press-20150111-asian-cup-2015-iran-bahrain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-11",
+  "effective": "2015-01-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150111-asian-cup-2015-iran-bahrain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-11: Iran 2-0 Bahrain. Group C. Goals: Iran: Hajsafi 45+1'; Shojaei 71'. Melbourne Rectangular Stadium, Melbourne. Att. 17,712. Ref. Ben Williams (Australia)."
+ },
+ {
+  "id": "press-20150111-asian-cup-2015-united-arab-emirates-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-11",
+  "effective": "2015-01-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "qatar",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150111-asian-cup-2015-united-arab-emirates-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-11: United Arab Emirates 4-1 Qatar. Group C. Goals: UAE: Khalil 37', 52'; Mabkhout 56', 90'; Qatar: Ibrahim 23'. Canberra Stadium, Canberra. Att. 5,513. Ref. Kim Jong-hyeok (South Korea)."
+ },
+ {
+  "id": "press-20150112-asian-cup-2015-japan-palestine",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-12",
+  "effective": "2015-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "palestine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150112-asian-cup-2015-japan-palestine",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-12: Japan 4-0 Palestine. Group D. Goals: Japan: Endō 8'; Okazaki 25'; Honda 43' (pen.); Yoshida 49'. Newcastle Stadium, Newcastle. Att. 17,147. Ref. Abdulrahman Abdou (Qatar)."
+ },
+ {
+  "id": "press-20150112-asian-cup-2015-jordan-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-12",
+  "effective": "2015-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "jordan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150112-asian-cup-2015-jordan-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-12: Jordan 0-1 Iraq. Group D. Goals: Iraq: Kasim 77'. Brisbane Stadium, Brisbane. Att. 6,840. Ref. Fahad Al-Mirdasi (Saudi Arabia)."
+ },
+ {
+  "id": "press-20150113-asian-cup-2015-kuwait-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-13",
+  "effective": "2015-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150113-asian-cup-2015-kuwait-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-13: Kuwait 0-1 South Korea. Group A. Goals: South Korea: Nam Tae-hee 36'. Canberra Stadium, Canberra. Att. 8,795. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20150113-asian-cup-2015-oman-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-13",
+  "effective": "2015-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "oman"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150113-asian-cup-2015-oman-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-13: Oman 0-4 Australia. Group A. Goals: Australia: McKay 27', Kruse 30', Milligan 45+2' (pen.), Jurić 70'. Stadium Australia, Sydney. Att. 50,276. Ref. Ryuji Sato (Japan)."
+ },
+ {
+  "id": "press-20150114-asian-cup-2015-china-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-14",
+  "effective": "2015-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150114-asian-cup-2015-china-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-14: China 2-1 Uzbekistan. Group B. Goals: China: Wu Xi 54', Sun Ke 68'; Uzbekistan: Ahmedov 23'. Brisbane Stadium, Brisbane. Att. 13,674. Ref. Mohammed Abdulla Hassan Mohamed (UAE)."
+ },
+ {
+  "id": "press-20150114-asian-cup-2015-north-korea-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-14",
+  "effective": "2015-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "north-korea",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150114-asian-cup-2015-north-korea-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-14: North Korea 1-4 Saudi Arabia. Group B. Goals: North Korea: Ryang Yong-gi 12'; Saudi Arabia: Hazazi 37', Al-Sahlawi 52', 54', Al Abed 76'. Melbourne Rectangular Stadium, Melbourne. Att. 12,349. Ref. Abdullah Al Hilali (Oman)."
+ },
+ {
+  "id": "press-20150115-asian-cup-2015-bahrain-united-arab-emirates",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-15",
+  "effective": "2015-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150115-asian-cup-2015-bahrain-united-arab-emirates",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-15: Bahrain 1-2 United Arab Emirates. Group C. Goals: Bahrain: Okwunwanne 26'; UAE: Mabkhout 1'; Husain 74' (o.g.). Canberra Stadium, Canberra. Att. 7,925. Ref. Chris Beath (Australia)."
+ },
+ {
+  "id": "press-20150115-asian-cup-2015-qatar-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-15",
+  "effective": "2015-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150115-asian-cup-2015-qatar-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-15: Qatar 0-1 Iran. Group C. Goals: Iran: Azmoun 52'. Stadium Australia, Sydney. Att. 22,672. Ref. Ravshan Irmatov (Uzbekistan)."
+ },
+ {
+  "id": "press-20150116-asian-cup-2015-iraq-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-16",
+  "effective": "2015-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150116-asian-cup-2015-iraq-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-16: Iraq 0-1 Japan. Group D. Goals: Japan: Honda 23' (pen.). Brisbane Stadium, Brisbane. Att. 22,941. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20150116-asian-cup-2015-palestine-jordan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-16",
+  "effective": "2015-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jordan",
+    "palestine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150116-asian-cup-2015-palestine-jordan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-16: Palestine 1-5 Jordan. Group D. Goals: Palestine: Ihbeisheh 84'; Jordan: Al-Rawashdeh 32'; Al-Dardour 34', 45+2', 75', 79'. Melbourne Rectangular Stadium, Melbourne. Att. 10,808. Ref. Kim Jong-hyeok (South Korea)."
+ },
+ {
+  "id": "press-20150117-afcon-2015-burkina-faso-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-17",
+  "effective": "2015-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150117-afcon-2015-burkina-faso-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-17: Burkina Faso 0-2 Gabon. Group A. Goals: Gabon: Aubameyang 19', Evouna 72'. Estadio de Bata, Bata. Att. 40,245. Ref. Rajindraparsad Seechurn (Mauritius)."
+ },
+ {
+  "id": "press-20150117-afcon-2015-equatorial-guinea-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-17",
+  "effective": "2015-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "equatorial-guinea",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150117-afcon-2015-equatorial-guinea-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-17: Equatorial Guinea 1-1 Congo. Group A. Goals: Equatorial Guinea: Nsue 16'; Congo: Bifouma 87'. Estadio de Bata, Bata. Att. 40,245. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20150117-asian-cup-2015-australia-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-17",
+  "effective": "2015-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150117-asian-cup-2015-australia-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-17: Australia 0-1 South Korea. Group A. Goals: South Korea: Lee Jeong-hyeop 33'. Brisbane Stadium, Brisbane. Att. 48,513. Ref. Nawaf Shukralla (Bahrain)."
+ },
+ {
+  "id": "press-20150117-asian-cup-2015-oman-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-17",
+  "effective": "2015-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "oman"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150117-asian-cup-2015-oman-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-17: Oman 1-0 Kuwait. Group A. Goals: Oman: Al-Muqbali 69'. Newcastle Stadium, Newcastle. Att. 7,499. Ref. Fahad Al-Mirdasi (Saudi Arabia)."
+ },
+ {
+  "id": "press-20150118-afcon-2015-tunisia-cape-verde",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-18",
+  "effective": "2015-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cape-verde",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150118-afcon-2015-tunisia-cape-verde",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-18: Tunisia 1-1 Cape Verde. Group B. Goals: Tunisia: Manser 70'; Cape Verde: Héldon 78' (pen.). Estadio de Ebibeyin, Ebibeyin. Att. 7,479. Ref. Eric Otogo-Castane (Gabon)."
+ },
+ {
+  "id": "press-20150118-afcon-2015-zambia-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-18",
+  "effective": "2015-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150118-afcon-2015-zambia-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-18: Zambia 1-1 DR Congo. Group B. Goals: Zambia: Singuluma 2'; DR Congo: Bolasie 66'. Estadio de Ebibeyin, Ebibeyin. Att. 7,319. Ref. Gehad Grisha (Egypt)."
+ },
+ {
+  "id": "press-20150118-asian-cup-2015-china-north-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-18",
+  "effective": "2015-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150118-asian-cup-2015-china-north-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-18: China 2-1 North Korea. Group B. Goals: China: Sun Ke 1', 42'; North Korea: Gao Lin 57' (o.g.). Canberra Stadium, Canberra. Att. 18,457. Ref. Abdulrahman Abdou (Qatar)."
+ },
+ {
+  "id": "press-20150118-asian-cup-2015-uzbekistan-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-18",
+  "effective": "2015-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150118-asian-cup-2015-uzbekistan-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-18: Uzbekistan 3-1 Saudi Arabia. Group B. Goals: Uzbekistan: Rashidov 2', 78', Shodiev 71'; Saudi Arabia: Al-Sahlawi 60' (pen.). Melbourne Rectangular Stadium, Melbourne. Att. 10,871. Ref. Ben Williams (Australia)."
+ },
+ {
+  "id": "press-20150119-afcon-2015-algeria-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-19",
+  "effective": "2015-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150119-afcon-2015-algeria-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-19: Algeria 3-1 South Africa. Group C. Goals: Algeria: Hlatshwayo 67' (o.g.), Ghoulam 72', Slimani 83'; South Africa: Phala 51'. Estadio de Mongomo, Mongomo. Att. 12,788. Ref. Noumandiez Doué (Ivory Coast)."
+ },
+ {
+  "id": "press-20150119-afcon-2015-ghana-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-19",
+  "effective": "2015-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150119-afcon-2015-ghana-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-19: Ghana 1-2 Senegal. Group C. Goals: Ghana: A. Ayew 14' (pen.); Senegal: Diouf 58', Sow 90+3'. Estadio de Mongomo, Mongomo. Att. 13,569. Ref. Bernard Camille (Seychelles)."
+ },
+ {
+  "id": "press-20150119-asian-cup-2015-iran-united-arab-emirates",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-19",
+  "effective": "2015-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150119-asian-cup-2015-iran-united-arab-emirates",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-19: Iran 1-0 United Arab Emirates. Group C. Goals: Iran: Ghoochannejhad 90+1'. Brisbane Stadium, Brisbane. Att. 11,394. Ref. Ryuji Sato (Japan)."
+ },
+ {
+  "id": "press-20150119-asian-cup-2015-qatar-bahrain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-19",
+  "effective": "2015-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150119-asian-cup-2015-qatar-bahrain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-19: Qatar 1-2 Bahrain. Group C. Goals: Qatar: Al-Haydos 68'; Bahrain: Saeed 34'; Ahmed 82'. Stadium Australia, Sydney. Att. 4,841. Ref. Abdullah Al Hilali (Oman)."
+ },
+ {
+  "id": "press-20150120-afcon-2015-ivory-coast-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-20",
+  "effective": "2015-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guinea",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150120-afcon-2015-ivory-coast-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-20: Ivory Coast 1-1 Guinea. Group D. Goals: Ivory Coast: Doumbia 72'; Guinea: M. Yattara 36'. Estadio de Malabo, Malabo. Att. 14,875. Ref. Mehdi Abid Charef (Algeria)."
+ },
+ {
+  "id": "press-20150120-afcon-2015-mali-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-20",
+  "effective": "2015-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150120-afcon-2015-mali-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-20: Mali 1-1 Cameroon. Group D. Goals: Mali: S. Yatabaré 71'; Cameroon: Oyongo 84'. Estadio de Malabo, Malabo. Att. 15,000. Ref. Janny Sikazwe (Zambia)."
+ },
+ {
+  "id": "press-20150120-asian-cup-2015-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-20",
+  "effective": "2015-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "bahrain",
+    "china",
+    "iran",
+    "iraq",
+    "japan",
+    "jordan",
+    "kuwait",
+    "north-korea",
+    "oman",
+    "palestine",
+    "qatar",
+    "saudi-arabia",
+    "south-korea",
+    "united-arab-emirates",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150120-asian-cup-2015-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia) group tables as printed. Group A: South Korea 9 pts (3-0), Australia 6 (8-2), Oman 3 (1-5), Kuwait 0 (1-6). Group B: China 9 (5-2), Uzbekistan 6 (5-3), Saudi Arabia 3 (5-5), North Korea 0 (2-7). Group C: Iran 9 (4-0), UAE 6 (6-3), Bahrain 3 (3-5), Qatar 0 (2-7). Group D: Japan 9 (7-0), Iraq 6 (3-1), Jordan 3 (5-4), Palestine 0 (1-11)."
+ },
+ {
+  "id": "press-20150120-asian-cup-2015-iraq-palestine",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-20",
+  "effective": "2015-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "palestine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150120-asian-cup-2015-iraq-palestine",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-20: Iraq 2-0 Palestine. Group D. Goals: Iraq: Mahmoud 48'; Yasin 88'. Canberra Stadium, Canberra. Att. 10,235. Ref. Mohammed Abdulla Hassan Mohamed (UAE)."
+ },
+ {
+  "id": "press-20150120-asian-cup-2015-japan-jordan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-20",
+  "effective": "2015-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "jordan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150120-asian-cup-2015-japan-jordan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-20: Japan 2-0 Jordan. Group D. Goals: Japan: Honda 24'; Kagawa 82'. Melbourne Rectangular Stadium, Melbourne. Att. 25,016. Ref. Ravshan Irmatov (Uzbekistan)."
+ },
+ {
+  "id": "press-20150121-afcon-2015-equatorial-guinea-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-21",
+  "effective": "2015-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "equatorial-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150121-afcon-2015-equatorial-guinea-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-21: Equatorial Guinea 0-0 Burkina Faso. Group A. No goals. Estadio de Bata, Bata. Att. 39,867. Ref. Sidi Alioum (Cameroon)."
+ },
+ {
+  "id": "press-20150121-afcon-2015-gabon-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-21",
+  "effective": "2015-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "gabon",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150121-afcon-2015-gabon-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-21: Gabon 0-1 Congo. Group A. Goals: Congo: Oniangué 48'. Estadio de Bata, Bata. Att. 34,782. Ref. Victor Gomes (South Africa)."
+ },
+ {
+  "id": "press-20150122-afcon-2015-cape-verde-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-22",
+  "effective": "2015-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cape-verde",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150122-afcon-2015-cape-verde-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-22: Cape Verde 0-0 DR Congo. Group B. No goals. Estadio de Ebibeyin, Ebibeyin. Att. 7,680. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20150122-afcon-2015-zambia-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-22",
+  "effective": "2015-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150122-afcon-2015-zambia-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-22: Zambia 1-2 Tunisia. Group B. Goals: Zambia: Mayuka 60'; Tunisia: Akaïchi 70', Chikhaoui 89'. Estadio de Ebibeyin, Ebibeyin. Att. 8,000. Ref. Aboubacar Mario Bangoura (Guinea)."
+ },
+ {
+  "id": "press-20150122-asian-cup-2015-china-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-22",
+  "effective": "2015-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150122-asian-cup-2015-china-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-22: China 0-2 Australia. Quarter-final. Goals: Australia: Cahill 48', 65'. Brisbane Stadium, Brisbane. Att. 46,067. Ref. Kim Jong-hyeok (South Korea)."
+ },
+ {
+  "id": "press-20150122-asian-cup-2015-south-korea-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-22",
+  "effective": "2015-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150122-asian-cup-2015-south-korea-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-22: South Korea 2-0 (a.e.t.) Uzbekistan. Quarter-final. Goals: South Korea: Son Heung-min 104', 119'. AAMI Park, Melbourne. Att. 23,381. Ref. Fahad Al-Mirdasi (Saudi Arabia)."
+ },
+ {
+  "id": "press-20150123-afcon-2015-ghana-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-23",
+  "effective": "2015-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150123-afcon-2015-ghana-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-23: Ghana 1-0 Algeria. Group C. Goals: Ghana: Gyan 90+2'. Estadio de Mongomo, Mongomo. Att. 12,387. Ref. Koman Coulibaly (Mali)."
+ },
+ {
+  "id": "press-20150123-afcon-2015-south-africa-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-23",
+  "effective": "2015-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150123-afcon-2015-south-africa-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-23: South Africa 1-1 Senegal. Group C. Goals: South Africa: Manyisa 47'; Senegal: Mbodj 60'. Estadio de Mongomo, Mongomo. Att. 13,674. Ref. Ali Lemghaifry (Mauritania)."
+ },
+ {
+  "id": "press-20150123-asian-cup-2015-iran-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-23",
+  "effective": "2015-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150123-asian-cup-2015-iran-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-23: Iran 3-3 (a.e.t.; Iraq won on penalties, printed 6-7) Iraq. Quarter-final. Goals: Iran: Azmoun 24'; Pouraliganji 103'; Ghoochannejhad 119'; Iraq: Yasin 56'; Mahmoud 93'; Ismail 116' (pen.). Canberra Stadium, Canberra. Att. 18,921. Ref. Ben Williams (Australia)."
+ },
+ {
+  "id": "press-20150123-asian-cup-2015-japan-united-arab-emirates",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-23",
+  "effective": "2015-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150123-asian-cup-2015-japan-united-arab-emirates",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-23: Japan 1-1 (a.e.t.; UAE won 5-4 on penalties) United Arab Emirates. Quarter-final. Goals: Japan: Shibasaki 81'; UAE: Mabkhout 7'. Stadium Australia, Sydney. Att. 19,094. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20150124-afcon-2015-cameroon-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-24",
+  "effective": "2015-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150124-afcon-2015-cameroon-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-24: Cameroon 1-1 Guinea. Group D. Goals: Cameroon: Moukandjo 13'; Guinea: Traoré 42'. Estadio de Malabo, Malabo. Att. 15,000. Ref. Tessema Bamlak (Ethiopia)."
+ },
+ {
+  "id": "press-20150124-afcon-2015-ivory-coast-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-24",
+  "effective": "2015-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150124-afcon-2015-ivory-coast-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-24: Ivory Coast 1-1 Mali. Group D. Goals: Ivory Coast: Gradel 86'; Mali: Sako 7'. Estadio de Malabo, Malabo. Att. 14,890. Ref. Bouchaïb El Ahrach (Morocco)."
+ },
+ {
+  "id": "press-20150125-afcon-2015-congo-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-25",
+  "effective": "2015-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150125-afcon-2015-congo-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-25: Congo 2-1 Burkina Faso. Group A. Goals: Congo: Bifouma 51', Ondama 87'; Burkina Faso: Bancé 86'. Estadio de Ebibeyin, Ebibeyin. Att. 7,945. Ref. Joseph Lamptey (Ghana)."
+ },
+ {
+  "id": "press-20150125-afcon-2015-gabon-equatorial-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-25",
+  "effective": "2015-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "equatorial-guinea",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150125-afcon-2015-gabon-equatorial-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-25: Gabon 0-2 Equatorial Guinea. Group A. Goals: Equatorial Guinea: Balboa 55' (pen.), Ibán 85'. Estadio de Bata, Bata. Att. 39,230. Ref. Noumandiez Doué (Ivory Coast)."
+ },
+ {
+  "id": "press-20150126-afcon-2015-cape-verde-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-26",
+  "effective": "2015-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cape-verde",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150126-afcon-2015-cape-verde-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-26: Cape Verde 0-0 Zambia. Group B. No goals. Estadio de Ebibeyin, Ebibeyin. Att. 7,950. Ref. Sidi Alioum (Cameroon)."
+ },
+ {
+  "id": "press-20150126-afcon-2015-dr-congo-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-26",
+  "effective": "2015-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150126-afcon-2015-dr-congo-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-26: DR Congo 1-1 Tunisia. Group B. Goals: DR Congo: Bokila 66'; Tunisia: Akaïchi 31'. Estadio de Bata, Bata. Att. 11,463. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20150126-asian-cup-2015-south-korea-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-26",
+  "effective": "2015-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150126-asian-cup-2015-south-korea-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-26: South Korea 2-0 Iraq. Semi-final. Goals: South Korea: Lee Jeong-hyeop 20'; Kim Young-gwon 50'. Stadium Australia, Sydney. Att. 36,053. Ref. Ryuji Sato (Japan)."
+ },
+ {
+  "id": "press-20150127-afcon-2015-senegal-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-27",
+  "effective": "2015-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150127-afcon-2015-senegal-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-27: Senegal 0-2 Algeria. Group C. Goals: Algeria: Mahrez 11', Bentaleb 82'. Estadio de Malabo, Malabo. Att. 14,549. Ref. Rajindraparsad Seechurn (Mauritius)."
+ },
+ {
+  "id": "press-20150127-afcon-2015-south-africa-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-27",
+  "effective": "2015-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150127-afcon-2015-south-africa-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-27: South Africa 1-2 Ghana. Group C. Goals: South Africa: Masango 17'; Ghana: Boye 73', A. Ayew 83'. Estadio de Mongomo, Mongomo. Att. 13,670. Ref. Hamada Nampiandraza (Madagascar)."
+ },
+ {
+  "id": "press-20150127-asian-cup-2015-australia-united-arab-emirates",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-27",
+  "effective": "2015-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150127-asian-cup-2015-australia-united-arab-emirates",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-27: Australia 2-0 United Arab Emirates. Semi-final. Goals: Australia: Sainsbury 3'; Davidson 14'. Newcastle Stadium, Newcastle. Att. 21,079. Ref. Ravshan Irmatov (Uzbekistan)."
+ },
+ {
+  "id": "press-20150128-afcon-2015-cameroon-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-28",
+  "effective": "2015-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150128-afcon-2015-cameroon-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-28: Cameroon 0-1 Ivory Coast. Group D. Goals: Ivory Coast: Gradel 35'. Estadio de Malabo, Malabo. Att. 15,230. Ref. Eric Otogo-Castane (Gabon)."
+ },
+ {
+  "id": "press-20150128-afcon-2015-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-28",
+  "effective": "2015-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "burkina-faso",
+    "cameroon",
+    "cape-verde",
+    "democratic-republic-of-the-congo",
+    "equatorial-guinea",
+    "gabon",
+    "ghana",
+    "guinea",
+    "ivory-coast",
+    "mali",
+    "republic-of-the-congo",
+    "senegal",
+    "south-africa",
+    "tunisia",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150128-afcon-2015-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea) group tables as printed. Group A: Congo 7 pts (4-2), Equatorial Guinea 5 (3-1), Gabon 3 (2-3), Burkina Faso 1 (1-4). Group B: Tunisia 5 (4-3), DR Congo 3 (2-2), Cape Verde 3 (1-1), Zambia 2 (2-3). Group C: Ghana 6 (4-3), Algeria 6 (5-2), Senegal 4 (3-4), South Africa 1 (3-6). Group D: Ivory Coast 5 (3-2), Guinea 3 (3-3), Mali 3 (3-3), Cameroon 2 (2-3). Top four: Ivory Coast, Ghana, DR Congo, Equatorial Guinea."
+ },
+ {
+  "id": "press-20150128-afcon-2015-guinea-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-28",
+  "effective": "2015-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guinea",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150128-afcon-2015-guinea-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-28: Guinea 1-1 Mali. Group D. Goals: Guinea: Constant 15' (pen.); Mali: Maïga 47'. Estadio de Mongomo, Mongomo. Att. 13,470. Ref. Mohamed Said Kordi (Tunisia)."
+ },
+ {
+  "id": "press-20150130-asian-cup-2015-iraq-united-arab-emirates",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-30",
+  "effective": "2015-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150130-asian-cup-2015-iraq-united-arab-emirates",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-30: Iraq 2-3 United Arab Emirates. Third place play-off. Goals: Iraq: Salem 28'; Kalaf 42'; UAE: Khalil 16', 51'; Mabkhout 57' (pen.). Newcastle Stadium, Newcastle. Att. 12,829. Ref. Nawaf Shukralla (Bahrain)."
+ },
+ {
+  "id": "press-20150131-afcon-2015-congo-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-31",
+  "effective": "2015-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150131-afcon-2015-congo-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-31: Congo 2-4 DR Congo. Quarter-final. Goals: Congo: Doré 55', Bifouma 62'; DR Congo: Mbokani 65', 90+1', Bokila 75', Kimwaki 81'. Estadio de Bata, Bata. Att. 31,670. Ref. Bernard Camille (Seychelles)."
+ },
+ {
+  "id": "press-20150131-afcon-2015-tunisia-equatorial-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-31",
+  "effective": "2015-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "equatorial-guinea",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150131-afcon-2015-tunisia-equatorial-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-01-31: Tunisia 1-2 (a.e.t.) Equatorial Guinea. Quarter-final. Goals: Tunisia: Akaïchi 70'; Equatorial Guinea: Balboa 90+3' (pen.), 102'. Estadio de Bata, Bata. Att. 41,000. Ref. Rajindraparsad Seechurn (Mauritius)."
+ },
+ {
+  "id": "press-20150131-asian-cup-2015-south-korea-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-01-31",
+  "effective": "2015-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150131-asian-cup-2015-south-korea-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Asian_Cup"
+  ],
+  "notes": "R-302: AFC Asian Cup 2015 (Australia), 2015-01-31: South Korea 1-2 (a.e.t.) Australia. Final. Goals: South Korea: Son Heung-min 90+1'; Australia: Luongo 45'; Troisi 105'. Stadium Australia, Sydney. Att. 76,385. Ref. Alireza Faghani (Iran). Australia champions (hosts), South Korea runners-up, UAE third, Iraq fourth. Starting XIs and cards not printed in the sections read (gap)."
+ },
+ {
+  "id": "press-20150201-afcon-2015-ghana-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-01",
+  "effective": "2015-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150201-afcon-2015-ghana-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-01: Ghana 3-0 Guinea. Quarter-final. Goals: Ghana: Atsu 4', 61', Appiah 44'. Estadio de Malabo, Malabo. Att. 14,500. Ref. Janny Sikazwe (Zambia)."
+ },
+ {
+  "id": "press-20150201-afcon-2015-ivory-coast-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-01",
+  "effective": "2015-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150201-afcon-2015-ivory-coast-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-01: Ivory Coast 3-1 Algeria. Quarter-final. Goals: Ivory Coast: Bony 26', 68', Gervinho 90+4'; Algeria: Soudani 51'. Estadio de Malabo, Malabo. Att. 15,000. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20150204-afcon-2015-dr-congo-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-04",
+  "effective": "2015-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150204-afcon-2015-dr-congo-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-04: DR Congo 1-3 Ivory Coast. Semi-final. Goals: DR Congo: Mbokani 24' (pen.); Ivory Coast: Y. Touré 20', Gervinho 41', Kanon 68'. Estadio de Bata, Bata. Att. 30,000. Ref. Néant Alioum (Cameroon) as printed."
+ },
+ {
+  "id": "press-20150205-afcon-2015-ghana-equatorial-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-05",
+  "effective": "2015-02-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "equatorial-guinea",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150205-afcon-2015-ghana-equatorial-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-05: Ghana 3-0 Equatorial Guinea. Semi-final. Goals: Ghana: J. Ayew 42' (pen.), Wakaso 45+1', A. Ayew 75'. Estadio de Malabo, Malabo. Att. 15,250. Ref. Eric Otogo-Castane (Gabon)."
+ },
+ {
+  "id": "press-20150207-afcon-2015-dr-congo-equatorial-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-07",
+  "effective": "2015-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "equatorial-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150207-afcon-2015-dr-congo-equatorial-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-07: DR Congo 0-0 (a.e.t.; DR Congo won 4-2 on penalties) Equatorial Guinea. Third place play-off. No goalscorers printed. Estadio de Malabo, Malabo. Attendance not printed. Ref. Gehad Grisha (Egypt)."
+ },
+ {
+  "id": "press-20150208-afcon-2015-ivory-coast-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-02-08",
+  "effective": "2015-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150208-afcon-2015-ivory-coast-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-08: Ivory Coast 0-0 (a.e.t.; Ivory Coast won 9-8 on penalties) Ghana. Final. No goalscorers printed. Estadio de Bata, Bata. Att. 32,857. Ref. Bakary Gassama (Gambia). Ivory Coast champions, Ghana runners-up, DR Congo third, Equatorial Guinea fourth. Line-ups and cards not read (gap)."
+ },
+ {
+  "id": "press-20150501-israeli-premier-league-2014-15-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-01",
+  "effective": "2015-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150501-israeli-premier-league-2014-15-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2014-15 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches, as printed): 1 Maccabi Tel Aviv 17-5-4 (W-D-L), GF 53 GA 20, 54 pts; 2 Hapoel Be'er Sheva 14-7-5 (W-D-L), GF 47 GA 24, 49 pts; 3 Ironi Kiryat Shmona 13-8-5 (W-D-L), GF 40 GA 27, 47 pts; 4 Beitar Jerusalem 10-10-6 (W-D-L), GF 38 GA 29, 40 pts; 5 Maccabi Petah Tikva 10-9-7 (W-D-L), GF 28 GA 30, 39 pts; 6 Maccabi Haifa 11-4-11 (W-D-L), GF 38 GA 29, 37 pts; 7 Hapoel Ra'anana 9-7-10 (W-D-L), GF 24 GA 23, 34 pts; 8 Maccabi Netanya 9-6-11 (W-D-L), GF 37 GA 45, 33 pts; 9 Bnei Sakhnin 7-9-10 (W-D-L), GF 32 GA 37, 30 pts; 10 Hapoel Tel Aviv 8-7-11 (W-D-L), GF 27 GA 33, 29 pts; 11 F.C. Ashdod 6-9-11 (W-D-L), GF 29 GA 41, 27 pts; 12 Hapoel Haifa 7-5-14 (W-D-L), GF 20 GA 41, 26 pts; 13 Hapoel Petah Tikva 5-8-13 (W-D-L), GF 28 GA 43, 23 pts; 14 Hapoel Acre 4-10-12 (W-D-L), GF 20 GA 39, 22 pts. Championship round, first three rows only (36 matches; the rest was cut off in the read): 1 Maccabi Tel Aviv 21-9-6 (W-D-L), GF 67 GA 32, 72 pts; 2 Ironi Kiryat Shmona 18-10-8 (W-D-L), GF 53 GA 38, 64 pts; 3 Hapoel Be'er Sheva 17-11-8 (W-D-L), GF 63 GA 40, 62 pts. Points as printed; the printed points do not equal 3xW+D for Maccabi Tel Aviv (computed 56, printed 54), Hapoel Tel Aviv (computed 31, printed 29). Champions: Maccabi Tel Aviv (21st title). Relegated: F.C. Ashdod and Hapoel Petah Tikva. Table notes: one point deducted from each of Maccabi Tel Aviv and Hapoel Tel Aviv; the Hapoel Tel Aviv v Maccabi Tel Aviv match was abandoned at 1-1 after supporter violence and the IFA declared it a 0-0 draw with no points awarded and closed the stands for four matches. Note: the championship-round row for Maccabi Tel Aviv prints 70 pts but the 21-9-6 record gives 72, which the printed deductions may explain; staged as printed. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
+  "id": "press-20150707-gold-cup-2015-panama-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-07",
+  "effective": "2015-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150707-gold-cup-2015-panama-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-07: Panama 1-1 Haiti. Group A. Goals: Panama: Quintero 56'; Haiti: Nazon 86'. Toyota Stadium, Frisco. Att. 22,357. Ref. Henry Bejarano (Costa Rica)."
+ },
+ {
+  "id": "press-20150707-gold-cup-2015-united-states-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-07",
+  "effective": "2015-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150707-gold-cup-2015-united-states-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-07: United States 2-1 Honduras. Group A. Goals: USA: Dempsey 25', 64'; Honduras: Discua 69'. Toyota Stadium, Frisco. Att. 22,357. Ref. César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20150708-gold-cup-2015-costa-rica-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-08",
+  "effective": "2015-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150708-gold-cup-2015-costa-rica-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-08: Costa Rica 2-2 Jamaica. Group B. Goals: Costa Rica: Miller 33', Ramírez 37'; Jamaica: McCleary 13', McAnuff 48'. StubHub Center, Carson. Att. 22,648. Ref. Fernando Guerrero (Mexico)."
+ },
+ {
+  "id": "press-20150708-gold-cup-2015-el-salvador-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-08",
+  "effective": "2015-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150708-gold-cup-2015-el-salvador-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-08: El Salvador 0-0 Canada. Group B. No goals. StubHub Center, Carson. Att. 22,648. Ref. Óscar Moncada (Honduras)."
+ },
+ {
+  "id": "press-20150709-gold-cup-2015-mexico-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-09",
+  "effective": "2015-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cuba",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150709-gold-cup-2015-mexico-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-09: Mexico 6-0 Cuba. Group C. Goals: Mexico: Peralta 17', 37', 62', Vela 23', Guardado 44', G. dos Santos 75'. Soldier Field, Chicago. Att. 54,126. Ref. Wálter Quesada (Costa Rica)."
+ },
+ {
+  "id": "press-20150709-gold-cup-2015-trinidad-and-tobago-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-09",
+  "effective": "2015-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150709-gold-cup-2015-trinidad-and-tobago-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-09: Trinidad and Tobago 3-1 Guatemala. Group C. Goals: T&T: Bateau 11', Cato 14', J. Jones 25'; Guatemala: Ruiz 62'. Soldier Field, Chicago. Att. 54,126. Ref. John Pitti (Panama)."
+ },
+ {
+  "id": "press-20150710-gold-cup-2015-honduras-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-10",
+  "effective": "2015-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150710-gold-cup-2015-honduras-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-10: Honduras 1-1 Panama. Group A. Goals: Honduras: Najar 82'; Panama: Tejada 21'. Gillette Stadium, Foxborough. Att. 46,720. Ref. Marlon Mejía (El Salvador)."
+ },
+ {
+  "id": "press-20150710-gold-cup-2015-united-states-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-10",
+  "effective": "2015-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150710-gold-cup-2015-united-states-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-10: United States 1-0 Haiti. Group A. Goals: USA: Dempsey 47'. Gillette Stadium, Foxborough. Att. 46,720. Ref. Ricardo Montero (Costa Rica)."
+ },
+ {
+  "id": "press-20150711-gold-cup-2015-costa-rica-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-11",
+  "effective": "2015-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150711-gold-cup-2015-costa-rica-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-11: Costa Rica 1-1 El Salvador. Group B. Goals: Costa Rica: Ruiz 61'; El Salvador: Corea 90+2'. BBVA Compass Stadium, Houston. Att. 22,017. Ref. Jair Marrufo (United States)."
+ },
+ {
+  "id": "press-20150711-gold-cup-2015-jamaica-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-11",
+  "effective": "2015-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150711-gold-cup-2015-jamaica-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-11: Jamaica 1-0 Canada. Group B. Goals: Jamaica: Austin 90+2'. BBVA Compass Stadium, Houston. Att. 22,017. Ref. Yadel Martínez (Cuba)."
+ },
+ {
+  "id": "press-20150712-gold-cup-2015-guatemala-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-12",
+  "effective": "2015-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150712-gold-cup-2015-guatemala-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-12: Guatemala 0-0 Mexico. Group C. No goals. University of Phoenix Stadium, Glendale. Att. 62,910. Ref. Armando Castro (Honduras)."
+ },
+ {
+  "id": "press-20150712-gold-cup-2015-trinidad-and-tobago-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-12",
+  "effective": "2015-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cuba",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150712-gold-cup-2015-trinidad-and-tobago-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-12: Trinidad and Tobago 2-0 Cuba. Group C. Goals: T&T: Bateau 17', Boucaud 42'. University of Phoenix Stadium, Glendale. Att. 62,910. Ref. David Gantar (Canada)."
+ },
+ {
+  "id": "press-20150713-gold-cup-2015-haiti-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-13",
+  "effective": "2015-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150713-gold-cup-2015-haiti-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-13: Haiti 1-0 Honduras. Group A. Goals: Haiti: Nazon 14'. Sporting Park, Kansas City. Att. 18,467. Ref. Joel Aguilar (El Salvador)."
+ },
+ {
+  "id": "press-20150713-gold-cup-2015-panama-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-13",
+  "effective": "2015-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150713-gold-cup-2015-panama-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-13: Panama 1-1 United States. Group A. Goals: Panama: Pérez 34'; USA: Bradley 55'. Sporting Park, Kansas City. Att. 18,467. Ref. Roberto García (Mexico)."
+ },
+ {
+  "id": "press-20150714-gold-cup-2015-canada-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-14",
+  "effective": "2015-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150714-gold-cup-2015-canada-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-14: Canada 0-0 Costa Rica. Group B. No goals. BMO Field, Toronto. Att. 16,674. Ref. Héctor Rodríguez (Honduras)."
+ },
+ {
+  "id": "press-20150714-gold-cup-2015-jamaica-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-14",
+  "effective": "2015-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150714-gold-cup-2015-jamaica-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-14: Jamaica 1-0 El Salvador. Group B. Goals: Jamaica: McCleary 72'. BMO Field, Toronto. Att. 16,674. Ref. Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20150715-gold-cup-2015-cuba-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-15",
+  "effective": "2015-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cuba",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150715-gold-cup-2015-cuba-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-15: Cuba 1-0 Guatemala. Group C. Goals: Cuba: Reyes 73'. Bank of America Stadium, Charlotte. Att. 55,823. Ref. Elmer Bonilla (El Salvador)."
+ },
+ {
+  "id": "press-20150715-gold-cup-2015-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-15",
+  "effective": "2015-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica",
+    "cuba",
+    "el-salvador",
+    "guatemala",
+    "haiti",
+    "honduras",
+    "jamaica",
+    "mexico",
+    "panama",
+    "trinidad-and-tobago",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150715-gold-cup-2015-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada) group tables as printed. Group A: United States 7 pts (4-2), Haiti 4 (2-2), Panama 3 (3-3), Honduras 1 (2-4). Group B: Jamaica 7 (4-2), Costa Rica 3 (3-3), El Salvador 2 (1-2), Canada 2 (0-1). Group C: Trinidad and Tobago 7 (9-5), Mexico 5 (10-4), Cuba 3 (1-8), Guatemala 1 (1-4)."
+ },
+ {
+  "id": "press-20150715-gold-cup-2015-mexico-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-15",
+  "effective": "2015-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150715-gold-cup-2015-mexico-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-15: Mexico 4-4 Trinidad and Tobago. Group C. Goals: Mexico: Aguilar 32', Vela 51', Guardado 88', K. Jones 90+1' (o.g.); T&T: Cummings 55', 67', K. Jones 58', Marshall 90+3'. Bank of America Stadium, Charlotte. Att. 55,823. Ref. Mark Geiger (United States)."
+ },
+ {
+  "id": "press-20150718-gold-cup-2015-haiti-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-18",
+  "effective": "2015-07-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150718-gold-cup-2015-haiti-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-18: Haiti 0-1 Jamaica. Quarter-final. Goals: Jamaica: Barnes 7'. M&T Bank Stadium, Baltimore. Att. 37,994. Ref. César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20150718-gold-cup-2015-united-states-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-18",
+  "effective": "2015-07-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cuba",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150718-gold-cup-2015-united-states-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-18: United States 6-0 Cuba. Quarter-final. Goals: USA: Dempsey 4', 64' (pen.), 78'; Zardes 15'; Jóhannsson 32'; Gonzalez 45'. M&T Bank Stadium, Baltimore. Att. 37,994. Ref. Henry Bejarano (Costa Rica)."
+ },
+ {
+  "id": "press-20150719-gold-cup-2015-mexico-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-19",
+  "effective": "2015-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150719-gold-cup-2015-mexico-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-19: Mexico 1-0 (a.e.t.) Costa Rica. Quarter-final. Goals: Mexico: Guardado 120+4' (pen.). MetLife Stadium, East Rutherford. Att. 74,187. Ref. Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20150719-gold-cup-2015-trinidad-and-tobago-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-19",
+  "effective": "2015-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150719-gold-cup-2015-trinidad-and-tobago-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-19: Trinidad and Tobago 1-1 (a.e.t.; Panama won 6-5 on penalties) Panama. Quarter-final. Goals: T&T: K. Jones 54'; Panama: Tejada 37'. MetLife Stadium, East Rutherford. Att. 74,187. Ref. Héctor Rodríguez (Honduras). Penalties printed 5-6."
+ },
+ {
+  "id": "press-20150722-gold-cup-2015-panama-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-22",
+  "effective": "2015-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150722-gold-cup-2015-panama-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-22: Panama 1-2 (a.e.t.) Mexico. Semi-final. Goals: Panama: R. Torres 57'; Mexico: Guardado 90+10' (pen.), 105+1' (pen.). Georgia Dome, Atlanta. Att. 70,511. Ref. Mark Geiger (United States)."
+ },
+ {
+  "id": "press-20150722-gold-cup-2015-united-states-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-22",
+  "effective": "2015-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150722-gold-cup-2015-united-states-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-22: United States 1-2 Jamaica. Semi-final. Goals: USA: Bradley 48'; Jamaica: Mattocks 31', Barnes 36'. Georgia Dome, Atlanta. Att. 70,511. Ref. Ricardo Montero (Costa Rica)."
+ },
+ {
+  "id": "press-20150725-gold-cup-2015-united-states-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-25",
+  "effective": "2015-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150725-gold-cup-2015-united-states-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-25: United States 1-1 (a.e.t.; Panama won 3-2 on penalties) Panama. Third place play-off. Goals: USA: Dempsey 70'; Panama: Nurse 55'. PPL Park, Chester. Att. 12,598. Ref. Óscar Moncada (Honduras). Penalties printed 2-3."
+ },
+ {
+  "id": "press-20150726-gold-cup-2015-jamaica-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-07-26",
+  "effective": "2015-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150726-gold-cup-2015-jamaica-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-26: Jamaica 1-3 Mexico. Final. Goals: Jamaica: Mattocks 79'; Mexico: Guardado 31', Corona 46', Peralta 61'. Lincoln Financial Field, Philadelphia. Att. 68,930. Ref. Joel Aguilar (El Salvador). Kick-off 20:00 EDT delayed 30 minutes as printed. Mexico champions, Jamaica runners-up, Panama third, United States fourth. Starting XIs and cards not printed in the sections read (gap)."
+ },
+ {
+  "id": "press-20151107-afc-champions-league-2015-final-first-leg-al-ahli-guangzhou-evergrande",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-07",
+  "effective": "2015-11-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151107-afc-champions-league-2015-final-first-leg-al-ahli-guangzhou-evergrande",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2015 final, first leg, 2015-11-07: Al-Ahli (Dubai) 0-0 Guangzhou Evergrande at Al-Rashid Stadium, Dubai. Att. 9,480. Ref. Kim Jong-hyeok (South Korea). Managers Cosmin Olăroiu (Al-Ahli), Luiz Felipe Scolari (Guangzhou). Al-Ahli XI: 12 Ahmed Mahmoud; 26 Abdulaziz Haikel (red 84'); 2 Salmeen Khamis; 21 Kwon Kyung-won (yellow 90+3'); 62 Abdelaziz Sanqour (off 72'); 8 Everton Ribeiro (off 90'); 88 Majed Hassan; 4 Habib Fardan; 11 Ahmed Khalil (c, off 88'); 9 Lima; 7 Ismail Al Hammadi; subs on: Walid Abbas (72'), Humaid Abdulla (88'), Oussama Assaidi (90'). Guangzhou XI: 19 Zeng Cheng; 5 Zhang Linpeng; 3 Mei Fang (yellow 80'); 6 Feng Xiaoting; 35 Li Xuepeng (off 70'); 8 Paulinho; 10 Zheng Zhi (c); 16 Huang Bowen; 11 Ricardo Goulart (off 59'); 27 Zheng Long (off 46'); 9 Elkeson (yellow 36'); subs on: Gao Lin (46'), Yu Hanchao (59'), Zou Zheng (70'). Man of the match Zheng Zhi."
+ },
+ {
+  "id": "press-20151121-afc-champions-league-2015-final-second-leg-guangzhou-evergrande-al-ahli",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-21",
+  "effective": "2015-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151121-afc-champions-league-2015-final-second-leg-guangzhou-evergrande-al-ahli",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2015 final, second leg, 2015-11-21: Guangzhou Evergrande 1-0 Al-Ahli at Tianhe Stadium, Guangzhou (1-0 on aggregate; Guangzhou champions). Goal: Elkeson 54'. Att. 42,499. Ref. Ravshan Irmatov (Uzbekistan). Guangzhou XI: 19 Zeng Cheng (off 38', Li Shuai on); 5 Zhang Linpeng; 6 Feng Xiaoting; 28 Kim Young-gwon; 25 Zou Zheng (yellow 72'); 10 Zheng Zhi (c); 8 Paulinho; 11 Ricardo Goulart (off 90+1'); 16 Huang Bowen (yellow 76'); 27 Zheng Long (off 87'); 9 Elkeson; subs on: Li Shuai (38'), Liu Jian (87'), Gao Lin (90+1'). Al-Ahli XI: 12 Ahmed Mahmoud; 62 Abdelaziz Sanqour; 2 Salmeen Khamis (red 67'); 21 Kwon Kyung-won; 5 Walid Abbas; 8 Everton Ribeiro; 88 Majed Hassan (yellow 11', off 90+3'); 4 Habib Fardan (off 65'); 9 Lima; 11 Ahmed Khalil (c, off 63'); 7 Ismail Al Hammadi; subs on: Oussama Assaidi (63'), Humaid Abbas (65'), Mohamed Sebil (90+3'). Man of the match Elkeson. The page's team labels above the line-ups are misaligned; each XI was assigned by its players and manager."
+ },
+ {
+  "id": "press-20151206-mls-2015-mls-cup-columbus-crew-portland-timbers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-06",
+  "effective": "2015-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151206-mls-2015-mls-cup-columbus-crew-portland-timbers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2015"
+  ],
+  "notes": "R-302: MLS Cup 2015, 2015-12-06 (4:00 pm EST): Columbus Crew SC 1-2 Portland Timbers at Mapfre Stadium, Columbus, Ohio. Goals: Columbus: Kei Kamara 18'; Portland: Diego Valeri 1', Rodney Wallace 7'. Att. 21,747. Ref. Jair Marrufo (assistants Peter Manikowski, Corey Parker; fourth official Chris Penso; fifth James Conlee). MVP Diego Valeri. Extra time/penalties not printed. The page's team headings sit by the kit images, so the XIs follow the match narrative and managers. Columbus (manager Gregg Berhalter; captain Michael Parkhurst) XI: GK 1 Steve Clark; 25 Harrison Afful (yellow 34'); 4 Michael Parkhurst (c); 22 Gastón Sauro; 14 Waylon Francis; 6 Tony Tchani (off 72'); 20 Wil Trapp; 13 Ethan Finlay (off 63'); 10 Federico Higuaín; 9 Justin Meram (off 78'); 23 Kei Kamara. Subs: 41 Brad Stuver; 2 Tyson Wahl; 3 Chris Klute; 11 Cedrick Mabwati (on 63'); 30 Jack McInerney (on 72'); 16 Hector Jiménez; 8 Mohammed Saeid (on 78'). Portland (manager Caleb Porter; captain Liam Ridgewell) XI: GK 12 Adam Larsen Kwarasey; 2 Alvas Powell (yellow 65'); 7 Nat Borchers; 24 Liam Ridgewell (c); 19 Jorge Villafaña; 6 Darlington Nagbe; 21 Diego Chará; 8 Diego Valeri (yellow 90+3'); 26 Lucas Melano (off 59'); 9 Fanendo Adi (off 90+1'); 22 Rodney Wallace (off 90+4'). Subs: 90 Jake Gleeson; 23 Norberto Paparatto; 20 Taylor Peay; 4 Will Johnson; 13 Jack Jewsbury (on 90+4'); 37 Maximiliano Urruti (on 90+1'); 11 Dairon Asprilla (on 59', yellow 90+3'). The 2015 playoff bracket text prints its figures without leg labels, so no playoff scores are staged (gap)."
+ },
+ {
+  "id": "press-20151206-mls-2015-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-06",
+  "effective": "2015-12-06",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151206-mls-2015-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2015 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 18-6-10 (W-D-L), GF 62 GA 43, 60 pts; 2 Columbus Crew SC 15-8-11 (W-D-L), GF 58 GA 53, 53 pts; 3 Montreal Impact 15-6-13 (W-D-L), GF 48 GA 44, 51 pts; 4 D.C. United 15-6-13 (W-D-L), GF 43 GA 45, 51 pts; 5 New England Revolution 14-8-12 (W-D-L), GF 48 GA 47, 50 pts; 6 Toronto FC 15-4-15 (W-D-L), GF 58 GA 58, 49 pts; 7 Orlando City SC 12-8-14 (W-D-L), GF 46 GA 56, 44 pts; 8 New York City FC 10-7-17 (W-D-L), GF 49 GA 58, 37 pts; 9 Philadelphia Union 10-7-17 (W-D-L), GF 42 GA 55, 37 pts; 10 Chicago Fire 8-6-20 (W-D-L), GF 43 GA 58, 30 pts. Western Conference: 1 FC Dallas 18-6-10 (W-D-L), GF 52 GA 39, 60 pts; 2 Vancouver Whitecaps FC 16-5-13 (W-D-L), GF 45 GA 36, 53 pts; 3 Portland Timbers 15-8-11 (W-D-L), GF 41 GA 39, 53 pts; 4 Seattle Sounders FC 15-6-13 (W-D-L), GF 44 GA 36, 51 pts; 5 LA Galaxy 14-9-11 (W-D-L), GF 56 GA 46, 51 pts; 6 Sporting Kansas City 14-9-11 (W-D-L), GF 48 GA 45, 51 pts; 7 San Jose Earthquakes 13-8-13 (W-D-L), GF 41 GA 39, 47 pts; 8 Houston Dynamo 11-9-14 (W-D-L), GF 42 GA 49, 42 pts; 9 Real Salt Lake 11-8-15 (W-D-L), GF 38 GA 48, 41 pts; 10 Colorado Rapids 9-10-15 (W-D-L), GF 33 GA 43, 37 pts. Points verified as 3xW+D. Supporters' Shield: New York Red Bulls (second shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
+  "id": "press-20160501-israeli-premier-league-2015-16-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-01",
+  "effective": "2016-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160501-israeli-premier-league-2015-16-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2015-16 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches): 1 Hapoel Be'er Sheva 20-4-2 (W-D-L), GF 48 GA 17, 64 pts; 2 Maccabi Tel Aviv 19-4-3 (W-D-L), GF 59 GA 20, 61 pts; 3 Beitar Jerusalem 15-6-5 (W-D-L), GF 38 GA 19, 51 pts; 4 Maccabi Haifa 10-8-8 (W-D-L), GF 33 GA 25, 38 pts; 5 Bnei Sakhnin 10-6-10 (W-D-L), GF 32 GA 25, 36 pts; 6 Hapoel Ra'anana 10-6-10 (W-D-L), GF 29 GA 31, 36 pts; 7 Bnei Yehuda 9-6-11 (W-D-L), GF 27 GA 35, 33 pts; 8 Maccabi Petah Tikva 8-6-12 (W-D-L), GF 23 GA 30, 30 pts; 9 Hapoel Kfar Saba 7-8-11 (W-D-L), GF 19 GA 31, 29 pts; 10 Hapoel Acre 8-5-13 (W-D-L), GF 18 GA 36, 29 pts; 11 Ironi Kiryat Shmona 6-10-10 (W-D-L), GF 25 GA 31, 28 pts; 12 Hapoel Tel Aviv 6-9-11 (W-D-L), GF 17 GA 31, 27 pts; 13 Hapoel Haifa 5-10-11 (W-D-L), GF 27 GA 37, 25 pts; 14 Maccabi Netanya 1-8-17 (W-D-L), GF 10 GA 37, 11 pts. Championship round, first four rows only (36 matches; rest cut off in the read): 1 Hapoel Be'er Sheva 25-8-3 (W-D-L), GF 66 GA 24, 83 pts; 2 Maccabi Tel Aviv 24-9-3 (W-D-L), GF 76 GA 24, 81 pts; 3 Beitar Jerusalem 18-6-12 (W-D-L), GF 46 GA 37, 58 pts; 4 Maccabi Haifa 14-11-11 (W-D-L), GF 45 GA 42, 53 pts. Points as printed; the printed points do not equal 3xW+D for Beitar Jerusalem (computed 60, printed 58). Champions: Hapoel Be'er Sheva (3rd title). Relegated: Hapoel Acre and Maccabi Netanya. A footnote on Beitar Jerusalem's championship-round entry was cut off (not read). Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-brazil-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-brazil-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Brazil 0-0 South Africa. Group A. No goals. Estádio Nacional Mané Garrincha, Brasília. Att. 69,389. Ref. Antonio Mateu Lahoz (Spain)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-fiji-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-fiji-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Fiji 0-8 South Korea. Group C. Goals: South Korea: Ryu Seung-woo 32', 63', 90+3'; Kwon Chang-hoon 62', 63'; Son Heung-min 72' (pen.); Suk Hyun-jun 77', 90'. Itaipava Arena Fonte Nova, Salvador. Att. 16,000. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-honduras-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-honduras-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Honduras 3-2 Algeria. Group D. Goals: Honduras: Quioto 13', Pereira 33', Lozano 79'; Algeria: Bendebka 68', Bounedjah 85'. Estádio Olímpico João Havelange, Rio de Janeiro. Att. 20,000. Ref. Sandro Ricci (Brazil)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-iraq-denmark",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-iraq-denmark",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Iraq 0-0 Denmark. Group A. No goals. Estádio Nacional Mané Garrincha, Brasília. Att. 18,000. Ref. César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-mexico-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-mexico-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Mexico 2-2 Germany. Group C. Goals: Mexico: Peralta 52', Pizarro 60'; Germany: Gnabry 58', Ginter 78'. Itaipava Arena Fonte Nova, Salvador. Att. 16,500. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-nigeria-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-nigeria-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Nigeria 5-4 Japan. Group B. Goals: Nigeria: Sadiq 6', Etebo 10', 42', 52' (pen.), 66'; Japan: Koroki 9' (pen.), Minamino 12', Asano 70', Suzuki 90+5'. Arena da Amazônia, Manaus. Att. 29,996. Ref. Clément Turpin (France)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-portugal-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-portugal-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Portugal 2-0 Argentina. Group D. Goals: Portugal: Paciência 66', Pité 84'. Estádio Olímpico João Havelange, Rio de Janeiro. Att. 37,407. Ref. Walter López Castellanos (Guatemala)."
+ },
+ {
+  "id": "press-20160804-olympics-2016-men-sweden-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-04",
+  "effective": "2016-08-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160804-olympics-2016-men-sweden-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-04: Sweden 2-2 Colombia. Group B. Goals: Sweden: Ishak 43', Ajdarević 62'; Colombia: Gutiérrez 17', Pabón 75' (pen.). Arena da Amazônia, Manaus. Att. 29,996. Ref. Fahad Al-Mirdasi (Saudi Arabia)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-argentina-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-argentina-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Argentina 2-1 Algeria. Group D. Goals: Argentina: Correa 47', Calleri 70'; Algeria: Bendebka 64'. Estádio Olímpico João Havelange, Rio de Janeiro. Att. 37,450. Ref. Cüneyt Çakır (Turkey)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-brazil-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-brazil-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Brazil 0-0 Iraq. Group A. No goals. Estádio Nacional Mané Garrincha, Brasília. Att. 65,829. Ref. Ovidiu Hațegan (Romania)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-denmark-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-denmark-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Denmark 1-0 South Africa. Group A. Goals: Denmark: Skov 69'. Estádio Nacional Mané Garrincha, Brasília. Att. 32,314. Ref. Ryuji Sato (Japan)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-fiji-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-fiji-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Fiji 1-5 Mexico. Group C. Goals: Fiji: Krishna 10'; Mexico: Gutiérrez 48', 55', 58', 73'; Salcedo 67'. Itaipava Arena Fonte Nova, Salvador. Att. 11,200. Ref. Gehad Grisha (Egypt)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-germany-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-germany-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Germany 3-3 South Korea. Group C. Goals: Germany: Gnabry 33', 90+2'; Selke 55'; South Korea: Hwang Hee-chan 25', Son Heung-min 57', Suk Hyun-jun 87'. Itaipava Arena Fonte Nova, Salvador. Att. 17,121. Ref. Néstor Pitana (Argentina)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-honduras-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-honduras-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Honduras 1-2 Portugal. Group D. Goals: Honduras: Elis 1'; Portugal: Figueiredo 21', Paciência 36'. Estádio Olímpico João Havelange, Rio de Janeiro. Att. 32,928. Ref. Roddy Zambrano (Ecuador)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-japan-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-japan-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Japan 2-2 Colombia. Group B. Goals: Japan: Asano 67', Nakajima 74'; Colombia: Gutiérrez 59', Fujiharu 65' (o.g.). Arena da Amazônia, Manaus. Att. 26,603. Ref. Sergei Karasev (Russia)."
+ },
+ {
+  "id": "press-20160807-olympics-2016-men-sweden-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-07",
+  "effective": "2016-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160807-olympics-2016-men-sweden-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-07: Sweden 0-1 Nigeria. Group B. Goals: Nigeria: Sadiq 40'. Arena da Amazônia, Manaus. Att. 23,892. Ref. Matthew Conger (New Zealand)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-algeria-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-algeria-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Algeria 1-1 Portugal. Group D. Goals: Algeria: Benkablia 30'; Portugal: Paciência 25' (pen.). Mineirão, Belo Horizonte. Att. 13,787. Ref. Matthew Conger (New Zealand)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-argentina-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-argentina-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Argentina 1-1 Honduras. Group D. Goals: Argentina: Martínez 90+3'; Honduras: Lozano 75' (pen.). Estádio Nacional Mané Garrincha, Brasília. Att. 16,029. Ref. Antonio Mateu Lahoz (Spain)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-colombia-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-colombia-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Colombia 2-0 Nigeria. Group B. Goals: Colombia: Gutiérrez 4', Pabón 63' (pen.). Arena Corinthians, São Paulo. Att. 36,702. Ref. César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-denmark-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-denmark-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Denmark 0-4 Brazil. Group A. Goals: Brazil: Gabriel 26', 80'; Jesus 40'; Luan Vieira 50'. Itaipava Arena Fonte Nova, Salvador. Att. 41,067. Ref. Alireza Faghani (Iran)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-germany-fiji",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-germany-fiji",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Germany 10-0 Fiji. Group C. Goals: Germany: Gnabry 8', 45'; Petersen 14', 33', 40', 63' (pen.), 70'; Meyer 30', 49', 52'. Mineirão, Belo Horizonte. Att. 16,521. Ref. Fahad Al-Mirdasi (Saudi Arabia)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "argentina",
+    "brazil",
+    "colombia",
+    "denmark",
+    "fiji",
+    "germany",
+    "honduras",
+    "iraq",
+    "japan",
+    "mexico",
+    "nigeria",
+    "portugal",
+    "south-africa",
+    "south-korea",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football group tables as printed. Group A: Brazil 5 (4-0), Denmark 4 (1-4), Iraq 3 (1-1), South Africa 2 (1-2). Group B: Nigeria 6 (6-6), Colombia 5 (6-4), Japan 4 (7-7), Sweden 1 (2-4). Group C: South Korea 7 (12-3), Germany 5 (15-5), Mexico 4 (7-4), Fiji 0 (1-23). Group D: Portugal 7 (5-2), Honduras 4 (5-5), Argentina 4 (3-4), Algeria 1 (4-6). Medals: gold Brazil, silver Germany, bronze Nigeria, fourth Honduras."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-japan-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-japan-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: Japan 1-0 Sweden. Group B. Goals: Japan: Yajima 65'. Itaipava Arena Fonte Nova, Salvador. Att. 17,821. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-south-africa-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-south-africa-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: South Africa 1-1 Iraq. Group A. Goals: South Africa: Motupa 6'; Iraq: Abdul-Amir 14'. Arena Corinthians, São Paulo. Att. 37,742. Ref. Roddy Zambrano (Ecuador)."
+ },
+ {
+  "id": "press-20160810-olympics-2016-men-south-korea-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-10",
+  "effective": "2016-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160810-olympics-2016-men-south-korea-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-10: South Korea 1-0 Mexico. Group C. Goals: South Korea: Kwon Chang-hoon 73'. Estádio Nacional Mané Garrincha, Brasília. Att. 19,332. Ref. Clément Turpin (France)."
+ },
+ {
+  "id": "press-20160813-olympics-2016-men-brazil-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-13",
+  "effective": "2016-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160813-olympics-2016-men-brazil-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-13: Brazil 2-0 Colombia. Quarter-final. Goals: Brazil: Neymar 12', Luan Vieira 83'. Arena Corinthians, São Paulo. Att. 41,560. Ref. Cüneyt Çakır (Turkey)."
+ },
+ {
+  "id": "press-20160813-olympics-2016-men-nigeria-denmark",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-13",
+  "effective": "2016-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160813-olympics-2016-men-nigeria-denmark",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-13: Nigeria 2-0 Denmark. Quarter-final. Goals: Nigeria: Mikel 15', Umar 59'. Itaipava Arena Fonte Nova, Salvador. Att. 30,307. Ref. Sandro Ricci (Brazil)."
+ },
+ {
+  "id": "press-20160813-olympics-2016-men-portugal-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-13",
+  "effective": "2016-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160813-olympics-2016-men-portugal-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-13: Portugal 0-4 Germany. Quarter-final. Goals: Germany: Gnabry 45+1', Ginter 57', Selke 75', Max 87'. Estádio Nacional Mané Garrincha, Brasília. Att. 55,412. Ref. Walter López Castellanos (Guatemala)."
+ },
+ {
+  "id": "press-20160813-olympics-2016-men-south-korea-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-13",
+  "effective": "2016-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160813-olympics-2016-men-south-korea-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-13: South Korea 0-1 Honduras. Quarter-final. Goals: Honduras: Elis 59'. Mineirão, Belo Horizonte. Att. 36,704. Ref. Gehad Grisha (Egypt)."
+ },
+ {
+  "id": "press-20160817-olympics-2016-men-brazil-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-17",
+  "effective": "2016-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160817-olympics-2016-men-brazil-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-17: Brazil 6-0 Honduras. Semi-final. Goals: Brazil: Neymar 1', 90+1' (pen.), Gabriel Jesus 26', 35', Marquinhos 51', Luan Vieira 79'. Maracanã Stadium, Rio de Janeiro. Att. 52,457. Ref. Ovidiu Hațegan (Romania)."
+ },
+ {
+  "id": "press-20160817-olympics-2016-men-nigeria-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-17",
+  "effective": "2016-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160817-olympics-2016-men-nigeria-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-17: Nigeria 0-2 Germany. Semi-final. Goals: Germany: Klostermann 9', Petersen 89'. Arena Corinthians, São Paulo. Att. 35,562. Ref. Néstor Pitana (Argentina)."
+ },
+ {
+  "id": "press-20160820-olympics-2016-men-brazil-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-20",
+  "effective": "2016-08-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160820-olympics-2016-men-brazil-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-20: Brazil 1-1 (a.e.t.; Brazil won 5-4 on penalties) Germany. Gold medal match. Goals: Brazil: Neymar 27'; Germany: Meyer 59'. Maracanã Stadium, Rio de Janeiro. Att. 63,707. Ref. Alireza Faghani (Iran). Penalty shoot-out as printed: Brazil: Renato Augusto, Marquinhos, Rafinha, Luan Vieira, Neymar all scored; Germany: Ginter, Gnabry, Brandt, Süle scored, Petersen missed. Brazil won gold, Germany silver. Starting XIs, substitutions, cards, captains and managers are not printed on the English tournament page (gap; squads are staged instead)."
+ },
+ {
+  "id": "press-20160820-olympics-2016-men-honduras-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-08-20",
+  "effective": "2016-08-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160820-olympics-2016-men-honduras-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-20: Honduras 2-3 Nigeria. Bronze medal match. Goals: Honduras: Lozano 71', Pereira 86'; Nigeria: Sadiq 34', 56', Umar 49'. Mineirão, Belo Horizonte. Att. 9,091. Ref. Sandro Ricci (Brazil). Nigeria won bronze, Honduras fourth."
+ },
+ {
+  "id": "press-20161119-afc-champions-league-2016-final-first-leg-jeonbuk-hyundai-motors-al-ain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-11-19",
+  "effective": "2016-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161119-afc-champions-league-2016-final-first-leg-jeonbuk-hyundai-motors-al-ain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2016 final, first leg, 2016-11-19: Jeonbuk Hyundai Motors 2-1 Al-Ain at Jeonju World Cup Stadium. Goals: Jeonbuk: Leonardo 70', 77' (pen.); Al-Ain: Danilo Asprilla 63'. Att. 36,158. Ref. Ahmed Al-Kaf (Oman). Jeonbuk (manager Choi Kang-hee) XI: 1 Kwon Sun-tae (c); 27 Kim Chang-soo; 15 Lim Jong-eun; 3 Kim Hyung-il (yellow 42'); 19 Park Won-jae; 25 Choi Chul-soon; 11 Ricardo Lopes; 13 Kim Bo-kyung (off 64'); 17 Lee Jae-sung; 10 Leonardo; 99 Kim Shin-wook (off 81'); subs on: 20 Lee Dong-gook (64'), 81 Edu (81'). Al-Ain (manager Zlatko Dalić as printed) XI: 17 Khalid Eisa; 5 Ismail Ahmed; 19 Mohanad Salem (yellow 76'); 21 Fawzi Fayez; 50 Mohammed Fayez; 7 Caio; 10 Omar Abdulrahman (c); 13 Ahmed Barman; 16 Mohamed Abdulrahman (off 77'); 29 Lee Myung-joo; 70 Danilo Asprilla (yellow 69', off 90+3'); subs on: 9 Dyanfres Douglas (77'), 18 Ibrahim Diaky (90+3'). Man of the match Leonardo. Team headings on the page are misaligned; XIs assigned by scorers and players."
+ },
+ {
+  "id": "press-20161126-afc-champions-league-2016-final-second-leg-al-ain-jeonbuk-hyundai-motors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-11-26",
+  "effective": "2016-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161126-afc-champions-league-2016-final-second-leg-al-ain-jeonbuk-hyundai-motors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2016 final, second leg, 2016-11-26: Al-Ain 1-1 Jeonbuk Hyundai Motors at Hazza Bin Zayed Stadium, Al Ain (Jeonbuk won 3-2 on aggregate). Goals: Al-Ain: Lee Myung-joo 34'; Jeonbuk: Han Kyo-won 30'. Att. 23,239. Ref. Ryuji Sato (Japan). Al-Ain XI: 17 Khalid Eisa; 5 Ismail Ahmed; 19 Mohanad Salem (yellow 60', off 86'); 21 Fawzi Fayez; 50 Mohammed Fayez (off 71'); 7 Caio; 10 Omar Abdulrahman (c, yellow 90'); 13 Ahmed Barman; 29 Lee Myung-joo; 70 Danilo Asprilla; 9 Dyanfres Douglas (off 78'); subs on: 16 Mohamed Abdulrahman (71'), 18 Ibrahim Diaky (78'), 4 Saeed Mosabah (86'). Jeonbuk XI: 1 Kwon Sun-tae (c, yellow 90+5'); 27 Kim Chang-soo (yellow 90+5'); 3 Kim Hyung-il; 16 Cho Sung-hwan; 19 Park Won-jae (yellow 90+3'); 25 Choi Chul-soon (yellow 65'); 11 Ricardo Lopes (off 5'); 13 Kim Bo-kyung (off 90'); 17 Lee Jae-sung; 10 Leonardo; 20 Lee Dong-gook (off 58'); subs on: 7 Han Kyo-won (5', yellow 59'), 99 Kim Shin-wook (58', yellow 67'), 81 Edu (90'). Man of the match Choi Chul-soon."
+ },
+ {
+  "id": "press-20161210-mls-2016-mls-cup-toronto-fc-seattle-sounders-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-12-10",
+  "effective": "2016-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161210-mls-2016-mls-cup-toronto-fc-seattle-sounders-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2016"
+  ],
+  "notes": "R-302: MLS Cup 2016, 2016-12-10: Toronto FC 0-0 Seattle Sounders FC after extra time; Seattle won 5-4 on penalties. BMO Field, Toronto. Att. 36,045. Ref. Alan Kelly (assistants Frank Anderson, Joe Fletcher; fourth official Allen Chapman; fifth Danny Thornberry). Managers Greg Vanney (Toronto) and Brian Schmetzer (Seattle); captains Michael Bradley and Osvaldo Alonso. Toronto XI: GK 1 Clint Irwin; 15 Eriq Zavaleta; 3 Drew Moor; 6 Nick Hagglund; 33 Steven Beitashour; 31 Armando Cooper (off 85'); 4 Michael Bradley (c, yellow 90+3'); 21 Jonathan Osorio (off 77'); 2 Justin Morrow; 17 Jozy Altidore; 10 Sebastian Giovinco (off 103'). Subs on: 7 Will Johnson (77'), 8 Benoît Cheyrou (85'), 87 Tosaint Ricketts (103'); unused 25 Alex Bono, 23 Josh Williams, 28 Mark Bloom, 9 Tsubasa Endoh. Seattle XI: GK 24 Stefan Frei; 4 Tyrone Mears; 29 Román Torres; 14 Chad Marshall (yellow 45+1'); 33 Joevin Jones (yellow 72'); 6 Osvaldo Alonso (c); 7 Cristian Roldan; 10 Nicolás Lodeiro; 8 Erik Friberg (off 66'); 13 Jordan Morris (off 108'); 16 Nelson Valdez (off 73'). Subs on: 21 Álvaro Fernández (66'), 23 Andreas Ivanschitz (73'), 3 Brad Evans (108'); unused 1 Tyler Miller, 20 Zach Scott, 91 Oniel Fisher, 9 Herculez Gomez. Shoot-out as printed: Toronto: Altidore scored, Bradley missed, Cheyrou scored, Johnson scored, Moor scored, Morrow missed; Seattle: Evans scored, Ivanschitz scored, Fernández missed, J. Jones scored, Lodeiro scored, Torres scored. Playoff results as printed: knockout round Toronto 3-1 Philadelphia; Seattle 1-0 Sporting KC (27 Oct); conference semi-finals Seattle 4-2 Dallas on aggregate (3-0, 1-2), Toronto 7-5 Montreal on aggregate (2-3 away, 5-2 a.e.t. home); conference finals Seattle 3-1 Colorado on aggregate (2-1, 1-0), Toronto v New York City 7-0 on aggregate as printed; dates not printed."
+ },
+ {
+  "id": "press-20161210-mls-2016-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-12-10",
+  "effective": "2016-12-10",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161210-mls-2016-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2016 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 16-9-9 (W-D-L), GF 61 GA 44, 57 pts; 2 New York City FC 15-9-10 (W-D-L), GF 62 GA 57, 54 pts; 3 Toronto FC 14-11-9 (W-D-L), GF 51 GA 39, 53 pts; 4 D.C. United 11-13-10 (W-D-L), GF 53 GA 47, 46 pts; 5 Montreal Impact 11-12-11 (W-D-L), GF 49 GA 53, 45 pts; 6 Philadelphia Union 11-9-14 (W-D-L), GF 52 GA 55, 42 pts; 7 New England Revolution 11-9-14 (W-D-L), GF 44 GA 54, 42 pts; 8 Orlando City SC 9-14-11 (W-D-L), GF 55 GA 60, 41 pts; 9 Columbus Crew SC 8-12-14 (W-D-L), GF 50 GA 58, 36 pts; 10 Chicago Fire 7-10-17 (W-D-L), GF 42 GA 58, 31 pts. Western Conference: 1 FC Dallas 17-9-8 (W-D-L), GF 50 GA 40, 60 pts; 2 Colorado Rapids 15-13-6 (W-D-L), GF 39 GA 32, 58 pts; 3 LA Galaxy 12-16-6 (W-D-L), GF 54 GA 39, 52 pts; 4 Seattle Sounders FC 14-6-14 (W-D-L), GF 44 GA 43, 48 pts; 5 Sporting Kansas City 13-8-13 (W-D-L), GF 42 GA 41, 47 pts; 6 Real Salt Lake 12-10-12 (W-D-L), GF 44 GA 46, 46 pts; 7 Portland Timbers 12-8-14 (W-D-L), GF 48 GA 53, 44 pts; 8 Vancouver Whitecaps FC 10-9-15 (W-D-L), GF 45 GA 52, 39 pts; 9 San Jose Earthquakes 8-14-12 (W-D-L), GF 32 GA 40, 38 pts; 10 Houston Dynamo 7-13-14 (W-D-L), GF 39 GA 45, 34 pts. Points verified as 3xW+D. Supporters' Shield: FC Dallas (first shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
+  "id": "press-20170114-afcon-2017-burkina-faso-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-14",
+  "effective": "2017-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170114-afcon-2017-burkina-faso-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-14: Burkina Faso 1-1 Cameroon. Group A. Goals (goal minutes listed as printed; the page does not label them by team): Dayo 75'; Moukandjo 35'. Stade de l'Amitié, Libreville. Ref. Janny Sikazwe (Zambia)."
+ },
+ {
+  "id": "press-20170114-afcon-2017-gabon-guinea-bissau",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-14",
+  "effective": "2017-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "gabon",
+    "guinea-bissau"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170114-afcon-2017-gabon-guinea-bissau",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-14: Gabon 1-1 Guinea-Bissau. Group A. Goals: Aubameyang 52' (Gabon); Juary 90+1' (Guinea-Bissau). Stade de l'Amitié, Libreville. Att. 39,230. Ref. Gehad Grisha (Egypt)."
+ },
+ {
+  "id": "press-20170115-afcon-2017-algeria-zimbabwe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-15",
+  "effective": "2017-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170115-afcon-2017-algeria-zimbabwe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-15: Algeria 2-2 Zimbabwe. Group B. Goals (goal minutes listed as printed; the page does not label them by team): Mahrez 12', 82'; Mahachi 17'; Mushekwi 29' (pen.). Stade de Franceville, Franceville. Ref. Bamlak Tessema Weyesa (Ethiopia)."
+ },
+ {
+  "id": "press-20170115-afcon-2017-tunisia-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-15",
+  "effective": "2017-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170115-afcon-2017-tunisia-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-15: Tunisia 0-2 Senegal. Group B. Goals: Mané 10' (pen.); Mbodji 30'. Stade de Franceville, Franceville. Ref. Sidi Alioum (Cameroon)."
+ },
+ {
+  "id": "press-20170116-afcon-2017-dr-congo-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-16",
+  "effective": "2017-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170116-afcon-2017-dr-congo-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-16: DR Congo 1-0 Morocco. Group C. Goals: Kabananga 55'. Stade d'Oyem, Oyem. Ref. Hamada Nampiandraza (Madagascar)."
+ },
+ {
+  "id": "press-20170116-afcon-2017-ivory-coast-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-16",
+  "effective": "2017-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170116-afcon-2017-ivory-coast-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-16: Ivory Coast 0-0 Togo. Group C. No goals. Stade d'Oyem, Oyem. Ref. Eric Otogo-Castane (Gabon)."
+ },
+ {
+  "id": "press-20170117-afcon-2017-ghana-uganda",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-17",
+  "effective": "2017-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "uganda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170117-afcon-2017-ghana-uganda",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-17: Ghana 1-0 Uganda. Group D. Goal: A. Ayew 32' (pen.). Stade de Port-Gentil, Port-Gentil. Ref. Joshua Bondo (Botswana)."
+ },
+ {
+  "id": "press-20170117-afcon-2017-mali-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-17",
+  "effective": "2017-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170117-afcon-2017-mali-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-17: Mali 0-0 Egypt. Group D. No goals. Stade de Port-Gentil, Port-Gentil. Ref. Daniel Bennett (South Africa)."
+ },
+ {
+  "id": "press-20170118-afcon-2017-cameroon-guinea-bissau",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-18",
+  "effective": "2017-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "guinea-bissau"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170118-afcon-2017-cameroon-guinea-bissau",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-18: Cameroon 2-1 Guinea-Bissau. Group A. Goals (goal minutes listed as printed; the page does not label them by team): Siani 61'; Ngadeu-Ngadjui 78'; Piqueti 13'. Stade de l'Amitié, Libreville. Ref. Youssef Essrayri (Tunisia)."
+ },
+ {
+  "id": "press-20170118-afcon-2017-gabon-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-18",
+  "effective": "2017-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170118-afcon-2017-gabon-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-18: Gabon 1-1 Burkina Faso. Group A. Goals (goal minutes listed as printed; the page does not label them by team): Aubameyang 38' (pen.); Nakoulma 23'. Stade de l'Amitié, Libreville. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20170119-afcon-2017-algeria-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-19",
+  "effective": "2017-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170119-afcon-2017-algeria-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-19: Algeria 1-2 Tunisia. Group B. Goals (goal minutes listed as printed; the page does not label them by team): Hanni 90+2'; Mandi 50' (o.g.); Sliti 66' (pen.). Stade de Franceville, Franceville. Ref. Bernard Camille (Seychelles)."
+ },
+ {
+  "id": "press-20170119-afcon-2017-senegal-zimbabwe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-19",
+  "effective": "2017-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170119-afcon-2017-senegal-zimbabwe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-19: Senegal 2-0 Zimbabwe. Group B. Goals: Mané 9'; Saivet 13'. Stade de Franceville, Franceville. Ref. Redouane Jiyed (Morocco)."
+ },
+ {
+  "id": "press-20170120-afcon-2017-ivory-coast-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-20",
+  "effective": "2017-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170120-afcon-2017-ivory-coast-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-20: Ivory Coast 2-2 DR Congo. Group C. Goals (goal minutes listed as printed; the page does not label them by team): Bony 25', Dié 67'; Kebano 10', Kabananga 28'. Stade d'Oyem, Oyem. Ref. Janny Sikazwe (Zambia). Date taken from the page's discipline section."
+ },
+ {
+  "id": "press-20170120-afcon-2017-morocco-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-20",
+  "effective": "2017-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170120-afcon-2017-morocco-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-20: Morocco 3-1 Togo. Group C. Goals (goal minutes listed as printed; the page does not label them by team): Bouhaddouz 14', Saïss 21', En-Nesyri 72'; Dossevi 5'. Stade d'Oyem, Oyem. Ref. Mahamadou Keita (Mali)."
+ },
+ {
+  "id": "press-20170121-afcon-2017-egypt-uganda",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-21",
+  "effective": "2017-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "uganda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170121-afcon-2017-egypt-uganda",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-21: Egypt 1-0 Uganda. Group D. Goal: Said 89'. Stade de Port-Gentil, Port-Gentil. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20170121-afcon-2017-ghana-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-21",
+  "effective": "2017-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170121-afcon-2017-ghana-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-21: Ghana 1-0 Mali. Group D. Goal: Gyan 21'. Stade de Port-Gentil, Port-Gentil. Ref. Mehdi Abid Charef (Algeria)."
+ },
+ {
+  "id": "press-20170122-afcon-2017-cameroon-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-22",
+  "effective": "2017-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170122-afcon-2017-cameroon-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-22: Cameroon 0-0 Gabon. Group A. No goals. Stade de l'Amitié, Libreville. Ref. Daniel Bennett (South Africa)."
+ },
+ {
+  "id": "press-20170122-afcon-2017-guinea-bissau-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-22",
+  "effective": "2017-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "guinea-bissau"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170122-afcon-2017-guinea-bissau-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-22: Guinea-Bissau 0-2 Burkina Faso. Group A. Goals: Rudinilson 12' (o.g.); B. Traoré 58'. Stade de Franceville, Franceville. Ref. Bamlak Tessema Weyesa (Ethiopia)."
+ },
+ {
+  "id": "press-20170123-afcon-2017-senegal-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-23",
+  "effective": "2017-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170123-afcon-2017-senegal-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-23: Senegal 2-2 Algeria. Group B. Goals (goal minutes listed as printed; the page does not label them by team): Diop 43'; Sow 53'; Slimani 10', 52'. Stade de Franceville, Franceville. Ref. Joshua Bondo (Botswana)."
+ },
+ {
+  "id": "press-20170123-afcon-2017-zimbabwe-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-23",
+  "effective": "2017-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170123-afcon-2017-zimbabwe-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-23: Zimbabwe 2-4 Tunisia. Group B. Goals (goal minutes listed as printed; the page does not label them by team): Musona 42'; Ndoro 58'; Sliti 9'; Msakni 22'; Khenissi 36'; Khazri 45' (pen.). Stade de l'Amitié, Libreville. Ref. Denis Dembélé (Ivory Coast)."
+ },
+ {
+  "id": "press-20170124-afcon-2017-morocco-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-24",
+  "effective": "2017-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170124-afcon-2017-morocco-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-24: Morocco 1-0 Ivory Coast. Group C. Goal: Alioui 64'. Stade d'Oyem, Oyem. Ref. Sidi Alioum (Cameroon)."
+ },
+ {
+  "id": "press-20170124-afcon-2017-togo-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-24",
+  "effective": "2017-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170124-afcon-2017-togo-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-24: Togo 1-3 DR Congo. Group C. Goals (goal minutes listed as printed; the page does not label them by team): Laba 69'; Kabananga 29', Mubele 54', M'Poku 80'. Stade de Port-Gentil, Port-Gentil. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20170125-afcon-2017-egypt-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-25",
+  "effective": "2017-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170125-afcon-2017-egypt-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-25: Egypt 1-0 Ghana. Group D. Goal: M. Salah 11'. Stade de Port-Gentil, Port-Gentil. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20170125-afcon-2017-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-25",
+  "effective": "2017-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "burkina-faso",
+    "cameroon",
+    "democratic-republic-of-the-congo",
+    "egypt",
+    "gabon",
+    "ghana",
+    "guinea-bissau",
+    "ivory-coast",
+    "mali",
+    "morocco",
+    "senegal",
+    "togo",
+    "tunisia",
+    "uganda",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170125-afcon-2017-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon) group tables as printed. Group A: Burkina Faso 5 pts (4-2), Cameroon 5 (3-2), Gabon 3 (2-2), Guinea-Bissau 1 (2-5). Group B: Senegal 7 (6-2), Tunisia 6 (6-5), Algeria 2 (5-6), Zimbabwe 1 (4-8). Group C: DR Congo 7 (6-3), Morocco 6 (4-2), Ivory Coast 2 (2-3), Togo 1 (2-6). Group D: Egypt 7 (2-0), Ghana 6 (2-1), Mali 2 (1-2), Uganda 1 (1-3). Top scorer Junior Kabananga (DR Congo) 3; best player Christian Bassogog."
+ },
+ {
+  "id": "press-20170125-afcon-2017-uganda-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-25",
+  "effective": "2017-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "uganda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170125-afcon-2017-uganda-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-25: Uganda 1-1 Mali. Group D. Goals (goal minutes listed as printed; the page does not label them by team): Miya 70'; Bissouma 73'. Stade d'Oyem, Oyem. Ref. Ali Lemghaifry (Mauritania)."
+ },
+ {
+  "id": "press-20170128-afcon-2017-burkina-faso-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-28",
+  "effective": "2017-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170128-afcon-2017-burkina-faso-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-28: Burkina Faso 2-0 Tunisia. Quarter-final. Goals: Bancé 81', Nakoulma 85'. Stade de l'Amitié, Libreville. Ref. Daniel Bennett (South Africa)."
+ },
+ {
+  "id": "press-20170128-afcon-2017-senegal-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-28",
+  "effective": "2017-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170128-afcon-2017-senegal-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-28: Senegal 0-0 (a.e.t.; Cameroon won 5-4 on penalties) Cameroon. Quarter-final. No goals. Stade de Franceville, Franceville. Ref. Janny Sikazwe (Zambia)."
+ },
+ {
+  "id": "press-20170129-afcon-2017-dr-congo-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-29",
+  "effective": "2017-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170129-afcon-2017-dr-congo-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-29: DR Congo 1-2 Ghana. Quarter-final. Goals (goal minutes listed as printed; the page does not label them by team): M'Poku 68'; J. Ayew 63', A. Ayew 78' (pen.). Stade d'Oyem, Oyem. Ref. Bernard Camille (Seychelles)."
+ },
+ {
+  "id": "press-20170129-afcon-2017-egypt-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-01-29",
+  "effective": "2017-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170129-afcon-2017-egypt-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-01-29: Egypt 1-0 Morocco. Quarter-final. Goal: Kahraba 88'. Stade de Port-Gentil, Port-Gentil. Ref. Eric Otogo-Castane (Gabon)."
+ },
+ {
+  "id": "press-20170201-afcon-2017-burkina-faso-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-02-01",
+  "effective": "2017-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170201-afcon-2017-burkina-faso-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-02-01: Burkina Faso 1-1 (a.e.t.; Egypt won 4-3 on penalties) Egypt. Semi-final. Goals (goal minutes listed as printed; the page does not label them by team): Bancé 73'; M. Salah 66'. Stade de l'Amitié, Libreville. Ref. Malang Diedhiou (Senegal)."
+ },
+ {
+  "id": "press-20170202-afcon-2017-cameroon-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-02-02",
+  "effective": "2017-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170202-afcon-2017-cameroon-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-02-02: Cameroon 2-0 Ghana. Semi-final. Goals: Ngadeu-Ngadjui 72', Bassogog 90+3'. Stade de Franceville, Franceville. Ref. Bakary Gassama (Gambia)."
+ },
+ {
+  "id": "press-20170204-afcon-2017-burkina-faso-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-02-04",
+  "effective": "2017-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170204-afcon-2017-burkina-faso-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-02-04: Burkina Faso 1-0 Ghana. Third place play-off. Goal: Al. Traoré 89'. Stade de Port-Gentil, Port-Gentil. Att. 20,720. Ref. Mehdi Abid Charef (Algeria)."
+ },
+ {
+  "id": "press-20170205-afcon-2017-egypt-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-02-05",
+  "effective": "2017-02-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170205-afcon-2017-egypt-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations"
+  ],
+  "notes": "R-302: AFCON 2017 (Gabon), 2017-02-05: Egypt 1-2 Cameroon. Final. Goals (goal minutes listed as printed; the page does not label them by team): Elneny 22'; Nkoulou 59', Aboubakar 88'. Stade de l'Amitié, Libreville. Att. 38,250. Ref. Janny Sikazwe (Zambia). Cameroon champions, Egypt runners-up, Burkina Faso third, Ghana fourth. Line-ups not read (gap)."
+ },
+ {
+  "id": "press-20170501-israeli-premier-league-2016-17-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-01",
+  "effective": "2017-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170501-israeli-premier-league-2016-17-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2016-17 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches): 1 Hapoel Be'er Sheva 18-5-3 (W-D-L), GF 54 GA 13, 59 pts; 2 Maccabi Tel Aviv 17-5-4 (W-D-L), GF 45 GA 19, 56 pts; 3 Maccabi Petah Tikva 13-9-4 (W-D-L), GF 36 GA 23, 48 pts; 4 Beitar Jerusalem 10-10-6 (W-D-L), GF 34 GA 27, 40 pts; 5 Bnei Sakhnin 10-9-7 (W-D-L), GF 26 GA 26, 39 pts; 6 Maccabi Haifa 10-8-8 (W-D-L), GF 30 GA 25, 38 pts; 7 Ironi Kiryat Shmona 9-8-9 (W-D-L), GF 35 GA 33, 35 pts; 8 Hapoel Haifa 8-4-14 (W-D-L), GF 29 GA 36, 28 pts; 9 F.C. Ashdod 6-10-10 (W-D-L), GF 15 GA 26, 28 pts; 10 Hapoel Ra'anana 7-7-12 (W-D-L), GF 14 GA 29, 28 pts; 11 Bnei Yehuda 5-10-11 (W-D-L), GF 20 GA 32, 25 pts; 12 Hapoel Kfar Saba 4-9-13 (W-D-L), GF 17 GA 34, 21 pts; 13 Hapoel Ashkelon 3-9-14 (W-D-L), GF 15 GA 39, 18 pts; 14 Hapoel Tel Aviv 5-11-10 (W-D-L), GF 18 GA 26, 17 pts. Championship round (36 matches): 1 Hapoel Be'er Sheva 26-7-3 (W-D-L), GF 73 GA 18, 85 pts; 2 Maccabi Tel Aviv 22-6-8 (W-D-L), GF 61 GA 28, 72 pts; 3 Beitar Jerusalem 16-12-8 (W-D-L), GF 53 GA 36, 60 pts; 4 Maccabi Petah Tikva 15-11-10 (W-D-L), GF 42 GA 34, 56 pts; 5 Bnei Sakhnin 13-9-14 (W-D-L), GF 32 GA 46, 48 pts; 6 Maccabi Haifa 12-9-15 (W-D-L), GF 34 GA 41, 45 pts. Relegation round (33 matches): 1 Ironi Kiryat Shmona 10-9-14 (W-D-L), GF 44 GA 48, 39 pts; 2 Hapoel Haifa 10-7-16 (W-D-L), GF 39 GA 46, 37 pts; 3 F.C. Ashdod 7-15-11 (W-D-L), GF 22 GA 32, 36 pts; 4 Hapoel Ra'anana 9-9-15 (W-D-L), GF 22 GA 40, 36 pts; 5 Bnei Yehuda 8-11-14 (W-D-L), GF 26 GA 39, 35 pts; 6 Hapoel Ashkelon 7-11-15 (W-D-L), GF 24 GA 42, 32 pts; 7 Hapoel Kfar Saba 7-10-16 (W-D-L), GF 23 GA 40, 31 pts; 8 Hapoel Tel Aviv 8-14-11 (W-D-L), GF 29 GA 34, 29 pts. Points as printed; the printed points do not equal 3xW+D for Hapoel Tel Aviv (computed 26, printed 17), Hapoel Tel Aviv (computed 38, printed 29). Champions: Hapoel Be'er Sheva (4th title). Relegated: Hapoel Kfar Saba and Hapoel Tel Aviv. Hapoel Tel Aviv were deducted nine points for entering administration (as printed). Bnei Yehuda qualified for the Europa League second qualifying round by winning the 2016-17 Israel State Cup. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
+  "id": "press-20170707-gold-cup-2017-french-guiana-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-07",
+  "effective": "2017-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170707-gold-cup-2017-french-guiana-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-07: French Guiana 2-4 Canada. Group A. Goals: French Guiana: Contout 69', Privat 71'; Canada: Jakovic 28', Arfield 45+1', Davies 60', 86'. Red Bull Arena, Harrison. Att. 25,817. Ref. John Pitti (Panama)."
+ },
+ {
+  "id": "press-20170707-gold-cup-2017-honduras-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-07",
+  "effective": "2017-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170707-gold-cup-2017-honduras-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-07: Honduras 0-1 Costa Rica. Group A. Goals: Costa Rica: Ureña 39'. Red Bull Arena, Harrison. Att. 25,817. Ref. Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20170708-gold-cup-2017-martinique-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-08",
+  "effective": "2017-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170708-gold-cup-2017-martinique-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-08: Martinique 2-0 Nicaragua. Group B. Goals: Martinique: Parsemain 35', Langil 66'. Nissan Stadium, Nashville. Att. 47,622. Ref. Kimbell Ward (Saint Kitts and Nevis)."
+ },
+ {
+  "id": "press-20170708-gold-cup-2017-united-states-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-08",
+  "effective": "2017-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170708-gold-cup-2017-united-states-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-08: United States 1-1 Panama. Group B. Goals: USA: Dwyer 50'; Panama: Camargo 60'. Nissan Stadium, Nashville. Att. 47,622. Ref. Fernando Guerrero (Mexico)."
+ },
+ {
+  "id": "press-20170709-gold-cup-2017-curacao-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-09",
+  "effective": "2017-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170709-gold-cup-2017-curacao-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-09: Curaçao 0-2 Jamaica. Group C. Goals: Jamaica: Williams 58', Mattocks 73'. Qualcomm Stadium, San Diego. Att. 53,133. Ref. Armando Villarreal (United States)."
+ },
+ {
+  "id": "press-20170709-gold-cup-2017-mexico-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-09",
+  "effective": "2017-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170709-gold-cup-2017-mexico-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-09: Mexico 3-1 El Salvador. Group C. Goals: Mexico: Marín 8', E. Hernández 29', Pineda 55'; El Salvador: Bonilla 10'. Qualcomm Stadium, San Diego. Att. 53,133. Ref. Óscar Moncada (Honduras)."
+ },
+ {
+  "id": "press-20170711-gold-cup-2017-costa-rica-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-11",
+  "effective": "2017-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170711-gold-cup-2017-costa-rica-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-11: Costa Rica 1-1 Canada. Group A. Goals: Costa Rica: Calvo 42'; Canada: Davies 26'. BBVA Compass Stadium, Houston. Att. 12,019. Ref. Mark Geiger (United States)."
+ },
+ {
+  "id": "press-20170711-gold-cup-2017-honduras-french-guiana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-11",
+  "effective": "2017-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170711-gold-cup-2017-honduras-french-guiana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-11: Honduras 3-0 French Guiana. Group A. Result printed as 3-0 (awarded); goalscorers not printed. BBVA Compass Stadium, Houston. Att. 12,019. Ref. Yadel Martínez (Cuba)."
+ },
+ {
+  "id": "press-20170712-gold-cup-2017-panama-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-12",
+  "effective": "2017-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nicaragua",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170712-gold-cup-2017-panama-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-12: Panama 2-1 Nicaragua. Group B. Goals: Panama: Díaz 49', Torres 57'; Nicaragua: Chavarría 48'. Raymond James Stadium, Tampa. Att. 23,368. Ref. Drew Fischer (Canada)."
+ },
+ {
+  "id": "press-20170712-gold-cup-2017-united-states-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-12",
+  "effective": "2017-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170712-gold-cup-2017-united-states-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-12: United States 3-2 Martinique. Group B. Goals: USA: O. Gonzalez 53', Morris 64', 76'; Martinique: Parsemain 66', 74'. Raymond James Stadium, Tampa. Att. 23,368. Ref. Henry Bejarano (Costa Rica)."
+ },
+ {
+  "id": "press-20170713-gold-cup-2017-el-salvador-curacao",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-13",
+  "effective": "2017-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170713-gold-cup-2017-el-salvador-curacao",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-13: El Salvador 2-0 Curaçao. Group C. Goals: El Salvador: Mayen 21', Zelaya 24'. Sports Authority Field, Denver. Att. 49,121. Ref. Héctor Rodríguez (Honduras)."
+ },
+ {
+  "id": "press-20170713-gold-cup-2017-mexico-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-13",
+  "effective": "2017-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170713-gold-cup-2017-mexico-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-13: Mexico 0-0 Jamaica. Group C. No goals listed. Sports Authority Field at Mile High, Denver. Att. 49,121. Ref. Ricardo Montero (Costa Rica) as printed in the later read."
+ },
+ {
+  "id": "press-20170714-gold-cup-2017-canada-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-14",
+  "effective": "2017-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170714-gold-cup-2017-canada-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-14: Canada 0-0 Honduras. Group A. No goals. Toyota Stadium, Frisco. Att. 10,098. Ref. Joel Aguilar (El Salvador)."
+ },
+ {
+  "id": "press-20170714-gold-cup-2017-costa-rica-french-guiana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-14",
+  "effective": "2017-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170714-gold-cup-2017-costa-rica-french-guiana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-14: Costa Rica 3-0 French Guiana. Group A. Goals: Costa Rica: Rodríguez 4', Wallace 79', Ramírez 83'. Toyota Stadium, Frisco. Att. 10,098. Ref. César Ramos (Mexico)."
+ },
+ {
+  "id": "press-20170715-gold-cup-2017-nicaragua-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-15",
+  "effective": "2017-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nicaragua",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170715-gold-cup-2017-nicaragua-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-15: Nicaragua 0-3 United States. Group B. Goals: USA: Corona 37', Rowe 56', Miazga 88'. FirstEnergy Stadium, Cleveland. Att. 27,934. Ref. Melvin Matamoros (Honduras)."
+ },
+ {
+  "id": "press-20170715-gold-cup-2017-panama-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-15",
+  "effective": "2017-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170715-gold-cup-2017-panama-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-15: Panama 3-0 Martinique. Group B. Goals: Panama: Murillo 44', Arroyo 60', Torres 67'. FirstEnergy Stadium, Cleveland. Att. 27,934. Ref. Roberto García (Mexico)."
+ },
+ {
+  "id": "press-20170716-gold-cup-2017-curacao-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-16",
+  "effective": "2017-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170716-gold-cup-2017-curacao-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-16: Curaçao 0-2 Mexico. Group C. Goals: Mexico: Sepúlveda 22', Álvarez 90+1'. Alamodome, San Antonio. Att. 44,232. Ref. Kimbell Ward (Saint Kitts and Nevis)."
+ },
+ {
+  "id": "press-20170716-gold-cup-2017-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-16",
+  "effective": "2017-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica",
+    "el-salvador",
+    "honduras",
+    "jamaica",
+    "mexico",
+    "nicaragua",
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170716-gold-cup-2017-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States) group tables as printed. Group A: Costa Rica 7 pts (5-1), Canada 5 (5-3), Honduras 4 (3-1), French Guiana 0 (2-10). Group B: United States 7 (7-3), Panama 7 (6-2), Martinique 3 (4-6), Nicaragua 0 (1-7). Group C: Mexico 7 (5-1), Jamaica 5 (3-1), El Salvador 4 (4-4), Curaçao 0 (0-6)."
+ },
+ {
+  "id": "press-20170716-gold-cup-2017-jamaica-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-16",
+  "effective": "2017-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170716-gold-cup-2017-jamaica-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-16: Jamaica 1-1 El Salvador. Group C. Goals: Jamaica: Mattocks 63' (pen.); El Salvador: Bonilla 15'. Alamodome, San Antonio. Att. 44,232. Ref. Jair Marrufo (United States)."
+ },
+ {
+  "id": "press-20170719-gold-cup-2017-costa-rica-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-19",
+  "effective": "2017-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170719-gold-cup-2017-costa-rica-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-19: Costa Rica 1-0 Panama. Quarter-final. Goal: Godoy 77' (o.g., Panama player). Lincoln Financial Field, Philadelphia. Att. 31,615. Ref. Óscar Moncada (Honduras)."
+ },
+ {
+  "id": "press-20170719-gold-cup-2017-united-states-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-19",
+  "effective": "2017-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170719-gold-cup-2017-united-states-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-19: United States 2-0 El Salvador. Quarter-final. Goals: USA: O. Gonzalez 41', Lichaj 45+2'. Lincoln Financial Field, Philadelphia. Att. 31,615. Ref. Drew Fischer (Canada)."
+ },
+ {
+  "id": "press-20170720-gold-cup-2017-jamaica-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-20",
+  "effective": "2017-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170720-gold-cup-2017-jamaica-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-20: Jamaica 2-1 Canada. Quarter-final. Goals: Jamaica: Francis 6', Williams 50'; Canada: Hoilett 61'. State Farm Stadium, Glendale. Att. 37,404. Ref. Ricardo Montero (Costa Rica)."
+ },
+ {
+  "id": "press-20170720-gold-cup-2017-mexico-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-20",
+  "effective": "2017-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170720-gold-cup-2017-mexico-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-20: Mexico 1-0 Honduras. Quarter-final. Goals: Mexico: Pizarro 4'. State Farm Stadium, Glendale. Att. 37,404. Ref. Walter López (Guatemala)."
+ },
+ {
+  "id": "press-20170722-gold-cup-2017-costa-rica-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-22",
+  "effective": "2017-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170722-gold-cup-2017-costa-rica-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-22: Costa Rica 0-2 United States. Semi-final. Goals: USA: Altidore 72', Dempsey 82'. AT&T Stadium, Arlington. Att. 45,516. Ref. Joel Aguilar (El Salvador)."
+ },
+ {
+  "id": "press-20170723-gold-cup-2017-mexico-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-23",
+  "effective": "2017-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170723-gold-cup-2017-mexico-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-23: Mexico 0-1 Jamaica. Semi-final. Goals: Jamaica: Lawrence 88'. Rose Bowl, Pasadena. Att. 42,393. Ref. John Pitti (Panama)."
+ },
+ {
+  "id": "press-20170726-gold-cup-2017-united-states-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-07-26",
+  "effective": "2017-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170726-gold-cup-2017-united-states-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-26: United States 2-1 Jamaica. Final. Goals: USA: Altidore 45', Morris 88'; Jamaica: Watson 50'. Levi's Stadium, Santa Clara. Att. 63,032. Ref. Walter López (Guatemala). The page states there was no third-place play-off. Starting XIs and cards not printed in the sections read (gap)."
+ },
+ {
+  "id": "press-20171118-afc-champions-league-2017-final-first-leg-al-hilal-urawa-red-diamonds",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-18",
+  "effective": "2017-11-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171118-afc-champions-league-2017-final-first-leg-al-hilal-urawa-red-diamonds",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2017 final, first leg, 2017-11-18: Al-Hilal 1-1 Urawa Red Diamonds at King Fahd International Stadium, Riyadh. Goals: Al-Hilal: Omar Kharbin 37'; Urawa: Rafael Silva 7'. Att. 59,136. Ref. Adham Makhadmeh (Jordan). Managers as printed: Ramón Díaz (Al-Hilal), Takafumi Hori (Urawa). Al-Hilal XI: 1 Abdullah Al-Mayouf; 2 Mohammed Al-Breik (yellow 90+1'); 33 Osama Hawsawi (c); 70 Mohammed Jahfali (yellow 45+2'); 12 Yasser Al-Shahrani; 7 Salman Al-Faraj; 8 Abdullah Otayf (off 70'); 16 Nicolás Milesi (yellow 5', off 78'); 3 Carlos Eduardo (off 19'); 77 Omar Kharbin (yellow 37'); 29 Salem Al-Dawsari; subs on: 24 Nawaf Al Abed (19', yellow 66'), 44 Mukhtar Fallatah (70'), 27 Mohamed Kanno (78', yellow 80'). Urawa XI: 1 Shusaku Nishikawa; 6 Wataru Endo; 5 Tomoaki Makino; 22 Yuki Abe (c); 16 Takuya Aoki; 9 Yuki Muto; 10 Yōsuke Kashiwagi; 15 Kazuki Nagasawa (off 76'); 3 Tomoya Ugajin (yellow 12'); 30 Shinzo Koroki (off 86'); 8 Rafael Silva (off 64'); subs on: 21 Zlatan Ljubijankić (64'), 7 Tsukasa Umesaki (76'), 13 Toshiyuki Takagi (86'). Team assignment follows players and managers (page labels ambiguous)."
+ },
+ {
+  "id": "press-20171125-afc-champions-league-2017-final-second-leg-urawa-red-diamonds-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-25",
+  "effective": "2017-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171125-afc-champions-league-2017-final-second-leg-urawa-red-diamonds-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2017 final, second leg, 2017-11-25: Urawa Red Diamonds 1-0 Al-Hilal at Saitama Stadium 2002 (Urawa won 2-1 on aggregate). Goal: Rafael Silva 88'. Att. 57,727. Ref. Ravshan Irmatov (Uzbekistan). Carlos Eduardo was ruled out (ligament injury in the first leg). Urawa XI: 1 Shusaku Nishikawa; 6 Wataru Endo; 5 Tomoaki Makino (yellow 27'); 22 Yuki Abe (c); 16 Takuya Aoki; 9 Yuki Muto; 10 Yōsuke Kashiwagi (off 90+3'); 15 Kazuki Nagasawa (yellow 70'); 3 Tomoya Ugajin (yellow 13', off 74'); 30 Shinzo Koroki (off 84'); 8 Rafael Silva; subs on: 2 Maurício Antônio (74'), 21 Zlatan Ljubijankić (84'), 7 Tsukasa Umesaki (90+3'). Al-Hilal XI: 1 Abdullah Al-Mayouf; 2 Mohammed Al-Breik; 33 Osama Hawsawi (c); 70 Mohammed Jahfali; 12 Yasser Al-Shahrani; 7 Salman Al-Faraj (off 68'); 8 Abdullah Otayf (yellow 20', off 87'); 16 Nicolás Milesi; 24 Nawaf Al Abed (yellow 77'); 77 Omar Kharbin (off 62'); 29 Salem Al-Dawsari (yellow 72', sent off 79' after a second booking); subs on: 44 Mukhtar Fallatah (62'), 20 Yasser Al-Qahtani (68', yellow 80'), 10 Mohammad Al-Shalhoub (87')."
+ },
+ {
+  "id": "press-20171209-mls-2017-mls-cup-toronto-fc-seattle-sounders-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-12-09",
+  "effective": "2017-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171209-mls-2017-mls-cup-toronto-fc-seattle-sounders-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2017"
+  ],
+  "notes": "R-302: MLS Cup 2017, 2017-12-09: Toronto FC 2-0 Seattle Sounders FC at BMO Field, Toronto. Goals: Jozy Altidore 67', Víctor Vázquez 90+4'. Att. 30,584. Ref. Allen Chapman (assistants Adam Wienckowski, Jeremy Hanson; fourth official Kevin Stott; VAR David Gantar). MVP Jozy Altidore. Managers Greg Vanney (Toronto) and Brian Schmetzer (Seattle); captains Michael Bradley and Nicolás Lodeiro. The page's XI headings are inconsistent; each XI is kept with the manager printed beside it. XI listed with Vanney: GK 25 Alex Bono; 33 Steven Beitashour; 3 Drew Moor; 23 Chris Mavinga; 2 Justin Morrow; 4 Michael Bradley (c); 18 Marky Delgado (off 90+3'); 21 Jonathan Osorio (off 85'); 7 Víctor Vázquez (yellow 90+5'); 10 Sebastian Giovinco; 17 Jozy Altidore (off 86'); subs on: Benoît Cheyrou (90+3'), Armando Cooper (85'), Nick Hagglund (86'). XI listed with Schmetzer: GK 24 Stefan Frei; 18 Kelvin Leerdam; 29 Román Torres; 14 Chad Marshall; 33 Joevin Jones (off 90+1'); 7 Cristian Roldan; 4 Gustav Svensson; 10 Nicolás Lodeiro (c); 2 Clint Dempsey; 8 Víctor Rodríguez (off 71'); 17 Will Bruin; subs on: Jordan Morris (71'), Nouhou Tolo (90+1'). Other cards and other substitute appearances not printed. Playoffs as printed (dates not printed): East semi-finals Toronto v New York Red Bulls 2-2 on aggregate (2-1 away, 0-1 home, away goals); West semi-finals Seattle v Vancouver 2-0 on aggregate (0-0, 2-0); East final Toronto v Columbus 1-0 on aggregate (0-0, 1-0); West final Seattle v Houston 5-0 on aggregate (2-0, 3-0)."
+ },
+ {
+  "id": "press-20171209-mls-2017-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-12-09",
+  "effective": "2017-12-09",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171209-mls-2017-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2017 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 Toronto FC 20-9-5 (W-D-L), GF 74 GA 37, 69 pts; 2 New York City FC 16-9-9 (W-D-L), GF 56 GA 43, 57 pts; 3 Chicago Fire 16-7-11 (W-D-L), GF 62 GA 48, 55 pts; 4 Atlanta United FC 15-10-9 (W-D-L), GF 70 GA 40, 55 pts; 5 Columbus Crew 16-6-12 (W-D-L), GF 53 GA 49, 54 pts; 6 New York Red Bulls 14-8-12 (W-D-L), GF 53 GA 47, 50 pts; 7 New England Revolution 13-6-15 (W-D-L), GF 53 GA 61, 45 pts; 8 Philadelphia Union 11-9-14 (W-D-L), GF 50 GA 47, 42 pts; 9 Montreal Impact 11-6-17 (W-D-L), GF 52 GA 58, 39 pts; 10 Orlando City SC 10-9-15 (W-D-L), GF 39 GA 58, 39 pts; 11 D.C. United 9-5-20 (W-D-L), GF 31 GA 60, 32 pts. Western Conference: 1 Portland Timbers 15-8-11 (W-D-L), GF 60 GA 50, 53 pts; 2 Seattle Sounders FC 14-11-9 (W-D-L), GF 52 GA 39, 53 pts; 3 Vancouver Whitecaps FC 15-7-12 (W-D-L), GF 50 GA 49, 52 pts; 4 Houston Dynamo 13-11-10 (W-D-L), GF 57 GA 45, 50 pts; 5 Sporting Kansas City 12-13-9 (W-D-L), GF 40 GA 29, 49 pts; 6 San Jose Earthquakes 13-7-14 (W-D-L), GF 39 GA 60, 46 pts; 7 FC Dallas 11-13-10 (W-D-L), GF 48 GA 48, 46 pts; 8 Real Salt Lake 13-6-15 (W-D-L), GF 48 GA 56, 45 pts; 9 Minnesota United FC 10-6-18 (W-D-L), GF 47 GA 70, 36 pts; 10 Colorado Rapids 9-6-19 (W-D-L), GF 31 GA 51, 33 pts; 11 LA Galaxy 8-8-18 (W-D-L), GF 45 GA 67, 32 pts. Points verified as 3xW+D. Supporters' Shield: Toronto FC (first shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
+  "id": "press-20180501-israeli-premier-league-2017-18-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-01",
+  "effective": "2018-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180501-israeli-premier-league-2017-18-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2017-18 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Championship round (36 matches): 1 Hapoel Be'er Sheva 24-8-4 (W-D-L), GF 70 GA 27, 80 pts; 2 Maccabi Tel Aviv 21-8-7 (W-D-L), GF 60 GA 33, 71 pts; 3 Beitar Jerusalem 20-8-8 (W-D-L), GF 75 GA 51, 68 pts; 4 Hapoel Haifa 17-11-8 (W-D-L), GF 48 GA 39, 62 pts; 5 Maccabi Netanya 16-10-10 (W-D-L), GF 59 GA 54, 58 pts; 6 Bnei Yehuda Tel Aviv 13-10-13 (W-D-L), GF 47 GA 41, 49 pts. Relegation round (33 matches): 1 Ironi Kiryat Shmona 13-6-14 (W-D-L), GF 39 GA 36, 45 pts; 2 Maccabi Petah Tikva 12-7-14 (W-D-L), GF 40 GA 44, 43 pts; 3 Hapoel Ra'anana 11-7-15 (W-D-L), GF 36 GA 45, 40 pts; 4 Maccabi Haifa 10-8-15 (W-D-L), GF 38 GA 39, 38 pts; 5 Bnei Sakhnin 10-8-15 (W-D-L), GF 32 GA 47, 38 pts; 6 F.C. Ashdod 6-10-17 (W-D-L), GF 29 GA 48, 28 pts; 7 Hapoel Ashkelon 4-9-20 (W-D-L), GF 23 GA 51, 21 pts; 8 Hapoel Acre 6-4-23 (W-D-L), GF 26 GA 67, 20 pts. Points as printed; the printed points do not equal 3xW+D for Hapoel Acre (computed 22, printed 20). Champions: Hapoel Be'er Sheva (5th title). Relegated: Hapoel Ashkelon and Hapoel Acre. Hapoel Acre lost 2 points (reduced from an original 3-point penalty; contract-rule violations and fielding six foreign players against Maccabi Petah Tikva). The regular-season table was not read. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
+  "id": "press-20181103-afc-champions-league-2018-final-first-leg-kashima-antlers-persepolis",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-03",
+  "effective": "2018-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181103-afc-champions-league-2018-final-first-leg-kashima-antlers-persepolis",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2018 final, first leg, 2018-11-03: Kashima Antlers 2-0 Persepolis at Kashima Soccer Stadium. Goals: Léo Silva 58', Serginho 70'. Att. 35,022. Ref. Ma Ning (China). Managers as printed: Go Oiwa (Kashima), Branko Ivanković (Persepolis). Kashima XI: 1 Kwoun Sun-tae; 22 Daigo Nishi; 35 Jung Seung-hyun; 3 Gen Shoji (c); 16 Shuto Yamamoto; 20 Kento Misao; 8 Shoma Doi (off 80'); 4 Léo Silva; 18 Serginho (off 90+2'); 9 Yuma Suzuki; 30 Hiroki Abe (yellow 11', off 68'); subs on: 32 Koki Anzai (68'), 6 Ryota Nagaki (80'), 14 Takeshi Kanamori (90+2'). Persepolis XI: 1 Alireza Beiranvand; 69 Shayan Mosleh; 4 Jalal Hosseini (c); 3 Shoja' Khalilzadeh (yellow 72'); 15 Mohammad Ansari; 88 Siamak Nemati (yellow 62', sent off 90+3' for a second yellow); 11 Kamal Kamyabinia; 5 Bashar Resan; 8 Ahmad Nourollahi (off 70'); 70 Ali Alipour; 90 Godwin Mensha; sub on: 22 Omid Alishah (70'). Man of the match Léo Silva."
+ },
+ {
+  "id": "press-20181110-afc-champions-league-2018-final-second-leg-persepolis-kashima-antlers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-10",
+  "effective": "2018-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181110-afc-champions-league-2018-final-second-leg-persepolis-kashima-antlers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2018 final, second leg, 2018-11-10: Persepolis 0-0 Kashima Antlers at Azadi Stadium, Tehran (Kashima won 2-0 on aggregate). Att. 100,000. Ref. Ahmed Al-Kaf (Oman). Persepolis XI: 1 Alireza Beiranvand; 3 Shoja' Khalilzadeh; 4 Jalal Hosseini (c); 15 Mohammad Ansari (off 69'); 69 Shayan Mosleh; 11 Kamal Kamyabinia; 21 Adam Hemati (off 64'); 8 Ahmad Nourollahi; 5 Bashar Resan; 70 Ali Alipour; 90 Godwin Mensha; subs on: 18 Mohsen Rabiekhah (64'), 25 Ehsan Alvanzadeh (69'). Kashima XI: 1 Kwoun Sun-tae; 22 Daigo Nishi (yellow 70'); 35 Jung Seung-hyun; 3 Gen Shoji (c); 16 Shuto Yamamoto; 8 Shoma Doi (off 68'); 20 Kento Misao; 4 Léo Silva (yellow 43'); 30 Hiroki Abe (off 90+3'); 18 Serginho; 9 Yuma Suzuki (off 77'); subs on: 32 Koki Anzai (68'), 6 Ryota Nagaki (77', yellow 90+1'), 14 Takeshi Kanamori (90+3'). Man of the match Godwin Mensha."
+ },
+ {
+  "id": "press-20181208-mls-2018-mls-cup-atlanta-united-fc-portland-timbers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-08",
+  "effective": "2018-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181208-mls-2018-mls-cup-atlanta-united-fc-portland-timbers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2018"
+  ],
+  "notes": "R-302: MLS Cup 2018, 2018-12-08: Atlanta United FC 2-0 Portland Timbers at Mercedes-Benz Stadium, Atlanta. Goals: Josef Martínez 39', Franco Escobar 54'. Att. 73,019 (a later note gives 69,004). Ref. Alan Kelly (assistants Ian Anderson, Eric Weisbrod; fourth official Nima Saghafi; VAR Chris Penso). Managers Gerardo Martino (Atlanta) and Giovanni Savarese (Portland); captains Michael Parkhurst and Diego Valeri. Atlanta XI (heading not printed; attributed from the match text): GK 1 Brad Guzan; 18 Jeff Larentowicz; 3 Michael Parkhurst (c); 5 Leandro González Pírez; 2 Franco Escobar; 4 Greg Garza (off 90+2'); 6 Darlington Nagbe; 11 Eric Remedi; 24 Julian Gressel; 7 Josef Martínez (off 76'); 10 Miguel Almirón (off 90+1'). Subs on: 15 Héctor Villalba (76'), 8 Ezequiel Barco (90+1'), 16 Chris McCann (90+2', yellow 90+4'). Portland XI: GK 1 Jeff Attinella; 16 Zarek Valentin; 33 Larrys Mabiala; 24 Liam Ridgewell; 4 Jorge Villafaña; 21 Diego Chará (yellow 80'); 20 David Guzmán (off 82'); 11 Andy Polo (off 68'); 8 Diego Valeri (c); 10 Sebastián Blanco; 17 Jeremy Ebobisse (off 59'). Subs on: 26 Lucas Melano (59'), 27 Dairon Asprilla (68'), 2 Alvas Powell (82'). No red cards. Playoffs as printed (dates not printed): Atlanta beat New York City FC 4-1 on aggregate (1-0 away, 3-1 home) and New York Red Bulls 3-1 on aggregate (3-0 home, 0-1 away); Portland won at Dallas in the knockout round (2-1 as stated), beat Seattle 4-4 on aggregate, 4-2 on penalties (2-1 home, 2-3 away a.e.t.) and Sporting KC 3-2 on aggregate (0-0, 3-2)."
+ },
+ {
+  "id": "press-20181208-mls-2018-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-08",
+  "effective": "2018-12-08",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181208-mls-2018-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2018 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 22-5-7 (W-D-L), GF 62 GA 33, 71 pts; 2 Atlanta United FC 21-6-7 (W-D-L), GF 70 GA 44, 69 pts; 3 New York City FC 16-8-10 (W-D-L), GF 59 GA 45, 56 pts; 4 D.C. United 14-9-11 (W-D-L), GF 60 GA 50, 51 pts; 5 Columbus Crew 14-9-11 (W-D-L), GF 43 GA 45, 51 pts; 6 Philadelphia Union 15-5-14 (W-D-L), GF 49 GA 50, 50 pts; 7 Montreal Impact 14-4-16 (W-D-L), GF 47 GA 53, 46 pts; 8 New England Revolution 10-11-13 (W-D-L), GF 49 GA 55, 41 pts; 9 Toronto FC 10-6-18 (W-D-L), GF 59 GA 64, 36 pts; 10 Chicago Fire 8-8-18 (W-D-L), GF 48 GA 61, 32 pts; 11 Orlando City SC 8-4-22 (W-D-L), GF 43 GA 74, 28 pts. Western Conference: 1 Sporting Kansas City 18-8-8 (W-D-L), GF 65 GA 40, 62 pts; 2 Seattle Sounders FC 18-5-11 (W-D-L), GF 52 GA 37, 59 pts; 3 Los Angeles FC 16-9-9 (W-D-L), GF 68 GA 52, 57 pts; 4 FC Dallas 16-9-9 (W-D-L), GF 52 GA 44, 57 pts; 5 Portland Timbers 15-9-10 (W-D-L), GF 54 GA 48, 54 pts; 6 Real Salt Lake 14-7-13 (W-D-L), GF 55 GA 58, 49 pts; 7 LA Galaxy 13-9-12 (W-D-L), GF 66 GA 64, 48 pts; 8 Vancouver Whitecaps FC 13-8-13 (W-D-L), GF 54 GA 67, 47 pts; 9 Houston Dynamo 10-8-16 (W-D-L), GF 58 GA 58, 38 pts; 10 Minnesota United FC 11-3-20 (W-D-L), GF 49 GA 71, 36 pts; 11 Colorado Rapids 8-7-19 (W-D-L), GF 36 GA 63, 31 pts; 12 San Jose Earthquakes 4-9-21 (W-D-L), GF 49 GA 71, 21 pts. Points verified as 3xW+D. Supporters' Shield: New York Red Bulls (third shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ }
+]

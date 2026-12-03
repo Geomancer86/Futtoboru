@@ -1,0 +1,302 @@
+[
+ {
+  "id": "davie-selke-1995",
+  "firstName": "Davie",
+  "lastName": "Selke",
+  "born": "1995-01-20",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 9, FW; club RB Leipzig (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "douglas-santos-1994",
+  "firstName": "Douglas",
+  "lastName": "Santos",
+  "born": "1994-03-22",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 6, DF; club Atlético Mineiro (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "eric-oelschlagel-1995",
+  "firstName": "Eric",
+  "lastName": "Oelschlägel",
+  "born": "1995-09-20",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 22, GK; club Werder Bremen (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "gabriel-barbosa-1996",
+  "firstName": "Gabriel",
+  "lastName": "Barbosa",
+  "born": "1996-08-30",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 9, FW; club Santos (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "grischa-promel-1995",
+  "firstName": "Grischa",
+  "lastName": "Prömel",
+  "born": "1995-01-09",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 16, MF; club Karlsruher SC (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "jannik-huth-1994",
+  "firstName": "Jannik",
+  "lastName": "Huth",
+  "born": "1994-04-15",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 12, GK; club Mainz 05 (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "jeremy-toljan-1994",
+  "firstName": "Jeremy",
+  "lastName": "Toljan",
+  "born": "1994-08-08",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 2, MF; club 1899 Hoffenheim (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "lars-bender-1989",
+  "firstName": "Lars",
+  "lastName": "Bender",
+  "born": "1989-04-27",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 8, MF; club Bayer Leverkusen (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "luan-garcia-1993",
+  "firstName": "Luan",
+  "lastName": "Garcia",
+  "born": "1993-05-10",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 14, DF; club Vasco da Gama (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "luan-vieira-1993",
+  "firstName": "Luan",
+  "lastName": "Vieira",
+  "born": "1993-03-27",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 7, FW; club Grêmio (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "lukas-klostermann-1996",
+  "firstName": "Lukas",
+  "lastName": "Klostermann",
+  "born": "1996-06-03",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 3, DF; club RB Leipzig (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "max-christiansen-1996",
+  "firstName": "Max",
+  "lastName": "Christiansen",
+  "born": "1996-09-25",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 15, MF; club FC Ingolstadt (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "max-meyer-1995",
+  "firstName": "Max",
+  "lastName": "Meyer",
+  "born": "1995-09-18",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 7, MF; club Schalke 04 (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "philipp-max-1993",
+  "firstName": "Philipp",
+  "lastName": "Max",
+  "born": "1993-09-30",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 13, DF; club FC Augsburg (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "rafinha-1993",
+  "firstName": "",
+  "lastName": "Rafinha",
+  "born": "1993-02-12",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 8, MF; club Barcelona (Spain) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "robert-bauer-1995",
+  "firstName": "Robert",
+  "lastName": "Bauer",
+  "born": "1995-04-09",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 14, DF; club FC Ingolstadt (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "rodrigo-dourado-1994",
+  "firstName": "Rodrigo",
+  "lastName": "Dourado",
+  "born": "1994-06-17",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 15, MF; club Internacional (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "serge-gnabry-1995",
+  "firstName": "Serge",
+  "lastName": "Gnabry",
+  "born": "1995-07-14",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 17, MF; club Arsenal (England) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "thiago-maia-1997",
+  "firstName": "Thiago",
+  "lastName": "Maia",
+  "born": "1997-03-23",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 16, MF; club Santos (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "timo-horn-1993",
+  "firstName": "Timo",
+  "lastName": "Horn",
+  "born": "1993-05-12",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Germany (silver) (shirt 1, GK; club 1. FC Köln (Germany) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "uilson-1994",
+  "firstName": "",
+  "lastName": "Uilson",
+  "born": "1994-04-28",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 18, GK; club Atlético Mineiro (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "walace-1995",
+  "firstName": "",
+  "lastName": "Walace",
+  "born": "1995-04-04",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 12, MF; club Grêmio (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "weverton-1987",
+  "firstName": "",
+  "lastName": "Weverton",
+  "born": "1987-12-13",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 1, GK; club Atlético Paranaense (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "william-1995",
+  "firstName": "",
+  "lastName": "William",
+  "born": "1995-04-03",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 13, DF; club Internacional (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "zeca-1994",
+  "firstName": "",
+  "lastName": "Zeca",
+  "born": "1994-05-16",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-302: Rio 2016 Olympic men's football squad of Brazil (gold) (shirt 2, DF; club Santos (Brazil) as printed; birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ }
+]
