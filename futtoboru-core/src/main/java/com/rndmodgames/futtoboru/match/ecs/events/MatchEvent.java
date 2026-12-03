@@ -27,6 +27,8 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     public static final int GOAL_STOOD = 1 << 12;
     /** B-19 (MATCH_VOICES 5.1) appeals: the umpires' lean decided it; the crowd's part of the lean did. */
     public static final int LEAN_DECIDED = 1 << 13, CROWD_SWAYED = 1 << 14;
+    /** ENG-LINESMEN (1891+) appeals: a linesman's club lean in his flag decided it. */
+    public static final int FLAG_LEAN = 1 << 15;
 
     /** FOUL kinds beyond the LawRecord foul kinds (1 from behind, 2 keeper charge, 3 rough charge). */
     public static final int FOUL_HANDBALL = 4, FOUL_CARRYING = 5;
@@ -116,6 +118,11 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** B-19 appeals: the crowd's pressure changed the decision. */
     public boolean crowdSwayed() {
         return (data & CROWD_SWAYED) != 0;
+    }
+
+    /** ENG-LINESMEN appeals: a linesman's club lean in his flag changed the referee's decision. */
+    public boolean flagLean() {
+        return (data & FLAG_LEAN) != 0;
     }
 
     /** DISPUTED_GOAL: the goal counted in the end. */

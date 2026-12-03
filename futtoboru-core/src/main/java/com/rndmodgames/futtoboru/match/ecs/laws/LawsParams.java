@@ -46,6 +46,15 @@ public final class LawsParams {
     /** Perception noise multiplier of an umpire / the referee, 1 = average (the referee is more experienced; D). */
     public double umpirePerception = 1.0, refereePerception = 0.7;
 
+    /** Defaults of {@link #linesmanLeanFactor} and {@link #flagTrust}. */
+    public static final double DEFAULT_LINESMAN_LEAN_FACTOR = 0.1, DEFAULT_FLAG_TRUST = 1.5;
+    /**
+     * ENG-LINESMEN (1891+; D): club-appointed linesmen stayed partisan for years, but only flag: the share of the
+     * umpire-era club lean left in a linesman's flag (0..1), and how many standard deviations of his own view the
+     * referee gives a flag before weighing it by the linesman's position.
+     */
+    public double linesmanLeanFactor = DEFAULT_LINESMAN_LEAN_FACTOR, flagTrust = DEFAULT_FLAG_TRUST;
+
     // ---- judgement noise and lean per appeal (evidence units in brackets) ------------------------------------------
 
     /** Offside [metres beyond the line]: noise base, per metre of distance, per metre off the line; lean at 1. */
@@ -94,6 +103,7 @@ public final class LawsParams {
         req(umpireSpeedMps > 0 && refereeSpeedMps > 0 && officialAccel > 0 && officialArriveGain > 0, "movement");
         req(umpirePartisanship >= 0 && umpirePartisanship <= 1, "partisanship");
         req(umpirePerception >= 0 && refereePerception >= 0, "perception");
+        req(linesmanLeanFactor >= 0 && linesmanLeanFactor <= 1 && flagTrust >= 0, "linesmen");
         req(offsideSigmaBaseM >= 0 && offsideSigmaPerM >= 0 && offsideSigmaPerLineM >= 0 && offsideLeanM >= 0,
                 "offside noise");
         req(foulSigmaBase >= 0 && foulSigmaPerM >= 0 && foulLean >= 0, "foul noise");

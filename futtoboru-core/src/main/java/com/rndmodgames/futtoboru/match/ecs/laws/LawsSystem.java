@@ -63,7 +63,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.BallSegment;
  * tackle's lunge that met the man, {@code ContactRecord#aTripped}), a push (a man upset from behind without a charge
  * near the ball) and an outfielder's instinctive handball ({@code ActionRecord#HANDLED}); all fouls under the 1888
  * laws, each a free kick on appeal.</li>
- * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles). Upheld: indirect free kick
+ * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles; from 1891 the referee
+ * rules, a linesman's flag weighed by his view: ENG-LINESMEN). Upheld: indirect free kick
  * where it happened (direct from 1903; a penalty from 1891 in the penalty zone), very rarely a sending-off after a
  * violent foul. Refused: play goes on.</li>
  * <li><b>Clock:</b> half-time at the end of the tick that reaches {@link PlayStateComponent#halfTicks}: ends change,
@@ -138,6 +139,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.appealRandom = world.random().fork("laws:appeal");
         this.discipline = world.random().fork("laws:discipline");
         this.adjudicator = new Adjudicator(world.random().fork("officials:noise"));
+        adjudicator.setLinesmen(lp.linesmanLeanFactor, lp.flagTrust); // ENG-LINESMEN: 1891+ flags
         this.offsideNoise = new Adjudicator.Noise(lp.offsideSigmaBaseM, lp.offsideSigmaPerM, lp.offsideSigmaPerLineM,
                 lp.offsideLeanM);
         this.foulNoise = new Adjudicator.Noise(lp.foulSigmaBase, lp.foulSigmaPerM, 0, lp.foulLean);

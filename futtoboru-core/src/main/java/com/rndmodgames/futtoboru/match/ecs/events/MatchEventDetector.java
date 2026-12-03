@@ -376,7 +376,8 @@ public final class MatchEventDetector {
 
     private static int votes(LawRecord r, int kind) {
         return MatchEvent.appeal(r.homeUmpireVote, r.awayUmpireVote, r.refereeCalled, r.refereeVote, r.given, kind)
-                | (r.leanDecided ? MatchEvent.LEAN_DECIDED : 0) | (r.crowdSwayed ? MatchEvent.CROWD_SWAYED : 0);
+                | (r.leanDecided ? MatchEvent.LEAN_DECIDED : 0) | (r.crowdSwayed ? MatchEvent.CROWD_SWAYED : 0)
+                | (r.flagLeanDecided ? MatchEvent.FLAG_LEAN : 0);
     }
 
     private int score() {

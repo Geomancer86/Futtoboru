@@ -253,7 +253,14 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
                 case FOUL: // B-19 (MATCH_VOICES 5.1): the first decision the umpires' lean or the crowd decided
                     if (e.leanDecided() && !leanTold) {
                         leanTold = true;
-                        incidents.add(new Incident(e.type(), e.minute(), true, null, e.crowdSwayed() ? 2 : 1));
+                        if (!e.crowdSwayed() && e.flagLean()) {
+                            // ENG-LINESMEN: a linesman's flag carried it, for his club: the side the decision favoured
+                            boolean appealHome = e.type() == MatchEventType.FOUL ? e.side() == Team.AWAY
+                                    : e.side() == Team.HOME;
+                            incidents.add(new Incident(e.type(), e.minute(), appealHome == e.given(), null, 3));
+                        } else {
+                            incidents.add(new Incident(e.type(), e.minute(), true, null, e.crowdSwayed() ? 2 : 1));
+                        }
                     }
                     break;
                 default:
