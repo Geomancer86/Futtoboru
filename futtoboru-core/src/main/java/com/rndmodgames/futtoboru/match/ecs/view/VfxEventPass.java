@@ -115,13 +115,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             if (emit && lastGroundContacts >= 0 && contacts > lastGroundContacts) {
                 double speed = ball.speed();
                 if (speed >= BOUNCE_MIN_SPEED) {
-                    view.vfx().push(VfxCatalog.Event.BOUNCE, ball.contactX, ball.contactY, 0, speed / FULL_SPEED,
+                    view.vfx().push(VfxCatalog.Event.BOUNCE, view.pitchMap().x(ball.contactX), view.pitchMap().y(ball.contactY), 0, speed / FULL_SPEED,
                             ball.vx, ball.vy, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.BOUNCE, 0), now);
                 }
                 // VIEW-SURFACE: a landing in standing water also splashes (and ripples the puddle)
                 MarksPass marks = getEngine() == null ? null : getEngine().getSystem(MarksPass.class);
-                if (marks != null && marks.ballLanded(ball.contactX, ball.contactY)) {
-                    view.vfx().push(VfxCatalog.Event.PUDDLE, ball.contactX, ball.contactY, 0,
+                if (marks != null && marks.ballLanded(view.pitchMap().x(ball.contactX), view.pitchMap().y(ball.contactY))) {
+                    view.vfx().push(VfxCatalog.Event.PUDDLE, view.pitchMap().x(ball.contactX), view.pitchMap().y(ball.contactY), 0,
                             0.4 + Math.min(1, speed / FULL_SPEED), ball.vx, ball.vy,
                             VfxEvents.seedOf(seed, tick, VfxCatalog.Event.PUDDLE, 0), now);
                 }
@@ -138,7 +138,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
                 double vx = ball != null ? ball.vx : 0;
                 double vy = ball != null ? ball.vy : 0;
                 double strength = ball != null ? 0.5 + ball.speed() / FULL_SPEED : 1;
-                view.vfx().push(VfxCatalog.Event.WOODWORK, ballSystem.contactX(), ballSystem.contactY(),
+                view.vfx().push(VfxCatalog.Event.WOODWORK, view.pitchMap().x(ballSystem.contactX()), view.pitchMap().y(ballSystem.contactY()),
                         ballSystem.contactZ() + BALL_RADIUS, strength, vx, vy,
                         VfxEvents.seedOf(seed, tick, VfxCatalog.Event.WOODWORK, 0), now);
             }
@@ -154,7 +154,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
                 }
                 // the charger drives along the normal from him to the other man
                 double sign = c.aCharged ? 1 : -1;
-                view.vfx().push(VfxCatalog.Event.CHARGE, c.x, c.y, 0.9, 0.3 + c.closingSpeed / 8, sign * c.nx,
+                view.vfx().push(VfxCatalog.Event.CHARGE, view.pitchMap().x(c.x), view.pitchMap().y(c.y), 0.9, 0.3 + c.closingSpeed / 8, sign * c.nx,
                         sign * c.ny, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.CHARGE, k), now);
             }
         }
@@ -168,7 +168,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
                     continue;
                 }
                 double speed = Math.max(r.incomingSpeed, Math.sqrt(r.afterVx * r.afterVx + r.afterVy * r.afterVy));
-                view.vfx().push(VfxCatalog.Event.HEADER, r.beforeX, r.beforeY, r.beforeZ + BALL_RADIUS,
+                view.vfx().push(VfxCatalog.Event.HEADER, view.pitchMap().x(r.beforeX), view.pitchMap().y(r.beforeY), r.beforeZ + BALL_RADIUS,
                         0.3 + speed / FULL_SPEED, r.afterVx, r.afterVy,
                         VfxEvents.seedOf(seed, tick, VfxCatalog.Event.HEADER, n++), now);
             }
@@ -182,12 +182,12 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         for (int k = 0; k < actions.recordCount(); k++) {
             ActionRecord r = actions.record(k);
             if (r.outcome == ActionRecord.KICKED && r.intent == ActionIntent.SHOT) {
-                view.vfx().push(VfxCatalog.Event.SHOT, r.beforeX, r.beforeY, 0.05, r.footSpeed / SHOT_FULL_SPEED,
+                view.vfx().push(VfxCatalog.Event.SHOT, view.pitchMap().x(r.beforeX), view.pitchMap().y(r.beforeY), 0.05, r.footSpeed / SHOT_FULL_SPEED,
                         -r.afterVx, -r.afterVy, VfxEvents.seedOf(seed, tick, VfxCatalog.Event.SHOT, shots++), now);
             } else if (r.handled && (r.outcome == ActionRecord.CAUGHT || r.outcome == ActionRecord.PARRIED
                     || r.outcome == ActionRecord.PUNCHED)
                     && (r.incomingSpeed >= DIVE_MIN_SPEED || r.beforeZ < 0.5)) {
-                view.vfx().push(VfxCatalog.Event.SAVE_DIVE, r.beforeX, r.beforeY, 0.05,
+                view.vfx().push(VfxCatalog.Event.SAVE_DIVE, view.pitchMap().x(r.beforeX), view.pitchMap().y(r.beforeY), 0.05,
                         r.incomingSpeed / FULL_SPEED, r.afterVx, r.afterVy,
                         VfxEvents.seedOf(seed, tick, VfxCatalog.Event.SAVE_DIVE, dives++), now);
             }

@@ -176,6 +176,45 @@ class MatchHubFlowTest {
         }
     }
 
+    /** PITCH-01a (D46): the preview header names the pitch's size and slope under the "Pitch:" line, on screen at both sizes. */
+    @Test
+    void thePreviewHeaderShowsThePitchSizeAndSlopeAtBothSizes() {
+        Match match = nextMatch(game.getCurrentClub());
+        assertNotNull(match, "Preston have a match to come");
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+        try {
+            for (float[] size : new float[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                graphics.set((int) size[0], (int) size[1]);
+                application.getSession().navigation().reset();
+                MainGameScreen screen = new MainGameScreen(application);
+                try {
+                    screen.resize((int) size[0], (int) size[1]);
+                    frame(screen);
+                    screen.menuManager.openMenuEntry(GameScreenId.HOME);
+                    screen.menuManager.showMatchPreview(match);
+                    frame(screen);
+                    Actor pitch = screen.stage().getRoot().findActor(MatchPreviewScreenTable.PITCH_LINE_NAME);
+                    Actor shape = screen.stage().getRoot().findActor(MatchPreviewScreenTable.PITCH_SHAPE_NAME);
+                    assertNotNull(pitch, "the Pitch: line");
+                    assertNotNull(shape, "the size and slope line");
+                    StringBuilder text = new StringBuilder();
+                    collect(shape, text);
+                    assertTrue(text.toString().contains("yds"), text.toString());
+                    assertTrue(text.toString().contains("level") || text.toString().contains("slopes to the"), text.toString());
+                    com.badlogic.gdx.math.Vector2 at = shape.localToStageCoordinates(new com.badlogic.gdx.math.Vector2());
+                    assertTrue(shape.getWidth() > 0 && at.x >= 0 && at.x + shape.getWidth() <= size[0],
+                            "inside the window: x " + at.x + " w " + shape.getWidth());
+                    com.badlogic.gdx.math.Vector2 above = pitch.localToStageCoordinates(new com.badlogic.gdx.math.Vector2());
+                    assertTrue(at.y < above.y, "the size line sits under the Pitch: line");
+                } finally {
+                    screen.dispose();
+                }
+            }
+        } finally {
+            graphics.set(1280, 720);
+        }
+    }
+
     private static void collect(Actor a, StringBuilder out) {
         if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.Label l) {
             out.append(l.getText()).append('|');

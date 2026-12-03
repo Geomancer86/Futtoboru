@@ -150,7 +150,7 @@ public final class MatchSystems {
         poses[1] = new BodyPose();
         System.arraycopy(extraPoses, 0, poses, 2, extraPoses.length);
         poses[2 + extraPoses.length] = new OfficialPose();
-        InterpolationPass interpolation = world.addDrawPass(new InterpolationPass(world, poses));
+        InterpolationPass interpolation = world.addDrawPass(new InterpolationPass(world, poses).mapInto(frame));
         world.addDrawPass(new CameraPass(frame, interpolation));
         world.addDrawPass(new VfxEventPass(frame, interpolation));
         world.addDrawPass(new SkylinePass(frame));

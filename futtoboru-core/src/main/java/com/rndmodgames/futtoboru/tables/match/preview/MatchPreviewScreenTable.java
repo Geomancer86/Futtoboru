@@ -290,6 +290,13 @@ public class MatchPreviewScreenTable extends VisTable {
             pitch.add(com.rndmodgames.futtoboru.tables.club.GroundRating.pitch(venue, save.getCurrentClub())).left();
             info.add(pitch).left();
             info.row();
+            String shape = com.rndmodgames.futtoboru.tables.club.PitchText.line(venue); // PITCH-01a
+            if (shape != null) {
+                VisLabel size = new VisLabel(LanguageModLoader.getValue("ground_pitch_shape") + ": " + shape);
+                size.setName(PITCH_SHAPE_NAME);
+                info.add(size).left();
+                info.row();
+            }
         }
         // the same weather the match will be played in (MatchSimulator draws it from the same stream)
         String groundKey = NeutralVenues.isNeutral(match) && match.getVenue() != null ? match.getVenue()
@@ -405,6 +412,8 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String ORDERS_CARD_NAME = "hub-orders-card";
     /** WEAR-01: the pitch line of the header (label and word with stars) */
     public static final String PITCH_LINE_NAME = "preview-pitch-line";
+    /** PITCH-01a: the pitch's size and slope line of the header */
+    public static final String PITCH_SHAPE_NAME = "preview-pitch-shape";
     public static final String ORDERS_SHAPE_NAME = "hub-orders-shape";
     public static final String ORDERS_STYLE_NAME = "hub-orders-style";
     public static final String ORDERS_CAPTAIN_NAME = "hub-orders-captain";
