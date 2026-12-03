@@ -100,7 +100,10 @@ public final class ActionParams {
     public double speedSigmaBest = 0.03, speedSigmaWorst = 0.12;
     /** Spin error (1 sigma), best / worst, rad/s (D). */
     public double spinSigmaBest = 1.0, spinSigmaWorst = 5.0;
-    /** Noise x (1 + gain x factor): fatigue 0..1, pressure 0..1, ball saturation 0..1, awkward angle 0..1 (D). */
+    /**
+     * Noise x (1 + gain x factor): fatigue 0..1, pressure 0..1, ball saturation 0..1, awkward angle 0..1 (D).
+     * CAL-C (placeholder D30): the data's clock (engine/ticks.json) plays wetBallGain 0.3.
+     */
     public double fatigueGain = 1.0, pressureGain = 0.8, wetBallGain = 0.6, awkwardGain = 1.0;
     /** Noise x (1 + this) while stumbling (D). */
     public double stumbleGain = 1.0;
@@ -114,7 +117,8 @@ public final class ActionParams {
      * goals, H/D/A 59/17/24 %); without it the ECS played no home advantage (H/D/A 45/16/39, away 2.58 goals).
      * CAL-01b: 0.3 to 0.45 on the RAT-01 squads (better men make less noise, so the same gain was worth less; H/D/A
      * 54/19/27 at 0.3, 58/19/24 at 0.45 over 528 matches). CAL-MEN1 (placeholder D30): the data's clock
-     * (engine/ticks.json) plays 0.55 after the "between men" wave (contract 53 % home wins at 0.45, 61 % at 0.55).
+     * (engine/ticks.json) plays 0.55 after the "between men" wave (contract 53 % home wins at 0.45, 61 % at 0.55);
+     * CAL-C: 0.45 again after "team and era" (with wetBallGain 0.3: wet days gave the home side 75 % of their matches).
      */
     public double awayNoiseGain = 0.45;
 
