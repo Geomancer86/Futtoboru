@@ -25,3 +25,9 @@ Branch `ws/R-R-427`. Sources: English Wikipedia club pages and RSSSF's Combinati
 ## Next
 1. Grounds records for the new clubs (Silverlands, Chapel House, Cocknage Road, Gransmoor Road, Muskham Road, Ecclesall Road).
 2. Stoke Swifts / Everton Liverpool II reserve-side policy (one rule for the Combination).
+
+## Fold (R-427, 2026-12-03)
+- `incoming/R-427/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
