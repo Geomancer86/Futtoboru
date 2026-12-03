@@ -114,8 +114,8 @@ public class ReElectionManager {
     /** LG-1892b: the FA Cup holder at the end of the season starting in a year, or null. */
     private Function<Integer, Long> cupHolder = year -> cupHolderOf(save(), year);
     /** LG-1892b: the hook LG-1892d replaces: called once the meeting has filled the Second Division. */
-    private java.util.function.BiConsumer<League, CompetitionEdition> secondDivisionFormed = (l, s) -> {
-    };
+    private java.util.function.BiConsumer<League, CompetitionEdition> secondDivisionFormed =
+            this::formSecondDivision; // LG-1892d
 
     public ReElectionManager(Futtoboru game) {
         this.game = game;
@@ -141,7 +141,12 @@ public class ReElectionManager {
         this.cupHolder = cupHolder;
     }
 
-    /** LG-1892d: what to do once the meeting has elected the Second Division (default: nothing more yet). */
+    /** LG-1892d: the default hook: the Second Division becomes a league ({@link SecondDivision#form}). */
+    private void formSecondDivision(League league, CompetitionEdition season) {
+        SecondDivision.form(game, league, season, save().getGameDate());
+    }
+
+    /** LG-1892d: what to do once the meeting has elected the Second Division (default: {@link SecondDivision#form}). */
     public void setSecondDivisionFormed(java.util.function.BiConsumer<League, CompetitionEdition> hook) {
         this.secondDivisionFormed = hook != null ? hook : (l, s) -> {
         };
@@ -174,7 +179,8 @@ public class ReElectionManager {
      * @return true when a vote is now pending
      */
     public boolean open(League league, CompetitionEdition season, List<Club> standings, LocalDateTime now) {
-        if (league == null || season == null || season.getReElection() != null || standings == null || now == null) {
+        if (league == null || season == null || season.getReElection() != null || standings == null || now == null
+                || league.isLapsed()) {
             return false;
         }
         ReElectionRule rule = rules.apply(league);
@@ -189,6 +195,9 @@ public class ReElectionManager {
         Divisions split = divisions.apply(league, nextOpening);
         if (split == null) {
             split = Divisions.NONE;
+        }
+        if (split.secondDivisionClubs() > 0 && Leagues.byDataId(save(), SecondDivision.DATA_ID) != null) {
+            split = new Divisions(0, split.cupHolderExempt()); // LG-1892d: formed once; later it fills its own chairs
         }
         Long excused = split.cupHolderExempt() && retiring > 0 ? excusedCupHolder(standings, retiring, startYear) : null;
         // ALL-01c: a league with chairs (the Alliance's twelve) also fills the chairs empty now
@@ -419,7 +428,7 @@ public class ReElectionManager {
         if (lower) {
             vote.getApplicantIds().removeIf(id -> {
                 Club c = save().getClubById(id);
-                return c != null && Leagues.of(save(), c) != null;
+                return c != null && !Leagues.mayApplyFrom(save(), Leagues.of(save(), c), league); // LG-1892d: by level
             });
         }
         ReElectionRule rule = rules.apply(league);
@@ -473,7 +482,7 @@ public class ReElectionManager {
 
     /** ALL-01d: a club may stand as an applicant now: not in this league (nor in any for a lower one), an XI, a ground. */
     private boolean mayApply(League league, Club c, boolean lower) {
-        if (Leagues.lists(league, c) || (lower && Leagues.of(save(), c) != null)) {
+        if (Leagues.lists(league, c) || (lower && !Leagues.mayApplyFrom(save(), Leagues.of(save(), c), league))) {
             return false;
         }
         return c.getPlayers() != null && c.getPlayers().size() >= 11 && c.getStadium() != null;
@@ -500,8 +509,8 @@ public class ReElectionManager {
             if (c == null || c.getId() == null || members.contains(c.getId()) || out.containsKey(c.getId())) {
                 continue;
             }
-            if (lower && Leagues.of(save(), c) != null) {
-                continue; // ALL-01c: a lower league (the Alliance) takes no club of another league
+            if (lower && !Leagues.mayApplyFrom(save(), Leagues.of(save(), c), league)) {
+                continue; // ALL-01c: a lower league takes no club of its own level or above (LG-1892d: by level)
             }
             if (countryId != null && (c.getCountry() == null || !countryId.equals(c.getCountry().getId()))) {
                 continue;
@@ -550,7 +559,7 @@ public class ReElectionManager {
         if (leagues == null || now == null) {
             return held;
         }
-        for (League league : leagues) {
+        for (League league : new ArrayList<>(leagues)) { // LG-1892d: a meeting may add the Second Division
             CompetitionEdition season = pendingSeason(league);
             if (season != null) {
                 sendOwnCanvass(league, season, now); // ALL-01d
@@ -935,7 +944,15 @@ public class ReElectionManager {
 
     /** The rule from the data: the League's competition record, by the league's data id (ALL-01a). */
     private ReElectionRule ruleFromData(League league) {
-        return ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataIdOf(league));
+        String dataId = dataIdOf(league);
+        ReElectionRule rule = ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataId);
+        if (rule != null && SecondDivision.DATA_ID.equals(dataId) && save() != null && save().getGameDate() != null) {
+            Integer places = SecondDivision.reElectionPlaces(save().getGameDate().toLocalDate());
+            if (places != null) {
+                rule = rule.withPlaces(places); // LG-1892d: league.secondDivisionReElection, when the era says it
+            }
+        }
+        return rule;
     }
 
     /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */

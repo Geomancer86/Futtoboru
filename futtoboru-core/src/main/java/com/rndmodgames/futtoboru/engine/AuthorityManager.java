@@ -199,7 +199,7 @@ public class AuthorityManager {
                 new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager();
             
             for (League league : leagues) {
-                if (league == null) continue;
+                if (league == null || league.isLapsed()) continue; // LG-1892e: a lapsed league plays no more
                 
                 // Check if league is complete
                 if (standingsManager.isLeagueComplete(league)) {
@@ -723,6 +723,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 if (league == null) {
                     Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Found null league in list");
                     continue;
+                }
+                if (league.isLapsed()) {
+                    continue; // LG-1892e: a lapsed league has no clubs and no fixtures
                 }
                 
                 Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Checking league: " + league.getName());
@@ -2070,7 +2073,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             for (League league : currentGame.getMainAuthority().getLeagues()) {
                 // G-08: never while a season is still being played (the 1889-90 season was generated on 1 January
                 // 1889 with the old clubs) or while its re-election waits for the annual meeting
-                if (league == null || isSeasonRunning(league) || reElection.isPending(league)) {
+                if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)) {
                     continue;
                 }
                 if (needsNextSeasonGeneration(league, currentDate)) {
@@ -2099,7 +2102,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         LocalDateTime currentDate = currentGame.getGameDate();
         if (currentDate == null) return;
         
-        if (!reElection.isPending(league) && needsNextSeasonGeneration(league, currentDate)) {
+        if (!league.isLapsed() && !reElection.isPending(league) && needsNextSeasonGeneration(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }

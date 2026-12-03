@@ -23,6 +23,11 @@ public class League implements Serializable {
     private String dataId;
     private String name;
     private Integer level;
+    /**
+     * LG-1892e: the year the league lapsed (the Alliance absorbed by the League's Second Division in 1892), or null
+     * while it plays. A lapsed league keeps its history but has no clubs, seasons or meetings. Additive save field.
+     */
+    private Integer lapsedYear;
     private String sourceLink;
     
     private List<Club> leagueClubs;
@@ -61,6 +66,19 @@ public class League implements Serializable {
 
     public void setDataId(String dataId) {
         this.dataId = dataId;
+    }
+
+    public Integer getLapsedYear() {
+        return lapsedYear;
+    }
+
+    public void setLapsedYear(Integer lapsedYear) {
+        this.lapsedYear = lapsedYear;
+    }
+
+    /** @return true when the league has lapsed (LG-1892e) */
+    public boolean isLapsed() {
+        return lapsedYear != null;
     }
 
     public String getName() {

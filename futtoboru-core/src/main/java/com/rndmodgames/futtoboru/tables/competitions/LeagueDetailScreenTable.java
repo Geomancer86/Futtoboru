@@ -126,7 +126,7 @@ public class LeagueDetailScreenTable extends VisTable {
             VisTable others = new VisTable(true);
             others.add(CompetitionUi.dim(LanguageModLoader.getValue("league_switch"))).left();
             for (League other : all) {
-                if (other == selectedLeague || other.getName() == null) {
+                if (other == selectedLeague || other.getName() == null || other.isLapsed()) { // LG-1892e
                     continue;
                 }
                 com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(other.getName());
