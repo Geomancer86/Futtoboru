@@ -247,7 +247,7 @@ class MatchWorldTest {
      * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
      * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x1c10b4ec64618f0fL; // CAL-C (ecs-0.36): stale since ENG-TEAM1; moved by ENG-TEAM2 (gusts, captain, patches) and ENG-VOICES (voice state hashed), engine defaults
+    static final long GOLDEN_SHORT_PLAY = 0xe02df99a8b087abeL; // ENG-FIX1 (ecs-0.37): plans that come off, aerial duels
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

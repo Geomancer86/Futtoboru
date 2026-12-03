@@ -107,14 +107,32 @@ public final class AiParams {
     public double planPressure = 0.6, planSpaceAheadM = 7;
     /** A mate open for a short ball: within this, m, and no opponent within planOpenM of him. */
     public double planShortM = 22, planOpenM = 4;
-    /** IN_CHANNEL: this far from touch (m) or less, in the opponents' half; NEAR_BYLINE: within this of the goal line, m. */
+    /**
+     * IN_CHANNEL: this far from touch (m) or less (and wide where the cross option is on), within the crossing zone of
+     * the goal line (ENG-FIX1); NEAR_BYLINE: within this of the goal line, m.
+     */
     public double planChannelM = 18, planBylineM = 14;
-    /** CUTBACK_MATE: a mate behind the ball's line within this of the penalty spot, m; CROSS_TARGET: a mate in the box. */
+    /**
+     * CUTBACK_MATE: a mate behind the point the ball is cut back from (the byline zone) within this of the penalty
+     * spot, m; CROSS_TARGET: a mate in the box.
+     */
     public double planCutbackM = 14;
+    /**
+     * ENG-FIX1 (placeholder under D30, CAL-D tunes): a receive step may also take the ball's travel to him at its
+     * believed speed (at least {@code planBallMps}, m/s), a carry step the distance still to go at {@code planCarryMps}
+     * (m/s), on top of {@link #planStepMaxS}; the cross costs {@code planCrowdCost} more per opponent in the goalmouth
+     * beyond our men there, and the cut-back costs {@code planCutbackCost} plus its technique share.
+     */
+    public double planBallMps = 3, planCarryMps = 4, planCrowdCost = 0.5, planCutbackCost = 0.6;
     /** A pass in flight toward a man is BALL_COMING for him within this, m. */
     public double planBallComingM = 25;
     /** The one-two runner sets off for this long after his pass (a run like a run in behind), s. */
     public double planRunS = 1.5;
+    /**
+     * ENG-FIX1 (placeholder under D30): the one-two giver runs at least this far beyond his partner (as he reads him),
+     * m, short of the offside line.
+     */
+    public double planRunPastM = 6;
 
     // ---- B-06H Football sense (MATCH_AI_HYBRID 7, IQ-07 to IQ-11; placeholder under D30) ---------------------------
     /** Football sense on: effective sense scales noise, reactions, options seen, duty, reviews and plan depth. */
@@ -210,6 +228,11 @@ public final class AiParams {
      * {@code headingReadinessScale} 1.3, so an average man of 1888 heads (1.5 headers a match at 1.0, ~9 at 1.3).
      */
     public boolean aerial = true;
+    /**
+     * ENG-FIX1 (B-11, placeholder under D30): a marker whose man going for a high ball is this near, m, jumps with him
+     * when he can meet it with his head (0 = off); the cover man contests a header he can meet in time.
+     */
+    public double aerialContestM = 3;
     public double aerialLookS = 2.4, aerialStepS = 0.1, headingReadinessScale = 1.0, wetHeadingLoss = 0.4,
             headBoxBonus = 0.15, headWillAt = 0.5;
 
@@ -502,7 +525,8 @@ public final class AiParams {
                 && keeperLongRushMinM >= 0 && keeperLongRushMaxM >= keeperLongRushMinM && keeperLongBallMps >= 0, "stage 2 trees");
         req(planMaxRank >= 0 && planMaxRank <= 10 && planBonus >= 0 && planStepMaxS > 0 && planBoardS > 0
                 && planPressure >= 0 && planSpaceAheadM >= 0 && planShortM > 0 && planOpenM >= 0 && planChannelM >= 0
-                && planBylineM >= 0 && planCutbackM >= 0 && planBallComingM >= 0 && planRunS >= 0, "stage 3 plans");
+                && planBylineM >= 0 && planCutbackM >= 0 && planBallComingM >= 0 && planRunS >= 0 && planRunPastM >= 0 && planBallMps > 0
+                && planCarryMps > 0 && planCrowdCost >= 0 && planCutbackCost > 0, "stage 3 plans");
         req(senseConcentrationLoss >= 0 && senseConcentrationLoss <= 1 && senseLow >= 0 && senseHigh >= senseLow
                 && senseHigh <= 1 && senseMaxExtraTicks >= 0 && senseMaxExtraTicks <= 15 && senseBallPull >= 0
                 && senseBallPull <= 1 && senseSimplicity >= 0 && eraSimplicity >= 0 && partnerMinSense >= 0,
@@ -521,7 +545,7 @@ public final class AiParams {
         req(crossZoneM >= 0 && crossWideM >= 0 && rushS >= 0 && rushChargeM >= 0 && crossLeadS >= 0
                 && crossHighZ >= crossLowZ && crossLowZ >= 0, "goalmouth (B-10)");
         req(aerialLookS > 0 && aerialStepS > 0 && headingReadinessScale >= 0 && wetHeadingLoss >= 0
-                && wetHeadingLoss <= 1 && headWillAt >= 0, "aerial (B-11)");
+                && wetHeadingLoss <= 1 && headWillAt >= 0 && aerialContestM >= 0, "aerial (B-11)");
         req(jockeyGoalSideM >= 0 && jockeyHoldS >= 0 && jockeyPounceM >= 0 && commitAt >= 0 && coverSupportM >= 0
                 && coverLaneM >= 0 && dangerM >= 0 && dribblerM >= 0 && coverBehindM >= 0 && dutyRadiusM >= 0 && dutyWeight >= 0
                 && dutyWeight <= 1, "unit defending (B-08)");

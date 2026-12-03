@@ -367,7 +367,12 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             case ON_BALL, FIRST_DEFENDER -> onBall.onBall(i, ourBall);
             case COVER -> onBall.press(i);
             case SUPPORT, RECEIVE -> offBall.support(i, slot, tc);
-            default -> offBall.defend(i, slot); // MARK, SHAPE, RECOVER
+            case MARK -> {
+                if (!onBall.contestMarked(i)) { // ENG-FIX1 (B-11): he jumps with his man for a high ball
+                    offBall.defend(i, slot);
+                }
+            }
+            default -> offBall.defend(i, slot); // SHAPE, RECOVER
         }
     }
 
