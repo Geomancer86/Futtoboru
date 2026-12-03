@@ -51,6 +51,9 @@ public class Message implements Serializable {
     private LocalDateTime handledOn; // DEL-01c: the day the delegate answered (the undo window), null when none
     private List<String> handledWeighed; // DEL-01c: the options he weighed (InboxDelegate.Weighed), null when none
     private Boolean delegationTakenBack; // DEL-01c: the secretary took the answer back (no policy answers it again)
+    private List<Long> handledMen;   // DEL-01d: the men his answer settled (recruitment) or engaged (trainer), null when none
+    private Integer handledMark;     // DEL-01d: the fact his answer is later judged against (supporters' mood), null when none
+    private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -292,6 +295,33 @@ public class Message implements Serializable {
 
     public void setDelegationTakenBack(Boolean delegationTakenBack) {
         this.delegationTakenBack = delegationTakenBack;
+    }
+
+    /** DEL-01d: the men the delegate's answer settled (a recruitment letter) or engaged (trainer applicants). */
+    public List<Long> getHandledMen() {
+        return handledMen;
+    }
+
+    public void setHandledMen(List<Long> handledMen) {
+        this.handledMen = handledMen;
+    }
+
+    /** DEL-01d: the fact the answer is later judged against (the supporters' mood when he answered), or null. */
+    public Integer getHandledMark() {
+        return handledMark;
+    }
+
+    public void setHandledMark(Integer handledMark) {
+        this.handledMark = handledMark;
+    }
+
+    /** DEL-01d: how the delegate's answer turned out (an outcome code of {@code DelegateTrust}), null until judged. */
+    public String getHandledVerdict() {
+        return handledVerdict;
+    }
+
+    public void setHandledVerdict(String handledVerdict) {
+        this.handledVerdict = handledVerdict;
     }
 
     /** DELEG-01: true when a delegate (not the player) answered this letter. */

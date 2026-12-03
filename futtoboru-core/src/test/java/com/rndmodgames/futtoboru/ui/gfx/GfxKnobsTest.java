@@ -37,7 +37,8 @@ class GfxKnobsTest {
                 q.select(level);
                 // VFX-01: the particles are off at low quality, VIEW-SURFACE the cloud shadows too; every other
                 // module draws at every level
-                boolean off = (module.equals("particles") || module.equals("clouds") || module.equals("ball_aids") || module.equals("carrier_ring")) && level.equals(GraphicsQuality.LOW);
+                boolean off = (module.equals("particles") || module.equals("ball_aids") || module.equals("carrier_ring")) && level.equals(GraphicsQuality.LOW)
+                        || module.equals("clouds") && (level.equals(GraphicsQuality.LOW) || level.equals(GraphicsQuality.MEDIUM)); // C-12: high and up
                 assertEquals(!off, q.on(module), module + (off ? " on" : " off") + " at " + level);
                 if (q.knobs(module).contains(GraphicsQuality.TICKS)) {
                     assertTrue(q.ticks(module) >= 1);

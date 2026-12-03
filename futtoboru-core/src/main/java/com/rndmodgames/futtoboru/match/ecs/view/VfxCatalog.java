@@ -42,7 +42,18 @@ public final class VfxCatalog {
         /** C-10: a stride into standing water (MarksPass puddles). */
         STEP_WET,
         /** C-10: the keeper goes to ground for the ball (the action records). */
-        SAVE_DIVE
+        SAVE_DIVE,
+        /** C-08/E-03: a puff of pipe smoke over a full bank ({@link AtmosphereEmitters}); optional in a catalogue. */
+        HAZE,
+        /** C-08/E-03: the glow of a cigarette in the crowd; optional. */
+        EMBER,
+        /** C-08/E-03: a match struck in the dusk; optional. */
+        FLARE;
+
+        /** The atmosphere events may be missing from a catalogue (nothing is drawn for them). */
+        boolean optional() {
+            return this == HAZE || this == EMBER || this == FLARE;
+        }
     }
 
     /** The ground an effect lands on. */
@@ -292,15 +303,18 @@ public final class VfxCatalog {
             }
             events.put(event, byGround);
         }
-        if (events.size() != Event.values().length) {
-            throw new IllegalArgumentException(PATH + ": every event needs an entry " + List.of(Event.values()));
+        for (Event e : Event.values()) {
+            if (!events.containsKey(e) && !e.optional()) {
+                throw new IllegalArgumentException(PATH + ": every event needs an entry " + List.of(Event.values()));
+            }
         }
         return new VfxCatalog(Collections.unmodifiableList(new ArrayList<>(byId.values())), events, moths);
     }
 
-    /** The emitter of {@code event} on {@code ground}. */
+    /** The emitter of {@code event} on {@code ground}; null only for an optional atmosphere event the file leaves out. */
     public Emitter emitter(Event event, Ground ground) {
-        return events.get(event).get(ground);
+        EnumMap<Ground, Emitter> m = events.get(event);
+        return m == null ? null : m.get(ground);
     }
 
     public List<Emitter> emitters() {

@@ -43,6 +43,8 @@ public final class ResponsibilitiesCard {
     /** DELEG-02: the "hand it to the committee" / "take it back from the committee" controls, + the rule key */
     public static final String ASSIGN_COMMITTEE_NAME = "resp-assign-committee-";
     public static final String REVOKE_COMMITTEE_NAME = "resp-revoke-committee-";
+    /** DEL-01d: his eye-for-the-kind stars on a category's row, + the rule key */
+    public static final String EYE_NAME = "resp-eye-";
 
     private ResponsibilitiesCard() {
     }
@@ -92,6 +94,16 @@ public final class ResponsibilitiesCard {
             card.add(new VisLabel(categoryWord(key))).left().padRight(UiTheme.space("md"));
             VisTable controls = new VisTable(true);
             controls.left();
+            if (trainerEligible && self != null) {
+                // DEL-01d: his eye for this kind as the secretary sees it, after how his past picks turned out
+                PerceptionStars.Rating eye = com.rndmodgames.futtoboru.engine.inbox.DeskRows.judging(save,
+                        club.getId(), self, DelegationCatalog.idOf(rule));
+                if (eye.seen()) {
+                    StarRating stars = new StarRating(eye);
+                    stars.setName(EYE_NAME + key);
+                    controls.add(stars).left().padRight(UiTheme.space("xs"));
+                }
+            }
             if (trainerEligible) {
                 controls.add(trainerControl(save, club, person, self, scope, key, handledByHim, refresh)).left();
             }

@@ -46,11 +46,14 @@ public final class ViewFrame implements FrameContext {
     private boolean paused;
     private boolean replaying;
     private double wetness;
+    private double windX = Double.NaN;
+    private double windY = Double.NaN;
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
+    private String place;
     private double groundBearing = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
@@ -67,6 +70,10 @@ public final class ViewFrame implements FrameContext {
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
+    private AtmosphereContext atmosphere;
+    private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
+    private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -198,6 +205,20 @@ public final class ViewFrame implements FrameContext {
         this.wetness = wetness;
     }
 
+    /** FUT-03 C-12: the air over the ground this frame, m/s (the sim's ball wind, read only); NaN until set. */
+    public double windX() {
+        return windX;
+    }
+
+    public double windY() {
+        return windY;
+    }
+
+    public void setWind(double windX, double windY) {
+        this.windX = windX;
+        this.windY = windY;
+    }
+
     /** Ground surface this frame (the match's {@code PitchConditions} at the centre spot; picks snow vs rain). */
     public Surface surface() {
         return surface;
@@ -227,6 +248,15 @@ public final class ViewFrame implements FrameContext {
         this.kickOff = kickOff;
         this.latitude = latitude;
         this.longitude = longitude;
+    }
+
+    /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
+    public String place() {
+        return place;
+    }
+
+    public void setPlace(String clubDataId) {
+        this.place = clubDataId;
     }
 
     /** Length of one simulation tick (velocities from two captured positions). */
@@ -365,10 +395,36 @@ public final class ViewFrame implements FrameContext {
         return tossEra[kind];
     }
 
+    /** FUT-03 D-15: whether the goals have nets on the match's day (none before 1891-92). */
+    public boolean nets() {
+        return nets;
+    }
+
+    public void setNets(boolean nets) {
+        this.nets = nets;
+    }
+
     public void setTossEra(double hats, double sticks, double handkerchiefs) {
         tossEra[0] = hats;
         tossEra[1] = sticks;
         tossEra[2] = handkerchiefs;
+    }
+
+    /**
+     * E-02/E-03: what the era gate needs to know about this match and the table to ask; null until the match screen
+     * feeds them (every era-gated atmosphere look then stays off, default deny).
+     */
+    public AtmosphereContext atmosphere() {
+        return atmosphere;
+    }
+
+    public AtmosphereEra atmosphereEra() {
+        return atmosphereEra;
+    }
+
+    public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
+        this.atmosphere = atmosphere;
+        this.atmosphereEra = era == null ? AtmosphereEra.EMPTY : era;
     }
 
     /** CROWD-MOMENTS: a cup final or semi-final (the winners' crowd runs on at the final whistle). */
