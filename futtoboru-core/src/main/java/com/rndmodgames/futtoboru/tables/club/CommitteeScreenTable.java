@@ -13,6 +13,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMotion;
+import com.rndmodgames.futtoboru.data.GroundWork;
+import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
@@ -158,35 +160,19 @@ public class CommitteeScreenTable extends VisTable {
         Cards.section(card, LanguageModLoader.getValue("motion_heading"), 2);
         java.time.LocalDateTime now = currentGame.getGameDate();
         for (String kind : Motions.KINDS) {
-            String why = Motions.whyNot(currentGame, club, kind, now);
-            int pence = Motions.costOf(currentGame, club, kind, now);
-            String what = LanguageModLoader.getValue(Motions.kindKey(kind));
-            if (pence > 0) {
-                what = what + " (" + Money.format(Shortlists.pounds(pence)) + ")";
-            }
-            // TEST-01 sweep: motion and button on one line, the leaning under it (three columns ran past 1280)
-            card.add(Cards.prose(what, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"));
-            String leaning = why != null ? LanguageModLoader.getValue(why)
-                    : LanguageModLoader.getValue(Motions.forecast(currentGame, club, kind, now));
-            VisTextButton put = new VisTextButton(LanguageModLoader.getValue("motion_put"));
-            put.setDisabled(why != null);
-            put.addListener(new ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, Actor actor) {
-                    if (put.isDisabled()) {
-                        return;
-                    }
-                    SpendConfirm.motion(put.getStage(), kind, pence, () -> {
-                        Motions.put(currentGame, club, kind, currentGame.getGameDate(), game.random());
-                        updateDynamicComponents();
-                    });
-                }
-            });
-            card.add(put).left().top();
-            card.row();
-            card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).colspan(2).left()
-                    .width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm"))
-                    .row();
+            motionRow(card, currentGame, club, kind, now);
+        }
+        // GRD-01a: close-season ground works, each a motion of its own (the same vote, the same minute book)
+        Cards.section(card, LanguageModLoader.getValue("ground_works_heading"), 2);
+        GroundWork building = GroundWorks.underWay(club);
+        if (building != null) {
+            card.add(Cards.prose(LanguageModLoader.format("ground_work_under_way",
+                    LanguageModLoader.getValue(Motions.kindKey(building.getKind())),
+                    GameFormat.mediumDate(building.getReadyOn().toLocalDate())), "text.primary")).colspan(2).left()
+                    .width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        for (String kind : GroundWorks.KINDS) {
+            motionRow(card, currentGame, club, kind, now);
         }
         int shown = 0;
         for (CommitteeMotion m : c.getMotions()) {
@@ -212,6 +198,48 @@ public class CommitteeScreenTable extends VisTable {
             }
         }
         return card;
+    }
+
+    /** One motion: what it asks (and costs), the button, then how the committee leans or why it cannot be put. */
+    private void motionRow(VisTable card, SaveGame currentGame, Club club, String kind, java.time.LocalDateTime now) {
+        boolean ground = GroundWorks.isKind(kind);
+        String why = Motions.whyNot(currentGame, club, kind, now);
+        int pence = Motions.costOf(currentGame, club, kind, now);
+        String what = LanguageModLoader.getValue(Motions.kindKey(kind));
+        if (pence > 0) {
+            what = what + " (" + Money.format(Shortlists.pounds(pence)) + ")";
+        }
+        // TEST-01 sweep: motion and button on one line, the leaning under it (three columns ran past 1280)
+        card.add(Cards.prose(what, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"));
+        String leaning = why != null ? LanguageModLoader.getValue(why)
+                : LanguageModLoader.getValue(Motions.forecast(currentGame, club, kind, now));
+        VisTextButton put = new VisTextButton(ground ? LanguageModLoader.getValue("ground_work_put")
+                : LanguageModLoader.getValue("motion_put"));
+        put.setDisabled(why != null);
+        put.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (put.isDisabled()) {
+                    return;
+                }
+                SpendConfirm.motion(put.getStage(), kind, pence, () -> {
+                    Motions.put(currentGame, club, kind, currentGame.getGameDate(), game.random());
+                    updateDynamicComponents();
+                });
+            }
+        });
+        card.add(put).left().top();
+        card.row();
+        if (ground) {
+            GroundWorks.Work w = GroundWorks.of(kind);
+            card.add(Cards.prose(LanguageModLoader.format("ground_work_effect", GameFormat.integer(w.places()),
+                    GameFormat.integer(w.weeks()), LanguageModLoader.getValue(GroundWorks.wordAfter(club, kind))),
+                    "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow"))
+                    .padLeft(UiTheme.space("lg")).row();
+        }
+        card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).colspan(2).left()
+                .width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm"))
+                .row();
     }
 
     /** WHY-01b: the mood and its last causes, the place against the target, how far the next warning is. */
