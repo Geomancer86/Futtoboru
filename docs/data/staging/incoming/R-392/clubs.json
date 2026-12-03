@@ -1220,5 +1220,411 @@
       }
     ],
     "notes": "R-392: Rostov-on-Don, Russia; founded 27 August 1937; RODKA 1937-1953, ODO 1954-1956, SKVO 1957-1959 and again 2013-2015, SKA restored in March 2015 (names between 1960 and 2012 not printed). SKA SKVO Stadium, capacity 27,300, opening not printed; colours not printed. Soviet Top League runners-up 1966; Soviet Cup 1981 (runners-up 1969, 1971); Soviet First League 1958 (runners-up 1974, 1978, 1983). Dissolution not printed. Not FC Rostov (fc-rostov): the page only says it is not to be confused with it. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "deportivo-portugues",
+    "name": "Deportivo Portugués",
+    "fullName": "Club Deportivo Portugués",
+    "country": "venezuela",
+    "founded": 1958,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Portugués"
+    ],
+    "notes": "R-392: Caracas, Venezuela; founded 1958; usual name Portugués; names with years not printed; colours not printed. Estadio Olímpico de la UCV, Caracas, capacity 30,000, opening not printed. Primera División Venezolana 1958, 1960, 1962, 1967; Copa de Venezuela 1959 and 1972; Copa Simón Bolívar runners-up 1972. Dissolved in 1985 (exact date not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sud-america-montevideo",
+    "name": "Sud América",
+    "fullName": "Institución Atlética Sud América",
+    "country": "uruguay",
+    "founded": 1914,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sud_América"
+    ],
+    "notes": "R-392: Montevideo, Uruguay; founded 15 February 1914; formed from the team formerly known as Montevideo Helios (no date printed); also IASA; nicknames Buzones and Naranjitas; colours not printed. Parque Carlos Ángel Fossa, capacity 6,000, opening not printed. Segunda División 1951, 1954, 1957, 1963, 1975, 1994, 2013; Divisional Intermedia 1926. Dissolution not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "deportivo-irapuato",
+    "name": "Irapuato",
+    "fullName": "Club Deportivo Irapuato",
+    "country": "mexico",
+    "founded": 1911,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irapuato_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Club Mutualista Irapuatense",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irapuato_F.C."
+        ]
+      },
+      {
+        "name": "Club Deportivo Internacional de Irapuato",
+        "from": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irapuato_F.C."
+        ]
+      },
+      {
+        "name": "Club Deportivo Irapuato",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irapuato_F.C."
+        ]
+      },
+      {
+        "name": "Real Irapuato",
+        "from": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Irapuato_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Irapuato, Guanajuato, Mexico; founded 15 February 1911 and refounded 27 March 2022; nickname Los Azulgranas. Names as printed with years: Club Mutualista Irapuatense 1910, Club Deportivo Internacional de Irapuato 1921, Club Deportivo Irapuato 1948 and in later spells, Real Irapuato 2002-04, Club Irapuato Por Siempre 2008-13, Club Atlético Irapuato 2019-20. The franchise was sold and moved several times (announced move to Veracruz on 26 December 2001, a Mérida franchise in 2005, to Zacatepec in 2012-13, a Ballenas Galeana franchise on 29 May 2014, to Los Mochis on 7 June 2015, a hiatus announced 10 September 2021; the page was read to character 100,000 of 225,009, so the lineage is as that part prints it). Estadio Sergio León Chávez, capacity 25,000, opened 1969 as Estadio Irapuato and renamed in 1990. Guanajuato league 1928; Segunda División promotion 1954; Liga de Expansión runners-up Apertura 2025; lost its Liga de Expansión place at the end of 2025-26. Colours not printed (early 1928 kit white with black shorts). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sk-voest-linz",
+    "name": "VÖEST Linz",
+    "fullName": "SK VÖEST Linz",
+    "country": "austria",
+    "founded": 1946,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VÖEST_Linz"
+    ],
+    "nameHistory": [
+      {
+        "name": "SV Eisen und Stahl 1946 Linz",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VÖEST_Linz"
+        ]
+      },
+      {
+        "name": "SK VÖEST Linz",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VÖEST_Linz"
+        ]
+      },
+      {
+        "name": "SK VOEST Linz",
+        "from": 1978,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VÖEST_Linz"
+        ]
+      },
+      {
+        "name": "FC Stahl Linz",
+        "from": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VÖEST_Linz"
+        ]
+      },
+      {
+        "name": "FC Linz",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/VÖEST_Linz"
+        ]
+      }
+    ],
+    "notes": "R-392: Linz, Upper Austria; founded 30 June 1946 as SV Eisen und Stahl 1946 Linz; SK VÖEST Linz in 1949, SK VOEST (no umlaut) in 1978, FC VOEST Linz in 1990-91, FC Stahl Linz in 1991, FC Linz in 1993; blue and white from summer 1972 (black and white before). Ground ASKÖ Neue Heimat (capacity and opening not printed). Bundesliga champions 1974 (runners-up 1975 and 1980); Austrian Cup runners-up 1978 and 1994; First League 1991 and 1996; Regional League Central 1969. Merged with LASK (a long-time rival) in 1997 because of financial difficulties (date not printed); a club re-established in 2013 as FC Stahl Linz is named its official successor by the Bundesliga (no record). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-eisenstadt",
+    "name": "SC Eisenstadt",
+    "fullName": "SportClub Eisenstadt",
+    "country": "austria",
+    "founded": 1907,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Eisenstadt"
+    ],
+    "notes": "R-392: Eisenstadt, Burgenland, Austria; founded 1907 and refounded in 2018; names and colours not printed. Lindenstadion, capacity 14,000, opening not printed. Austrian First League 1980; Regional League East 1967 and 1971; Mitropa Cup 1984. Folded in 2008 (exact date not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "szombierki-bytom",
+    "name": "Szombierki Bytom",
+    "fullName": "Towarzystwo Sportowe Szombierki Bytom",
+    "country": "poland",
+    "founded": 1919,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szombierki_Bytom"
+    ],
+    "notes": "R-392: Bytom (Szombierki district), Poland; the infobox gives November 1919 (a category lists 1945); nicknames Zieloni and Szombry; colours not printed. Stadion Szombierek, capacity 20,000, opening not printed. Ekstraklasa champions 1979-80 (runners-up 1964-65, third 1980-81); Polish Cup semi-finals 1952, 1962-63, 1972-73, 1979-80; European Cup second round 1980-81; UEFA Cup first round 1981-82. Dissolution not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kastoria",
+    "name": "Kastoria",
+    "fullName": "Athlitikos Gymnastikos Syllogos Kastoria",
+    "country": "greece",
+    "founded": 1963,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kastoria_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "AGS Kastoria",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kastoria_F.C."
+        ]
+      },
+      {
+        "name": "AS Kastoria 1980",
+        "from": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kastoria_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Kastoria, Western Macedonia, Greece; founded 6 August 1963 as AGS Kastoria by the merger of Aris, Atromitos and Orestias; Athlitikos Syllogos Kastoria (year not printed); AS Kastoria 1980 in 2021; nickname the Fur traders; red, yellow and white. Municipal Stadium of Kastoria, capacity 8,000, opening not printed. Second tier 1973-74; Gamma Ethniki 1994-95 and 2003-04; Greek Cup 1979-80; Kastoria FCA First Division five wins 2012-13 to 2025-26. Dissolved in 2021 because of financial problems (exact date not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-lokomotiva-kosice",
+    "name": "Lokomotíva Košice",
+    "fullName": "FC Lokomotíva Košice",
+    "country": "slovakia",
+    "founded": 1946,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+    ],
+    "nameHistory": [
+      {
+        "name": "ŠK Železničiari Košice",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "ZSJ Dynamo ČSD Košice",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "TJ Lokomotíva Košice",
+        "from": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "TJ Lokomotíva VSŽ Košice",
+        "from": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "TJ Lokomotíva Košice",
+        "from": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "FK Lokomotíva Košice",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "FK Lokomotíva Energogas Košice",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "FC Lokomotíva Košice",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "FC Spoje Lokomotíva Košice",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      },
+      {
+        "name": "FC Lokomotíva Košice",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+        ]
+      }
+    ],
+    "notes": "R-392: Košice, Slovakia; founded 1946. Names with years: ŠK Železničiari Košice 1946, ŠK Železničiari Sparta Košice 1946, ZSJ Dynamo ČSD Košice 1949, TJ Lokomotíva Košice 1952, TJ Lokomotíva VSŽ Košice 1965, TJ Lokomotíva Košice 1967, FK Lokomotíva Košice 1990, FK Lokomotíva Energogas Košice 1994, FC Lokomotíva Košice 1997, FC Spoje Lokomotíva Košice 1999, FC Lokomotíva Košice 2005. Lokomotíva Stadium in Čermeľ, capacity 9,200, opening not printed (used until 1997, back in 2022). Czechoslovak First League third 1951 and 1977-78; Czechoslovak Cup 1977 and 1979; Slovak Cup 1977, 1979, 1985; European Railways Cup runners-up 1976, 1979, 1983. Withdrew from the second league after 2018-19 for financial problems. Its relation to FC VSS Košice (fc-vss-kosice) is not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "diyarbakirspor",
+    "name": "Diyarbakırspor",
+    "fullName": "Diyarbakırspor Kulübü",
+    "country": "turkey",
+    "founded": 1968,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diyarbakırspor"
+    ],
+    "notes": "R-392: Diyarbakır, Turkey; founded 24 June 1968 by the merger of Diclespor and Yıldızspor; nickname Diyar; red and green; former names not printed. Seyrantepe Sports Complex, capacity 1,540; the Diyarbakır Stadium (33,000) is sometimes used; openings not printed. TFF First League 1976-77, 1980-81, 1985-86 (runners-up 2000-01, 2008-09); Third League 1975-76 and 2012-13; Turkish Cup semi-final 1981-82. Dissolution not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-chiasso",
+    "name": "Chiasso",
+    "fullName": "Football Club Chiasso",
+    "country": "switzerland",
+    "founded": 1905,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chiasso"
+    ],
+    "notes": "R-392: Chiasso, Switzerland (Italian-speaking); founded 1905; the company is FC Chiasso 2005 SA (year of other names not printed); colours not printed. Stadio Comunale, capacity 11,160, opening not printed. The page prints no honours with years, only second place in 1950-51, third the next season and three Swiss Cup semi-finals (years not printed). The company was declared bankrupt in January 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "otp-oulu",
+    "name": "OTP Oulu",
+    "fullName": "Oulun Työväen Palloilijat",
+    "country": "finland",
+    "founded": 1946,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OTP_Oulu"
+    ],
+    "notes": "R-392: Oulu, Finland; founded 1946 as Oulun Työväen Palloilijat (OTP); merged with OLS in 1992-94 to form FC Oulu and, in 2002, with Tervarit, OLS and OPS to form AC Oulu (ac-oulu); the page also says the club was re-established in 1995, in wording that is unclear. Heinäpää Sports Centre (no capacity or opening printed); colours not printed. TUL Cup 1980, 1986, 1989, 1991; Finnish Workers' Sports Federation bandy championship 1953, 1954, 1955. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-avenir-beggen",
+    "name": "Avenir Beggen",
+    "fullName": "Football Club Avenir Beggen",
+    "country": "luxembourg",
+    "founded": 1915,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+    ],
+    "nameHistory": [
+      {
+        "name": "FC Daring Beggen",
+        "from": 1915,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+        ]
+      },
+      {
+        "name": "SV 1915 Beggen",
+        "from": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+        ]
+      },
+      {
+        "name": "FC Avenir Beggen",
+        "from": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+        ]
+      }
+    ],
+    "notes": "R-392: Beggen, Luxembourg City; founded 1 July 1915 as FC Daring Beggen, SV 1915 Beggen in 1940, FC Avenir Beggen in 1944 (the page also says Avenir a year after founding; year not printed); nickname Wichtelcher; colours not printed. Stade rue Henri Dunant, capacity 4,900, opening not printed. National Division 1968-69, 1981-82, 1983-84, 1985-86, 1992-93, 1993-94 (runners-up 1974-75, 1982-83, 1986-87, 1989-90, 1991-92); Luxembourg Cup 1982-83, 1983-84, 1986-87, 1991-92, 1992-93, 1993-94, 2001-02. Dissolution not printed. The page was read to character 100,000 of 253,841. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "izmirspor",
+    "name": "İzmirspor",
+    "fullName": "İzmirspor Kulübü",
+    "country": "turkey",
+    "founded": 1923,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/İzmirspor"
+    ],
+    "nameHistory": [
+      {
+        "name": "Altın Ay",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/İzmirspor"
+        ]
+      },
+      {
+        "name": "İzmirspor",
+        "from": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/İzmirspor"
+        ]
+      }
+    ],
+    "notes": "R-392: İzmir, Turkey; the infobox gives 9 September 1923, the history section 25 July 1923 as Altın Ay; İzmirspor formed on 28 November 1930 by a merger with Sakarya; colours not printed. Karabağlar Yeşilyurt Sahası, capacity 1,000, opening not printed. Turkish Football Championship runners-up 1933; İzmir Football League 1929-30, 1932-33, 1949, 1954-55, 1955-56. Dissolution not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "conwy-united",
+    "name": "Conwy United",
+    "fullName": "Conwy Borough Football Club",
+    "country": "wales",
+    "founded": 1977,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Conwy Borough",
+        "from": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+        ]
+      },
+      {
+        "name": "Conwy Borough Swifts",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Conwy, Wales; founded 1977 as Conwy United; Conwy Borough F.C. from the 2012-13 season (approved April 2012), Conwy Borough Swifts from 2025-26 (announced March 2025 after a merger with Llandudno Swifts), reverted to Conwy Borough (announced May 2026); nickname The Tangerines; tangerine home shirts. Y Morfa Stadium, capacity 2,500, opening not printed. Welsh Alliance League 1984-85, 1985-86, 2017-18; Welsh Alliance Division One 2010-11; Welsh Intermediate Cup 1981-82; Cookson Cup 2009-10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "welshpool-town",
+    "name": "Welshpool Town",
+    "fullName": "Welshpool Football Club",
+    "country": "wales",
+    "founded": 1877,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Welshpool Powysland",
+        "from": 1889,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+        ]
+      },
+      {
+        "name": "Welshpool",
+        "from": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+        ]
+      }
+    ],
+    "notes": "R-392: Welshpool, Wales; founded 28 August 1877 as Welshpool Football Club (back to that name in summer 2011); Welshpool Powysland FC in September 1889; sponsored as Technogroup Welshpool Town until summer 2011 (start not printed); Welshpool Wanderers, Warriors, United and Town without years; pink and slate after 1889. Maes y Dre Recreation Ground, capacity 3,000 (257 seated), opening not printed. Cymru Alliance 2001-02 (runners-up 1992-93, 1993-94, 1995-96); Mid Wales League seven titles 1967-68 to 1979-80; Welsh Amateur Cup 1971-72; Montgomeryshire Challenge Cup 1950-51 and 1999-2000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

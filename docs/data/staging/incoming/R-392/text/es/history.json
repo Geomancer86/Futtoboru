@@ -399,6 +399,156 @@
       "sources": [
         "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
       ]
+    },
+    "deportivo-portugues": {
+      "hook": "Un club de Caracas de 1958 que ganó cuatro ligas venezolanas y se disolvió en 1985.",
+      "history": [
+        "El Deportivo Portugués se fundó en Caracas en 1958 y jugó en el Estadio Olímpico de la UCV, con capacidad para 30.000 espectadores. Ganó la Primera División venezolana en 1958, 1960, 1962 y 1967.",
+        "El club ganó la Copa de Venezuela en 1959 y 1972 y fue subcampeón de la Copa Simón Bolívar en 1972. Se disolvió en 1985."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Portugués"
+      ]
+    },
+    "sud-america-montevideo": {
+      "hook": "Un club de Montevideo de 1914 apodado los Buzones, siete veces campeón de la Segunda División.",
+      "history": [
+        "El Sud América se fundó en Montevideo el 15 de febrero de 1914 a partir del equipo antes llamado Montevideo Helios, y juega en el Parque Carlos Ángel Fossa, con capacidad para 6.000 espectadores. Sus apodos son Buzones y Naranjitas.",
+        "El club ganó la Segunda División en 1951, 1954, 1957, 1963, 1975, 1994 y 2013, y la Divisional Intermedia en 1926."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sud_América"
+      ]
+    },
+    "deportivo-irapuato": {
+      "hook": "Un club de Guanajuato de 1911 llamado Los Azulgranas, equipo de la primera mexicana en los años sesenta.",
+      "history": [
+        "El Irapuato fecha su fundación el 15 de febrero de 1911 y pasó a ser Club Deportivo Irapuato en 1948. Juega en el Estadio Sergio León Chávez, inaugurado en 1969 como Estadio Irapuato, con capacidad para 25.000 espectadores.",
+        "La franquicia se ha vendido y trasladado varias veces desde 2001 y se refundó el 27 de marzo de 2022. Fue subcampeón de la Liga de Expansión en el Apertura 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irapuato_F.C."
+      ]
+    },
+    "sk-voest-linz": {
+      "hook": "Un club de la siderurgia de Linz de 1946, campeón de Austria en 1974 y fusionado con el LASK en 1997.",
+      "history": [
+        "El SK VÖEST Linz nació del SV Eisen und Stahl 1946 Linz y se llamó SK VÖEST desde 1949. Ganó la Bundesliga austriaca en 1974 y fue subcampeón en 1975 y 1980.",
+        "El club pasó a llamarse FC Stahl Linz en 1991 y FC Linz en 1993. Sus dificultades económicas llevaron a la fusión con el LASK en 1997, y un club refundado en 2013 figura como su sucesor oficial."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/VÖEST_Linz"
+      ]
+    },
+    "sc-eisenstadt": {
+      "hook": "Un club de Burgenland de 1907, ganador de la Copa Mitropa en 1984 y desaparecido en 2008.",
+      "history": [
+        "El SC Eisenstadt se fundó en 1907 y jugó en el Lindenstadion, con capacidad para 14.000 espectadores. Ganó la Primera Liga austriaca en 1980 y la Copa Mitropa en 1984.",
+        "El club desapareció en 2008 y se refundó en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Eisenstadt"
+      ]
+    },
+    "szombierki-bytom": {
+      "hook": "Un club de Bytom de 1919 apodado los Verdes, campeón de Polonia en 1979-80.",
+      "history": [
+        "El Szombierki Bytom es del barrio de Szombierki, en Bytom, y data de noviembre de 1919. Juega en el Stadion Szombierek, con capacidad para 20.000 espectadores.",
+        "El club fue subcampeón de la Ekstraklasa en 1964-65 y campeón en 1979-80, lo que le llevó a la segunda ronda de la Copa de Europa 1980-81, y fue tercero en 1980-81."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Szombierki_Bytom"
+      ]
+    },
+    "kastoria": {
+      "hook": "Un club de Kastoria formado en 1963 por una fusión, ganador de la Copa de Grecia en 1979-80 y disuelto en 2021.",
+      "history": [
+        "El Kastoria se formó el 6 de agosto de 1963 cuando el Aris, el Atromitos y el Orestias se fusionaron como AGS Kastoria. Viste de rojo, amarillo y blanco y juega en el Estadio Municipal, con capacidad para 8.000 espectadores.",
+        "El club ganó la Copa de Grecia en 1979-80. Se disolvió en 2021 por problemas económicos, y el AS Kastoria 1980 aparece con ese nombre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kastoria_F.C."
+      ]
+    },
+    "fc-lokomotiva-kosice": {
+      "hook": "El club de los ferroviarios de Košice, de 1946, ganador de la Copa de Checoslovaquia en 1977 y 1979.",
+      "history": [
+        "El Lokomotíva Košice empezó en 1946 como ŠK Železničiari Košice y pasó por muchos nombres, entre ellos ZSJ Dynamo ČSD y TJ Lokomotíva VSŽ. Fue tercero en la Primera Liga checoslovaca en 1951 y 1977-78.",
+        "El club ganó la Copa de Checoslovaquia en 1977 y 1979 y la Copa de Eslovaquia en 1977, 1979 y 1985. Juega en el Estadio Lokomotíva de Čermeľ, con capacidad para 9.200 espectadores, y se retiró de la segunda liga tras 2018-19."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+      ]
+    },
+    "diyarbakirspor": {
+      "hook": "Un club de Diyarbakır formado en 1968 por una fusión, de rojo y verde.",
+      "history": [
+        "El Diyarbakırspor se formó el 24 de junio de 1968 por la fusión del Diclespor y el Yıldızspor y viste de rojo y verde. Se le apoda Diyar.",
+        "El club ganó la Primera Liga turca en 1976-77, 1980-81 y 1985-86 y llegó a las semifinales de la Copa de Turquía en 1981-82."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diyarbakırspor"
+      ]
+    },
+    "fc-chiasso": {
+      "hook": "Un club del Tesino de 1905 en la frontera italiana, segundo en la liga suiza en 1950-51.",
+      "history": [
+        "El FC Chiasso se fundó en 1905 en la localidad italófona de Chiasso y juega en el Stadio Comunale, con capacidad para 11.160 espectadores.",
+        "La página recoge el segundo puesto de 1950-51 y el tercero de la temporada siguiente. La sociedad del club se declaró en quiebra en enero de 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chiasso"
+      ]
+    },
+    "otp-oulu": {
+      "hook": "Un club deportivo obrero de Oulu fundado en 1946, uno de los clubes que se fusionaron en el AC Oulu.",
+      "history": [
+        "El OTP, Oulun Työväen Palloilijat, se fundó en Oulu en 1946 y jugó en el Heinäpää Sports Centre. Ganó la Copa TUL en 1980, 1986, 1989 y 1991.",
+        "Se fusionó con el OLS a principios de los noventa para formar el FC Oulu y en 2002 se unió al Tervarit, el OLS y el OPS en la creación del AC Oulu."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OTP_Oulu"
+      ]
+    },
+    "fc-avenir-beggen": {
+      "hook": "Un club de la ciudad de Luxemburgo de 1915, seis veces campeón nacional entre 1969 y 1994.",
+      "history": [
+        "El Avenir Beggen se fundó el 1 de julio de 1915 como FC Daring Beggen, pasó a ser SV 1915 Beggen en 1940 y FC Avenir Beggen en 1944. Juega en el Stade rue Henri Dunant, con capacidad para 4.900 espectadores.",
+        "Los Wichtelcher ganaron seis veces la División Nacional de Luxemburgo, de 1968-69 a 1993-94, y siete veces la Copa de Luxemburgo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+      ]
+    },
+    "izmirspor": {
+      "hook": "Un club de Esmirna de 1923 fundado como Altın Ay, subcampeón de Turquía en 1933.",
+      "history": [
+        "El İzmirspor se fundó en 1923 como Altın Ay, con el 9 de septiembre en la ficha y el 25 de julio en la historia, y adoptó su nombre actual el 28 de noviembre de 1930 tras una fusión con el Sakarya.",
+        "El club fue subcampeón del campeonato de Turquía en 1933 y ganó cinco veces la liga de Esmirna entre 1929-30 y 1955-56. Juega en el campo de Karabağlar Yeşilyurt, con capacidad para 1.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/İzmirspor"
+      ]
+    },
+    "conwy-united": {
+      "hook": "Un club de Conwy de 1977 conocido como los Tangerines, rebautizado Conwy Borough en 2012.",
+      "history": [
+        "El Conwy United se fundó en 1977 y jugó con ese nombre hasta junio de 2012, cuando pasó a ser Conwy Borough. Viste de naranja y juega en el Y Morfa Stadium, con capacidad para 2.500 espectadores.",
+        "El club ganó la Welsh Alliance en 1984-85, 1985-86 y 2017-18. En 2025 se anunció como Conwy Borough Swifts, y en mayo de 2026 se anunció que había vuelto a ser Conwy Borough."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+      ]
+    },
+    "welshpool-town": {
+      "hook": "Un club de Montgomeryshire fundado el 28 de agosto de 1877, campeón de la Cymru Alliance en 2001-02.",
+      "history": [
+        "El Welshpool se fundó el 28 de agosto de 1877, fue Welshpool Powysland desde septiembre de 1889 y ha llevado otros nombres, entre ellos Welshpool United y Welshpool Town. Juega en el Maes y Dre Recreation Ground, con capacidad para 3.000 espectadores.",
+        "El club ganó siete veces la Mid Wales League entre 1967-68 y 1979-80 y la Cymru Alliance en 2001-02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+      ]
     }
   }
 }

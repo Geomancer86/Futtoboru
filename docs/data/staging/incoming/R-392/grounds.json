@@ -332,5 +332,126 @@
     ],
     "notes": "R-392: Opening not printed. Coordinates not read.",
     "capacity": 27300
+  },
+  {
+    "id": "estadio-olimpico-de-la-ucv-caracas",
+    "name": "Estadio Olímpico de la UCV",
+    "description": "Estadio Olímpico de la UCV, Caracas, home of Deportivo Portugués; capacity 30,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Portugués"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 30000
+  },
+  {
+    "id": "parque-carlos-angel-fossa-montevideo",
+    "name": "Parque Carlos Ángel Fossa",
+    "description": "Parque Carlos Ángel Fossa, Montevideo, home of Sud América; capacity 6,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sud_América"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 6000
+  },
+  {
+    "id": "estadio-sergio-leon-chavez-irapuato",
+    "name": "Estadio Sergio León Chávez",
+    "description": "Estadio Sergio León Chávez, Irapuato, home of Irapuato; capacity 25,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irapuato_F.C."
+    ],
+    "notes": "R-392: Opened 1969 as Estadio Irapuato, renamed in 1990, as printed. Coordinates not read.",
+    "capacity": 25000,
+    "opened": 1969
+  },
+  {
+    "id": "lindenstadion-eisenstadt",
+    "name": "Lindenstadion",
+    "description": "Lindenstadion, Eisenstadt, home of SC Eisenstadt; capacity 14,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Eisenstadt"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 14000
+  },
+  {
+    "id": "stadion-szombierek-bytom",
+    "name": "Stadion Szombierek",
+    "description": "Stadion Szombierek, Bytom, home of Szombierki Bytom; capacity 20,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szombierki_Bytom"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "municipal-stadium-kastoria",
+    "name": "Municipal Stadium of Kastoria",
+    "description": "Municipal Stadium of Kastoria, home of Kastoria; capacity 8,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kastoria_F.C."
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 8000
+  },
+  {
+    "id": "lokomotiva-stadium-kosice",
+    "name": "Lokomotíva Stadium",
+    "description": "Lokomotíva Stadium, Čermeľ, Košice, home of Lokomotíva Košice for most of its history; capacity 9,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+    ],
+    "notes": "R-392: Opening not printed; used until 1997 and again from 2022. Coordinates not read.",
+    "capacity": 9200
+  },
+  {
+    "id": "seyrantepe-sports-complex-diyarbakir",
+    "name": "Seyrantepe Sports Complex",
+    "description": "Seyrantepe Sports Complex, Diyarbakır, home of Diyarbakırspor; capacity 1,540.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diyarbakırspor"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 1540
+  },
+  {
+    "id": "stadio-comunale-chiasso",
+    "name": "Stadio Comunale (Chiasso)",
+    "description": "Stadio Comunale, Chiasso, home of FC Chiasso; capacity 11,160.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chiasso"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 11160
+  },
+  {
+    "id": "stade-rue-henri-dunant-beggen",
+    "name": "Stade rue Henri Dunant",
+    "description": "Stade rue Henri Dunant, Beggen, Luxembourg City, home of Avenir Beggen; capacity 4,900.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 4900
+  },
+  {
+    "id": "y-morfa-stadium-conwy",
+    "name": "Y Morfa Stadium",
+    "description": "Y Morfa Stadium, Conwy, home of Conwy United (Conwy Borough); capacity 2,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 2500
+  },
+  {
+    "id": "maes-y-dre-recreation-ground-welshpool",
+    "name": "Maes y Dre Recreation Ground",
+    "description": "Maes y Dre Recreation Ground, Welshpool, home of Welshpool Town; capacity 3,000 (257 seated).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+    ],
+    "notes": "R-392: Opening not printed. Coordinates not read.",
+    "capacity": 3000
   }
 ]
