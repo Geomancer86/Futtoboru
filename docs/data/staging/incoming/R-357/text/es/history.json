@@ -1,0 +1,564 @@
+{
+ "club": {
+  "gimnasia-y-esgrima-de-mendoza": {
+   "hook": "El club blanquinegro de Mendoza, fundado en 1908 y 20 veces campeón de la Liga Mendocina.",
+   "history": [
+    "Gimnasia y Esgrima de Mendoza se fundó el 30 de agosto de 1908 en la ciudad de Mendoza por miembros del Club de Pelota, heredero a su vez de un Club de Esgrima de 1890. Viste de blanco y negro y se lo conoce como el Lobo del Parque.",
+    "Ganó la Liga Mendocina en 20 ocasiones entre 1922 y 2001, participó en el campeonato nacional entre 1967 y 1985, ganó el Torneo Argentino B en 2005-06 y 2013-14 y juega en el estadio Víctor Antonio Legrotaglie, inaugurado el 25 de marzo de 1934."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+   ]
+  },
+  "estudiantes-de-rio-cuarto": {
+   "hook": "El club celeste de Río Cuarto, nacido de una sociedad estudiantil en 1912 y ascendido a Primera División en 2025.",
+   "history": [
+    "Estudiantes de Río Cuarto nació de una sociedad de estudiantes del Colegio Nacional, fundada el 21 de septiembre de 1912 en Río Cuarto, Córdoba. Su sección deportiva pasó a ser la Asociación Atlética Estudiantes en 1918; viste de celeste, color adoptado en 1917, y juega en el estadio Antonio Candini, inaugurado el 12 de octubre de 1938.",
+    "Disputó los torneos Nacional de 1983 a 1985, ganó el Torneo Federal A el 5 de mayo de 2019 para llegar a la segunda categoría y el 30 de noviembre de 2025 ganó el reducido de la Primera Nacional que lo llevó a la Primera División."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+   ]
+  },
+  "londrina-esporte-clube": {
+   "hook": "El Tubarão azul y blanco de Londrina, fundado en 1956 y campeón paranaense cinco veces.",
+   "history": [
+    "Londrina Esporte Clube se fundó el 5 de abril de 1956 en Londrina, Paraná, y se registró como Londrina Futebol Clube el 25 de junio de ese año. Viste de azul y blanco, se lo conoce como el Tubarão (tiburón) y juega en el Estádio do Café, inaugurado el 22 de agosto de 1976.",
+    "Ganó el Campeonato Paranaense en 1962, 1981, 1992, 2014 y 2021, la Série B en 1980 y la Primeira Liga en 2017, y subió de la Série C a la Série B en 2015."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Londrina_Esporte_Clube"
+   ]
+  },
+  "club-social-y-deportivo-madryn": {
+   "hook": "El club aurinegro de Puerto Madryn, en la Primera Nacional desde que ganó el Federal A en 2021.",
+   "history": [
+    "Madryn remonta su fútbol a un Madryn Football Club de 1916 y se fundó el 7 de mayo de 1924 en Puerto Madryn, Chubut, con Rafael Cosentino como primer presidente. Pasó a llamarse Club Social y Deportivo Madryn en 1939 tras fusionarse con el Centro Artístico Madryn, y sus rayas amarillas y negras se aprobaron el 24 de septiembre de 1926.",
+    "Ganó el Torneo Argentino B en 2013-14 y el Torneo Federal A en 2021, con lo que ascendió a la Primera Nacional, y fue subcampeón del Reducido de 2025. Juega en el estadio Abel Sastre, inaugurado el 19 de noviembre de 2006."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
+   ]
+  },
+  "fc-cajamarca": {
+   "hook": "Un club de Cajamarca fundado en 2023 que ganó la Liga 2 de Perú en 2025 y subió a Primera.",
+   "history": [
+    "El FC Cajamarca se fundó el 5 de enero de 2023 en la ciudad de Cajamarca. Viste de azul y amarillo, el Azul y Oro, y es un club distinto de la veterana Universidad Técnica de Cajamarca.",
+    "Jugó la Copa Perú en 2023 y 2024 (subcampeón en 2024), ganó la Liga 2 en 2025 en el estadio Cristo el Señor y afronta la Liga 1 de 2026 con el estadio Héroes de San Ramón como sede."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Cajamarca"
+   ]
+  },
+  "club-deportivo-moquegua": {
+   "hook": "El club de Moquegua, fundado en 2021 como UCV Moquegua y ascendido a Primera en 2025.",
+   "history": [
+    "Deportivo Moquegua se fundó el 17 de diciembre de 2021 en Moquegua como Universidad César Vallejo de Moquegua y adoptó su nombre actual el 19 de diciembre de 2024. Juega en el estadio 25 de Noviembre, inaugurado el 31 de mayo de 2009.",
+    "Ganó la liga distrital de Moquegua en 2023, juega la Liga 2 desde 2024 y fue subcampeón en 2025, con lo que ascendió a la Liga 1 tras un play-off con la UCV."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Moquegua"
+   ]
+  },
+  "club-deportivo-coopsol": {
+   "hook": "Un club limeño nacido en 2004 de Deportivo Aviación, habitual de la segunda división peruana.",
+   "history": [
+    "Deportivo Coopsol se fundó el 10 de enero de 2004, cuando el Grupo Coopsol absorbió a Deportivo Aviación; jugó al principio como Aviación-Coopsol y adoptó su nombre actual en mayo de 2009. Viste de amarillo, negro y rojo y juega en el estadio Municipal de Cocharcas, en Chorrillos.",
+    "Pasó 21 temporadas en la segunda división entre 2004 y 2025, con subcampeonatos en 2005, 2011, 2012 y 2014, y juega la Liga 3 en 2026."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Coopsol"
+   ]
+  },
+  "deportivo-llacuabamba": {
+   "hook": "Un club minero de la sierra de La Libertad, fundado en 2011, que jugó una temporada en Primera, la de 2020.",
+   "history": [
+    "Deportivo Llacuabamba se fundó el 15 de febrero de 2011 y viste de blanco, celeste turquesa y negro; son Los Mineros. Su sede es el estadio Municipal de Huamachuco, y el pequeño estadio Comunal de Llacuabamba fue su campo anterior.",
+    "Jugó la Copa Perú de 2011 a 2019, con el subcampeonato de 2019, pasó 2020 en la Liga 1 (20.º) y juega la Liga 2 desde 2021."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Llacuabamba"
+   ]
+  },
+  "pirata-futbol-club": {
+   "hook": "Un club de Chiclayo fundado en 2015 por una empresa molinera, campeón de la Copa Perú en 2018.",
+   "history": [
+    "Pirata Fútbol Club se fundó en 2015 en el sector Moshoqueque de José Leonardo Ortiz, en Chiclayo, por asociados de una empresa molinera, con el nombre de Molinos el Pirata. Adoptó su nombre actual en 2019 y es conocido como los Piratas del Norte.",
+    "Ganó la Copa Perú en 2018, pasó 2019 en la Liga 1 (18.º) y juega la Liga 2 desde 2020."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Pirata_F%C3%BAtbol_Club"
+   ]
+  },
+  "club-atletico-alvarado": {
+   "hook": "El Torito azul y blanco de Mar del Plata, fundado en 1928 y en la segunda categoría de 2019 a 2025.",
+   "history": [
+    "Alvarado se fundó el 21 de junio de 1928 por un grupo de jóvenes reunidos en un bar y almacén de Mar del Plata, y siempre vistió de azul y blanco. Entró en la Liga Marplatense en 1954, la ganó en 1977 y jugó el Nacional de 1978.",
+    "Subió por el Torneo Argentino hasta la Primera B Nacional en 2019 y volvió al Torneo Federal A en 2025. Su estadio es el José María Minella, inaugurado el 21 de mayo de 1978."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alvarado"
+   ]
+  },
+  "chaco-for-ever": {
+   "hook": "El club albinegro de Resistencia, fundado en 1913, dos temporadas en Primera División (1989-91).",
+   "history": [
+    "Chaco For Ever se fundó el 27 de julio de 1913 en Resistencia, Chaco, por Alfredo López Lotero, Humberto Brignole y Justino Soto, que se separaron del Club Sarmiento. Viste de blanco y negro y juega en el estadio Juan Alberto García.",
+    "Ganó el Nacional B en 1988-89, jugó en Primera División en 1989-90 y 1990-91, ganó el Argentino A en 1995-96 y volvió a la Primera B Nacional en diciembre de 2021 al vencer 1-0 a Gimnasia y Tiro en la final."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+   ]
+  },
+  "club-agropecuario-argentino": {
+   "hook": "Un club rojiverde de Carlos Casares fundado en 2011 por un empresario agropecuario, en la Primera Nacional desde 2017.",
+   "history": [
+    "Agropecuario Argentino se fundó el 23 de agosto de 2011 por Bernardo Grobocopatel, en Carlos Casares, y viste de rojo y verde; es el Sojero. Su estadio, el Ofelia Rosenzuaig, se inauguró en 2012.",
+    "Subió desde la quinta categoría en 2012, pasó por el Federal B, ganó el Torneo Federal A de 2016-17 y juega la Primera Nacional desde 2017-18."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Agropecuario_Argentino"
+   ]
+  },
+  "club-almirante-brown": {
+   "hook": "El Mirasol de La Matanza, fundado en 1912, con una temporada en Primera División (1970).",
+   "history": [
+    "Almirante Brown se fundó el 1 de julio de 1912 en San Justo, partido de La Matanza, y se refundó el 17 de enero de 1922. Viste de amarillo anaranjado y negro y es el Mirasol; se llama Club Almirante Brown desde el 29 de julio de 1967.",
+    "Su única temporada en Primera División fue la de 1970. Ganó la Primera B Metropolitana en 2006-07, 2010 y 2020 y juega en la Primera Nacional en el estadio Fragata Presidente Sarmiento, inaugurado el 14 de junio de 1969."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+   ]
+  },
+  "club-deportivo-maipu": {
+   "hook": "El Botellero rojo y blanco de Maipú, Mendoza, fundado en 1927 y en la Primera Nacional desde 2021.",
+   "history": [
+    "Deportivo Maipú se fundó oficialmente el 16 de diciembre de 1927 en Maipú, Mendoza, a partir de clubes locales anteriores, el Sportivo Maipú (1912) y el Pedal Club Maipú. Viste de rojo con una banda blanca y juega en el estadio Omar Higinio Sperdutti, inaugurado el 8 de marzo de 1932.",
+    "Ganó la Liga Mendocina en 1953, 1958, 1985 y 2003, jugó la Primera B Nacional entre 1986 y 1992 y está de vuelta en la segunda categoría desde el ascenso de 2020."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+   ]
+  },
+  "club-deportivo-moron": {
+   "hook": "El Gallo blanco y rojo de Morón, fundado en 1947, con una temporada en Primera División (1969).",
+   "history": [
+    "Deportivo Morón se fundó el 20 de junio de 1947 en Morón, provincia de Buenos Aires, como Sportivo Morón, y cambió de nombre cuando la AFA objetó la palabra extranjera. Viste de blanco y rojo y es conocido como el Gallo.",
+    "Llegó a Primera División para la temporada de 1969, ganó la Primera C en 1980 y la Primera B Metropolitana en 1989-90 y 2016-17, y desde 2013 juega en el estadio Nuevo Francisco Urbano."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
+   ]
+  },
+  "club-atletico-los-andes": {
+   "hook": "Las Mil Rayitas rojiblancas de Lomas de Zamora, fundadas el 1 de enero de 1917, con pasos por Primera en 1960-71 y 2000-01.",
+   "history": [
+    "Los Andes se fundó el 1 de enero de 1917 en Lomas de Zamora como Los Andes Foot-ball Club; su primera asamblea se reunió en una forrajería. Viste rayas rojas y blancas desde 1921 y juega en el estadio Eduardo Gallardón, inaugurado el 28 de septiembre de 1940.",
+    "Ganó la Primera C en 1938, llegó a Primera División en 1960 y 1967, volvió en 2000 y ganó la Primera B Metropolitana en 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+   ]
+  },
+  "club-atletico-talleres-remedios-de-escalada": {
+   "hook": "El Albirrojo de Remedios de Escalada, fundado en 1906, con 13 temporadas en Primera entre 1926 y 1938.",
+   "history": [
+    "Talleres se fundó el 1 de junio de 1906 en Remedios de Escalada, Lanús, como Talleres United Football Club, y es Club Atlético Talleres desde 1926. Viste de rojo y blanco y juega en el estadio Pablo Comelli, inaugurado en 1926.",
+    "Jugó 13 temporadas en Primera División (1926-38), ganó la Primera C en 1970 y 1978 y la Primera B en 1987-88 y 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+   ]
+  },
+  "club-atletico-estudiantes-buenos-aires": {
+   "hook": "El Pincha blanquinegro de Caseros, fundado por estudiantes en 1898 y en Primera desde 1904.",
+   "history": [
+    "Estudiantes de Buenos Aires se fundó el 15 de agosto de 1898 por estudiantes de dos colegios de la ciudad, como Colegio Nacional Sur, y pasó a ser el Club de los Estudiantes en 1899. Viste de blanco y negro y juega en el estadio Ciudad de Caseros, inaugurado el 11 de mayo de 1963.",
+    "Debutó en Primera División en 1904, ganó ese año la Copa de Competencia El Diario y también la Primera B (1977) y el Apertura de la Primera B Metropolitana (2006)."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+   ]
+  },
+  "club-atletico-defensores-unidos": {
+   "hook": "El Villero celeste de Zárate, fundado en 1914 por disidentes del Club Paraná.",
+   "history": [
+    "Defensores Unidos se fundó el 14 de julio de 1914 en Zárate por socios que dejaron el Club Paraná, como Defensores de Paraná, y adoptó su nombre actual dos años después. Viste de celeste y juega en el estadio Mario Losinno, inaugurado en 1942.",
+    "Ganó la Liga Zarateña 17 veces entre 1928 y 1965, se afilió a la AFA en 1966, ganó la Primera D en 2007-08, la Primera C en 1993-94 y 2017-18 y la Primera B en 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+   ]
+  },
+  "22-de-julio-futbol-club": {
+   "hook": "Un club de Esmeraldas fundado en 2020 como Cimarrón Furia Verde, campeón de la Segunda Categoría en 2024.",
+   "history": [
+    "22 de Julio se fundó el 28 de julio de 2020 en Esmeraldas como Cimarrón Furia Verde y adoptó su nombre actual el 12 de septiembre de 2023, que usa desde 2024. Viste de blanco, azul y verde y juega en el estadio Folke Anderson, inaugurado el 5 de agosto de 1956.",
+    "Ganó la Segunda Categoría nacional en 2024, jugó la Serie B en 2025 y 2026 y descendió de nuevo a la Segunda Categoría."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/22_de_Julio_F%C3%BAtbol_Club"
+   ]
+  },
+  "club-atletico-guemes": {
+   "hook": "Los Gauchos azulgranas de Santiago del Estero, fundados en 1932 y en la Primera Nacional desde 2021.",
+   "history": [
+    "Güemes se fundó el 12 de octubre de 1932 en una casa de la calle Güemes, en Santiago del Estero, y lleva el nombre del general Güemes. Viste de azul con una franja roja y juega en el estadio Arturo Jiya Miranda, conocido como La Isla.",
+    "Ganó 25 veces la Liga Santiagueña hasta 2020, el Torneo del Interior en 2014 y el Federal B en 2015, y ascendió por el Federal A a la Primera Nacional el 18 de enero de 2021."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_G%C3%BCemes"
+   ]
+  },
+  "club-atletico-mitre-santiago-del-estero": {
+   "hook": "El Decano aurinegro de Santiago del Estero, fundado en 1907 y en la Primera Nacional desde 2017.",
+   "history": [
+    "Mitre se fundó el 2 de abril de 1907 en una casa de la calle Mitre, en Santiago del Estero, tras un amistoso entre dos equipos dirigidos por los doctores José Castiglione y Humberto Palumbo. Viste de amarillo y negro y juega en el estadio Castiglione, inaugurado el 10 de junio de 1919.",
+    "Su primer título de la Liga Santiagueña llegó en 1913; ganó el Campeonato Argentino en 1928 y, tras el Federal A de 2016-17, juega la Primera Nacional desde 2017-18."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
+   ]
+  },
+  "club-atletico-san-martin-tucuman": {
+   "hook": "El Santo de Tucumán, fundado en 1909 por 14 jóvenes del sur de la ciudad, de rojo y blanco.",
+   "history": [
+    "San Martín de Tucumán firmó su acta de fundación el 2 de noviembre de 1909; sus 14 fundadores eran jóvenes de la populosa zona sur de la ciudad. Viste de rojo y blanco, juega en La Ciudadela, inaugurada el 24 de marzo de 1932, y es El Santo.",
+    "Ganó la Copa de la República en 1944, el Torneo Argentino B en 2004-05 y la Primera B Nacional en 2007-08, y jugó en Primera División en 1988-89, 1992-93, 2008-09 y 2018-19."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+   ]
+  },
+  "club-atletico-san-telmo": {
+   "hook": "El Candombero azul y celeste, fundado en 1904 en el barrio de San Telmo, con una temporada en Primera (1976).",
+   "history": [
+    "San Telmo se fundó el 5 de marzo de 1904 en la ciudad de Buenos Aires como San Telmo Football Club, con Francisco Pantarotto como primer presidente, y es Club Atlético San Telmo desde el 23 de mayo de 1923. Viste de azul y celeste y juega en el estadio Dr. Osvaldo Baletto, en Dock Sud.",
+    "Ascendió a Primera División en 1975 y descendió en 1976, ganó la Primera C en 2015 y llegó a la Primera Nacional en 2021 por un reducido."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
+   ]
+  },
+  "abc-futebol-clube": {
+   "hook": "El club blanquinegro de Natal, fundado en 1915, campeón de la Série C en 2010 y dueño de decenas de títulos potiguares.",
+   "history": [
+    "ABC se fundó el 29 de junio de 1915 en el barrio de Ribeira, en Natal, por un grupo de jóvenes, con João Emílio Freire como primer presidente; José Potiguar Pinheiro propuso el nombre. Viste de blanco y negro, es el Alvinegro y juega en el Frasqueirão, inaugurado el 22 de enero de 2006.",
+    "Ganó el Campeonato Potiguar 57 veces entre 1920 y 2022, diez de ellas seguidas de 1932 a 1941, y la Série C brasileña en 2010."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/ABC_Futebol_Clube"
+   ]
+  },
+  "atletico-clube-goianiense": {
+   "hook": "El Dragão rojinegro de Goiânia, fundado en 1937, campeón de la Série B en 2016 y 18 veces campeón goiano.",
+   "history": [
+    "Atlético Goianiense se fundó el 2 de abril de 1937 en Goiânia, con Antônio Accioly como primer presidente del club y un grupo fundador que incluía a Nicanor Gordo y sus hermanos. Sus colores rojo y negro se inspiraron en el Flamengo y se lo conoce como el Dragão.",
+    "Ganó la Série C en 1990 y 2008 y la Série B en 2016, y el Campeonato Goiano 18 veces entre 1944 y 2024. Juega en el estadio Antônio Accioly, reconstruido tras su demolición en 2001."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Atl%C3%A9tico_Clube_Goianiense"
+   ]
+  },
+  "avai-futebol-clube": {
+   "hook": "El Leão da Ilha azul y blanco de Florianópolis, fundado en 1923 y 19 veces campeón catarinense.",
+   "history": [
+    "Avaí se fundó el 1 de septiembre de 1923 en Florianópolis como Avahy Foot-ball Club, a partir de un grupo de chicos que jugaba en la Rua Frei Caneca; Arnaldo Pinto de Oliveira propuso el nombre. Viste de azul y blanco, es el Leão da Ilha y juega en el estadio Ressacada, inaugurado el 15 de noviembre de 1983.",
+    "Ganó el Campeonato Catarinense 19 veces entre 1924 y 2025 y la Série C nacional en 1998."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Avai_Futebol_Clube"
+   ]
+  },
+  "clube-de-regatas-brasil": {
+   "hook": "El Galo de Maceió, fundado como club de regatas en 1912 y muchas veces campeón de Alagoas.",
+   "history": [
+    "El CRB se fundó el 20 de septiembre de 1912 en la Rua Jasmim, en Pajuçara, Maceió, como Clube de Regatas Brasil, tras un Clube Alagoano de Regatas de 1911. Se lo conoce como el Galo (de Campina) y juega en el estadio Rei Pelé, con el campo de Pajuçara de los años veinte como primera sede.",
+    "Ganó su primer Campeonato Alagoano en 1927 y lo repitió muchas veces, hasta 2025 en la lista de la página; fue subcampeón de la Série C en 2011, ascendió de la Série C en 2014 y fue subcampeón de la Copa do Nordeste en 1994."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Clube_de_Regatas_Brasil"
+   ]
+  },
+  "cuiaba-esporte-clube": {
+   "hook": "El Dourado de Cuiabá, fundado en 2001 desde una escuela de fútbol, 13 veces campeón mato-grossense.",
+   "history": [
+    "Cuiabá Esporte Clube se fundó el 12 de diciembre de 2001 por Luís Carlos Tóffoli, conocido como Gaúcho, a partir de su escuela de fútbol, la Escolinha do Gaúcho. Viste de amarillo y verde, es el Dourado y juega en la Arena Pantanal, inaugurada en 2014.",
+    "Ganó el Campeonato Mato-Grossense 13 veces entre 2003 y 2024 y la Copa Verde en 2015 y 2019."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Cuiab%C3%A1_Esporte_Clube"
+   ]
+  },
+  "vila-nova-futebol-clube": {
+   "hook": "El Tigre colorado de Goiânia, fundado en 1943 en el barrio de Vila Nova.",
+   "history": [
+    "Vila Nova se fundó el 29 de julio de 1943 en el barrio de Vila Nova, en Goiânia, por el coronel Francisco Ferraz de Lima, a partir de una idea del padre José Balestiere. Se llamó Operário (1946), Araguaia (1949) y Fênix (1950) antes de recuperar el nombre de Vila Nova en 1955; sus colores son el rojo y el blanco.",
+    "Ganó la Série C en 1996, 2015 y 2020 y el Campeonato Goiano 16 veces entre 1961 y 2025, y juega en el estadio Onésio Brasileiro Alvarenga."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+   ]
+  },
+  "clube-do-remo": {
+   "hook": "El Leão Azul de Belém, fundado por remeros en 1905 y 48 veces campeón paraense.",
+   "history": [
+    "Remo se fundó el 5 de febrero de 1905 en Belém como Grupo do Remo, por siete remeros que se separaron del Sport Club do Pará; Narciso Borges fue el primer presidente. Se llama Clube do Remo desde 1914, viste de azul marino y es el Leão Azul.",
+    "La página cuenta 48 títulos del Campeonato Paraense, con rachas de siete en 1913-19 y cinco en 1993-97, y ganó la Série C en 2005 y la Copa Verde en 2021. Su casa es el Baenão."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Clube_do_Remo"
+   ]
+  },
+  "brusque-futebol-clube": {
+   "hook": "El Quadricolor de Brusque, fundado en 1987 y campeón de la Série D en 2019.",
+   "history": [
+    "Brusque Futebol Clube se fundó el 12 de octubre de 1987 y viste de amarillo, rojo, verde y blanco, de ahí su apodo Quadricolor. Juega en el estadio Augusto Bauer, con capacidad para 6.000 personas.",
+    "Ganó la Série D en 2019 y el Campeonato Catarinense en 1992 y 2022, además de la Série B catarinense en 1997, 2008 y 2015."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Brusque_Futebol_Clube"
+   ]
+  },
+  "associacao-desportiva-confianca": {
+   "hook": "El \"Dragão do Bairro Industrial\" de Aracaju, nacido en una fábrica textil en 1936 y 23 veces campeón sergipano.",
+   "history": [
+    "Confiança se fundó el 1 de mayo de 1936 en la fábrica Confiança del Bairro Industrial de Aracaju, Sergipe, como club de baloncesto y voleibol de los obreros, concebido por Epaminondas Vital e Isnard Cantalice con el apoyo del dueño. En 1955 construyó su propio estadio Proletário Sabino Ribeiro.",
+    "Ganó el Campeonato Sergipano 23 veces entre 1951 y 2025 y ascendió a la Série B en 2019."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a"
+   ]
+  },
+  "tombense-futebol-clube": {
+   "hook": "El Gavião-Carcará rojiblanco de la pequeña Tombos, fundado por escolares en 1914.",
+   "history": [
+    "Tombense se fundó el 7 de septiembre de 1914 en Tombos, Minas Gerais, por un grupo de chicos de 13 y 14 años; se considera fundador a Senhor Vieira. Viste de rojo y blanco y juega en el Almeidão, de 6.555 plazas.",
+    "Ganó la Série D en 2014 y el Campeonato Mineiro do Interior en 2013, 2020, 2021, 2024 y 2025."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Tombense_Futebol_Clube"
+   ]
+  },
+  "operario-ferroviario-esporte-clube": {
+   "hook": "El Fantasma blanquinegro de Ponta Grossa, club ferroviario de 1912 y campeón de la Série C en 2018.",
+   "history": [
+    "Operário Ferroviário se fundó, en la fecha adoptada del 1 de mayo de 1912, por obreros del ferrocarril de la Vila Oficinas en Ponta Grossa, Paraná; su primera directiva se informó en abril de 1913. Tomó su nombre actual en 1933 al fusionarse con el Club Athlético Ferroviário y viste de blanco y negro como el Fantasma.",
+    "Ganó la Série D en 2017, la Série C en 2018, el Campeonato Paranaense en 2015 y 2025 y la Copa Paraná en 2016, en el estadio Germano Krüger, inaugurado el 12 de octubre de 1941."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Oper%C3%A1rio_Ferrovi%C3%A1rio_Esporte_Clube"
+   ]
+  },
+  "amazonas-futebol-clube": {
+   "hook": "Un club de Manaos fundado en 2019 que ganó la Série C en 2023 y el título amazonense en 2023 y 2025.",
+   "history": [
+    "Amazonas Futebol Clube se fundó el 23 de mayo de 2019 en la zona este de Manaos, a partir de una idea liderada por Wesley Couto. Viste de amarillo y negro como la Onça-pintada y juega en el estadio Carlos Zamith y, en los partidos grandes, en la Arena da Amazônia.",
+    "Ganó la segunda división amazonense en 2019, la Série C y el Campeonato Amazonense en 2023, y el título estatal de nuevo en 2025."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Amazonas_Futebol_Clube"
+   ]
+  },
+  "real-santander": {
+   "hook": "Un club albiceleste de Piedecuesta, en la segunda división colombiana todos los años desde 2007.",
+   "history": [
+    "Real Santander se fundó en 2006 (la página da el 17 de enero en la ficha y el inicio profesional el 18 de diciembre), con raíces en Floridablanca. Viste de celeste y blanco como los Albicelestes y entre 2018 y 2021 se llamó Real San Andrés.",
+    "Juega la Categoría Primera B desde 2007 sin llegar a la máxima categoría; su mejor puesto fue el segundo en 2017-I. Su casa es el estadio Villa Concha, inaugurado el 28 de diciembre de 2019."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Santander"
+   ]
+  },
+  "real-cundinamarca": {
+   "hook": "Un club de Cundinamarca fundado en 2023 sobre una ficha comprada, subcampeón de la Primera B en 2025-II.",
+   "history": [
+    "Real Cundinamarca se fundó oficialmente el 10 de julio de 2023 en Soacha como Real Soacha Cundinamarca, al heredar una ficha que la página remonta al Valledupar F.C.; se trasladó a Bogotá y adoptó su nombre actual el 24 de enero de 2024 y hoy juega en Mosquera.",
+    "Disputa la Primera B desde 2023 y fue subcampeón en 2025-II; su estadio Municipal de Mosquera se inauguró el 8 de febrero de 2026."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Cundinamarca"
+   ]
+  },
+  "deportes-recoleta": {
+   "hook": "Un club municipal de Santiago fundado en 2014, campeón de la Segunda División en 2021 y en la Primera B desde 2022.",
+   "history": [
+    "Deportes Recoleta se fundó el 23 de enero de 2014 en la comuna santiaguina de Recoleta, por deseo de su alcalde, Daniel Jadue, que encargó la tarea al entrenador Fabián Marzuca. Viste de blanco y azul como los Albiazules.",
+    "Ganó la Tercera División B en 2015, fue subcampeón de la Tercera A en 2016, ganó la Segunda División Profesional en 2021 y juega la Primera B desde 2022 en el estadio Municipal Leonel Sánchez."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Recoleta"
+   ]
+  },
+  "deportes-santa-cruz-chile": {
+   "hook": "Los Unionistas de Santa Cruz, O'Higgins, fundados en 1913 como Unión Comercio y campeones de la Segunda División en 2018.",
+   "history": [
+    "Deportes Santa Cruz se fundó el 25 de mayo de 1913 como Unión Comercio Football Club; la página nombra como fundador a Joaquín Muñoz García, un español de Málaga. Fue Club Unión Santa Cruz desde el 2 de marzo de 1983 y usa su nombre actual desde 1998.",
+    "Ganó la Tercera División en 1991 y la Segunda División Profesional en 2018, y está en la Primera B desde 2019, tras pasos anteriores en 1983-87 y 1992-97."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz"
+   ]
+  },
+  "9-de-octubre-futbol-club": {
+   "hook": "Un club guayaquileño de 1912, tres veces subcampeón de la Serie A, hoy con sede en La Troncal.",
+   "history": [
+    "9 de Octubre se fundó el 25 de agosto de 1912 como Club Sport 9 de Octubre y se refundó el 18 de abril de 1926 como Asociación Deportiva Nueve de Octubre en Guayaquil; es 9 de Octubre Fútbol Club desde 2018. Viste de celeste y blanco y son los Octubrinos.",
+    "Fue subcampeón de la Serie A en 1965, 1983 y 1984, ascendió a la Serie B en 2019 tras ganar la Segunda Categoría del Guayas y hoy juega desde La Troncal, en el estadio Municipal inaugurado en 2006."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/9_de_Octubre_F%C3%BAtbol_Club"
+   ]
+  },
+  "la-luz-futbol-club": {
+   "hook": "Los merengues verdes de Aires Puros, Montevideo, fundados en 1929, con una temporada en Primera en 2023.",
+   "history": [
+    "La Luz se fundó el 19 de abril de 1929 por hombres reunidos en una cantina del barrio Aires Puros de Montevideo, y viste de verde y blanco. Desde 1999 se llamó un tiempo La Luz Tacurú, por un acuerdo con el movimiento salesiano Tacurú.",
+    "Ganó la Divisional Extra en 1933 y la Intermedia en 1962, se llevó varias veces la Primera C, jugó una temporada de Primera División, la de 2023, y no tiene cancha desde que perdió su estadio Luis Rivero."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/La_Luz_F%C3%BAtbol_Club"
+   ]
+  },
+  "gualaceo-sporting-club": {
+   "hook": "Un pequeño club del Azuay, fundado en 2000, en la Serie A de Ecuador en 2022-23.",
+   "history": [
+    "Gualaceo Sporting Club se fundó el 2 de abril de 2000 en Gualaceo, Azuay, como Gualaceños de Corazón y adoptó su nombre actual para la temporada 2004. Viste de verde, amarillo y azul y juega en el estadio Gerardo León Pozo, de 2.791 plazas.",
+    "Ganó la Segunda Categoría nacional en 2014, pasó 2015-21 en la Serie B (subcampeón en 2021), jugó la Serie A en 2022 y 2023 y está de vuelta en la Serie B desde 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Gualaceo_Sporting_Club"
+   ]
+  },
+  "club-deportivo-universidad-cesar-vallejo": {
+   "hook": "Los Poetas naranjas de Trujillo, fundados en 1996 por César Acuña, en Primera hasta 2024.",
+   "history": [
+    "La Universidad César Vallejo se fundó el 6 de enero de 1996 en Trujillo por César Acuña Peralta. Viste de naranja y azul oscuro y es conocida como los Poetas y la Naranja del Norte.",
+    "Ganó la Copa Perú en 2003, debutó en Primera División en 2004, ganó el Torneo del Inca en 2015 y la Segunda División en 2018, descendió en 2024 y juega la Liga 2 desde 2025, con un nuevo estadio César Acuña Peralta inaugurado el 12 de abril de 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+   ]
+  },
+  "asociacion-deportiva-agropecuaria": {
+   "hook": "Los Auriverdes de Jaén, fundados en 1953 en una escuela, campeones de la Copa Perú en 2023.",
+   "history": [
+    "ADA, la Asociación Deportiva Agropecuaria, se fundó el 12 de mayo de 1953 en Jaén, Cajamarca, a partir del colegio Alfonso Villanueva Pinillos. Viste de verde y amarillo como los Auriverdes y juega en el estadio Víctor Montoya Segura, inaugurado en 1962.",
+    "Ganó la Copa Perú en 2023 y la liga departamental de Cajamarca siete veces entre 1982 y 2023, y juega la Liga 2 desde 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Agropecuaria"
+   ]
+  },
+  "bentin-tacna-heroica": {
+   "hook": "Un club de Tacna fundado en 2014 en Alto de la Alianza, campeón de la Copa Perú en 2024 y en la Liga 2 desde 2025.",
+   "history": [
+    "Bentín Tacna Heroica se fundó el 14 de octubre de 2014 en el distrito de Alto de la Alianza, en Tacna, con Guillermo León Martínez como primer presidente. Viste de azul y es el Vendaval Azul.",
+    "Juega la Copa Perú desde 2016, ganó la liga departamental de Tacna en 2023 y 2024 y la Copa Perú en 2024, y debutó en la Liga 2 el 18 de abril de 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bent%C3%ADn_Tacna_Heroica"
+   ]
+  },
+  "angostura-futbol-club": {
+   "hook": "El Torbellino Auriazul de Ciudad Bolívar, fundado en 2007 y campeón de la Segunda División en 2022.",
+   "history": [
+    "Angostura Fútbol Club se fundó el 1 de diciembre de 2007 en Ciudad Bolívar y viste de azul y amarillo en el estadio Ricardo Tulio Maya, inaugurado en 2007.",
+    "Jugó la tercera división en 2008-09 y luego la Segunda División desde 2009-10, que ganó en 2022, y tuvo dos temporadas en Primera División, 2023 y 2024, antes de volver a la segunda categoría en 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Angostura_F%C3%BAtbol_Club"
+   ]
+  },
+  "real-frontera-sport-club": {
+   "hook": "Un pequeño club fronterizo del Táchira, fundado en 2011 y en la segunda división venezolana desde 2016.",
+   "history": [
+    "Real Frontera Sport Club se fundó el 14 de enero de 2011 en San Antonio del Táchira por Javier Moreno y tiene su sede en San Cristóbal. Es conocido como los Azulgranas y juega en un campo pequeño de 800 plazas.",
+    "Debutó como profesional en la tercera división el 16 de agosto de 2015 y en 2016 compró la ficha del REDI Colón para jugar en la Segunda División, donde se ha mantenido."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Frontera_Sport_Club"
+   ]
+  },
+  "club-de-gimnasia-y-tiro": {
+   "hook": "El Albo blanquiceleste de Salta, fundado en 1902 en el bar de un hotel, en la Primera Nacional desde 2024.",
+   "history": [
+    "Gimnasia y Tiro se fundó el 29 de noviembre de 1902 en una reunión de más de cien personas en el bar del Gran Hotel de Salta, con Francisco Alsina Alemán al frente de la comisión provisoria, con el nombre de Club Atlético Salteño. Viste de blanco y celeste y es el Albo.",
+    "Jugó los campeonatos nacionales de 1979 y 1981 y la Primera División en 1993-94 y 1997-98, ganó el Octogonal de 1992-93 y volvió a la Primera Nacional por la final del Federal A de 2023 contra Douglas Haig, ganada por penales."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Tiro"
+   ]
+  },
+  "club-tristan-suarez": {
+   "hook": "El Lechero de Tristán Suárez, Ezeiza, azul y blanco, en la Primera Nacional desde 2021.",
+   "history": [
+    "Tristán Suárez fecha su fundación el 8 de agosto de 1929 en la localidad bonaerense de ese nombre, aunque la página también lo remonta a un Sportivo Suarense de 1923. Viste de azul y blanco como El Lechero y se llama Club Tristán Suárez desde 2014.",
+    "Ganó la Primera D en 1975, llegó a la Primera B Metropolitana en 1995 y ascendió a la Primera Nacional el 25 de enero de 2021. Su casa es el estadio 20 de Octubre, cuyos partidos oficiales comenzaron el 24 de mayo de 1964."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
+   ]
+  },
+  "club-atletico-san-miguel": {
+   "hook": "El Trueno Verde de San Miguel, de verde y blanco desde 1922, de vuelta en la segunda categoría en 2023.",
+   "history": [
+    "San Miguel se fundó el 7 de agosto de 1922 como Club Independiente San Miguel, fue Germinal de San Miguel desde 1929 tras una fusión y es Club Atlético San Miguel desde 1931. Viste de verde y blanco, es El Trueno Verde y juega en el estadio Malvinas Argentinas de Los Polvorines, inaugurado en 1978.",
+    "Ganó la Primera D en 1979 y la Primera C en 1984, jugó la Primera B Nacional en 1997-2001, cayó a la Primera D en 2013 y volvió a subir hasta la Primera Nacional en 2023 por un reducido."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Miguel"
+   ]
+  },
+  "urena-sport-club": {
+   "hook": "Los Azucareros de Ureña, Táchira, fundados en 2008 y dos veces campeones de la Segunda División.",
+   "history": [
+    "Ureña Sport Club se fundó el 3 de septiembre de 2008 en el municipio fronterizo de Ureña, Táchira, por Edwin Quilagury, Ronaldy Contreras, Wilmer Sánchez y el alcalde Nelson Becerra Torres. Es conocido como Los Azucareros y juega en el estadio El Caney.",
+    "Ganó la Segunda División en 2014-15 y otra vez en 2023, y tuvo dos pasos por la Primera División, en 2015-16 y desde 2023."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Ure%C3%B1a_Sport_Club"
+   ]
+  },
+  "titanes-futbol-club": {
+   "hook": "Un club de la segunda venezolana nacido en 2016 sobre una ficha comprada, campeón en 2021 y desaparecido en 2026.",
+   "history": [
+    "Titanes Fútbol Club se fundó el 6 de enero de 2016 en San Felipe sobre la ficha del Casa D'Italia, jugó como Titanes Maracaibo desde 2019 y Titanes Guanare desde 2022, y era conocido como El Bicolor.",
+    "Ganó la Segunda División en 2021 y fue subcampeón en 2025; ascendido en 2022, no pudo jugar en Primera División por falta de licencia, y desapareció a principios de 2026 al fusionarse con él la mitad del Zamora FC."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Titanes_F%C3%BAtbol_Club"
+   ]
+  },
+  "fundacion-atletico-el-vigia-futbol-club": {
+   "hook": "El Auriverde de El Vigía, Mérida, fundado en 1987, con 12 temporadas en Primera División de Venezuela.",
+   "history": [
+    "Atlético El Vigía se fundó el 13 de agosto de 1987 por un grupo de comerciantes y deportistas entusiastas de El Vigía, Mérida. Viste de amarillo y verde como El Auriverde, y fue Unión Atlético El Vigía desde 2003 y Fundación Atlético El Vigía desde 2017.",
+    "Jugó 12 temporadas en Primera División (1993-96, 1998-2003, 2008-14) y ganó la Segunda División en 1992-93, 2002-03 y 2006-07; está en la segunda categoría desde 2014."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Atl%C3%A9tico_El_Vig%C3%ADa_F%C3%BAtbol_Club"
+   ]
+  },
+  "barranquilla-futbol-club": {
+   "hook": "Un club barranquillero fundado en 2005 por empresarios locales, en la segunda división colombiana desde entonces.",
+   "history": [
+    "Barranquilla Fútbol Club se fundó el 8 de abril de 2005 por un grupo de jóvenes empresarios barranquilleros liderado por Arturo Char, y ocupó el lugar del Johann Fútbol Club. Se lo conoce como La Academia y juega en el estadio Romelio Martínez.",
+    "Ha jugado 21 temporadas de Primera B sin llegar a la máxima categoría ni ganar un título; fue primero de su grupo en 2008-II y 2017-II."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Barranquilla_F%C3%BAtbol_Club"
+   ]
+  },
+  "bogota-futbol-club": {
+   "hook": "Un club de segunda de Bogotá fundado en 2003, amarillo y rojo, con 21 temporadas de Primera B desde 2004.",
+   "history": [
+    "Bogotá Fútbol Club se fundó el 18 de marzo de 2003 bajo Ferney Perdomo, su gestor y presidente, y viste de amarillo y rojo como Los Bogotanos. Su ficha enumera un Club Deportivo El Cóndor entre 1991 y 2003.",
+    "Juega la Primera B desde 2004 sin pasar por la máxima categoría, con un tercer puesto en 2013, en el estadio Metropolitano de Techo, inaugurado el 16 de mayo de 1954."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Bogot%C3%A1_F%C3%BAtbol_Club"
+   ]
+  }
+ }
+}
