@@ -9,8 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
-| DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | GRD-03a (parity plan, grounds): the landlord and the patron — who owns the ground, the rent and lease (renewal, rent rises), a patron's loan with strings; choices: pay, negotiate, buy, move; why lines; AI clubs the same (D31); era placeholders (D30); also SAVE-93's 30 MB assertion → info line (producer: no save-size gate) | BOOK3PRO | `b3/GRD-03a` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
