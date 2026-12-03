@@ -17,10 +17,16 @@
 pipeline {
 
     agent {
-        label 'EXECUTOR_BACKUP'
+        // BUILD_NODE is null on a job's very first run; cron/poll builds use the default: EXECUTOR_BACKUP
+        label "${params.BUILD_NODE ?: 'EXECUTOR_BACKUP'}"
     }
 
     parameters {
+        choice(
+            name: 'BUILD_NODE',
+            choices: ['EXECUTOR_BACKUP', 'TOSHIBA'],
+            description: 'Agent to build on. EXECUTOR_BACKUP: Linux VM with xvfb (all tiers). TOSHIBA: Windows laptop agent, 2 executors (fast/slow/full; no xvfb, so smoke and VIEWER_SHOTS stay on EXECUTOR_BACKUP). Use it to offload branch checks and to catch Windows-only test failures'
+        )
         string(
             name: 'BUILD_BRANCH',
             defaultValue: 'develop',

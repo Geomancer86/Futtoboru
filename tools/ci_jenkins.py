@@ -2,7 +2,8 @@
 """
 CI-02 (D32): the WORKSTATION Jenkins job "Futtoboru DEV" from a script. GitHub is only git storage; Jenkins is the CI.
 
-    python tools/ci_jenkins.py run [--branch b3/<item>] [--tier full]   Build with Parameters (BUILD_BRANCH, TEST_TIER)
+    python tools/ci_jenkins.py run [--branch b3/<item>] [--tier full] [--node TOSHIBA]
+                                                                          Build with Parameters (BUILD_BRANCH, TEST_TIER, BUILD_NODE)
     python tools/ci_jenkins.py status                                     the last builds of the job
 
 - Needs the home LAN. Reads ~/.futtoboru/jenkins.properties (or FUTTOBORU_JENKINS_PROPERTIES): `url=`, and `user=` +
@@ -21,6 +22,7 @@ import urllib.request
 
 JOB = "Futtoboru DEV"
 TIERS = ("auto", "fast", "slow", "full", "smoke", "daily")
+NODES = ("EXECUTOR_BACKUP", "TOSHIBA")
 
 
 def properties(path):
@@ -42,6 +44,8 @@ def main(argv=None):
     p = sub.add_parser("run", help="Build with Parameters")
     p.add_argument("--branch", default="develop")
     p.add_argument("--tier", choices=TIERS, default="full")
+    p.add_argument("--node", choices=NODES, default="EXECUTOR_BACKUP",
+                   help="TOSHIBA = the Windows agent (no xvfb: not for smoke)")
     sub.add_parser("status", help="last builds")
     args = parser.parse_args(argv)
 
@@ -69,9 +73,10 @@ def main(argv=None):
                 print("%-55s %s" % (build["displayName"], build["result"] or "RUNNING"))
             return 0
         crumb = json.loads(call(root + "/crumbIssuer/api/json")[0])  # POSTs need the CSRF crumb (same cookie jar)
-        data = urllib.parse.urlencode({"BUILD_BRANCH": args.branch, "TEST_TIER": args.tier}).encode()
+        data = urllib.parse.urlencode({"BUILD_BRANCH": args.branch, "TEST_TIER": args.tier,
+                                       "BUILD_NODE": args.node}).encode()
         _, headers = call(job + "/buildWithParameters", data, {crumb["crumbRequestField"]: crumb["crumb"]})
-        print("ci_jenkins: queued %s (%s tier): %s" % (args.branch, args.tier, headers.get("Location")))
+        print("ci_jenkins: queued %s (%s tier) on %s: %s" % (args.branch, args.tier, args.node, headers.get("Location")))
         return 0
     except OSError as e:
         print("ci_jenkins: Jenkins not reachable (%s): off the home LAN run the gate locally" % e)
