@@ -1,0 +1,102 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "wojciech-szczesny-1990",
+      "hector-bellerin-1995",
+      "per-mertesacker-1984",
+      "laurent-koscielny-1985",
+      "nacho-monreal-1986",
+      "francis-coquelin-1991",
+      "santi-cazorla-1984",
+      "aaron-ramsey-1990",
+      "mesut-ozil-1988",
+      "alexis-sanchez-1988",
+      "theo-walcott-1989",
+      "jack-wilshere-1992",
+      "olivier-giroud-1986",
+      "alex-oxlade-chamberlain-1993",
+      "david-ospina-1988",
+      "kieran-gibbs-1989",
+      "gabriel-paulista-1990",
+      "mathieu-flamini-1984"
+    ],
+    "ground": "emirates-stadium",
+    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2015-0530-fa-cup-final-arsenal-aston-villa as printed on https://en.wikipedia.org/wiki/2015_FA_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "shay-given-1976",
+      "alan-hutton-1984",
+      "ron-vlaar-1985",
+      "jores-okore-1992",
+      "kieran-richardson-1984",
+      "ashley-westwood-1990",
+      "tom-cleverley-1989",
+      "fabian-delph-1989",
+      "charles-n-zogbia-1986",
+      "jack-grealish-1995",
+      "christian-benteke-1990",
+      "gabriel-agbonlahor-1986",
+      "leandro-bacuna-1991",
+      "carlos-sanchez-1986",
+      "brad-guzan-1984",
+      "nathan-baker-1991",
+      "scott-sinclair-1989",
+      "joe-cole-1981"
+    ],
+    "ground": "villa-park",
+    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2015-0530-fa-cup-final-arsenal-aston-villa as printed on https://en.wikipedia.org/wiki/2015_FA_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "petr-cech-1982",
+      "branislav-ivanovic-1984",
+      "gary-cahill-1985",
+      "john-terry-1980",
+      "cesar-azpilicueta-1989",
+      "kurt-zouma-1994",
+      "ramires-1987",
+      "cesc-fabregas-1987",
+      "willian-1988",
+      "eden-hazard-1991",
+      "diego-costa-1988",
+      "juan-cuadrado-1988",
+      "oscar-1991",
+      "didier-drogba-1978",
+      "thibaut-courtois-1992",
+      "filipe-luis-1985",
+      "nathan-ake-1995",
+      "loic-remy-1987"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2015-0301-league-cup-final-chelsea-tottenham-hotspur as printed on https://en.wikipedia.org/wiki/2015_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "hugo-lloris-1986",
+      "kyle-walker-1990",
+      "eric-dier-1994",
+      "jan-vertonghen-1987",
+      "danny-rose-1990",
+      "nabil-bentaleb-1994",
+      "ryan-mason-1991",
+      "andros-townsend-1991",
+      "christian-eriksen-1992",
+      "nacer-chadli-1989",
+      "harry-kane-1993",
+      "mousa-dembele-1987",
+      "erik-lamela-1992",
+      "roberto-soldado-1985",
+      "michel-vorm-1983",
+      "federico-fazio-1987",
+      "ben-davies-1993",
+      "benjamin-stambouli-1990"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-294: the XI, substitutes used and named unused substitutes of the match 2015-0301-league-cup-final-chelsea-tottenham-hotspur as printed on https://en.wikipedia.org/wiki/2015_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season. Forenames of men printed by surname only are not staged unless a Wikidata exact label gave them."
+  }
+]

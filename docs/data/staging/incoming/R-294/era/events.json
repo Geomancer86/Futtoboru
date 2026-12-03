@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "press-2015-chelsea-premier-league-champions-2014-15",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-03",
+    "effective": "2015-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-chelsea-premier-league-champions-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Premier_League"
+    ],
+    "notes": "R-294: 2014-15 Premier League: champions Chelsea. Chelsea (manager Jose Mourinho per the staged League Cup final) won the title on 3 May 2015 with a 1-0 home win over Crystal Palace (Eden Hazard the winner), three games to spare. Relegated Burnley, Hull City, Queens Park Rangers; top scorer Sergio Aguero (Manchester City) 26; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Chelsea 26-9-3 73-32 87; 2 Manchester City 24-7-7 83-38 79; 3 Arsenal 22-9-7 71-36 75; 4 Manchester United 20-10-8 62-37 70; 5 Tottenham Hotspur 19-7-12 58-53 64; 6 Liverpool 18-8-12 52-48 62; 7 Southampton 18-6-14 54-33 60; 8 Swansea City 16-8-14 46-49 56; 9 Stoke City 15-9-14 48-45 54; 10 Crystal Palace 13-9-16 47-51 48; 11 Everton 12-11-15 48-50 47; 12 West Ham United 12-11-15 44-47 47; 13 West Bromwich Albion 11-11-16 38-51 44; 14 Leicester City 11-8-19 46-55 41; 15 Newcastle United 10-9-19 40-63 39; 16 Sunderland 7-17-14 31-53 38; 17 Aston Villa 10-8-20 31-57 38; 18 Hull City 8-11-19 33-51 35; 19 Burnley 7-12-19 28-53 33; 20 Queens Park Rangers 8-6-24 42-73 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-leicester-city-premier-league-champions-2015-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-02",
+    "effective": "2016-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-leicester-city-premier-league-champions-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League"
+    ],
+    "notes": "R-294: 2015-16 Premier League: champions Leicester City. Leicester City (manager Claudio Ranieri) won their first top-flight title, quoted at pre-season odds printed as 5000/1; the title was confirmed after a 2-2 draw between Chelsea and Tottenham Hotspur at Stamford Bridge on 2 May 2016 with two games to play (the King Power Stadium page prints that Leicester lifted the trophy on 7 May 2016 after a 3-1 win over Everton). Relegated Newcastle United, Norwich City, Aston Villa; top scorer Harry Kane (Tottenham Hotspur) 25; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Leicester City 23-12-3 68-36 81; 2 Arsenal 20-11-7 65-36 71; 3 Tottenham Hotspur 19-13-6 69-35 70; 4 Manchester City 19-9-10 71-41 66; 5 Manchester United 19-9-10 49-35 66; 6 Southampton 18-9-11 59-41 63; 7 West Ham United 16-14-8 65-51 62; 8 Liverpool 16-12-10 63-50 60; 9 Stoke City 14-9-15 41-55 51; 10 Chelsea 12-14-12 59-53 50; 11 Everton 11-14-13 59-55 47; 12 Swansea City 12-11-15 42-52 47; 13 Watford 12-9-17 40-50 45; 14 West Bromwich Albion 10-13-15 34-48 43; 15 Crystal Palace 11-9-18 39-51 42; 16 Bournemouth 11-9-18 45-67 42; 17 Sunderland 9-12-17 48-62 39; 18 Newcastle United 9-10-19 44-65 37; 19 Norwich City 9-7-22 39-67 34; 20 Aston Villa 3-8-27 27-76 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-chelsea-premier-league-champions-2016-17",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-12",
+    "effective": "2017-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-chelsea-premier-league-champions-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Premier_League"
+    ],
+    "notes": "R-294: 2016-17 Premier League: champions Chelsea. Chelsea (their fifth Premier League title) clinched with two matches to spare after a 1-0 away win over West Bromwich Albion on 12 May 2017. Relegated Hull City, Middlesbrough, Sunderland; top scorer Harry Kane (Tottenham Hotspur) 29; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Chelsea 30-3-5 85-33 93; 2 Tottenham Hotspur 26-8-4 86-26 86; 3 Manchester City 23-9-6 80-39 78; 4 Liverpool 22-10-6 78-42 76; 5 Arsenal 23-6-9 77-44 75; 6 Manchester United 18-15-5 54-29 69; 7 Everton 17-10-11 62-44 61; 8 Southampton 12-10-16 41-48 46; 9 Bournemouth 12-10-16 55-67 46; 10 West Bromwich Albion 12-9-17 43-51 45; 11 West Ham United 12-9-17 47-64 45; 12 Leicester City 12-8-18 48-63 44; 13 Stoke City 11-11-16 41-56 44; 14 Crystal Palace 12-5-21 50-63 41; 15 Swansea City 12-5-21 45-70 41; 16 Burnley 11-7-20 39-55 40; 17 Watford 11-7-20 40-68 40; 18 Hull City 9-7-22 37-80 34; 19 Middlesbrough 5-13-20 27-53 28; 20 Sunderland 6-6-26 29-69 24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-manchester-city-premier-league-champions-2017-18",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-manchester-city-premier-league-champions-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Premier_League"
+    ],
+    "notes": "R-294: 2017-18 Premier League: champions Manchester City. Manchester City (their third Premier League title) were confirmed champions after Manchester United lost 0-1 at home to West Bromwich Albion in the 33rd round (the page prints no date, so the event is dated to the season end); their 100 points are printed as a Premier League record. Relegated Swansea City, Stoke City, West Bromwich Albion; top scorer Mohamed Salah (Liverpool) 32; no point deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 20 rows, W+D+L = 38 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester City 32-4-2 106-27 100; 2 Manchester United 25-6-7 68-28 81; 3 Tottenham Hotspur 23-8-7 74-36 77; 4 Liverpool 21-12-5 84-38 75; 5 Chelsea 21-7-10 62-38 70; 6 Arsenal 19-6-13 74-51 63; 7 Burnley 14-12-12 36-39 54; 8 Everton 13-10-15 44-58 49; 9 Leicester City 12-11-15 56-60 47; 10 Newcastle United 12-8-18 39-47 44; 11 Crystal Palace 11-11-16 45-55 44; 12 Bournemouth 11-11-16 45-61 44; 13 West Ham United 10-12-16 48-68 42; 14 Watford 11-8-19 44-64 41; 15 Brighton & Hove Albion 9-13-16 34-54 40; 16 Huddersfield Town 9-10-19 28-58 37; 17 Southampton 7-15-16 37-56 36; 18 Swansea City 8-9-21 28-56 33; 19 Stoke City 7-12-19 35-68 33; 20 West Bromwich Albion 6-13-19 31-56 31. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-bournemouth-championship-champions-2014-15",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-bournemouth-championship-champions-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Championship"
+    ],
+    "notes": "R-294: 2014-15 Football League Championship: champions Bournemouth. Promoted Bournemouth (champions), Watford and Norwich City (play-offs); relegated Millwall, Wigan Athletic, Blackpool. The page prints Rotherham United's 3-point deduction for fielding an ineligible player. Full table (W-D-L GF-GA Pts; printed deductions: Rotherham United 3; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Bournemouth 26-12-8 98-45 90; 2 Watford 27-8-11 91-50 89; 3 Norwich City 25-11-10 88-48 86; 4 Middlesbrough 25-10-11 68-37 85; 5 Brentford 23-9-14 78-59 78; 6 Ipswich Town 22-12-12 72-54 78; 7 Wolverhampton Wanderers 22-12-12 70-56 78; 8 Derby County 21-14-11 85-56 77; 9 Blackburn Rovers 17-16-13 66-59 67; 10 Birmingham City 16-15-15 54-64 63; 11 Cardiff City 16-14-16 57-61 62; 12 Charlton Athletic 14-18-14 54-60 60; 13 Sheffield Wednesday 14-18-14 43-49 60; 14 Nottingham Forest 15-14-17 71-69 59; 15 Leeds United 15-11-20 50-61 56; 16 Huddersfield Town 13-16-17 58-75 55; 17 Fulham 14-10-22 62-83 52; 18 Bolton Wanderers 13-12-21 54-67 51; 19 Reading 13-11-22 48-69 50; 20 Brighton & Hove Albion 10-17-19 44-54 47; 21 Rotherham United 11-16-19 46-67 46; 22 Millwall 9-14-23 42-76 41; 23 Wigan Athletic 9-12-25 39-64 39; 24 Blackpool 4-14-28 36-91 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-burnley-championship-champions-2015-16",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-burnley-championship-champions-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Championship"
+    ],
+    "notes": "R-294: 2015-16 Football League Championship: champions Burnley. Promoted Burnley (champions), Middlesbrough and Hull City (play-offs); relegated Charlton Athletic, Milton Keynes Dons, Bolton Wanderers; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Burnley 26-15-5 72-35 93; 2 Middlesbrough 26-11-9 63-31 89; 3 Brighton & Hove Albion 24-17-5 72-42 89; 4 Hull City 24-11-11 69-35 83; 5 Derby County 21-15-10 66-43 78; 6 Sheffield Wednesday 19-17-10 66-45 74; 7 Ipswich Town 18-15-13 53-51 69; 8 Cardiff City 17-17-12 56-51 68; 9 Brentford 19-8-19 72-67 65; 10 Birmingham City 16-15-15 53-49 63; 11 Preston North End 15-17-14 45-45 62; 12 Queens Park Rangers 14-18-14 54-54 60; 13 Leeds United 14-17-15 50-58 59; 14 Wolverhampton Wanderers 14-16-16 53-58 58; 15 Blackburn Rovers 13-16-17 46-46 55; 16 Nottingham Forest 13-16-17 43-47 55; 17 Reading 13-13-20 52-59 52; 18 Bristol City 13-13-20 54-71 52; 19 Huddersfield Town 13-12-21 59-70 51; 20 Fulham 12-15-19 66-79 51; 21 Rotherham United 13-10-23 53-71 49; 22 Charlton Athletic 9-13-24 40-80 40; 23 Milton Keynes Dons 9-12-25 39-69 39; 24 Bolton Wanderers 5-15-26 41-81 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-newcastle-united-championship-champions-2016-17",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-31",
+    "effective": "2017-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-newcastle-united-championship-champions-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Championship"
+    ],
+    "notes": "R-294: 2016-17 EFL Championship: champions Newcastle United. Promoted Newcastle United (champions), Brighton & Hove Albion and Huddersfield Town (play-offs); relegated Blackburn Rovers, Wigan Athletic, Rotherham United; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Newcastle United 29-7-10 85-40 94; 2 Brighton & Hove Albion 28-9-9 74-40 93; 3 Reading 26-7-13 68-64 85; 4 Sheffield Wednesday 24-9-13 60-45 81; 5 Huddersfield Town 25-6-15 56-58 81; 6 Fulham 22-14-10 85-57 80; 7 Leeds United 22-9-15 61-47 75; 8 Norwich City 20-10-16 85-69 70; 9 Derby County 18-13-15 54-50 67; 10 Brentford 18-10-18 75-65 64; 11 Preston North End 16-14-16 64-63 62; 12 Cardiff City 17-11-18 60-61 62; 13 Aston Villa 16-14-16 47-48 62; 14 Barnsley 15-13-18 64-67 58; 15 Wolverhampton Wanderers 16-10-20 54-58 58; 16 Ipswich Town 13-16-17 48-58 55; 17 Bristol City 15-9-22 60-66 54; 18 Queens Park Rangers 15-8-23 52-66 53; 19 Birmingham City 13-14-19 45-64 53; 20 Burton Albion 13-13-20 49-63 52; 21 Nottingham Forest 14-9-23 62-72 51; 22 Blackburn Rovers 12-15-19 53-65 51; 23 Wigan Athletic 10-12-24 40-57 42; 24 Rotherham United 5-8-33 40-98 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-wolverhampton-wanderers-championship-champions-2017-18",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-wolverhampton-wanderers-championship-champions-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Championship"
+    ],
+    "notes": "R-294: 2017-18 EFL Championship: champions Wolverhampton Wanderers. Promoted Wolverhampton Wanderers (champions), Cardiff City and Fulham (play-offs); relegated Barnsley, Burton Albion, Sunderland; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Wolverhampton Wanderers 30-9-7 82-39 99; 2 Cardiff City 27-9-10 69-39 90; 3 Fulham 25-13-8 79-46 88; 4 Aston Villa 24-11-11 72-42 83; 5 Middlesbrough 22-10-14 67-45 76; 6 Derby County 20-15-11 70-48 75; 7 Preston North End 19-16-11 57-46 73; 8 Millwall 19-15-12 56-45 72; 9 Brentford 18-15-13 62-52 69; 10 Sheffield United 20-9-17 62-55 69; 11 Bristol City 17-16-13 67-58 67; 12 Ipswich Town 17-9-20 57-60 60; 13 Leeds United 17-9-20 59-64 60; 14 Norwich City 15-15-16 49-60 60; 15 Sheffield Wednesday 14-15-17 59-60 57; 16 Queens Park Rangers 15-11-20 58-70 56; 17 Nottingham Forest 15-8-23 51-65 53; 18 Hull City 11-16-19 70-70 49; 19 Birmingham City 13-7-26 38-68 46; 20 Reading 10-14-22 48-70 44; 21 Bolton Wanderers 10-13-23 39-74 43; 22 Barnsley 9-14-23 48-72 41; 23 Burton Albion 10-11-25 38-81 41; 24 Sunderland 7-16-23 52-80 37. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-bristol-city-league-one-champions-2014-15",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-bristol-city-league-one-champions-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_One"
+    ],
+    "notes": "R-294: 2014-15 Football League One: champions Bristol City. Promoted Bristol City (champions), Milton Keynes Dons and Preston North End (play-offs); relegated Notts County, Crawley Town, Leyton Orient, Yeovil Town; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Bristol City 29-12-5 96-38 99; 2 Milton Keynes Dons 27-10-9 101-44 91; 3 Preston North End 25-14-7 79-40 89; 4 Swindon Town 23-10-13 76-57 79; 5 Sheffield United 19-14-13 66-53 71; 6 Chesterfield 19-12-15 68-55 69; 7 Bradford City 17-14-15 55-55 65; 8 Rochdale 19-6-21 72-66 63; 9 Peterborough United 18-9-19 53-56 63; 10 Fleetwood Town 17-12-17 49-52 63; 11 Barnsley 17-11-18 62-61 62; 12 Gillingham 16-14-16 65-66 62; 13 Doncaster Rovers 16-13-17 58-62 61; 14 Walsall 14-17-15 50-54 59; 15 Oldham Athletic 14-15-17 54-67 57; 16 Scunthorpe United 14-14-18 62-75 56; 17 Coventry City 13-16-17 49-60 55; 18 Port Vale 15-9-22 55-65 54; 19 Colchester United 14-10-22 58-77 52; 20 Crewe Alexandra 14-10-22 43-75 52; 21 Notts County 12-14-20 45-63 50; 22 Crawley Town 13-11-22 53-79 50; 23 Leyton Orient 12-13-21 59-69 49; 24 Yeovil Town 10-10-26 36-75 40. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-wigan-athletic-league-one-champions-2015-16",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-wigan-athletic-league-one-champions-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_One"
+    ],
+    "notes": "R-294: 2015-16 Football League One: champions Wigan Athletic. Promoted Wigan Athletic (champions), Burton Albion and Barnsley (play-offs); relegated Doncaster Rovers, Blackpool, Colchester United, Crewe Alexandra. Bury were docked 3 points for fielding the unregistered player Callum Styles against Southend United on 8 May (printed). Full table (W-D-L GF-GA Pts; printed deductions: Bury 3; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Wigan Athletic 24-15-7 82-45 87; 2 Burton Albion 25-10-11 57-37 85; 3 Walsall 24-12-10 71-49 84; 4 Millwall 24-9-13 73-49 81; 5 Bradford City 23-11-12 55-40 80; 6 Barnsley 22-8-16 70-54 74; 7 Scunthorpe United 21-11-14 60-47 74; 8 Coventry City 19-12-15 67-49 69; 9 Gillingham 19-12-15 71-56 69; 10 Rochdale 19-12-15 68-61 69; 11 Sheffield United 18-12-16 64-59 66; 12 Port Vale 18-11-17 56-58 65; 13 Peterborough United 19-6-21 82-73 63; 14 Southend United 16-11-19 58-64 59; 15 Swindon Town 16-11-19 64-71 59; 16 Bury 16-12-18 56-73 57; 17 Oldham Athletic 12-18-16 44-58 54; 18 Chesterfield 15-8-23 58-70 53; 19 Fleetwood Town 12-15-19 52-56 51; 20 Shrewsbury Town 13-11-22 58-79 50; 21 Doncaster Rovers 11-13-22 48-64 46; 22 Blackpool 12-10-24 40-63 46; 23 Colchester United 9-13-24 57-99 40; 24 Crewe Alexandra 7-13-26 46-83 34. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-sheffield-united-league-one-champions-2016-17",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-31",
+    "effective": "2017-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-sheffield-united-league-one-champions-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_League_One"
+    ],
+    "notes": "R-294: 2016-17 EFL League One: champions Sheffield United. Promoted Sheffield United (champions), Bolton Wanderers and Millwall (play-offs); relegated Port Vale, Swindon Town, Coventry City, Chesterfield; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Sheffield United 30-10-6 92-47 100; 2 Bolton Wanderers 25-11-10 68-36 86; 3 Scunthorpe United 24-10-12 80-54 82; 4 Fleetwood Town 23-13-10 64-43 82; 5 Bradford City 20-19-7 62-43 79; 6 Millwall 20-13-13 66-57 73; 7 Southend United 20-12-14 70-53 72; 8 Oxford United 20-9-17 65-52 69; 9 Rochdale 19-12-15 71-62 69; 10 Bristol Rovers 18-12-16 68-70 66; 11 Peterborough United 17-11-18 62-62 62; 12 Milton Keynes Dons 16-13-17 60-58 61; 13 Charlton Athletic 14-18-14 60-53 60; 14 Walsall 14-16-16 51-58 58; 15 AFC Wimbledon 13-18-15 52-55 57; 16 Northampton Town 14-11-21 60-73 53; 17 Oldham Athletic 12-17-17 31-44 53; 18 Shrewsbury Town 13-12-21 46-63 51; 19 Bury 13-11-22 61-73 50; 20 Gillingham 12-14-20 59-79 50; 21 Port Vale 12-13-21 45-70 49; 22 Swindon Town 11-11-24 44-66 44; 23 Coventry City 9-12-25 37-68 39; 24 Chesterfield 9-10-27 43-78 37. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-wigan-athletic-league-one-champions-2017-18",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-wigan-athletic-league-one-champions-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_League_One"
+    ],
+    "notes": "R-294: 2017-18 EFL League One: champions Wigan Athletic. Promoted Wigan Athletic (champions), Blackburn Rovers and Rotherham United (play-offs); relegated Oldham Athletic, Northampton Town, Milton Keynes Dons, Bury; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Wigan Athletic 29-11-6 89-29 98; 2 Blackburn Rovers 28-12-6 82-40 96; 3 Shrewsbury Town 25-12-9 60-39 87; 4 Rotherham United 24-7-15 73-53 79; 5 Scunthorpe United 19-17-10 65-50 74; 6 Charlton Athletic 20-11-15 58-51 71; 7 Plymouth Argyle 19-11-16 58-59 68; 8 Portsmouth 20-6-20 57-56 66; 9 Peterborough United 17-13-16 68-60 64; 10 Southend United 17-12-17 58-62 63; 11 Bradford City 18-9-19 57-67 63; 12 Blackpool 15-15-16 60-55 60; 13 Bristol Rovers 16-11-19 60-66 59; 14 Fleetwood Town 16-9-21 59-68 57; 15 Doncaster Rovers 13-17-16 52-52 56; 16 Oxford United 15-11-20 61-66 56; 17 Gillingham 13-17-16 50-55 56; 18 AFC Wimbledon 13-14-19 47-58 53; 19 Walsall 13-13-20 53-66 52; 20 Rochdale 11-18-17 49-57 51; 21 Oldham Athletic 11-17-18 58-75 50; 22 Northampton Town 12-11-23 43-77 47; 23 Milton Keynes Dons 11-12-23 43-69 45; 24 Bury 8-12-26 41-71 36. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-burton-albion-league-two-champions-2014-15",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-02",
+    "effective": "2015-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-burton-albion-league-two-champions-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Two"
+    ],
+    "notes": "R-294: 2014-15 Football League Two: champions Burton Albion. The page prints the title won after a 3-2 away win at Cambridge United on 2 May 2015. Promoted Burton Albion (champions), Shrewsbury Town, Bury and Southend United (play-offs); relegated Cheltenham Town, Tranmere Rovers; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Burton Albion 28-10-8 69-39 94; 2 Shrewsbury Town 27-8-11 67-31 89; 3 Bury 26-7-13 60-40 85; 4 Wycombe Wanderers 23-15-8 67-45 84; 5 Southend United 24-12-10 54-38 84; 6 Stevenage 20-12-14 62-54 72; 7 Plymouth Argyle 20-11-15 55-37 71; 8 Luton Town 19-11-16 54-44 68; 9 Newport County 18-11-17 51-54 65; 10 Exeter City 17-13-16 61-65 64; 11 Morecambe 17-12-17 53-52 63; 12 Northampton Town 18-7-21 67-62 61; 13 Oxford United 15-16-15 50-49 61; 14 Dagenham & Redbridge 17-8-21 58-59 59; 15 AFC Wimbledon 14-16-16 54-60 58; 16 Portsmouth 14-15-17 52-54 57; 17 Accrington Stanley 15-11-20 58-77 56; 18 York City 11-19-16 46-51 52; 19 Cambridge United 13-12-21 61-66 51; 20 Carlisle United 14-8-24 56-74 50; 21 Mansfield Town 13-9-24 38-62 48; 22 Hartlepool United 12-9-25 39-70 45; 23 Cheltenham Town 9-14-23 40-67 41; 24 Tranmere Rovers 9-12-25 45-67 39. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-northampton-town-league-two-champions-2015-16",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-northampton-town-league-two-champions-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Two"
+    ],
+    "notes": "R-294: 2015-16 Football League Two: champions Northampton Town. Promoted Northampton Town (champions), Oxford United, Bristol Rovers and AFC Wimbledon (play-offs); relegated Dagenham & Redbridge, York City; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Northampton Town 29-12-5 82-46 99; 2 Oxford United 24-14-8 84-41 86; 3 Bristol Rovers 26-7-13 77-46 85; 4 Accrington Stanley 24-13-9 74-48 85; 5 Plymouth Argyle 24-9-13 72-46 81; 6 Portsmouth 21-15-10 75-44 78; 7 AFC Wimbledon 21-12-13 64-50 75; 8 Leyton Orient 19-12-15 60-61 69; 9 Cambridge United 18-14-14 66-55 68; 10 Carlisle United 17-16-13 67-62 67; 11 Luton Town 19-9-18 63-61 66; 12 Mansfield Town 17-13-16 61-53 64; 13 Wycombe Wanderers 17-13-16 45-44 64; 14 Exeter City 17-13-16 63-65 64; 15 Barnet 17-11-18 67-68 62; 16 Hartlepool United 15-6-25 49-72 51; 17 Notts County 14-9-23 54-83 51; 18 Stevenage 11-15-20 52-67 48; 19 Yeovil Town 11-15-20 43-59 48; 20 Crawley Town 13-8-25 45-78 47; 21 Morecambe 12-10-24 69-91 46; 22 Newport County 10-13-23 43-64 43; 23 Dagenham & Redbridge 8-10-28 46-81 34; 24 York City 7-13-26 51-87 34. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-portsmouth-league-two-champions-2016-17",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-31",
+    "effective": "2017-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-portsmouth-league-two-champions-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_League_Two"
+    ],
+    "notes": "R-294: 2016-17 EFL League Two: champions Portsmouth. Promoted Portsmouth (champions), Plymouth Argyle, Doncaster Rovers and Blackpool (play-offs); relegated Hartlepool United, Leyton Orient; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Portsmouth 26-9-11 79-40 87; 2 Plymouth Argyle 26-9-11 71-46 87; 3 Doncaster Rovers 25-10-11 85-55 85; 4 Luton Town 20-17-9 70-43 77; 5 Exeter City 21-8-17 75-56 71; 6 Carlisle United 18-17-11 69-68 71; 7 Blackpool 18-16-12 69-46 70; 8 Colchester United 19-12-15 67-57 69; 9 Wycombe Wanderers 19-12-15 58-53 69; 10 Stevenage 20-7-19 67-63 67; 11 Cambridge United 19-9-18 58-50 66; 12 Mansfield Town 17-15-14 54-50 66; 13 Accrington Stanley 17-14-15 59-56 65; 14 Grimsby Town 17-11-18 59-63 62; 15 Barnet 14-15-17 57-64 57; 16 Notts County 16-8-22 54-76 56; 17 Crewe Alexandra 14-13-19 58-67 55; 18 Morecambe 14-10-22 53-73 52; 19 Crawley Town 13-12-21 53-71 51; 20 Yeovil Town 11-17-18 49-64 50; 21 Cheltenham Town 12-14-20 49-69 50; 22 Newport County 12-12-22 51-73 48; 23 Hartlepool United 11-13-22 54-75 46; 24 Leyton Orient 10-6-30 47-87 36. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-accrington-stanley-league-two-champions-2017-18",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-accrington-stanley-league-two-champions-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_League_Two"
+    ],
+    "notes": "R-294: 2017-18 EFL League Two: champions Accrington Stanley. Promoted Accrington Stanley (champions), Luton Town, Wycombe Wanderers and Coventry City (play-offs); relegated Barnet, Chesterfield; no deductions printed. Full table (W-D-L GF-GA Pts; printed deductions: none printed; checked in code before writing: 24 rows, W+D+L = 46 for every club, 3W+D less printed deductions = points, goals for = goals against over the division, wins = losses, points descending): 1 Accrington Stanley 29-6-11 76-46 93; 2 Luton Town 25-13-8 94-46 88; 3 Wycombe Wanderers 24-12-10 79-60 84; 4 Exeter City 24-8-14 64-54 80; 5 Notts County 21-14-11 71-48 77; 6 Coventry City 22-9-15 64-47 75; 7 Lincoln City 20-15-11 64-48 75; 8 Mansfield Town 18-18-10 67-52 72; 9 Swindon Town 20-8-18 67-65 68; 10 Carlisle United 17-16-13 62-54 67; 11 Newport County 16-16-14 56-58 64; 12 Cambridge United 17-13-16 56-60 64; 13 Colchester United 16-14-16 53-52 62; 14 Crawley Town 16-11-19 58-66 59; 15 Crewe Alexandra 17-5-24 62-75 56; 16 Stevenage 14-13-19 60-65 55; 17 Cheltenham Town 13-12-21 67-73 51; 18 Grimsby Town 13-12-21 42-66 51; 19 Yeovil Town 12-12-22 59-75 48; 20 Port Vale 11-14-21 49-67 47; 21 Forest Green Rovers 13-8-25 54-77 47; 22 Morecambe 9-19-18 41-56 46; 23 Barnet 12-10-24 46-65 46; 24 Chesterfield 10-8-28 47-83 38. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0525-championship-play-offs-middlesbrough-norwich-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-25",
+    "effective": "2015-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0525-championship-play-offs-middlesbrough-norwich-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2014-15 Championship play-offs (as printed on the play-off page): semi-finals Brentford 1-2 Middlesbrough (8 May 2015, Griffin Park, 11,691, referee Jon Moss; Gray 54' for Brentford; Vossen 26', Amorebieta 90+3'), Ipswich Town 1-1 Norwich City (9 May, Portman Road, 29,166, Anthony Taylor; Anderson 45'; Howson 41'), Middlesbrough 3-0 Brentford (15 May, Riverside Stadium, 33,266, Lee Mason; Tomlin 23', Kike 55', Adomah 78'; Middlesbrough won 5-1 on aggregate), Norwich City 3-1 Ipswich Town (16 May, Carrow Road, 26,994, Roger East; Hoolahan 50', Redmond 64', Jerome 76'; Smith 60'; Norwich won 4-2 on aggregate). Final: Middlesbrough 0-2 Norwich City (25 May 2015, Wembley Stadium, 85,656, referee Mike Dean; Jerome 12', Redmond 15'). Norwich City promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0524-league-one-play-offs-preston-north-end-swindon-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-24",
+    "effective": "2015-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0524-league-one-play-offs-preston-north-end-swindon-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2014-15 League One play-offs (as printed): semi-finals Chesterfield 0-1 Preston North End (7 May 2015, Proact Stadium, 8,409, Mark Haywood; Beckford 6'), Sheffield United 1-2 Swindon Town (7 May, Bramall Lane, 20,890, Darren Bond; Freeman 19'; Ricketts 51', Byrne 90+4'), Preston North End 3-0 Chesterfield (10 May, Deepdale, 15,641, Andy D'Urso; Beckford 38', 87', Garner 62' pen.; Preston won 4-0 on aggregate), Swindon Town 5-5 Sheffield United (11 May, County Ground, 13,065, Keith Hill; Gladwin 4', 10', Smith 18', 59' pen., Obika 84'; Thompson 19' (printed under Sheffield United's scorers as an own goal), Basham 38', Davies 65', Done 88', Adams 90'; Swindon won 7-6 on aggregate). Final: Preston North End 4-0 Swindon Town (24 May 2015, Wembley Stadium, 48,236, referee Andrew Madley; Beckford 3', 44', 57', Huntington 13'). Preston North End promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0523-league-two-play-offs-southend-united-wycombe-wanderers",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-05-23",
+    "effective": "2015-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0523-league-two-play-offs-southend-united-wycombe-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2014-15 League Two play-offs (as printed): semi-finals Plymouth Argyle 2-3 Wycombe Wanderers (9 May 2015, Home Park, 14,175, Peter Bankes; Ansah 86', Banton 89'; Hayes 10', Amadi-Holloway 22', Craig 52'), Stevenage 1-1 Southend United (10 May, Lamex Stadium, 5,183, Keith Stroud; Parrett 51'; Corr 60'), Wycombe Wanderers 2-1 Plymouth Argyle (14 May, Adams Park, 7,750, Nigel Miller; Hayes 7', Mawson 35'; Brunt 70'; Wycombe won 5-3 on aggregate), Southend United 3-1 Stevenage after extra time (14 May, Roots Hall, 8,998, Graham Scott; Leonard 67', McLaughlin 108', Timlin 120'; Pett 55'; Southend won 4-2 on aggregate). Final: Southend United 1-1 Wycombe Wanderers after extra time (23 May 2015, Wembley Stadium, 38,252, referee Simon Hooper); goals printed as Pigott 120+2' and Bentley 95' (own goal) without clear sides; penalties printed 7-6; the league page marks Southend United as play-off winners and promoted (the final-page scorers' sides are not stated). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0528-championship-play-offs-hull-city-sheffield-wednesday",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-28",
+    "effective": "2016-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0528-championship-play-offs-hull-city-sheffield-wednesday",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2015-16 Championship play-offs (as printed): semi-finals Sheffield Wednesday 2-0 Brighton & Hove Albion (13 May 2016, Hillsborough, 34,260, Andre Marriner; Wallace 45', Lee 73'), Derby County 0-3 Hull City (14 May, Pride Park, 29,969, Neil Swarbrick; Hernandez 30', Shackell 40' (own goal), Robertson 90+8'), Brighton & Hove Albion 1-1 Sheffield Wednesday (16 May, Falmer Stadium, 27,272, Roger East; Dunk 19'; Wallace 28'; Sheffield Wednesday won 3-1 on aggregate), Hull City 0-2 Derby County (17 May, KC Stadium, 20,470, Michael Oliver; Russell 7', Robertson 36' (own goal); Hull won 3-2 on aggregate). Final: Hull City 1-0 Sheffield Wednesday (28 May 2016, Wembley Stadium, 70,189, referee Bobby Madley; Diame 71'). Hull City promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0529-league-one-play-offs-barnsley-millwall",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-29",
+    "effective": "2016-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0529-league-one-play-offs-barnsley-millwall",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2015-16 League One play-offs (as printed): semi-finals Barnsley 3-0 Walsall (14 May 2016, Oakwell, 16,051, Peter Bankes; Demetriou 45' (own goal), Winnall 54', 55'), Bradford City 1-3 Millwall (15 May, Valley Parade, 19,241, Dean Whitestone; McMahon 13' pen.; Gregory 15', Morison 34', J. Martin 45'), Walsall 1-3 Barnsley (19 May, Bescot Stadium, 8,022, Darren Deadman; Cook 85'; Hammill 18', Fletcher 66', Brownhill 90'; Barnsley won 6-1 on aggregate), Millwall 1-1 Bradford City (20 May, The Den, 16,301, Tim Robinson; Gregory 34'; Proctor 44'; Millwall won 4-2 on aggregate). Final: Barnsley 3-1 Millwall (29 May 2016, Wembley Stadium, 51,277, referee Stuart Attwell; Fletcher 2', Hammill 19', Isgrove 74'; Beevers 34'). Barnsley promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0530-league-two-play-offs-afc-wimbledon-plymouth-argyle",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-05-30",
+    "effective": "2016-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0530-league-two-play-offs-afc-wimbledon-plymouth-argyle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2015-16 League Two play-offs (as printed): semi-finals Portsmouth 2-2 Plymouth Argyle (12 May 2016, Fratton Park, 17,622, Oliver Langford; McNulty 3', Roberts 51' pen.; Matt 9', 19'), AFC Wimbledon 1-0 Accrington Stanley (14 May, Kingsmeadow, 4,870, Stephen Martin; Beere 90+3'), Plymouth Argyle 1-0 Portsmouth (15 May, Home Park, 15,011, Paul Tierney; Hartley 90+1'; Plymouth won 3-2 on aggregate), Accrington Stanley 2-2 AFC Wimbledon after extra time (18 May, Crown Ground, 4,634, Eddie Ilderton; Windass 39' pen., Mingoia 59'; Akinfenwa 68', Taylor 104'; AFC Wimbledon won 3-2 on aggregate). Final: AFC Wimbledon 2-0 Plymouth Argyle (30 May 2016, Wembley Stadium, 57,956, referee Iain Williamson; Taylor 78', Akinfenwa 90+11' pen.). AFC Wimbledon promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0529-championship-play-offs-huddersfield-town-reading",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-29",
+    "effective": "2017-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0529-championship-play-offs-huddersfield-town-reading",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2016-17 Championship play-offs (as printed): semi-finals Fulham 1-1 Reading (13 May 2017, Craven Cottage, 23,717, Stuart Attwell; Cairney 65'; Obita 53'), Huddersfield Town 0-0 Sheffield Wednesday (14 May, John Smith's Stadium, 20,357, Paul Tierney), Reading 1-0 Fulham (16 May, Madejski Stadium, 22,044, Martin Atkinson; Kermorgant 49' pen.; Reading won 2-1 on aggregate), Sheffield Wednesday 1-1 Huddersfield Town after extra time (17 May, Hillsborough, 32,625, Andre Marriner; Fletcher 51'; Lees 73' (own goal); Huddersfield won 4-3 on penalties). Final: Huddersfield Town 0-0 Reading after extra time (29 May 2017, Wembley Stadium, 76,682, referee Neil Swarbrick), penalties printed 4-3 (the page does not state the winner in words; the league table marks Huddersfield Town as play-off winners and promoted). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0520-league-one-play-offs-millwall-bradford-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-20",
+    "effective": "2017-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0520-league-one-play-offs-millwall-bradford-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2016-17 League One play-offs (as printed): semi-finals Millwall 0-0 Scunthorpe United (4 May 2017, The New Den, 12,568, Andy Madley), Bradford City 1-0 Fleetwood Town (4 May, Valley Parade, 15,696, Oliver Langford; McArdle 77'), Scunthorpe United 2-3 Millwall (7 May, Glanford Park, 7,190, Chris Kavanagh; Toney 19', Dawson 81'; Morison 45', 58', Gregory 52'; Millwall won 3-2 on aggregate), Fleetwood Town 0-0 Bradford City (7 May, Highbury Stadium, 5,076, David Coote; Bradford won 1-0 on aggregate). Final: Bradford City 0-1 Millwall (20 May 2017, Wembley Stadium, 53,320, referee Simon Hooper; Morison 85'). Millwall promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0528-league-two-play-offs-blackpool-exeter-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-05-28",
+    "effective": "2017-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0528-league-two-play-offs-blackpool-exeter-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2016-17 League Two play-offs (as printed): semi-finals Blackpool 3-2 Luton Town (14 May 2017, Bloomfield Road, 3,882, Nigel Miller; Cullen 19', 47', 67' pen.; Potts 26', Vassell 28'), Carlisle United 3-3 Exeter City (14 May, Brunton Park, 9,708, David Webb; Moore-Taylor 32' (own goal), O'Sullivan 71', Miller 73'; Grant 15', Harley 45+1', Wheeler 56'), Luton Town 3-3 Blackpool (18 May, Kenilworth Road, 10,032, Darren Deadman; Mellor 36' (own goal), Cuthbert 45', Hylton 57' pen.; Delfouneso 22', Gnanduillet 76', Moore 90+5' (own goal); Blackpool won 6-5 on aggregate), Exeter City 3-2 Carlisle United (18 May, St James Park, 7,450, Dean Whitestone; Watkins 10', 79', Stacey 90+5'; Kennedy 81', O'Sullivan 90'; Exeter won 6-5 on aggregate). Final: Blackpool 2-1 Exeter City (28 May 2017, Wembley Stadium, 23,380, referee Darren England; Potts 3', Cullen 64'; Wheeler 40'). Blackpool promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0526-championship-play-offs-fulham-aston-villa",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-26",
+    "effective": "2018-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0526-championship-play-offs-fulham-aston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2017-18 Championship play-offs (as printed): semi-finals Derby County 1-0 Fulham (11 May 2018, Pride Park, 27,163, Roger East; Jerome 34'), Middlesbrough 0-1 Aston Villa (12 May, Riverside Stadium, 29,233, Bobby Madley; Jedinak 15'), Fulham 2-0 Derby County (14 May, Craven Cottage, 23,529, Chris Kavanagh; Sessegnon 48', Odoi 66'; Fulham won 2-1 on aggregate), Aston Villa 0-0 Middlesbrough (15 May, Villa Park, 40,505, Mike Dean; Aston Villa won 1-0 on aggregate). Final: Aston Villa 0-1 Fulham (26 May 2018, Wembley Stadium, 85,243, referee Anthony Taylor; Cairney 23'). Fulham promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0527-league-one-play-offs-rotherham-united-shrewsbury-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-27",
+    "effective": "2018-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0527-league-one-play-offs-rotherham-united-shrewsbury-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2017-18 League One play-offs (as printed): semi-finals Charlton Athletic 0-1 Shrewsbury Town (10 May 2018, The Valley, 14,367, Simon Hooper; Nolan 80'), Scunthorpe United 2-2 Rotherham United (12 May, Glanford Park, 6,591, Tim Robinson; Ihiekwe 18' (own goal), McGeehan 88'; Taylor 17', Newell 64'), Shrewsbury Town 1-0 Charlton Athletic (13 May, New Meadow, 9,016, Jeremy Simpson; Morris 58'; Shrewsbury won 2-0 on aggregate), Rotherham United 2-0 Scunthorpe United (16 May, New York Stadium, 11,061, Scott Duncan; Wood 45+2', Vaulks 63'; Rotherham won 4-2 on aggregate). Final: Rotherham United 2-1 Shrewsbury Town after extra time (27 May 2018, Wembley Stadium, 26,218, referee Robert Jones; Wood 32', 103'; Rodman 58'). Rotherham United promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0528-league-two-play-offs-coventry-city-exeter-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-05-28",
+    "effective": "2018-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0528-league-two-play-offs-coventry-city-exeter-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_English_Football_League_play-offs"
+    ],
+    "notes": "R-294: 2017-18 League Two play-offs (as printed): semi-finals Lincoln City 0-0 Exeter City (12 May 2018, Sincil Bank, 9,509, Ben Toner), Coventry City 1-1 Notts County (12 May, Ricoh Arena, 17,404, Gavin Ward; McNulty 87' pen.; Forte 49'), Exeter City 3-1 Lincoln City (17 May, St James Park, 5,645, Darren England; Stockley 27', Boateng 47', Harley 69'; Green 78'; Exeter won 3-1 on aggregate), Notts County 1-4 Coventry City (18 May, Meadow Lane, 17,615, Darren Drysdale; Grant 44'; Biamou 6', 71', McNulty 37', Bayliss 85'; Coventry won 5-2 on aggregate). Final: Coventry City 3-1 Exeter City (28 May 2018, Wembley Stadium, 50,196, referee David Webb; Willis 49', Shipley 54', Grimmer 68'; Edwards 89'). Coventry City promoted. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0530-fa-cup-final-arsenal-aston-villa",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0530-fa-cup-final-arsenal-aston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_FA_Cup_final"
+    ],
+    "notes": "R-294: 2014-15 FA Cup final: Arsenal 4-0 Aston Villa (30 May 2015, Wembley Stadium, London, 89,283; referee Jon Moss). Scorers: Theo Walcott 40', Alexis Sanchez 50', Per Mertesacker 62', Olivier Giroud 90+3' (Arsenal). Managers Arsene Wenger and Tim Sherwood; man of the match Santi Cazorla. The page's lineup headings are swapped (the block under Aston Villa lists Arsenal men); assigned by player identity, managers and scorers. Route as printed: Arsenal Hull City 2-0 (h), Brighton & Hove Albion 3-2 (a), Middlesbrough 2-0 (h), Manchester United 2-1 (a), semi-final Reading 2-1 after extra time (neutral, Wembley); Aston Villa Blackpool 1-0 (h), Bournemouth 2-1 (h), Leicester City 2-1 (h), West Bromwich Albion 2-0 (h), semi-final Liverpool 2-1 (neutral, Wembley). Arsenal XI: Wojciech Szczęsny; Héctor Bellerín; Per Mertesacker; Laurent Koscielny; Nacho Monreal; Francis Coquelin; Santi Cazorla; Aaron Ramsey; Mesut Özil; Alexis Sánchez; Theo Walcott (captain Per Mertesacker); substitutions used (minute; as printed): Jack Wilshere (77 for Özil); Olivier Giroud (77 for Walcott); Alex Oxlade-Chamberlain (90 for Sánchez); named unused substitutes: David Ospina; Kieran Gibbs; Gabriel Paulista; Mathieu Flamini. Aston Villa XI: Shay Given; Alan Hutton; Ron Vlaar; Jores Okore; Kieran Richardson; Ashley Westwood; Tom Cleverley; Fabian Delph; Charles N'Zogbia; Jack Grealish; Christian Benteke (captain Fabian Delph); substitutions used (minute; as printed): Gabriel Agbonlahor (53 for N'Zogbia); Leandro Bacuna (68 for Richardson); Carlos Sánchez (71 for Westwood); named unused substitutes: Brad Guzan; Nathan Baker; Scott Sinclair; Joe Cole. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0521-fa-cup-final-crystal-palace-manchester-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-05-21",
+    "effective": "2016-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0521-fa-cup-final-crystal-palace-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_FA_Cup_final"
+    ],
+    "notes": "R-294: 2015-16 FA Cup final: Crystal Palace 1-2 Manchester United after extra time (21 May 2016, Wembley Stadium, London, 88,619; referee Mark Clattenburg). Scorers: Jason Puncheon 78' (Crystal Palace); Juan Mata 81', Jesse Lingard 110' (Manchester United). Managers Alan Pardew and Louis van Gaal; man of the match Wayne Rooney. The page's lineup headings are swapped (the Hennessey XI is labelled Manchester United); assigned by scorers and managers. Route as printed: Crystal Palace Southampton 2-1 (a), Stoke City 1-0 (h), Tottenham Hotspur 1-0 (a), Reading 2-0 (a), semi-final Watford 2-1 (neutral); Manchester United Sheffield United 1-0 (h), Derby County 3-1 (a), Shrewsbury Town 3-0 (a), West Ham United 1-1 (h) and 2-1 replay (a), semi-final Everton 2-1 (neutral). Crystal Palace XI: Wayne Hennessey; Joel Ward; Scott Dann; Damien Delaney; Pape Souaré; Mile Jedinak; James McArthur; Wilfried Zaha; Yohan Cabaye; Yannick Bolasie; Connor Wickham (captain Mile Jedinak); substitutions used (minute; as printed): Jason Puncheon (72 for Cabaye); Dwight Gayle (86 for Wickham); Adrian Mariappa (90+4 for Dann); named unused substitutes: Julián Speroni; Martin Kelly; Bakary Sako; Emmanuel Adebayor. Manchester United XI: David de Gea; Antonio Valencia; Chris Smalling; Daley Blind; Marcos Rojo; Michael Carrick; Wayne Rooney; Juan Mata; Marouane Fellaini; Anthony Martial; Marcus Rashford (captain Wayne Rooney); substitutions used (minute; as printed): Matteo Darmian (66 for Rojo); Ashley Young (72 for Rashford); Jesse Lingard (90 for Mata); named unused substitutes: Sergio Romero; Phil Jones; Ander Herrera; Morgan Schneiderlin. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0527-fa-cup-final-arsenal-chelsea",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0527-fa-cup-final-arsenal-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_FA_Cup_final"
+    ],
+    "notes": "R-294: 2016-17 FA Cup final: Arsenal 2-1 Chelsea (27 May 2017, Wembley Stadium, London, 89,472; referee Anthony Taylor). Scorers: Alexis Sanchez 4', Aaron Ramsey 79' (Arsenal); Diego Costa 76' (Chelsea). Managers Arsene Wenger and Antonio Conte; man of the match Alexis Sanchez. The page's narrative is inconsistent about Ramsey's timing (table 79'). Route as printed: Arsenal Preston North End 2-1 (a), Southampton 5-0 (a), Sutton United 2-0 (a), Lincoln City 5-0 (h), semi-final Manchester City 2-1 after extra time (neutral); Chelsea Peterborough United 4-1 (h), Brentford 4-0 (h), Wolverhampton Wanderers 2-0 (a), Manchester United 1-0 (h), semi-final Tottenham Hotspur 4-2 (neutral). Arsenal XI: David Ospina; Rob Holding; Per Mertesacker; Nacho Monreal; Héctor Bellerín; Aaron Ramsey; Granit Xhaka; Alex Oxlade-Chamberlain; Mesut Özil; Danny Welbeck; Alexis Sánchez (captain Per Mertesacker); substitutions used (minute; as printed): Olivier Giroud (78 for Welbeck); Francis Coquelin (82 for Oxlade-Chamberlain); Mohamed Elneny (90+3 for Sánchez); named unused substitutes: Petr Čech; Lucas Pérez; Theo Walcott; Alex Iwobi. Chelsea XI: Thibaut Courtois; César Azpilicueta; David Luiz; Gary Cahill; Victor Moses; N'Golo Kanté; Nemanja Matić; Marcos Alonso; Pedro; Diego Costa; Eden Hazard (captain Gary Cahill); substitutions used (minute; as printed): Cesc Fàbregas (61 for Matić); Willian (72 for Pedro); Michy Batshuayi (88 for Costa); named unused substitutes: Asmir Begović; Kurt Zouma; Nathan Aké; John Terry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0519-fa-cup-final-chelsea-manchester-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0519-fa-cup-final-chelsea-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FA_Cup_final"
+    ],
+    "notes": "R-294: 2017-18 FA Cup final: Chelsea 1-0 Manchester United (19 May 2018, Wembley Stadium, London, 87,647; referee Michael Oliver). Scorer: Eden Hazard 22' (penalty; the body text says 21'). Managers Antonio Conte and Jose Mourinho; man of the match Antonio Rudiger. The page's lineup headings are swapped; assigned by managers and the scorer. Route as printed: Chelsea Norwich City 0-0 (a) and 1-1 replay (h, won 5-3 on penalties after extra time), Newcastle United 3-0 (h), Hull City 4-0 (h), Leicester City 2-1 after extra time (a), semi-final Southampton 2-0 (neutral, Wembley); Manchester United Derby County 2-0 (h), Yeovil Town 4-0 (a), Huddersfield Town 2-0 (a), Brighton & Hove Albion 2-0 (h), semi-final Tottenham Hotspur 2-1 (neutral, Wembley). Chelsea XI: Thibaut Courtois; César Azpilicueta; Gary Cahill; Antonio Rüdiger; Victor Moses; Tiémoué Bakayoko; N'Golo Kanté; Cesc Fàbregas; Marcos Alonso; Eden Hazard; Olivier Giroud (captain Gary Cahill); substitutions used (minute; as printed): Álvaro Morata (89 for Giroud); Willian (90+1 for Hazard); named unused substitutes: Willy Caballero; Davide Zappacosta; Trevoh Chalobah; Ross Barkley; Pedro. Manchester United XI: David de Gea; Antonio Valencia; Chris Smalling; Phil Jones; Ashley Young; Ander Herrera; Nemanja Matić; Paul Pogba; Jesse Lingard; Marcus Rashford; Alexis Sánchez (captain Antonio Valencia); substitutions used (minute; as printed): Anthony Martial and Romelu Lukaku (73, on for Lingard and Rashford; pairing not printed); Juan Mata (87 for Jones); named unused substitutes: Sergio Romero; Eric Bailly; Matteo Darmian; Scott McTominay. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0301-league-cup-final-chelsea-tottenham-hotspur",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2015-03-01",
+    "effective": "2015-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0301-league-cup-final-chelsea-tottenham-hotspur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Football_League_Cup_final"
+    ],
+    "notes": "R-294: 2014-15 League Cup final: Chelsea 2-0 Tottenham Hotspur (1 March 2015, Wembley Stadium, London, 89,294; referee Anthony Taylor). Scorers: John Terry 45', Diego Costa 56' (Chelsea). Managers Jose Mourinho and Mauricio Pochettino; man of the match John Terry. The page's lineup headings are swapped (the block labelled Tottenham lists Chelsea's men); assigned by managers and scorers. Route as printed: Chelsea Bolton Wanderers (h), Shrewsbury Town (a), Derby County (a), semi-final Liverpool 2-1 on aggregate; Tottenham Nottingham Forest 3-1 (h), Brighton & Hove Albion 2-0 (h), Newcastle United 4-0 (h), semi-final Sheffield United (1-0 home leg, 2-2 second leg; scores of the Chelsea early rounds not read). Chelsea XI: Petr Čech; Branislav Ivanović; Gary Cahill; John Terry; César Azpilicueta; Kurt Zouma; Ramires; Cesc Fàbregas; Willian; Eden Hazard; Diego Costa (captain John Terry); substitutions used (minute; as printed): Juan Cuadrado (76 for Willian); Oscar (88 for Fàbregas); Didier Drogba (90+3 for Costa); named unused substitutes: Thibaut Courtois; Filipe Luís; Nathan Aké; Loïc Rémy. Tottenham Hotspur XI: Hugo Lloris; Kyle Walker; Eric Dier; Jan Vertonghen; Danny Rose; Nabil Bentaleb; Ryan Mason; Andros Townsend; Christian Eriksen; Nacer Chadli; Harry Kane (captain Hugo Lloris); substitutions used (minute; as printed): Mousa Dembélé (62 for Townsend); Erik Lamela (71 for Mason); Roberto Soldado (80 for Chadli); named unused substitutes: Michel Vorm; Federico Fazio; Ben Davies; Benjamin Stambouli. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0228-league-cup-final-liverpool-manchester-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2016-02-28",
+    "effective": "2016-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0228-league-cup-final-liverpool-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final"
+    ],
+    "notes": "R-294: 2015-16 League Cup final: Liverpool 1-1 Manchester City after extra time, Manchester City won 3-1 on penalties (28 February 2016, Wembley Stadium, London, 86,206; referee Michael Oliver). Goals: Fernandinho 49' (Manchester City), Philippe Coutinho 83' (Liverpool). Shoot-out as printed: Liverpool scored Emre Can, missed Lucas Leiva, Philippe Coutinho and Adam Lallana; Manchester City scored Jesus Navas, Sergio Aguero and Yaya Toure, Fernandinho missed. Managers Jurgen Klopp and Manuel Pellegrini; man of the match Vincent Kompany. The page's lineup headings are swapped; assigned by managers and scorers. Route as printed (the away scores in the page's tables are listed opponent first, so only the clear ones are kept): Liverpool Carlisle United 1-1 (h, 3-2 on penalties), Bournemouth 1-0 (h), Southampton 6-1 (a), semi-final Stoke City 0-1 (a) and 1-0 (h), 6-5 on penalties; Manchester City Sunderland 4-1 (a), Crystal Palace 5-1 (h), Hull City 4-1 (h), semi-final Everton 2-1 (a) and 3-1 (h). Liverpool XI: Simon Mignolet; Nathaniel Clyne; Lucas Leiva; Mamadou Sakho; Alberto Moreno; Emre Can; Jordan Henderson; James Milner; Philippe Coutinho; Roberto Firmino; Daniel Sturridge (captain Jordan Henderson); substitutions used (minute; as printed): Kolo Touré (25 for Sakho); Adam Lallana (72 for Moreno); Divock Origi (80 for Firmino); named unused substitutes: Ádám Bogdán; Joe Allen; Jon Flanagan; Christian Benteke. Manchester City XI: Willy Caballero; Bacary Sagna; Vincent Kompany; Nicolás Otamendi; Gaël Clichy; Fernandinho; Fernando; Yaya Touré; David Silva; Sergio Agüero; Raheem Sterling (captain Vincent Kompany); substitutions used (minute; as printed): Pablo Zabaleta (90 for Sagna); Jesús Navas (90; the page marks Fernando off, pairing not printed in words); Wilfried Bony (110 for Silva); named unused substitutes: Joe Hart; Aleksandar Kolarov; Martín Demichelis; Kelechi Iheanacho. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0226-efl-cup-final-manchester-united-southampton",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2017-02-26",
+    "effective": "2017-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0226-efl-cup-final-manchester-united-southampton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_EFL_Cup_final"
+    ],
+    "notes": "R-294: 2016-17 EFL Cup final: Manchester United 3-2 Southampton (26 February 2017, Wembley Stadium, London, 85,264; referee Andre Marriner). Scorers: Zlatan Ibrahimovic 19', 87', Jesse Lingard 38' (Manchester United); Manolo Gabbiadini 45+1', 48' (Southampton). Managers Jose Mourinho and Claude Puel; man of the match Ibrahimovic. Route as printed: Manchester United Northampton Town 3-1 (a), Manchester City 1-0 (h), West Ham United 4-1 (h), semi-final Hull City 2-0 (h) and 1-2 (a); Southampton Crystal Palace 2-0 (h), Sunderland 1-0 (h), Arsenal 2-0 (a), semi-final Liverpool 1-0 (h) and 1-0 (a). Manchester United XI: David de Gea; Antonio Valencia; Eric Bailly; Chris Smalling; Marcos Rojo; Ander Herrera; Paul Pogba; Juan Mata; Jesse Lingard; Anthony Martial; Zlatan Ibrahimović (captain Chris Smalling); substitutions used (minute; as printed): Michael Carrick (46 for Mata); Marcus Rashford (77 for Lingard); Marouane Fellaini (90 for Martial); named unused substitutes: Sergio Romero; Daley Blind; Ashley Young; Wayne Rooney. Southampton XI: Fraser Forster; Cédric; Jack Stephens; Maya Yoshida; Ryan Bertrand; James Ward-Prowse; Oriol Romeu; Steven Davis; Nathan Redmond; Dušan Tadić; Manolo Gabbiadini (captain Steven Davis); substitutions used (minute; as printed): Sofiane Boufal (77 for Tadić); Shane Long (83 for Gabbiadini); Jay Rodriguez (90 for Davis); named unused substitutes: Mouez Hassen; Martín Cáceres; Sam McQueen; Pierre-Emile Højbjerg. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0225-efl-cup-final-arsenal-manchester-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "2018-02-25",
+    "effective": "2018-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0225-efl-cup-final-arsenal-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_EFL_Cup_final"
+    ],
+    "notes": "R-294: 2017-18 EFL Cup final: Arsenal 0-3 Manchester City (25 February 2018, Wembley Stadium, London, 85,671; referee Craig Pawson). Scorers: Sergio Aguero 18', Vincent Kompany 58', David Silva 65' (Manchester City). Managers Arsene Wenger and Pep Guardiola; man of the match Vincent Kompany. The page's lineup headings are swapped; assigned by managers and scorers. Route as printed: Manchester City West Bromwich Albion 2-1 (a), Wolverhampton Wanderers 0-0 (h, 4-1 on penalties), Leicester City 1-1 (a, 4-3 on penalties), semi-final Bristol City 2-1 (h) and 3-2 (a); Arsenal Doncaster Rovers 1-0 (h), Norwich City 2-1 after extra time (h), West Ham United 1-0 (h), semi-final Chelsea 0-0 (a) and 2-1 (h). Arsenal XI: David Ospina; Calum Chambers; Shkodran Mustafi; Laurent Koscielny; Héctor Bellerín; Jack Wilshere; Granit Xhaka; Nacho Monreal; Mesut Özil; Aaron Ramsey; Pierre-Emerick Aubameyang (captain Laurent Koscielny); substitutions used (minute; as printed): Sead Kolašinac (26 for Monreal); Danny Welbeck (65 for Chambers); Alex Iwobi (73 for Ramsey); named unused substitutes: Petr Čech; Per Mertesacker; Ainsley Maitland-Niles; Mohamed Elneny. Manchester City XI: Claudio Bravo; Kyle Walker; Vincent Kompany; Nicolás Otamendi; Danilo; İlkay Gündoğan; Fernandinho; David Silva; Kevin De Bruyne; Leroy Sané; Sergio Agüero (captain Vincent Kompany); substitutions used (minute; as printed): Bernardo Silva (52 for Fernandinho); Gabriel Jesus (77 for Sané); Phil Foden (89 for Agüero); named unused substitutes: Ederson; John Stones; Aymeric Laporte; Oleksandr Zinchenko. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0518-europa-league-final-liverpool-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-18",
+    "effective": "2016-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0518-europa-league-final-liverpool-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: 2015-16 Europa League final: Liverpool 1-3 Sevilla (18 May 2016, St. Jakob-Park, Basel, 34,429; referee Jonas Eriksson, Sweden). Scorers: Daniel Sturridge 35' (Liverpool); Kevin Gameiro 46', Coke 64', 70' (Sevilla). Managers Jurgen Klopp and Unai Emery; man of the match Coke. Liverpool's route as printed: Group B winners (Bordeaux, Sion, Rubin Kazan), Augsburg 1-0 on aggregate (round of 32), Manchester United 3-1 (2-0 h, 1-1 a), Borussia Dortmund 5-4 (1-1 a, 4-3 h), Villarreal 3-1 (0-1 a, 3-0 h). The headings match the scorers and managers. Liverpool XI: Simon Mignolet; Nathaniel Clyne; Dejan Lovren; Kolo Touré; Alberto Moreno; James Milner; Emre Can; Adam Lallana; Roberto Firmino; Philippe Coutinho; Daniel Sturridge (captain James Milner); substitutions used (minute; as printed): Divock Origi (69 for Firmino); Joe Allen (73 for Lallana); Christian Benteke (82 for Touré); named unused substitutes: Danny Ward; Martin Škrtel; Jordan Henderson; Lucas Leiva. Sevilla XI: David Soria; Mariano; Adil Rami; Daniel Carriço; Sergio Escudero; Grzegorz Krychowiak; Steven Nzonzi; Coke; Éver Banega; Vitolo; Kevin Gameiro (captain Coke); substitutions used (minute; as printed): Kolodziejczak (78 for Rami; surname only printed); Iborra (89 for Gameiro; surname only printed); Cristóforo (90+3 for Banega; surname only printed); named unused substitutes: Sergio Rico; Nicolás Pareja; Yevhen Konoplyanka; Fernando Llorente. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0524-europa-league-final-ajax-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-24",
+    "effective": "2017-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0524-europa-league-final-ajax-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: 2016-17 Europa League final: Ajax 0-2 Manchester United (24 May 2017, Friends Arena, Solna, Stockholm, 46,961; referee Damir Skomina, Slovenia). Scorers: Paul Pogba 18', Henrikh Mkhitaryan 48' (Manchester United). Managers Peter Bosz and Jose Mourinho; man of the match Ander Herrera. The page's headings sit oddly but the XIs match managers and scorers as assigned here. Rooney took the captain's armband when he came on at 90'. Ajax XI: André Onana; Joël Veltman; Davinson Sánchez; Matthijs de Ligt; Jaïro Riedewald; Davy Klaassen; Lasse Schöne; Hakim Ziyech; Bertrand Traoré; Kasper Dolberg; Amin Younes (captain Davy Klaassen); substitutions used (minute; as printed): David Neres (62 for Dolberg); Donny van de Beek (70 for Schöne); Frenkie de Jong (82 for Riedewald); named unused substitutes: Diederik Boer; Kenny Tete; Heiko Westermann; Justin Kluivert. Manchester United XI: Sergio Romero; Antonio Valencia; Chris Smalling; Daley Blind; Matteo Darmian; Ander Herrera; Juan Mata; Marouane Fellaini; Paul Pogba; Henrikh Mkhitaryan; Marcus Rashford (captain Antonio Valencia); substitutions used (minute; as printed): Jesse Lingard (74 for Mkhitaryan); Anthony Martial (84 for Rashford); Wayne Rooney (90 for Mata); named unused substitutes: David de Gea; Phil Jones; Timothy Fosu-Mensah; Michael Carrick. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0526-champions-league-final-real-madrid-liverpool",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-26",
+    "effective": "2018-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0526-champions-league-final-real-madrid-liverpool",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final"
+    ],
+    "notes": "R-294: 2017-18 Champions League final: Real Madrid 3-1 Liverpool (26 May 2018, NSC Olimpiyskiy Stadium, Kyiv, 61,561; referee Milorad Mazic, Serbia). Scorers: Karim Benzema 51', Gareth Bale 63', 83' (Real Madrid); Sadio Mane 55' (Liverpool). Managers Zinedine Zidane and Jurgen Klopp; man of the match Gareth Bale. The headings match the scorers and managers. Real Madrid XI: Keylor Navas; Dani Carvajal; Raphaël Varane; Sergio Ramos; Marcelo; Casemiro; Luka Modrić; Toni Kroos; Isco; Karim Benzema; Cristiano Ronaldo (captain Sergio Ramos); substitutions used (minute; as printed): Nacho (37 for Carvajal); Gareth Bale (61 for Isco); Marco Asensio (89 for Benzema); named unused substitutes: Kiko Casilla; Théo Hernández; Mateo Kovačić; Lucas Vázquez. Liverpool XI: Loris Karius; Trent Alexander-Arnold; Dejan Lovren; Virgil van Dijk; Andy Robertson; James Milner; Jordan Henderson; Georginio Wijnaldum; Mohamed Salah; Roberto Firmino; Sadio Mané (captain Jordan Henderson); substitutions used (minute; as printed): Adam Lallana (31 for Salah); Emre Can (83 for Milner); named unused substitutes: Simon Mignolet; Nathaniel Clyne; Ragnar Klavan; Alberto Moreno; Dominic Solanke. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-english-clubs-champions-league-2014-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-english-clubs-champions-league-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-294: 2014-15 Champions League, English clubs (knockout legs as printed; the group stage was not read): round of 16 Paris Saint-Germain 1-1 Chelsea (17 Feb 2015, Parc des Princes; Cavani 54'; Ivanovic 36') and Chelsea 2-2 Paris Saint-Germain after extra time (11 Mar, Stamford Bridge; Cahill 81', Hazard 96' pen.; David Luiz 86', Thiago Silva 114'), 3-3 on aggregate, Paris Saint-Germain through on away goals; Manchester City 1-2 Barcelona (24 Feb, City of Manchester Stadium; Aguero 69'; Suarez 16', 30') and Barcelona 1-0 Manchester City (18 Mar, Camp Nou; Rakitic 31'), Barcelona through 3-1; Arsenal 1-3 Monaco (25 Feb, Emirates Stadium; Oxlade-Chamberlain 90+1'; Kondogbia 38', Berbatov 53', Carrasco 90+4') and Monaco 0-2 Arsenal (17 Mar, Stade Louis II; Giroud 36', Ramsey 79'), 3-3 on aggregate, Monaco through on away goals. No English club in the quarter-finals. Liverpool, Manchester United and Tottenham do not appear on this page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-english-clubs-champions-league-2015-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-english-clubs-champions-league-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-294: 2015-16 Champions League, English clubs (knockout legs as printed; the group stage was not read): round of 16 Paris Saint-Germain 2-1 Chelsea (16 Feb 2016, Parc des Princes; Ibrahimovic 39', Cavani 78'; Mikel 45+1') and Chelsea 1-2 Paris Saint-Germain (9 Mar, Stamford Bridge; Costa 27'; Rabiot 16', Ibrahimovic 67'), Paris Saint-Germain through 4-2; Arsenal 0-2 Barcelona (23 Feb, Emirates Stadium; Messi 71', 83' pen.) and Barcelona 3-1 Arsenal (16 Mar, Camp Nou; Neymar 18', Suarez 65', Messi 88'; Elneny 51'), Barcelona through 5-1; Dynamo Kyiv 1-3 Manchester City (24 Feb, Olympic Stadium, Kyiv; Buyalskyi 59'; Aguero 15', Silva 40', Toure 90') and Manchester City 0-0 Dynamo Kyiv (15 Mar), City through 3-1. Quarter-final: Paris Saint-Germain 2-2 Manchester City (6 Apr, Parc des Princes; Ibrahimovic 41', Rabiot 59'; De Bruyne 38', Fernandinho 72') and Manchester City 1-0 Paris Saint-Germain (12 Apr; De Bruyne 76'), City through 3-2. Semi-final: Manchester City 0-0 Real Madrid (26 Apr, City of Manchester Stadium) and Real Madrid 1-0 Manchester City (4 May, Santiago Bernabeu; Fernando 20' own goal), Real Madrid through 1-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-english-clubs-champions-league-2016-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-31",
+    "effective": "2017-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-english-clubs-champions-league-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-294: 2016-17 Champions League, English clubs (knockout legs as printed; the group stage was not read): round of 16 Manchester City 5-3 Monaco (21 Feb 2017, City of Manchester Stadium; Sterling 26', Aguero 58', 71', Stones 77', Sane 82'; Falcao 32', 61', Mbappe 40') and Monaco 3-1 Manchester City (15 Mar, Stade Louis II; Mbappe 8', Fabinho 29', Bakayoko 77'; Sane 71'), 6-6 on aggregate, Monaco through on away goals; Bayern Munich 5-1 Arsenal (15 Feb, Allianz Arena; Robben 11', Lewandowski 53', Thiago 56', 63', Muller 88'; Sanchez 30') and Arsenal 1-5 Bayern Munich (7 Mar, Emirates Stadium; Walcott 20'; Lewandowski 55' pen., Robben 68', Douglas Costa 78', Vidal 80', 85'), Bayern through 10-2; Sevilla 2-1 Leicester City (22 Feb, Ramon Sanchez Pizjuan; Sarabia 25', Correa 62'; Vardy 73') and Leicester City 2-0 Sevilla (14 Mar, King Power Stadium; Morgan 27', Albrighton 54'), Leicester through 3-2. Quarter-final: Atletico Madrid 1-0 Leicester City (12 Apr, Vicente Calderon; Griezmann 28' pen.) and Leicester City 1-1 Atletico Madrid (18 Apr, King Power Stadium; Vardy 61'; Saul 26'), Atletico through 2-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-english-clubs-champions-league-2017-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-english-clubs-champions-league-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_UEFA_Champions_League_knockout_phase"
+    ],
+    "notes": "R-294: 2017-18 Champions League, English clubs (knockout legs as printed; the group stage was not read): round of 16 Juventus 2-2 Tottenham Hotspur (13 Feb 2018, Juventus Stadium; Higuain 2', 9' pen.; Kane 35', Eriksen 71') and Tottenham Hotspur 1-2 Juventus (7 Mar, Wembley Stadium, 84,010; Son Heung-min 39'; Higuain 64', Dybala 67'), Juventus through 4-3; Basel 0-4 Manchester City (13 Feb, St. Jakob-Park; Gundogan 14', 53', Bernardo Silva 18', Aguero 23') and Manchester City 1-2 Basel (7 Mar, City of Manchester Stadium; Gabriel Jesus 8'; Elyounoussi 17', Lang 71'), City through 5-2; Porto 0-5 Liverpool (14 Feb, Estadio do Dragao; Mane 25', 53', 85', Salah 29', Firmino 69') and Liverpool 0-0 Porto (6 Mar, Anfield); Sevilla 0-0 Manchester United (21 Feb, Ramon Sanchez Pizjuan) and Manchester United 1-2 Sevilla (13 Mar, Old Trafford, 74,909; Lukaku 84'; Ben Yedder 74', 78'), Sevilla through 2-1; Chelsea 1-1 Barcelona (20 Feb, Stamford Bridge; Willian 62'; Messi 75') and Barcelona 3-0 Chelsea (14 Mar, Camp Nou; Messi 3', 63', Dembele 20'), Barcelona through 4-1. Quarter-final: Liverpool 3-0 Manchester City (4 Apr, Anfield, 50,685; Salah 12', Oxlade-Chamberlain 21', Mane 31') and Manchester City 1-2 Liverpool (10 Apr, City of Manchester Stadium; Gabriel Jesus 2'; Salah 56', Firmino 77'), Liverpool through 5-1. Semi-final: Liverpool 5-2 Roma (24 Apr, Anfield, 51,236; Salah 36', 45+1', Mane 56', Firmino 61', 69'; Dzeko 81', Perotti 85' pen.) and Roma 2-4 Liverpool (2 May; the page's tie summary prints the score, the match details were cut off), Liverpool through 7-6; final Real Madrid 3-1 Liverpool (see the final event). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-english-clubs-europa-league-2014-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-english-clubs-europa-league-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-294: 2014-15 Europa League, English clubs (knockout legs as printed; group stage and qualifying not read): round of 32 Young Boys 1-4 Everton (19 Feb 2015, Stade de Suisse; Hoarau 10'; Lukaku 24', 39', 58', Coleman 28') and Everton 3-1 Young Boys (26 Feb, Goodison Park; Lukaku 25' pen., 30', Mirallas 42'; Sanogo 13'), Everton through 7-2; Liverpool 1-0 Besiktas and Besiktas 1-0 Liverpool after extra time (dates, venues and scorers not read), 1-1 on aggregate, Besiktas through 5-4 on penalties; Tottenham Hotspur 1-1 Fiorentina and Fiorentina 2-0 Tottenham Hotspur (scores as read; dates, venues and scorers not read), Fiorentina through 3-1. Round of 16: Everton 2-1 Dynamo Kyiv (12 Mar, Goodison Park, 26,150; Naismith 39', Lukaku 82' pen.; Husyev 14') and Dynamo Kyiv 5-2 Everton (19 Mar, Olympic Stadium, Kyiv, 67,553; Yarmolenko 21', Teodorczyk 35', Veloso 37', Husyev 56', Antunes 76'; Lukaku 29', Jagielka 82'), Dynamo Kyiv through 6-4. Southampton and Hull City qualifiers were not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-english-clubs-europa-league-2015-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-english-clubs-europa-league-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase",
+      "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: 2015-16 Europa League, English clubs (knockout legs as printed; group stage not read except Liverpool's Group B win): round of 32 Fiorentina 1-1 Tottenham Hotspur (18 Feb 2016, Stadio Artemio Franchi; Bernardeschi 59'; Chadli 37' pen.) and Tottenham Hotspur 3-0 Fiorentina (25 Feb, White Hart Lane; Mason 25', Lamela 63', Gonzalo Rodriguez 81' own goal), Tottenham through 4-1; Midtjylland 2-1 Manchester United (18 Feb, MCH Arena; Sisto 44', Onuachu 77'; Depay 37') and Manchester United 5-1 Midtjylland (25 Feb, Old Trafford; Bodurov 32' own goal, Rashford 64', 75', Herrera 88' pen., Depay 90'; Sisto 28'), United through 6-3; FC Augsburg 0-0 Liverpool (18 Feb, WWK Arena) and Liverpool 1-0 FC Augsburg (25 Feb, Anfield; Milner 5' pen.), Liverpool through 1-0. Round of 16: Liverpool 2-0 Manchester United (10 Mar, Anfield; Sturridge 20' pen., Firmino 73') and Manchester United 1-1 Liverpool (17 Mar, Old Trafford; Martial 32' pen.; Coutinho 45'), Liverpool through 3-1; Borussia Dortmund 3-0 Tottenham Hotspur (10 Mar, Signal Iduna Park; Aubameyang 30', Reus 61', 70') and Tottenham Hotspur 1-2 Borussia Dortmund (17 Mar, White Hart Lane; Son Heung-min 74'; Aubameyang 24', 71'), Dortmund through 5-1. Quarter-final: Borussia Dortmund 1-1 Liverpool (7 Apr; Hummels 48'; Origi 36') and Liverpool 4-3 Borussia Dortmund (14 Apr, Anfield; Origi 48', Coutinho 66', Sakho 78', Lovren 90+1'; Mkhitaryan 5', Aubameyang 9', Reus 57'), Liverpool through 5-4. Semi-final: Villarreal 1-0 Liverpool (28 Apr; Lopez 90+2') and Liverpool 3-0 Villarreal (5 May, Anfield; Soriano 7' own goal, Sturridge 63', Lallana 81'), Liverpool through 3-1; final Sevilla 3-1 Liverpool (see the final event). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-english-clubs-europa-league-2016-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-31",
+    "effective": "2017-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-english-clubs-europa-league-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_UEFA_Europa_League_knockout_phase",
+      "https://en.wikipedia.org/wiki/2017_UEFA_Europa_League_final"
+    ],
+    "notes": "R-294: 2016-17 Europa League, English clubs (knockout legs as printed; group stage not read): round of 32 Manchester United 3-0 Saint-Etienne (16 Feb 2017, Old Trafford; Ibrahimovic 15', 75', 88' pen.) and Saint-Etienne 0-1 Manchester United (22 Feb, Stade Geoffroy-Guichard; Mkhitaryan 17'), United through 4-0; Gent 1-0 Tottenham Hotspur and Tottenham Hotspur 2-2 Gent (dates, scorers and venues not read), Gent through 3-2. Round of 16: Rostov 1-1 Manchester United (9 Mar, Olimp-2; Bukharov 53'; Mkhitaryan 35') and Manchester United 1-0 Rostov (16 Mar, Old Trafford; Mata 70'), United through 2-1. Quarter-final: Anderlecht 1-1 Manchester United (13 Apr, Constant Vanden Stock Stadium; Dendoncker 86'; Mkhitaryan 37') and Manchester United 2-1 Anderlecht after extra time (20 Apr, Old Trafford; Mkhitaryan 10', Rashford 107'; Hanni 32'), United through 3-2. Semi-final: Celta Vigo 0-1 Manchester United (4 May, Balaidos; Rashford 67') and Manchester United 1-1 Celta Vigo (11 May, Old Trafford; Fellaini 17'; Roncaglia 85'), United through 2-1; final Ajax 0-2 Manchester United (see the final event). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-english-clubs-europa-league-2017-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-31",
+    "effective": "2018-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-english-clubs-europa-league-2017-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-294: 2017-18 Europa League, English club Arsenal (knockout legs as printed; group stage not read): round of 32 Ostersunds FK 0-3 Arsenal (15 Feb 2018, Jamtkraft Arena, 7,665; Monreal 13', Papagiannopoulos 24' own goal, Ozil 58') and Arsenal 1-2 Ostersunds FK (22 Feb, Emirates Stadium, 58,405; Kolasinac 47'; Aiesh 22', Sema 23'), Arsenal through 4-2. Round of 16: Milan 0-2 Arsenal (8 Mar, San Siro; Mkhitaryan 15', Ramsey 45+4') and Arsenal 3-1 Milan (15 Mar; Welbeck 39' pen., 86', Xhaka 71'; Calhanoglu 35'), Arsenal through 5-1. Quarter-final: Arsenal 4-1 CSKA Moscow (5 Apr, Emirates Stadium; Ramsey 9', 28', Lacazette 23' pen., 35'; Golovin 15') and CSKA Moscow 2-2 Arsenal (12 Apr, VEB Arena; Chalov 39', Nababkin 50'; Welbeck 75', Ramsey 90+2'), Arsenal through 6-3. Semi-final: Arsenal 1-1 Atletico Madrid (26 Apr; Lacazette 61'; Griezmann 82') and Atletico Madrid 1-0 Arsenal (3 May, Wanda Metropolitano; Costa 45+2'), Atletico through 2-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1130-southgate-appointed-england-manager",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-11-30",
+    "effective": "2016-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1130-southgate-appointed-england-manager",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Gareth_Southgate"
+    ],
+    "notes": "R-294: Gareth Southgate (born 3 September 1970 in Watford; career Crystal Palace 1988-95, Aston Villa 1995-2001, Middlesbrough 2001-06 as printed) was appointed England manager on a four-year deal on 30 November 2016 (date as printed on the list of England managers). He had been put in temporary charge on 27 September 2016, when Sam Allardyce resigned after one match (the list gives Allardyce's appointment as 22 July 2016 and Roy Hodgson's resignation as 27 June 2016, after the Euro 2016 last-16 loss to Iceland). His caretaker games included the 15 November 2016 friendly England 2-2 Spain. The Gareth Southgate page itself says only that the permanent appointment came two weeks after the caretaker spell, so the date rests on the list page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-0903-england-v-norway",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-09-03",
+    "effective": "2014-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0903-england-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=935"
+    ],
+    "notes": "R-294: Friendly, 2014-09-03: England 1-0 Norway (HT 0-0; Wembley Stadium, London, attendance 40,181 as printed). Scorers as printed: Wayne Rooney 68' (pen.). Referee Jorge Sousa (Portugal). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; John Stones; Leighton Baines; Jordan Henderson; Gary Cahill; Phil Jones; Jack Wilshere; Alex Oxlade-Chamberlain; Daniel Sturridge; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Fabian Delph 69; James Milner 69; Danny Welbeck 70; Calum Chambers 81; Phil Jagielka 84; Rickie Lambert 89 (minutes off as printed: Wilshere 69, Oxlade-Chamberlain 69, Rooney 70, Stones 81, Cahill 84, Sturridge 89; pairings not printed). England manager and opponent manager: Roy Hodgson; Per-Mathias Høgmo (Norway). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-0908-switzerland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-09-08",
+    "effective": "2014-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-0908-switzerland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=936"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2014-09-08: Switzerland 0-2 England (HT 0-0; St. Jakob-Park, Basel, attendance 35,500 as printed). Scorers as printed: Danny Welbeck 58', 90+4'. Referee Cüneyt Çakır (Turkey). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; John Stones; Leighton Baines; Jordan Henderson; Gary Cahill; Phil Jones; Jack Wilshere; Fabian Delph; Danny Welbeck; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): James Milner 73 (for Wilshere); Phil Jagielka 77 (for Jones); Rickie Lambert 90 (for Rooney). England manager and opponent manager: Roy Hodgson; Vladimir Petković (Switzerland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-1009-england-v-san-marino",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-10-09",
+    "effective": "2014-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-1009-england-v-san-marino",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=937"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2014-10-09: England 5-0 San Marino (HT 2-0; Wembley Stadium, London, attendance 55,990 as printed). Scorers as printed: Phil Jagielka 24', Wayne Rooney 43' (pen.), Danny Welbeck 49', Andros Townsend 72', Alessandro Della Valle 77' (own goal). Referee Marcin Borski (Poland). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Calum Chambers; Kieran Gibbs; Jordan Henderson; Gary Cahill; Phil Jagielka; James Milner; Jack Wilshere; Danny Welbeck; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Adam Lallana HT (for Henderson); Alex Oxlade-Chamberlain HT (for Sterling); Andros Townsend 66 (for Welbeck). England manager and opponent manager: Roy Hodgson; Pierangelo Manzaroli (San Marino). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-1012-estonia-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-10-12",
+    "effective": "2014-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-1012-estonia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=938"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2014-10-12: Estonia 0-1 England (HT 0-0; A Le Coq Arena, Tallinn, attendance 10,195 as printed). Scorers as printed: Wayne Rooney 73' (free kick). Referee Marijo Strahonja (Croatia). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Calum Chambers; Leighton Baines; Jordan Henderson; Gary Cahill; Phil Jagielka; Jack Wilshere; Fabian Delph; Danny Welbeck; Wayne Rooney; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Alex Oxlade-Chamberlain 61 (for Delph); Raheem Sterling 64 (for Henderson); Rickie Lambert 80 (for Welbeck). England manager and opponent manager: Roy Hodgson; Magnus Pehrsson (Estonia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-1115-england-v-slovenia",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-11-15",
+    "effective": "2014-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-1115-england-v-slovenia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=939"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2014-11-15: England 3-1 Slovenia (HT 0-0; Wembley Stadium, London, attendance 82,305 as printed). Scorers as printed: Jordan Henderson 57' (own goal, Slovenia's goal), Wayne Rooney 59' (pen.), Danny Welbeck 66', 72'. Referee Olegário Benquerença (Portugal). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Kieran Gibbs; Jordan Henderson; Gary Cahill; Phil Jagielka; Jack Wilshere; Adam Lallana; Danny Welbeck; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): James Milner 80 (for Lallana); Alex Oxlade-Chamberlain 85 (for Sterling); Chris Smalling 89 (for Jagielka). England manager and opponent manager: Roy Hodgson; Srečko Katanec (Slovenia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2014-1118-scotland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2014-11-18",
+    "effective": "2014-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2014-1118-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=940"
+    ],
+    "notes": "R-294: Friendly, 2014-11-18: Scotland 1-3 England (HT 0-1; Celtic Park, Glasgow, attendance 55,000 as printed). Scorers as printed: Alex Oxlade-Chamberlain 32', Wayne Rooney 47', 85' (England); Andrew Robertson 83' (Scotland). Referee Jonas Eriksson (Sweden). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Fraser Forster; Nathaniel Clyne; Luke Shaw; James Milner; Gary Cahill; Chris Smalling; Jack Wilshere; Stewart Downing; Danny Welbeck; Wayne Rooney; Alex Oxlade-Chamberlain. Substitutions as printed (minute; off-names where the page pairs them): Phil Jagielka HT (for Cahill); Adam Lallana HT (for Downing); Kieran Gibbs 66 (for Shaw); Raheem Sterling 66 (for Welbeck); Rickie Lambert 80 (for Oxlade-Chamberlain); Ross Barkley 87 (for Wilshere). England manager and opponent manager: Roy Hodgson; Gordon Strachan (Scotland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0327-england-v-lithuania",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-03-27",
+    "effective": "2015-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0327-england-v-lithuania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=941"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-03-27: England 4-0 Lithuania (HT 2-0; Wembley Stadium, London, attendance 83,671 as printed). Scorers as printed: Wayne Rooney 6', Danny Welbeck 45', Raheem Sterling 58', Harry Kane 73'. Referee Pavel Královec (Czech Republic). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Leighton Baines; Jordan Henderson; Gary Cahill; Phil Jones; Raheem Sterling; Michael Carrick; Danny Welbeck; Wayne Rooney; Fabian Delph. Substitutions as printed (minute; off-names where the page pairs them): Ross Barkley 71 (for Henderson); Harry Kane 72 (for Rooney); Theo Walcott 77 (for Welbeck). England manager and opponent manager: Roy Hodgson; Igoris Pankratjevas (Lithuania). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0331-italy-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-03-31",
+    "effective": "2015-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0331-italy-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=942"
+    ],
+    "notes": "R-294: Friendly, 2015-03-31: Italy 1-1 England (HT 1-0; Juventus Stadium, Turin, attendance 31,138 as printed). Scorers as printed: Pellè 29' (Italy; first name not printed); Andros Townsend 79' (England). Referee Felix Brych (Germany). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Kieran Gibbs; Jordan Henderson; Chris Smalling; Phil Jagielka; Theo Walcott; Phil Jones; Harry Kane; Wayne Rooney; Fabian Delph. Substitutions as printed (minute; off-names where the page pairs them): Kyle Walker HT (for Clyne); Michael Carrick 44 (for Smalling); Ross Barkley 55 (for Walcott); Andros Townsend 70 (for Delph); Ryan Mason 74 (for Henderson); Ryan Bertrand 88 (for Gibbs). England manager and opponent manager: Roy Hodgson; Antonio Conte (Italy). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0607-ireland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-06-07",
+    "effective": "2015-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0607-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=943"
+    ],
+    "notes": "R-294: Friendly, 2015-06-07: Republic of Ireland 0-0 England (HT 0-0; Aviva Stadium, Dublin, attendance 43,486 as printed). Scorers as printed: none. Referee Arnold Hunter (Northern Ireland). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Phil Jones; Ryan Bertrand; Jordan Henderson; Gary Cahill; Chris Smalling; Jack Wilshere; James Milner; Raheem Sterling; Wayne Rooney; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Andros Townsend 66 (for Sterling); Ross Barkley 66 (for Wilshere); Phil Jagielka 74 (for Cahill); Jamie Vardy 75 (for Rooney); Theo Walcott 82 (for Lallana). England manager and opponent manager: Roy Hodgson; Martin O'Neill (Republic of Ireland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0614-slovenia-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-06-14",
+    "effective": "2015-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0614-slovenia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=944"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-06-14: Slovenia 2-3 England (HT 1-0; Stadion Stožice, Ljubljana, attendance 15,796 as printed). Scorers as printed: Novaković 37', Pečnik 84' (Slovenia; first names not printed); Jack Wilshere 57', 73', Wayne Rooney 86' (England). Referee Alberto Undiano Mallenco (Spain). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Phil Jones; Kieran Gibbs; Jordan Henderson; Gary Cahill; Chris Smalling; Jack Wilshere; Fabian Delph; Raheem Sterling; Wayne Rooney; Andros Townsend. Substitutions as printed (minute; off-names where the page pairs them): Adam Lallana HT (for Jones); Theo Walcott 74 (for Townsend); Nathaniel Clyne 85 (for Delph). England manager and opponent manager: Roy Hodgson; Srečko Katanec (Slovenia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0905-san-marino-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-09-05",
+    "effective": "2015-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0905-san-marino-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=945"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-09-05: San Marino 0-6 England (HT 0-2; Stadio Olimpico, Serravalle, attendance 4,378 as printed). Scorers as printed: Wayne Rooney 13' (pen.), Brolli 30' (own goal), Ross Barkley 46', Theo Walcott 68', 78', Harry Kane 77'. Referee Leontios Trattou (Cyprus). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Luke Shaw; Jonjo Shelvey; John Stones; Phil Jagielka; James Milner; Ross Barkley; Jamie Vardy; Wayne Rooney; Alex Oxlade-Chamberlain. Substitutions as printed (minute; off-names where the page pairs them): Fabian Delph 58 (for Milner); Harry Kane 58 (for Rooney); Theo Walcott 67 (for Oxlade-Chamberlain). England manager and opponent manager: Roy Hodgson; Pierangelo Manzaroli (San Marino). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-0908-england-v-switzerland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-09-08",
+    "effective": "2015-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-0908-england-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=946"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-09-08: England 2-0 Switzerland (HT 0-0; Wembley Stadium, London, attendance 75,751 as printed). Scorers as printed: Harry Kane 67', Wayne Rooney 84' (pen.). Referee Gianluca Rocchi (Italy). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Luke Shaw; Jonjo Shelvey; Gary Cahill; Chris Smalling; James Milner; Fabian Delph; Raheem Sterling; Wayne Rooney; Alex Oxlade-Chamberlain. Substitutions as printed (minute; off-names where the page pairs them): Ross Barkley 3 (for Delph); Harry Kane 58 (for Shelvey); John Stones 68 (for Clyne). England manager and opponent manager: Roy Hodgson; Vladimir Petković (Switzerland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1009-england-v-estonia",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-10-09",
+    "effective": "2015-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1009-england-v-estonia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=947"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-10-09: England 2-0 Estonia (HT 1-0; Wembley Stadium, London, attendance 75,427 as printed). Scorers as printed: Theo Walcott 45', Raheem Sterling 85'. Referee István Vad (Hungary). England XI (the starters on englandstats, shirt order, captain Gary Cahill): Joe Hart; Nathaniel Clyne; Ryan Bertrand; James Milner; Gary Cahill; Chris Smalling; Theo Walcott; Ross Barkley; Raheem Sterling; Harry Kane; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Alex Oxlade-Chamberlain 73 (for Lallana); Jamie Vardy 83 (for Walcott); Dele Alli 88 (for Barkley). England manager and opponent manager: Roy Hodgson; Magnus Pehrsson (Estonia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1012-lithuania-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-10-12",
+    "effective": "2015-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1012-lithuania-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=948"
+    ],
+    "notes": "R-294: Euro 2016 qualifying, Group E, 2015-10-12: Lithuania 0-3 England (HT 0-2; LFF Stadium, Vilnius, attendance 5,051 as printed). Scorers as printed: Ross Barkley 29', Giedrius Arlauskis 35' (own goal), Alex Oxlade-Chamberlain 62'. Referee Kenn Hansen (Denmark). England XI (the starters on englandstats, shirt order, captain Phil Jagielka): Jack Butland; Kyle Walker; Kieran Gibbs; Jonjo Shelvey; Phil Jones; Phil Jagielka; Alex Oxlade-Chamberlain; Ross Barkley; Jamie Vardy; Harry Kane; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Danny Ings 59 (for Kane); Dele Alli 67 (for Lallana); Andros Townsend 73 (for Barkley). England manager and opponent manager: Roy Hodgson; Igoris Pankratjevas (Lithuania). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1113-spain-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-11-13",
+    "effective": "2015-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1113-spain-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=949"
+    ],
+    "notes": "R-294: Friendly, 2015-11-13: Spain 2-0 England (HT 0-0; Estadio José Rico Pérez, Alicante, attendance 29,500 as printed). Scorers as printed: Mario Gaspar 72', Santi Cazorla 84'. Referee Paolo Mazzoleni (Italy). England XI (the starters on englandstats, shirt order, captain Joe Hart): Joe Hart; Kyle Walker; Ryan Bertrand; Michael Carrick; Phil Jones; Chris Smalling; Adam Lallana; Fabian Delph; Ross Barkley; Harry Kane; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Dele Alli 63 (for Lallana); Eric Dier 63 (for Delph); Wayne Rooney 73 (for Barkley); Gary Cahill 85 (for Smalling); Jonjo Shelvey 90+1 (for Carrick). England manager and opponent manager: Roy Hodgson; Vicente del Bosque (Spain). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2015-1117-england-v-france",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2015-11-17",
+    "effective": "2015-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2015-1117-england-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=950"
+    ],
+    "notes": "R-294: Friendly, 2015-11-17: England 2-0 France (HT 1-0; Wembley Stadium, London, attendance 71,223 as printed). Scorers as printed: Dele Alli 39', Wayne Rooney 47'. Referee Jonas Eriksson (Sweden). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Nathaniel Clyne; Kieran Gibbs; Eric Dier; Gary Cahill; John Stones; Dele Alli; Ross Barkley; Harry Kane; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Jack Butland HT (for Hart); Adam Lallana 68 (for Sterling); Jonjo Shelvey 79 (for Barkley); Ryan Bertrand 80 (for Kane); Phil Jones 88 (for Alli). England manager and opponent manager: Roy Hodgson; Didier Deschamps (France). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0326-germany-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-03-26",
+    "effective": "2016-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0326-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=951"
+    ],
+    "notes": "R-294: Friendly, 2016-03-26: Germany 2-3 England (HT 1-0; Olympiastadion, Berlin, attendance 73,779 as printed). Scorers as printed: Toni Kroos 43', Mario Gómez 57' (Germany); Harry Kane 61', Jamie Vardy 74', Eric Dier 90+1' (England). Referee Gianluca Rocchi (Italy). England XI (the starters on englandstats, shirt order, captain Gary Cahill): Jack Butland; Nathaniel Clyne; Danny Rose; Eric Dier; Gary Cahill; Chris Smalling; Adam Lallana; Jordan Henderson; Harry Kane; Dele Alli; Danny Welbeck. Substitutions as printed (minute; off-names where the page pairs them): Fraser Forster 45+1 (for Butland); Jamie Vardy 71 (for Welbeck); Ross Barkley 71 (for Lallana). England manager and opponent manager: Roy Hodgson; Joachim Löw (Germany). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0329-england-v-netherlands",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-03-29",
+    "effective": "2016-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0329-england-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=952"
+    ],
+    "notes": "R-294: Friendly, 2016-03-29: England 1-2 Netherlands (HT 1-0; Wembley Stadium, London, attendance 82,835 as printed). Scorers as printed: Jamie Vardy 41' (England); Janssen 50' (pen.), Narsingh 77' (Netherlands; first names not printed). Referee Antonio Mateu Lahoz (Spain). England XI (the starters on englandstats, shirt order, captain James Milner): Fraser Forster; Kyle Walker; Danny Rose; Danny Drinkwater; Chris Smalling; John Stones; James Milner; Ross Barkley; Daniel Sturridge; Jamie Vardy; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Theo Walcott 58 (for Sturridge); Nathaniel Clyne 58 (for Rose); Harry Kane 70 (for Lallana); Phil Jagielka 70 (for Smalling); Dele Alli 82 (for Milner); Eric Dier 85 (for Drinkwater). England manager and opponent manager: Roy Hodgson; Danny Blind (Netherlands). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0522-england-v-turkey",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-05-22",
+    "effective": "2016-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0522-england-v-turkey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=953"
+    ],
+    "notes": "R-294: Friendly, 2016-05-22: England 2-1 Turkey (HT 1-1; Etihad Stadium, Manchester, attendance 44,866 as printed). Scorers as printed: Harry Kane 3', Jamie Vardy 83' (England); Hakan Çalhanoğlu 13' (Turkey). Referee Deniz Aytekin (Germany). England XI (the starters on englandstats, shirt order, captain Gary Cahill): Joe Hart; Kyle Walker; Danny Rose; Eric Dier; Gary Cahill; John Stones; Raheem Sterling; Jack Wilshere; Jamie Vardy; Harry Kane; Dele Alli. Substitutions as printed (minute; off-names where the page pairs them): Jordan Henderson 66 (for Wilshere); Danny Drinkwater 73 (for Sterling). England manager and opponent manager: Roy Hodgson; Fatih Terim (Turkey). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0527-england-v-australia",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-05-27",
+    "effective": "2016-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0527-england-v-australia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=954"
+    ],
+    "notes": "R-294: Friendly, 2016-05-27: England 2-1 Australia (HT 1-0; Stadium of Light, Sunderland, attendance 46,595 as printed). Scorers as printed: Marcus Rashford 3', Wayne Rooney 55' (England); Eric Dier 75' (own goal, for Australia). Referee Danny Makkelie (Netherlands). England XI (the starters on englandstats, shirt order, captain Chris Smalling): Fraser Forster; Nathaniel Clyne; Ryan Bertrand; Jordan Henderson; Chris Smalling; John Stones; Jack Wilshere; Danny Drinkwater; Marcus Rashford; Raheem Sterling; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): James Milner HT (for Wilshere or Lallana, pairing not printed); Wayne Rooney HT (the page marks Wilshere and Lallana off); Ross Barkley 63 (for Rashford); Eric Dier 73 (for Smalling); Andros Townsend 76 (for Sterling); Tom Heaton 87 (for Forster). England manager and opponent manager: Roy Hodgson; Ange Postecoglou (Australia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0602-england-v-portugal",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-06-02",
+    "effective": "2016-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0602-england-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=955"
+    ],
+    "notes": "R-294: Friendly, 2016-06-02: England 1-0 Portugal (HT 0-0; Wembley Stadium, London, attendance 82,503 as printed). Scorers as printed: Chris Smalling 86'. Referee Marco Guida (Italy). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Kyle Walker; Danny Rose; James Milner; Gary Cahill; Chris Smalling; Eric Dier; Dele Alli; Harry Kane; Wayne Rooney; Jamie Vardy. Substitutions as printed (minute; off-names where the page pairs them): Raheem Sterling 66 (for Vardy); Jack Wilshere 66 (for Milner); Daniel Sturridge 78 (for Kane); Adam Lallana 78 (for Rooney); Jordan Henderson 90 (for Alli). England manager and opponent manager: Roy Hodgson; Fernando Santos (Portugal). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0611-russia-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-06-11",
+    "effective": "2016-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0611-russia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=956"
+    ],
+    "notes": "R-294: UEFA Euro 2016, Group B, 2016-06-11: Russia 1-1 England (HT 0-0; Stade Vélodrome, Marseille, attendance 62,343 as printed). Scorers as printed: Eric Dier 73' (England); Vasili Berezutski 90+2' (Russia; printed Vasiliy Berezutskiy). Referee Nicola Rizzoli (Italy). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Kyle Walker; Danny Rose; Gary Cahill; Chris Smalling; Raheem Sterling; Adam Lallana; Harry Kane; Wayne Rooney; Eric Dier; Dele Alli. Substitutions as printed (minute; off-names where the page pairs them): Jack Wilshere 78 (for Rooney); James Milner 87 (for Sterling). England manager and opponent manager: Roy Hodgson; Leonid Slutski (Russia; printed Leonid Slutskiy). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0616-wales-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-06-16",
+    "effective": "2016-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0616-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=957"
+    ],
+    "notes": "R-294: UEFA Euro 2016, Group B, 2016-06-16: Wales 1-2 England (HT 1-0; Stade Bollaert-Delelis, Lens, attendance 34,033 as printed). Scorers as printed: Bale 42' (Wales); Jamie Vardy 56', Daniel Sturridge 90+2' (England). Referee Felix Brych (Germany). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Kyle Walker; Danny Rose; Eric Dier; Gary Cahill; Chris Smalling; Adam Lallana; Dele Alli; Harry Kane; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Daniel Sturridge HT (for Kane); Jamie Vardy HT (for Sterling); Marcus Rashford 73 (for Lallana). England manager and opponent manager: Roy Hodgson; Chris Coleman (Wales). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0620-slovakia-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-06-20",
+    "effective": "2016-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0620-slovakia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=958"
+    ],
+    "notes": "R-294: UEFA Euro 2016, Group B, 2016-06-20: Slovakia 0-0 England (HT 0-0; Stade Geoffroy-Guichard, Saint-Étienne, attendance 39,051 as printed). Scorers as printed: none. Referee Carlos Velasco Carballo (Spain). England XI (the starters on englandstats, shirt order, captain Gary Cahill): Joe Hart; Nathaniel Clyne; Ryan Bertrand; Eric Dier; Gary Cahill; Chris Smalling; Daniel Sturridge; Jordan Henderson; Jamie Vardy; Jack Wilshere; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Wayne Rooney 56 (for Wilshere); Dele Alli 60 (for Lallana); Harry Kane 76 (for Sturridge). England manager and opponent manager: Roy Hodgson; Ján Kozák (Slovakia). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-0627-iceland-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-06-27",
+    "effective": "2016-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-0627-iceland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=959"
+    ],
+    "notes": "R-294: UEFA Euro 2016, round of 16, 2016-06-27: Iceland 2-1 England (HT 2-1; Allianz Riviera, Nice, attendance 33,901 as printed). Scorers as printed: Wayne Rooney 4' (pen., England); Ragnar Sigurðsson 6', Kolbeinn Sigþórsson 18' (Iceland; first names as printed in the page's surnames only: Sigurðsson, Sigþórsson). Referee Damir Skomina (Slovenia). England XI (the starters on englandstats, shirt order, captain Wayne Rooney): Joe Hart; Kyle Walker; Danny Rose; Eric Dier; Gary Cahill; Chris Smalling; Daniel Sturridge; Dele Alli; Harry Kane; Wayne Rooney; Raheem Sterling. Substitutions as printed (minute; off-names where the page pairs them): Jack Wilshere HT (for Dier); Jamie Vardy 60 (for Sterling); Marcus Rashford 86 (for Rooney). England manager and opponent manager: Roy Hodgson; Heimir Hallgrímsson and Lars Lagerbäck (Iceland). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2016-1115-england-v-spain",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2016-11-15",
+    "effective": "2016-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2016-1115-england-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=964"
+    ],
+    "notes": "R-294: Friendly, 2016-11-15: England 2-2 Spain (HT 1-0; Wembley Stadium, London, attendance 83,716 as printed). Scorers as printed: Adam Lallana 9' (pen.), Jamie Vardy 48' (England); Aspas 89', Isco 90+5' (Spain; surnames only). Referee Ovidiu Hațegan (Romania). England XI (the starters on englandstats, shirt order, captain Jordan Henderson): Joe Hart; Nathaniel Clyne; Danny Rose; Eric Dier; Gary Cahill; John Stones; Raheem Sterling; Jordan Henderson; Jamie Vardy; Jesse Lingard; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Tom Heaton HT (for Hart); Phil Jagielka HT (for Cahill); Theo Walcott 26 (for Lallana); Andros Townsend 65 (for Sterling); Marcus Rashford 67 (for Vardy); Cresswell 79 (for Rose; first name not printed). England manager and opponent manager: Gareth Southgate; Julen Lopetegui (Spain). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0322-germany-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2017-03-22",
+    "effective": "2017-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0322-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=965"
+    ],
+    "notes": "R-294: Friendly, 2017-03-22: Germany 1-0 England (HT 0-0; Westfalenstadion, Dortmund, attendance 60,109 as printed). Scorers as printed: Lukas Podolski 69'. Referee Damir Skomina (Slovenia). England XI (the starters on englandstats, shirt order, captain Gary Cahill): Joe Hart; Kyle Walker; Ryan Bertrand; Michael Keane; Gary Cahill; Chris Smalling; Jake Livermore; Eric Dier; Jamie Vardy; Dele Alli; Adam Lallana. Substitutions as printed (minute; off-names where the page pairs them): Nathan Redmond 65 (for Lallana); Marcus Rashford 70 (for Vardy); Jesse Lingard 71 (for Alli); James Ward-Prowse 82 (for Livermore); Luke Shaw 83 (for Bertrand); John Stones 84 (for Smalling). England manager and opponent manager: Gareth Southgate; Joachim Löw (Germany). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-0613-france-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2017-06-13",
+    "effective": "2017-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-0613-france-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=968"
+    ],
+    "notes": "R-294: Friendly, 2017-06-13: France 3-2 England (HT 2-1; Stade de France, Saint-Denis (Paris), attendance 75,000 as printed). Scorers as printed: Harry Kane 9', 48' (pen., England); Umtiti 22', Sidibé 43', Dembélé 78' (France; surnames only). Referee Davide Massa (Italy). England XI (the starters on englandstats, shirt order, captain Harry Kane): Tom Heaton; Kieran Trippier; Ryan Bertrand; Phil Jones; Gary Cahill; John Stones; Raheem Sterling; Eric Dier; Harry Kane; Dele Alli; Alex Oxlade-Chamberlain. Substitutions as printed (minute; off-names where the page pairs them): Jack Butland HT (for Heaton); Kyle Walker HT (for Bertrand); Adam Lallana 76 (for Trippier); Cresswell 82 (for Jones; first name not printed). England manager and opponent manager: Gareth Southgate; Didier Deschamps (France). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1110-england-v-germany",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2017-11-10",
+    "effective": "2017-11-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1110-england-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=973"
+    ],
+    "notes": "R-294: Friendly, 2017-11-10: England 0-0 Germany (HT 0-0; Wembley Stadium, London, attendance 81,382 as printed). Scorers as printed: none. Referee Paweł Raczkowski (Poland). England XI (the starters on englandstats, shirt order, captain Eric Dier): Jordan Pickford; Kieran Trippier; Danny Rose; Phil Jones; John Stones; Harry Maguire; Jake Livermore; Eric Dier; Jamie Vardy; Ruben Loftus-Cheek; Tammy Abraham. Substitutions as printed (minute; off-names where the page pairs them): Joe Gomez 25 (for Jones); Marcus Rashford 60 (for Abraham); Ryan Bertrand 71 (for Rose); Kyle Walker 72 (for Trippier); Cork 86 (for Livermore); Jesse Lingard 86 (for Vardy). England manager and opponent manager: Gareth Southgate; Joachim Löw (Germany). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2017-1114-england-v-brazil",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2017-11-14",
+    "effective": "2017-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2017-1114-england-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=974"
+    ],
+    "notes": "R-294: Friendly, 2017-11-14: England 0-0 Brazil (HT 0-0; Wembley Stadium, London, attendance 84,595 as printed). Scorers as printed: none. Referee Artur Soares Dias (Portugal). England XI (the starters on englandstats, shirt order, captain Eric Dier): Joe Hart; Kyle Walker; Ryan Bertrand; Joe Gomez; John Stones; Harry Maguire; Jake Livermore; Eric Dier; Jamie Vardy; Ruben Loftus-Cheek; Marcus Rashford. Substitutions as printed (minute; off-names where the page pairs them): Jesse Lingard 34 (for Loftus-Cheek); Solanke 75 (for Vardy); Tammy Abraham 75 (for Rashford); Ashley Young 80 (for Bertrand); Danny Rose 90 (for Livermore). England manager and opponent manager: Gareth Southgate; Tite (Brazil). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0323-netherlands-v-england",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-03-23",
+    "effective": "2018-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0323-netherlands-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=975"
+    ],
+    "notes": "R-294: Friendly, 2018-03-23: Netherlands 0-1 England (HT 0-0; Amsterdam ArenA, Amsterdam, attendance 51,500 as printed). Scorers as printed: Jesse Lingard 59'. Referee Jesús Gil Manzano (Spain). England XI (the starters on englandstats, shirt order, captain Jordan Henderson): Jordan Pickford; Kieran Trippier; Danny Rose; Kyle Walker; John Stones; Joe Gomez; Alex Oxlade-Chamberlain; Jordan Henderson; Marcus Rashford; Raheem Sterling; Jesse Lingard. Substitutions as printed (minute; off-names where the page pairs them): Harry Maguire 10 (for Gomez); Jamie Vardy 68 (for Rashford); Dele Alli 68 (for Sterling); Danny Welbeck 68 (for Lingard); Ashley Young 71 (for Rose); Eric Dier 89 (for Maguire; the page's \"off 89'\" note for Maguire is printed beside the 10' entry). England manager and opponent manager: Gareth Southgate; Ronald Koeman (Netherlands). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-2018-0327-england-v-italy",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "2018-03-27",
+    "effective": "2018-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2018-0327-england-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.englandstats.com/matches.php?mid=976"
+    ],
+    "notes": "R-294: Friendly, 2018-03-27: England 1-1 Italy (HT 1-0; Wembley Stadium, London, attendance 82,598 as printed). Scorers as printed: Jamie Vardy 26' (England); Lorenzo Insigne 87' (pen., Italy). Referee Deniz Aytekin (Germany). England XI (the starters on englandstats, shirt order, captain Eric Dier): Jack Butland; Kieran Trippier; Ashley Young; Kyle Walker; John Stones; Tarkowski; Alex Oxlade-Chamberlain; Eric Dier; Jamie Vardy; Raheem Sterling; Jesse Lingard. Substitutions as printed (minute; off-names where the page pairs them): Adam Lallana 60 (for Oxlade-Chamberlain); Danny Rose 60 (for Trippier); Marcus Rashford 70 (for Vardy); Cook 71 (for Lingard); Jordan Henderson 73 (for Stones). England manager and opponent manager: Gareth Southgate; Luigi Di Biagio (Italy). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  }
+]
