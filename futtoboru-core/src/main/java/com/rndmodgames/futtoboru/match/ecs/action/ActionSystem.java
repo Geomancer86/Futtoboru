@@ -165,6 +165,11 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         this.homeGround = homeGround;
     }
 
+    /** A-10 wind: the day's wind the kickers allow for (the launch solver flies it), m/s; not the gust. */
+    public void setWind(double airVx, double airVy) {
+        solver.setWind(airVx, airVy);
+    }
+
     /** The crowd whose mood gives a small confidence effect on the noise (E-18); null: none. */
     public void setCrowd(CrowdSystem crowd) {
         this.crowd = crowd;

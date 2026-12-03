@@ -53,6 +53,9 @@ public final class BallSystem extends EntitySystem implements SimSystem {
     private double contactX, contactY, contactZ;
     private com.rndmodgames.futtoboru.match.ecs.pitch.FrameMember contactMember;
     private long frameContacts;
+    /** A-10: the day's wind (m/s, already scaled by the drift share) and the gust phases; 0, 0: a still day. */
+    private double baseWindX, baseWindY, gustPhaseA, gustPhaseB;
+    private boolean gusty;
 
     public BallSystem(MatchWorld world) {
         super(SystemPriority.BALL);
@@ -74,6 +77,9 @@ public final class BallSystem extends EntitySystem implements SimSystem {
         PitchConditions pitch = world.pitch();
         double wetness = pitch.wetness();
         contactThisTick = false;
+        if (gusty) {
+            gust();
+        }
         for (int i = 0; i < entities.size(); i++) {
             Entity e = entities.get(i);
             BallComponent b = balls.get(e);
@@ -152,6 +158,46 @@ public final class BallSystem extends EntitySystem implements SimSystem {
 
     public BallPhysics physics() {
         return physics;
+    }
+
+    /**
+     * A-10 wind: the day's wind over the ground (m/s the ball in flight feels, along x toward EAST and y) and the two
+     * gust phases (radians, drawn on the match's {@code "weather"} fork). With {@link PhysicsParams#windGustShare} 0 or
+     * a still day the air is constant. The air is a pure function of the tick and these inputs (not hashed, like the
+     * pitch).
+     */
+    public void setWind(double airVx, double airVy, double phaseA, double phaseB) {
+        physics.setWind(airVx, airVy);
+        baseWindX = airVx;
+        baseWindY = airVy;
+        gustPhaseA = phaseA;
+        gustPhaseB = phaseB;
+        gusty = params.windGustShare > 0 && (airVx != 0 || airVy != 0);
+    }
+
+    /** A-10: the day's wind without the gust, m/s along x (what a kicker allows for). */
+    public double baseWindX() {
+        return baseWindX;
+    }
+
+    public double baseWindY() {
+        return baseWindY;
+    }
+
+    /** A-10: the gust factor at {@code seconds} into the match (1 on a still day or with gusts off). */
+    public double gustFactor(double seconds) {
+        if (!gusty) {
+            return 1;
+        }
+        double two = 2 * Math.PI * seconds;
+        return 1 + params.windGustShare * (0.6 * StrictMath.sin(two / params.windGustPeriodAS + gustPhaseA)
+                + 0.4 * StrictMath.sin(two / params.windGustPeriodBS + gustPhaseB));
+    }
+
+    /** A-10: this tick's air: the day's wind times the gust factor. */
+    private void gust() {
+        double f = gustFactor(world.tickCount() * tickSeconds);
+        physics.setWind(baseWindX * f, baseWindY * f);
     }
 
     /** The ground whose goal frames the ball bounces off. Default: 110 x 70 yd, 1888-89. */

@@ -207,7 +207,8 @@ final class OffBallRole {
                     mark = j;
                 }
             }
-            double weight = c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT];
+            double weight = Math.min(1, c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT]
+                    + tc.instruction.markWeightBias()); // B-17: "every man to his man"
             int duty = i < c.duty.length ? c.duty[i] : -1;
             if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= p.dutyRadiusM) {
                 mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
@@ -288,6 +289,10 @@ final class OffBallRole {
             double shift = line == Position.Line.BACK ? k[BrainProfiles.K_SHIFT_BACKS]
                     : (line == Position.Line.HALF ? k[BrainProfiles.K_SHIFT_HALVES] : k[BrainProfiles.K_SHIFT_FORWARDS]);
             x = baseX + shift * bxT - k[BrainProfiles.K_DROP];
+        }
+        if (line != Position.Line.GOAL) {
+            // B-17: the line height ordered ("backs up to halfway" / "stay home") and the captain's stance
+            x += tc.instruction.lineBiasM() + c.p.stanceLineM * c.phases[c.side[i]].stance;
         }
         switch (line) {
             case GOAL:

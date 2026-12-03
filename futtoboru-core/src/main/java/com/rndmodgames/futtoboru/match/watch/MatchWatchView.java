@@ -730,6 +730,11 @@ public final class MatchWatchView {
         t.add(orderButton(LanguageModLoader.getValue("watch_order_press"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal())).growX();
         t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal())).growX();
         t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal())).growX().row();
+        // B-17: the period orders (line height, long kicks, man for man)
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_backs_up"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.BACKS_UP.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_stay_home"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.STAY_HOME.ordinal())).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_long"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.LONG_KICKS.ordinal())).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_man"), MatchCommand.Kind.INSTRUCTION, TeamInstruction.MAN_FOR_MAN.ordinal())).colspan(3).growX().row();
         orderNote.setWrap(true);
         orderNote.setColor(UiTheme.color("ticker.ink.soft"));
         t.add(orderNote).colspan(3).growX();
@@ -1573,10 +1578,19 @@ public final class MatchWatchView {
                         : arg == TeamStyle.COMBINATION.ordinal() ? LanguageModLoader.getValue("watch_style_combination")
                                 : null;
             case INSTRUCTION:
-                return arg == TeamInstruction.PRESS.ordinal() ? LanguageModLoader.getValue("watch_order_press")
-                        : arg == TeamInstruction.KEEP_TIGHT.ordinal() ? LanguageModLoader.getValue("watch_order_tight")
-                                : arg == TeamInstruction.WINGS.ordinal() ? LanguageModLoader.getValue("watch_order_wings")
-                                        : null;
+                if (arg < 0 || arg >= TeamInstruction.values().length) {
+                    return null;
+                }
+                return switch (TeamInstruction.values()[arg]) {
+                    case PRESS -> LanguageModLoader.getValue("watch_order_press");
+                    case KEEP_TIGHT -> LanguageModLoader.getValue("watch_order_tight");
+                    case WINGS -> LanguageModLoader.getValue("watch_order_wings");
+                    case BACKS_UP -> LanguageModLoader.getValue("watch_order_backs_up"); // B-17
+                    case STAY_HOME -> LanguageModLoader.getValue("watch_order_stay_home");
+                    case LONG_KICKS -> LanguageModLoader.getValue("watch_order_long");
+                    case MAN_FOR_MAN -> LanguageModLoader.getValue("watch_order_man");
+                    default -> null;
+                };
             default:
                 return null;
         }
