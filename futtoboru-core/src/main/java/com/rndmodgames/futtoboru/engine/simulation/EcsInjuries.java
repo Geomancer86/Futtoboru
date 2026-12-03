@@ -18,22 +18,17 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 /**
  * ECS-INJ: the men hurt in a match the ECS engine played, as one list per side that the stats, the days out, the
  * trainer's lines, the result screen, the treatments (MED-01) and the injury letters all read.
- *
- * <ul>
- * <li><b>In play</b>: every man of the side the engine's INJURY events name (its own contact injuries), once, at his
- * worst severity (knock, passenger, carried off: the injury kinds of the same names) and the minute he first got it;
- * his days out are drawn from that kind's range in {@code injuries.json} on the match's own stream
- * ({@code fork(STREAM).fork("home"|"away")}, one draw per man in the order he was first hurt), so a match always gives
- * the same days. A stand-in for an empty place hurt is on the list too, unnamed (no person id): he was a man on the
- * field the stats count, though nobody's days out follow. So the list's in-play records are exactly the men the stats
- * count ({@code MatchStats.fromEvents}: each man once), live and stored.</li>
- * <li><b>Before kick-off</b>: the instant result's roll ({@code MatchInjuries.roll}) is the input the adapter plays as
- * weakened men ({@link EcsMatchEngineAdapter#hurtShare}): a passenger or a man carried off goes into the match already
- * worth less, so he stays on the list as rolled. A rolled knock costs the engine nothing, so the engine never played
- * it and it is dropped (the engine's own knocks stand instead).</li>
- * <li><b>Final</b>: the men carried in, then the men hurt in play who are not among them; a man on both is counted
- * once, as the worse of the two (the in-play record on a tie: it is what the match showed).</li>
- * </ul>
+ * <p>
+ * ECS-INJ2 (FUT-03): on an ECS match men are hurt only in play. The instant result's per-match roll
+ * ({@code MatchInjuries.roll}) is not played (no man starts weakened by it) and none of its men is listed; men hurt in
+ * earlier matches are kept out or weakened by the availability rules as ever. Every man of the side the engine's
+ * INJURY events name (its own contact injuries) is on the list once, at his worst severity (knock, passenger, carried
+ * off: the injury kinds of the same names) and the minute he first got it; his days out are drawn from that kind's
+ * range in {@code injuries.json} on the match's own stream ({@code fork(STREAM).fork("home"|"away")}, one draw per man
+ * in the order he was first hurt), so a match always gives the same days. A stand-in for an empty place hurt is on the
+ * list too, unnamed (no person id): he was a man on the field the stats count, though nobody's days out follow. So the
+ * list is exactly the men the stats count ({@code MatchStats.fromEvents}: each man once), live and stored.
+ * <p>
  * The instant result never comes here: its list is as it was.
  */
 final class EcsInjuries {
@@ -41,47 +36,22 @@ final class EcsInjuries {
     /** The fork of the match stream the in-play days are drawn on. */
     static final String STREAM = "ecs-injuries";
 
-    /** One side's men: rolled before kick-off and carried in, hurt in play, and the final list. */
-    record Split(List<MatchInjury> preMatch, List<MatchInjury> inPlay, List<MatchInjury> merged) {
-
-        /** "pre [..] in-play [..] final [..]" by person id and kind, for the match log. */
-        String describe() {
-            return "pre " + ids(preMatch) + " in-play " + ids(inPlay) + " final " + ids(merged);
-        }
-
-        private static String ids(List<MatchInjury> list) {
-            StringBuilder sb = new StringBuilder("[");
-            for (MatchInjury i : list) {
-                sb.append(sb.length() > 1 ? ", " : "").append(i.getPersonId()).append(':').append(i.getKind());
-            }
-            return sb.append(']').toString();
-        }
-    }
-
     private EcsInjuries() {
     }
 
-    /** The side's split: {@code rolled} is its injury list rolled before kick-off, {@code personIds} its slots' men. */
-    static Split of(MatchEventLog log, Team side, List<Long> personIds, List<MatchInjury> rolled, InjuryRules rules,
+    /** The side's men hurt in play ({@code personIds}: its slots' men), days drawn on the match stream. */
+    static List<MatchInjury> of(MatchEventLog log, Team side, List<Long> personIds, InjuryRules rules,
             RandomSource matchRng) {
-        List<MatchInjury> pre = carriedIn(rolled, rules);
-        List<MatchInjury> play = inPlay(log, side, personIds, rules,
-                matchRng.fork(STREAM).fork(side == Team.HOME ? "home" : "away"));
-        return new Split(pre, play, merge(pre, play));
+        return inPlay(log, side, personIds, rules, matchRng.fork(STREAM).fork(side == Team.HOME ? "home" : "away"));
     }
 
-    /** The rolled men the engine played weakened (a passenger or a man carried off), as copies. */
-    static List<MatchInjury> carriedIn(List<MatchInjury> rolled, InjuryRules rules) {
-        List<MatchInjury> out = new ArrayList<>();
-        if (rolled == null) {
-            return out;
+    /** "[id:kind, ..]" by person id and kind, for the match log. */
+    static String describe(List<MatchInjury> list) {
+        StringBuilder sb = new StringBuilder("[");
+        for (MatchInjury i : list) {
+            sb.append(sb.length() > 1 ? ", " : "").append(i.getPersonId()).append(':').append(i.getKind());
         }
-        for (MatchInjury i : rolled) {
-            if (i != null && i.getPersonId() != null && EcsMatchEngineAdapter.hurtShare(i, rules) > 0) {
-                out.add(i.copy());
-            }
-        }
-        return out;
+        return sb.append(']').toString();
     }
 
     /** The side's men the engine hurt in play, once each at his worst, with his days out. */
@@ -124,31 +94,5 @@ final class EcsInjuries {
     static InjuryKind kindOf(int severity) {
         return severity >= MatchEvent.CARRIED_OFF ? InjuryKind.CARRIED_OFF
                 : severity == MatchEvent.PASSENGER ? InjuryKind.PASSENGER : InjuryKind.KNOCK;
-    }
-
-    /** Knock 1, passenger 2, carried off 3 (the lasting kind). */
-    static int rank(MatchInjury i) {
-        InjuryKind k = i.lastingKind();
-        return k == InjuryKind.CARRIED_OFF ? 3 : k == InjuryKind.PASSENGER ? 2 : 1;
-    }
-
-    /** The men carried in, then the men hurt in play not among them; a man on both once, as the worse. */
-    static List<MatchInjury> merge(List<MatchInjury> pre, List<MatchInjury> play) {
-        List<MatchInjury> out = new ArrayList<>(pre);
-        for (MatchInjury p : play) {
-            int at = -1;
-            for (int k = 0; k < out.size() && p.getPersonId() != null; k++) {
-                if (p.getPersonId().equals(out.get(k).getPersonId())) {
-                    at = k;
-                    break;
-                }
-            }
-            if (at < 0) {
-                out.add(p);
-            } else if (rank(p) >= rank(out.get(at))) {
-                out.set(at, p);
-            }
-        }
-        return out;
     }
 }

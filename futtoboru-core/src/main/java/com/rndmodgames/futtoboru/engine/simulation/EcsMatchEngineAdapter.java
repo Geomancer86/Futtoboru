@@ -7,13 +7,11 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
-import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
-import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -48,14 +46,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * - Scorers: the last player of the scoring side to play the ball; an own goal has no scorer.
  * - Penalty kicks (ECS-PEN-TAKER, from 1891): the frozen sheet's penalty man takes them while on the field, else the
  *   next by MATCH-05's rule ({@link #penaltyOrder}); each kick goes on the outcome credited to its taker.
- * - Injuries (G-02, E-17): a man on the fixture's injury list starts weakened, by the share of the match he is worth
- *   less ({@link #hurtShare}: a passenger from his minute on, a man carried off nothing while off and a passenger if
- *   he came back; a knock costs nothing); his body ratings (speed, acceleration, dexterity, stamina, endurance,
- *   strength) slide toward the bottom of the scale by that share. The engine's own contact injuries come on top.
- *   ECS-INJ ({@link EcsInjuries}): the outcome's list of men hurt is the engine's INJURY events (days out by their
- *   severity, on the match's own stream; a stand-in hurt is an unnamed record) plus the rolled men it played
- *   weakened, each man once. The stats (live and stored, {@code MatchStats.fromEvents}) count the men hurt in play,
- *   each once: the in-play records of the list.
+ * - Injuries (ECS-INJ2, FUT-03): on an ECS match men are hurt only in play. The fixture's injury list (the instant
+ *   result's per-match roll, kept on the fixture for the instant fallback) is not read: no man starts weakened by it
+ *   and none of its men is listed. Men hurt in earlier matches are out by {@code Availability} (never on the sheet)
+ *   and play at their own condition. ECS-INJ ({@link EcsInjuries}): the outcome's list of men hurt is the engine's
+ *   INJURY events (days out by their severity, on the match's own stream; a stand-in hurt is an unnamed record), each
+ *   man once, so the stats (live and stored, {@code MatchStats.fromEvents}) count exactly the list.
  * - Events (E-17): the engine's event log goes on the outcome in its compact saved form, and each goal's minute comes
  *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
  * - Clock (E-19d, D14): a match nobody watches ({@link #play}) runs its competition's {@code unwatched} tick profile
@@ -231,20 +227,18 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 (g.scoringTeam() == Team.HOME ? homeScorers : awayScorers).add(id);
             }
         }
-        // ECS-INJ: the men hurt are the engine's (its INJURY events) and the men it played weakened from the roll
+        // ECS-INJ2: the men hurt are the engine's alone (its INJURY events); the pre-match roll is not played
         InjuryRules rules = fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
-        EcsInjuries.Split homeHurt = EcsInjuries.of(r.events(), Team.HOME, home.personIds, fixture.homeInjuries(),
-                rules, rng);
-        EcsInjuries.Split awayHurt = EcsInjuries.of(r.events(), Team.AWAY, away.personIds, fixture.awayInjuries(),
-                rules, rng);
+        List<MatchInjury> homeHurt = EcsInjuries.of(r.events(), Team.HOME, home.personIds, rules, rng);
+        List<MatchInjury> awayHurt = EcsInjuries.of(r.events(), Team.AWAY, away.personIds, rules, rng);
         com.rndmodgames.futtoboru.system.Log.debug(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH,
-                "EcsMatchEngineAdapter", "Injuries of " + fixture.matchKey() + ": home " + homeHurt.describe()
-                        + "; away " + awayHurt.describe());
+                "EcsMatchEngineAdapter", "Injuries of " + fixture.matchKey() + ": home "
+                        + EcsInjuries.describe(homeHurt) + "; away " + EcsInjuries.describe(awayHurt));
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null,
-                null, homeHurt.merged(), awayHurt.merged(), profile.encode(), toss, penalties(home, away, r));
+                null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r));
     }
 
     /**
@@ -461,78 +455,19 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
             Shape shape = shapeOf(gameSheet.getShape());
             Map<Long, Player> squad = TeamSheets.squadById(club);
-            List<MatchInjury> injuries = club == fixture.home() ? fixture.homeInjuries()
-                    : club == fixture.away() ? fixture.awayInjuries() : List.of();
-            InjuryRules rules = fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
+            // ECS-INJ2: the fixture's rolled injuries are not read; a man starts at his own ratings and condition
             List<AthleteInputs> inputs = new ArrayList<>(TeamShape.SLOTS);
             List<Long> ids = new ArrayList<>(TeamShape.SLOTS);
             for (int s = 0; s < TeamShape.SLOTS; s++) {
                 Position pos = shape.slot(s).position();
                 Long playerId = gameSheet.getPlayerId(s);
                 Player p = playerId != null ? squad.get(playerId) : null;
-                AthleteInputs in = p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), -RATED_SCALE_OFFSET);
-                if (p != null && p.getPerson() != null) {
-                    in = weakened(in, hurtShare(injuryOf(injuries, p.getPerson().getId()), rules));
-                }
-                inputs.add(in);
+                inputs.add(p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), -RATED_SCALE_OFFSET));
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture));
         }
-    }
-
-    /**
-     * The man's injury of this match rolled before kick-off, null when he was not hurt. ECS-INJ: a man the engine hurt
-     * in play (a played match's stored list) is not an input; he is not weakened again.
-     */
-    static MatchInjury injuryOf(List<MatchInjury> injuries, Long personId) {
-        if (injuries == null || personId == null) {
-            return null;
-        }
-        for (MatchInjury i : injuries) {
-            if (i != null && !i.isInPlay() && personId.equals(i.getPersonId())) {
-                return i;
-            }
-        }
-        return null;
-    }
-
-    /**
-     * Share of the match (0..1) a hurt man is lost to his side, as the instant result weighs him
-     * ({@link MatchInjuries#effectiveMen}): a passenger loses {@code 1 - strengthWhileHurt} from his minute on; a man
-     * carried off is lost while off and a passenger after he comes back; a knock costs nothing.
-     */
-    static double hurtShare(MatchInjury injury, InjuryRules rules) {
-        if (injury == null || injury.getMinute() == null) {
-            return 0;
-        }
-        InjuryKind kind = injury.getKindEnum();
-        if (kind == null || kind == InjuryKind.KNOCK) {
-            return 0;
-        }
-        double minutes = MatchInjuries.MINUTES;
-        int from = Math.max(0, Math.min(MatchInjuries.MINUTES, injury.getMinute()));
-        double s = rules.get(kind).strengthWhileHurt;
-        if (kind == InjuryKind.PASSENGER) {
-            return Math.max(0, Math.min(1, (1 - s) * (minutes - from) / minutes));
-        }
-        int back = injury.getReturnedMinute() != null
-                ? Math.max(from, Math.min(MatchInjuries.MINUTES, injury.getReturnedMinute()))
-                : MatchInjuries.MINUTES;
-        return Math.max(0, Math.min(1, (back - from) / minutes + (1 - s) * (minutes - back) / minutes));
-    }
-
-    /** The body ratings slid toward the stand-in rating by {@code share} (0 = unchanged); ball skills kept. */
-    static AthleteInputs weakened(AthleteInputs a, double share) {
-        if (!(share > 0)) {
-            return a;
-        }
-        double k = 1 - Math.min(1, share);
-        return new AthleteInputs(a.position(), toward(a.speed(), k), toward(a.acceleration(), k),
-                toward(a.dexterity(), k), toward(a.stamina(), k), toward(a.endurance(), k), toward(a.strength(), k),
-                a.age(), a.condition(), a.shinPads(), a.kicking(), a.technique(), a.heading(), a.handling(),
-                a.dribbling(), a.tackling(), a.concentration(), a.traits());
     }
 
     /** Every rating moved by {@code shift} (clamped to 3..23); age and condition kept. */
@@ -549,10 +484,6 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     private static double sh(double r, double shift) {
         return Math.max(STAND_IN_RATING, Math.min(23, r + shift));
-    }
-
-    private static double toward(double rating, double keep) {
-        return rating <= STAND_IN_RATING ? rating : STAND_IN_RATING + (rating - STAND_IN_RATING) * keep;
     }
 
     static AthleteInputs standIn(Position pos) {

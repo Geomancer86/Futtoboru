@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.engine.simulation;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
-import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.ArrayList;
@@ -12,10 +11,17 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.InjuryKind;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerInjury;
+import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
@@ -26,10 +32,10 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
- * ECS-INJ: an ECS match's men hurt come from the engine's INJURY events (once each, days by severity, drawn the same
- * every time) plus the rolled men it played weakened, never a man twice; the stored stats count the same men.
+ * ECS-INJ / ECS-INJ2: an ECS match's men hurt come only from the engine's INJURY events (once each, days by severity,
+ * drawn the same every time; the pre-match roll is not played), never a man twice; the stored stats count the list.
  */
-class EcsInjuriesTests {
+class EcsInjuriesTests extends BaseTest {
 
     private static final int MIN = 30 * 60;
     private static final InjuryRules RULES = InjuryRules.DEFAULTS;
@@ -76,24 +82,23 @@ class EcsInjuriesTests {
     @Test
     void theInjuredListIsTheEnginesInjuryEventsOnceEachAtTheirWorst() {
         MatchEventLog log = log();
-        EcsInjuries.Split home = EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(9));
-        EcsInjuries.Split away = EcsInjuries.of(log, Team.AWAY, AWAY, null, RULES, RandomSource.seeded(9));
+        List<MatchInjury> home = EcsInjuries.of(log, Team.HOME, HOME, RULES, RandomSource.seeded(9));
+        List<MatchInjury> away = EcsInjuries.of(log, Team.AWAY, AWAY, RULES, RandomSource.seeded(9));
 
-        assertEquals(eventMen(log, Team.HOME, HOME), men(home.merged()));
-        assertEquals(eventMen(log, Team.AWAY, AWAY), men(away.merged()));
-        assertEquals(Arrays.asList(107L, null, 109L),
-                home.merged().stream().map(MatchInjury::getPersonId).toList(),
+        assertEquals(eventMen(log, Team.HOME, HOME), men(home));
+        assertEquals(eventMen(log, Team.AWAY, AWAY), men(away));
+        assertEquals(Arrays.asList(107L, null, 109L), home.stream().map(MatchInjury::getPersonId).toList(),
                 "in the order first hurt; the stand-in unnamed");
 
-        MatchInjury m107 = home.merged().get(0);
+        MatchInjury m107 = home.get(0);
         assertEquals(InjuryKind.CARRIED_OFF, m107.getKindEnum(), "a knock then carried off: out as carried off");
         assertEquals(log.get(4).minute(), m107.getMinute().intValue(), "the minute of his worst");
         assertTrue(m107.isInPlay());
         assertNull(m107.getReturnedMinute());
-        MatchInjury m109 = home.merged().get(2);
+        MatchInjury m109 = home.get(2);
         assertEquals(InjuryKind.PASSENGER, m109.getKindEnum(), "a later knock does not lessen a passenger");
         assertEquals(log.get(5).minute(), m109.getMinute().intValue());
-        assertEquals(InjuryKind.PASSENGER, away.merged().get(0).getKindEnum());
+        assertEquals(InjuryKind.PASSENGER, away.get(0).getKindEnum());
     }
 
     @Test
@@ -102,67 +107,96 @@ class EcsInjuriesTests {
                 new InjuryRules.Rule(InjuryKind.PASSENGER, 0.008, 10, 10, 0, 0.4),
                 new InjuryRules.Rule(InjuryKind.CARRIED_OFF, 0.006, 40, 40, 0.3, 0.4));
         MatchEventLog log = log();
-        EcsInjuries.Split home = EcsInjuries.of(log, Team.HOME, HOME, List.of(), narrow, RandomSource.seeded(1));
-        assertEquals(40, home.merged().get(0).getDaysOut().intValue(), "carried off: the carried-off days");
-        assertEquals(10, home.merged().get(2).getDaysOut().intValue(), "passenger: the passenger days");
+        List<MatchInjury> home = EcsInjuries.of(log, Team.HOME, HOME, narrow, RandomSource.seeded(1));
+        assertEquals(40, home.get(0).getDaysOut().intValue(), "carried off: the carried-off days");
+        assertEquals(10, home.get(2).getDaysOut().intValue(), "passenger: the passenger days");
 
         for (long seed = 0; seed < 50; seed++) {
-            for (MatchInjury i : EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(seed))
-                    .merged()) {
+            for (MatchInjury i : EcsInjuries.of(log, Team.HOME, HOME, RULES, RandomSource.seeded(seed))) {
                 InjuryRules.Rule r = RULES.get(i.getKindEnum());
                 assertTrue(i.getDaysOut() >= r.minDays && i.getDaysOut() <= r.maxDays, i.getDaysOut() + " days");
             }
         }
-        List<Integer> a = days(EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(5)));
-        List<Integer> b = days(EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(5)));
+        List<Integer> a = days(EcsInjuries.of(log, Team.HOME, HOME, RULES, RandomSource.seeded(5)));
+        List<Integer> b = days(EcsInjuries.of(log, Team.HOME, HOME, RULES, RandomSource.seeded(5)));
         assertEquals(a, b, "one stream per match: the same days");
     }
 
-    private static List<Integer> days(EcsInjuries.Split s) {
+    private static List<Integer> days(List<MatchInjury> list) {
         List<Integer> out = new ArrayList<>();
-        s.merged().forEach(i -> out.add(i.getDaysOut()));
+        list.forEach(i -> out.add(i.getDaysOut()));
         return out;
     }
 
     @Test
-    void rolledMenPlayedWeakenedStayOnceAndARolledKnockIsDropped() {
-        MatchInjury passenger = new MatchInjury(103L, InjuryKind.PASSENGER, 30, null, 12); // weakened, not in play
-        MatchInjury knock = new MatchInjury(105L, InjuryKind.KNOCK, 40, null, 2); // costs the engine nothing
-        MatchInjury both = new MatchInjury(109L, InjuryKind.CARRIED_OFF, 20, null, 30); // in play as a passenger too
-        List<MatchInjury> rolled = List.of(passenger, knock, both);
-        EcsInjuries.Split home = EcsInjuries.of(log(), Team.HOME, HOME, rolled, RULES, RandomSource.seeded(3));
-
-        assertEquals(Set.of(103L, 109L), men(home.preMatch()));
-        assertEquals(new HashSet<>(Arrays.asList(107L, null, 109L)), men(home.inPlay()));
-        assertEquals(new HashSet<>(Arrays.asList(103L, 107L, null, 109L)), men(home.merged()));
-        MatchInjury m109 = home.merged().stream().filter(i -> Long.valueOf(109L).equals(i.getPersonId())).findFirst()
-                .orElseThrow();
-        assertEquals(InjuryKind.CARRIED_OFF, m109.getKindEnum(), "the worse of the two");
-        assertFalse(m109.isInPlay());
-        assertEquals(30, m109.getDaysOut().intValue());
-        assertTrue(home.describe().contains("final"));
-        assertEquals(12, passenger.getDaysOut().intValue(), "the roll itself is not written on");
-    }
-
-    @Test
-    void aManHurtInPlayIsNeverAnEngineInputAgain() {
-        MatchInjury inPlay = new MatchInjury(107L, InjuryKind.CARRIED_OFF, 50, null, 30);
-        inPlay.setInPlay(Boolean.TRUE);
-        MatchInjury rolled = new MatchInjury(103L, InjuryKind.PASSENGER, 30, null, 12);
-        assertNull(EcsMatchEngineAdapter.injuryOf(List.of(inPlay, rolled), 107L));
-        assertSame(rolled, EcsMatchEngineAdapter.injuryOf(List.of(inPlay, rolled), 103L));
-        assertTrue(inPlay.copy().isInPlay());
-        assertFalse(rolled.copy().isInPlay());
+    void everyManOnTheListWasHurtInPlay() {
+        for (MatchInjury i : EcsInjuries.of(log(), Team.HOME, HOME, RULES, RandomSource.seeded(3))) {
+            assertTrue(i.isInPlay(), i.getPersonId() + " in play");
+            assertTrue(i.copy().isInPlay());
+        }
+        assertEquals("[107:carried-off, null:carried-off, 109:passenger]",
+                EcsInjuries.describe(EcsInjuries.of(log(), Team.HOME, HOME, RULES, RandomSource.seeded(3))));
     }
 
     @Test
     void theStatsCountTheMenHurtInPlayEachOnceAsTheListHasThem() {
         MatchEventLog log = log();
         MatchStats s = MatchStats.fromEvents(log, null);
-        EcsInjuries.Split home = EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(2));
-        EcsInjuries.Split away = EcsInjuries.of(log, Team.AWAY, AWAY, List.of(), RULES, RandomSource.seeded(2));
+        List<MatchInjury> home = EcsInjuries.of(log, Team.HOME, HOME, RULES, RandomSource.seeded(2));
+        List<MatchInjury> away = EcsInjuries.of(log, Team.AWAY, AWAY, RULES, RandomSource.seeded(2));
         assertEquals(3, s.value(MatchStats.Row.INJURIES, true), "five events, three men (one a stand-in)");
-        assertEquals(home.inPlay().size(), s.value(MatchStats.Row.INJURIES, true));
-        assertEquals(away.inPlay().size(), s.value(MatchStats.Row.INJURIES, false));
+        assertEquals(home.size(), s.value(MatchStats.Row.INJURIES, true));
+        assertEquals(away.size(), s.value(MatchStats.Row.INJURIES, false));
+    }
+
+    /**
+     * ECS-INJ2 (FUT-03): real league matches played by the ECS engine. The pre-match roll is neither played nor
+     * listed: every stored record is an in-play one and the stored stats count exactly the list, on every seed.
+     */
+    @Test
+    @Tag("slow")
+    void anEcsMatchListsOnlyItsInPlayMenAndTheStatsCountTheList() {
+        int hurt = 0;
+        for (long seed : new long[] { 5, 6, 9, 33 }) {
+            EngineTestWorld world = new EngineTestWorld(application, 2);
+            MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(seed),
+                    new EcsMatchEngineAdapter());
+            Match match = world.leagueMatch(world.club(0), world.club(1));
+            MatchSimulator.Prepared prepared = sim.prepare(match);
+            sim.apply(prepared, sim.compute(prepared));
+            MatchStats stats = MatchStats.of(match);
+            for (boolean home : new boolean[] { true, false }) {
+                List<MatchInjury> list = home ? match.getHomeInjuries() : match.getAwayInjuries();
+                for (MatchInjury i : list) {
+                    assertTrue(i.isInPlay(), "seed " + seed + ": no rolled man on an ECS match: " + i.getPersonId());
+                }
+                assertEquals(list.size(), stats.value(MatchStats.Row.INJURIES, home),
+                        "seed " + seed + (home ? " home" : " away") + ": the stats count the list");
+                hurt += list.size();
+            }
+        }
+        assertTrue(hurt > 0, "the engine hurt someone on these seeds");
+    }
+
+    /**
+     * ECS-INJ2: a man carried in hurt from an earlier match is still kept out (the availability rules), whatever the
+     * engine; the ECS side never has him on its sheet.
+     */
+    @Test
+    @Tag("slow")
+    void aManCarriedInHurtIsStillOutOfAnEcsMatch() {
+        EngineTestWorld world = new EngineTestWorld(application, 2);
+        Club home = world.club(0);
+        Player hurt = home.getPlayers().get(0);
+        hurt.setInjury(new PlayerInjury(InjuryKind.CARRIED_OFF, world.game.getGameDate().minusDays(2), 20, null));
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(5), new EcsMatchEngineAdapter());
+        Match match = world.leagueMatch(home, world.club(1));
+        MatchSimulator.Prepared prepared = sim.prepare(match);
+        assertFalse(match.getHomeSheet().isSelected(hurt.getId()), "out injured: not on the frozen sheet");
+        assertFalse(EcsMatchEngineAdapter.Eleven.of(match.getHomeSheet(), home, prepared.fixture()).personIds
+                .contains(hurt.getPerson().getId()), "not among the ECS side's men");
+        sim.apply(prepared, sim.compute(prepared));
+        assertTrue(match.getHomeInjuries().stream().noneMatch(i -> hurt.getPerson().getId().equals(i.getPersonId())),
+                "not hurt again in a match he did not play");
     }
 }
