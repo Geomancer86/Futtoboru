@@ -32,5 +32,66 @@
       "g-richer-fc-lyon-1917-1865"
     ],
     "notes": "R-279: Coupe de France final 5 May 1918 lost 3-0 to Olympique (page prints initials and surnames only) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1917-1918"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "john-hempsey-1865",
+      "george-mcqueen-1895",
+      "james-blair-1865",
+      "peter-pursell-1894",
+      "james-martin-1893",
+      "harold-j-mckenna-1865",
+      "sandy-archibald-1897",
+      "james-m-bowie-1865",
+      "jimmy-gordon-1865",
+      "tommy-cairns-1890",
+      "hector-lawson-1896",
+      "bert-manderson-1893",
+      "arthur-dixon-1865",
+      "robert-mcdiarmid-1865"
+    ],
+    "notes": "R-279: Men printed in the Rangers line-ups of the matches 10 Nov 1917 and 12 Jan 1918 (games/191801121.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191711101.html"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "charles-shaw-1865-2",
+      "alec-mcnair-1865",
+      "dugald-livingstone-1865",
+      "john-mcmaster-1865",
+      "william-cringan-1890",
+      "hugh-brown-1865",
+      "andrew-mcatee-1888",
+      "patrick-gallagher-1865",
+      "james-mccoll-1865",
+      "john-browning-1865",
+      "adam-mclean-1899"
+    ],
+    "notes": "R-279: Men printed in the Celtic line-up at Tynecastle 29 Sep 1917 (Celtic won 1-0); one match only, not a full-season squad Source https://www.londonhearts.com/scores/games/191709291.html"
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "willie-black-1865",
+      "michael-kiernan-1865",
+      "peter-nellies-1865",
+      "jack-sharp-1865",
+      "james-barnes-1865",
+      "tommy-ross-1865",
+      "george-sinclair-1865-2",
+      "john-mctavish-1865",
+      "robert-drummond-1865",
+      "george-p-miller-1865",
+      "fred-gibson-1865",
+      "james-mcintosh-1865-2",
+      "bob-mercer-1889",
+      "archie-newbigging-1865",
+      "james-conacher-1865",
+      "matthew-lochhead-1865",
+      "andy-wilson-1865",
+      "james-dawson-1890"
+    ],
+    "notes": "R-279: Men printed in the Hearts line-ups of the matches 29 Sep 1917, 10 Nov 1917 and 12 Jan 1918 (games/191711101.html, games/191801121.html); not a full-season squad Source https://www.londonhearts.com/scores/games/191709291.html"
   }
 ]

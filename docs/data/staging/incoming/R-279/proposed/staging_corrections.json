@@ -108,5 +108,27 @@
       "https://it.wikipedia.org/wiki/Casale_Foot_Ball_Club_1913-1914",
       "https://www.wikidata.org/wiki/Q3613926"
     ]
+  },
+  {
+    "kind": "person",
+    "id": "james-logan-1865-5",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-08-08",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409191.html",
+      "https://www.wikidata.org/wiki/Q6138169"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-logan-1865-5",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409191.html",
+      "https://www.wikidata.org/wiki/Q6138169"
+    ]
   }
 ]

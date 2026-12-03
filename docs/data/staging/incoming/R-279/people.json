@@ -3910,5 +3910,721 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-279: In the 1928-29 XI/Rosa of bologna-fc-1909 printed on the page. Birth 1906-07-07 from Wikidata Q1869567 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Bologna, a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "archie-boyd-1865",
+    "firstName": "Archie",
+    "lastName": "Boyd",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408151.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1914-15; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "jimmy-low-1865",
+    "firstName": "Jimmy",
+    "lastName": "Low",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408151.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1914-15; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "tom-gracie-1889",
+    "firstName": "Tom",
+    "lastName": "Gracie",
+    "born": "1889-06-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408151.html",
+      "https://www.wikidata.org/wiki/Q3530734",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1914-15 XI/Rosa of heart-of-midlothian printed on the page. Birth 1889-06-12 from Wikidata Q3530734 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Heart of Midlothian F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "alec-craig-1865",
+    "firstName": "Alec",
+    "lastName": "Craig",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409191.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1914-15; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "tommy-cairns-1890",
+    "firstName": "Tommy",
+    "lastName": "Cairns",
+    "born": "1890-10-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409191.html",
+      "https://www.wikidata.org/wiki/Q7819275",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1914-15 XI/Rosa of rangers printed on the page. Birth 1890-10-30 from Wikidata Q7819275 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "thomas-mcgregor-1865",
+    "firstName": "Thomas",
+    "lastName": "McGregor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "joseph-o-kane-1865",
+    "firstName": "Joseph",
+    "lastName": "O'Kane",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-mackenzie-1865",
+    "firstName": "John",
+    "lastName": "MacKenzie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "jock-wilson-heart-of-midlothian-1865",
+    "firstName": "Jock",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-mcewen-1865",
+    "firstName": "John",
+    "lastName": "McEwen",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "fletcher-welsh-1865",
+    "firstName": "Fletcher",
+    "lastName": "Welsh",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "george-p-miller-1865",
+    "firstName": "George P",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "michael-kiernan-1865",
+    "firstName": "Michael",
+    "lastName": "Kiernan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-blackhall-1865",
+    "firstName": "John",
+    "lastName": "Blackhall",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191511131.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "bert-manderson-1893",
+    "firstName": "Bert",
+    "lastName": "Manderson",
+    "born": "1893-05-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191510161.html",
+      "https://www.wikidata.org/wiki/Q4895210",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1915-16 XI/Rosa of rangers printed on the page. Birth 1893-05-09 from Wikidata Q4895210 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-m-bowie-1865",
+    "firstName": "James M",
+    "lastName": "Bowie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191510161.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "scott-duncan-1865",
+    "firstName": "Scott",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191510161.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1915-16; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-wilson-celtic-1865",
+    "firstName": "James",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "hugh-brown-1865",
+    "firstName": "Hugh",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "willie-black-1865",
+    "firstName": "Willie",
+    "lastName": "Black",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "tommy-ross-1865",
+    "firstName": "Tommy",
+    "lastName": "Ross",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-gilbert-1865",
+    "firstName": "James",
+    "lastName": "Gilbert",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "philip-whyte-1865",
+    "firstName": "Philip",
+    "lastName": "Whyte",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "sinclair-heart-of-midlothian-1916-1865",
+    "firstName": "",
+    "lastName": "Sinclair",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed by surname only on the page (heart-of-midlothian 1916-17); no first name or birth read (1865 placeholder, Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "thomas-gibson-1865",
+    "firstName": "Thomas",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "bert-denyer-1865",
+    "firstName": "Bert",
+    "lastName": "Denyer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-cartmell-1865",
+    "firstName": "John",
+    "lastName": "Cartmell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-laidlaw-heart-of-midlothian-1865",
+    "firstName": "James",
+    "lastName": "Laidlaw",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "jack-sharp-1865",
+    "firstName": "Jack",
+    "lastName": "Sharp",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191609301.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-h-riddell-1865",
+    "firstName": "James H.",
+    "lastName": "Riddell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191701061.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "harold-j-mckenna-1865",
+    "firstName": "Harold J",
+    "lastName": "McKenna",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191701061.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "charles-duncan-1865",
+    "firstName": "Charles",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191701061.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-martin-1893",
+    "firstName": "James",
+    "lastName": "Martin",
+    "born": "1893-08-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191701061.html",
+      "https://www.wikidata.org/wiki/Q20712150",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1916-17 XI/Rosa of rangers printed on the page. Birth 1893-08-21 from Wikidata Q20712150 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "fred-crook-1865",
+    "firstName": "Fred",
+    "lastName": "Crook",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191701061.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1916-17; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "george-mcqueen-1895",
+    "firstName": "George",
+    "lastName": "McQueen",
+    "born": "1895-12-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191711101.html",
+      "https://www.wikidata.org/wiki/Q96627121",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1917-18 XI/Rosa of rangers printed on the page. Birth 1895-12-29 from Wikidata Q96627121 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "hector-lawson-1896",
+    "firstName": "Hector",
+    "lastName": "Lawson",
+    "born": "1896-05-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191711101.html",
+      "https://www.wikidata.org/wiki/Q5696757",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1917-18 XI/Rosa of rangers printed on the page. Birth 1896-05-21 from Wikidata Q5696757 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "robert-mcdiarmid-1865",
+    "firstName": "Robert",
+    "lastName": "McDiarmid",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191711101.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "dugald-livingstone-1865",
+    "firstName": "Dugald",
+    "lastName": "Livingstone",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "william-cringan-1890",
+    "firstName": "William",
+    "lastName": "Cringan",
+    "born": "1890-04-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html",
+      "https://www.wikidata.org/wiki/Q8007290",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1917-18 XI/Rosa of celtic printed on the page. Birth 1890-04-21 from Wikidata Q8007290 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Celtic F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-barnes-1865",
+    "firstName": "James",
+    "lastName": "Barnes",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-mctavish-1865",
+    "firstName": "John",
+    "lastName": "McTavish",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "robert-drummond-1865",
+    "firstName": "Robert",
+    "lastName": "Drummond",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "archie-newbigging-1865",
+    "firstName": "Archie",
+    "lastName": "Newbigging",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-conacher-1865",
+    "firstName": "James",
+    "lastName": "Conacher",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "matthew-lochhead-1865",
+    "firstName": "Matthew",
+    "lastName": "Lochhead",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "andy-wilson-1865",
+    "firstName": "Andy",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1917-18; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-dawson-1890",
+    "firstName": "James",
+    "lastName": "Dawson",
+    "born": "1890-08-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191709291.html",
+      "https://www.wikidata.org/wiki/Q16067424",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1917-18 XI/Rosa of heart-of-midlothian printed on the page. Birth 1890-08-13 from Wikidata Q16067424 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Heart of Midlothian F.C., a club the page places him at). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "patrick-mcevoy-1865",
+    "firstName": "Patrick",
+    "lastName": "McEvoy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "william-mitchell-celtic-1865",
+    "firstName": "William",
+    "lastName": "Mitchell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for celtic 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-walls-1892",
+    "firstName": "James",
+    "lastName": "Walls",
+    "born": "1892",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191808241.html",
+      "https://www.wikidata.org/wiki/Q6145071",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1918-19 XI/Rosa of rangers printed on the page. Birth 1892 from Wikidata Q6145071 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Rangers F.C., a club the page places him at); Wikidata gives 1 January, so year only. Country as the club's country, nationality not read."
+  },
+  {
+    "id": "william-j-aitken-1865",
+    "firstName": "William J",
+    "lastName": "Aitken",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191808241.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "david-brown-1865",
+    "firstName": "David",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191808241.html"
+    ],
+    "notes": "R-279: Printed on the page for rangers 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "bob-birrell-1865",
+    "firstName": "Bob",
+    "lastName": "Birrell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-terris-1865",
+    "firstName": "James",
+    "lastName": "Terris",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "james-abbott-heart-of-midlothian-1865",
+    "firstName": "James",
+    "lastName": "Abbott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "robert-eggo-1865",
+    "firstName": "Robert",
+    "lastName": "Eggo",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
+  },
+  {
+    "id": "bob-preston-1900",
+    "firstName": "Bob",
+    "lastName": "Preston",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html",
+      "https://www.wikidata.org/wiki/Q4933683",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-279: In the 1918-19 XI/Rosa of heart-of-midlothian printed on the page. Birth 1900 from Wikidata Q4933683 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Heart of Midlothian F.C., a club the page places him at); Wikidata gives 1 January, so year only. Country as the club's country, nationality not read."
+  },
+  {
+    "id": "john-crosbie-1865",
+    "firstName": "John",
+    "lastName": "Crosbie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191811091.html"
+    ],
+    "notes": "R-279: Printed on the page for heart-of-midlothian 1918-19; no Wikidata footballer with this exact label, a birth in the 1860-1915 window and a club list holding a club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the club's country, nationality not read."
   }
 ]
