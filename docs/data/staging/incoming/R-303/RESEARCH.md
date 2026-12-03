@@ -22,3 +22,14 @@ Together with R-300 every national cup final of the 15 countries from 2014-15 to
 ## Gaps
 - Sweden (Svenska Cupen) not retried (English season pages 404 in earlier lanes).
 - Half-time scores mostly not printed on the pages.
+
+## Club records (part 2): 9 clubs, 9 grounds, en + es histories
+Winners of the staged 2014-18 finals and champions (R-300 tables) were checked by name, id and alias against staged and core clubs; most already had ids (APOEL = `apoel-nicosia`, Ferencvaros, Trencin's rivals, Slovan, Red Star, Spartak Trnava, CFR Cluj, Steaua, Ludogorets and so on). Added from club pages read (en.wikipedia.org): `apollon-limassol`, `aek-larnaca`, `as-trencin`, `astra-giurgiu`, `viitorul-constanta`, `fc-voluntari`, `fc-tosno`, `cd-aves`, `akhisarspor`, each with its ground. `apollon-smyrnis` (Greece) is a different club. Founded year left out where the page conflicts (Trencin 1990/1992, Tosno 2008/2013); capacities with two printed figures are noted in the ground description (first figure staged). Colours/founders only where printed.
+
+## Not done
+- Champions and cup winners 2010-14 of the 15 countries: not checked (no pages read for those seasons); champions of 2014-18 whose R-300 note did not print the winner in the first row (Poland 2016-17 and 2017-18, Denmark and Serbia are covered by existing ids) were not individually verified; Piast Gliwice, Opava, Javor, Mladost Lucani, Podbrezova (finalists/runners-up, not winners) skipped.
+- Sweden Svenska Cupen finals.
+
+## Next
+1. Champions and cup winners 2010-14 of these countries from the league and cup season pages; Svenska Cupen from a readable source.
+2. 2014-15 to 2017-18 cup finals for Scotland, Wales, Ireland, Israel, Belarus, Poland second tier are out of scope; consider Greek/Turkish/Russian league champions' grounds.
