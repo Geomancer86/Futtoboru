@@ -66,7 +66,10 @@
         "royal-arsenal",
         "derby-county",
         "middlesbrough-ironopolis",
-        "blackburn-rovers"
+        "blackburn-rovers",
+        "kidderminster",
+        "crusaders",
+        "93rd-highland-regiment"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
@@ -89,7 +92,7 @@
         ],
         "notes": "Qualifying rounds: 4 is a placeholder (no qualifying data staged for 1890-91). Round 1 proper has 32 clubs (16 ties), then R2 (16), R3 (quarter-finals), SF, F."
       },
-      "notes": "Participants are the 32 clubs of round 1 proper that have a club record; not staged yet: kidderminster, crusaders, 93rd-highland-regiment. The full real entry stays in docs/data/facup_1890-91.csv (reference, D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1890-91.csv (reference, D17)."
     }
   ],
   "calendar": {
