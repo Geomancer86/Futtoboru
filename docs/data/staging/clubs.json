@@ -5465,7 +5465,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Athletic_Bilbao"
     ],
-    "notes": "Club's own founding date 18 July 1898 (Juan Astorquia and six Basque students practising football at Lamiako); formalised 1901 at the Café García as 'Athletic Club' (English spelling), first president Luis Márquez, Astorquia captain, Alfred Mills vice-captain (only foreign-born founder). Absorbed Bilbao FC 24 March 1903. Copa del Rey 1903, 1904 (awarded), 1910 (UECF), 1911, 1914; lost 1905, 1906, 1913 (FECF); the 1902 Copa de la Coronación and the 1907 final were played as the combined Club Bizcaya. Grounds: Lamiako hippodrome (1901-10), Jolaseta (1910-13), San Mamés from 1913."
+    "notes": "Club's own founding date 18 July 1898 (Juan Astorquia and six Basque students practising football at Lamiako); formalised 1901 at the Café García as 'Athletic Club' (English spelling), first president Luis Márquez, Astorquia captain, Alfred Mills vice-captain (only foreign-born founder). Absorbed Bilbao FC 24 March 1903. Copa del Rey 1903, 1904 (awarded), 1910 (UECF), 1911, 1914; lost 1905, 1906, 1913 (FECF); the 1902 Copa de la Coronación and the 1907 final were played as the combined Club Bizcaya. Grounds: Lamiako hippodrome (1901-10), Jolaseta (1910-13), San Mamés from 1913. R-233: Founded 18 July 1898 (founders began playing at Lamiako in 1898; no founding place printed); adopted the English spelling Athletic Club when formalised in 1901; renamed Atletico Bilbao after a 1941 decree of Franco and later reverted. Bilbao. Nicknames Lehoiak, Zuri-Gorriak. Signing policy limited to players native to or trained in the Basque Country, followed since 1911. Not the early-name Athletic Club de Madrid. PM: merged parallel-lane duplicate `athletic-club-bilbao`."
   },
   {
     "id": "bilbao-fc",
@@ -14561,18 +14561,6 @@
       "https://en.wikipedia.org/wiki/CD_Tenerife"
     ],
     "notes": "R-233: Founded 8 August 1922 (no founding place printed); Santa Cruz de Tenerife. Nicknames Tete, Chicharreros, Tinerfenos, Blanquiazules."
-  },
-  {
-    "id": "athletic-club-bilbao",
-    "name": "Athletic Bilbao",
-    "fullName": "Athletic Club",
-    "founded": 1898,
-    "country": "spain",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
-    ],
-    "notes": "R-233: Founded 18 July 1898 (founders began playing at Lamiako in 1898; no founding place printed); adopted the English spelling Athletic Club when formalised in 1901; renamed Atletico Bilbao after a 1941 decree of Franco and later reverted. Bilbao. Nicknames Lehoiak, Zuri-Gorriak. Signing policy limited to players native to or trained in the Basque Country, followed since 1911. Not the early-name Athletic Club de Madrid."
   },
   {
     "id": "busan-ipark",

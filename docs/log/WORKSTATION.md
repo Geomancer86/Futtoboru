@@ -856,3 +856,4 @@
 - 2026-12-03 · MERGE · R-340 @ 02808584, folded · 73 WC squad clubs, 132 squad men; merged seinajoen-jk→seinajoen-jalkapallokerho; validate 0 errors; branch deleted (D49). CLAIM R-343 full 2025 South American squads.
 - 2026-12-03 · MERGE · R-341 @ a4d8abf3, folded · 29 club squads 2025-26 (710 entries, 375 men); 5 placeholder dupes merged; ages 0; validate 0 errors; branch deleted (D49). CLAIM R-344 full 2025-26 squads part 2.
 - 2026-12-03 · MERGE · R-343 @ bd6ebebb, R-342 @ e928594f, folded · 40 South American 2025 squads (1,359 names), 96 European clubs; validate 0 errors; branches deleted (D49). CLAIM R-345 European club gap 6, R-346 South America 2025 squads part 2.
+- 2026-12-03 · MERGE · R-344 @ 1d6bb0fe, folded · 42 club squads 2025-26 (1,132 entries, 819 men); merged athletic-club-bilbao→athletic-club; ages 0; validate 0 errors; branch deleted (D49). CLAIM R-347 2025-26 squads part 3.

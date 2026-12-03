@@ -42,3 +42,12 @@ Toulouse, Brest, Lorient, Angers, Nantes, Metz, Auxerre, Le Havre, Paris FC. Pri
    Benfica kept the table at the end of the page, under "Appearances and goals").
 2. Placeholder births through Wikipedia player pages (the Wikidata label-plus-club filter returns about 35 percent of a squad).
 3. Merge `athletic-club` and `athletic-club-bilbao` (two club ids for one club).
+
+## Fold (R-344, 2026-12-03)
+- `incoming/R-344/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 819 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025-26/squads.json`: 39 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2025-26/squads.json: `real-sociedad` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `lazio` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `vfb-stuttgart` differs from the top-level record (top-level kept, sources/notes merged)
