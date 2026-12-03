@@ -28,6 +28,8 @@ layout: the `ground` descriptor (H-02 `stands` list + `pitch` + the code-generat
   the near side and a far-side band just behind PITCH.
 - Era colour: flat caps, dark coats, a scattering of hats; no replica kits, no banners, no seats of colour.
 
+**Done** (E-21-CROWD eaf44323, CROWD-D 80e9f4fb): ends, touchlines and stands from the ground.
+
 _VISION pillar — "a living period world":_ the ground looks like 1888, not a modern stadium shell.
 _Secretary "why it matters":_ a full bank behind the goal is the gate you took at the turnstile made visible.
 
@@ -53,6 +55,8 @@ has no `capacity`, cap at the `placeholder` nominal 8000 and log once. Record cr
 (wellington-road), ordinary league gates 2,000-8,000 — the mapping must look right across that whole range, sparse at
 1,500 and packed at 10,000. All non-sourced numbers above are `placeholder` (D30) and listed for later tuning.
 
+**Done** (eaf44323, 80e9f4fb): density from the gate and capacity, ends first (`SpriteViewerTest` crowd tests).
+
 _VISION pillar — "every number is honest":_ what you see on the terrace equals the gate on the balance sheet.
 _Secretary "why it matters":_ a thin crowd on a wet Tuesday vs a packed cup tie is the money you must plan around.
 
@@ -74,6 +78,8 @@ per tick) and by section mood that the viewer keeps **locally** — a cosmetic v
 - **Determinism:** cue randomness (which sprite throws a hat, flicker phase) comes only from the viewer's cosmetic
   `Random` (MATCH_VIEWER_PLAN 2.1), never the match fork. A test asserts the final `StateHash` is identical with the
   crowd pass on and off (MATCH_VIEWER_PLAN rule 1; the "crowd on vs off" check).
+- **Done:** the home/away split and the muted groan at a goal against (`CrowdLayout.reaction`); the `StateHash`
+  on/off check is `SpriteViewerTest.drawingRealSpritesIntoABatchLeavesTheStateHashAlone`.
 
 _VISION pillar — "drama you can feel":_ the ground tells you the score before the ticker does.
 _Secretary "why it matters":_ the roar is the crowd you sold tickets to reacting to the team you picked.
@@ -85,9 +91,9 @@ Reference what is **already done** so the engine session does not redo it:
 - **E-21-FACE — DONE @ 34a4e654.** Players face their run direction (velocity), standing men face the ball, with
   hysteresis; the pre-match scene facing is locked. **Open follow-up:** "verify in next viewing" — confirm facing
   reads correctly in live play (especially slow walks and keeper turns) before closing; no rework unless it regresses.
-- **E-21-PUSH — claimed by B3 (do not touch here).** Fielders/standing men must not shove or walk through downed
+- **E-21-PUSH — DONE @ 3c459501 (merged).** Fielders/standing men must not shove or walk through downed
   (injured) players; leave a gap / step around. Owned by the BOOK3PRO lane.
-- **TOP-3 bug — skewed goal perspective on the top bar.** The far (top) goal frame renders with a wrong perspective /
+- **TOP-3 bug — DONE @ 7c367b24 (merged; `GoalFrameGeometryTest`).** Skewed goal perspective on the top bar. The far (top) goal frame renders with a wrong perspective /
   scale so the crossbar looks skewed. Fix target: the goal-frame sprites are depth-sorted props (MATCH_VIEWER_PLAN
   item 10 / pitch bake) — the top goal must use the same three-quarter foreshortening and whole-pixel scale as the
   bottom goal, mirrored in depth, not a flat copy. **General perspective-scale sanity:** both goals, both penalty-area

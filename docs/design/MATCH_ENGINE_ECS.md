@@ -44,6 +44,8 @@ taught these lessons. We take the ideas, not code or details.
 | **Lessons on Box2D** | Per-body JNI reads every step become a large cost as body counts grow. We have only ~25 bodies, so the decisive reason to drop it is another one (3.1: cross-machine bits). |
 
 ### 1.2 From our prototype (`match/engine/**`, `MatchEngineScreen`, `MatchEngineDebugScreen`)
+**Status:** `match/engine/**` and the Box2D / gdx-ai dependencies are still in the tree; their removal is E-21m (pending).
+
 | Keep | Drop / fix |
 |---|---|
 | Ashley `PooledEngine` + `Poolable` components; mapper style | `PhysicsSystem`: **static** accumulator shared by all instances, steps driven by the frame delta, float. Replaced by a fixed-step sim loop. |
@@ -81,7 +83,7 @@ MatchInput (V2 §3) + rng = game.random().fork("match:" + matchKey)
 
 - **Package** `com.rndmodgames.futtoboru.match.ecs` (sim, no `com.badlogic.gdx.graphics` imports, enforced by a
   guard test like `LoggingStyleGuardTest`) and `match.ecs.view` (draw passes). The old `match.engine` is deleted at
-  E-21.
+  E-21. (**Status:** not deleted yet; E-21m is pending.)
 - **Fixed step.** Recommended **30 Hz** for bodies, contacts and laws, **ball integrated in 2 substeps (60 Hz)**,
   AI thinking at **10 Hz** (each player every 3rd tick, offset by index so the cost is flat). A 90-minute match is
   162,000 ticks. 60 Hz everywhere is the fallback if 30 Hz feels coarse in the viewer (cost x2, section 6).
@@ -303,7 +305,7 @@ the event list by minute; the report writer turns events into period prose.
   decision rates by distance to the ball** (a man 40 m from play re-reads the field and re-decides at ~3-5 Hz, the
   three or four men near the ball at 10 Hz): Perception + Decision are 65 % of the 15 Hz tick, and most men are far
   from the ball most of the time, so it should land the 15 Hz profile under 1 s a match; it moves bits (version bump,
-  recalibration of both clocks).
+  recalibration of both clocks). **Built since:** E-19e, 877b90bb (next bullet).
 - **AI rates by distance to the ball (E-19e, ecs-0.16, 2026-12-02), unwatched clock only.** The profile's `aiBands`
   (placeholders): a man within 15 m of the ball perceives and decides on every think (7.5 Hz), within 30 m on one in
   3, further on one in 6. Both systems apply the same pure rule (`AiParams.bandThinks`: the man's think cycle number,
@@ -413,7 +415,7 @@ The single-seed contract is noisy (draw σ ≈ 3.3 pp; any bit change reshuffles
 | **E-19** | Performance: arrays snapshot, spatial grid, zero-alloc, parallel day, benchmark profile | E-15..E-17 | no |
 | **E-20** | Calibration harness + tuned `physics.json` / `match_engine.json` (= roadmap E-05) | E-19, E-00 data | data pack + validator: ask BOOK3PRO |
 | **E-21** | Viewer: `match.ecs.view` draw passes with interpolation; replaces `MatchEngineScreen`/debug screen; drop Box2D/gdx-ai deps | E-17 | no |
-| **E-22** | Saves: events + seed + engine version + final hash; replay verify (with E-04, U-06) | E-17, saves v1 | **yes** (saves: BOOK3PRO) |
+| **E-22** | Saves: events + seed + engine version + final hash; replay verify (with E-04, U-06) **Done** (F-11 c82065da; re-watch F-07) | E-17, saves v1 | **yes** (saves: BOOK3PRO) |
 
 Roadmap mapping: E-02 → E-10..E-15 + E-17; E-03 → E-12, E-14, E-16; E-04 ticker/report consumes E-17; E-05 = E-20;
 E-06 = switch `MatchSimulator` to the ECS engine after E-20 passes.
