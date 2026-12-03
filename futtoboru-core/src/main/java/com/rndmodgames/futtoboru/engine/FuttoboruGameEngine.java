@@ -1147,13 +1147,17 @@ public class FuttoboruGameEngine {
         LocalDateTime currentDate = gameInstance.getCurrentGame().getGameDate();
         com.rndmodgames.futtoboru.engine.training.TrainingRules trainingRules = trainingContext().rules();
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
+            // TR-3a: the club's training ground today (frost cancels ball work and softens runs)
+            com.rndmodgames.futtoboru.engine.training.Fatigue.Ground ground =
+                    com.rndmodgames.futtoboru.engine.training.Fatigue.groundOn(gameInstance.random(), club,
+                            currentDate.toLocalDate());
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
                     // G-09: the day's session shifts part of the random drift toward what was trained
                     com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
                             com.rndmodgames.futtoboru.engine.training.Training.driftFor(
                                     gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate(),
-                                    trainingRules);
+                                    trainingRules, ground);
                     int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
                             gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
                             drift);

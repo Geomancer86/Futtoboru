@@ -24,6 +24,13 @@ public class TrainingWeekReport implements Serializable {
     private String special;
     /** TR-2t: the plan template id the week was trained to, or null. */
     private String template;
+    /** TR-3a: the squad's mean fatigue at the week's close (0..100), or null (older saves). */
+    private Float fatigue;
+    /** TR-3a: the squad's mean sharpness (match fitness capped by the work done) at the week's close, or null. */
+    private Float edge;
+    /** TR-3a: days this week the ground was frozen / heavy and wet at the club's training ground (null = none). */
+    private Integer frostDays;
+    private Integer heavyDays;
 
     public TrainingWeekReport() {
     }
@@ -87,6 +94,38 @@ public class TrainingWeekReport implements Serializable {
 
     public void setSpecial(String special) {
         this.special = special;
+    }
+
+    public Float getFatigue() {
+        return fatigue;
+    }
+
+    public void setFatigue(Float fatigue) {
+        this.fatigue = fatigue;
+    }
+
+    public Float getEdge() {
+        return edge;
+    }
+
+    public void setEdge(Float edge) {
+        this.edge = edge;
+    }
+
+    public int getFrostDays() {
+        return frostDays != null ? frostDays : 0;
+    }
+
+    public int getHeavyDays() {
+        return heavyDays != null ? heavyDays : 0;
+    }
+
+    public void addFrostDay() {
+        frostDays = getFrostDays() + 1;
+    }
+
+    public void addHeavyDay() {
+        heavyDays = getHeavyDays() + 1;
     }
 
     public void addSession() {

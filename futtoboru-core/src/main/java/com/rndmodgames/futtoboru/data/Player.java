@@ -275,6 +275,20 @@ public class Player implements Serializable {
     /** RES-02: the day of his last match, first or second eleven (match fitness, minutes); optional in saves. */
     private java.time.LocalDateTime lastGameOn;
 
+    /**
+     * TR-3a: his hidden fatigue, 0..100 (hard days, runs and matches build it, rest drains it; {@code engine.training.Fatigue});
+     * null until a day counted him (the settled start value then). Optional in saves. A Double (the Float getters are attributes).
+     */
+    private Double fatigue;
+
+    public Double getFatigue() {
+        return fatigue;
+    }
+
+    public void setFatigue(Double fatigue) {
+        this.fatigue = fatigue;
+    }
+
     public java.time.LocalDateTime getLastGameOn() {
         return lastGameOn;
     }
