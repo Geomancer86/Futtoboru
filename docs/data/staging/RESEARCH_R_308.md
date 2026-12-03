@@ -29,3 +29,8 @@ Not checked against clubs.json in this lane; run a real alias check before writi
 1. Club records for champions and cup winners of the 25 countries 2018-22 after an alias check.
 2. Euro 2020 qualifying scorers and dates; 2022 World Cup qualifying (UEFA) non-British groups.
 3. Champions and cup winners 2010-14.
+
+## Fold (R-308, 2026-12-03)
+- `incoming/R-308/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 210 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
