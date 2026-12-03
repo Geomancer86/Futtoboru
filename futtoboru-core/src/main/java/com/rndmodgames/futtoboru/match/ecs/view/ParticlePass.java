@@ -2,6 +2,7 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
 import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
@@ -20,6 +21,12 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * <p>Module {@code particles}: off (and at low quality) nothing is spawned or drawn; {@code cap} is the live ring size
  * (at most {@link #POOL}), {@code reserve} the slots breath may not take, {@code density} scales every burst. Drawn
  * after the actors and under the rain, the near crowd, the fog and the dusk grade (so dusk darkens the mud too).
+ *
+ * <p>C-06 (schema 2 emitters): a particle may be textured from the runtime atlas ({@link VfxCatalog.Look}), blended
+ * additively, ramp its colour, alpha and size over its life, spin, and leave ghost trails: every one of these is a
+ * function of the particle's age (view time minus birth) and its own seed draws, so replay scrubbing keeps working.
+ * Particles whose emitter is {@code emissive} are not drawn here but by {@link Emissive}, after the dusk grade. A
+ * schema-1 emitter takes exactly the old path (same random draws, same square, same fade).
  */
 public final class ParticlePass extends EntitySystem implements DrawPass {
 
@@ -42,10 +49,13 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     private final byte[] emitter = new byte[POOL];
     private final boolean[] ambient = new boolean[POOL];
     private final double[] born = new double[POOL];
+    private final float[] phase = new float[POOL];
     private int head;
     private int cap;
     private int alive;
     private int aliveAmbient;
+    private int aliveAdditive;
+    private int aliveEmissive;
     private int drawn;
     private long spawned;
     private long rng;
@@ -64,7 +74,7 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     @Override
     public void draw(FrameContext frame) {
         update();
-        if (view.draws() && alive > 0) {
+        if (view.draws() && alive > aliveEmissive) {
             render();
         }
     }
@@ -139,6 +149,9 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
                 stop[p] = (float) Math.min(life[p], land);
             }
             emitter[p] = (byte) e.index;
+            if (e.spin != 0) {
+                phase[p] = (float) next();
+            }
             ambient[p] = e.ambient;
             born[p] = events.born(s);
             spawned++;
@@ -151,12 +164,20 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     private void count(double now) {
         alive = 0;
         aliveAmbient = 0;
+        aliveAdditive = 0;
+        aliveEmissive = 0;
         for (int p = 0; p < cap; p++) {
             double age = now - born[p];
             if (age >= 0 && age < life[p]) {
                 alive++;
                 if (ambient[p]) {
                     aliveAmbient++;
+                }
+                VfxCatalog.Emitter e = catalog.emitter(emitter[p]);
+                if (e.emissive) {
+                    aliveEmissive++;
+                } else if (e.additive) {
+                    aliveAdditive++;
                 }
             }
         }
@@ -189,38 +210,117 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
         out[0] = (float) (x0[p] + vx[p] * d);
         out[1] = (float) (y0[p] + vy[p] * d);
         out[2] = (float) Math.max(0, z0[p] + vz[p] * t - 0.5 * e.gravity * t * t);
-        out[3] = (float) (size[p] + e.grow * age);
+        double sz = size[p] + e.grow * age;
+        if (e.sizeRamp) {
+            sz *= lerp(e.size0, e.size1, Math.min(1, Math.max(0, age / life[p])));
+        }
+        out[3] = (float) sz;
     }
 
     private final float[] pos = new float[4];
 
     private void render() {
-        ViewCamera cam = view.viewCamera();
-        TextureRegion white = view.art().white();
         Batch batch = view.batch();
-        double now = view.viewSeconds();
-        drawn = 0;
         batch.begin();
+        drawn = 0;
+        drawSet(batch, false, false);
+        if (aliveAdditive > 0) {
+            batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
+            drawSet(batch, false, true);
+            batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
+        }
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** The emissive half ({@link Emissive}): normal blend first, then additive, one blend switch each way. */
+    private void renderEmissive() {
+        Batch batch = view.batch();
+        batch.begin();
+        drawSet(batch, true, false);
+        batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
+        drawSet(batch, true, true);
+        batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** Draws the live particles whose emitter has this {@code emissive} and {@code additive} setting. */
+    private void drawSet(Batch batch, boolean emissive, boolean additive) {
+        ViewCamera cam = view.viewCamera();
+        ViewArt art = view.art();
+        double now = view.viewSeconds();
         for (int p = 0; p < cap; p++) {
             double age = now - born[p];
             if (age < 0 || age >= life[p]) {
                 continue;
             }
-            at(p, now, pos);
             VfxCatalog.Emitter e = catalog.emitter(emitter[p]);
-            float px = (float) Math.max(1, Math.round(pos[3] * cam.scale(pos[1])));
-            float sx = (float) Math.round(cam.screenX(pos[0], pos[1]) - px / 2);
-            float sy = (float) Math.round(cam.screenY(pos[1], pos[2]));
-            if (sx + px < 0 || sx > cam.orthoWidth() || sy + px < 0 || sy > cam.orthoHeight()) {
+            if (e.emissive != emissive || e.additive != additive) {
                 continue;
             }
-            float fade = (float) (1 - age / life[p]);
-            ViewColors.set(batch, e.rgb, e.alpha * Math.min(1f, fade * 1.6f));
-            batch.draw(white, sx, sy, px, px);
+            float u = (float) Math.min(1, age / life[p]);
+            int rgb = e.rgb0 == e.rgb1 ? e.rgb0 : ArtMath.mix(e.rgb0, e.rgb1, u);
+            float alpha = e.alphaRamp ? (float) lerp(e.alpha0, e.alpha1, u) : e.alpha * Math.min(1f, (1 - u) * 1.6f);
+            TextureRegion region = e.look == VfxCatalog.Look.SQUARE ? art.white() : art.look(e.look);
+            for (int g = 0; g <= e.ghosts; g++) {
+                double t = now - g * e.ghostDt;
+                if (t < born[p]) {
+                    break;
+                }
+                float fade = g == 0 ? 1f : (1f - g / (float) (e.ghosts + 1)) * 0.6f;
+                drawOne(batch, cam, region, e, p, t, rgb, alpha * fade, g == 0 ? 1f : 1f - 0.12f * g, g == 0);
+            }
+        }
+    }
+
+    private void drawOne(Batch batch, ViewCamera cam, TextureRegion region, VfxCatalog.Emitter e, int p, double t,
+            int rgb, float alpha, float shrink, boolean count) {
+        at(p, t, pos);
+        float px = (float) Math.max(1, Math.round(pos[3] * shrink * cam.scale(pos[1])));
+        float py = e.look == VfxCatalog.Look.SQUARE ? px
+                : Math.max(1, Math.round(px * region.getRegionHeight() / (float) region.getRegionWidth()));
+        float sx = (float) Math.round(cam.screenX(pos[0], pos[1]) - px / 2);
+        float sy = (float) Math.round(cam.screenY(pos[1], pos[2]));
+        if (sx + px < 0 || sx > cam.orthoWidth() || sy + px < 0 || sy > cam.orthoHeight()) {
+            return;
+        }
+        ViewColors.set(batch, rgb, alpha);
+        if (e.spin != 0) {
+            batch.draw(region, sx, sy, px / 2, py / 2, px, py, 1f, 1f, (float) Math.toDegrees(turn(p, t, e)));
+        } else {
+            batch.draw(region, sx, sy, px, py);
+        }
+        if (count) {
             drawn++;
         }
-        ViewColors.white(batch);
-        batch.end();
+    }
+
+    /** Rotation of particle {@code p} at view time {@code t}, radians: its own phase plus spin times age, either way. */
+    double turn(int p, double t, VfxCatalog.Emitter e) {
+        return (phase[p] < 0.5f ? 1 : -1) * e.spin * (t - born[p]) + phase[p] * 2 * Math.PI;
+    }
+
+    /**
+     * C-06: the emissive layer. Drawn after the dusk grade (flames, sparks, lit things the grade must not dim); the
+     * particles are the pool of the {@link ParticlePass} it was made with, which also spawns them.
+     */
+    public static final class Emissive extends EntitySystem implements DrawPass {
+        private final ViewFrame view;
+        private final ParticlePass pool;
+
+        public Emissive(ViewFrame view, ParticlePass pool) {
+            super(SystemPriority.DRAW_EMISSIVE);
+            this.view = view;
+            this.pool = pool;
+        }
+
+        @Override
+        public void draw(FrameContext frame) {
+            if (view.draws() && pool.aliveEmissive > 0) {
+                pool.renderEmissive();
+            }
+        }
     }
 
     // ---- headless reading (tests) ----------------------------------------------------------------------------------
@@ -228,6 +328,21 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     /** Particles alive at the last update. */
     public int alive() {
         return alive;
+    }
+
+    /** Live particles of additive emitters (not counting emissive ones). */
+    public int aliveAdditive() {
+        return aliveAdditive;
+    }
+
+    /** Live particles of emissive emitters (drawn by {@link Emissive}). */
+    public int aliveEmissive() {
+        return aliveEmissive;
+    }
+
+    /** Rotation phase of slot {@code p} in [0, 1) (0 for an emitter that does not spin). */
+    float phase(int p) {
+        return phase[p];
     }
 
     /** Breath clouds alive at the last update. */

@@ -382,6 +382,16 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 dir = IndexActorSprites.direction(trainerPlace.heading);
             }
         }
+        HalfTimeScene half = view.halfTime();
+        if (half != null && clip == null && half.trainer(team, x, y, trainerPlace)) {
+            // ANIM-05: the trainers come on to their side at half time
+            x = trainerPlace.x;
+            y = trainerPlace.y;
+            if (trainerPlace.vx != 0 || trainerPlace.vy != 0) {
+                anim = TrainerLife.WALK;
+                dir = IndexActorSprites.direction(trainerPlace.heading);
+            }
+        }
         trainers.draw(batch, art, view, x, y, anim, dir);
     }
 
@@ -514,6 +524,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
             }
+            if (view.halfTime() != null) {
+                view.halfTime().override(id.index, p);
+            }
             return p;
         }
         BodyComponent body = bodies.get(t.entity);
@@ -545,15 +558,19 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 p.windup = PoseCues.windup(armed.intent, armed.result == ActionCommand.RESULT_PENDING,
                         Math.sqrt(dx * dx + dy * dy));
             }
-            p.celebrate = view.moment().celebrating(body.team, body.slot, view.viewSeconds());
+            p.celebrate = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
             p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
             PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
             p.holding = poss != null && poss.held && poss.holderIndex == id.index;
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            view.celebration().override(id.index, p);
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
+            }
+            if (view.halfTime() != null) {
+                view.halfTime().override(id.index, p);
             }
         } else if (ball != null) {
             p.vx = ball.vx;
@@ -575,6 +592,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
+            }
+            if (view.halfTime() != null) {
+                view.halfTime().override(id.index, p);
             }
         }
         return p;

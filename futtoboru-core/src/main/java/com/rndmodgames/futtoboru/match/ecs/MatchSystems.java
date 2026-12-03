@@ -154,10 +154,11 @@ public final class MatchSystems {
         world.addDrawPass(new StandsPass.Near(frame));
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));
-        world.addDrawPass(new ParticlePass(frame));
+        ParticlePass particles = world.addDrawPass(new ParticlePass(frame));
         world.addDrawPass(new FogPass(frame));
         world.addDrawPass(new LightPass(frame));
         world.addDrawPass(new FlashPass(frame));
+        world.addDrawPass(new ParticlePass.Emissive(frame, particles));
     }
 
     /**

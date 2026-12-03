@@ -58,9 +58,11 @@ public final class OfficialsCard {
 
     /** a label and an official's entry on one row of {@code table} */
     public static void addRow(VisTable table, String label, Official o, Club observer, Map<String, Integer> seen) {
+        // UX-SWEEP: the label wraps in its column, so "Preston North End's umpire" is never cut short
         VisLabel l = CompetitionUi.dim(label);
-        l.setEllipsis(true);
-        table.add(l).left().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+        l.setWrap(true);
+        l.setAlignment(com.badlogic.gdx.utils.Align.topLeft);
+        table.add(l).left().top().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         table.add(entry(o, MatchOfficials.eyeView(o, observer, seen))).left().padTop(UiTheme.space("xxs")).row();
     }
 

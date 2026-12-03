@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 
 /**
  * FRAME band, after interpolation: the side-on camera follows the interpolated ball ({@link ViewCamera#follow}, real
@@ -53,7 +54,11 @@ public final class CameraPass extends EntitySystem implements DrawPass {
         CameraShake shake = view.shake();
         shake.update(viewDt);
         if (view.draws()) {
-            projection.setToOrtho2D(shake.pixelX(), shake.pixelY(), (float) camera.orthoWidth(),
+            // module camera_fx: the player's shake switch, and the shake knob scales the kick (0 = a still frame)
+            GraphicsQuality q = view.quality();
+            float k = q.on("camera_fx") ? q.knob("camera_fx", "shake") : 0f;
+            projection.setToOrtho2D(Math.round(shake.pixelX() * k), Math.round(shake.pixelY() * k),
+                    (float) camera.orthoWidth(),
                     (float) camera.orthoHeight());
             view.batch().setProjectionMatrix(projection);
         }

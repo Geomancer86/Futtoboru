@@ -81,6 +81,8 @@ public final class ViewFrame implements FrameContext {
     static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private HalfTimeScene halfTime;
+    private final GoalCelebration celebration;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -89,6 +91,7 @@ public final class ViewFrame implements FrameContext {
             throw new IllegalArgumentException("quality is required");
         }
         this.quality = quality;
+        this.celebration = new GoalCelebration(moment);
     }
 
     /** Starts a frame: real frame time (not counted while paused), interpolation share, current tick. */
@@ -150,6 +153,20 @@ public final class ViewFrame implements FrameContext {
 
     void setOutro(PostMatchScene outro) {
         this.outro = outro;
+    }
+
+    /** ANIM-05: the half-time scene being drawn, or null. */
+    public HalfTimeScene halfTime() {
+        return halfTime;
+    }
+
+    void setHalfTime(HalfTimeScene halfTime) {
+        this.halfTime = halfTime;
+    }
+
+    /** ANIM-05: the scorer's hand-shaking team-mates (view state read from the goal moment). */
+    public GoalCelebration celebration() {
+        return celebration;
     }
 
     public boolean paused() {

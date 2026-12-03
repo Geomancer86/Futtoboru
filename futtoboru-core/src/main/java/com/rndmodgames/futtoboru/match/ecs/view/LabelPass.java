@@ -12,12 +12,16 @@ import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 
 /**
  * LABELS band, after the actors and the dusk grade (C-14): the ball carrier's surname as a small pixel label above him, and, for the man under
  * the pointer ({@link ViewFrame#setPointer}), his name and position. Names come from {@link ViewFrame#names()}; with
  * none set (headless, the debug viewer) the pass does nothing. Reads interpolated positions and the body's team and
  * slot, writes nothing in the simulation. {@link #carrierLabel()} and {@link #hoverLabel()} expose the choice.
+ * ECS-REF-NAMES: the officials are named the same way (every man in {@link Mode#ALL}, the one under the pointer in
+ * every mode), an umpire's label edged in his club's colour, the referee's in a neutral grey
+ * ({@link #officialLabel(int)}).
  */
 public final class LabelPass extends EntitySystem implements DrawPass {
 
@@ -53,6 +57,8 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private static final int GAP = 3;
     /** the ball's drawn size, metres (as {@code ActorPass}) */
     private static final double BALL_DRAWN_M = 0.6;
+    /** ECS-REF-NAMES: the referee's label edge, neutral */
+    private static final int REFEREE_EDGE = 0x5A5048;
 
     private final ViewFrame view;
     private final InterpolationPass interpolation;
@@ -66,6 +72,11 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private double[] high = new double[32];
     private int[] teams = new int[32];
     private int[] slots = new int[32];
+    /** ECS-REF-NAMES: -1 for a player, else the official order (0 referee, 1 home umpire, 2 away umpire) */
+    private int[] officialOf = new int[32];
+    private final ComponentMapper<OfficialComponent> officials = ComponentMapper.getFor(OfficialComponent.class);
+    private final String[] officialLabels = new String[3];
+    private int players;
     private int count;
     private String carrierLabel;
     private String hoverLabel;
@@ -85,6 +96,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         carrier = -1;
         hover = -1;
         ballOutline();
+        Arrays.fill(officialLabels, null);
         ActorLabels.Names names = view.names();
         if (names == null) {
             return;
@@ -92,14 +104,17 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         collect();
         ViewTransform ball = ball();
         if (ball != null) {
-            carrier = ActorLabels.carrier(wx, wy, count, ball.x, ball.y, ball.z);
+            carrier = ActorLabels.carrier(wx, wy, players, ball.x, ball.y, ball.z);
         }
         hover = ActorLabels.hover(sx, sy, halfW, high, count, view.pointerX(), view.pointerY());
         if (carrier >= 0 && view.labelMode() != Mode.OFF) {
             carrierLabel = ActorLabels.text(names, teams[carrier], slots[carrier], false);
         }
         if (hover >= 0) {
-            hoverLabel = ActorLabels.text(names, teams[hover], slots[hover], true);
+            hoverLabel = text(names, hover, true);
+        }
+        for (int i = players; i < count; i++) {
+            officialLabels[officialOf[i]] = ActorLabels.officialText(names, officialOf[i], false);
         }
         Mode mode = view.labelMode();
         boolean all = mode == Mode.ALL && count > 0;
@@ -112,7 +127,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         if (all) {
             for (int i = 0; i < count; i++) {
                 if (i != hover && i != carrier) {
-                    String text = ActorLabels.text(names, teams[i], slots[i], false);
+                    String text = text(names, i, false);
                     if (text != null) {
                         label(batch, white, i, text);
                     }
@@ -158,12 +173,19 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         batch.end();
     }
 
+    /** the words over entry {@code i}: a player's, or an official's */
+    private String text(ActorLabels.Names names, int i, boolean hovered) {
+        return officialOf[i] >= 0 ? ActorLabels.officialText(names, officialOf[i], hovered)
+                : ActorLabels.text(names, teams[i], slots[i], hovered);
+    }
+
     private void label(Batch batch, TextureRegion white, int i, String text) {
         double w = PixelFont.width(text);
         float x = Math.round(sx[i] - w / 2);
         float y = Math.round(sy[i] + high[i]) + GAP;
-        // MD-02b: the side's colour as an edge round the ink box, so the label tells the side too
-        ViewColors.set(batch, view.sideColour(teams[i]), 1f);
+        // MD-02b: the side's colour as an edge round the ink box, so the label tells the side too (ECS-REF-NAMES: an
+        // umpire's edge is his club's colour, the referee's neutral)
+        ViewColors.set(batch, officialOf[i] == 0 ? REFEREE_EDGE : view.sideColour(teams[i]), 1f);
         batch.draw(white, x - 3, y - 3, (float) w + 6, PixelFont.GLYPH_H + 6);
         ViewColors.set(batch, INK, 0.85f);
         batch.draw(white, x - 2, y - 2, (float) w + 4, PixelFont.GLYPH_H + 4);
@@ -171,8 +193,8 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         PixelFont.draw(batch, white, text, x, y);
     }
 
+    /** the players first ({@link #players} of them, the only ones who carry the ball), then the officials */
     private void collect() {
-        ViewCamera cam = view.viewCamera();
         count = 0;
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
@@ -182,28 +204,43 @@ public final class LabelPass extends EntitySystem implements DrawPass {
                     || id.role == SpawnRole.CROWD_SECTION) {
                 continue;
             }
-            if (count == wx.length) {
-                int n = count * 2;
-                wx = Arrays.copyOf(wx, n);
-                wy = Arrays.copyOf(wy, n);
-                sx = Arrays.copyOf(sx, n);
-                sy = Arrays.copyOf(sy, n);
-                halfW = Arrays.copyOf(halfW, n);
-                high = Arrays.copyOf(high, n);
-                teams = Arrays.copyOf(teams, n);
-                slots = Arrays.copyOf(slots, n);
-            }
-            double scale = cam.scale(t.y);
-            wx[count] = t.x;
-            wy[count] = t.y;
-            sx[count] = cam.screenX(t.x, t.y);
-            sy[count] = cam.screenY(t.y, 0);
-            halfW[count] = HIT_HALF_WIDTH_M * scale;
-            high[count] = PERSON_HEIGHT_M * scale;
-            teams[count] = body.team.ordinal();
-            slots[count] = body.slot;
-            count++;
+            add(t, body.team.ordinal(), body.slot, -1);
         }
+        players = count;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            OfficialComponent o = officials.get(t.entity);
+            if (o != null) {
+                add(t, Math.max(0, o.club), -1, ActorLabels.officialIndex(o.isReferee(), o.club));
+            }
+        }
+    }
+
+    private void add(ViewTransform t, int team, int slot, int official) {
+        if (count == wx.length) {
+            int n = count * 2;
+            wx = Arrays.copyOf(wx, n);
+            wy = Arrays.copyOf(wy, n);
+            sx = Arrays.copyOf(sx, n);
+            sy = Arrays.copyOf(sy, n);
+            halfW = Arrays.copyOf(halfW, n);
+            high = Arrays.copyOf(high, n);
+            teams = Arrays.copyOf(teams, n);
+            slots = Arrays.copyOf(slots, n);
+            officialOf = Arrays.copyOf(officialOf, n);
+        }
+        ViewCamera cam = view.viewCamera();
+        double scale = cam.scale(t.y);
+        wx[count] = t.x;
+        wy[count] = t.y;
+        sx[count] = cam.screenX(t.x, t.y);
+        sy[count] = cam.screenY(t.y, 0);
+        halfW[count] = HIT_HALF_WIDTH_M * scale;
+        high[count] = PERSON_HEIGHT_M * scale;
+        teams[count] = team;
+        slots[count] = slot;
+        officialOf[count] = official;
+        count++;
     }
 
     private ViewTransform ball() {
@@ -225,5 +262,13 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     /** The label of the man under the pointer in the last frame, or null. */
     public String hoverLabel() {
         return hoverLabel;
+    }
+
+    /**
+     * ECS-REF-NAMES: the label of an official (0 referee, 1 home umpire, 2 away umpire) in the last frame, the words
+     * {@link Mode#ALL} writes over him; null when he is not on the pitch or has no name.
+     */
+    public String officialLabel(int official) {
+        return official < 0 || official >= officialLabels.length ? null : officialLabels[official];
     }
 }

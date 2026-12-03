@@ -1,0 +1,78 @@
+// Futtoboru Windows Soak (2026-12-02, producer: "we are wasting executor power"): keeps the Windows agent TOSHIBA busy
+// between the develop builds of "Futtoboru Windows". Job "Futtoboru Windows Soak", Pipeline script from SCM, script path
+// "Jenkinsfile.windows-soak". Every run soaks develop with NEW seeds (the first seed moves with the build number), so the
+// box hunts invariant breaks around the clock instead of idling. Same SoakTests as Jenkinsfile.soak (tag "soak",
+// profile -Psoak), which stays the by-hand pre-release soak on EXECUTOR_BACKUP.
+// Red: the build description and target/soak-report.txt (archived) name the first failing seed; replay it anywhere with
+// ./mvnw test -Psoak -pl futtoboru-core -am -Dsoak.seeds=1 -Dsoak.firstSeed=<seed> -Dsoak.seasons=<seasons>
+pipeline {
+
+    agent {
+        label 'TOSHIBA'
+    }
+
+    parameters {
+        string(name: 'BUILD_BRANCH', defaultValue: 'develop', description: 'Branch to soak')
+        string(name: 'SOAK_SEEDS', defaultValue: '6', description: 'Seeds per run (the first seed = 100000 + build number x seeds)')
+        string(name: 'SOAK_SEASONS', defaultValue: '3', description: 'Seasons played per seed')
+        string(name: 'AUTOTEST_SEEDS', defaultValue: '1', description: 'A-01 PlayerBot long scenario: seeds')
+        string(name: 'AUTOTEST_SEASONS', defaultValue: '3', description: 'A-01 PlayerBot long scenario: seasons per seed')
+    }
+
+    tools {
+        jdk 'OpenJDK 17'
+    }
+
+    // fires every 20 min; disableConcurrentBuilds keeps one run going and at most one waiting, so runs go back to back.
+    // The 1-executor agent alternates them with "Futtoboru Windows" builds, which never wait more than one soak run.
+    triggers {
+        cron('H/20 * * * *')
+    }
+
+    options {
+        buildDiscarder(logRotator(numToKeepStr: '60', artifactNumToKeepStr: '20'))
+        timeout(time: 75, unit: 'MINUTES')
+        timestamps()
+        disableConcurrentBuilds()
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout([
+                    $class: 'GitSCM',
+                    branches: [[name: "*/${params.BUILD_BRANCH}"]],
+                    extensions: [[$class: 'CleanBeforeCheckout']],
+                    userRemoteConfigs: [[
+                        credentialsId: 'GITHUB_GEOMANCER86',
+                        url: 'https://github.com/Geomancer86/Futtoboru.git'
+                    ]]
+                ])
+                script {
+                    env.GIT_COMMIT_SHORT = bat(script: '@git rev-parse --short HEAD', returnStdout: true).trim()
+                    env.FIRST_SEED = "${100000 + Integer.parseInt(env.BUILD_NUMBER) * Integer.parseInt(params.SOAK_SEEDS)}"
+                    currentBuild.displayName = "#${env.BUILD_NUMBER} soak ${params.BUILD_BRANCH} @ ${env.GIT_COMMIT_SHORT} seeds ${env.FIRST_SEED}+${params.SOAK_SEEDS}"
+                }
+            }
+        }
+
+        stage('Soak') {
+            steps {
+                // the soak needs the core module and its test classes only; the desktop module is not built
+                bat 'mvnw.cmd -B -ntp test -Psoak -pl futtoboru-core -am -Dsoak.seeds=%SOAK_SEEDS% -Dsoak.seasons=%SOAK_SEASONS% -Dsoak.firstSeed=%FIRST_SEED% -Dautotest.long.seeds=%AUTOTEST_SEEDS% -Dautotest.long.seasons=%AUTOTEST_SEASONS%'
+            }
+        }
+    }
+
+    post {
+        always {
+            junit testResults: '**/target/surefire-reports/TEST-*.xml', allowEmptyResults: true
+            archiveArtifacts artifacts: 'futtoboru-core/target/soak-report.txt, futtoboru-core/target/autotest/*.md', allowEmptyArchive: true
+            script {
+                if (fileExists('futtoboru-core/target/soak-report.txt')) {
+                    currentBuild.description = readFile('futtoboru-core/target/soak-report.txt').readLines()[0]
+                }
+            }
+        }
+    }
+}
