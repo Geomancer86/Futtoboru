@@ -364,6 +364,45 @@ class SpriteViewerTest {
         assertTrue(fullFigures < 9000, "draw count bounded: " + fullFigures);
     }
 
+    @Test
+    void crowdRowsGrowWithTheGateEndsFillFirstAndFallbackCapacityCaps() {
+        MatchWorld w = bodiesWorld();
+        MatchViewer v = viewer(w, null, ActorSprites.NONE);
+        double hl = v.view().pitch().halfLength();
+        double hw = v.view().pitch().halfWidth();
+        CrowdPass far = w.engine().getSystem(CrowdPass.class);
+        v.view().setCrowdCapacity(10000);
+        v.view().setCrowdSize(10000);
+        v.frame(1.0 / 60);
+        double deepest = 0;
+        for (int i = 0; i < far.figures(); i++) {
+            if (Math.abs(far.figureY(i)) < hw && Math.abs(far.figureX(i)) > hl) {
+                deepest = Math.max(deepest, Math.abs(far.figureX(i)) - hl);
+            }
+        }
+        assertTrue(deepest > 8, "a full end bank runs 14 rows deep: " + deepest);
+        int fullEnds = endFigures(far, hl, hw)[0];
+        v.view().setCrowdSize(2000);
+        v.frame(1.0 / 60);
+        double shallow = 0;
+        for (int i = 0; i < far.figures(); i++) {
+            if (Math.abs(far.figureY(i)) < hw && Math.abs(far.figureX(i)) > hl) {
+                shallow = Math.max(shallow, Math.abs(far.figureX(i)) - hl);
+            }
+        }
+        assertTrue(shallow < deepest, "fewer rows when the gate is thin: " + shallow);
+        assertTrue(endFigures(far, hl, hw)[0] < fullEnds / 3);
+        // unknown capacity: nominal 8000, so a 20000 gate is no fuller than a full ground
+        v.view().setCrowdCapacity(0);
+        v.view().setCrowdSize(8000);
+        v.frame(1.0 / 60);
+        int atNominal = far.figures();
+        v.view().setCrowdSize(20000);
+        v.frame(1.0 / 60);
+        assertEquals(atNominal, far.figures() > 0 ? far.figures() : -1);
+        assertTrue(far.figures() > 0 && far.figures() < 9000);
+    }
+
     private static int[] endFigures(CrowdPass pass, double hl, double hw) {
         int[] n = new int[2];
         for (int i = 0; i < pass.figures(); i++) {
