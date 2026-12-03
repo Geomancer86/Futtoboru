@@ -13418,9 +13418,11 @@
     "country": "morocco",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs"
+      "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/Raja_CA"
     ],
-    "notes": "R-223: Casablanca club (Stade Mohamed V). 1989 African Cup of Champions Clubs winners, the club's first CAF title: beat MC Oran 1-0 at home (Diagne 50') and lost 0-1 in Oran, then won the shoot-out 4-2; semi-final 4-2 on aggregate over Tonnerre Yaounde. Founding date not read in this batch."
+    "notes": "R-223: Casablanca club (Stade Mohamed V). 1989 African Cup of Champions Clubs winners, the club's first CAF title: beat MC Oran 1-0 at home (Diagne 50') and lost 0-1 in Oran, then won the shoot-out 4-2; semi-final 4-2 on aggregate over Tonnerre Yaounde. Founding date not read in this batch. R-275: Raja CA page: founded 20 March 1949 in the district of Derb Sultan, Casablanca (founders not named); colours green and white 'since the first matches' (the page says the founders chose green for hope and growth, unsourced); Pere Jego wanted the eagle as emblem and was coach from 1957; first Casablanca derby won 10 February 1957; home games moved to Stade Mohammed V in 1955; six consecutive league titles 1995-96 to 2000-01; CAF Champions League 1989, 1997, 1999; lost the 2013 Club World Cup final to Bayern Munich.",
+    "founded": 1949
   },
   {
     "id": "mc-oran",
@@ -13600,9 +13602,11 @@
     "country": "tunisia",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_African_Cup_of_Champions_Clubs"
+      "https://en.wikipedia.org/wiki/1991_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/Club_Africain"
     ],
-    "notes": "R-228: Tunis club (Stade El Menzah staged the home leg); African Cup of Champions Clubs winners 1991."
+    "notes": "R-228: Tunis club (Stade El Menzah staged the home leg); African Cup of Champions Clubs winners 1991. R-275: Club Africain page: founded 4 October 1920 in the Bab Jdid district of Tunis, continuing Stade Africain (a local association active 1915-1918); founders not named; red and white vertical stripes 'since its founding'; 1937 promotion to the top division; first league titles 1946-47 and 1947-48; 1960s golden era under the Italian manager Fabio Roccheggiani; 1971 Maghreb Cup Winners Cup, the first Tunisian international trophy; 1991 African Cup of Champions Clubs (7-3 aggregate v Villa SC); 1991-92 quadruple (league, cup, African Champions League, Afro-Asian Club Championship); Hammadi Agrebi Stadium, Rades, 65,000 (home since 2001; earlier Stade El Menzah).",
+    "founded": 1920
   },
   {
     "id": "wydad-ac",
@@ -13611,9 +13615,11 @@
     "country": "morocco",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_African_Cup_of_Champions_Clubs"
+      "https://en.wikipedia.org/wiki/1992_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/Wydad_AC"
     ],
-    "notes": "R-228: Casablanca club (Stade Mohamed V staged the home leg); African Cup of Champions Clubs winners 1992, their first CAF club title as printed."
+    "notes": "R-228: Casablanca club (Stade Mohamed V staged the home leg); African Cup of Champions Clubs winners 1992, their first CAF club title as printed. R-275: Wydad AC page: infobox founded 8 May 1937 by seven Moroccans of the independence movement led by haj Mohamed Benjelloun Touimi (founding place not printed; based in Casablanca); the football section was created by Benjelloun Touimi on 11 June 1939; red home kit 'since inception'. 1939-40 Botola runner-up and Supercup winner; first championship 1947-48 after 'over nine years'; 1969-70 Throne Cup; 'first team to win the Domestic Double (Botola, Throne Cup): 1978'; 1992 and 2017 CAF Champions League. Stade Mohammed V (shared with Raja).",
+    "founded": 1937
   },
   {
     "id": "esperance-de-tunis",
@@ -13622,9 +13628,11 @@
     "country": "tunisia",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs"
+      "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis"
     ],
-    "notes": "R-228: Tunis club; African Cup of Champions Clubs winners 1994, their first African title as printed."
+    "notes": "R-228: Tunis club; African Cup of Champions Clubs winners 1994, their first African title as printed. R-275: Esperance de Tunis page: founded 15 January 1919 at the Cafe de l'Esperance in the Bab Souika district of Tunis by Muhamed Zouaoui and Hedi Kallel (Othman Ben Soltan advocated it); the authorities required a French president, Louis Montassier; first colours green and white, later red and yellow (year not printed; two accounts of the switch via Chedly Zouiten differ); 1936 promotion; 1939 Tunisian Cup 4-1 v Etoile du Sahel; 1971 supporters rioted at Stade El Menzah after a lost final and the club lost its first-division right; 1993 Arab Club Champions Cup; 1994 CAF Champions League; Hammadi Agrebi Stadium 65,000. The page names two different 1936 and 1955 opponents in different sections.",
+    "founded": 1919
   },
   {
     "id": "power-dynamos-fc",
@@ -13802,9 +13810,10 @@
     "country": "nigeria",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_CAF_Cup"
+      "https://en.wikipedia.org/wiki/1992_CAF_Cup",
+      "https://en.wikipedia.org/wiki/Shooting_Stars_S.C."
     ],
-    "notes": "R-228: Nigerian club; CAF Cup winners 1992 (first title as printed)."
+    "notes": "R-228: Nigerian club; CAF Cup winners 1992 (first title as printed). R-275: Shooting Stars page: infobox 'founded 1950s (as WNDC Ibadan)' (exact date and place not printed beyond Ibadan); Western Nigeria Development Corporation; later IICC (Industrial Investment and Credit Corporation) Shooting Stars; nickname suggested by founding members Jide Johnson and Niyi Omowon; won the 1971 Nigerian FA Cup as WNDC, the first club to win it on a club basis; 1972 a founder of the Nigerian Premier League; 1976 African Cup Winners' Cup, the first Nigerian club to win an international trophy; African Cup of Champions Clubs runners-up 1984 and 1996; Premier League titles 1976, 1980, 1983, 1995, 1998; West African Club Championship 1998; relegated 2006 and 2017; Lekan Salami Stadium, 10,000 (earlier Liberty Stadium)."
   },
   {
     "id": "stella-club-d-adjame",
@@ -14744,7 +14753,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/ASEC_Mimosas"
     ],
-    "notes": "R-237: Abidjan club; finalist in 1995 and CAF Champions League winners 1998 (R-237). Robert Champroux Stadium, capacity 10,000 as printed."
+    "notes": "R-237: Abidjan club; finalist in 1995 and CAF Champions League winners 1998 (R-237). Robert Champroux Stadium, capacity 10,000 as printed. R-275: ASEC Mimosas page (R-275 read): founded 29 April 1948 by businessmen from West Africa, Lebanon and France, from the Sol-beni site in Abidjan-M'pouto (no individual founders named, no name changes printed); 1954 first professional coach, the Frenchman Guy Fabre; first Premier Division title 1963; five titles in 1970-1975; Roger Ouegnin elected president 19 November 1989; six in a row 1990-1995; 1993 Jean-Marc Guillou joins and the academy is founded; 1998 CAF Champions League; 1999 CAF Super Cup (3-1 v Esperance de Tunis); seven in a row 2000-2006; 2001 Guillou moves to KSK Beveren; 2006 link with Charlton Athletic; Stade Robert Champroux, 10,000."
   },
   {
     "id": "coritiba-foot-ball-club",
@@ -25840,9 +25849,10 @@
       }
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)",
+      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945)"
     ],
-    "notes": "R-273: founded 1945 as NK Enotnost (Odred 1948, Triglav 1961, Olimpija 1962-2005); green and white, Zeleno-beli; Bežigrad Stadium (8,211); Slovenian titles 1991-92 to 1994-95, Yugoslav Second League 1964-65 (West) and 1988-89, Slovenian Republic League 1946-47, 1952, 1961-62, 1986-87; dissolved 2005. The club claimed descent from Ilirija (1911) in the 1990s; the later club of the same name is a separate club, not staged.",
+    "notes": "R-273: founded 1945 as NK Enotnost (Odred 1948, Triglav 1961, Olimpija 1962-2005); green and white, Zeleno-beli; Bežigrad Stadium (8,211); Slovenian titles 1991-92 to 1994-95, Yugoslav Second League 1964-65 (West) and 1988-89, Slovenian Republic League 1946-47, 1952, 1961-62, 1986-87; dissolved 2005. The club claimed descent from Ilirija (1911) in the 1990s; the later club of the same name is a separate club, not staged. R-274: Founded 1945 as NK Enotnost in Ljubljana; Odred 1948-61, Triglav 1961-62 (black and white), Olimpija 1962-2005; green and white; regular member of the Yugoslav First League from the late 1960s to the late 1980s; lost the 1969-70 Yugoslav Cup final to Red Star Belgrade (3-2 on aggregate as printed); dissolved 2005; the 2005 successor NK Bezigrad (now Olimpija Ljubljana) is not legally the same club. The 1984 relegation is not printed on the page (the First League 1983-84 table in R-274 events shows Olimpija relegated). Bezigrad Stadium capacity 8,211. Founding place not printed beyond Ljubljana. PM: merged parallel-lane duplicate `nk-olimpija-ljubljana-1945`.",
     "founded": 1945
   },
   {
@@ -25907,5 +25917,451 @@
     ],
     "notes": "R-273: founded 16 August 1924 in Murska Sobota; Črno-beli; Fazanerija City Stadium (3,782); Slovenian Republic League 1969-70; Slovenian Cup 1994-95; PrvaLiga runners-up 1993-94 and 1997-98.",
     "founded": 1924
+  },
+  {
+    "id": "fc-ararat-yerevan",
+    "name": "Ararat Yerevan",
+    "fullName": "Football Club Ararat Yerevan",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ararat_Yerevan"
+    ],
+    "notes": "R-274: Infobox founding 10 May 1935, established in Yerevan by the Spartak sports society (the page gives no formal rename; it calls the side Spartak in its 1940s-50s passages); first trophy the Armenian SSR Cup 1940; promoted to the Soviet Top League 1949 (12th); mostly top flight 1965/66-91 (33 Soviet Top League seasons, 7th in 1991); runners-up 1971 and spring 1976; Soviet Top League and Soviet Cup double 1973 (Cup final v Dynamo Kyiv), Soviet Cup again 1975; Soviet First League 1965; European Cup 1974-75 quarter-final lost to Bayern Munich 1-2 on aggregate (0-2 away, 1-0 home). Hrazdan Stadium was the home ground 1971-2015; Vazgen Sargsyan Republican Stadium capacity 14,403. Colours not printed. First 100,000 of 166,385 characters read.",
+    "founded": 1935
+  },
+  {
+    "id": "neftchi-baku",
+    "name": "Neftchi Baku",
+    "fullName": "Neftçi Peşəkar Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neft%C3%A7i_PFK"
+    ],
+    "notes": "R-274: Founded 18 March 1937 as Neftyanik by oil-industry workers in Baku; first official match 24 May 1937, a 1-0 Soviet Cup win over Dinamo Yerevan (Pavel Shtyrlin 87th minute); Azerbaijani champions 1945; won the 2nd Group 1946-48 and reached the Top League 1949 (14th, relegated 1950); Top League again 1960-65; third in 1966 (coach Ahmad Alaskarov), the best Soviet result; named Neftçi from 1968; relegated 1972, back in 1976-77 after second in the Second Division 1976; ninth in 1987; 15th and relegated in 1988 (Aghasalim Mirjavadov, then Yuriy Kuznetsov); 27 seasons in the Soviet Top Division. Black and white colours. Neftçi Arena capacity 10,289 is the home since 2012-13; the Soviet-era ground is not printed. First 100,000 of 193,896 characters read; nothing printed about 1989-91.",
+    "founded": 1937,
+    "nameHistory": [
+      {
+        "name": "Neftyanik Baku",
+        "from": 1937,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neft%C3%A7i_PFK"
+        ]
+      },
+      {
+        "name": "Neftchi Baku",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neft%C3%A7i_PFK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-torpedo-kutaisi",
+    "name": "Torpedo Kutaisi",
+    "fullName": "Football Club Torpedo Kutaisi",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Torpedo_Kutaisi"
+    ],
+    "notes": "R-274: Founded 3 May 1946 as the football club of the Kutaisi Automobile Factory; Kutaisi city champions 1947; Georgian SSR champions 1949; merged with Lokomotiv Kutaisi in 1959 keeping the Torpedo name; Soviet Top League from 1962 (14 Top League seasons between 1971 and 1990 as printed); Soviet First League champions 1960 and 1961 (play-off won both years); Second League champions 1988 (one season there, 20 years in the First League); renamed FC Kutaisi 1990 to about 1993 when the Georgian Umaglesi Liga started (fourth in 1990). Records: Second League 34 played 25-7-2, First League 746 played 338-169-239, Top League 443 played 107-129-207. Ramaz Shengelia Stadium capacity 10,400 (Givi Kiladze Stadium until 2015). A separate club FC Kutaisi Torpedo founded after 2005 is not the successor. Colours not printed. First 100,000 of 136,301 characters read.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Torpedo Kutaisi",
+        "from": 1946,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Torpedo_Kutaisi"
+        ]
+      },
+      {
+        "name": "Kutaisi",
+        "from": 1990,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Torpedo_Kutaisi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-zalgiris-vilnius",
+    "name": "Zalgiris Vilnius",
+    "fullName": "Futbolo klubas Žalgiris Vilnius",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+    ],
+    "notes": "R-274: Infobox founding 16 May 1947 (the text says thought to have been founded in 1947 after the move from Kaunas to Vilnius); Dinamo Vilnius 1947, Spartakas Vilnius 1948, Žalgiris from 1962, Žalgiris-EBSW 1993, FK Žalgiris 1995, VMFD Žalgiris 2009, FK Žalgiris 2015; promoted to the top tier 1952 and last in 1953; Soviet Top League: 5th 1983 (the best of Lithuanian football then), 9th 1984, 3rd 1987 (most successful), 5th 1988, 4th 1989; won the 1987 Summer Universiade football tournament; played one game of 1990 then withdrew after Lithuania declared independence (11 March 1990) and joined the Baltic League; A Lyga 1990 third, first A Lyga title and cup double in the following season as printed (1991 retained by one point over Panerys; Lietuvos Makabi won the 1991 cup final 1-0). Green and white from the 1980s. Former ground Žalgiris Stadium capacity 15,029; today LFF Stadium 5,067, opened 2004. First 100,000 of 240,441 characters read.",
+    "founded": 1947,
+    "nameHistory": [
+      {
+        "name": "Dinamo Vilnius",
+        "from": 1947,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+        ]
+      },
+      {
+        "name": "Spartakas Vilnius",
+        "from": 1948,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+        ]
+      },
+      {
+        "name": "Zalgiris Vilnius",
+        "from": 1962,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-pakhtakor-tashkent",
+    "name": "Pakhtakor Tashkent",
+    "fullName": "Football Club Pakhtakor Tashkent",
+    "country": "uzbekistan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pakhtakor_Tashkent"
+    ],
+    "notes": "R-274: Infobox founding 8 April 1956 (place beyond Tashkent, former names and colours not printed); formed within about three months with a Moscow trainer recruiting Tashkent players; Soviet Top League from 1959, 6th in 1962; lost the 1968 Soviet Cup final 0-1 to Torpedo Moscow (the only Central Asian club in a Soviet Cup final); 22 top-flight seasons (212 wins, 211 draws, 299 losses), best finish 6th in 1962 and 1982; back in the Top League 11 August 1979, when the plane to play Dinamo Minsk collided in mid-air over Dniprodzerzhynsk, 178 people on both planes died, 17 Pakhtakor players and staff; each Top League club gave three players and Pakhtakor was barred from relegation for three seasons; six years in the First League after 1984. Pakhtakor Central Stadium capacity 35,000 (infobox), built 1956 with 55,000 seats, cut by the 2009 reconstruction. First 100,000 of 214,294 characters read.",
+    "founded": 1956
+  },
+  {
+    "id": "fc-kairat",
+    "name": "Kairat",
+    "fullName": "Football Club Kairat",
+    "country": "kazakhstan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kairat"
+    ],
+    "notes": "R-274: Founded 1954 as Lokomotiv Alma-Ata on the basis of Dinamo Alma-Ata; Urozhay 1955; Kairat from 1956 (name chosen by a plenary vote on 18 June 1956); yellow and black stripes, nicknamed Sary-Qaralar; Soviet Top League debut 1960 (18th), the only Kazakh SSR club there, 24 top-flight seasons as printed; relegated 1964, 1969, 1974, 1982 and 1988; best finish 7th in 1986; Soviet First League 1976 and 1983; Soviet Cup semi-final 1963; USSR Federation Cup 1988 (4-1 over Neftchi Baku in Kishinev); European Railworks Cup 1971 (2-1 over Rapid Bucharest, called the first Soviet team to win a European tournament); the nickname Kairat Concrete for its defence. Almaty Central Stadium capacity 23,804, commissioned 1958, first official match there 10 April 1960. First 100,000 of 178,732 characters read.",
+    "founded": 1954,
+    "nameHistory": [
+      {
+        "name": "Lokomotiv Alma-Ata",
+        "from": 1954,
+        "to": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kairat"
+        ]
+      },
+      {
+        "name": "Urozhay Alma-Ata",
+        "from": 1955,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kairat"
+        ]
+      },
+      {
+        "name": "Kairat Alma-Ata",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Kairat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-sarajevo",
+    "name": "Sarajevo",
+    "fullName": "Fudbalski klub Sarajevo",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sarajevo"
+    ],
+    "notes": "R-274: Founded 24 October 1946 at a meeting in the main hall of the FIS building, from a merger of Udarnik and Sloboda; names FD Torpedo 1946, FD Sarajevo from 5 October 1947, Sports Society of Metalworkers Sarajevo about 1948, FK Sarajevo from 20 May 1949; maroon and white from the summer of 1962 (originally sky blue and white); first Yugoslav First League season 1948-49; Yugoslav champions 1966-67 (first Bosnian champions, ending eight seasons of Serbian dominance) and 1984-85; runners-up 1964-65 and 1979-80; Yugoslav Cup finals lost 1966-67 (Hajduk) and 1982-83 (3-2 to Dinamo Zagreb); 1967-68 European Cup lost 2-1 on aggregate to Manchester United; Safet Susic and Predrag Pasic in the late 1970s-80s; lost to Kuusysi Lahti in the 1985-86 European Cup; 1991-92 season abandoned. Asim Ferhatovic Hase Stadium (Kosevo) capacity 34,700, opened 1947. First 100,000 of 299,006 characters read.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "FD Torpedo Sarajevo",
+        "from": 1946,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sarajevo"
+        ]
+      },
+      {
+        "name": "FD Sarajevo",
+        "from": 1947,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sarajevo"
+        ]
+      },
+      {
+        "name": "Sportsko drustvo metalaca Sarajevo",
+        "from": 1948,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sarajevo"
+        ]
+      },
+      {
+        "name": "FK Sarajevo",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sarajevo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-zeljeznicar-sarajevo",
+    "name": "Željezničar",
+    "fullName": "Fudbalski klub Željezničar Sarajevo",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_%C5%BDeljezni%C4%8Dar_Sarajevo"
+    ],
+    "notes": "R-274: Infobox founding 19 September 1921, established by railway workers in Sarajevo (founding place and the years of the early names RSD Zeljeznicar and FK Zeljeznicar not printed; NK from 1993, FK officially since 2000); first official match a 1-5 defeat to SASK Napredak on 17 September 1921 as printed; blue (railway workers), white away kit; won the Bosnian republic championship 1946 and entered the Yugoslav top flight; relegated four times, last in 1976-77; 1964 Planinic match-fixing affair cost six points; Yugoslav champions 1971-72 and UEFA Cup quarter-final 1971-72 as printed; lost the 1980-81 Cup final 2-3 to Velez Mostar in Belgrade; UEFA Cup semi-final 1984-85 lost 4-3 on aggregate to Videoton; grounds Egzercir, Pofalici (1932), 6th April, Skenderija, Grbavica, Kosevo 1968; Grbavica opened 13 September 1951, capacity 13,057; last completed Yugoslav league match a 1-6 loss to Partizan on 29 March 1992, the 5 April 1992 match v Rad abandoned because of gunfire. First 100,000 of 216,820 characters read.",
+    "founded": 1921
+  },
+  {
+    "id": "fk-velez-mostar",
+    "name": "Velež Mostar",
+    "fullName": "Fudbalski klub Velež Mostar",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Vele%C5%BE_Mostar"
+    ],
+    "notes": "R-274: Founded 26 June 1922 in Sjeverni logor, a suburb of Mostar, as RSD (workers' sports society) on an initiative led by Gojko Vukovic, named after Mount Velez (year of the rename not printed); first kits black and white, later red; banned within two days in 1940 after a protest against the government; 77 footballers died in the war and nine players received the Order of the People's Hero; Bijeli Brijeg completed in the late 1950s (first match 7 September 1958, 2-1 v Zeljeznicar); first top-flight season 1952-53 (relegated), back 1955-56 and never relegated again in the Yugoslav era; Cup final 1957-58 lost 0-4 to Red Star (first Bosnian finalist); second in the league 1972-73 and 1986-87; UEFA Cup quarter-final 1974-75 (beat Derby County, lost to Twente); Yugoslav Cup winners 1980-81 (3-2 v Zeljeznicar) and 1985-86 (3-1 v Dinamo Zagreb), runners-up 1988-89; last game at Bijeli Brijeg in March 1992 (2-0 v Zemun) as the siege of Mostar began. Bijeli Brijeg capacity 9,000 as listed. First 100,000 of 225,643 characters read.",
+    "founded": 1922
+  },
+  {
+    "id": "fk-vardar",
+    "name": "Vardar",
+    "fullName": "Fudbalski klub Vardar Skopje",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Vardar"
+    ],
+    "notes": "R-274: The page says SK Vardar was established in 1911 (place not printed; fused with the newly established Gragjanski SK, year not printed); FK Vardar formed on 22 July 1947 (infobox re-establishment date) in the hall of the cinema Vardar from the merger of Pobeda (1919) and Makedonija (1922), Makedonija having finished eighth in the first Federal League season; nicknamed the Red-Blacks (the fusion assembly first chose blue, later red and white; red and black came back after the 1963 Skopje earthquake when Milan sent equipment); Yugoslav Cup winners 1960-61 (2-1 v Varteks), its first major trophy; 1985-86 league ended in controversy (final-week results voided, title given to Red Star); 1986-87 Vardar won the league after a six-point deduction was applied to other clubs but the deduction was overruled and the title went to Partizan (UEFA recognised Vardar); 33 seasons in the Federal top flight 1947-92 as printed. National Arena Todor Proeski capacity printed as 33,011 (infobox) and 36,011 (text). First 100,000 of 148,304 characters read.",
+    "founded": 1947
+  },
+  {
+    "id": "fk-borac-banja-luka",
+    "name": "Borac Banja Luka",
+    "fullName": "Fudbalski klub Borac Banja Luka",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Borac_Banja_Luka"
+    ],
+    "notes": "R-274: Founded 4 July 1926 as Radnicki sportski klub Borac (Labour Sports Club Borac) in Banja Luka (founding place not printed), renamed FK Borac Banja Luka in 1945; red and blue with white socks; replaced SK Krajisnik as the city's main club after 1945, Yugoslav Second League 1948; first First League season 1961-62 (relegated at once), top flight 1970-71 for four seasons; lost the 1974 Cup final to Hajduk Split; 1975-76 Cup Winners' Cup beat US Rumelange 9-0 at home (record European win), lost to Anderlecht 1-3 on aggregate; Yugoslav Cup winners 1987-88 (1-0 v Red Star, Senad Lupic 60th minute, JNA Stadium Belgrade, 11 May 1988, coach Husnija Fazlic); Mitropa Cup 1992 in Foggia (1-1, 5-3 on penalties v BVSC Budapest); best league finish 4th in 1992. Banja Luka City Stadium capacity 10,030, opened 5 September 1937. First 100,000 of 233,930 characters read.",
+    "founded": 1926
+  },
+  {
+    "id": "fk-sloboda-tuzla",
+    "name": "Sloboda Tuzla",
+    "fullName": "Fudbalski klub Sloboda Tuzla",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sloboda_Tuzla"
+    ],
+    "notes": "R-274: Infobox founding 30 November 1919 in Tuzla (the history says formed in late October 1919 and initiated by the Tuzla party branch) as part of the labour sport society Gorki, banned in 1924 under the Obznana decree; the labour society Sloboda formed 20 November 1927 and its sports section became RSK Sloboda in early 1928, treated by the page as a continuation; nickname Red-and-blacks (colours not named); Yugoslav Second League winners 1958-59; third in the First League 1976-77 and the 1977-78 UEFA Cup (lost to Las Palmas 4-8 on aggregate, 0-5 away, 4-3 home); Cup runners-up 1970-71 (details not printed); Yugoslav League Cup winners 1971-72, runners-up 1972-73; played the 1991-92 season and left with three other clubs when the war broke out. Stadion Tusanj capacity 7,200, 1957. First 100,000 of 138,710 characters read.",
+    "founded": 1919
+  },
+  {
+    "id": "fk-radnicki-nis",
+    "name": "Radnički Niš",
+    "fullName": "Fudbalski klub Radnički Niš",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1"
+    ],
+    "notes": "R-274: Founded 24 April 1923 (the page says in the Kingdom of Serbs, Croats and Slovenes, city not printed; the badge shows the Nis Fortress) by, among others, the communist activist Milos Markovic; Gradanski (Gradanski Nis in the 1936 championship) after the 1929 dictatorship, original name restored at the end of that season; inactive from 1941, resumed 1945; green and white; first First League season 1962 (nickname Real sa Nisave from 1962), 29 First League seasons including third place in 1980 and 1981; Balkans Cup winners 1975, final lost 1989 to OFI; 1980-81 UEFA Cup round of sixteen lost to AZ Alkmaar and semi-final in 1981-82 (as printed); relegated in 1985 after 23 continuous top-flight seasons and promoted in 1986. Cair Stadium finished 1963 (40,000 then), capacity now 18,151. First 100,000 of 236,361 characters read.",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Gradanski Nis",
+        "from": 1929,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1"
+        ]
+      },
+      {
+        "name": "Radnicki Nis",
+        "from": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-zimbru-chisinau",
+    "name": "Zimbru Chișinău",
+    "fullName": "Fotbal Club Zimbru Chișinău",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Zimbru_Chi%C8%99in%C4%83u"
+    ],
+    "notes": "R-274: Founded 16 May 1947 as Dinamo Chisinau in the Moldavian SSR; later names Dinamo, Burevestnik, Moldova, Avantul and Nistru without years on the page (the 1983 Soviet Top League page prints Nistru Kishinev relegated; the Zimbru page does not print the 1983 name); entered the Soviet Top League 1956, 11 Top League seasons 1956-83, best 6th of 12 in 1956; Soviet Cup quarter-final 1963; the only Moldavian club in the Soviet top tier; mostly regional Class B and Class A. Zimbru Stadium capacity 10,104, opened 2006. The page for FC Nistru Chisinau redirects here. First 100,000 of 104,001 characters read.",
+    "founded": 1947
+  },
+  {
+    "id": "cr-belouizdad",
+    "name": "CR Belouizdad",
+    "country": "algeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CR_Belouizdad"
+    ],
+    "notes": "R-275: Founded 15 July 1962, ten days after Algerian independence, as Chabab Riadhi de Belcourt in Algiers by the merger of Widad Riadhi de Belcourt and the Club Athletique (the history section also writes Athletic Club) de Belcourt; colours white and red. League titles 1964-65, 1965-66 (cup too), 1968-69, 1969-70 ('The Triple': league and cup), 1999-2000, 2000-01 and four in a row 2019-20 to 2022-23; Algerian Cup 1966 (3-1 v RC Kouba), 1969, 1970, 1978, 1995; Maghreb Champions Cup wins 1970-1972 as printed; relegated to the second division 1988 and back in 1989; professional status 2010. Ground the 20 August 1955 Stadium, infobox capacity '40,784, 15,000' without saying which is which (Nelson Mandela Stadium also used), so no ground record staged. The page says it needs more citations; when the name changed is not printed.",
+    "fullName": "Chabab Riadhi Belouizdad",
+    "founded": 1962
+  },
+  {
+    "id": "usm-alger",
+    "name": "USM Alger",
+    "country": "algeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/USM_Alger"
+    ],
+    "notes": "R-275: Founded 5 July 1937 (infobox; text 'in 1937') in the inner suburbs of Algiers as Union Sportive Musulmane d'Alger; merchants Omar Aichoun and Mustapha Kaoui decided in July 1935 to create 'an exclusively Muslim sports association in which no European could play'. Renamed Union sportive kahraba d'Alger 1977-78 (Sonelgaz), Union d'Alger 1987, Union sportive de la medina d'Alger 1989. 1956: the FLN suspended the sporting activities of Muslim clubs. First champions of independent Algeria 1962-63 under Abdelaziz Ben Tifour; first Algerian Cup 1980-81. Grounds: Omar Hamadi Stadium (about 10,000, used until 2022) and Stade du 5 Juillet (infobox 64,000, home since 2022); the page contradicts itself on which is the home ground. Page read to character 100,000 of 311,790.",
+    "fullName": "Union Sportive de la Medina d'Alger",
+    "founded": 1937
+  },
+  {
+    "id": "stade-tunisien",
+    "name": "Stade Tunisien",
+    "country": "tunisia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Tunisien"
+    ],
+    "notes": "R-275: Founded 7 July 1948 (infobox) in Le Bardo, a western suburb of Tunis (the page names the present base, not the founding place), succeeding the football section of the Association of Young Muslims of Bardo, established 1923. Champions 1956-57, 1960-61, 1961-62, 1964-65; relegated 2015-16 after 61 continuous years in the top tier; second-division champions 2016-17 and 2021-22; Tunisian Cup 2023-24; nicknames Baklawa and The Bey Team. Hedi-Enneifer Stadium, 12,000. The page carries a single-source tag (RSSSF foundation table). Cup finals before: the Tunisian Cup list prints Stade Tunisien winners 1955-56, 1957-58, 1959-60, 1961-62, 1965-66.",
+    "founded": 1948
+  },
+  {
+    "id": "djoliba-ac",
+    "name": "Djoliba AC",
+    "country": "mali",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djoliba_AC"
+    ],
+    "notes": "R-275: Created 1960 by the merger of 'Africa Sport' Bamako and 'Foyer du Soudan', two teams of the colonial period (founding place not printed; based in Bamako). Helped in the 1970s by officer Tiecoro Bagayoko of the military government (arrested 1978, the club 'kept winning titles and cups'); 50th anniversary 2010; 2012 CAF Confederation Cup finalist (lost to AC Leopards). Stade 26 Mars, infobox capacity 50,000; training at Complexe Sportif Heremakono. League titles to 2002 as printed on the Premiere Division page: 1966-68, 1971, 1973-76, 1979, 1981-82, 1984-85, 1987-88, 1989-90, 1991-92, 1995-96 to 1998-99 (18); cup finals in the Malian Cup list. The page conflicts with itself on the last title year and the president's name.",
+    "fullName": "Djoliba Athletic Club",
+    "founded": 1960
+  },
+  {
+    "id": "stade-malien",
+    "name": "Stade Malien",
+    "country": "mali",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Malien"
+    ],
+    "notes": "R-275: Founded 1960 (infobox; exact day not printed) by the fusion at independence of Jeanne d'Arc du Soudan (founded 1938) and Esperance de Bamako (founded 1958 as a student youth club); based in Bamako, training base in Sotuba. Won the AOF Cup in 1953 and 1956 as Jeanne d'Arc; Malian Cup 1961 (3-3 then 2-1 v Djoliba); lost the 1964-65 African Cup of Champions Clubs final 2-1 to Oryx Douala on 7 February 1965 in 'Kumassi', Ghana; 1970 cup final won 10-0 v Kayesienne; 1992 Eyadema Cup in the UFOA Championship; league titles 1970, 1972, 1983-84, 1986-87, 1988-89, 1992-93 to 1994-95, 1999-2000 to 2001-02 (11 to 2002); 2000-01 double with an unbeaten season; 2009 CAF Confederation Cup (lost 0-2 to ES Setif, won 2-0 at home, shoot-out 3-2). Stade 26 Mars, 50,000 (infobox; the page flags the figure as uncited). Supporters broke away in 2006-07 to form Jeanne d'Arc FC.",
+    "fullName": "Stade Malien de Bamako",
+    "founded": 1960
+  },
+  {
+    "id": "as-kaloum-star",
+    "name": "AS Kaloum Star",
+    "country": "guinea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Kaloum_Star"
+    ],
+    "notes": "R-275: Infobox founded 1963 (founding place not printed; based in Conakry); in the 1960s known as Conakry I and won three titles under that name (1965, 1969, 1970, per a footnote); when 'Star' was added is not printed. First CAF appearance 1966 in the African Cup of Champions Clubs; 1977 UFOA Cup runner-up; 1995 CAF Cup runner-up; relegated to Ligue 2 in 2008 over sponsoring problems. Stade de la Mission, Conakry, capacity 1,000 (flagged citation needed). League titles to 2002 per the Championnat National page: 1965, 1969, 1970, 1980, 1981, 1984, 1987, 1993, 1995, 1996, 1998 (11); Guinean cup 1985, 1997, 1998, 2001.",
+    "fullName": "Association Sportive Kaloum",
+    "founded": 1963
+  },
+  {
+    "id": "horoya-ac",
+    "name": "Horoya AC",
+    "country": "guinea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horoya_AC"
+    ],
+    "notes": "R-275: Infobox founded 1975 (founding place, founders and name changes not printed; based in Conakry); the name means liberty in Guinea's local languages and in Arabic. The page lists '1978 - champion' of the CAF Cup Winners' Cup, UFOA Cup 2009, and says the club eliminated Raja Casablanca in the 2014 CAF Champions League and reached the quarter-finals in 2018 (lost 0-4 on aggregate to Al Ahly). Stade du 28 Septembre, capacity 25,000. League titles to 2002 per the Championnat National page: 1986, 1988 to 1992, 1994, 2000, 2001 (9); Guinean cup 1989, 1994, 1995, 1999.",
+    "fullName": "Horoya Athletic Club",
+    "founded": 1975
+  },
+  {
+    "id": "al-ahli-tripoli",
+    "name": "Al Ahli Tripoli",
+    "country": "lybia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+    ],
+    "notes": "R-275: Founded 19 September 1951 (Foundation section; the infobox prints 19 September 1950: conflict printed) by a group of youngsters from Tripoli who wanted the name Al Istiqlal (Independence), which the British administration refused, so it became Al-Ahl Tripoli; a star was added to the crest after the 2000 title. League titles 1963-64, 1970-71, 1972-73, 1973-74, 1977-78, 1983-84, 1992-93, 1993-94, 1994-95, 2000 (ten to 2002; the page counts 14 in all) and the page also says it 'won the first national championship in the 1967-68 season', which conflicts with its own list; Libyan Cup 1976, 1994, 2000, 2001. 1984 African Cup Winners' Cup: withdrew before the final v Al-Ahly Cairo, which the page attributes to Libya-Egypt tensions. Ground Tripoli Stadium, 50,000. The page tags its founding details citation needed.",
+    "fullName": "Al-Ahli Sports Club Tripoli",
+    "founded": 1951
+  },
+  {
+    "id": "al-ittihad-tripoli",
+    "name": "Al Ittihad Tripoli",
+    "country": "lybia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Tripoli)"
+    ],
+    "notes": "R-275: Founded 29 July 1944 (infobox and text) by the merger of three clubs, Al Ummal, Al Nahda and Al Shabab; founder and first president Mohamed Al-Krewi; founding place not printed (now based at Bab Ben Gashier, Tripoli). League titles to 2002 as listed: 1964-65, 1965-66, 1968-69, 1985-86, 1987-88, 1988-89, 1989-90, 1990-91, 2001-02 (the page counts 18 in all, 2001-02 to 2009-10 among them); Libyan Cup 1992 and 1999. Tripoli Stadium, infobox 50,000 (the stadium section says a 45,000-capacity ground shared with Al-Ahly Tripoli and Al Madina); also owns the 5,000-capacity Al Mala'b Al Baladi, used for training. The page carries citation-needed tags and its honours section cites no sources.",
+    "fullName": "Al-Ittihad Sport, Cultural & Social Club",
+    "founded": 1944
+  },
+  {
+    "id": "stade-d-abidjan",
+    "name": "Stade d'Abidjan",
+    "country": "ivory-coast",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_d%27Abidjan"
+    ],
+    "notes": "R-275: Infobox founded 1936 as ASFI Abidjan (the history section gives U.S.F. Abidjan, then Olympique Club Abidjan, and the club 'since 1959 played as Stade d'Abidjan', after a fusion with PIC and OC Abidjan; dates of the intermediate names not printed); nickname les Yeyes. Premier Division titles 1962, 1963, 1965, 1966, 1969 (and 2025); African Cup of Champions Clubs won in 1966, quarter-finals 1967 and 1970. Ground Stade Municipal d'Abidjan in the history section, Stade Robert Champroux in the infobox (conflict printed), capacity 5,000 as printed (other pages print 10,000 for Champroux). Note: the Ligue 1 page prints Stade d'Abidjan champions 1962, 1964, 1965, 1966, 1969 (this page says 1962, 1963, 1965, 1966, 1969): not reconciled.",
+    "founded": 1936
+  },
+  {
+    "id": "accra-great-olympics",
+    "name": "Accra Great Olympics",
+    "country": "ghana",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accra_Great_Olympics"
+    ],
+    "notes": "R-275: Formed in 1954 in Accra (exact day, month and founders not printed; no name changes printed). Ghanaian league champions 1970 and 1974; Ghana FA Cup 1975, 1983 and 1995; African Cup of Champions Clubs 1971 semi-final and 1975 first round; Cup Winners' Cup 1984 and 1992 second round (the 2000 entry is listed as first round in the honours but the match table says withdrew: page conflict). Ground Accra Sports Stadium, capacity 40,000 (infobox, no source).",
+    "fullName": "Accra Great Olympics Football Club Limited",
+    "founded": 1954
+  },
+  {
+    "id": "heartland-fc",
+    "name": "Heartland FC",
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heartland_F.C."
+    ],
+    "notes": "R-275: Founded 1976 as Spartans FC (founding place not printed; first match in Owerri in August 1976, at the old Owerri Stadium); renamed Iwuanyanwu Nationale 1985 when ownership passed from the Imo State Government to chief Emmanuel Iwuanyanwu; renamed Heartland FC on 7 February 2006 when the state reacquired it. Four straight league titles 1987-1990 (a citation-needed claim; the Premier League list prints 1987-1990 and 1993), 1988 FA Cup win and CAF Champions Cup final, 1994 plane crash in Algeria that killed two players (Aimola Omale, Uche Ikeogu), 2009 CAF Champions League final lost to TP Mazembe on away goals, relegated for the first time in 2016. Dan Anyiam Stadium, Owerri, 10,000.",
+    "fullName": "Heartland Football Club",
+    "founded": 1976
   }
 ]

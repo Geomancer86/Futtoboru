@@ -7473,8 +7473,13 @@
     "raja-ca": {
       "hook": "Club de Casablanca, campeón de África en 1989.",
       "history": [
+        "El Raja CA se fundo el 20 de marzo de 1949 en el barrio de Derb Sultan, en Casablanca, y viste de verde y blanco desde sus primeros partidos. Sus partidos locales pasaron al Stade Mohammed V en 1955.",
+        "Pere Jego fue entrenador desde 1957, el ano en que el Raja gano el primer derbi de Casablanca (10 de febrero). El club gano seis ligas seguidas de 1995-96 a 2000-01.",
         "El Raja ganó la Copa de Clubes Campeones de África de 1989, su primer título continental, al vencer 1-0 al MC Orán en Casablanca y caer 0-1 en Orán, y después se impuso 4-2 en la tanda de penaltis.",
         "En semifinales había eliminado al Tonnerre de Yaundé por 4-2 en el global."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raja_CA"
       ]
     },
     "mc-oran": {
@@ -7581,19 +7586,34 @@
     "club-africain": {
       "hook": "Club de Túnez, campeón de África en 1991.",
       "history": [
+        "El Club Africain se fundo el 4 de octubre de 1920 en el barrio de Bab Jdid de Tunez, como continuacion del Stade Africain, una asociacion local de 1915-1918, con una directiva enteramente tunecina y rayas rojas y blancas.",
+        "Subio a Primera en 1937 y gano sus primeras ligas en 1946-47 y 1947-48. Su Copa de Africa de 1991 (7-3 en el global al Villa SC) abrio un cuadruple en 1991-92. Juega en el Hammadi Agrebi Stadium desde 2001.",
         "El Club Africain ganó la Copa de Campeones de África de 1991, su primer título. Venció 6-2 al SC Villa ugandés en el Estadio El Menzah de Túnez el 23 de noviembre de 1991 (40.000 espectadores; Mhaissi 30 y 49, Touati 44, Sellimi 57, Rouissi 79 y 84) y empató 1-1 en Kampala el 14 de diciembre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Africain"
       ]
     },
     "wydad-ac": {
       "hook": "Club de Casablanca, campeón de África en 1992.",
       "history": [
+        "El Wydad AC se fundo el 8 de mayo de 1937 en Casablanca por siete marroquies del movimiento independentista, dirigidos por el haj Mohamed Benjelloun Touimi, que creo la seccion de futbol el 11 de junio de 1939. Su camiseta local es roja desde el principio.",
+        "El club gano su primer campeonato marroqui en 1947-48, el primer doblete de liga y Copa del Trono en 1978, y juega en el Stade Mohammed V.",
         "El Wydad AC ganó la Copa de Campeones de África de 1992, su primer título continental de clubes. Venció 2-0 al Al-Hilal sudanés en el Estadio Mohamed V de Casablanca el 29 de noviembre de 1992 (Rachid Daoudi 87, de penalti, y Youssef Fertout 90) y empató 0-0 en Omdurmán el 13 de diciembre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wydad_AC"
       ]
     },
     "esperance-de-tunis": {
       "hook": "Club de Túnez, campeón de África en 1994.",
       "history": [
+        "El Esperance de Tunez se fundo el 15 de enero de 1919 en el Cafe de l'Esperance, en el barrio de Bab Souika de Tunez, por Muhamed Zouaoui y Hedi Kallel; las autoridades exigieron un presidente frances y se nombro a Louis Montassier. Sus primeros colores fueron el verde y el blanco; mas tarde paso al rojo y amarillo.",
+        "Subio a Primera en 1936 y gano la Copa de Tunez en 1939, 4-1 al Etoile du Sahel. Juega en el Hammadi Agrebi Stadium (65.000).",
         "El Espérance de Túnez ganó la Copa de Campeones de África de 1994, su primer título africano. Tras empatar 0-0 en el Estadio Internacional de El Cairo el 4 de diciembre de 1994 (90.000 espectadores), venció 3-1 al Zamalek en el Estadio El Menzah el 17 de diciembre (50.000 espectadores)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis"
       ]
     },
     "power-dynamos-fc": {
@@ -7684,7 +7704,12 @@
     "shooting-stars-sc": {
       "hook": "Equipo nigeriano, ganador de la Copa CAF de 1992.",
       "history": [
+        "El Shooting Stars de Ibadan nacio como WNDC Ibadan, el club de la Western Nigeria Development Corporation, y mas tarde fue IICC Shooting Stars; el apodo lo propusieron los socios fundadores Jide Johnson y Niyi Omowon. Como WNDC gano la Copa de Nigeria de 1971, el primer club en hacerlo como club, y fue uno de los fundadores de la Liga Premier de Nigeria en 1972.",
+        "Gano la Recopa africana de 1976, el primer trofeo internacional de un club nigeriano, y la liga en 1976, 1980, 1983, 1995 y 1998. Juega en el Lekan Salami Stadium.",
         "El Shooting Stars de Nigeria ganó la Copa CAF de 1992, su primer título, al vencer al Villa SC de Uganda por 3-0 en el global de la final (un 0-0 y después una victoria por 3-0)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shooting_Stars_S.C."
       ]
     },
     "stella-club-d-adjame": {
@@ -8426,6 +8451,8 @@
     "asec-mimosas": {
       "hook": "Fundado el 29 de abril de 1948 en Abiyán por empresarios de África Occidental, Líbano y Francia; amarillo y negro.",
       "history": [
+        "El ASEC Mimosas gano su primera liga en 1963 y cinco titulos en 1970-1975; el frances Guy Fabre habia sido su primer entrenador profesional en 1954. Roger Ouegnin fue elegido presidente el 19 de noviembre de 1989.",
+        "En 1993 se incorporo Jean-Marc Guillou como director y se fundo la academia; el club gano seis ligas seguidas en 1990-1995, la Liga de Campeones de la CAF de 1998 y la Supercopa de la CAF de 1999 (3-1 al Esperance de Tunez).",
         "El ASEC Mimosas se fundó el 29 de abril de 1948 en Abiyán por un grupo de empresarios de África Occidental, Líbano y Francia; el club procede de Sol-beni, en Abiyán-M'pouto. Sus colores son el amarillo y el negro y sus apodos Les Mimos y Les Jaunes et Noirs.",
         "Perdió la final de la Copa de Campeones de África de 1995 ante el Orlando Pirates y ganó la Liga de Campeones de la CAF de 1998, al vencer al Dynamos Harare por 4-2 en el global. Juega en el estadio Robert Champroux (capacidad de 10.000 según la página)."
       ],
@@ -13105,7 +13132,8 @@
         "El Olimpija ganó los cuatro primeros títulos eslovenos, de 1991-92 a 1994-95, hasta que el Gorica cortó la racha en 1995-96, y llegó a la segunda ronda de la Recopa en 1996-97. Las deudas, de más de 700 millones de tolares, disolvieron el club en 2005."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)"
+        "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945%E2%80%932005)",
+        "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945)"
       ]
     },
     "fc-koper": {
@@ -13136,6 +13164,266 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/NK_Mura"
+      ]
+    },
+    "fc-ararat-yerevan": {
+      "hook": "El club armenio que ganó la liga y la copa soviéticas en 1973.",
+      "history": [
+        "En 1935 la sociedad deportiva Spartak formó un equipo de fútbol en Ereván; la página da la fundación el 10 de mayo de 1935. Ganó su primer trofeo, la Copa de la RSS de Armenia, en 1940 y, tras la plata en la segunda liga de Transcaucasia (1947-49), llegó a la Liga Superior soviética en 1949, donde acabó duodécimo en su estreno.",
+        "Desde 1965 o 1966 el Ararat pasó la mayor parte del tiempo en primera, 33 temporadas de la Liga Superior soviética en total. Fue segundo en 1971 y en la primavera de 1976, y en 1973 ganó la Liga y la Copa soviéticas, venciendo al Dinamo de Kiev en una final memorable. Repitió en la Copa en 1975 y llegó a cuartos de la Copa de Europa 1974-75, donde cayó ante el Bayern de Múnich por 1-2 en el global. En el último campeonato soviético, 1991, fue séptimo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ararat_Yerevan"
+      ]
+    },
+    "neftchi-baku": {
+      "hook": "El club de los petroleros de Bakú que fue tercero en la liga soviética en 1966.",
+      "history": [
+        "El Neftyanik se formó el 18 de marzo de 1937 por trabajadores de la industria petrolera de Bakú. Su primer partido oficial, el 24 de mayo de 1937, fue una victoria por 1-0 en la Copa soviética ante el Dinamo de Ereván, con gol de Pavel Shtyrlin en el minuto 87. Ganó el campeonato de Azerbaiyán en 1945 y el Grupo 2 en 1946-48, y llegó a la Liga Superior soviética en 1949, donde fue decimocuarto y descendió en 1950.",
+        "De vuelta a primera en 1960, jugó allí con regularidad hasta 1965 y logró el bronce en 1966 con Ahmad Alaskarov, la cima de los años soviéticos. Adoptó el nombre Neftçi en 1968. Descendió en 1972, volvió en 1976 tras ser segundo en la Segunda División, y cerró 27 temporadas en la máxima categoría soviética con un decimoquinto puesto y el descenso de 1988."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neft%C3%A7i_PFK"
+      ]
+    },
+    "fc-torpedo-kutaisi": {
+      "hook": "El club de la fábrica de coches de Kutaisi que ganó dos veces la Primera Liga soviética.",
+      "history": [
+        "El Torpedo se fundó el 3 de mayo de 1946 como club de fútbol de la fábrica de automóviles de Kutaisi. Ganó el campeonato de la ciudad en 1947 y el título de la RSS de Georgia en 1949, y en 1959 se fusionó con el Lokomotiv Kutaisi conservando el nombre Torpedo. Ganó la Primera Liga soviética en 1960 y 1961 y entró en la Liga Superior en 1962.",
+        "En los años soviéticos jugó 14 temporadas en la Liga Superior entre 1971 y 1990 (443 partidos, 107 victorias, 129 empates, 207 derrotas), 20 en la Primera Liga y una en la Segunda, que ganó en 1988. Revaz Dzodzuashvili, Anzor Kavazashvili, Givi Nodia y Ramaz Shengelia figuran entre sus antiguos jugadores. Descendió de la Liga Superior en 1983 y 1986 y se rebautizó FC Kutaisi al empezar la liga georgiana en 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Torpedo_Kutaisi"
+      ]
+    },
+    "fk-zalgiris-vilnius": {
+      "hook": "El club lituano que fue tercero en la liga soviética en 1987 y la abandonó en 1990.",
+      "history": [
+        "El club se remonta a 1947, cuando se fundó como Dinamo Vilna tras el traslado desde Kaunas; fue Spartakas en 1948 y Žalgiris desde 1962. Subió a la máxima categoría soviética en 1952 pero fue último en 1953. Su etapa en la Liga Superior llegó en los años ochenta: quinto en 1983, la mejor posición del fútbol lituano hasta entonces, noveno en 1984, tercero en 1987, su mejor temporada, quinto en 1988 y cuarto en 1989.",
+        "Tras la declaración de independencia de Lituania el 11 de marzo de 1990, el club jugó un partido de la temporada soviética de 1990 y se retiró, uniéndose a la Liga Báltica. En 1990 ganó la fase regular de la A Lyga pero perdió la semifinal del campeonato ante el Ekranas y fue tercero; ganó su primer título en 1991. El verde y el blanco, introducidos en los años ochenta, son hoy sus colores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+      ]
+    },
+    "fc-pakhtakor-tashkent": {
+      "hook": "El club de Tashkent que perdió a gran parte de su equipo en el accidente aéreo de 1979 y fue reconstruido por los demás clubes soviéticos.",
+      "history": [
+        "El Pakhtakor se formó el 8 de abril de 1956 en unos tres meses, con un entrenador de Moscú que reclutó a jugadores de Tashkent; el Estadio Central se inauguró ese mismo año. Llegó a la Liga Superior soviética en 1959, fue sexto en 1962 y perdió la final de la Copa soviética de 1968 por 1-0 ante el Torpedo de Moscú, el único club de Asia Central en una final de esa copa. En total jugó 22 temporadas en primera.",
+        "El 11 de agosto de 1979, tras volver a la Liga Superior, el avión que llevaba al equipo a un partido en Minsk contra el Dinamo chocó en el aire sobre Dniprodzerzhynsk; murieron las 178 personas de los dos aparatos, entre ellas 17 jugadores y miembros del club. La Federación Soviética obligó a cada club de la Liga Superior a ceder tres jugadores para reconstruir el equipo y lo eximió del descenso durante tres temporadas. Fue sexto en 1982, pasó seis años en la Primera Liga tras 1984 y cada agosto celebra un torneo juvenil en memoria de las víctimas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Pakhtakor_Tashkent"
+      ]
+    },
+    "fc-kairat": {
+      "hook": "El único club kazajo de la primera división soviética, los \"Amarillinegros\" de Alma-Atá.",
+      "history": [
+        "El Kairat nació en 1954 como Lokomotiv Alma-Atá, sobre la base del Dinamo Alma-Atá, pasó a llamarse Urozhay en 1955 y adoptó el nombre Kairat por votación plenaria el 18 de junio de 1956. Llegó a la Liga Superior soviética en 1960 y fue el único club de la RSS de Kazajistán que jugó allí, 24 temporadas en total, con descensos en 1964, 1969, 1974, 1982 y 1988. Su juego defensivo le valió el apodo de \"Hormigón Kairat\" y su mejor puesto en primera fue el séptimo en 1986.",
+        "El club ganó la Primera Liga soviética en 1976 y 1983, llegó a semifinales de la Copa soviética en 1963 y ganó la Copa de la Federación de la URSS en 1988 con un 4-1 al Neftchi Bakú en Chisináu. En 1971 ganó la Copa Europea de Ferroviarios (2-1 al Rapid de Bucarest), que la página llama el primer torneo europeo ganado por un equipo soviético. Sus colores son las rayas amarillas y negras y juega en el Estadio Central, inaugurado en 1958."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kairat"
+      ]
+    },
+    "fk-sarajevo": {
+      "hook": "El primer club bosnio en ganar la liga yugoslava, en 1967.",
+      "history": [
+        "El Sarajevo se fundó el 24 de octubre de 1946 en una reunión en el salón principal del edificio de la FIS, por fusión del Udarnik y el Sloboda, y jugó su primera temporada en Primera en 1948-49. El granate sustituyó en 1962 al celeste original. En 1966-67 fue el primer club bosnio campeón de Yugoslavia, poniendo fin a ocho temporadas de dominio serbio, y disputó la Copa de Europa 1967-68, donde cayó 2-1 en el global ante el Manchester United.",
+        "Tras una década floja, el club resurgió con Safet Susic y Predrag Pasic, fue segundo en 1979-80 y volvió a ganar el título en 1984-85. Perdió dos finales de la Copa yugoslava, ante el Hajduk Split en 1966-67 y por 3-2 ante el Dinamo de Zagreb en 1982-83. La temporada 1991-92 se abandonó al desintegrarse Yugoslavia."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Sarajevo"
+      ]
+    },
+    "fk-zeljeznicar-sarajevo": {
+      "hook": "El club de los ferroviarios de Sarajevo, campeón yugoslavo en 1972.",
+      "history": [
+        "El Željezničar se fundó el 19 de septiembre de 1921 por ferroviarios y admitió a miembros de todos los orígenes étnicos. Su primer partido oficial, el 17 de septiembre de 1921 según la página, fue una derrota por 5-1 ante el SAŠK Napredak. Tras la guerra ganó el campeonato republicano de Bosnia en 1946 y entró en la primera yugoslava; descendió cuatro veces, la última en 1976-77, y en 1964 perdió seis puntos en el caso de amaño Planinić.",
+        "El club ganó la liga yugoslava en 1971-72 y llegó a cuartos de la Copa UEFA esa temporada, perdió la final de Copa de 1981 por 3-2 ante el Velež Mostar y la semifinal de la Copa UEFA 1984-85 ante el Videoton por 4-3 en el global. Grbavica se inauguró oficialmente el 13 de septiembre de 1951. En abril de 1992 un partido contra el Rad se suspendió por disparos cerca del campo, y los demás partidos de la segunda vuelta del club se declararon nulos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_%C5%BDeljezni%C4%8Dar_Sarajevo"
+      ]
+    },
+    "fk-velez-mostar": {
+      "hook": "El club de Mostar que ganó la Copa yugoslava en 1981 y 1986.",
+      "history": [
+        "El Velež se fundó el 26 de junio de 1922 en el barrio mostarí de Sjeverni logor como sociedad deportiva obrera, por iniciativa de Gojko Vuković, y tomó su nombre de la montaña que domina la ciudad. En 1940 la policía disparó contra manifestantes tras un amistoso con el Crna Gora de Podgorica y el club fue prohibido en dos días. Tras la guerra fue el único club activo de Mostar, y el Bijeli Brijeg, construido en buena parte por brigadas juveniles de trabajo, se abrió a finales de los años cincuenta.",
+        "El Velež llegó a primera en 1952-53, volvió en 1955-56 y no descendió más en tiempos yugoslavos. Perdió la final de Copa de 1958 por 4-0 ante el Estrella Roja, fue segundo en 1972-73 y llegó a cuartos de la Copa UEFA en 1974-75, eliminando al Derby County. Ganó la Copa yugoslava en 1980-81 (3-2 al Željezničar) y 1985-86 (3-1 al Dinamo de Zagreb) y fue subcampeón de liga en 1986-87. Jugó su último partido en el Bijeli Brijeg en marzo de 1992, cuando empezaba el asedio de Mostar."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Vele%C5%BE_Mostar"
+      ]
+    },
+    "fk-vardar": {
+      "hook": "El club de Skopje que fue campeón un tiempo en 1987 hasta que se devolvieron los puntos.",
+      "history": [
+        "El FK Vardar se formó el 22 de julio de 1947 en el salón del cine Vardar de Skopje por fusión del Pobeda y el Makedonija; la página fecha además un SK Vardar anterior en 1911. Alternó primera y categorías inferiores en los años cincuenta y sesenta, ganó la Copa yugoslava en 1960-61 (2-1 al Varteks) como primer gran título y volvió a vestir de rojo y negro tras el terremoto de 1963, cuando el Milan envió equipación.",
+        "La temporada 1985-86 terminó en polémica cuando la Federación Yugoslava anuló la última jornada y dio el título al Estrella Roja. En 1986-87 una deducción de seis puntos a otros clubes hizo campeón al Vardar, pero se anuló y el título fue al Partizan, aunque la UEFA reconoció al Vardar. El club jugó 33 temporadas en la primera federal entre 1947 y 1992."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Vardar"
+      ]
+    },
+    "fk-borac-banja-luka": {
+      "hook": "El club de Banja Luka que ganó la Copa yugoslava de 1988 al Estrella Roja.",
+      "history": [
+        "El Borac se fundó el 4 de julio de 1926 como club deportivo obrero con raíces en el movimiento de trabajadores, y se rebautizó FK Borac Banja Luka en 1945, cuando sustituyó al ŠK Krajišnik como principal equipo de la ciudad. Llegó a la Segunda Liga yugoslava en 1948, subió una temporada en 1961-62 y volvió a Primera en 1970-71 durante cuatro temporadas.",
+        "Derrotado por el Hajduk Split en la final de Copa de 1974, el Borac jugó la Recopa 1975-76 y venció 9-0 en casa al US Rumelange, récord europeo del club, antes de caer ante el Anderlecht. El 11 de mayo de 1988 ganó la Copa yugoslava al batir 1-0 al Estrella Roja en Belgrado con gol de Senad Lupić. El estadio municipal, inaugurado el 5 de septiembre de 1937, tiene capacidad para 10.030 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Borac_Banja_Luka"
+      ]
+    },
+    "fk-sloboda-tuzla": {
+      "hook": "Los rojinegros de Tuzla, terceros de Yugoslavia en 1977.",
+      "history": [
+        "El club se remonta a una sociedad deportiva obrera, el Gorki, formada en Tuzla en 1919 y prohibida en 1924 por el decreto Obznana. La sociedad obrera Sloboda se formó el 20 de noviembre de 1927 y su sección deportiva pasó a ser el RSK Sloboda en 1928. Tras 1945 el club se reconstituyó en Yugoslavia, ganó la Segunda Liga en 1958-59 y jugó en Primera.",
+        "Perdió la final de la Copa yugoslava de 1970-71, ganó la Copa de la Liga yugoslava en 1971-72 y fue tercero en 1976-77, lo que le dio acceso a la Copa UEFA 1977-78, donde el Las Palmas ganó 8-4 en el global. Jugaba en el Tušanj, construido en 1957, y en 1991-92 abandonó la liga yugoslava con otros tres clubes al estallar la guerra."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Sloboda_Tuzla"
+      ]
+    },
+    "fk-radnicki-nis": {
+      "hook": "El club de Niš, tercero de Yugoslavia en 1980 y 1981 y semifinalista de la Copa UEFA.",
+      "history": [
+        "El Radnički se fundó el 24 de abril de 1923, entre otros por el activista comunista Miloš Marković, y ganó el campeonato de la Banovina del Morava en 1924-25 y 1927-28. Tras la dictadura de 1929 jugó como Građanski y recuperó su nombre al final de la temporada 1936; se detuvo en 1941 cuando sus jugadores se unieron a la resistencia y reanudó en 1945.",
+        "Ascendido a Primera en 1962 (cuando surgió el apodo \"Real del Nišava\"), ganó la Copa de los Balcanes en 1975 y fue tercero en 1980 y 1981, llegando a semifinales de la Copa UEFA 1981-82. Descendió en 1985 tras 23 temporadas seguidas en primera, ganó la Segunda Liga en 1985-86 y llegó a la final de la Copa de los Balcanes en 1989. El estadio Čair, terminado en 1963, tenía entonces 40.000 plazas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1"
+      ]
+    },
+    "fc-zimbru-chisinau": {
+      "hook": "El único club moldavo que jugó en la Liga Superior soviética, entonces llamado Nistru.",
+      "history": [
+        "El club se formó el 16 de mayo de 1947 como Dinamo Chisináu en la RSS de Moldavia y jugó después con varios nombres, entre ellos Burevestnik, Moldova, Avîntul y Nistru; la página no da los años. Entró en la Liga Superior soviética en 1956, con un sexto puesto de doce, su mejor resultado soviético, y llegó a cuartos de la Copa soviética en 1963.",
+        "Jugó 11 temporadas en la Liga Superior entre 1956 y 1983, la última con descenso, y fue el único club moldavo de la máxima categoría soviética; la mayor parte del periodo soviético estuvo en las clases regionales B y A y en la Primera Liga. El estadio Zimbru se inauguró en 2006."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Zimbru_Chi%C8%99in%C4%83u"
+      ]
+    },
+    "cr-belouizdad": {
+      "hook": "Fundado en Argel diez dias despues de la independencia con la fusion de dos clubes de Belcourt; campeon de Argelia en 1964-65.",
+      "history": [
+        "El CR Belouizdad se fundo el 15 de julio de 1962, diez dias despues de la independencia de Argelia, como Chabab Riadhi de Belcourt, en Argel, por la fusion de dos clubes del barrio de Belcourt. Sus colores son el blanco y el rojo.",
+        "Gano su primer titulo de liga en 1964-65 y la Copa de Argelia en 1965-66 (3-1 al RC Kouba); en 1969-70 llego el doblete de liga y copa llamado 'El Triple'. Descendio en 1988, volvio en 1989 y gano la liga en 1999-2000 y 2000-01. Juega en el estadio 20 de Agosto de 1955."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CR_Belouizdad"
+      ]
+    },
+    "usm-alger": {
+      "hook": "Fundado en 1937 como club musulman de Argel; primeros campeones de la Argelia independiente en 1962-63.",
+      "history": [
+        "El USM Alger se fundo en 1937 en los suburbios interiores de Argel como Union Sportive Musulmane d'Alger; dos comerciantes, Omar Aichoun y Mustapha Kaoui, habian decidido en julio de 1935 crear una asociacion deportiva exclusivamente musulmana en la que ningun europeo pudiera jugar.",
+        "En 1956 el FLN suspendio las actividades deportivas de los clubes musulmanes. El club fue el primer campeon de la Argelia independiente en 1962-63 y gano su primera Copa de Argelia en 1980-81. Jugo en el estadio Omar Hamadi hasta 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/USM_Alger"
+      ]
+    },
+    "stade-tunisien": {
+      "hook": "Club de El Bardo fundado en 1948, cuatro veces campeon de Tunez entre 1957 y 1965.",
+      "history": [
+        "El Stade Tunisien se fundo el 7 de julio de 1948 y tiene su sede en El Bardo, un suburbio de Tunez; sucedio a la seccion de futbol de la Association of Young Muslims of Bardo, creada en 1923.",
+        "Gano el campeonato tunecino en 1956-57, 1960-61, 1961-62 y 1964-65, descendio en 2015-16 tras 61 anos en Primera y juega en el estadio Hedi-Enneifer (12.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Tunisien"
+      ]
+    },
+    "djoliba-ac": {
+      "hook": "Club de Bamako formado en 1960 con dos equipos de la epoca colonial; dieciocho ligas de Mali hasta 2002.",
+      "history": [
+        "El Djoliba AC se creo en 1960 por la fusion del Africa Sport de Bamako y el Foyer du Soudan, dos clubes de la epoca colonial. Tiene su sede en Bamako y juega en el Stade 26 Mars.",
+        "Con la ayuda en los anos setenta del oficial Tiecoro Bagayoko, gano la liga 18 veces hasta 2002, empezando con tres seguidas en 1966-68, y la Copa de Mali en 1965, 1971 y muchas veces despues."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Djoliba_AC"
+      ]
+    },
+    "stade-malien": {
+      "hook": "Club de Bamako nacido en 1960 del Jeanne d'Arc y el Esperance; finalista perdedor de la Copa de Campeones de Africa de 1965.",
+      "history": [
+        "El Stade Malien se formo en 1960, con la independencia, por la fusion del Jeanne d'Arc du Soudan (fundado en 1938) y el Esperance de Bamako (fundado en 1958). Como Jeanne d'Arc habia ganado la Copa de la AOF en 1953 y 1956.",
+        "Gano la Copa de Mali en 1961 y perdio la final de la Copa de Campeones de Africa 1964-65, 2-1 ante el Oryx Douala en Kumasi el 7 de febrero de 1965. Gano 11 ligas hasta 2002, entre ellas 1992-93 a 1994-95 y 1999-2000 a 2001-02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Malien"
+      ]
+    },
+    "as-kaloum-star": {
+      "hook": "Club de Conakry, llamado Conakry I en los anos sesenta, once ligas de Guinea hasta 2002.",
+      "history": [
+        "El AS Kaloum Star, de Conakry, se llamaba Conakry I en los anos sesenta y gano el campeonato de Guinea con ese nombre en 1965, 1969 y 1970. Hizo su primera aparicion en la Copa de Campeones de Africa en 1966.",
+        "Gano 11 ligas hasta 2002 y fue subcampeon de la Copa CAF de 1995; descendio en 2008 por problemas de patrocinio. Juega en el Stade de la Mission."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Kaloum_Star"
+      ]
+    },
+    "horoya-ac": {
+      "hook": "Club de Conakry cuyo nombre significa libertad; nueve ligas de Guinea hasta 2002.",
+      "history": [
+        "El Horoya AC es un club de Conakry cuyo nombre significa libertad en las lenguas locales de Guinea y en arabe; la ficha da 1975 como ano de fundacion. Juega en el Stade du 28 Septembre.",
+        "Gano su primera liga guineana en 1986 y nueve hasta 2002, entre ellas cinco seguidas de 1988 a 1992, y la copa nacional en 1989, 1994 y 1995."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Horoya_AC"
+      ]
+    },
+    "al-ahli-tripoli": {
+      "hook": "Club de Tripoli fundado en 1951 tras negarse los britanicos al nombre Independencia; primer campeon de Libia en 1963-64.",
+      "history": [
+        "El Al Ahli Tripoli se fundo en septiembre de 1951 (la ficha dice 1950) por un grupo de jovenes de Tripoli que querian llamar al club Al Istiqlal, Independencia; la administracion britanica lo rechazo y se llamo Al-Ahl Tripoli.",
+        "Gano la primera liga libia en 1963-64, al vencer 2-0 al Al Ahly de Bengasi en dos partidos, y diez titulos hasta 2000, con tres seguidos de 1992-93 a 1994-95. Juega en el Estadio de Tripoli."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+      ]
+    },
+    "al-ittihad-tripoli": {
+      "hook": "Club de Tripoli formado en 1944 con tres clubes; campeon de Libia en 1964-65 y 1965-66.",
+      "history": [
+        "El Al Ittihad de Tripoli se fundo el 29 de julio de 1944 por la fusion de tres clubes, Al Ummal, Al Nahda y Al Shabab; su fundador y primer presidente fue Mohamed Al-Krewi.",
+        "Gano la liga libia en 1964-65 y 1965-66 y cuatro veces seguidas de 1987-88 a 1990-91, y la Copa de Libia en 1992 y 1999. Juega en el Estadio de Tripoli."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Tripoli)"
+      ]
+    },
+    "stade-d-abidjan": {
+      "hook": "Club de Abiyan que tomo ese nombre en 1959; campeon de Costa de Marfil en los anos sesenta.",
+      "history": [
+        "El Stade d'Abidjan nacio en 1936 como ASFI Abidjan y, tras fusiones con otros clubes de Abiyan, juega como Stade d'Abidjan desde 1959; su apodo es les Yeyes.",
+        "Gano la liga de Costa de Marfil cinco veces entre 1962 y 1969 y, segun su pagina, la Copa de Campeones de Africa en 1966; llego a cuartos en 1967 y 1970."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_d%27Abidjan"
+      ]
+    },
+    "accra-great-olympics": {
+      "hook": "Club de Accra formado en 1954; campeon de Ghana en 1970 y 1974.",
+      "history": [
+        "El Accra Great Olympics se formo en 1954 en Accra. Gano la liga de Ghana en 1970 y 1974 y la Copa de Ghana en 1975, 1983 y 1995.",
+        "En 1971 llego a semifinales de la Copa de Campeones de Africa. Juega en el Accra Sports Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Accra_Great_Olympics"
+      ]
+    },
+    "heartland-fc": {
+      "hook": "Club de Owerri fundado en 1976 como Spartans; como Iwuanyanwu Nationale gano cinco ligas de Nigeria y jugo una final africana en 1988.",
+      "history": [
+        "El club de Owerri se fundo en 1976 como Spartans FC; en 1985 paso a manos del jefe Emmanuel Iwuanyanwu y se llamo Iwuanyanwu Nationale, con las ligas de 1987, 1988, 1989 y 1990, la Copa de 1988 y la final de la Copa de Campeones de Africa de 1988.",
+        "En 1994 un avion con el equipo se estrello en Argelia y murieron dos jugadores. Pasó a llamarse Heartland FC en 2006 y perdio la final de la Liga de Campeones de la CAF de 2009 ante el TP Mazembe por el gol de visitante. Juega en el Dan Anyiam Stadium."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heartland_F.C."
       ]
     }
   },

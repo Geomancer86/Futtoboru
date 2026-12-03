@@ -467039,5 +467039,1485 @@
       "https://en.wikipedia.org/wiki/FC_Koper"
     ],
     "notes": "R-273: Circolo sportivo Capodistriano founded in 1920 (later US Capodistriana 1928, Libertas 1934, Aurora Koper 1946, NK Koper 1955 after merging with Meduza); Bonifika Stadium built 1948. Slovenian Republic League 1984-85 and 1987-88; Second League 1999-2000; first European tie the 2002 Intertoto Cup (0-0, 0-1 v Helsingborgs)."
+  },
+  {
+    "id": "press-1951-1231-soviet-top-league-1951-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-12-31",
+    "effective": "1951-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1951-1231-soviet-top-league-1951-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1951_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1951. Champions CDSA Moscow; VMS Moscow, Spartak Tbilisi and Torpedo Gorky marked relegated (the page links the relegation to Class B only for VMS Moscow); top scorer Avtandil Gogoberidze (Dinamo Tbilisi), 16 goals. Season dates not printed. Final table (pos club W-D-L GF-GA points): 1 CDSA Moscow 18-7-3 53-19 43; 2 Dynamo Tbilisi 15-6-7 59-36 36; 3 Shakhtyor Stalino 12-10-6 44-30 34; 4 Krylia Sovetov Kuybyshev 11-12-5 34-25 34; 5 Dynamo Moscow 13-6-9 62-41 32; 6 Spartak Moscow 13-5-10 50-35 31; 7 Zenit Leningrad 10-8-10 36-40 28; 8 Dynamo Kiev 9-9-10 43-39 27; 9 Dynamo Leningrad 11-5-12 46-53 27; 10 VVS Moscow 11-4-13 44-56 26; 11 Daugava Riga 9-7-12 44-44 25; 12 Torpedo Moscow 8-8-12 37-48 24; 13 VMS Moscow 7-9-12 30-50 23; 14 Spartak Tbilisi 7-2-19 32-56 16; 15 Torpedo Gorky 4-6-18 20-62 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1952-1231-soviet-top-league-1952-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1952-12-31",
+    "effective": "1952-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1952-1231-soviet-top-league-1952-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1952_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1952 (a short 13-game season, 14 clubs). Champions Spartak Moscow; VVS Moscow, Daugava Riga, Shakhtyor Stalino and Dinamo Minsk marked relegated (the page states Class B only next to VVS Moscow); top scorer Andrei Zazroyev (Dynamo Kiev), 11 goals. Season dates not printed. Final table (pos club W-D-L GF-GA points): 1 Spartak Moscow 9-2-2 26-12 20; 2 Dynamo Kiev 7-3-3 26-14 17; 3 Dynamo Moscow 7-3-3 24-14 17; 4 Dynamo Tbilisi 5-6-2 19-12 16; 5 Dynamo Leningrad 5-5-3 17-17 15; 6 Kalinin 5-4-4 19-19 14; 7 Zenit Leningrad 6-2-5 20-21 14; 8 Krylia Sovetov Kuybyshev 5-3-5 16-14 13; 9 Lokomotiv Moscow 5-2-6 19-21 12; 10 Torpedo Moscow 3-6-4 11-15 12; 11 VVS Moscow 2-6-5 11-14 10; 12 Daugava Riga 2-5-6 10-14 9; 13 Shakhtyor Stalino 1-6-6 14-26 8; 14 Dinamo Minsk 1-3-9 10-29 5. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1953-1231-soviet-top-league-1953-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-12-31",
+    "effective": "1953-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1231-soviet-top-league-1953-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1953 (11 clubs, 20 games). Champions Spartak Moscow; Spartak Vilnius relegated to Class B; the page marks Dynamo Leningrad \"(W)\" and notes it was replaced with Trudovye Rezervy Leningrad without explaining the mark; top scorers Nikita Simonyan (Spartak Moscow) and Avtandil Gogoberidze (Dinamo Tbilisi), 14 goals each. Season dates not printed. Ranking is by goal ratio as printed. Final table (pos club W-D-L GF-GA points): 1 Spartak Moscow 11-7-2 47-15 29; 2 Dynamo Tbilisi 11-5-4 39-24 27; 3 Torpedo Moscow 11-3-6 34-34 25; 4 Dynamo Moscow 8-7-5 34-19 23; 5 Zenit Leningrad 11-1-8 25-21 23; 6 Lokomotiv Moscow 6-6-8 21-28 18; 7 Krylia Sovetov Kuybyshev 6-5-9 22-25 17; 8 Dynamo Kiev 6-5-9 21-26 17; 9 Lokomotiv Kharkov 6-4-10 19-34 16; 10 Dynamo Leningrad 5-4-11 20-33 14; 11 Spartak Vilnius 2-7-11 10-33 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1983-1231-soviet-top-league-1983-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1983-12-31",
+    "effective": "1983-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1983-1231-soviet-top-league-1983-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1983. Champions Dnipro Dnipropetrovsk (the page infobox writes Dnepr Dnepropetrovsk); Torpedo Kutaisi and Nistru Kishinev relegated; top scorer Yuri Gavrilov (Spartak Moscow), 18 goals. Points deducted for the 10-draw limit as printed: Zenit Leningrad, Torpedo Moscow and Dynamo Moscow 1 each, CSKA Moscow 2. Season dates not printed. The page cites no source for the table. Final table (pos club W-D-L GF-GA points): 1 Dnipro Dnipropetrovsk 22-5-7 63-36 49; 2 Spartak Moscow 18-9-7 60-25 45; 3 Dinamo Minsk 17-9-8 51-34 43; 4 Zenit Leningrad 15-11-8 42-32 40; 5 Zalgiris Vilnius 15-9-10 38-36 39; 6 Torpedo Moscow 14-11-9 40-34 38; 7 Dynamo Kyiv 14-10-10 50-34 38; 8 Chornomorets Odessa 16-5-13 44-46 37; 9 Shakhtar Donetsk 16-5-13 48-40 37; 10 Pakhtakor Tashkent 13-9-12 37-34 35; 11 Metalist Kharkiv 12-8-14 38-40 32; 12 CSKA Moscow 11-12-11 37-33 32; 13 Neftchi Baku 10-10-14 32-38 30; 14 Ararat Yerevan 11-7-16 29-47 29; 15 Dynamo Moscow 9-11-14 30-37 28; 16 Dinamo Tbilisi 9-9-16 41-48 27; 17 Torpedo Kutaisi 4-10-20 26-58 18; 18 Nistru Kishinev 3-4-27 19-73 10. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Zenit Leningrad points 40 vs 2W+D 41 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Torpedo Moscow points 38 vs 2W+D 39 (deduction as printed in the header where the page names one; otherwise unexplained on the page); CSKA Moscow points 32 vs 2W+D 34 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Dynamo Moscow points 28 vs 2W+D 29 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end (day not printed). Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1984-1124-soviet-top-league-1984-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1984-11-24",
+    "effective": "1984-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1984-1124-soviet-top-league-1984-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1984_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1984. Champions Zenit Leningrad (first title); Pakhtakor Tashkent and CSKA Moscow relegated to the First League; top scorer Sergey Andreyev (SKA Rostov-on-Don), 19 goals. Season 10 March to 24 November 1984. Deductions as printed: Dinamo Minsk 3 points and Zalgiris Vilnius 1 point (10-draw limit); Dinamo Minsk ahead of Torpedo Moscow on head-to-head, Zalgiris ahead of Dynamo Kyiv on head-to-head. The page cites RSSSF. Final table (pos club W-D-L GF-GA points): 1 Zenit Leningrad 19-9-6 60-32 47; 2 Spartak Moscow 18-9-7 53-29 45; 3 Dnipro Dnipropetrovsk 17-8-9 54-40 42; 4 Chornomorets Odessa 16-9-9 49-38 41; 5 Dinamo Minsk 15-13-6 43-28 40; 6 Torpedo Moscow 15-10-9 43-36 40; 7 Dinamo Tbilisi 14-8-12 36-41 36; 8 Kairat Alma-Ata 13-8-13 44-42 34; 9 Zalgiris Vilnius 12-11-11 30-38 34; 10 Dynamo Kyiv 12-13-9 46-30 34; 11 Ararat Yerevan 12-7-15 46-50 31; 12 Metalist Kharkiv 12-5-17 42-53 29; 13 Shakhtar Donetsk 10-9-15 47-46 29; 14 SKA Rostov-on-Don 10-7-17 48-58 27; 15 Neftchi Baku 9-8-17 30-50 26; 16 Dynamo Moscow 8-10-16 35-43 26; 17 Pakhtakor Tashkent 10-5-19 37-58 25; 18 CSKA Moscow 5-9-20 24-55 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Dinamo Minsk points 40 vs 2W+D 43 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Zalgiris Vilnius points 34 vs 2W+D 35 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Dynamo Kyiv points 34 vs 2W+D 37 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1985-1123-soviet-top-league-1985-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1985-11-23",
+    "effective": "1985-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1985-1123-soviet-top-league-1985-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1985_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1985. Champions Dynamo Kyiv; Fakel Voronezh and SKA Rostov-on-Don relegated, Chornomorets Odessa and Neftchi Baku won the relegation play-off (27 November to 15 December); top scorer Oleh Protasov (Dnipro Dnipropetrovsk), 35 goals. Season 1 March to 23 November 1985. Points as printed after deductions: Dnipro 1, Zalgiris 1, Kairat 3, Shakhtar 2, Ararat 2, Neftchi 1. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 20-8-6 64-26 48; 2 Spartak Moscow 18-10-6 72-28 46; 3 Dnipro Dnipropetrovsk 16-11-7 71-41 42; 4 Dinamo Minsk 16-9-9 40-31 41; 5 Torpedo Moscow 13-10-11 42-40 36; 6 Zenit Leningrad 14-7-13 48-38 35; 7 Zalgiris Vilnius 12-11-11 43-49 34; 8 Dinamo Tbilisi 11-10-13 34-39 32; 9 Kairat Alma-Ata 11-13-10 43-46 32; 10 Metalist Kharkiv 12-7-15 39-55 31; 11 Torpedo Kutaisi 11-9-14 40-51 31; 12 Shakhtar Donetsk 10-12-12 46-45 30; 13 Ararat Yerevan 10-12-12 42-46 30; 14 Dinamo Moscow 11-7-16 37-50 29; 15 Chornomorets Odessa 11-7-16 44-65 29; 16 Neftchi Baku 9-11-14 30-40 28; 17 Fakel Voronezh 9-9-16 24-45 27; 18 SKA Rostov-on-Don 7-7-20 36-60 21. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Dnipro Dnipropetrovsk points 42 vs 2W+D 43 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Zalgiris Vilnius points 34 vs 2W+D 35 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Kairat Alma-Ata points 32 vs 2W+D 35 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Shakhtar Donetsk points 30 vs 2W+D 32 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Ararat Yerevan points 30 vs 2W+D 32 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Neftchi Baku points 28 vs 2W+D 29 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1986-1122-soviet-top-league-1986-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-11-22",
+    "effective": "1986-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-1122-soviet-top-league-1986-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1986 (16 clubs). Champions Dynamo Kyiv (12th title); Chornomorets Odessa and Torpedo Kutaisi relegated; top scorer Aleksandr Borodyuk (Dynamo Moscow), 21 goals. Season 1 March to 22 November 1986, postponed games to 7 December. The table is marked \"citation needed\" on the page; deductions as printed: Dinamo Moscow 1 point, Neftchi Baku 2 points (10-draw limit), Torpedo Moscow carries the same footnote as Dinamo Moscow. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 14-11-5 53-33 39; 2 Dinamo Moscow 14-11-5 46-26 38; 3 Spartak Moscow 14-9-7 52-21 37; 4 Zenit Leningrad 12-9-9 44-36 33; 5 Dinamo Tbilisi 12-9-9 36-36 33; 6 Shakhtar Donetsk 11-9-10 40-38 31; 7 Kairat Alma-Ata 11-8-11 33-39 30; 8 Zalgiris Vilnius 11-8-11 32-37 30; 9 Torpedo Moscow 10-11-9 31-28 30; 10 Dinamo Minsk 10-8-12 37-40 28; 11 Dnipro Dnipropetrovsk 8-12-10 41-41 28; 12 Metalist Kharkiv 9-9-12 21-25 27; 13 Neftchi Baku 8-12-10 33-38 26; 14 Ararat Yerevan 8-10-12 27-44 26; 15 Chornomorets Odessa 8-7-15 29-37 23; 16 Torpedo Kutaisi 5-7-18 24-60 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Dinamo Moscow points 38 vs 2W+D 39 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Torpedo Moscow points 30 vs 2W+D 31 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Neftchi Baku points 26 vs 2W+D 28 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1987-1116-soviet-top-league-1987-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-11-16",
+    "effective": "1987-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-1116-soviet-top-league-1987-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1987. Champions Spartak Moscow (11th title per the infobox); CSKA Moscow and Guria Lanchkhuti relegated; top scorer Oleh Protasov (Dnipro Dnipropetrovsk), 18 goals. Season 9 March to 16 November 1987. Deductions as printed: Spartak Moscow, Dinamo Moscow and CSKA Moscow 1 point each, Torpedo Moscow 2 points (10-draw limit). The page cites RSSSF. Final table (pos club W-D-L GF-GA points): 1 Spartak Moscow 16-11-3 49-26 42; 2 Dnipro Dnipropetrovsk 15-9-6 42-22 39; 3 Zalgiris Vilnius 14-8-8 43-29 36; 4 Torpedo Moscow 12-12-6 35-25 34; 5 Dinamo Minsk 12-9-9 33-25 33; 6 Dynamo Kyiv 11-10-9 37-27 32; 7 Shakhtar Donetsk 10-10-10 29-31 30; 8 Ararat Yerevan 13-3-14 32-45 29; 9 Neftchi Baku 9-10-11 33-30 28; 10 Dinamo Moscow 9-11-10 27-30 28; 11 Metalist Kharkiv 10-7-13 23-32 27; 12 Kairat Alma-Ata 10-6-14 27-38 26; 13 Dinamo Tbilisi 9-7-14 31-40 25; 14 Zenit Leningrad 7-10-13 25-37 24; 15 CSKA Moscow 7-11-12 26-35 24; 16 Guria Lanchkhuti 5-8-17 18-38 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Spartak Moscow points 42 vs 2W+D 43 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Torpedo Moscow points 34 vs 2W+D 36 (deduction as printed in the header where the page names one; otherwise unexplained on the page); Dinamo Moscow points 28 vs 2W+D 29 (deduction as printed in the header where the page names one; otherwise unexplained on the page); CSKA Moscow points 24 vs 2W+D 25 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1988-1119-soviet-top-league-1988-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-11-19",
+    "effective": "1988-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1119-soviet-top-league-1988-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1988. Champions Dnipro Dnipropetrovsk (second title); Neftchi Baku and Kairat Alma-Ata relegated; top scorers Aleksandr Borodyuk (Dynamo Moscow) and Yevhen Shakhov (Dnipro), 16 goals each. Season 7 March to 19 November 1988. Lokomotiv Moscow had 2 points deducted (10-draw limit); the page names Ararat \"Erevan\" in the table. Final table (pos club W-D-L GF-GA points): 1 Dnipro Dnipropetrovsk 18-10-2 49-23 46; 2 Dynamo Kyiv 17-9-4 43-19 43; 3 Torpedo Moscow 17-8-5 39-23 42; 4 Spartak Moscow 14-11-5 40-26 39; 5 Zalgiris Vilnius 14-7-9 39-35 35; 6 Zenit Leningrad 11-9-10 35-34 31; 7 Lokomotiv Moscow 10-12-8 35-29 30; 8 Shakhtar Donetsk 9-10-11 30-28 28; 9 Ararat Yerevan 9-9-12 21-28 27; 10 Dinamo Moscow 9-8-13 32-38 26; 11 Metalist Kharkiv 8-10-12 29-36 26; 12 Dinamo Minsk 7-11-12 29-34 25; 13 Chornomorets Odessa 9-6-15 24-37 24; 14 Dinamo Tbilisi 9-5-16 28-37 23; 15 Neftchi Baku 5-7-18 28-46 17; 16 Kairat Alma-Ata 6-4-20 25-53 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Lokomotiv Moscow points 30 vs 2W+D 32 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1989-1027-soviet-top-league-1989-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-10-27",
+    "effective": "1989-10-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-1027-soviet-top-league-1989-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1989. Champions Spartak Moscow (12th title); Lokomotiv Moscow and Zenit Leningrad relegated; the infobox also lists Dinamo Tbilisi and Guria Lanchkhuti as relegated and marked \"withdrew\" (Guria is not in the table); Zalgiris Vilnius and Dinamo Tbilisi are marked (X) in the table; top scorer Sergey Rodionov (Spartak Moscow, infobox spelling Radionov), 16 goals. Season 11 March to 27 October 1989. Final table (pos club W-D-L GF-GA points): 1 Spartak Moscow 17-10-3 49-19 44; 2 Dnipro Dnipropetrovsk 18-6-6 47-27 42; 3 Dynamo Kyiv 13-12-5 44-27 38; 4 Zalgiris Vilnius 14-8-8 39-29 36; 5 Torpedo Moscow 11-13-6 40-26 35; 6 Chornomorets Odesa 11-9-10 40-41 31; 7 Metalist Kharkiv 10-10-10 30-33 30; 8 Dinamo Moscow 9-12-9 31-26 30; 9 Dinamo Minsk 11-7-12 35-33 29; 10 Rotor Volgograd 9-9-12 28-35 27; 11 Dinamo Tbilisi 6-13-11 27-32 25; 12 Ararat Yerevan 8-8-14 25-41 24; 13 Pamir Dushanbe 7-10-13 20-38 24; 14 Shakhtar Donetsk 9-5-16 24-36 23; 15 Lokomotiv Moscow 7-9-14 20-32 23; 16 Zenit Leningrad 5-9-16 24-48 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1990-1020-soviet-top-league-1990-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-20",
+    "effective": "1990-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1020-soviet-top-league-1990-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Soviet_Top_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Soviet Top League 1990 (13 clubs played 24 games). Champions Dynamo Kyiv (13th title); Rotor Volgograd marked relegated (it lost the promotion/relegation play-off to Lokomotiv Moscow 3-2 on aggregate); Zalgiris Vilnius withdrew from the championship and its record was annulled (listed as (R), 1 loss, 0-0, 0 points, not in the check); top scorers Oleg Protasov (Dynamo Kyiv) and Valeri Shmarov (Spartak Moscow), 12 goals each. Season 1 March to 20 October 1990. The last 6,825 characters of the page were not read. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 14-6-4 44-20 34; 2 CSKA Moscow 13-5-6 43-26 31; 3 Dinamo Moscow 12-7-5 27-24 31; 4 Torpedo Moscow 13-4-7 28-24 30; 5 Spartak Moscow 12-5-7 39-26 29; 6 Dnipro Dnipropetrovsk 11-6-7 39-26 28; 7 Ararat Yerevan 8-7-9 25-23 23; 8 Shakhtar Donetsk 6-10-8 23-31 22; 9 Chornomorets Odesa 8-3-13 23-29 19; 10 Pamir Dushanbe 7-4-13 26-34 18; 11 Metalist Kharkiv 5-8-11 13-28 18; 12 Dinamo Minsk 6-3-15 20-34 15; 13 Rotor Volgograd 4-6-14 14-39 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end as printed. Scope country russia stands for the USSR (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1951-1231-yugoslav-first-league-1951-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-12-31",
+    "effective": "1951-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1951-1231-yugoslav-first-league-1951-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1951_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1951 (12 clubs, 22 games). Champions Red Star Belgrade (first title, ahead of Dinamo Zagreb on goal average with equal points as printed); Spartak Subotica and Napredak Krusevac relegated; top scorer Kosta Tomasevic (Red Star), 16 goals. Borac Zagreb merged into NK Zagreb at the end of the season. Season dates not printed. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 17-1-4 50-21 35; 2 Dinamo Zagreb 16-3-3 45-19 35; 3 Hajduk Split 14-4-4 52-21 32; 4 Partizan 10-4-8 34-24 24; 5 BSK Belgrade 8-6-8 34-24 22; 6 Lokomotiva 7-6-9 32-34 20; 7 Sarajevo 6-8-8 25-39 20; 8 Vojvodina 8-3-11 26-30 19; 9 Borac Zagreb 7-4-11 30-33 18; 10 Macva Sabac 6-5-11 25-33 17; 11 Spartak Subotica 7-2-13 16-47 16; 12 Napredak Krusevac 2-2-18 16-60 6. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1953-0630-yugoslav-first-league-1952-53-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-06-30",
+    "effective": "1953-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0630-yugoslav-first-league-1952-53-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1952%E2%80%9353_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1952-53 (12 clubs, 22 games). Champions Red Star Belgrade (second title); the table marks Velez and NK Zagreb relegated while the infobox lists Velez and Napredak Krusevac (not in the table; the page does not resolve it); top scorer Todor Zivanovic (Red Star), 17 goals. Season dates not printed. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 13-5-4 47-27 31; 2 Hajduk Split 11-7-4 49-35 29; 3 Partizan 11-3-8 58-36 25; 4 Vojvodina 10-4-8 37-36 24; 5 BSK Belgrade 9-5-8 34-37 23; 6 Sarajevo 9-4-9 39-33 22; 7 Dinamo Zagreb 8-6-8 32-30 22; 8 Lokomotiva 6-9-7 33-40 21; 9 Vardar 7-5-10 37-46 19; 10 Spartak Subotica 8-3-11 33-44 19; 11 Velez 6-3-13 30-51 15; 12 NK Zagreb 5-4-13 23-37 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1954-0630-yugoslav-first-league-1953-54-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-30",
+    "effective": "1954-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0630-yugoslav-first-league-1953-54-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953%E2%80%9354_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1953-54 (14 clubs, 26 games). Champions Dinamo Zagreb (second title); Odred Ljubljana and Rabotnicki relegated; top scorer Stjepan Bobek (Partizan), 21 goals. Season dates not printed. Final table (pos club W-D-L GF-GA points): 1 Dinamo Zagreb 19-4-3 72-22 42; 2 Partizan 18-5-3 77-30 41; 3 Red Star Belgrade 17-4-5 51-22 38; 4 Hajduk Split 16-3-7 55-34 35; 5 Vojvodina 14-5-7 60-37 33; 6 Spartak Subotica 12-3-11 51-50 27; 7 Sarajevo 10-4-12 35-45 24; 8 BSK Belgrade 8-7-11 38-40 23; 9 Vardar 5-10-11 31-38 20; 10 Proleter Osijek 6-8-12 34-62 20; 11 Lokomotiva 7-5-14 38-49 19; 12 Radnicki Belgrade 8-3-15 38-51 19; 13 Odred 4-4-18 39-71 12; 14 Rabotnicki 4-3-19 20-88 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1983-0626-yugoslav-first-league-1982-83-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1983-06-26",
+    "effective": "1983-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1983-0626-yugoslav-first-league-1982-83-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982%E2%80%9383_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1982-83 (18 clubs). Champions Partizan (ninth title); OFK Belgrade and Galenika Zemun relegated; top scorer Sulejman Halilovic, 18 goals. Season 14 August 1982 to 26 June 1983. Final table (pos club W-D-L GF-GA points): 1 Partizan 17-11-6 58-37 45; 2 Hajduk Split 14-15-5 51-33 43; 3 Dinamo Zagreb 14-15-5 56-40 43; 4 Radnicki Nis 15-10-9 45-39 40; 5 Red Star Belgrade 13-11-10 55-50 37; 6 Sloboda Tuzla 12-11-11 44-33 35; 7 Olimpija 11-13-10 33-31 35; 8 Vardar 13-9-12 43-47 35; 9 Vojvodina 12-10-12 38-60 34; 10 Zeljeznicar 11-11-12 41-40 33; 11 Sarajevo 10-12-12 45-44 32; 12 Dinamo Vinkovci 12-7-15 56-59 31; 13 Velez 11-9-14 54-57 31; 14 Buducnost 11-9-14 39-52 31; 15 Rijeka 10-10-14 51-52 30; 16 Osijek 11-7-16 48-51 29; 17 OFK Belgrade 9-10-15 38-45 28; 18 Galenika Zemun 4-12-18 31-56 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1984-0530-yugoslav-first-league-1983-84-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1984-05-30",
+    "effective": "1984-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1984-0530-yugoslav-first-league-1983-84-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983%E2%80%9384_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1983-84. Champions Red Star Belgrade (15th title); Olimpija Ljubljana and Celik Zenica relegated, Iskra Bugojno and Sutjeska Niksic promoted; top scorer Darko Pancev (Vardar), 19 goals. Season 14 August 1983 to 30 May 1984; ranking by points, goal difference, goals scored (source rsssf). Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 17-10-7 52-26 44; 2 Partizan 15-12-7 43-25 42; 3 Zeljeznicar 15-12-7 52-35 42; 4 Rijeka 16-10-8 53-37 42; 5 Hajduk Split 12-15-7 39-22 39; 6 Osijek 12-10-12 36-39 34; 7 Radnicki Nis 15-3-16 40-47 33; 8 Pristina 15-3-16 36-55 33; 9 Sarajevo 11-10-13 53-46 32; 10 Vojvodina 11-10-13 39-36 32; 11 Dinamo Vinkovci 11-10-13 41-54 32; 12 Dinamo Zagreb 11-9-14 58-51 31; 13 Velez 11-9-14 33-35 31; 14 Buducnost 12-7-15 33-37 31; 15 Vardar 14-3-17 46-56 31; 16 Sloboda Tuzla 12-7-15 41-53 31; 17 Olimpija 10-8-16 29-40 28; 18 Celik 9-6-19 36-66 24. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1985-0630-yugoslav-first-league-1984-85-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1985-06-30",
+    "effective": "1985-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1985-0630-yugoslav-first-league-1984-85-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1984%E2%80%9385_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1984-85. Champions Sarajevo (second title); Iskra Bugojno and Radnicki Nis relegated; top scorer Zlatko Vujovic (Hajduk Split), 25 goals. Season 19 August 1984 to 30 June 1985. Final table (pos club W-D-L GF-GA points): 1 Sarajevo 19-10-5 51-30 48; 2 Hajduk Split 16-12-6 65-42 44; 3 Partizan 14-11-9 46-34 39; 4 Red Star Belgrade 16-6-12 63-38 38; 5 Vardar 16-5-13 67-58 37; 6 Dinamo Zagreb 14-8-12 47-38 36; 7 Zeljeznicar 11-12-11 53-46 34; 8 Rijeka 12-10-12 49-48 34; 9 Sutjeska Niksic 11-11-12 41-42 33; 10 Pristina 13-6-15 44-49 32; 11 Velez 10-12-12 39-44 32; 12 Osijek 12-7-15 37-46 31; 13 Sloboda Tuzla 10-11-13 28-38 31; 14 Dinamo Vinkovci 11-8-15 40-51 30; 15 Buducnost 11-8-15 31-49 30; 16 Vojvodina 9-11-14 36-47 29; 17 Iskra 8-11-15 32-50 27; 18 Radnicki Nis 8-11-15 27-46 27. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1986-0629-yugoslav-first-league-1985-86-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-06-29",
+    "effective": "1986-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-0629-yugoslav-first-league-1985-86-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1985%E2%80%9386_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1985-86. Champions Partizan per the infobox; OFK Belgrade and Vojvodina relegated; top scorer Davor Cop, 22 goals. Season 11 August 1985 to 29 June 1986. The page notes the title was disputed: after the week-34 match-fixing scandal the Yugoslav FA stripped Partizan of the title in favour of Red Star, a later court ruling restored Partizan. Final table (pos club W-D-L GF-GA points): 1 Partizan 21-7-6 65-29 49; 2 Red Star Belgrade 21-7-6 73-38 49; 3 Velez 13-11-10 64-50 37; 4 Hajduk Split 15-7-12 55-44 37; 5 Rijeka 12-13-9 42-31 37; 6 Dinamo Zagreb 11-14-9 53-43 36; 7 Zeljeznicar 15-5-14 58-63 35; 8 Vardar 14-6-14 52-59 34; 9 Osijek 12-9-13 39-42 33; 10 Sutjeska Niksic 14-4-16 55-61 32; 11 Pristina 13-6-15 37-47 32; 12 Sloboda Tuzla 11-9-14 47-59 31; 13 Dinamo Vinkovci 11-8-15 51-54 30; 14 Buducnost 13-4-17 47-52 30; 15 Sarajevo 11-8-15 41-46 30; 16 Celik 11-8-15 39-49 30; 17 OFK Belgrade 12-6-16 48-63 30; 18 Vojvodina 6-8-20 33-69 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1987-0614-yugoslav-first-league-1986-87-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-06-14",
+    "effective": "1987-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-0614-yugoslav-first-league-1986-87-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%9387_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1986-87. Champions Partizan; Dinamo Vinkovci and Spartak Subotica relegated; top scorer Radmilo Mihajlovic (Zeljeznicar), 23 goals. Season 10 August 1986 to 14 June 1987. The page notes the title went to Partizan because a 6-point deduction that had made Vardar Skopje champions was declared invalid. Final table (pos club W-D-L GF-GA points): 1 Partizan 16-11-7 58-29 43; 2 Velez 19-4-11 65-46 42; 3 Red Star Belgrade 16-9-9 57-37 41; 4 Rijeka 14-10-10 44-42 38; 5 Vardar 15-8-11 40-39 38; 6 Dinamo Zagreb 14-9-11 49-43 37; 7 Buducnost 14-9-11 40-36 37; 8 Hajduk Split 14-8-12 41-41 36; 9 Zeljeznicar 14-6-14 55-46 34; 10 Sutjeska Niksic 12-10-12 50-52 34; 11 Osijek 15-4-15 40-44 34; 12 Celik Zenica 14-5-15 48-52 33; 13 Sarajevo 12-9-13 39-49 33; 14 Pristina 11-7-16 35-48 29; 15 Sloboda Tuzla 9-10-15 38-44 28; 16 Radnicki Nis 9-10-15 29-39 28; 17 Dinamo Vinkovci 10-8-16 29-51 28; 18 Spartak Subotica 5-9-20 30-49 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1988-0612-yugoslav-first-league-1987-88-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-06-12",
+    "effective": "1988-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0612-yugoslav-first-league-1987-88-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%9388_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1987-88. Champions Red Star Belgrade (16th title); Sutjeska Niksic and Pristina relegated; top scorer Dusko Milinkovic (Rad), 16 goals. Season 2 August 1987 to 12 June 1988. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 17-11-6 66-39 45; 2 Partizan 17-10-7 62-37 44; 3 Velez 15-12-7 61-34 42; 4 Dinamo Zagreb 16-10-8 55-36 42; 5 Sloboda Tuzla 14-10-10 53-41 38; 6 Vardar 15-7-12 37-40 37; 7 Radnicki Nis 14-4-16 48-46 32; 8 Rijeka 9-14-11 33-39 32; 9 Buducnost 10-12-12 40-48 32; 10 Vojvodina 11-10-13 40-51 32; 11 Osijek 10-11-13 44-61 31; 12 Zeljeznicar 8-14-12 38-44 30; 13 Hajduk Split 8-14-12 40-50 30; 14 Sarajevo 11-8-15 37-47 30; 15 Rad 11-8-15 44-56 30; 16 Celik 12-5-17 39-45 29; 17 Sutjeska Niksic 10-9-15 42-49 29; 18 Pristina 10-7-17 43-59 27. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1989-0604-yugoslav-first-league-1988-89-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-06-04",
+    "effective": "1989-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-0604-yugoslav-first-league-1988-89-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%9389_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1988-89 (from this season drawn matches went to a penalty shoot-out: a shoot-out win PKW earned 1 point, a loss PKL none, as the points check shows). Champions Vojvodina (second title); Napredak Krusevac and Celik Zenica relegated; the infobox gives top scorer Davor Suker with 33 goals while the top-scorers section lists 18 (the page is inconsistent). Season 6 August 1988 to 4 June 1989. Final table (pos club W-PKW-PKL-L GF-GA points): 1 Vojvodina 18-5-1-10 50-38 41; 2 Red Star Belgrade 18-2-5-9 55-30 38; 3 Hajduk Split 15-6-4-9 50-29 36; 4 Rad 13-9-2-10 46-38 35; 5 Dinamo Zagreb 16-2-7-9 42-29 34; 6 Partizan 15-3-4-12 52-37 33; 7 Radnicki Nis 14-3-4-13 42-35 31; 8 Osijek 13-5-2-14 49-50 31; 9 Vardar 13-3-4-14 46-51 29; 10 Rijeka 14-0-7-13 35-34 28; 11 Velez 13-2-2-17 42-43 28; 12 Sloboda Tuzla 11-6-6-11 35-42 28; 13 Sarajevo 11-6-4-13 35-42 28; 14 Buducnost 12-4-3-15 32-43 28; 15 Spartak Subotica 11-4-3-16 30-39 26; 16 Zeljeznicar 12-1-3-18 34-49 25; 17 Napredak Krusevac 11-1-4-18 42-59 23; 18 Celik 9-5-2-18 31-60 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: Celik points 17 vs 2W+D 23 (deduction as printed in the header where the page names one; otherwise unexplained on the page). Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1990-0516-yugoslav-first-league-1989-90-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-16",
+    "effective": "1990-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0516-yugoslav-first-league-1989-90-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1989-90 (shoot-out system: PKW 1 point). Champions Red Star Belgrade; Vardar relegated; top scorer Darko Pancev (Red Star), 25 goals. Season 29 July 1989 to 16 May 1990. Final table (pos club W-PKW-PKL-L GF-GA points): 1 Red Star Belgrade 24-3-2-5 79-29 51; 2 Dinamo Zagreb 16-8-3-7 53-25 40; 3 Hajduk Split 18-2-1-13 50-35 38; 4 Partizan 18-1-3-12 51-42 37; 5 Rad 16-4-2-12 41-31 36; 6 Rijeka 14-5-1-14 29-35 33; 7 Zeljeznicar 14-4-2-14 37-40 32; 8 Olimpija 14-2-4-14 49-40 30; 9 Sloboda Tuzla 15-0-4-15 43-46 30; 10 Buducnost 13-3-5-13 30-35 29; 11 Vojvodina 13-3-3-15 43-51 29; 12 Spartak Subotica 12-4-2-16 28-40 28; 13 Sarajevo 13-1-3-17 46-49 27; 14 Borac Banja Luka 12-3-4-15 28-40 27; 15 Radnicki Nis 12-2-6-14 42-48 26; 16 Osijek 12-2-2-18 28-47 26; 17 Velez 11-3-3-17 38-51 25; 18 Vardar 8-1-1-24 33-64 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1992-0524-yugoslav-first-league-1991-92-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-24",
+    "effective": "1992-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0524-yugoslav-first-league-1991-92-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1991-92 (the 64th edition, 11 August 1991 to 24 May 1992). Only clubs from Serbia, Montenegro, Bosnia and Herzegovina and Macedonia took part; Croatia and Slovenia had left before the season. Champions Red Star Belgrade (19th title), Partizan runners-up; top scorer Darko Pancev (Red Star), 25 goals. Sarajevo, Sloboda Tuzla and Velez Mostar withdrew six rounds before the end of the season because of the outbreak of the Bosnian War, Zeljeznicar missed the second half; the page notes that if the results involving Sarajevo, Velez and Sloboda were voided Partizan would have been champion. Final table (pos club W-PKW-PKL-L GF-GA points): 1 Red Star Belgrade 23-4-1-5 77-24 50; 2 Partizan 21-4-6-2 59-18 46; 3 Vojvodina 19-4-1-9 45-31 42; 4 OFK Beograd 19-3-5-6 62-36 41; 5 Proleter Zrenjanin 16-3-1-13 41-43 35; 6 Vardar 15-4-2-12 50-34 34; 7 Rad 14-1-2-16 48-43 29; 8 Borac Banja Luka 11-6-4-12 24-32 28; 9 Sarajevo 12-3-3-14 33-45 27; 10 Zemun 12-2-5-14 44-43 26; 11 Radnicki Nis 12-2-3-16 37-48 26; 12 Buducnost 10-3-5-15 30-32 23; 13 Sutjeska Niksic 11-1-5-16 40-47 23; 14 Velez 10-3-2-17 34-53 23; 15 Pelister 9-2-1-21 30-57 20; 16 Spartak Subotica 7-3-6-17 24-49 17; 17 Sloboda Tuzla 7-2-1-21 21-61 16; 18 Zeljeznicar 6-3-0-8 18-24 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; values left as printed on the page, differences found: goals for 717 vs against 720. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1952-0622-yugoslav-first-league-1952-final-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1952-06-22",
+    "effective": "1952-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1952-0622-yugoslav-first-league-1952-final-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1952_Yugoslav_First_League"
+    ],
+    "notes": "R-274 (en.wikipedia, fetch tool): Yugoslav First League 1952 (season 2 March to 22 June 1952; a preliminary stage in two groups then three final-round groups, the page prints no single 1-12 table; the two preliminary group tables were not read). Champions Hajduk Split (fourth title); Rabotnicki and Macva Sabac relegated to the Second League; top scorers Stanoje Jocic (BSK Belgrade) 13, Vladimir Firm (Lokomotiva) 11, Drago Hmelina (Lokomotiva) 10. Final round (pos club W-D-L GF-GA points, 6 games each). Championship group: 1 Hajduk Split 4-1-1 12-4 9; 2 Red Star Belgrade 3-2-1 11-6 8; 3 Lokomotiva 2-0-4 12-19 4; 4 Dinamo Zagreb 0-3-3 8-14 3. Central group: 5 BSK Belgrade 5-1-0 15-6 11; 6 Partizan 3-1-2 17-11 7; 7 Vardar 2-1-3 8-15 5; 8 Vojvodina 0-1-5 7-15 1. Relegation group: 9 Sarajevo 3-2-1 8-3 8; 10 NK Zagreb 2-3-1 6-6 7; 11 Rabotnicki 2-1-3 10-14 5; 12 Macva Sabac 1-2-3 7-8 4. Table checked in code: each group W+D+L = 6, 2W+D = points, wins = losses, goals for = goals against; no defects. Scope country serbia stands for Yugoslavia (STAGING_SCHEMA_PROPOSALS section 8)."
+  },
+  {
+    "id": "press-1968-1231-soviet-cup-finals-1951-1968",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-12-31",
+    "effective": "1968-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1231-soviet-cup-finals-1951-1968",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Soviet Cup\", fetch tool; first 100,000 of 115,601 characters read): Soviet Cup finals 1951 to 1967-68, winner, score and runner-up as printed (season labels as printed): 1951 CDSA Moscow 2-1 after extra time v Kalinin team; 1952 Torpedo Moscow 1-0 v Spartak Moscow; 1953 Dynamo Moscow 1-0 v Zenit Kuybyshev; 1954 Dynamo Kyiv 2-1 v Spartak Yerevan; 1955 CDSA Moscow 2-1 v Dynamo Moscow; 1956 not held (as printed: \"No competition\"); 1957 Lokomotiv Moscow 1-0 v Spartak Moscow; 1958 Spartak Moscow 1-0 after extra time v Torpedo Moscow; 1959-60 Torpedo Moscow 4-3 after extra time v Dinamo Tbilisi; 1961 Shakhtyor Stalino 3-1 v Torpedo Moscow; 1962 Shakhtyor Donetsk 2-0 v Znamya Truda Orekhovo-Zuyevo; 1963 Spartak Moscow 2-0 v Shakhtar Donetsk; 1964 Dynamo Kyiv 1-0 v Krylya Sovetov Kuybyshev; 1965 Spartak Moscow 0-0, replay 2-1 after extra time v Dynamo Minsk; 1965-66 Dynamo Kyiv 2-0 v Torpedo Moscow; 1966-67 Dynamo Moscow 3-0 v CSKA Moscow; 1967-68 Torpedo Moscow 1-0 v Pakhtakor Tashkent. Winner and runner-up of 1937-1950 are in press-1950-1201-soviet-cup-finals-1937-1950. The page prints no dates or venues in the part read. Scope country russia stands for the USSR."
+  },
+  {
+    "id": "press-1978-1231-soviet-cup-finals-1969-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-soviet-cup-finals-1969-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Soviet Cup\", fetch tool; first 100,000 of 115,601 characters read): Soviet Cup finals 1969 to 1982, winner, score and runner-up as printed (season labels as printed): 1969 Karpaty Lviv 2-1 v SKA Rostov-on-Don; 1970 Dynamo Moscow 2-1 v Dinamo Tbilisi; 1971 Spartak Moscow 2-2, replay 1-0 v SKA Rostov-on-Don; 1972 Torpedo Moscow 0-0, replay 1-1 (5-1 on penalties) v Spartak Moscow; 1973 Ararat Yerevan 2-1 after extra time v Dynamo Kyiv; 1974 Dynamo Kyiv 3-0 after extra time v Zorya Voroshilovgrad; 1975 Ararat Yerevan 2-1 (runner-up not printed); 1976 Dinamo Tbilisi 3-0 v Ararat Yerevan; 1977 Dynamo Moscow 1-0 v Torpedo Moscow; 1978 Dynamo Kyiv 2-1 after extra time v Shakhtar Donetsk; 1979 Dinamo Tbilisi 0-0 (5-4 on penalties) v Dynamo Moscow; 1980 Shakhtar Donetsk 2-1 v Dinamo Tbilisi; 1981 SKA Rostov-on-Don 1-0 v Spartak Moscow; 1982 Dynamo Kyiv 1-0 v Torpedo Moscow. Winner and runner-up of 1937-1950 are in press-1950-1201-soviet-cup-finals-1937-1950. The page prints no dates or venues in the part read. Scope country russia stands for the USSR."
+  },
+  {
+    "id": "press-1992-0601-soviet-cup-finals-1979-1992",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-01",
+    "effective": "1992-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0601-soviet-cup-finals-1979-1992",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Soviet Cup\", fetch tool; first 100,000 of 115,601 characters read): Soviet Cup finals 1983 to 1991-92, winner, score and runner-up as printed (season labels as printed): 1983 Shakhtar Donetsk 1-0 v Metalist Kharkiv; 1984 Dynamo Moscow 2-0 after extra time v Zenit Leningrad; 1984-85 Dynamo Kyiv 2-1 v Shakhtar Donetsk; 1985-86 Torpedo Moscow 1-0 (runner-up not printed); 1986-87 Dynamo Kyiv 3-3 (4-2 on penalties) v Dynamo Minsk; 1987-88 Metalist Kharkiv 2-0 v Torpedo Moscow; 1988-89 Dnipro Dnipropetrovsk 1-0 (runner-up not printed); 1989-90 Dynamo Kyiv 6-1 v Lokomotiv Moscow; 1990-91 CSKA Moscow 3-2 v Torpedo Moscow; 1991-92 Spartak Moscow 2-0 v CSKA Moscow. Winner and runner-up of 1937-1950 are in press-1950-1201-soviet-cup-finals-1937-1950. The page prints no dates or venues in the part read. Scope country russia stands for the USSR."
+  },
+  {
+    "id": "press-1963-0630-yugoslav-cup-finals-1951-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-yugoslav-cup-finals-1951-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslav_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Yugoslav Cup\", fetch tool): Yugoslav Cup finals 1951 to 1963-64, winner, score and runner-up as printed: 1951 Dinamo Zagreb 4-0 v Vojvodina; 1952 Partizan 6-0 v Red Star; 1953 BSK Belgrade 2-0 v Hajduk Split; 1954 Partizan 4-1 v Red Star; 1955 BSK Belgrade 2-0 v Hajduk Split; 1956-57 Partizan 5-3 v Radnicki Belgrade; 1957-58 Red Star 4-0 v Velez Mostar; 1958-59 Red Star 3-1 v Partizan; 1959-60 Dinamo Zagreb 3-2 v Partizan; 1960-61 Vardar 2-1 v Varteks; 1961-62 OFK Belgrade 4-1 v Spartak Subotica; 1962-63 Dinamo Zagreb 4-1 v Hajduk Split; 1963-64 Red Star 3-0 v Dinamo Zagreb. The page prints no dates or venues in the list (omitted); win counts and double marks (the page marks Partizan 1947, Red Star 1958-59, 1963-64, 1967-68, 1969-70, 1989-90, Hajduk 1973 and 1974 as doubles) not copied. Finals 1947-1950 are in press-1950-1201-yugoslav-cup-finals-1947-1950. Scope country serbia stands for Yugoslavia."
+  },
+  {
+    "id": "press-1978-0630-yugoslav-cup-finals-1964-65-1976-77",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-yugoslav-cup-finals-1964-65-1976-77",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslav_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Yugoslav Cup\", fetch tool): Yugoslav Cup finals 1964-65 to 1979-80, winner, score and runner-up as printed: 1964-65 Dinamo Zagreb 2-1 v Buducnost Titograd; 1965-66 OFK Belgrade 6-2 v Dinamo Zagreb; 1966-67 Hajduk Split 2-1 v Sarajevo; 1967-68 Red Star 7-0 v Bor; 1968-69 Dinamo Zagreb 3-3, replay 3-0 v Hajduk Split; 1969-70 Red Star 3-2 after extra time v Olimpija Ljubljana; 1970-71 Red Star 6-0 v Sloboda Tuzla; 1971-72 Hajduk Split 2-1 v Dinamo Zagreb; 1973 Hajduk Split 3-2 v Red Star; 1974 Hajduk Split 1-0 v Borac Banja Luka; 1975-76 Hajduk Split 1-0 after extra time v Dinamo Zagreb; 1976-77 Hajduk Split 2-0 after extra time v Buducnost Titograd; 1977-78 Rijeka 1-0 after extra time v Trepca; 1978-79 Rijeka 2-1 v Partizan; 1979-80 Dinamo Zagreb 2-1 v Red Star. The page prints no dates or venues in the list (omitted); win counts and double marks (the page marks Partizan 1947, Red Star 1958-59, 1963-64, 1967-68, 1969-70, 1989-90, Hajduk 1973 and 1974 as doubles) not copied. Finals 1947-1950 are in press-1950-1201-yugoslav-cup-finals-1947-1950. Scope country serbia stands for Yugoslavia."
+  },
+  {
+    "id": "press-1992-0601-yugoslav-cup-finals-1977-78-1991-92",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-01",
+    "effective": "1992-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0601-yugoslav-cup-finals-1977-78-1991-92",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslav_Cup"
+    ],
+    "notes": "R-274 (en.wikipedia \"Yugoslav Cup\", fetch tool): Yugoslav Cup finals 1980-81 to 1991-92, winner, score and runner-up as printed: 1980-81 Velez Mostar 3-2 v Zeljeznicar Sarajevo; 1981-82 Red Star 6-4 v Dinamo Zagreb; 1982-83 Dinamo Zagreb 3-2 v Sarajevo; 1983-84 Hajduk Split 2-1 v Red Star; 1984-85 Red Star 3-2 v Dinamo Zagreb; 1985-86 Velez Mostar 3-1 v Dinamo Zagreb; 1986-87 Hajduk Split 1-1 (decided on penalties after extra time) v Rijeka; 1987-88 Borac Banja Luka 1-0 v Red Star; 1988-89 Partizan 6-1 v Velez Mostar; 1989-90 Red Star 1-0 v Hajduk Split; 1990-91 Hajduk Split 1-0 v Red Star; 1991-92 Partizan 3-2 v Red Star. The page prints no dates or venues in the list (omitted); win counts and double marks (the page marks Partizan 1947, Red Star 1958-59, 1963-64, 1967-68, 1969-70, 1989-90, Hajduk 1973 and 1974 as doubles) not copied. Finals 1947-1950 are in press-1950-1201-yugoslav-cup-finals-1947-1950. Scope country serbia stands for Yugoslavia."
+  },
+  {
+    "id": "press-1917-egypt-sultan-hussein-cup-first-tournament",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-12-31",
+    "effective": "1917-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-egypt-sultan-hussein-cup-first-tournament",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_in_Egypt"
+    ],
+    "notes": "R-275: Football in Egypt page: the Sultan Hussein Cup 'was launched in 1917' and is called the first official football tournament; Zamalek was the only Egyptian club in it at first (a sign of resistance to the British), Al Ahly initially refused and entered in 1918; Zamalek won the cup in 1921. The page prints no Ottoman-period football, no founding date for the Egyptian Football Association and no first matches. The Egypt Cup, 'the oldest tournament in Egyptian football still being held', followed (first winner Zamalek, 1922). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-19481022-egypt-premier-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-10-22",
+    "effective": "1948-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19481022-egypt-premier-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_Premier_League"
+    ],
+    "notes": "R-275: Egyptian Premier League page: infobox founded 22 October 1948, 'founded by royal decree, and began play in 1948' under the Egyptian Football Association; the season table starts with 1948-49 and the first match was played on 22 October. Al Ahly won the first title. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-egypt-premier-league-champions-1948-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-egypt-premier-league-champions-1948-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_Premier_League"
+    ],
+    "notes": "R-275: Egyptian Premier League champions season by season as printed (title number in brackets; no runners-up printed): 1948-49 Al Ahly (1), 1949-50 Al Ahly (2), 1950-51 Al Ahly (3), 1951-52 not played, 1952-53 Al Ahly (4), 1953-54 Al Ahly (5), 1954-55 not finished, 1955-56 Al Ahly (6), 1956-57 Al Ahly (7), 1957-58 Al Ahly (8), 1958-59 Al Ahly (9), 1959-60 Zamalek (1), 1960-61 Al Ahly (10), 1961-62 Al Ahly (11), 1962-63 Tersana (1), 1963-64 Zamalek (2), 1964-65 Zamalek (3), 1965-66 El Olympi (1), 1966-67 Ismaily (1), 1967-71 not played, 1971-72 not finished (the page adds: no winner declared, despite Zamalek finishing first in the table), 1972-73 Ghazl El Mahalla (1), 1973-74 not finished, 1974-75 Al Ahly (12), 1975-76 (13), 1976-77 (14), 1977-78 Zamalek (4), 1978-79 Al Ahly (15), 1979-80 (16), 1980-81 (17), 1981-82 (18), 1982-83 Al Mokawloon (1), 1983-84 Zamalek (5), 1984-85 Al Ahly (19), 1985-86 (20), 1986-87 (21), 1987-88 Zamalek (6), 1988-89 Al Ahly (22), 1989-90 not finished, 1990-91 Ismaily (2), 1991-92 Zamalek (7), 1992-93 Zamalek (8), 1993-94 Al Ahly (23), 1994-95 (24), 1995-96 (25), 1996-97 (26), 1997-98 (27), 1998-99 (28), 1999-2000 (29), 2000-01 Zamalek (9), 2001-02 Ismaily (3). Page title counts (all time): Al Ahly 45, Zamalek 15, Ismaily 3. Only the first 100,000 characters of the page were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-egypt-cup-winners-1922-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-egypt-cup-winners-1922-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egypt_Cup"
+    ],
+    "notes": "R-275: Egypt Cup founded 1921, first edition 1921-22 (Egyptian Football Association). Finals as printed (winner score runner-up; R replay): 1921-22 Zamalek 5-0 Ittihad Alexandria; 1922-23 Tersana 1-0 El Sekka El Hadid; 1923-24 Al Ahly 0-0 and 4-1 R, El Sekka El Hadid; 1924-25 Al Ahly 1-1 and 3-0 R, Ittihad Alexandria; 1925-26 Ittihad Alexandria 2-2 and 3-2 R, Al Ahly; 1926-27 Al Ahly 5-0 Al-Masry; 1927-28 Al Ahly 1-0 Zamalek; 1928-29 Tersana 2-2 aet and 1-0 R, Ittihad Alexandria; 1929-30 Al Ahly 2-0 Ittihad Alexandria; 1930-31 Al Ahly 4-1 Zamalek; 1931-32 Zamalek 2-1 Al Ahly; 1932-33 El Olympi 3-1 Al Ahly; 1933-34 El Olympi 1-0 aet Zamalek; 1934-35 Zamalek 3-0 Al Ahly; 1935-36 Ittihad Alexandria 3-1 El Sekka El Hadid; 1936-37 Al Ahly 3-2 El Sekka El Hadid; 1937-38 Zamalek 1-1 aet and 1-0 R, Al Ahly; 1938-39 Al Teram 1-1 aet and 2-0 R, Cairo Police; 1939-40 Al Ahly 3-1 Al Teram; 1940-41 Zamalek 5-0 Cairo Police; 1941-42 Al Ahly 3-0 Zamalek; 1942-43 not played, title shared Al Ahly and Zamalek; 1943-44 Zamalek 6-0 Al Ahly; 1944-45 Al Ahly 3-2 Al-Masry; 1945-46 Al Ahly 3-0 El Sekka El Hadid; 1946-47 Al Ahly 2-1 Al-Masry; 1947-48 Ittihad Alexandria 2-1 Zamalek; 1948-49 Al Ahly 3-1 aet Zamalek; 1949-50 Al Ahly 6-0 Tersana; 1950-51 Al Ahly 1-0 El Sekka El Hadid; 1951-52 Zamalek 2-0 Al Ahly; 1952-53 Al Ahly 4-1 Zamalek; 1953-54 Tersana 4-1 Al-Masry; 1954-55 Zamalek 2-1 Ittihad Alexandria; 1955-56 Al Ahly 1-0 Tersana; 1956-57 Zamalek 3-0 Al-Masry; 1957-58 Al Ahly and Zamalek shared (0-0 aet, 2-2 aet R); 1958-59 Zamalek 2-1 Al Ahly; 1959-60 Zamalek 3-2 El Olympi; 1960-61 Al Ahly 5-0 El Qanah; 1961-62 Zamalek 5-1 Ittihad Alexandria; 1962-63 Ittihad Alexandria 3-2 Zamalek; 1963-64 El Qanah 2-0 El Sekka El Hadid; 1964-65 Tersana 4-1 Suez El-Riyadi; 1965-66 Al Ahly 1-0 Tersana; 1966-67 Tersana 1-0 El Olympi; 1967-68 to 1971-72 not played (Six-Day War); 1972-73 Ittihad Alexandria 0-0 aet and 2-1 R, Al Ahly; 1973-74 not played (Yom Kippur War); 1974-75 Zamalek 1-0 Ghazl El Mahalla; 1975-76 Ittihad Alexandria 1-0 Al Ahly; 1976-77 Zamalek 3-1 Ismaily; 1977-78 Al Ahly 4-2 Zamalek; 1978-79 Zamalek 3-0 Ghazl El Mahalla; 1979-80 not played; 1980-81 Al Ahly 1-1 (3-2 p) El Mokawloon; 1981-82 not finished (Zamalek-EFA conflict); 1982-83 Al Ahly 1-0 Al-Masry; 1983-84 Al Ahly 3-1 aet Al-Masry; 1984-85 Al Ahly 1-0 Ismaily; 1985-86 Tersana 3-2 Ghazl El Mahalla; 1986-87 not played; 1987-88 Zamalek 1-0 Ittihad Alexandria; 1988-89 Al Ahly 3-0 Al-Masry; 1989-90 El Mokawloon 2-1 Suez Montakhab; 1990-91 Al Ahly 1-0 Aswan; 1991-92 Al Ahly 2-1 Zamalek; 1992-93 Al Ahly 3-2 Ghazl El Mahalla; 1993-94 not finished; 1994-95 El Mokawloon 2-0 Ghazl El Mahalla; 1995-96 Al Ahly 3-1 El Mansoura; 1996-97 Ismaily 1-0 Al Ahly; 1997-98 Al Masry 4-3 El Mokawloon; 1998-99 Zamalek 3-1 Ismaily; 1999-2000 Ismaily 4-0 El Mokawloon; 2000-01 Al Ahly 2-0 aet Ghazl El Mahalla; 2001-02 Zamalek 1-0 Baladeyet El Mahalla. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-18820411-oran-first-algerian-club-l-oranaise",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1882-04-11",
+    "effective": "1882-04-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-18820411-oran-first-algerian-club-l-oranaise",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_in_Algeria"
+    ],
+    "notes": "R-275: Football in Algeria page: 'the first Algerian club was formed in Oran' on 11 April 1882, L'Oranaise Club, set up by settlers of European origin; the page calls it one of the first clubs on the African continent (citing a 1932 newspaper and a footballogue page, not checked by the reading). Club des Joyeusetes d'Oran (CDJ Oran) was founded on 5 February 1894 in Oran's El-Derb neighbourhood; Club Athletique d'Oran (CAL Oran) in 1897 by European settlers in Saint-Antoine; CS Constantine, the first Muslim football club, in 1898 as IKBAL Emancipation. 'First Algerian club' is a loose label: the 1882 club was European-founded. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-19110101-north-african-championship-created",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "algeria",
+        "morocco",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19110101-north-african-championship-created",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_in_Algeria",
+      "https://en.wikipedia.org/wiki/Algerian_Championnat_National"
+    ],
+    "notes": "R-275: Football in Algeria page: in 1911 the French Football Federation created a North African Championship, described as the third French division (honor league); in 1920 three regional leagues were created in Oran, Algiers and Constantine, whose winners qualified for it; in 1921 it became an official competition. Date of the first match or season not printed. Algerian Championnat National page: between 1957 and 1962 a North African championship without Morocco and Tunisia was organised as the 'Algerian championship'; before 1950 only the regional leagues (Algiers, Constantine, Oran) were contested; no colonial-era champions are listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-19621021-algeria-championnat-national-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-21",
+    "effective": "1962-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19621021-algeria-championnat-national-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Algerian_Championnat_National",
+      "https://en.wikipedia.org/wiki/USM_Alger"
+    ],
+    "notes": "R-275: Algerian Championnat National page: 'The league was created in 1962, when Algeria became an independent nation'; infobox founded 21 October 1962. The first-season (1962-63) champion is not stated on that page (the USM Alger page says it was the first champion of independent Algeria, 1962-63, under Abdelaziz Ben Tifour). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-algeria-championnat-national-champions-1963-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-algeria-championnat-national-champions-1963-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Algerian_Championnat_National"
+    ],
+    "notes": "R-275: Algerian champions 1963-64 to 2001-02 as printed on the Championnat National page (read to character 100,000; runners-up only where the page prints them): 1962-63 not stated; 1963-64 USM Annaba; 1964-65 CR Belouizdad; 1965-66 CR Belouizdad; 1966-67 not stated (RC Kouba second); 1967-68 ES Setif; 1968-69 CR Belouizdad; 1969-70 CR Belouizdad; 1970-71 MC Oran; 1971-72 MC Alger; 1972-73 JS Kabylie; 1973-74 JS Kabylie; 1974-75 MC Alger (RC Kouba second); 1975-76 MC Alger; 1976-77 JS Kabylie; 1977-78 MC Alger; 1978-79 MC Alger; 1979-80 JS Kabylie; 1980-81 RC Kouba (JS Kabylie second); 1981-82 JS Kabylie; 1982-83 JS Kabylie; 1983-84 GC Mascara; 1984-85 JS Kabylie (MC Oran second); 1985-86 JS Kabylie; 1986-87 ES Setif (MC Oran second); 1987-88 MC Oran (JS Kabylie second); 1988-89 JS Kabylie; 1989-90 JS Kabylie (MC Oran second); 1990-91 not stated; 1991-92 the page names both MO Constantine and MC Oran (printed as stated, unreconciled); 1992-93 MC Oran; 1993-94 not stated; 1994-95 JS Kabylie (MC Oran second); 1995-96 USM Alger (MC Oran second); 1996-97 CS Constantine (MC Oran second); 1997-98 USM El Harrach; 1998-99 MC Alger; 1999-2000 CR Belouizdad; 2000-01 CR Belouizdad (USM Alger second); 2001-02 USM Alger (the prose names CR Belouizdad as runner-up, the 2000s table JS Kabylie). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-algeria-cup-winners-1963-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-algeria-cup-winners-1963-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Algerian_Cup"
+    ],
+    "notes": "R-275: Algerian Cup founded in 1962 (infobox and lead). The page prints no season-by-season list; the winners below were compiled by the reading from the 'Performance by club' years (a year is the edition ending in it, 1963 = 1962-63); no scores or pairings printed: 1963 ES Setif; 1964 ES Setif; 1965 MC Saida; 1966 CR Belouizdad; 1967 ES Setif; 1968 ES Setif; 1969 CR Belouizdad; 1970 CR Belouizdad; 1971 MC Alger; 1972 Hamra Annaba; 1973 MC Alger; 1974 USM El Harrach; 1975 MC Oran; 1976 MC Alger; 1977 JS Kabylie; 1978 CR Belouizdad; 1979 NA Hussein Dey; 1980 ES Setif; 1981 USM Alger; 1982 JH Djazair; 1983 MC Alger; 1984 MC Oran; 1985 MC Oran; 1986 JS Kabylie; 1987 USM El Harrach; 1988 USM Alger; 1989 ES Setif; 1990 no winner listed; 1991 USM Bel Abbes; 1992 JS Kabylie; 1993 no winner listed; 1994 JS Kabylie; 1995 CR Belouizdad; 1996 MC Oran; 1997 USM Alger; 1998 WA Tlemcen; 1999 USM Alger; 2000 CR Beni Thour; 2001 USM Alger; 2002 WA Tlemcen. Colonial era: the page mentions an 'Algeria Cup football' of the late 1950s between Algerian and settler clubs without details, the Oran Cup (1926-1957) and the Forconi Cup (1946-1957); its 'Algerian Cup (1957-1962)' section is empty. Whether 1990 and 1993 were held is not stated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-19070609-tunisia-first-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-06-09",
+    "effective": "1907-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19070609-tunisia-first-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tunisian_Ligue_Professionnelle_1"
+    ],
+    "notes": "R-275: Tunisian Ligue Professionnelle 1 page: infobox founded 9 June 1907, 'first official match taking place on 9 June 1907'; the first edition was held in 1907, organised by the USFSA in a knockout format; until 1939 the title was awarded after play-offs between regional champions. The page says 1944-45, 1945-46 and 1952-53 were 'not contested' and replaced by a criterium although its table lists champions for them (both statements printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-tunisia-championship-champions-1907-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-tunisia-championship-champions-1907-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tunisian_Ligue_Professionnelle_1"
+    ],
+    "notes": "R-275: Tunisian champions as printed (by-club table; no runners-up; read to character 100,000): 1907 Racing Club de Tunis; 1908-09, 1909-10, 1910-11 Racing Club de Tunis; 1911-12 and 1912-13 Sporting de Ferryville; 1913-14 Racing Club de Tunis; 1919-20, 1920-21, 1921-22 Racing Club de Tunis; 1922-23 and 1923-24 Stade Gaulois de Tunis; 1924-25 Racing Club de Tunis; 1925-26 Sporting Club de Tunis; 1926-27 Stade Gaulois; 1927-28 Sporting Club de Tunis; 1928-29 Avant Garde de Tunis; 1929-30 and 1930-31 US Tunis; 1931-32 Italia de Tunis; 1932-33 US Tunis; 1933-34 Sfax RS; 1934-35, 1935-36, 1936-37 Italia de Tunis; 1937-38 Savoia de la Goulette; 1938-39 CS Gabesien; 1941-42 Esperance de Tunis; 1944-45 and 1945-46 CA Bizertin; 1946-47 and 1947-48 Club Africain; 1948-49 CA Bizertin; 1949-50 Etoile du Sahel; 1950-51 CS Hammam-Lif; 1952-53 Sfax RS; 1953-54, 1954-55, 1955-56 CS Hammam-Lif; 1956-57 Stade Tunisien; 1957-58 Etoile du Sahel; 1958-59 and 1959-60 Esperance; 1960-61 and 1961-62 Stade Tunisien; 1962-63 Etoile du Sahel; 1963-64 Club Africain; 1964-65 Stade Tunisien; 1965-66 Etoile du Sahel; 1966-67 Club Africain; 1967-68 Sfax RS; 1968-69 CS Sfaxien; 1969-70 Esperance; 1970-71 CS Sfaxien; 1971-72 Etoile du Sahel; 1972-73 and 1973-74 Club Africain; 1974-75 and 1975-76 Esperance; 1976-77 JS Kairouan; 1977-78 CS Sfaxien; 1978-79 and 1979-80 Club Africain; 1980-81 CS Sfaxien; 1981-82 Esperance; 1982-83 CS Sfaxien; 1983-84 CA Bizertin; 1984-85 Esperance; 1985-86 and 1986-87 Etoile du Sahel; 1987-88 and 1988-89 Esperance; 1989-90 Club Africain; 1990-91 Esperance; 1991-92 Club Africain; 1992-93 and 1993-94 Esperance; 1994-95 CS Sfaxien; 1995-96 Club Africain; 1996-97 Etoile du Sahel; 1997-98 to 2001-02 Esperance (five in a row). No champion listed for 1914-15 to 1918-19, 1939-40, 1940-41, 1942-43, 1943-44, 1951-52 (gaps not explained on the page). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-tunisia-cup-finals-1923-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-tunisia-cup-finals-1923-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tunisian_Cup"
+    ],
+    "notes": "R-275: Tunisian Cup: first edition 1922-23 under the French protectorate, organised by the Tunisian Football Association League; called the Tunisian President Cup from 1956 until 2011. Finals as printed (winner score runner-up; R replay, p penalties): 1922-23 Avant Garde 1-0 Racing Club de Tunis; 1923-24 Racing Club de Tunis 2-1 Sporting Club de Ferryville; 1924-25 Stade Gaulois 2-0 Sporting Club de Tunis; 1925-26 Racing Club de Tunis 2-1 FC de Bizerte; 1926-27 Stade Gaulois 2-0 Sporting Club de Tunis; 1927-28 no competition; 1929-30 US Tunis 2-1 Sporting Club de Tunis; 1930-31 US Tunis (round-robin); 1931-32 Racing Club de Tunis 1-1 and 5-0 R, Sporting Club de Tunis; 1932-33 US Tunis 2-1 aet Stade Gaulois; 1933-34 US Tunis 1-1 and 2-1 R; 1934-35 US Tunis 3-0 Sporting Club de Tunis; 1935-36 Italia de Tunis 1-0 Jeunesse de Hammam Lif; 1936-37 Stade Gaulois 1-0 Esperance; 1937-38 Sporting Club de Tunis 0-0 and 2-0 R, Racing Club de Tunis; 1938-39 Esperance 4-1 Etoile du Sahel; 1939-40 no competition; 1941-42 US Ferryville 4-1 US Beja; 1944-45 Olympique de Tunis 0-0 and 1-0 R, Esperance; 1945-46 PFC Bizerte 3-1 Etoile du Sahel; 1946-47 CS Hammam-Lif 2-1 Esperance; 1947-48 CS Hammam-Lif 2-0 PFC Bizerte; 1948-49 CS Hammam-Lif 1-0 CA Bizertin; 1949-50 CS Hammam-Lif 3-0 Etoile du Sahel; 1950-51 CS Hammam-Lif 2-0 CA Bizertin; 1953-54 CS Hammam-Lif 1-0 Etoile du Sahel; 1954-55 CS Hammam-Lif 2-1 Sfax Railway Sports; 1955-56 Stade Tunisien 3-1 Club Africain; 1956-57 Esperance 2-1 Etoile du Sahel; 1957-58 Stade Tunisien 2-0 Etoile du Sahel; 1958-59 Etoile du Sahel 2-2 and 3-2 R, Esperance; 1959-60 Stade Tunisien 2-0 Etoile du Sahel; 1960-61 AS Marsa 0-0 and 3-0 R, Stade Tunisien; 1961-62 Stade Tunisien 1-1 and 1-0 R, Stade Soussien; 1962-63 Etoile du Sahel 0-0 and 2-1 R, Club Africain; 1963-64 Esperance 1-0 CS Hammam-Lif; 1964-65 Club Africain 0-0 and 2-1 R, AS Marsa; 1965-66 Stade Tunisien 1-0 AS Marsa; 1966-67 Club Africain 2-0 aet Etoile du Sahel; 1967-68 Club Africain 3-2 Sfax Railway Sports; 1968-69 Club Africain 2-0 Esperance; 1969-70 Club Africain 0-0, 0-0 R, 5-3 on corners AS Marsa; 1970-71 CS Sfaxien 1-0 Esperance; 1971-72 Club Africain 1-0 aet Stade Tunisien; 1972-73 Club Africain 1-0 AS Marsa; 1973-74 Etoile du Sahel 1-0 Club Africain; 1974-75 Etoile du Sahel 1-1 and 3-0 R, El Makarem de Mahdia; 1975-76 Club Africain 1-1, 0-0 R, 3-1 on corners Esperance; 1976-77 AS Marsa 3-0 CS Sfaxien; 1977-78 not played (replaced by the Hamda Laouani tournament); 1978-79 Esperance 0-0 and 3-2 R, Sfax Railway Sports; 1979-80 Esperance 2-0 Club Africain; 1980-81 Etoile du Sahel 3-1 Stade Tunisien; 1981-82 CA Bizertin 1-0 Club Africain; 1982-83 Etoile du Sahel 3-1 aet AS Marsa; 1983-84 AS Marsa 0-0 (5-4 p) CS Sfaxien; 1984-85 CS Hammam-Lif 0-0 (3-2 p) Club Africain; 1985-86 Esperance 0-0 (4-1 p) Club Africain; 1986-87 CA Bizertin 1-0 AS Marsa; 1987-88 CS Transports 1-1 (5-4 p) Club Africain; 1988-89 Esperance 2-0 Club Africain; 1989-90 AS Marsa 3-2 Stade Tunisien; 1990-91 Esperance 2-1 Etoile du Sahel; 1991-92 Club Africain 2-1 Stade Tunisien; 1992-93 Olympique Beja 0-0 (3-1 p) AS Marsa; 1993-94 AS Marsa 1-0 Etoile du Sahel; 1994-95 CS Sfaxien 2-1 Olympique Beja; 1995-96 Etoile du Sahel 2-1 JS Kairouan; 1996-97 Esperance 1-0 CS Sfaxien; 1997-98 Club Africain 1-1 (4-3 p) Olympique Beja; 1998-99 Esperance 2-1 aet Club Africain; 1999-2000 Club Africain 0-0 (4-3 p) CS Sfaxien; 2000-01 CS Hammam-Lif 1-0 Etoile du Sahel; 2001-02 abandoned on 19 February 2002 (national team at the World Cup), no winner. No result listed for 1928-29, 1940-41, 1943-44, 1952-53; no competition 1942-43 and 1951-52. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-19150611-morocco-football-championship-launched",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-06-11",
+    "effective": "1915-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19150611-morocco-football-championship-launched",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botola"
+    ],
+    "notes": "R-275: Botola page: 'The Moroccan Football Championship was launched in the Sultanate on 11 June 1915'; infobox 1915 (under the rule of the USFSA), 1922 (LMFA) and 1956 (FRMF). The first season is not named: the earliest champion season in the page's table is 1927-28. The page says USM Casablanca was 'the most titled club from 1916 to 1940, with 10 titles' without naming seasons, that early clubs 'represented the identity and power of foreign colonialists' and that a criterium system was used in the Second World War. The page does not use the word protectorate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-morocco-botola-champions-1928-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-morocco-botola-champions-1928-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botola"
+    ],
+    "notes": "R-275: Moroccan champions as compiled by the reading from the Botola 'Performance by club' table (no single list printed, no runners-up; read to character 100,000): 1927-28 Stade Marocain; 1930-31 Stade Marocain; 1943-44 Stade Marocain; 1944-45 RAC Casablanca; 1947-48 to 1950-51 Wydad AC; 1953-54 RAC Casablanca; 1954-55 Wydad AC; 1956-57 Wydad AC; 1957-58 KAC Marrakech; 1958-59 EJS Casablanca; 1959-60 Kenitra AC; 1960-61 to 1963-64 AS FAR; 1964-65 MAS Fes; 1965-66 Wydad AC; 1966-67 and 1967-68 AS FAR; 1968-69 Wydad AC; 1969-70 AS FAR; 1970-71 RS Settat; 1971-72 RAC Casablanca; 1972-73 Kenitra AC; 1973-74 Raja Beni Mellal; 1974-75 MC Oujda; 1975-76 to 1977-78 Wydad AC; 1978-79 MAS Fes; 1979-80 SCC Mohammedia; 1980-81 and 1981-82 Kenitra AC; 1982-83 MAS Fes; 1983-84 AS FAR; 1984-85 MAS Fes; 1985-86 Wydad AC; 1986-87 AS FAR; 1987-88 Raja CA; 1988-89 AS FAR; 1989-90 and 1990-91 Wydad AC; 1991-92 KAC Marrakech; 1992-93 Wydad AC; 1993-94 CO Casablanca; 1994-95 COD Meknes; 1995-96 to 2000-01 Raja CA (six); 2001-02 HUS Agadir. 1956: only three rounds were played, no champion. The prose and the table disagree for 1952/1953 (USM Casablanca and SA Marrakech named in prose, absent from the table) and for 1958-60 (printed unreconciled); seasons absent from the table are not explained. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-morocco-throne-cup-winners-1957-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-morocco-throne-cup-winners-1957-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moroccan_Throne_Cup"
+    ],
+    "notes": "R-275: Throne Cup (Coupe du Trone) first held 1956-57 (infobox 1956; a 1946 precursor under the Free League of Football is not counted). The page prints no season list, so the reading compiled winners from the club tables (year = edition ending in it); the page prints only one score (1986-87, 4-0 v RS Berkane); runners-up were inferred by the reading and are not staged. Winners: 1957 MC Oujda; 1958 MC Oujda; 1959 AS FAR; 1960 MC Oujda; 1961 Kenitra AC; 1962 MC Oujda; 1963, 1964, 1965 KAC Marrakech; 1966 COD Meknes; 1967 FUS Rabat; 1968 RAC Casablanca; 1969 RS Settat; 1970 Wydad AC; 1971 AS FAR; 1972 SCC Mohammedia; 1973 FUS Rabat; 1974 Raja CA; 1975 SCC Mohammedia; 1976 FUS Rabat; 1977 Raja CA; 1978 and 1979 Wydad AC; 1980 MAS Fes; 1981 Wydad AC; 1982 Raja CA; 1983 CO Casablanca; 1984, 1985, 1986 AS FAR; 1987 KAC Marrakech (4-0 RS Berkane); 1988 MAS Fes; 1989 Wydad AC; 1990 CO Casablanca; 1991 KAC Marrakech; 1992 CO Casablanca; 1993 KAC Marrakech; 1994 Wydad AC; 1995 FUS Rabat; 1996 Raja CA; 1997 and 1998 Wydad AC; 1999 AS FAR; 2000 Majd Casablanca; 2001 Wydad AC; 2002 Raja CA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1963-libya-premier-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lybia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-libya-premier-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Libyan_Premier_League"
+    ],
+    "notes": "R-275: Libyan Premier League page: founded 1963 (no exact date printed); first national season 1963-64, in which Al Ahli (Tripoli) beat Al Ahly (Benghazi) 2-0 over two matches to win the title. The page prints no colonial or Italian-era football. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-libya-premier-league-champions-1964-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lybia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-libya-premier-league-champions-1964-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Libyan_Premier_League",
+      "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+    ],
+    "notes": "R-275: Libyan champions as printed (no runners-up except 1963-64; read to character 100,000; club spellings as on the page): 1963-64 Al Ahli (Tripoli); 1964-65 Al Ittihad; 1965-66 Al Ittihad; 1966-68 Al Tahaddi; 1968-69 Al Ittihad; 1969-70 Al Ahly (Benghazi); 1970-71 Al Ahli (Tripoli); 1971-72 Al Ahly (Benghazi); 1972-73 and 1973-74 Al Ahli (Tripoli); 1974-75 Al Ahly (Benghazi); 1975-76 Al Madina; 1976-77 Al Tahaddi; 1977-78 Al Ahli (Tripoli); 1978-79 Darnes SC (named after a vote by the Libyan federation; the seasons list marks the season unfinished); 1979-82 no championship; 1982-83 Al Madina; 1983-84 Al Ahli (Tripoli); 1984-85 Al Dhahra; 1985-86 Al Ittihad; 1987 Al Nasr; 1987-88 to 1990-91 Al Ittihad (four); 1991-92 Al Ahly (Benghazi); 1992-93 to 1994-95 Al Ahli (Tripoli) (three); 1995-96 Al Shat; 1996-97 Al Tahaddi; 1997-98 and 1998-99 Al Mahala; 2000 Al Ahli (Tripoli); 2000-01 Al Madina; 2001-02 Al Ittihad. The Al Ahli Tripoli club page lists its titles as 1963-64, 1970-71, 1972-73, 1973-74, 1977-78, 1983-84, 1992-93, 1993-94, 1994-95 and 2000 and says it 'won the first national championship in the 1967-68 season' (conflict printed on that page). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-libya-cup-winners-1976-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "lybia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-libya-cup-winners-1976-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Libyan_Cup",
+      "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+    ],
+    "notes": "R-275: Libyan Cup started in 1976. Finals as printed (winner score runner-up): 1976 Al Ahly 2-0 Al Akhdar; 1977 Al Madina 1-0 Al Hilal; 1978-1986 Ahly Benghazi (one row, no score or runner-up printed); 1987 Al Ahly Benghazi 1-1 aet (4-3 p) Al Ittihad; 1988 no competition; 1989 Al-Suqoor (awarded as cup winners for finishing second in the league); 1990 not held; 1991 Al Ahly Benghazi 1-0 Tersanah; 1992 Al Ittihad 1-0 Al Jamarek; 1993 no competition; 1994 Al Ahly (play-off stage: Alahli 15 points, Asswehly 9); 1995 no competition; 1996 Al Ahly Benghazi 2-0 Al Asskary; 1997 Al Nasr 1-1 aet (4-3 p) Al Yarmouk; 1998 Al Shat 1-1 aet (4-2 p) Al Hilal; 1999 Al Ittihad 2-0 Al Tahaddy; 2000 Al Ahly (awarded 2-0, match not played) Al Swihli; 2001 Al Ahly 2-1 Al Madina; 2002 Al Hilal 1-0 Al Ittihad. The page's 'Al Ahly' rows are not resolved between Tripoli and Benghazi in the reading except where printed (the Al Ahli Tripoli page lists its Cup wins as 1976, 1994, 2000 and 2001). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1958-ghana-premier-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-12-31",
+    "effective": "1958-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-ghana-premier-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghana_Premier_League"
+    ],
+    "notes": "R-275: Ghana Premier League page: infobox founded 1958, 'has operated a national top-flight league since 1958'; it replaced the Gold Coast Club Competition, which 'ran from 1933 to the 1953-54 season' (no champions listed on that page; the Hearts of Oak page staged by R-174 gives its 1953-54 title). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-ghana-premier-league-champions-1958-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-ghana-premier-league-champions-1958-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghana_Premier_League"
+    ],
+    "notes": "R-275: Ghana champions as printed (title number in brackets; no runners-up printed): 1958 Hearts of Oak (1); 1959 Asante Kotoko (1); 1960 Eleven Wise (1); 1961-62 Hearts of Oak (2); 1962-63 Real Republicans (1); 1963-64 Kotoko (2); 1964-65 Kotoko (3); 1966 Mysterious Dwarfs (1); 1967 Kotoko (4); 1968 Kotoko (5); 1969 Kotoko (6); 1970 Accra Great Olympics (1); 1971 Hearts of Oak (3); 1972 Kotoko (7); 1973 Hearts (4); 1974 Great Olympics (2); 1975 Kotoko (8); 1976 Hearts (5); 1977 Sekondi Hasaacas (1); 1978 Hearts (6); 1979 Hearts (7); 1980 to 1983 Kotoko (9 to 12); 1984 and 1985 Hearts (8, 9); 1986 and 1987 Kotoko (13, 14); 1988-89 Kotoko (15); 1989-90 Hearts (10); 1990-91 to 1992-93 Kotoko (16 to 18); 1993-94 to 1995-96 Ashanti Gold (1 to 3); 1996-97 and 1997-98 Hearts (11, 12); 1999 Hearts (13); 2000, 2001, 2002 Hearts (14, 15, 16). No entry for 1965 and 1998 (not explained on the page). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-ghana-fa-cup-winners-1958-2001",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-ghana-fa-cup-winners-1958-2001",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghanaian_FA_Cup"
+    ],
+    "notes": "R-275: Ghana FA Cup 'created in 1958, a year after the independence of Ghana' (earlier names not printed). Finals as printed (winner, score, runner-up; n/a = score not printed): 1958 Asante Kotoko 4-2 Accra Hearts of Oak; 1959 Kumasi Cornerstones n/a Great Ashantis; 1960 Kotoko n/a Hearts; 1961-62 Real Republicans n/a Hearts; 1962-63 Real Republicans n/a Kumasi Cornerstones; 1963-64 Real Republicans n/a Great Ashantis; 1965 Real Republicans (not played) Kumasi Cornerstones; 1968 Ebusua Dwarfs n/a Ho Mighty Eagles; 1973 Hearts n/a Akosombo Akotex; 1974 Hearts n/a Swedru All Blacks; 1975 Accra Great Olympics n/a Brong-Ahafo United; 1976 Dumas Boys of GTP 2-1 Hearts; 1978 Kotoko n/a Bibiani Gold Stars; 1979 Hearts n/a Sekondi Eleven Wise; 1981 Hearts n/a Real Tamale United; 1982 Sekondi Eleven Wise n/a Sekondi Hasaacas; 1983 Great Olympics n/a Tano Bafoakwa; 1984 Kotoko 1-0 Ashanti Gold; 1985 Sekondi Hasaacas 2-1 Kotoko; 1986 Okwahu United n/a Real Tamale United; 1989 Hearts n/a Kumasi Cornerstones; 1990 Hearts 4-2 Kotoko; 1992 Voradep 2-2 (3-2 p) Neoplan Stars; 1993 Ashanti Gold 4-3 Ebusua Dwarfs; 1994 Okwawu United 2-1 Ebusua Dwarfs; 1995 Great Olympics n/a Hearts; 1996 Hearts 1-0 Ghapoha; 1997 Ghapoha 1-0 Okwawu United; 1998 Kotoko 1-0 Real Tamale United; 1999 Hearts 3-1 Great Olympics; 2000 Hearts 2-0 Okwawu United; 2001 Kotoko 1-0 Real Tamale United. Years absent from the page's list are not explained; 2002-2010 'Not played/On a hiatus'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1942-nigeria-war-memorial-challenge-cup-first-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-12-31",
+    "effective": "1942-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-nigeria-war-memorial-challenge-cup-first-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigerian_FA_Cup"
+    ],
+    "notes": "R-275: Nigerian FA Cup page: infobox founded 1942; the first edition was the War Memorial Challenge Cup, won by ZAC Bombers (1-0 v Services); the text says the tournament was 'created in 1945 as the Governor's Cup' succeeding it. Names: Governor's Cup (1945-53), Nigeria FA Cup (1954-1959), Nigeria Challenge Cup (1960-1998), Coca-Cola FA Cup (1999-2008). War Memorial Challenge Cup winners printed: 1942 ZAC Bombers 1-0 Services; 1943 Lagos Marine 3-2 RAF; 1944 Lagos Railways 2-0 Marine; 1945 Lagos Railways 1-1 (4-1) Lagos United. Governor's Cup: 1945 Marine 1-0 Corinthians; 1946 Lagos Railways 3-1 Port Harcourt FC; 1947 Marine 3-1 Lagos Railways; 1948 Lagos Railways 1-0 Warri; 1949 Lagos Railways 3-0 Port Harcourt FC; 1950 Lagos UAC 3-2 Port Harcourt FC; 1951 Lagos Railways 3-2 Jos Plateau Highlanders; 1952 Lagos PAN Bank 6-0 Warri; 1953 Kano Pillars 2-1 Lagos Dynamos. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-nigeria-fa-cup-winners-1954-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-nigeria-fa-cup-winners-1954-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigerian_FA_Cup"
+    ],
+    "notes": "R-275: Nigerian FA / Challenge Cup finals as printed (winner score runner-up): 1954 St. Patrick's College 3-0 Kano Pillars; 1955 Port Harcourt FC 4-1 Warri; 1956 Lagos Railways 3-1 Warri; 1957 Lagos Railways 5-1 Zaria; 1958 Port Harcourt FC 6-0 Federal United; 1959 Ibadan Lions 1-0 Police; 1960 Lagos ECN 5-2 Ibadan Lions; 1961 Ibadan Lions 1-0 Lagos UAC; 1962 Police 1-0 Jos Plateau Highlanders; 1963 Port Harcourt FC 1-0 Jos Plateau Highlanders; 1964 Lagos Railways 3-1 Jos Plateau Highlanders; 1965 Lagos ECN 3-1 Jos Plateau Highlanders; 1966 Ibadan Lions w/o Jos Plateau Highlanders; 1967 Stationery Stores 3-1 Jos Plateau Highlanders; 1968 Stationery Stores 3-1 (replay) Plateau United; 1969 Ibadan Lions 5-1 Warri; 1970 Lagos ECN 3-1 Mighty Jets; 1971 WNDC Ibadan 2-1 Enugu Rangers; 1972 Bendel Insurance 2-2 (3-2 replay) Mighty Jets; 1973 no competition; 1974 Enugu Rangers 2-0 Mighty Jets; 1975 Enugu Rangers 1-0 Shooting Stars; 1976 Enugu Rangers 2-0 Alyufsalam Rocks; 1977 Shooting Stars 2-0 Racca Rovers; 1978 Bendel Insurance 3-0 Enugu Rangers; 1979 Shooting Stars 2-0 Sharks FC; 1980 Bendel Insurance 1-0 Stationery Stores; 1981 Enugu Rangers 2-0 Bendel Insurance; 1982 Stationery Stores 4-1 Niger Tornadoes; 1983 Enugu Rangers 0-0 (5-4 p) DIC Bees; 1984 Leventis United 1-0 Abiola Babes; 1985 Abiola Babes 0-0 (6-5 p) BCC Lions; 1986 Leventis United 1-0 Abiola Babes; 1987 Abiola Babes 1-1 (7-6 p) Ranchers Bees; 1988 Iwuanyanwu Nationale 3-0 Flash Flamingoes; 1989 BCC Lions 1-0 Iwuanyanwu Nationale; 1990 Stationery Stores 0-0 (5-4 p) Enugu Rangers; 1991 El-Kanemi Warriors 3-2 Kano Pillars; 1992 El-Kanemi Warriors 1-0 Stationery Stores; 1993 BCC Lions 1-0 Plateau United; 1994 BCC Lions 1-0 Julius Berger; 1995 Shooting Stars 2-0 Katsina United; 1996 Julius Berger 1-0 (a.p.) Katsina United; 1997 BCC Lions 1-0 Katsina United; 1998 Wikki Tourists 0-0 aet (3-2 p) Plateau United; 1999 Plateau United 1-0 Iwuanyanwu Nationale; 2000 Niger Tornadoes 1-0 Enugu Rangers; 2001 Dolphins FC 2-0 El-Kanemi Warriors; 2002 Julius Berger 3-0 Yobe Desert Stars. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1972-nigeria-premier-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-12-31",
+    "effective": "1972-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-nigeria-premier-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigeria_Premier_Football_League",
+      "https://en.wikipedia.org/wiki/Shooting_Stars_S.C."
+    ],
+    "notes": "R-275: Nigeria Premier Football League page: infobox founded 1972, 'has been organised since 1972' (no day or month; first season not separately named, the earliest champions entry is 1972). Shooting Stars page: one of the founders of the Nigerian Premier League in 1972, when it was called WNDC Ibadan. The page mentions no Lagos league, Governor's Cup or other colonial-era league. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-nigeria-premier-league-champions-1972-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-nigeria-premier-league-champions-1972-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigeria_Premier_Football_League"
+    ],
+    "notes": "R-275: Nigerian champions as printed (title number in brackets; no runners-up; read to character 100,000): 1972 Mighty Jets (1); 1973 Bendel Insurance (1); 1974 Enugu Rangers (1); 1975 Enugu Rangers (2); 1976 Shooting Stars (1); 1977 Enugu Rangers (3); 1978 Racca Rovers (1); 1979 Bendel Insurance (2); 1980 Shooting Stars (2); 1981 Enugu Rangers (4); 1982 Enugu Rangers (5); 1983 Shooting Stars (3); 1984 Enugu Rangers (6); 1985 New Nigeria Bank (1); 1986 Leventis United (1); 1987 to 1990 Iwuanyanwu Nationale (1 to 4); 1991 Julius Berger (1); 1992 Stationery Stores (1); 1993 Iwuanyanwu Nationale (5); 1994 BCC Lions (1); 1995 Shooting Stars (4); 1996 Udoji United (1); 1997 Dolphin FC (1); 1998 Shooting Stars (5); 1999 Lobi Stars (1); 2000 Julius Berger (2); 2001 Enyimba (1); 2002 Enyimba (2). No season marked as not held. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1960-ivory-coast-premier-division-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-31",
+    "effective": "1960-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-ivory-coast-premier-division-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligue_1_(Ivory_Coast)"
+    ],
+    "notes": "R-275: Ligue 1 (Ivory Coast) page: founded 1960, the season list begins there; the champions list also prints '1956: Africa Sports (Before Independence)'. No runners-up printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-ivory-coast-champions-1960-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-ivory-coast-champions-1960-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligue_1_(Ivory_Coast)"
+    ],
+    "notes": "R-275: Ivorian champions as printed (title number in brackets): 1960 and 1961 Onze Freres de Bassam (1, 2); 1962 Stade d'Abidjan (1); 1963 ASEC Mimosas (1); 1964, 1965, 1966 Stade d'Abidjan (2 to 4); 1967 and 1968 Africa Sports (1, 2); 1969 Stade d'Abidjan (5); 1970 ASEC (2); 1971 Africa Sports (3); 1972 to 1975 ASEC (3 to 6); 1976 SC Gagnoa (1); 1977 and 1978 Africa Sports (4, 5); 1979 Stella Club d'Adjame (1); 1980 ASEC (7); 1981 Stella (2); 1982 and 1983 Africa Sports (6, 7); 1984 Stella (3); 1985 to 1989 Africa Sports (8 to 12); 1990 to 1995 ASEC (8 to 13); 1996 Africa Sports (13); 1997 and 1998 ASEC (14, 15); 1999 Africa Sports (14); 2000, 2001, 2002 ASEC (16, 17, 18). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-ivory-coast-cup-winners-1960-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-ivory-coast-cup-winners-1960-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coupe_de_C%C3%B4te_d%27Ivoire"
+    ],
+    "notes": "R-275: Coupe de Cote d'Ivoire created in 1960. Finals as printed (winner score finalist): 1960 Espoir de Man 6-1 Reveil Club de Daloa; 1961 Africa Sports 2-1 Stade d'Abidjan; 1962 Mimosas 4-2 Africa Sports; 1963 Jeunesse Club d'Abidjan 2-1 Union S. Man; 1964 Africa Sports 1-0 AS RAN (Agboville); 1967 Mimosas 2-1 aet Stella Club d'Adjame; 1968 Mimosas 3-2 Stade d'Abidjan; 1969 Mimosas 2-2 aet (2-1 corners) Africa Sports; 1970 Mimosas 2-2, 0-0, 2-1 Stella; 1971 Stade d'Abidjan 4-1 SC de Gagnoa; 1972 Mimosas 2-1 Stade d'Abidjan; 1973 Mimosas 2-1 Stella; 1974 Stella 2-0 Africa Sports; 1975 Stella 1-1 aet (4-2 p) SC Gagnoa; 1976 Stade d'Abidjan 3-3 aet (4-2 p) Mimosas; 1977 Africa Sports 1-1 aet (4-3 p) Alliance Bouake; 1978 Africa Sports 1-1 aet (3-1 p) SC Gagnoa; 1979 Africa Sports 6-2 SC Gagnoa; 1980 Reveil Club de Daloa 2-1 Stella; 1981 Africa Sports 2-1 Stella; 1982 Africa Sports 1-0 ES Senou; 1983 Mimosas 2-0 USC Bassam; 1984 Stade d'Abidjan 2-0 SC Gagnoa; 1985 Africa Sports 3-0 SC Gagnoa; 1986 Africa Sports 1-0 Mimosas; 1987 ASC Bouake 2-1 EECI; 1988 ASI Abengourou 2-1 Stade d'Abidjan; 1989 Africa Sports 2-1 AS Sotra; 1990 Mimosas 2-0 SC Gagnoa; 1993 Africa Sports 2-1 ASC Bouake; 1994 Stade d'Abidjan 4-2 Africa Sports; 1995 Mimosas 2-0 Stade d'Abidjan; 1996 SOA 0-0 aet (10-9 p) Africa Sports; 1997 Mimosas 4-0 Africa Sports; 1998 Africa Sports 3-0 aet Stade d'Abidjan; 1999 Mimosas 5-0 Sewe Sports de San Pedro; 2000 Stade d'Abidjan 2-1 Mimosas; 2001 Alliance Bouake 2-0 ASC Bouake; 2002 Africa Sports 2-0 RFC Daoukro. No entries (and no explanation) for 1965, 1966, 1991, 1992. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1965-guinea-championnat-national-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-guinea-championnat-national-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guin%C3%A9e_Championnat_National",
+      "https://en.wikipedia.org/wiki/AS_Kaloum_Star"
+    ],
+    "notes": "R-275: Guinee Championnat National page: 'created in 1965' under the Guinean Football Federation; no separate first-season label (earliest listed season 1965); no runners-up printed. AS Kaloum Star page: the club was called Conakry I in the 1960s and won three titles under that name (1965, 1969, 1970); Hafia FC page (R-196): first three league titles 1966-68 as Conakry II. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-guinea-champions-1965-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-guinea-champions-1965-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guin%C3%A9e_Championnat_National"
+    ],
+    "notes": "R-275: Guinean champions as printed (title number in brackets): 1965 AS Kaloum Star (1); 1966, 1967, 1968 Hafia FC (1 to 3); 1969 and 1970 Kaloum Star (2, 3); 1971 to 1979 Hafia (4 to 12); 1980 and 1981 Kaloum Star (4, 5); 1982 and 1983 Hafia (13, 14); 1984 Kaloum Star (6); 1985 Hafia (15); 1986 Horoya AC (1); 1987 Kaloum Star (7); 1988 to 1992 Horoya (2 to 6); 1993 Kaloum Star (8); 1994 Horoya (7); 1995 and 1996 Kaloum Star (9, 10); 1997 not held; 1998 Kaloum Star (11); 1999 not held; 2000 and 2001 Horoya (8, 9); 2002 Satellite FC (1). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-guinea-cup-winners-1985-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-guinea-cup-winners-1985-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guin%C3%A9e_Coupe_Nationale"
+    ],
+    "notes": "R-275: Guinean national cup: infobox founded 1985. Winners as printed (scores and finalists only where printed): 1985 AS Kaloum Star; 1986 Olympique Kakande; 1987 ASFAG Conakry; 1988 Olympique Kakande; 1989 Horoya AC; 1990 Mankona Gueckedou; 1991 ASFAG Conakry; 1992 Hafia FC; 1993 Hafia FC; 1994 Horoya AC; 1995 Horoya AC; 1996 ASFAG Conakry (finalist Ashanti GB de Siguiri); 1997 Kaloum Star; 1998 Kaloum Star 1-1 (6-5 p) AS Mineurs de Sangaredi; 1999 Horoya (finalist Kaloum Star); 2000 Fello Star 2-1 Horoya; 2001 Kaloum Star; 2002 Hafia 5-3 Satellite FC. No edition missing 1985-2002. The first fetch of the page under the name Guinean_Coupe_Nationale returned 404; the page used is Guin%C3%A9e_Coupe_Nationale. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-1966-mali-premiere-division-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-mali-premiere-division-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malian_Premi%C3%A8re_Division"
+    ],
+    "notes": "R-275: Malian Premiere Division page: infobox founded 1966, first season 1966 (first year of the champions table); no runners-up printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-mali-champions-1966-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-mali-champions-1966-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malian_Premi%C3%A8re_Division"
+    ],
+    "notes": "R-275: Malian champions as printed (title number in brackets): 1966, 1967, 1968 Djoliba (1 to 3); 1969 Real Bamako (1); 1970 Stade Malien (1); 1971 Djoliba (4); 1972 Stade Malien (2); 1973 to 1976 Djoliba (5 to 8); 1977-1978 not held; 1979 Djoliba (9); 1980 Real Bamako (2); 1980-81 Real Bamako (3); 1981-82 Djoliba (10); 1982-83 Real (4); 1983-84 Stade Malien (3); 1984-85 Djoliba (11); 1985-86 Real (5); 1986-87 Stade Malien (4); 1987-88 Djoliba (12); 1988-89 Stade Malien (5); 1989-90 Djoliba (13); 1990-91 Real (6); 1991-92 Djoliba (14); 1992-93 to 1994-95 Stade Malien (6 to 8); 1995-96 to 1998-99 Djoliba (15 to 18); 1999-2000 to 2001-02 Stade Malien (9 to 11). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
+  },
+  {
+    "id": "press-2002-mali-cup-winners-1961-2002",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-mali-cup-winners-1961-2002",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malian_Cup"
+    ],
+    "notes": "R-275: Malian Cup: infobox founded 1960, winners table begins 1961, no edition missing 1961-2002. Finals as printed (winner score runner-up): 1961 Stade Malien 3-3, 2-1 Djoliba; 1962 AS Real 7-1 Sonni AC (Gao); 1963 Stade Malien 6-3 Avenir (Segou); 1964 AS Real 4-3 Djoliba; 1965 Djoliba 5-1 Kayesienne; 1966 AS Real 0-0, 2-0 Avenir; 1967 AS Real 4-1 US Sevare; 1968 AS Real 1-0 Stade Malien; 1969 AS Real 8-2 Africa Sports (Gao); 1970 Stade Malien 10-0 Kayesienne; 1971 Djoliba 4-0 Jeunesse Sportive (Segou); 1972 Stade Malien 5-1 Avenir; 1973 Djoliba 1-1, 1-0 AS Real; 1974 Djoliba 2-0 Cercle Olympique; 1975 Djoliba 1-1, 1-0 Stade Malien; 1976 Djoliba 0-0, 3-0 Avenir; 1977 Djoliba 6-1 Tibo Club (Mopti); 1978 Djoliba 1-1, 2-1 AS Real; 1979 Djoliba 3-1 Stade Malien; 1980 AS Real 1-0 Djoliba; 1981 Djoliba 1-0 AS Real; 1982 Stade Malien 4-2 AS Biton (Segou); 1983 Djoliba 1-0 Stade Malien; 1984 Stade Malien 3-1 Djoliba; 1985 Stade Malien 4-2 Djoliba; 1986 Stade Malien 1-1, 2-1 Djoliba; 1987 AS Sigui (Kayes) 2-1 AS Real; 1988 Stade Malien 3-1 Djoliba; 1989 AS Real 2-0 Djoliba; 1990 Stade Malien 1-0 Djoliba; 1991 AS Real 2-1 AS Mande; 1992 Stade Malien 1-1, 1-0 AS Real; 1993 Djoliba 4-0 USFAS Bamako; 1994 Stade Malien 2-0 aet AS Nianan (Koulikoro); 1995 Stade Malien 1-0 USFAS Bamako; 1996 Djoliba 2-1 AS Real; 1997 Stade Malien 2-1 AS Real; 1998 Djoliba 1-0 aet Stade Malien; 1999 Stade Malien 1-0 AS Nianan; 2000 Cercle Olympique 1-0 Stade Malien; 2001 Stade Malien 5-0 Mamahira AC (Kati); 2002 Cercle Olympique 2-1 Stade Malien. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so names, scores and dates are unverified; fields the reading did not print are marked not printed."
   }
 ]
