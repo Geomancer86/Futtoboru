@@ -1,0 +1,223 @@
+[
+  {
+    "id": "thomas-tierney-1875",
+    "firstName": "Thomas",
+    "lastName": "Tierney",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Tierney"
+    ],
+    "notes": "R-424: Wikipedia \"Tommy Tierney\" (Thomas Timothy Tierney, born 1875 in Chester): Northwich Victoria 1893-94 (4 league apps, 1 goal), then Chorley, Blackburn Rovers 1895-97. Year of birth only."
+  },
+  {
+    "id": "robert-roberts-crewe-alexandra-1865",
+    "firstName": "Robert",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
+    ],
+    "notes": "R-424: Wikipedia \"Robert Roberts (footballer, born 1865)\": Welsh outside-left born 1865 in Rhosllannerchrugog, Crewe Alexandra 1892-94 (38 league apps, 17 goals over two seasons; no per-season split), retired summer 1894, died 1 Oct 1945 in Crewe; 2 Wales caps (1891, 1893). Club-suffixed id: staged robert-roberts-1866 (WBA 1891, wales, born 1866-08-06 from national-football-teams.com) may be the same man but the birth years differ, so not merged."
+  },
+  {
+    "id": "james-stothert-lincoln-city-1865",
+    "firstName": "James",
+    "lastName": "Stothert",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4461"
+    ],
+    "notes": "R-424: printed with his full name in the lincoln-city line-up of the Liverpool 1893-94 Second Division match(es) of 17 Mar 1894 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used."
+  },
+  {
+    "id": "fred-jones-lincoln-city-1865",
+    "firstName": "Fred",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4485"
+    ],
+    "notes": "R-424: printed with his full name in the lincoln-city line-up of the Liverpool 1893-94 Second Division match(es) of 9 Sep 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Club-suffixed id: staged fred-jones-1865 is the Welsh Small Heath full-back, not merged."
+  },
+  {
+    "id": "sandy-mcmillan-lincoln-city-1865",
+    "firstName": "Sandy",
+    "lastName": "McMillan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4485"
+    ],
+    "notes": "R-424: printed with his full name in the lincoln-city line-up of the Liverpool 1893-94 Second Division match(es) of 9 Sep 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Printed \"Sandy McMillan\"; first name kept as printed."
+  },
+  {
+    "id": "james-baker-ardwick-1865",
+    "firstName": "James",
+    "lastName": "Baker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (3 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "arnold-bennett-ardwick-1865",
+    "firstName": "Arnold",
+    "lastName": "Bennett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (12 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "john-hughes-ardwick-1865",
+    "firstName": "John",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (2 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "arnold-jones-ardwick-1865",
+    "firstName": "Arnold",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (2 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "arthur-mcdowell-ardwick-1865",
+    "firstName": "Arthur",
+    "lastName": "McDowell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (4 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "joe-obrien-ardwick-1865",
+    "firstName": "Joe",
+    "lastName": "O'Brien",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (2 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: staged joe-obrien-1875 and joe-obrien-walsall-1865 are not shown to be this man."
+  },
+  {
+    "id": "ernie-pickford-ardwick-1865",
+    "firstName": "Ernie",
+    "lastName": "Pickford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (8 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. The Liverpool XI of 2 Dec 1893 prints \"E Pickford\" (initial only)."
+  },
+  {
+    "id": "douglas-robertson-ardwick-1865",
+    "firstName": "Douglas",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (7 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "william-saddington-ardwick-1865",
+    "firstName": "William",
+    "lastName": "Saddington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (7 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. The Liverpool XIs print \"H Saddington\" (initial only, not matching William): Wikipedia name kept."
+  },
+  {
+    "id": "arthur-spittle-ardwick-1865",
+    "firstName": "Arthur",
+    "lastName": "Spittle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (1 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "james-stenson-ardwick-1865",
+    "firstName": "James",
+    "lastName": "Stenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (2 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "william-willey-ardwick-1865",
+    "firstName": "William",
+    "lastName": "Willey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (1 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used."
+  },
+  {
+    "id": "eric-regan-ardwick-1865",
+    "firstName": "Eric",
+    "lastName": "Regan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season",
+      "https://www.lfchistory.net/games/4460",
+      "https://www.lfchistory.net/games/4476"
+    ],
+    "notes": "R-424: Ardwick 1893-94 (22 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: staged eric-regan-1865 is a Port Vale 1894-95 placeholder, not shown to be the same man."
+  }
+]

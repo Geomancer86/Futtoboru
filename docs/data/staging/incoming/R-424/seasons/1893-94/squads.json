@@ -1,0 +1,77 @@
+[
+  {
+    "club": "northwich-victoria",
+    "players": [
+      "thomas-tierney-1875",
+      "william-almond-tottenham-hotspur-1865"
+    ],
+    "notes": "R-424: Tommy Tierney (Wikipedia: Northwich Victoria 1893-94, 4 league apps) and Willie Almond (Wikipedia \"Willie Almond\": Northwich Victoria 1893-94, 5 league apps, then Millwall 1894-95 and Tottenham 1895-97); Almond reuses the staged Tottenham id (the same article places him at Tottenham 1895-97). Sources: https://en.wikipedia.org/wiki/Tommy_Tierney, https://en.wikipedia.org/wiki/Willie_Almond"
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "robert-roberts-crewe-alexandra-1865"
+    ],
+    "notes": "R-424: Robert Roberts (Wikipedia: Crewe 1892-94, 38 league apps over the two seasons). Source: https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "james-stothert-lincoln-city-1865",
+      "fred-jones-lincoln-city-1865",
+      "sandy-mcmillan-lincoln-city-1865"
+    ],
+    "notes": "R-424: full-name men printed in the Lincoln XIs of Liverpool v Lincoln 9 Sep 1893 and 17 Mar 1894 (lfchistory.net games 4485, 4461) and not yet in this squad; initial-only W Tice skipped."
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "fred-wheldon-1869"
+    ],
+    "notes": "R-424: Fred Wheldon printed in the Small Heath XIs of Liverpool v Birmingham 14 Oct 1893 and 23 Sep 1893 (lfchistory.net games 4459, 4477); staged fred-wheldon-1869 reused (same club, Wikipedia: Small Heath 1890-96). The other full names of those XIs were already in the squad."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "william-douglas-1865",
+      "fred-steele-1865",
+      "david-robson-1865",
+      "harry-middleton-1865",
+      "danny-whittle-1865",
+      "adam-carson-1865",
+      "robert-robinson-1865",
+      "jimmy-yates-1865-2",
+      "frank-dyer-1865",
+      "alf-edge-1865",
+      "william-hopkins-1865",
+      "james-baker-ardwick-1865",
+      "arnold-bennett-ardwick-1865",
+      "john-hughes-ardwick-1865",
+      "arnold-jones-ardwick-1865",
+      "arthur-mcdowell-ardwick-1865",
+      "joe-obrien-ardwick-1865",
+      "ernie-pickford-ardwick-1865",
+      "douglas-robertson-ardwick-1865",
+      "william-saddington-ardwick-1865",
+      "arthur-spittle-ardwick-1865",
+      "james-stenson-ardwick-1865",
+      "william-willey-ardwick-1865",
+      "eric-regan-ardwick-1865"
+    ],
+    "notes": "R-424: men printed with full names in the squad table of the Wikipedia page https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season (rows read: Baker to Yates; ambiguous \"James/Joshua Hargreaves\" and \"Herbert/Harry Stones\" skipped; Joe Davies, Walter Bowman and others were already staged) and the Liverpool XIs of 16 Sep and 2 Dec 1893 (lfchistory.net games 4460, 4476). Jimmy Yates: Wikipedia places him at Ardwick until Dec 1893, staged id jimmy-yates-1865-2."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "robert-chatt-1865"
+    ],
+    "notes": "R-424: Bob Chatt scored for Aston Villa in three league games, 3 Mar, 24 Mar and 14 Apr 1894 (Wikipedia \"1893-94 Aston Villa F.C. season\" matches table) and the Chatt article says he joined Villa in Aug 1893."
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "wallace-mcreddie-1865"
+    ],
+    "notes": "R-424: Wally McReddie 30 league apps / 10 goals for Stoke in the squad table of the Wikipedia \"1893-94 Stoke F.C. season\" page."
+  }
+]
