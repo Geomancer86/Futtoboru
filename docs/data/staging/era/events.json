@@ -613744,5 +613744,465 @@
       "https://en.wikipedia.org/wiki/The_Combination"
     ],
     "notes": "The Combination 1892-93, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw; wins 111 losses 111 draws 42; goals for 561 goals against 561. Champions: Everton Liverpool II. 1 Everton Liverpool II [no staged club] P22 W18 D2 L2 107-13 38 pts 2 Stoke Swifts [stoke-swifts] P22 W14 D4 L4 48-23 32 pts 3 Chester [chester] P22 W12 D2 L8 52-41 26 pts 4 Chirk AAA [chirk] P22 W10 D3 L9 63-43 23 pts 5 Buxton [buxton] P22 W8 D7 L7 37-33 23 pts 6 Stockport County [stockport-county] P22 W8 D6 L8 38-35 22 pts 7 Dresden United [dresden-united] P22 W8 D3 L11 34-43 19 pts 8 Wrexham [wrexham] P22 W9 D1 L12 41-66 19 pts 9 Macclesfield [macclesfield-town] P22 W6 D6 L10 45-55 18 pts 10 Leek [leek] P22 W6 D3 L13 31-60 15 pts 11 Nantwich [nantwich-town] P22 W6 D3 L13 36-81 15 pts 12 Gorton Villa [gorton-villa] P22 W6 D2 L14 29-68 14 pts. Everton Liverpool II champions. Chirk AAA marked 'left'. No promotion or relegation (RSSSF). Chirk AAA and Buxton level on 23 points, Dresden United and Wrexham on 19, Leek and Nantwich on 15. No deductions printed. Sources are listed in the event. R-427: Nantwich linked to nantwich-town (Wikipedia describes one club founded 1884 as Nantwich F.C. that moved into the Combination)."
+  },
+  {
+    "id": "press-1894-combination-league-table-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-30",
+    "effective": "1894-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-combination-league-table-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "The Combination 1893-94, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Everton Liverpool II. 1 Everton Liverpool II [no staged club] P18 W15 D2 L1 77-19 32 pts 2 Stoke Swifts [no staged club] P18 W10 D1 L7 57-31 21 pts 3 Leek [leek] P18 W9 D2 L7 32-27 20 pts 4 Stockport County [stockport-county] P18 W7 D6 L5 33-32 20 pts 5 Dresden United [no staged club] P18 W7 D5 L6 34-28 19 pts 6 Chester [chester] P18 W6 D6 L6 24-26 18 pts 7 Macclesfield [macclesfield-town] P18 W5 D7 L6 36-35 17 pts 8 Wrexham [wrexham] P18 W5 D6 L7 36-46 16 pts 9 Buxton [no staged club] P18 W5 D4 L9 28-41 14 pts 10 Nantwich [no staged club] P18 W1 D1 L16 12-84 3 pts - Gorton Villa [gorton-villa] P0 W0 D0 L0 0-0 0 pts. Wins 70 losses 70, goals for 369 goals against 369. Gorton Villa listed with no matches played (all zero) and marked 'left', as printed; Wrexham and Nantwich marked 'left'. No deductions printed. Champions Everton Liverpool II (the reserve side; marked Kamp/LComb). Sources are listed in the event."
+  },
+  {
+    "id": "press-1894-lancashire-league-table-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-30",
+    "effective": "1894-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-lancashire-league-table-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League 1893-94, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Blackpool. 1 Blackpool [blackpool] P22 W15 D3 L4 73-32 33 pts 2 Bury [bury] P22 W13 D4 L5 85-35 30 pts 3 Southport Central [southport-central] P22 W13 D0 L9 57-42 26 pts 4 Accrington [accrington] P22 W11 D4 L7 51-39 26 pts 5 FC Nelson [nelson] P22 W10 D6 L6 70-55 26 pts 6 Fleetwood Rangers [fleetwood-rangers] P22 W10 D2 L10 52-49 22 pts 7 West Manchester [west-manchester] P22 W9 D3 L10 43-52 21 pts 8 South Shore [south-shore] P22 W10 D0 L12 50-68 20 pts 9 Fairfield [no staged club] P22 W8 D2 L12 40-61 18 pts 10 Rossendale [rossendale] P22 W7 D3 L12 57-57 17 pts 11 Heywood Central [heywood-central] P22 W7 D2 L13 38-80 14 pts (printed (-2)) 12 Bacup [no staged club] P22 W2 D5 L15 39-85 9 pts 13 Barrow [barrow] P0 W0 D0 L0 0-0 0 pts. Wins 115 losses 115, goals for 655 goals against 655. Heywood Central printed '(-2)' ('Two-point deduction'): row 14 pts v 16 by 2W+D. Barrow listed in 13th place with no matches played (all zero, as printed). Bury marked FL2. The summarising fetch tool, not a raw page, read this table. Sources are listed in the event."
+  },
+  {
+    "id": "press-1894-midland-league-table-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-30",
+    "effective": "1894-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-midland-league-table-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League 1893-94, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Burton Wanderers. 1 Burton Wanderers [burton-wanderers] P20 W17 D3 L0 82-12 35 pts (printed (-2)) 2 Leicester Fosse [leicester-fosse] P20 W15 D2 L3 49-13 32 pts 3 Loughborough Town [loughborough-town] P20 W12 D6 L2 52-22 30 pts 4 Grantham Rovers [grantham-rovers] P20 W9 D4 L7 35-33 22 pts 5 Mansfield Greenhaigh's [no staged club] P20 W9 D3 L8 43-54 21 pts 6 Long Eaton Rangers [long-eaton-rangers] P20 W7 D4 L9 43-44 18 pts 7 Doncaster Rovers [doncaster-rovers] P20 W5 D4 L11 27-48 14 pts 8 Newark [no staged club] P20 W6 D2 L12 28-55 14 pts 9 Kettering [kettering] P20 W4 D5 L11 26-59 13 pts 10 Gainsborough Trinity [gainsborough-trinity] P20 W5 D1 L14 28-46 11 pts 11 Mansfield Town FC [no staged club] P20 W2 D4 L14 27-54 8 pts. Wins 91 losses 91, goals for 440 goals against 440. Burton Wanderers printed '(-2)': row 35 pts v 37 by 2W+D (2 points deducted, as printed; the page gives no reason). Mansfield Greenhaigh's and Mansfield Town FC marked 'merge' (the two Mansfield clubs). Sources are listed in the event."
+  },
+  {
+    "id": "press-1894-northern-league-table-1893-94",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-30",
+    "effective": "1894-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-northern-league-table-1893-94",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Northern_Football_League"
+    ],
+    "notes": "Northern League 1893-94, final table as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Middlesbrough. 1 Middlesbrough [middlesbrough] P14 W11 D1 L2 51-16 23 pts 2 Stockton [stockton] P14 W10 D1 L3 41-23 21 pts 3 South Bank [south-bank] P14 W8 D0 L6 36-34 16 pts 4 Darlington [darlington] P14 W7 D1 L6 25-20 15 pts 5 Bishop Auckland [bishop-auckland] P14 W6 D0 L8 41-39 12 pts 6 Whitby [whitby-town] P14 W5 D2 L7 45-43 12 pts 7 North Skelton Rovers [no staged club] P14 W3 D1 L10 25-52 7 pts 8 Darlington St Augustine's [darlington-st-augustines] P14 W3 D0 L11 25-62 6 pts. Wins 53 losses 53, goals for 289 goals against 289. No deductions printed, no club marked as having left. Ranking by points then goal ratio (Bishop Auckland 12 pts / 41-39 ahead of Whitby 12 pts / 45-43). Sources are listed in the event."
+  },
+  {
+    "id": "press-1895-combination-league-table-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-30",
+    "effective": "1895-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-combination-league-table-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "The Combination 1894-95, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Ashton North End. 1 Ashton North End [no staged club] P20 W14 D3 L3 62-32 31 pts 2 Glossop North End [glossop-north-end] P20 W14 D2 L4 49-19 30 pts 3 Chester [chester] P20 W12 D2 L6 53-35 26 pts 4 Dresden United [no staged club] P20 W9 D7 L4 52-25 25 pts 5 Stalybridge Rovers [no staged club] P20 W8 D5 L7 41-35 21 pts 6 Macclesfield [macclesfield-town] P20 W8 D3 L9 44-38 19 pts 7 Leek [leek] P20 W7 D4 L9 36-47 18 pts 8 Hurst Ramblers [no staged club] P20 W7 D1 L12 35-61 15 pts 9 Hanley Town FC [no staged club] P20 W6 D2 L12 37-62 12 pts (printed (-2)) 10 Buxton [no staged club] P20 W4 D3 L13 22-48 11 pts 11 Northwich Victoria [northwich-victoria] P20 W4 D2 L14 26-55 10 pts. Wins 93 losses 93, goals for 457 goals against 457. Hanley Town FC printed '(-2)': row 12 pts v 14 by 2W+D (2 points deducted, as printed). Hurst Ramblers and Hanley Town marked 'left'. Sources are listed in the event."
+  },
+  {
+    "id": "press-1895-lancashire-league-table-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-30",
+    "effective": "1895-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-lancashire-league-table-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League 1894-95, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Fairfield. 1 Fairfield [no staged club] P26 W17 D3 L6 68-32 37 pts 2 Blackpool [blackpool] P26 W16 D2 L8 89-34 34 pts 3 FC Nelson [nelson] P26 W14 D5 L7 75-48 33 pts 4 Southport Central [southport-central] P26 W14 D4 L8 68-43 32 pts 5 Fleetwood Rangers [fleetwood-rangers] P26 W13 D6 L7 62-49 32 pts 6 Bacup [no staged club] P26 W13 D5 L8 65-55 31 pts 7 Chorley [no staged club] P26 W11 D3 L12 69-56 25 pts 8 West Manchester [west-manchester] P26 W10 D5 L11 61-63 25 pts 9 Stockport County [stockport-county] P26 W10 D5 L11 53-69 25 pts 10 South Shore [south-shore] P26 W9 D6 L11 59-45 24 pts 11 Rossendale [rossendale] P26 W10 D3 L13 52-51 23 pts 12 Accrington [accrington] P26 W10 D2 L14 62-63 22 pts 13 Clitheroe [no staged club] P26 W7 D1 L18 61-93 15 pts 14 Heywood Central [heywood-central] P26 W3 D0 L23 28-171 6 pts. Wins 157 losses 157, goals for 872 goals against 872. Accrington marked 'LComb', Heywood Central 'Left'. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1895-midland-league-table-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-30",
+    "effective": "1895-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-midland-league-table-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League 1894-95, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Loughborough Town. 1 Loughborough Town [loughborough-town] P26 W19 D4 L3 84-25 42 pts 2 Stoke Swifts [no staged club] P26 W14 D7 L5 90-33 35 pts 3 Derby County II [no staged club] P26 W12 D8 L6 46-27 32 pts 4 Gainsborough Trinity [gainsborough-trinity] P26 W14 D4 L8 55-36 32 pts 5 Kettering [kettering] P26 W13 D6 L7 59-45 32 pts 6 Ilkeston Town [no staged club] P26 W13 D5 L8 53-46 31 pts 7 Mansfield Town FC [no staged club] P26 W12 D5 L9 46-37 29 pts 8 Heanor Town [heanor-town] P26 W9 D5 L12 49-48 23 pts 9 Rushden Town [no staged club] P26 W10 D3 L13 47-70 23 pts 10 Long Eaton Rangers [long-eaton-rangers] P26 W7 D5 L14 41-55 19 pts 11 Newark [no staged club] P26 W6 D6 L14 37-63 18 pts 12 Doncaster Rovers [doncaster-rovers] P26 W6 D6 L14 35-70 18 pts 13 Grantham Rovers [grantham-rovers] P26 W6 D5 L15 27-59 17 pts 14 Matlock [matlock-town] P26 W3 D7 L16 37-92 13 pts. Wins 144 losses 144, goals for 706 goals against 706. Loughborough Town marked 'namechange'; Stoke Swifts and Derby County II marked 'left'. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1895-northern-league-table-1894-95",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-30",
+    "effective": "1895-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-northern-league-table-1894-95",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Northern_Football_League"
+    ],
+    "notes": "Northern League 1894-95, final table as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Middlesbrough. 1 Middlesbrough [middlesbrough] P18 W12 D5 L1 58-17 29 pts 2 South Bank [south-bank] P18 W11 D4 L3 64-23 26 pts 3 Tow Law [no staged club] P18 W10 D3 L5 59-30 23 pts 4 Darlington [darlington] P18 W11 D0 L7 56-30 22 pts 5 Whitby [whitby-town] P18 W8 D2 L8 43-45 18 pts 6 Stockton [stockton] P18 W8 D1 L9 44-37 17 pts 7 Bishop Auckland [bishop-auckland] P18 W7 D2 L9 42-39 16 pts 8 Howden Rangers [no staged club] P18 W6 D1 L11 40-56 13 pts 9 Darlington St Augustine's [darlington-st-augustines] P18 W5 D3 L10 38-66 13 pts 10 North Skelton Rovers [no staged club] P18 W1 D1 L16 16-117 3 pts. Wins 79 losses 79, goals for 460 goals against 460. Darlington St Augustine's marked 'Left the league' (printed beside row 9; the page does not make clear which club the marker belongs to, so it is taken as row 9). No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1896-combination-league-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-30",
+    "effective": "1896-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-combination-league-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "The Combination 1895-96, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Everton Liverpool II. 1 Everton Liverpool II [no staged club] P14 W11 D2 L1 54-12 24 pts 2 Macclesfield [macclesfield-town] P14 W11 D2 L1 37-13 24 pts 3 Glossop North End [glossop-north-end] P14 W9 D3 L2 33-13 21 pts 4 Oldham County [no staged club] P14 W5 D1 L8 24-39 11 pts 5 Chester [chester] P14 W4 D2 L8 27-29 10 pts 6 Northwich Victoria [northwich-victoria] P14 W4 D1 L9 14-35 9 pts 7 Leek [leek] P14 W3 D3 L8 15-35 7 pts (printed (-2)) 8 Buxton [no staged club] P14 W1 D2 L11 15-43 4 pts. Wins 48 losses 48, goals for 219 goals against 219. Everton Liverpool II and Macclesfield level on 24 points (printed in that order; RSSSF gives goals 54-12 v 37-13, Everton named Champions). Leek printed '(-2)': row 7 pts v 9 by 2W+D (2 points deducted, as printed), marked 'left'. Sources are listed in the event."
+  },
+  {
+    "id": "press-1896-lancashire-league-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-30",
+    "effective": "1896-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-lancashire-league-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League 1895-96, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: FC Nelson. 1 FC Nelson [nelson] P30 W22 D4 L4 105-39 48 pts 2 Halliwell Rovers [no staged club] P30 W18 D3 L9 86-55 39 pts 3 Fairfield [no staged club] P30 W17 D5 L8 65-42 39 pts 4 Southport Central [southport-central] P30 W17 D4 L9 72-51 38 pts 5 Liverpool South End [no staged club] P30 W15 D3 L12 63-53 33 pts 6 Stalybridge Rovers [no staged club] P30 W14 D4 L12 58-65 32 pts 7 Bacup [no staged club] P30 W11 D9 L10 79-61 31 pts 8 Chorley [no staged club] P30 W12 D7 L11 66-53 31 pts 9 South Shore [south-shore] P30 W13 D5 L12 57-60 31 pts 10 Ashton North End [no staged club] P30 W11 D7 L12 75-77 29 pts 11 Rossendale [rossendale] P30 W13 D3 L14 47-55 29 pts 12 Stockport County [stockport-county] P30 W13 D3 L14 56-70 29 pts 13 Blackpool [blackpool] P30 W11 D6 L13 65-50 28 pts 14 Fleetwood Rangers [fleetwood-rangers] P30 W8 D5 L17 53-68 21 pts 15 West Manchester [west-manchester] P30 W6 D1 L23 34-109 13 pts 16 Clitheroe [no staged club] P30 W3 D3 L24 36-109 9 pts. Wins 204 losses 204, goals for 1017 goals against 1017. Liverpool South End marked 'Left'; Blackpool marked FL2. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1896-midland-league-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-30",
+    "effective": "1896-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-midland-league-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League 1895-96, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Kettering. 1 Kettering [kettering] P28 W20 D5 L3 74-28 45 pts 2 Gainsborough Trinity [gainsborough-trinity] P28 W17 D6 L5 59-26 40 pts 3 Walsall [walsall] P28 W17 D6 L5 91-47 40 pts 4 Long Eaton Rangers [long-eaton-rangers] P28 W18 D3 L7 68-39 39 pts 5 Rushden Town [no staged club] P28 W14 D4 L10 61-46 32 pts 6 Heanor Town [heanor-town] P28 W12 D7 L9 70-45 31 pts 7 Ilkeston Town [no staged club] P28 W14 D2 L12 62-41 30 pts 8 Barnsley St.Peter's [barnsley] P28 W13 D3 L12 62-52 29 pts 9 Grantham Rovers [grantham-rovers] P28 W11 D5 L12 64-47 27 pts 10 Doncaster Rovers [doncaster-rovers] P28 W10 D6 L12 44-56 26 pts 11 Dresden United [no staged club] P28 W9 D6 L13 44-49 24 pts 12 Wellingborough [wellingborough] P28 W10 D4 L14 44-71 24 pts 13 Mansfield Town FC [no staged club] P28 W9 D2 L17 35-68 20 pts 14 Newark [no staged club] P28 W6 D1 L21 36-78 13 pts 15 Matlock [matlock-town] P28 W0 D0 L28 9-130 0 pts. Wins 180 losses 180, goals for 823 goals against 823. Mansfield Town FC, Newark and Matlock marked 'left'; Matlock lost all 28 (9-130, 0 pts). No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1896-northern-league-table-1895-96",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-30",
+    "effective": "1896-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-northern-league-table-1895-96",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Northern_Football_League"
+    ],
+    "notes": "Northern League 1895-96, final table as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Darlington. 1 Darlington [darlington] P16 W10 D4 L2 53-24 24 pts 2 South Bank [south-bank] P16 W9 D2 L5 44-20 20 pts 3 Middlesbrough [middlesbrough] P16 W8 D4 L4 28-22 20 pts 4 Bishop Auckland [bishop-auckland] P16 W7 D3 L6 42-32 17 pts 5 Tow Law [no staged club] P16 W5 D5 L6 23-28 15 pts 6 Whitby [whitby-town] P16 W6 D3 L7 23-38 15 pts 7 Stockton [stockton] P16 W5 D3 L8 26-30 13 pts 8 Howden-le-Wear [no staged club] P16 W4 D3 L9 19-36 11 pts 9 Saltburn Swifts [no staged club] P16 W4 D1 L11 12-40 9 pts. Wins 58 losses 58, goals for 270 goals against 270. Whitby and Howden-le-Wear (formerly Howden Rangers) marked 'Left the league'. Saltburn Swifts a new club. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1897-combination-league-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-30",
+    "effective": "1897-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-combination-league-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "The Combination 1896-97, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Everton Liverpool II. 1 Everton Liverpool II [no staged club] P18 W14 D3 L1 61-14 31 pts 2 Rock Ferry [no staged club] P18 W12 D3 L3 57-18 27 pts 3 Chester [chester] P17 W10 D3 L4 37-25 23 pts 4 Northwich Victoria [northwich-victoria] P18 W8 D2 L8 31-41 18 pts 5 Buxton [no staged club] P18 W7 D3 L8 39-34 17 pts 6 Wrexham [wrexham] P18 W7 D2 L9 41-40 16 pts 7 Middleton [no staged club] P18 W7 D3 L8 40-32 15 pts (printed (-2)) 8 Macclesfield [macclesfield-town] P18 W5 D2 L11 34-60 12 pts 9 Crewe Alexandra [crewe-alexandra] P17 W5 D1 L11 35-49 9 pts (printed (-2)) 10 Barnton Rovers [no staged club] P18 W2 D2 L14 18-80 4 pts (printed (-2)). Wins 77 losses 77, goals for 393 goals against 393. Middleton, Crewe Alexandra and Barnton Rovers each printed '(-2)': rows 15, 9 and 4 pts v 17, 11 and 6 by 2W+D (2 points deducted each, as printed). Chester and Crewe Alexandra 17 played; the page footnote reads '(remaining match not played anymore)'. Macclesfield and Barnton Rovers marked 'left'. Sources are listed in the event."
+  },
+  {
+    "id": "press-1897-lancashire-league-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-30",
+    "effective": "1897-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-lancashire-league-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League 1896-97, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Chorley. 1 Chorley [no staged club] P28 W21 D3 L4 66-23 45 pts 2 Fairfield [no staged club] P28 W19 D3 L6 77-35 41 pts 3 Halliwell Rovers [no staged club] P28 W14 D7 L7 74-47 35 pts 4 Southport Central [southport-central] P28 W16 D2 L10 84-51 34 pts 5 Stalybridge Rovers [no staged club] P28 W14 D6 L8 51-34 34 pts 6 Clitheroe [no staged club] P28 W15 D4 L9 54-35 34 pts 7 Oldham County [no staged club] P28 W14 D4 L10 60-53 32 pts 8 FC Nelson [nelson] P28 W13 D5 L10 66-38 31 pts 9 Stockport County [stockport-county] P28 W15 D1 L12 52-42 31 pts 10 Ashton North End [no staged club] P28 W10 D4 L14 43-58 24 pts 11 West Manchester [west-manchester] P28 W7 D4 L17 40-67 18 pts 12 Bacup [no staged club] P28 W6 D6 L16 46-67 18 pts 13 Fleetwood Rangers [fleetwood-rangers] P28 W6 D4 L18 33-92 16 pts 14 South Shore [south-shore] P28 W6 D3 L19 45-73 15 pts 15 Rossendale [rossendale] P28 W5 D2 L21 37-113 12 pts. Wins 181 losses 181, goals for 828 goals against 828. West Manchester and Rossendale marked 'Left', Fleetwood Rangers 'LComb'. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1897-midland-league-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-30",
+    "effective": "1897-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-midland-league-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League 1896-97, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Doncaster Rovers. 1 Doncaster Rovers [doncaster-rovers] P28 W17 D5 L6 77-40 39 pts 2 Glossop North End [glossop-north-end] P27 W15 D4 L8 67-39 36 pts (printed (+2)) 3 Long Eaton Rangers [long-eaton-rangers] P28 W15 D2 L11 55-39 32 pts 4 Chesterfield [chesterfield-town] P28 W13 D6 L9 74-53 32 pts 5 Kettering [kettering] P28 W13 D5 L10 51-40 31 pts 6 Wellingborough [wellingborough] P28 W12 D7 L9 52-46 31 pts 7 Burslem Port Vale [burslem-port-vale] P28 W14 D3 L11 62-56 31 pts 8 Heanor Town [heanor-town] P28 W12 D6 L10 55-47 30 pts 9 Ilkeston Town [no staged club] P28 W11 D7 L10 60-57 29 pts 10 Dresden United [no staged club] P28 W12 D5 L11 48-63 29 pts 11 Barnsley St.Peter's [barnsley] P28 W10 D4 L14 57-71 24 pts 12 Rushden Town [no staged club] P28 W9 D5 L14 43-53 23 pts 13 Mexborough [no staged club] P28 W7 D7 L14 39-50 21 pts 14 Worksop Town [no staged club] P28 W6 D5 L17 27-63 17 pts 15 Grantham Rovers [grantham-rovers] P27 W6 D3 L18 26-76 15 pts. Wins 172 losses 172, goals for 793 goals against 793. Glossop North End printed '(+2)' with 27 played: row 36 pts v 34 by 2W+D, the page footnote reads '(remaining match not played anymore, 2 points to Glossop)' (2 points awarded for the unplayed match, as printed). Grantham Rovers also 27 played. Heanor Town, Worksop Town and Grantham Rovers marked 'left'; Dresden United marked 'Comb' (to The Combination); Barnsley St.Peter's marked 'namechange'. Sources are listed in the event."
+  },
+  {
+    "id": "press-1897-northern-league-table-1896-97",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-30",
+    "effective": "1897-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-northern-league-table-1896-97",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Northern_Football_League"
+    ],
+    "notes": "Northern League 1896-97, final table as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Middlesbrough. 1 Middlesbrough [middlesbrough] P16 W11 D4 L1 36-15 26 pts 2 Darlington [darlington] P16 W10 D2 L4 54-35 22 pts 3 South Bank [south-bank] P16 W10 D1 L5 32-25 21 pts 4 Stockton [stockton] P16 W7 D3 L6 37-24 17 pts 5 Tow Law [no staged club] P16 W7 D1 L8 29-25 15 pts 6 Bishop Auckland [bishop-auckland] P16 W6 D3 L7 23-34 15 pts 7 Crook Town [no staged club] P16 W4 D2 L10 35-42 10 pts 8 Leadgate Park [no staged club] P16 W4 D1 L11 27-45 9 pts 9 Darlington St Augustine's [darlington-st-augustines] P16 W2 D5 L9 26-54 9 pts - Saltburn Swifts [no staged club] P0 W0 D0 L0 0-0 0 pts. Wins 61 losses 61, goals for 299 goals against 299. Saltburn Swifts withdrew from the league on 3 April 1897 and their record was expunged (the page prints their expunged record as P13 W3 D4 L6 21-33 10 pts; not counted in the checks). Saltburn listed with 0 played. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1898-combination-league-table-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-30",
+    "effective": "1898-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-combination-league-table-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "The Combination 1897-98, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Everton Liverpool II. 1 Everton Liverpool II [no staged club] P24 W15 D5 L4 65-25 35 pts 2 Crewe Alexandra [crewe-alexandra] P24 W12 D6 L6 53-34 30 pts 3 Chirk AAA [chirk] P24 W11 D4 L9 38-27 26 pts 4 Wrexham [wrexham] P24 W10 D6 L8 45-44 26 pts 5 Stoke Swifts [no staged club] P24 W10 D5 L9 42-35 25 pts 6 Buxton [no staged club] P24 W9 D7 L8 44-44 25 pts 7 Rock Ferry [no staged club] P24 W8 D8 L8 34-30 24 pts 8 White Star Wanderers [no staged club] P24 W8 D7 L9 41-42 23 pts 9 Garston Copper Works [no staged club] P24 W8 D7 L9 37-60 23 pts 10 Druids Ruabon [druids] P24 W9 D3 L12 43-46 21 pts 11 Chester [chester] P24 W7 D5 L12 39-50 19 pts 12 Tranmere Rovers [tranmere-rovers] P24 W9 D3 L12 35-45 19 pts (printed (-2)) 13 Northwich Victoria [northwich-victoria] P24 W6 D2 L16 40-74 14 pts - Dresden United [no staged club] P0 W0 D0 L0 0-0 0 pts. Wins 122 losses 122, goals for 556 goals against 556. Tranmere Rovers printed '(-2)': row 19 pts v 21 by 2W+D (2 points deducted, as printed). Dresden United listed with no matches played (all zero) and marked 'left'; Stoke Swifts and Northwich Victoria marked 'left'. Sources are listed in the event."
+  },
+  {
+    "id": "press-1898-lancashire-league-table-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-30",
+    "effective": "1898-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-lancashire-league-table-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League 1897-98, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: New Brighton Tower. 1 New Brighton Tower [new-brighton-tower] P26 W20 D2 L4 48-17 42 pts 2 FC Nelson [nelson] P26 W17 D3 L6 72-33 37 pts 3 Stockport County [stockport-county] P26 W15 D4 L7 60-27 34 pts 4 Halliwell Rovers [no staged club] P26 W15 D4 L7 71-38 34 pts 5 Chorley [no staged club] P26 W13 D6 L7 51-27 32 pts 6 Ashton North End [no staged club] P26 W12 D6 L8 50-47 30 pts 7 Southport Central [southport-central] P26 W13 D3 L10 51-41 29 pts 8 Wigan County [wigan-county] P26 W11 D5 L10 52-41 27 pts 9 Stalybridge Rovers [no staged club] P26 W11 D5 L10 55-49 27 pts 10 Middleton [no staged club] P26 W11 D4 L11 58-75 26 pts 11 South Shore [south-shore] P26 W7 D6 L13 36-59 20 pts 12 Rochdale [no staged club] P26 W5 D3 L18 47-77 13 pts 13 Clitheroe [no staged club] P26 W2 D3 L21 20-84 7 pts 14 Horwich [no staged club] P26 W2 D2 L22 22-78 6 pts 15 Bacup [no staged club] P0 W0 D0 L0 0-0 0 pts 16 Fairfield [no staged club] P0 W0 D0 L0 0-0 0 pts 17 Oldham County [no staged club] P0 W0 D0 L0 0-0 0 pts. Wins 154 losses 154, goals for 693 goals against 693. New Brighton Tower marked Champions/FL2. Bacup, Fairfield and Oldham County listed 15th-17th with no matches played and marked 'Left'; Clitheroe marked 'Left'. No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1898-midland-league-table-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-30",
+    "effective": "1898-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-midland-league-table-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League 1897-98, final table as printed by the source (RSSSF). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Mexborough. 1 Mexborough [no staged club] P22 W15 D3 L4 53-30 33 pts 2 Barnsley [barnsley] P22 W14 D3 L5 47-29 31 pts 3 Chesterfield [chesterfield-town] P22 W11 D7 L4 54-23 29 pts 4 Ilkeston Town [no staged club] P22 W9 D6 L7 37-39 24 pts 5 Burslem Port Vale [burslem-port-vale] P22 W10 D3 L9 46-32 23 pts 6 Rushden Town [no staged club] P22 W9 D5 L8 35-44 23 pts 7 Kettering [kettering] P22 W7 D5 L10 19-28 19 pts 8 Long Eaton Rangers [long-eaton-rangers] P22 W7 D5 L10 26-44 19 pts 9 Glossop North End [glossop-north-end] P22 W8 D2 L12 41-47 18 pts 10 Doncaster Rovers [doncaster-rovers] P22 W5 D6 L11 33-35 16 pts 11 Burton Wanderers [burton-wanderers] P22 W5 D6 L11 31-44 16 pts 12 Wellingborough [wellingborough] P22 W5 D3 L14 21-48 13 pts. Wins 105 losses 105, goals for 443 goals against 443. Barnsley, Burslem Port Vale and Glossop North End marked FL2 (elected to the Football League Second Division). No deductions printed. Sources are listed in the event."
+  },
+  {
+    "id": "press-1898-northern-league-tables-1897-98",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-30",
+    "effective": "1898-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-northern-league-tables-1897-98",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Northern_Football_League"
+    ],
+    "notes": "Northern League 1897-98, final tables as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Stockton and Howden-le-Wear. Division One: 1 Stockton [stockton] P16 W11 D2 L3 37-20 24 pts 2 Middlesbrough [middlesbrough] P16 W9 D4 L3 42-22 22 pts 3 Darlington [darlington] P16 W8 D2 L6 41-31 18 pts 4 Bishop Auckland [bishop-auckland] P16 W6 D4 L6 33-35 16 pts 5 Darlington St Augustine's [darlington-st-augustines] P16 W7 D2 L7 29-32 16 pts 6 Leadgate Park [no staged club] P16 W5 D4 L7 23-34 14 pts 7 South Bank [south-bank] P16 W5 D3 L8 34-38 13 pts 8 Tow Law [no staged club] P16 W4 D4 L8 16-24 12 pts 9 Crook Town [no staged club] P16 W3 D3 L10 17-36 9 pts. Wins 58 losses 58, goals for 272 goals against 272. Division Two: 1 Howden-le-Wear [no staged club] P10 W5 D2 L3 17-14 12 pts 2 Darlington Rise Carr Rangers [no staged club] P10 W5 D1 L4 22-18 11 pts 3 Loftus [no staged club] P10 W5 D1 L4 18-17 11 pts 4 Leadgate Exiles [no staged club] P10 W5 D0 L5 17-17 10 pts 5 Shildon United [no staged club] P10 W4 D1 L5 15-17 9 pts 6 Brotton [no staged club] P10 W3 D1 L6 14-20 7 pts - Britannia Rovers [no staged club] P0 W0 D0 L0 0-0 0 pts. Wins 27 losses 27, goals for 103 goals against 103. First season of two divisions. Division One. No deductions printed. Division Two. Darlington Rise Carr Rangers and Leadgate Exiles marked 'Left the league'. Britannia Rovers expelled and their record expunged (the page prints it as P6 W0 D1 L5 6-25 1 pt; not counted in the checks). Howden-le-Wear (Division Two champions) 12 pts from 10 games. Sources are listed in the event."
   }
 ]

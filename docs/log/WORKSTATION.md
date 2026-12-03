@@ -1029,3 +1029,4 @@
 - 2026-12-03 · MERGE (research) · R-425 @ 11e3f09e (other leagues' tables 1889-93), R-426 @ e0ee5a24 (club officials 1888-93), R-424 @ 55ee5845 (1893-94 all clubs ≥ 11 sourced; Chatt/McReddie duplicate ids merged); branches deleted (D49). CLAIM R-427 clubs, R-428 FA Cup qualifying, R-429 1893-94 squad tables.
 - 2026-12-03 · MERGE (research) · R-429 @ e45c672b · 1893-94 squad tables (7 clubs), 4 dedupes; Pack A research blockers clear but the held 1895-96 6-0 (producer); branch deleted (D49). CLAIM R-430 other English leagues 1893-98.
 - 2026-12-03 · MERGE (research) · R-427 @ 323900a2 (7 clubs + 5 links), R-428 @ 4cbba18c (564 FA Cup qualifying rows 1888-93; validate.py 0 errors, pytest tools/data 230 passed); branches deleted (D49). CLAIM R-431 FA Cup clubs, R-432 international XIs.
+- 2026-12-03 · MERGE (research) · R-430 @ 116c5f36 · 20 other-league tables 1893-98; branch deleted (D49). CLAIM R-433 Pack A clubs.

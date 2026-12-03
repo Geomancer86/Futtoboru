@@ -32,3 +32,8 @@ Ashton North End, Bacup, Barnton Rovers, Britannia Rovers, Brotton, Buxton, Chor
 ## Next
 1. Birmingham & District League 1893-98 tables from Michael Robinson's book or the English Non League Archive (spanglefish) if a free page opens; otherwise champions only.
 2. Staged records for the table-only clubs above (Chorley, Fairfield, Bacup, Clitheroe, Ashton North End, Stalybridge Rovers, Rushden Town, Ilkeston Town, Tow Law, Crook Town, Mexborough, Rock Ferry, Buxton, Dresden United, Stoke Swifts).
+
+## Fold (R-430, 2026-12-03)
+- `incoming/R-430/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
