@@ -10,14 +10,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
-| LP-02 (FUT-04 Gameplay M2): bot pulls new levers; LoopProbe decisions/stops/reply letters per week per desk preset | WORKSTATION | `ws/LP-02` | 2026-12-03 |
 | DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
+| VIEW-ENGRAVE (FUT-03 D-14, D57 Q-Gr1): stat cards as small engravings | WORKSTATION | `ws/VIEW-ENGRAVE` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | GRD-03a (parity plan, grounds): the landlord and the patron — who owns the ground, the rent and lease (renewal, rent rises), a patron's loan with strings; choices: pay, negotiate, buy, move; why lines; AI clubs the same (D31); era placeholders (D30); also SAVE-93's 30 MB assertion → info line (producer: no save-size gate) | BOOK3PRO | `b3/GRD-03a` | 2026-12-03 |
-| ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
-| PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
-| CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
 | B3 grounds: PITCH-01a per-ground pitch size/slope/surface as data + drawn by the viewer (sim unchanged) → PITCH-01b feed pitch + Turf.cells to the engine (E-12, result-changing, waits for WS OK) | BOOK3PRO | `b3/PITCH-01a`, `b3/PITCH-01b` | 2026-12-03 |
