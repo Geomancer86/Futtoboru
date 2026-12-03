@@ -62,8 +62,12 @@ public final class Training {
 
     public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
     public static final String MSG_TRAINER_NOTE = "TRAINER_NOTE";
+    public static final String MSG_TRAINING_SPREE = "TRAINING_SPREE";
     /** Bundle key prefix of the template ids (keys in all four bundles, checked by TrainingTemplateTests). */
     private static final String TEMPLATE_NAME = "training_template_";
+    private static final String METHOD_KIND = "training_method_kind_";
+    private static final String METHOD_NAME = "training_method_";
+    private static final String METHOD_WHY = "training_method_why_";
     public static final String ERA_WEEK = "era-week";
     public static final String CUP_WEEK = "cup-week";
     public static final String RECOVERY = "recovery";
@@ -353,7 +357,9 @@ public final class Training {
             return null;
         }
         String group = physical.isEmpty() ? TrainingRules.TECHNICAL : TrainingRules.PHYSICAL;
-        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules));
+        TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
+        double methods = TrainingRules.TECHNICAL.equals(group) ? fx.technicalDrift() : fx.physicalDrift();
+        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules) * methods);
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
     }
@@ -388,6 +394,10 @@ public final class Training {
             if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
+            }
+            if (club != game.getCurrentClub()
+                    && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
             }
             rollWeek(game, club, t, today, rules, messages);
             if (club != game.getCurrentClub()) {
@@ -424,6 +434,7 @@ public final class Training {
         TrainingWeekReport next = new TrainingWeekReport(start, intensityOf(club, today.getYear(), rules));
         next.setTemplate(t.getTemplate());
         t.setCurrent(next);
+        TrainingMethods.startWeek(game, club, t, today, rules);
     }
 
     private static void train(SaveGame game, Club club, ClubTraining t, LocalDateTime today, RandomSource root,
@@ -436,6 +447,7 @@ public final class Training {
         TrainingRules.Activity activity = session != null ? rules.activity(session) : null;
         boolean matchDay = week == null && session == null;
         double decay = rules.value("condition-decay");
+        TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
 
         double drain = 0; // points a session costs a man (condition-session-drain x the intensity's strain)
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
@@ -451,9 +463,12 @@ public final class Training {
         } else if (activity != null) {
             TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
             boolean rest = TrainingRules.REST.equals(activity.group());
-            gain = activity.condition() / 100.0
-                    * (rest ? 1.0 : in.condition() * trainerScale(game, club, activity.group(), rules));
-            chance = rest ? 0 : activity.injury() * in.injury();
+            boolean technical = TrainingRules.TECHNICAL.equals(activity.group());
+            gain = activity.condition() / 100.0 * (rest ? 1.0 : in.condition()
+                    * trainerScale(game, club, activity.group(), rules)
+                    * (technical ? fx.technicalGain() : fx.physicalGain()));
+            chance = rest ? 0 : activity.injury() * in.injury() * (technical ? fx.technicalInjury()
+                    : fx.physicalInjury());
             drain = rest ? 0 : rules.value("condition-session-drain") * in.injury();
             if (rest) {
                 report.addRest();
@@ -476,7 +491,14 @@ public final class Training {
             if (fit && !matchDay) {
                 c += flat + gain * Math.max(0, 100 - c);
             }
+            if (fit) {
+                c += fx.condition(); // TRN-03a: baths, the table and the drink rule work every day
+            }
+            if (fit && week != null) {
+                TrainingMethods.applyAway(game, club, p, day, rules); // sharpness and spirits of the change of air
+            }
             setCondition(p, c);
+            TrainingMethods.applyDay(fx, p, day);
             if (fit && rng != null && rng.nextDouble() < chance) {
                 int lo = (int) rules.value("injury-min-days");
                 int hi = Math.max(lo, (int) rules.value("injury-max-days"));
@@ -485,6 +507,29 @@ public final class Training {
                 report.addInjury();
                 hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
                         GameFormat.mediumDate(day.plusDays(days))));
+            }
+        }
+        if (week != null) {
+            List<Player> spree = TrainingMethods.spree(game, club, away.getWeek(), day,
+                    root.fork("training-spree:" + club.getId() + ":" + day), rules);
+            for (int i = 0; i < spree.size(); i++) {
+                away.addSpree();
+            }
+            if (messages != null && club == game.getCurrentClub() && !spree.isEmpty()) {
+                StringBuilder names = new StringBuilder();
+                for (Player p : spree) {
+                    names.append(names.length() > 0 ? ", " : "").append(nameOf(p));
+                }
+                Message m = new Message();
+                m.setCategory(MessageCategory.MATCH);
+                m.setMessageType(MSG_TRAINING_SPREE);
+                m.setPriority(MessagePriority.NORMAL);
+                m.setTitle(LanguageModLoader.format("msg_training_spree_title", GameFormat.mediumDate(day)));
+                m.setPlainTextMessage(LanguageModLoader.format("msg_training_spree_text", names.toString(),
+                        GameFormat.mediumDate(day)));
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                messages.deliverMessage(m);
             }
         }
         if (messages != null && club == game.getCurrentClub() && !hurt.isEmpty()) {
@@ -612,14 +657,23 @@ public final class Training {
         if (end.isBefore(start)) {
             return Booking.TOO_LATE;
         }
+        int away = (int) ChronoUnit.DAYS.between(start, end) + 1;
+        int wages = awayWagesPence(club, away);
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence())) < 0) {
+        if (balance.compareTo(Shortlists.pounds(w.costPence() + wages)) < 0) {
             return Booking.NO_MONEY;
         }
-        of(club).getWeeks().add(new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
-                end.atStartOfDay(), w.costPence()));
-        bookCost(club, w.costPence(), today);
+        SpecialTrainingWeek booked = new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
+                end.atStartOfDay(), w.costPence());
+        booked.setWagesPence(wages);
+        of(club).getWeeks().add(booked);
+        bookCost(club, w.costPence() + wages, today);
         return Booking.BOOKED;
+    }
+
+    /** TRN-03a: the working men's lost wages made good for {@code days} days away (pence, all the squad). */
+    public static int awayWagesPence(Club club, int days) {
+        return TrainingMethods.WAGE_PENCE_PER_MAN_DAY * days * TrainingMethods.squadSize(club);
     }
 
     /** An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), booked when the week fits. */
@@ -641,7 +695,7 @@ public final class Training {
             return;
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
+        if (balance.compareTo(Shortlists.pounds(w.costPence() + awayWagesPence(club, w.days())).multiply(
                 BigDecimal.valueOf(rules.value("ai-week-balance")))) < 0) {
             return;
         }
@@ -653,8 +707,13 @@ public final class Training {
      * record in the expense history (other expenses: training), marked {@link Shortlists#ONE_OFF}.
      */
     static void bookCost(Club club, int pence, LocalDateTime now) {
+        bookCost(club, pence, now, now);
+    }
+
+    /** As {@link #bookCost(Club, int, LocalDateTime)}; TRN-03a: a week's regime is a record spanning its week. */
+    static void bookCost(Club club, int pence, LocalDateTime now, LocalDateTime end) {
         BigDecimal cost = Shortlists.pounds(pence);
-        ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
+        ClubExpenses e = new ClubExpenses(club.getId(), now, end, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
         e.calculateTotal();
         club.addExpense(e);
@@ -739,6 +798,21 @@ public final class Training {
         }
         if (report.getInjuries() > 0) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_hurt", report.getInjuries()));
+        }
+        if (of(club).isRegimeLapsed()) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_regime_lapsed"));
+        }
+        int year = report.getWeekStart() != null ? report.getWeekStart().getYear() : 0;
+        Map<String, String> advice = year > 0 && trainer != null ? TrainingMethods.adviceFor(game, club, year) : Map.of();
+        int told = 0;
+        for (String kind : TrainingMethods.changesHeWouldMake(game, club, year)) {
+            if (told++ < 2) { // two changes at most: he does not nag
+                String id = advice.get(kind);
+                out.append(' ').append(LanguageModLoader.format("trainer_note_would",
+                        LanguageModLoader.getValue(METHOD_KIND + kind),
+                        LanguageModLoader.getValue(METHOD_NAME + id.replace('-', '_')),
+                        LanguageModLoader.getValue(METHOD_WHY + id.replace('-', '_'))));
+            }
         }
         String word = wordLine(game, club, report);
         if (word != null) {

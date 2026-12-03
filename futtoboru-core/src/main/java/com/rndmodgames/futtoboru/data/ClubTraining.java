@@ -28,6 +28,10 @@ public class ClubTraining implements Serializable {
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
+    /** TRN-03a: the trainer's methods the secretary set, kind to method id (optional: an older save has none). */
+    private java.util.Map<String, String> regime;
+    /** TRN-03a: true when the club could not pay its regime on a Monday and dropped back to the plain methods. */
+    private Boolean regimeLapsed;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -91,5 +95,21 @@ public class ClubTraining implements Serializable {
             reports = new ArrayList<>();
         }
         return reports;
+    }
+
+    /** @return kind to method id of the regime (empty = the plain methods of the era) */
+    public java.util.Map<String, String> getRegime() {
+        if (regime == null) {
+            regime = new java.util.LinkedHashMap<>();
+        }
+        return regime;
+    }
+
+    public boolean isRegimeLapsed() {
+        return Boolean.TRUE.equals(regimeLapsed);
+    }
+
+    public void setRegimeLapsed(boolean regimeLapsed) {
+        this.regimeLapsed = regimeLapsed ? Boolean.TRUE : null;
     }
 }

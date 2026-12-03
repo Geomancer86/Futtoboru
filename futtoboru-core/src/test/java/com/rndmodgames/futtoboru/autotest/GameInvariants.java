@@ -587,7 +587,7 @@ public final class GameInvariants {
             java.util.Set<Long> ties = new HashSet<>();
             for (com.rndmodgames.futtoboru.data.SpecialTrainingWeek wk : weeks) {
                 check(ties.add(wk.getMatchId()), w, "two weeks away booked for match " + wk.getMatchId());
-                booked = booked.add(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence()));
+                booked = booked.add(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getTotalPence()));
             }
             List<com.rndmodgames.futtoboru.data.ClubExpenses> oneOffs = new ArrayList<>();
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
@@ -601,7 +601,7 @@ public final class GameInvariants {
                     java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
             Map<java.time.YearMonth, BigDecimal> unpaid = new HashMap<>();
             for (com.rndmodgames.futtoboru.data.SpecialTrainingWeek wk : weeks) {
-                BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence());
+                BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getTotalPence());
                 com.rndmodgames.futtoboru.data.ClubExpenses hit = null;
                 for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
                     if (!used.contains(e) && single(e) && e.getPeriodStart().equals(wk.getBookedOn())
