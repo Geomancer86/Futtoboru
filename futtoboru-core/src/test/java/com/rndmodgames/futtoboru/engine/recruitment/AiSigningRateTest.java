@@ -8,7 +8,9 @@ import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
+import java.util.TreeMap;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Tag;
@@ -47,6 +49,7 @@ class AiSigningRateTest extends BaseTest {
         List<Set<Long>> league = new ArrayList<>();
         List<LocalDateTime> starts = new ArrayList<>();
         StringBuilder money = new StringBuilder();
+        List<Map<String, Double>> debts = new ArrayList<>();
         for (int season = 0; season < SEASONS; season++) {
             starts.add(game.getGameDate());
             int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
@@ -58,6 +61,7 @@ class AiSigningRateTest extends BaseTest {
                 }
             }
             money.append(money(game, league.get(season))).append("; ");
+            debts.add(aiDebts(game));
         }
         starts.add(game.getGameDate());
         double[] rate = new double[SEASONS];
@@ -82,6 +86,57 @@ class AiSigningRateTest extends BaseTest {
         assertTrue(rate[0] >= 0.5, "the first season's AI clubs strengthen too: " + why);
         double later = (rate[1] + rate[2]) / 2;
         assertTrue(later >= 2 && later <= 5, "two to five men a League club a season: " + why);
+        assertAiDebtBounded(debts);
+    }
+
+    /**
+     * FIX-AIDEBT (D31) guard: strengthening must not run the AI clubs into debt. At each season's end the AI clubs'
+     * summed debt stays under {@link #AI_DEBT_SUM}, no club owes more than {@link #AI_DEBT_CLUB}, and no club is in
+     * debt at every season's end with the debt growing each time beyond {@link #AI_DEBT_SLIDE} (a club sliding).
+     * Placeholders (D30): 14 seeded runs (seeds 1-8 at FIX-AIDEBT, 1-6 either side of AIP-02) saw at most £1,471
+     * summed, £431 one club, and no slide past £120 but Sheffield Wednesday's unsourced rent (£268, ALL-01e).
+     */
+    static void assertAiDebtBounded(List<Map<String, Double>> debts) {
+        for (int s = 0; s < debts.size(); s++) {
+            double sum = 0;
+            for (Map.Entry<String, Double> e : debts.get(s).entrySet()) {
+                sum += e.getValue();
+                assertTrue(e.getValue() <= AI_DEBT_CLUB, "season " + (s + 1) + ": " + e.getKey() + " owes GBP "
+                        + Math.round(e.getValue()) + " at the season's end; " + debts.get(s));
+            }
+            assertTrue(sum <= AI_DEBT_SUM, "season " + (s + 1) + ": the AI clubs owe GBP " + Math.round(sum)
+                    + " at the season's end; " + debts.get(s));
+        }
+        for (String club : debts.get(0).keySet()) {
+            boolean sliding = true;
+            for (int s = 1; s < debts.size() && sliding; s++) {
+                Double before = debts.get(s - 1).get(club);
+                Double now = debts.get(s).get(club);
+                sliding = before != null && now != null && now > before;
+            }
+            double last = debts.get(debts.size() - 1).getOrDefault(club, 0.0);
+            assertTrue(!sliding || debts.size() < 2 || last <= AI_DEBT_SLIDE,
+                    club + " slides into debt season on season: " + debts);
+        }
+    }
+
+    /** FIX-AIDEBT: the summed season-end debt of the AI clubs (pounds, placeholder D30) */
+    static final double AI_DEBT_SUM = 2000;
+    /** FIX-AIDEBT: what one AI club may owe at a season's end (pounds, placeholder D30) */
+    static final double AI_DEBT_CLUB = 600;
+    /** FIX-AIDEBT: how deep a club in debt at every season's end, deeper each time, may get (pounds, placeholder D30) */
+    static final double AI_DEBT_SLIDE = 200;
+
+    /** the AI clubs in debt now, by name: what each owes (pounds) */
+    private static Map<String, Double> aiDebts(SaveGame game) {
+        Map<String, Double> out = new TreeMap<>();
+        for (Club c : ContractManager.uniqueClubs(game)) {
+            BigDecimal bal = c.getClubBalance();
+            if (c.getId() != null && !Shortlists.isHuman(game, c) && bal != null && bal.signum() < 0) {
+                out.put(c.getName(), -bal.doubleValue());
+            }
+        }
+        return out;
     }
 
     /** AI clubs at the season's end: League and others, how many in debt, their debt and weekly wage bill (pounds) */
