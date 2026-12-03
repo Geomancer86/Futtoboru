@@ -84,6 +84,7 @@ public final class ViewFrame implements FrameContext {
     private PostMatchScene outro;
     private HalfTimeScene halfTime;
     private final GoalCelebration celebration;
+    private boolean exhibition;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -376,6 +377,15 @@ public final class ViewFrame implements FrameContext {
 
     public void setCupClimax(boolean cupClimax) {
         this.cupClimax = cupClimax;
+    }
+
+    /** C-04 / E-05: the match is a lamp-lit exhibition night; only then do lamps stand on the pitch. */
+    public boolean exhibition() {
+        return exhibition;
+    }
+
+    public void setExhibition(boolean exhibition) {
+        this.exhibition = exhibition;
     }
 
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */

@@ -335,6 +335,29 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
         return aliveAdditive;
     }
 
+    /** C-04: gives the light map a light for each live particle of an emitter that declares {@code light}. */
+    void addLights(ViewLights out) {
+        double now = view.viewSeconds();
+        for (int p = 0; p < cap; p++) {
+            double age = now - born[p];
+            if (age < 0 || age >= life[p]) {
+                continue;
+            }
+            VfxCatalog.Emitter e = catalog.emitter(emitter[p]);
+            if (e.light <= 0) {
+                continue;
+            }
+            at(p, now, pos);
+            double u = age / life[p];
+            if (!out.add(pos[0], pos[1], LIGHT_REACH_M * e.light, e.rgb0, Math.min(1, e.light) * (1 - u), 0)) {
+                return;
+            }
+        }
+    }
+
+    /** Reach in metres of a particle light of strength 1. placeholder */
+    static final double LIGHT_REACH_M = 6;
+
     /** Live particles of emissive emitters (drawn by {@link Emissive}). */
     public int aliveEmissive() {
         return aliveEmissive;

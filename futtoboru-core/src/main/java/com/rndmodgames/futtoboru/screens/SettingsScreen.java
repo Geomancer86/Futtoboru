@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.match.ecs.view.LightMap;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
@@ -599,6 +600,11 @@ public class SettingsScreen implements Screen {
         matchSwitch(pane, MatchGraphics.CARRIER_RING, "settings_match_gfx_carrier_ring");
         matchSwitch(pane, MatchGraphics.GROUND, "settings_match_gfx_ground");
         matchSwitch(pane, MatchGraphics.SHAKE, "settings_match_gfx_shake");
+        // FUT-03 C-04: the light map could not be made on this machine; the match keeps today's flat dusk
+        if (LightMap.failed()) {
+            row(pane, null, text("settings_match_gfx_light"), new Label(text("settings_match_light_unavailable"),
+                    skin.smallDimStyle), null);
+        }
 
         ShellChoice camera = skin.segmented(new String[] { text("settings_match_close"), text("settings_match_wide") },
                 MatchGraphics.WIDE.equals(model.get(MatchGraphics.CAMERA)) ? 1 : 0,

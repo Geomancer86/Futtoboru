@@ -75,6 +75,7 @@ public final class MatchViewer {
     /** E-02: the match's atmosphere context, set once by the match screen before the first frame; passes ignore it yet. */
     public void setAtmosphere(AtmosphereContext atmosphere) {
         this.atmosphere = atmosphere;
+        frame.setExhibition(atmosphere != null && atmosphere.exhibition() != null);
     }
 
     public AtmosphereContext atmosphere() {

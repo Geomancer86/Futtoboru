@@ -5,6 +5,7 @@ import com.badlogic.gdx.graphics.g2d.Batch;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 
 /**
@@ -16,19 +17,39 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 public final class LightPass extends EntitySystem implements DrawPass {
 
     public static final String MODULE = "light";
+    /** FUT-03 C-04 knobs of the module: the light map on (0/1), lights it may hold, its size as a share of the view. */
+    public static final String MAP_KNOB = "map";
+    public static final String CAP_KNOB = "cap";
+    public static final String RESOLUTION_KNOB = "resolution";
+    /** Lamps along the streets of a ground (placeholder, D30), before the {@code cap} of the quality level. */
+    static final int LAMPS = 8;
+    /** A map is worth building only when the dusk wash is at least this strong (a day match builds none). */
+    static final float MAP_MIN_ALPHA = 0.02f;
 
     private final ViewFrame view;
+    private final ParticlePass particles;
+    private final ViewLights lights = new ViewLights();
+    private LightMap map;
+    private boolean mapDrawn;
     private float alpha;
 
     public LightPass(ViewFrame view) {
+        this(view, null);
+    }
+
+    /** With the particle pool, so the emitters that declare a {@code light} light the map. */
+    public LightPass(ViewFrame view, ParticlePass particles) {
         super(SystemPriority.DRAW_GRADE);
         this.view = view;
+        this.particles = particles;
     }
 
     @Override
     public void draw(FrameContext frame) {
         GraphicsQuality q = view.quality();
         alpha = 0;
+        mapDrawn = false;
+        lights.begin(0);
         if (!q.on(MODULE) || view.kickOff() == null) {
             return;
         }
@@ -37,16 +58,68 @@ public final class LightPass extends EntitySystem implements DrawPass {
         double fog = q.on(FogPass.MODULE) ? ViewWeather.fog(view.wetness(), view.surface()) : 0;
         alpha = (float) LightGrade.alpha(view.kickOff(), view.tick() * view.tickSeconds(), view.latitude(),
                 view.longitude(), LightGrade.weatherDim(kind, fog));
+        boolean lit = alpha > 0 && collect(q, alpha);
         if (!view.draws() || alpha <= 0) {
             return;
         }
         ViewCamera cam = view.viewCamera();
+        if (lit && drawMap(q, cam, alpha)) {
+            return;
+        }
         Batch batch = view.batch();
         batch.begin();
         ViewColors.set(batch, LightGrade.DUSK_RGB, alpha);
         batch.draw(view.art().white(), 0, 0, (float) cam.orthoWidth(), (float) cam.orthoHeight());
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * Fills the light list of this frame (also headless): the lamps once the dusk is deep, and the particle lights.
+     * False when nothing lights the frame or the map is off at this quality.
+     */
+    boolean collect(GraphicsQuality q, float washAlpha) {
+        lights.begin(0);
+        if (washAlpha < MAP_MIN_ALPHA || q.knob(MODULE, MAP_KNOB) < 1) {
+            return false;
+        }
+        lights.begin((int) q.knob(MODULE, CAP_KNOB));
+        double darkness = washAlpha / LightGrade.MAX_ALPHA;
+        PitchGeometry pitch = view.pitch();
+        if (pitch != null && view.exhibition()) { // E-04: an ordinary dusk has no pitch lamps
+            lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, ViewLights.lampFade(darkness));
+        }
+        if (particles != null) {
+            particles.addLights(lights);
+        }
+        return lights.size() > 0;
+    }
+
+    /** Draws the light map instead of the wash; false (wash as today) when no buffer can be made. */
+    private boolean drawMap(GraphicsQuality q, ViewCamera cam, float washAlpha) {
+        int[] size = LightMap.size(cam.orthoWidth(), cam.orthoHeight(), q.knob(MODULE, RESOLUTION_KNOB));
+        if (map == null) {
+            map = new LightMap();
+        }
+        if (!map.ready(size[0], size[1])) {
+            return false;
+        }
+        float keep = 1 - washAlpha;
+        map.draw(view, lights, keep + washAlpha * ((LightGrade.DUSK_RGB >> 16 & 0xFF) / 255f),
+                keep + washAlpha * ((LightGrade.DUSK_RGB >> 8 & 0xFF) / 255f),
+                keep + washAlpha * ((LightGrade.DUSK_RGB & 0xFF) / 255f));
+        mapDrawn = true;
+        return true;
+    }
+
+    /** The lights of the last frame. */
+    public ViewLights lights() {
+        return lights;
+    }
+
+    /** Whether the last frame was graded by the light map (false: the flat wash). */
+    public boolean mapDrawn() {
+        return mapDrawn;
     }
 
     /** Alpha of the dusk wash in the last frame (also headless). */
