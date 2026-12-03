@@ -42,6 +42,19 @@ Accrington 18, Derby 6. 1890-91: Everton 16, Sunderland 11, Burnley 11, WBA 11, 
 Bolton 12, Wolves 12, Notts 15, Accrington 10, Preston 9 (after this lane), Derby 6.
 Every staged man has a source; "verified" is rare, most are `unverified`, a few `placeholder` birth years (1865).
 
+## RS-90b squad pass (2026-12-03)
+Reached from the research environment: Wikipedia only (player pages, club "List of ... players"), national-football-teams.com
+(Derby 1889-90: 3 men with birth dates), avdb.co.uk (Villa match profiles, no line-ups). Blocked or down: englandfootballonline
+(connection reset), 11v11 and fbref (403), worldfootball (402), wolvescompletehistory.co.uk (connection refused; its match
+pages print both teams' line-ups, so it is the best next source for every club). Result: the earlier lanes had already staged
+every 100-plus-appearance man on the Wikipedia club lists (Blackburn, Bolton, Wolves checked: nothing new). Added in
+`incoming/RS-90b`: Derby 1889-90 +4 (Bakewell, Williamson, Ferguson, Morley; 6 to 10), Derby 1890-91 +1 (Ferguson; 6 to 7),
+all `unverified` (club years on player pages, season inferred), no new people. The 14-man target is still missed by every club
+below; the lists in "Squads: where we are" stand, with Derby now 10 and 7.
+Shortfall vs 14 (staged men, both squad files): 1889-90 Derby 10, Bolton 11, Preston 12, Wolves 13; 1890-91 Derby 7, Preston 9,
+Accrington 10, Sunderland 11, Burnley 11, WBA 11, Stoke 11, Bolton 12, Wolves 12, Blackburn 13. Next step: wolvescompletehistory
+line-ups per match (Wolves plus all opponents) and a club-history book, each man needing a birth year before he can get an id.
+
 ## Gaps (RS-90b)
 - Wikipedia has no 1889-90 or 1890-91 season page (404) for Preston, Bolton, Blackburn, Notts County 1890-91, Wolves, Derby,
   Accrington. Squads for these need englandfootballonline / a club history book; they stay thin (Derby 6).
