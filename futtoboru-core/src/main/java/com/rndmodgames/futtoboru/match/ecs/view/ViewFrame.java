@@ -573,6 +573,24 @@ public final class ViewFrame implements FrameContext {
         return cameraFocus == null ? Double.NaN : cameraFocus.getAsDouble();
     }
 
+    /** CROWD-ROW: the interpolated ball this frame, as the camera saw it (NaN until it has). View only. */
+    private double ballViewX = Double.NaN;
+    private double ballViewY = Double.NaN;
+
+    public double ballViewX() {
+        return ballViewX;
+    }
+
+    public double ballViewY() {
+        return ballViewY;
+    }
+
+    /** CROWD-ROW: set by {@link CameraPass} each frame, read by the near crowd row to thin out around the ball. */
+    public void setBallView(double x, double y) {
+        this.ballViewX = x;
+        this.ballViewY = y;
+    }
+
     /** MD-02b: which surname labels show (the ball carrier by default). */
     public LabelPass.Mode labelMode() {
         return labelMode;
