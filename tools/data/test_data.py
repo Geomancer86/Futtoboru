@@ -980,3 +980,56 @@ def test_placeholder_register_is_current():
     cut = "## Tuning constants still in Java"
     text = validate.REGISTER_FILE.read_text(encoding="utf-8").split(cut)[0]
     assert text == validate.render_register(ROOT).split(cut)[0], "stale: run python tools/data/validate.py"
+
+
+# E-02 atmosphere era gate table (era/atmosphere.json)
+def atmo_edit(pack, fn):
+    edit(pack / "core" / "era" / "atmosphere.json", lambda d: fn(d["rows"]))
+
+
+def test_atmosphere_unknown_effect_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"effect": "goal-toss-confetti"}))
+    assert "unknown effect `goal-toss-confetti`" in errors(pack)
+
+
+def test_atmosphere_unknown_event_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"event": "carnival"}))
+    assert "unknown event kind `carnival`" in errors(pack)
+
+
+def test_atmosphere_to_before_from_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"from": "1890-01-01", "to": "1889-12-31"}))
+    assert "is before `from`" in errors(pack)
+
+
+def test_atmosphere_unknown_region_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"region": ["atlantis"]}))
+    assert "unknown country or area `atlantis`" in errors(pack)
+
+
+def test_atmosphere_bad_share_curve_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"share": [[1900, 0.2], [1890, 0.1]]}))
+    assert "years must ascend" in errors(pack)
+    atmo_edit(pack, lambda r: r[0].update({"share": [[1890, 1.5]]}))
+    assert "between 0 and 1" in errors(pack)
+
+
+def test_atmosphere_overlapping_active_rows_are_an_error(pack):
+    atmo_edit(pack, lambda r: r.append(dict(r[0], id="goal-toss-hats-2")))
+    assert "overlap in region and event" in errors(pack)
+
+
+def test_atmosphere_unsourced_high_row_is_an_error(pack):
+    atmo_edit(pack, lambda r: r[0].update({"sources": []}))
+    assert "no source" in errors(pack)
+
+
+def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
+    atmo_edit(pack, lambda r: r[0].update({"rarity": "plenty", "colour": "red"}))
+    out = errors(pack)
+    assert "unknown field `colour`" in out and "plenty" in out
+
+
+def test_atmosphere_unlisted_file_is_an_error(pack):
+    edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/atmosphere.json"))
+    assert "not listed in `files`" in errors(pack)

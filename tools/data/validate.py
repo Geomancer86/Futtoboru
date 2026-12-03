@@ -123,6 +123,16 @@ ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
 ERA_CATEGORIES = {"AUTHORITY", "LEAGUE", "SYSTEM"}
 ERA_PRIORITIES = {"LOW", "NORMAL", "HIGH"}
+# E-02 atmosphere era gate table (docs/design/MATCH_ERA_ATMOSPHERE.md 1.2-1.4): gamedata/<pack>/era/atmosphere.json
+ERA_ATMO_RARITY = {"common", "sparse", "rare"}
+ERA_ATMO_STATUS = {"active", "later"}
+ERA_ATMO_EVENTS = {"league", "cup", "friendly", "cup-tie-big", "exhibition", "ground-opening", "gala", "away-excursion"}
+ERA_ATMO_EFFECTS = {
+    "goal-toss-hats", "goal-toss-sticks", "goal-toss-handkerchiefs", "crowd-favours", "crowd-rattles", "crowd-bugles",
+    "pipe-haze", "cigarette-embers", "cigars-stand", "match-flares", "breath-vapour", "chimney-smoke", "train-steam",
+    "fog", "town-lamps", "pitch-lamps", "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs",
+    "umpires-with-flags", "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band",
+    "goal-handshake", "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects"}
 # DATA-INST: what a club's founding body was, how a club is tied to it (or to a patron), what the tie gives, why it ended
 INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
@@ -143,7 +153,8 @@ BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBund
 # monthday (MM-DD), monthdays, ref:<kind>, refs:<kind>, enum:<name>, enums:<name> (a list), list:<record spec
 # name>, map:<record spec name> (an object: id -> record), obj:<record spec name> (one nested object),
 # shares:<kind> (an object: id of that kind -> a share 0..1)
-ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE,
+ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
+         "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
          "position": POSITIONS, "position_source": POSITION_SOURCES, "data_confidence": DATA_CONFIDENCE,
@@ -172,6 +183,10 @@ SPECS = {
                   "effects": ("list:era_effect", True), "message": ("obj:era_message", True),
                   "requires": ("strs", False), "confidence": ("enum:era_confidence", True),
                   "sources": ("strs", True), "notes": ("str", False)},
+    "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
+                     "region": ("strs", True), "event": ("str", False), "share": ("any", False),
+                     "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
+                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
     "era_scope": {"countries": ("refs:country", False), "competitions": ("refs:competition", False)},
     "era_effect": {"param": ("str", True), "op": ("enum:era_op", True), "value": ("any", True), "adoption": ("obj:era_adoption", False)},
     "era_adoption": {"seasons": ("int", True), "from": ("num", False)},
@@ -1248,6 +1263,91 @@ def read_bundle_keys(root: Path) -> dict[str, set[str]] | None:
     return None if values is None else {b: set(v) for b, v in values.items()}
 
 
+def atmo_bound(v, last: bool):
+    """An atmosphere `from` / `to`: a year int, or yyyy / yyyy-mm / yyyy-mm-dd; `from` = first day, `to` = last day."""
+    import calendar
+    import datetime
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, int):
+        v = str(v)
+    if not isinstance(v, str) or not DATE_RE.match(v):
+        return None
+    p = [int(x) for x in v.split("-")]
+    if len(p) == 1:
+        return datetime.date(p[0], 12, 31) if last else datetime.date(p[0], 1, 1)
+    if len(p) == 2:
+        return datetime.date(p[0], p[1], calendar.monthrange(p[0], p[1])[1] if last else 1)
+    return datetime.date(*p)
+
+
+def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
+    """E-02: era/atmosphere.json rows: a known effect and event kind, `to` not before `from`, resolvable regions, an
+    ascending 0..1 `share` curve, a source unless estimate/placeholder, and no two active rows of one effect
+    overlapping in the same region and event."""
+    seen: dict[str, str] = {}
+    active: list[tuple] = []   # (effect, region, event, from, to, where)
+    for data, where in files:
+        rows = data.get("rows") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            rep.error(where, "expected an object with a `rows` list")
+            continue
+        for i, row in enumerate(rows):
+            w = f"{where}.rows[{i}]" + (f" `{row['id']}`" if isinstance(row, dict) and isinstance(row.get("id"), str) else "")
+            check_record(row, "era_atmo_row", w, rep, refs)
+            if not isinstance(row, dict):
+                continue
+            rid = row.get("id")
+            if isinstance(rid, str):
+                if rid.lower() in seen:
+                    rep.error(w, f"duplicate row id `{rid}` (also {seen[rid.lower()]})")
+                seen[rid.lower()] = w
+            if isinstance(row.get("effect"), str) and row["effect"] not in ERA_ATMO_EFFECTS:
+                rep.error(f"{w}.effect", f"unknown effect `{row['effect']}` (the viewer must know it: catalogue 1.4)")
+            if row.get("event") is not None and row.get("event") not in ERA_ATMO_EVENTS:
+                rep.error(f"{w}.event", f"unknown event kind `{row.get('event')}` (allowed: {sorted(ERA_ATMO_EVENTS)})")
+            frm = atmo_bound(row.get("from"), False)
+            to = atmo_bound(row.get("to"), True) if row.get("to") is not None else None
+            if "from" in row and frm is None:
+                rep.error(f"{w}.from", "must be a year or a date yyyy / yyyy-mm / yyyy-mm-dd")
+            if row.get("to") is not None and to is None:
+                rep.error(f"{w}.to", "must be null, a year or a date yyyy / yyyy-mm / yyyy-mm-dd")
+            if frm and to and to < frm:
+                rep.error(w, f"`to` {row['to']} is before `from` {row['from']}")
+            reg = row.get("region")
+            if isinstance(reg, list):
+                if not reg:
+                    rep.error(f"{w}.region", "empty (use [\"*\"] for everywhere)")
+                for x in reg:
+                    if isinstance(x, str) and x != "*" and x.lower() not in regions:
+                        rep.error(f"{w}.region", f"unknown country or area `{x}`")
+            share = row.get("share")
+            if share is not None:
+                ok = isinstance(share, list) and share and all(
+                    isinstance(p, list) and len(p) == 2 and is_int(p[0]) and is_num(p[1]) for p in share)
+                if not ok:
+                    rep.error(f"{w}.share", "expected [[year, share], ...]")
+                else:
+                    years = [p[0] for p in share]
+                    if years != sorted(set(years)):
+                        rep.error(f"{w}.share", "years must ascend and not repeat")
+                    if any(not 0 <= p[1] <= 1 for p in share):
+                        rep.error(f"{w}.share", "a share must be between 0 and 1")
+            check_sourced(row, w, rep)
+            if row.get("status") == "active" and frm and isinstance(reg, list):
+                active.append((row.get("effect"), set(reg), row.get("event"), frm, to, w))
+    for a in range(len(active)):
+        for b in range(a + 1, len(active)):
+            ea, ra, va, fa, ta, wa = active[a]
+            eb, rb, vb, fb, tb, wb = active[b]
+            if ea != eb or va != vb:
+                continue
+            if not ("*" in ra or "*" in rb or ra & rb):
+                continue
+            if (ta is None or ta >= fb) and (tb is None or tb >= fa):
+                rep.error(wa, f"active rows of `{ea}` overlap in region and event (also {wb})")
+
+
 def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list):
     """H-06: era/baseline.json (the 1888-89 value of every parameter) and era/events.json (dated changes)."""
     params: dict[str, object] = {}   # "rules.penaltyKick" -> baseline value
@@ -1488,6 +1588,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     results: list[tuple[list, str, str]] = []  # (records, where, season): checked once every season.json is read
     era_baselines: list[tuple[object, str]] = []
     era_events: list[tuple[object, str]] = []
+    era_atmo: list[tuple[object, str]] = []
 
     index = root / "index.txt"
     if not index.exists():
@@ -1539,8 +1640,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                     era_baselines.append((data, where))
                 elif f == "era/events.json":
                     era_events.append((data, where))
+                elif f == "era/atmosphere.json":
+                    era_atmo.append((data, where))
                 else:
-                    rep.error(where, "unknown era file (baseline.json, events.json)")
+                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -1621,6 +1724,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     for data, where, sid in results:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs)
+    check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
 
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():
