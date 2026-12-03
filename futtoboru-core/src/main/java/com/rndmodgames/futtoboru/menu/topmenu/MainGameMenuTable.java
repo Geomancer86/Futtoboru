@@ -900,10 +900,38 @@ public class MainGameMenuTable extends VisTable {
         playAndContinueButton.setDisabled(true);
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
-        playPlayerMatch(() -> continueGame(() -> {
+        java.util.function.BooleanSupplier afterDay = () -> {
             showPlayedMatch();
             return false;
-        }));
+        };
+        FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
+        FuttoboruGameEngine.PlayerMatch match;
+        try {
+            match = engine.startMatchResult();
+        } catch (RuntimeException e) {
+            Log.error(Log.UI_MENU, "MainGameMenuTable", "Error readying the match", e);
+            resetProcessingState("Error readying the match");
+            return;
+        }
+        if (match == null || !match.slow()) {
+            if (match != null) {
+                engine.finishMatchResult(match, match.compute());
+            }
+            continueGame(afterDay);
+            return;
+        }
+        if (!engine.canShareDay(match)) { // a cup tie or a letter due today: the match first, off the render thread
+            busy.offThread(match::compute, outcome -> {
+                engine.finishMatchResult(match, outcome);
+                continueGame(afterDay);
+            }, error -> {
+                Log.error(Log.UI_MENU, "MainGameMenuTable", "Error playing the match", error);
+                resetProcessingState("Error playing the match");
+            });
+            return;
+        }
+        // PERF-2: on the ECS engine the match is computed with the day's other matches, off the render thread
+        continueGame(match, afterDay);
     }
 
     /**
@@ -968,6 +996,14 @@ public class MainGameMenuTable extends VisTable {
      *                 took over (the next day started), false to finish normally
      */
     private void continueGame(java.util.function.BooleanSupplier afterDay) {
+        continueGame(null, afterDay);
+    }
+
+    /**
+     * @param player PERF-2: the player's match readied by "Play match and continue" (ECS engine), played with the
+     *               day ({@link FuttoboruGameEngine#startDay(FuttoboruGameEngine.PlayerMatch)}); null: none
+     */
+    private void continueGame(FuttoboruGameEngine.PlayerMatch player, java.util.function.BooleanSupplier afterDay) {
 
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Starting game engine processing...");
 
@@ -980,7 +1016,7 @@ public class MainGameMenuTable extends VisTable {
                 FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
                 FuttoboruGameEngine.DayAdvance day;
                 try {
-                    day = engine.startDay();
+                    day = engine.startDay(player);
                 } catch (Throwable t) {
                     Log.error(Log.UI_MENU, "MainGameMenuTable", "CRITICAL ERROR in continueGame()", t);
                     dayDone(afterDay);
