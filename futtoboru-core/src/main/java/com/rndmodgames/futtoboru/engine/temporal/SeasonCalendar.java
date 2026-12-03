@@ -148,6 +148,22 @@ public final class SeasonCalendar {
         return dates;
     }
 
+    /**
+     * CUP-02: how many rounds before the proper window fit between the first draw and the first proper Saturday (the
+     * early midweek dates after the draw day, at most {@code maxEarlyRounds}): the qualifying rounds the season can
+     * play.
+     */
+    public int earlyRoundsAfterFirstDraw() {
+        LocalDate draw = cupFirstDraw();
+        int fit = 0;
+        for (LocalDate d : earlyCupWednesdays(cup.maxEarlyRounds)) {
+            if (d.isAfter(draw)) {
+                fit++;
+            }
+        }
+        return fit;
+    }
+
     /** The dates of a cup of the given number of rounds, first round first; the last is the final */
     public List<LocalDateTime> cupRoundDates(int rounds) {
         List<LocalDate> saturdays = cupSaturdays();

@@ -1131,6 +1131,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         drawRound(cup, edition, round, ties, clubs, lastRound);
     }
 
+    /** The ties of a bracket's first round */
+    private static int round1Ties(List<Match> bracket) {
+        int n = 0;
+        for (Match m : bracket) {
+            if (m != null && m.getRound() != null && m.getRound() == 1) {
+                n++;
+            }
+        }
+        return n;
+    }
+
     private static boolean isReplay(Match m) {
         return m.getBracketPath() != null && m.getBracketPath().endsWith("R");
     }
@@ -1147,7 +1158,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             clubs.set(j, t);
         }
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
-        String roundName = getRoundName(round, ties.size() * 2);
+        String roundName = com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, round, ties.size() * 2);
         Club player = currentGame.getCurrentClub();
         boolean playerDrawn = false;
         for (int i = 0; i < ties.size(); i++) {
@@ -1209,12 +1220,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(ids(),
                 Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId()));
         
-        List<Match> allMatches = bracketGenerator.generateCompleteBracket(
-            edition.getParticipantClubsIds(),
-            cup.getId(),
-            edition.getId(),
-            rounds -> cupRoundDates(cup.getDataId(), rounds, currentDate)
-        );
+        // CUP-02: an edition entered by rule plays its qualifying rounds and gives the exempt clubs their places
+        List<Match> allMatches = edition.getExemptClubsIds().isEmpty()
+            ? bracketGenerator.generateCompleteBracket(
+                edition.getParticipantClubsIds(),
+                cup.getId(),
+                edition.getId(),
+                rounds -> cupRoundDates(cup.getDataId(), rounds, currentDate))
+            : bracketGenerator.generateEntryBracket(edition.getParticipantClubsIds(), edition.getExemptClubsIds(),
+                edition.getQualifyingRounds(),
+                com.rndmodgames.futtoboru.engine.cup.CupEntry.PROPER_CLUBS - edition.getExemptClubsIds().size(),
+                cup.getId(), edition.getId(), rounds -> cupRoundDates(cup.getDataId(), rounds, currentDate));
 
         if (allMatches == null || allMatches.isEmpty()) {
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cup bracket generation produced no matches");
@@ -1305,7 +1321,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     // Create cup draw result message for Round 1 matches
                     if (homeClub != null && awayClub != null) {
                         Message drawResultMessage = messageManager.createCupDrawResultMessage(
-                            cup, homeClub, awayClub, match.getMatchDateTime(), LanguageModLoader.getValue("msg_round_first")
+                            cup, homeClub, awayClub, match.getMatchDateTime(),
+                            com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches))
                         );
                         if (drawResultMessage != null) {
                             messageManager.deliverMessage(drawResultMessage);
@@ -1408,7 +1425,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // Continue stops on any mandatory draw, scheduled or not, so a letter scheduled for tomorrow left the
         // player on a "Draw" with nothing in the inbox to open (INV-01 dead end), saved only by the top bar's
         // early delivery.
-        Message mandatoryDrawMessage = messageManager.createCupDrawMessage(cup, edition, 1, LanguageModLoader.getValue("msg_round_first"));
+        Message mandatoryDrawMessage = messageManager.createCupDrawMessage(cup, edition, 1,
+                com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)));
         if (mandatoryDrawMessage != null) {
             messageManager.deliverMessage(mandatoryDrawMessage);
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Delivered mandatory cup draw message for: " + cup.getName());
@@ -1680,7 +1698,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         
         MessageManager messageManager = game.getGameEngine().getMessageManager();
-        String roundName = getRoundName(nextRound, winnerIds.size());
+        String roundName = com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, nextRound, winnerIds.size());
         
         for (Match match : nextRoundMatches) {
             match.setMatchType(Match.CUP_MATCH);
@@ -1722,35 +1740,6 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Advanced cup to " + roundName + ": " + 
             nextRoundMatches.size() + " matches for " + cup.getName());
-    }
-    
-    /**
-     * Get round name (e.g., "First Round", "Second Round", "Quarter-Final", etc.)
-     */
-    private String getRoundName(Integer roundNumber, int participants) {
-        if (roundNumber == null) {
-            return LanguageModLoader.format("msg_round_number", roundNumber);
-        }
-
-        // Calculate round name based on number of participants
-        if (participants == 2) {
-            return LanguageModLoader.getValue("msg_round_final");
-        } else if (participants == 4) {
-            return LanguageModLoader.getValue("msg_round_semi_final");
-        } else if (participants == 8) {
-            return LanguageModLoader.getValue("msg_round_quarter_final");
-        } else {
-            // Use ordinal for other rounds
-            switch (roundNumber) {
-            case 1: return LanguageModLoader.getValue("msg_round_first");
-            case 2: return LanguageModLoader.getValue("msg_round_second");
-            case 3: return LanguageModLoader.getValue("msg_round_third");
-            case 4: return LanguageModLoader.getValue("msg_round_fourth");
-            case 5: return LanguageModLoader.getValue("msg_round_fifth");
-            case 6: return LanguageModLoader.getValue("msg_round_sixth");
-            default: return LanguageModLoader.format("msg_round_number", roundNumber);
-            }
-        }
     }
     
     /**
@@ -2252,22 +2241,70 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         nextEdition.setStartDate(currentDate);
         nextEdition.setEndDate(SeasonCalendar.forDate(currentDate).withCup(cup.getDataId()).cupEnd()); // P2-11
         
-        // Copy participants from previous edition if applicable
-        if (!cup.getEditions().isEmpty()) {
-            CompetitionEdition lastEdition = cup.getEditions().get(cup.getEditions().size() - 1);
-            nextEdition.getParticipantClubsIds().addAll(lastEdition.getParticipantClubsIds());
-            nextEdition.setParticipantClubs(lastEdition.getParticipantClubs());
-        } else {
-            // Get participants from leagues (if first edition)
-            List<Long> participantIds = getCupParticipantClubs();
-            nextEdition.setParticipantClubsIds(participantIds);
-            nextEdition.setParticipantClubs(participantIds.size());
+        // CUP-02: the entry by rule from this save's world (every club with an XI and a ground; exempt by last
+        // season's run here), never a copy of last year's list nor a later season's real entry (D17)
+        CompetitionEdition lastEdition = null;
+        for (int i = cup.getEditions().size() - 1; i >= 0 && lastEdition == null; i--) {
+            CompetitionEdition e = cup.getEditions().get(i);
+            if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                lastEdition = e;
+            }
         }
-        
+        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
+                currentGame, lastEdition, getMatchesForEdition(lastEdition),
+                SeasonCalendar.forSeason(startYear).withCup(cup.getDataId()).earlyRoundsAfterFirstDraw());
+        nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
+        nextEdition.setParticipantClubs(entry.entrants().size());
+        nextEdition.setExemptClubsIds(new ArrayList<>(entry.exempt()));
+        nextEdition.setQualifyingRounds(entry.qualifyingRounds());
+
         cup.getEditions().add(nextEdition);
+        Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", nextEdition.getName() + ": " + entry.entrants().size()
+                + " entrants, " + entry.exempt().size() + " exempt, " + entry.qualifyingRounds()
+                + " qualifying rounds for " + entry.places() + " places");
+        cupEntryLetter(cup, nextEdition, entry);
 
         // P2-14: drawn on the calendar's draw day by checkAndScheduleCupDraws (January), not on the opening day
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Opened the next cup edition: " + nextEdition.getName()
                 + ", drawn from " + cupCalendar(cup, nextEdition, currentDate).cupFirstDraw());
+    }
+
+    /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
+    private void cupEntryLetter(Competition cup, CompetitionEdition edition,
+            com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry) {
+        Club own = currentGame.getCurrentClub();
+        MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
+        if (own == null || messageManager == null) {
+            return;
+        }
+        String text;
+        switch (entry.reasonFor(own)) {
+        case EXEMPT:
+            text = LanguageModLoader.format("msg_cup_entry_exempt", own.getName(), edition.getName(),
+                    entry.qualifyingRounds(), entry.entrants().size());
+            break;
+        case QUALIFYING:
+            text = LanguageModLoader.format("msg_cup_entry_qualifying", own.getName(), edition.getName(),
+                    entry.qualifyingRounds(), entry.entrants().size() - entry.exempt().size(), entry.places());
+            break;
+        case DIRECT:
+            text = LanguageModLoader.format("msg_cup_entry_direct", own.getName(), edition.getName(),
+                    entry.entrants().size());
+            break;
+        case CUT:
+            text = LanguageModLoader.format("msg_cup_entry_cut", own.getName(), edition.getName());
+            break;
+        default:
+            text = LanguageModLoader.format("msg_cup_entry_none", own.getName(), edition.getName());
+            break;
+        }
+        Message msg = new Message();
+        msg.setCategory(MessageCategory.CUP);
+        msg.setPriority(MessagePriority.NORMAL);
+        msg.setTitle(LanguageModLoader.format("msg_cup_entry_title", edition.getName()));
+        msg.setPlainTextMessage(text);
+        msg.setIsRead(false);
+        msg.setIsDeleted(false);
+        messageManager.deliverMessage(msg);
     }
 }

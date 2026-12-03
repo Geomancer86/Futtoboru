@@ -968,6 +968,7 @@ public class ContractManager {
         c.setIsActive(true);
         club.getPlayers().add(p);
         club.addPlayerContract(c);
+        com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(g, club);
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(club.getId());
