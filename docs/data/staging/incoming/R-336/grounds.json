@@ -131,5 +131,335 @@
     "notes": "R-336: R-336: capacity 1,450 (infobox), around 2,000 at most, around 1,200 seats; constructed 2004, completed 2005 (the opened year uses the completion year); coordinates not read.",
     "capacity": 1450,
     "opened": 2005
+  },
+  {
+    "id": "estadio-manuel-marques",
+    "name": "Estádio Manuel Marques",
+    "description": "Ground of Sport Clube União Torreense in Torres Vedras, capacity 2,431 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torreense"
+    ],
+    "notes": "R-336: R-336: the page says the stadium was built in 1925; coordinates not read.",
+    "capacity": 2431,
+    "opened": 1925
+  },
+  {
+    "id": "vitebsk-central-sport-complex",
+    "name": "Vitebsky Central Sport Complex",
+    "description": "Ground in Vitebsk, capacity 8,144 as printed; home of FC Maxline Vitebsk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+    ],
+    "notes": "R-336: R-336: both Vitebsk clubs' pages print capacity 8,144; opening year not printed; coordinates not read.",
+    "capacity": 8144
+  },
+  {
+    "id": "stade-olympique-de-la-pontaise",
+    "name": "Stade Olympique de la Pontaise",
+    "description": "Ground in Lausanne, capacity 15,700 as printed; home of Stade Lausanne Ouchy since 2020.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+    ],
+    "notes": "R-336: R-336: the club has played there since 2020; opening year not printed; coordinates not read.",
+    "capacity": 15700
+  },
+  {
+    "id": "cashpoint-arena",
+    "name": "CASHPOINT Arena",
+    "description": "Ground of SCR Altach in Altach, Vorarlberg, capacity 8,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SCR_Altach"
+    ],
+    "notes": "R-336: R-336: opened as Stadion Schnabelholz in June 1990; renamed for sponsorship, tied to work completed in winter 2007; coordinates not read.",
+    "capacity": 8500,
+    "opened": 1990
+  },
+  {
+    "id": "mestsky-stadion-karvina",
+    "name": "Městský stadion (Karviná)",
+    "description": "Ground of MFK Karviná in Karviná, capacity 4,833 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MFK_Karviná"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 4833
+  },
+  {
+    "id": "sileks-stadium",
+    "name": "Sileks Stadium",
+    "description": "Ground of FK Sileks in Kratovo, capacity 1,800 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sileks"
+    ],
+    "notes": "R-336: R-336: also called City Stadium Sileks; opening year not printed; coordinates not read.",
+    "capacity": 1800
+  },
+  {
+    "id": "chernihiv-arena",
+    "name": "Chernihiv Arena",
+    "description": "Ground of FC Chernihiv in Chernihiv, capacity 5,000 as printed in the text.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chernihiv"
+    ],
+    "notes": "R-336: R-336: built in 2017; capacity 5,000 in the text (the infobox gives 500); the club has used the Yunist Stadium since 2023 (capacity not printed); coordinates not read.",
+    "capacity": 5000,
+    "opened": 2017
+  },
+  {
+    "id": "brinje-football-park",
+    "name": "Brinje Football Park",
+    "description": "Ground of NK Brinje Grosuplje in Grosuplje, capacity 492 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Brinje_Grosuplje"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 492
+  },
+  {
+    "id": "aluminij-sports-park",
+    "name": "Aluminij Sports Park",
+    "description": "Ground of NK Aluminij in Kidričevo, capacity 789 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Aluminij"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 789
+  },
+  {
+    "id": "stadion-tusko-polje",
+    "name": "Stadion Tuško Polje",
+    "description": "Ground of FK Dečić in Tuzi, capacity 2,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dečić"
+    ],
+    "notes": "R-336: R-336: built in 2006 as printed; coordinates not read.",
+    "capacity": 2000,
+    "opened": 2006
+  },
+  {
+    "id": "stade-municipal-differdange",
+    "name": "Stade Municipal de la Ville de Differdange",
+    "description": "Ground of FC Differdange 03 in Differdange, capacity 3,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Differdange_03"
+    ],
+    "notes": "R-336: R-336: opening year not printed; Stade du Thillenberg is named as a former home ground; coordinates not read.",
+    "capacity": 3500
+  },
+  {
+    "id": "party-rent-arena",
+    "name": "Party-Rent-Arena",
+    "description": "Ground of FC Victoria Rosport in Rosport, capacity 1,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Rosport"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 1500
+  },
+  {
+    "id": "ferizaj-synthetic-grass-stadium",
+    "name": "Ferizaj Synthetic Grass Stadium",
+    "description": "Ground of FC Ferizaj in Ferizaj, capacity 3,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Ferizaj"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 3000
+  },
+  {
+    "id": "stadiumi-18-qershori",
+    "name": "Stadiumi 18 Qershori",
+    "description": "Ground of KF Dukagjini in Klina, capacity 3,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Dukagjini"
+    ],
+    "notes": "R-336: R-336: also called the 18 June Stadium; opening year not printed; coordinates not read.",
+    "capacity": 3000
+  },
+  {
+    "id": "rheinpark-stadion",
+    "name": "Rheinpark Stadion",
+    "description": "Ground of FC Vaduz in Vaduz, capacity 7,584 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vaduz"
+    ],
+    "notes": "R-336: R-336: capacity 7,584 (5,873 seated) in the infobox, 7,838 in the lead; officially opened 31 July 1998; coordinates not read.",
+    "capacity": 7584,
+    "opened": 1998
+  },
+  {
+    "id": "centenary-stadium-gzira",
+    "name": "Centenary Stadium",
+    "description": "Ground of Gżira United in Gżira, capacity 3,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gżira_United_F.C."
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 3000
+  },
+  {
+    "id": "voith-arena",
+    "name": "Voith-Arena",
+    "description": "Ground of 1. FC Heidenheim in Heidenheim an der Brenz, capacity 15,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+    ],
+    "notes": "R-336: R-336: capacity 15,000; the club played at the Albstadion (8,000) from June 1973 and the ground took the Voith-Arena name after a 2009 extension; opening year not printed; coordinates not read.",
+    "capacity": 15000
+  },
+  {
+    "id": "stadio-giuseppe-sinigaglia",
+    "name": "Stadio Giuseppe Sinigaglia",
+    "description": "Ground of Como in Como, Lombardy, capacity 13,602 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Como_1907"
+    ],
+    "notes": "R-336: R-336: inaugurated 30 July 1927 and used for home matches from 1928; coordinates not read.",
+    "capacity": 13602,
+    "opened": 1927
+  },
+  {
+    "id": "estadio-martinez-valero",
+    "name": "Estadio Martínez Valero",
+    "description": "Ground of Elche CF in Elche, capacity 33,732 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elche_CF"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 33732
+  },
+  {
+    "id": "estadio-municipal-22-de-junho",
+    "name": "Estádio Municipal 22 de Junho",
+    "description": "Ground of FC Famalicão in Vila Nova de Famalicão, capacity 5,186 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Famalicão"
+    ],
+    "notes": "R-336: R-336: opened 1952 as printed; coordinates not read.",
+    "capacity": 5186,
+    "opened": 1952
+  },
+  {
+    "id": "stadion-schuetzenwiese",
+    "name": "Stadion Schützenwiese",
+    "description": "Ground of FC Winterthur in Winterthur, capacity 8,550 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Winterthur"
+    ],
+    "notes": "R-336: R-336: capacity 8,550, seated 1,901 (infobox) or 1,900 (text); opening year not printed; coordinates not read.",
+    "capacity": 8550
+  },
+  {
+    "id": "estadio-municipal-de-arouca",
+    "name": "Estádio Municipal de Arouca",
+    "description": "Ground of FC Arouca in Arouca, capacity 5,600 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Arouca"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 5600
+  },
+  {
+    "id": "stade-jean-bouin-paris",
+    "name": "Stade Jean-Bouin (Paris)",
+    "description": "Ground of Paris FC in Paris, capacity 20,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paris_FC"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 20000
+  },
+  {
+    "id": "stadion-an-der-alten-foersterei",
+    "name": "Stadion An der Alten Försterei",
+    "description": "Ground of 1. FC Union Berlin in Berlin, capacity 22,012 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+    ],
+    "notes": "R-336: R-336: opened in 1920 as printed (main building inaugurated in late 2013); coordinates not read.",
+    "capacity": 22012,
+    "opened": 1920
+  },
+  {
+    "id": "buko-stadion",
+    "name": "BUKO Stadion",
+    "description": "Ground of SC Telstar in Velsen-Zuid, capacity 6,000 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Telstar"
+    ],
+    "notes": "R-336: R-336: opened on 27 March 1948 as printed; Sportpark Schoonenberg; coordinates not read.",
+    "capacity": 6000,
+    "opened": 1948
+  },
+  {
+    "id": "den-dreef",
+    "name": "Den Dreef",
+    "description": "Ground of Oud-Heverlee Leuven in Leuven, capacity 10,020 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 10020
+  },
+  {
+    "id": "estadio-cidade-de-barcelos",
+    "name": "Estádio Cidade de Barcelos",
+    "description": "Ground of Gil Vicente FC in Barcelos, capacity 12,046 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+    ],
+    "notes": "R-336: R-336: inaugurated 30 May 2004 as printed; coordinates not read.",
+    "capacity": 12046,
+    "opened": 2004
+  },
+  {
+    "id": "parque-de-jogos-comendador-joaquim-de-almeida-freitas",
+    "name": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+    "description": "Ground of Moreirense FC in Moreira de Cónegos, capacity 6,150 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moreirense_F.C."
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 6150
+  },
+  {
+    "id": "estadio-do-cd-aves",
+    "name": "Estádio do CD Aves",
+    "description": "Ground in Vila das Aves, capacity 6,230 as printed; home of AVS Futebol SAD.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 6230
+  },
+  {
+    "id": "estadio-jose-gomes",
+    "name": "Estádio José Gomes",
+    "description": "Ground of Estrela da Amadora in Amadora, capacity 9,288 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 9288
+  },
+  {
+    "id": "estadio-de-sao-miguel",
+    "name": "Estádio de São Miguel",
+    "description": "Ground of CD Santa Clara in Ponta Delgada, capacity 12,500 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 12500
+  },
+  {
+    "id": "sammy-ofer-stadium",
+    "name": "Sammy Ofer Stadium",
+    "description": "Ground in Haifa, capacity 30,950 as printed; home of Hapoel Haifa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Haifa_F.C."
+    ],
+    "notes": "R-336: R-336: opening year not printed; coordinates not read.",
+    "capacity": 30950
   }
 ]

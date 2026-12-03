@@ -364,5 +364,925 @@
     ],
     "notes": "R-336: page prints founded 21 April 1908, Fossvogur, Reykjavik; no former names. Men's football: eight national championships (not all seasons listed; the page mentions a title two years after 1918, 1924, 1981-83 and 1991) and five cups, the first in 1971 (1-0 v UBK Kopavogur); the page does not print the 2025 title (the staged 2025 champions event is the source of that), and its infobox league position line refers to 2026. Vikingsvollur (Vikin): capacity 1,450 in the infobox (around 2,000 with side stands, around 1,200 seats elsewhere), constructed 2004 and completed 2005. Page read to 100,000 of 122,981 characters.",
     "founded": 1908
+  },
+  {
+    "id": "sport-clube-uniao-torreense",
+    "name": "Torreense",
+    "fullName": "Sport Clube União Torreense",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torreense"
+    ],
+    "notes": "R-336: page prints founded 1 May 1917 in Torres Vedras as Sport Uniao Torreense (years of that name not printed); Segunda Divisao 1954-55, Liga 3 2021-22, Taca de Portugal 2025-26 (the final against Sporting CP is staged as an event). Estadio Manuel Marques capacity 2,431, built 1925. Page read to 100,000 of 119,156 characters.",
+    "founded": 1917
+  },
+  {
+    "id": "fc-maxline-vitebsk",
+    "name": "Maxline Vitebsk",
+    "fullName": "Football Club Maxline Vitebsk",
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+    ],
+    "notes": "R-336: page prints founded 1983 as Avtomobilist and a reformation in 2014; the club represented Rahachow until 2023 and now Vitebsk; names with years as listed (1983 Avtomobilist, 1984-87 KSM, 1988-97 Dnepr, 1998-2000 Rogachev, 2001 Rogachev-DYUSSh-1, 2002-06 Dnepr-DYUSSh-1, 2007-13 RMKK, 2014-16 Rogachev-MK, 2017-20 Dnepr, 2021-24 Maxline, 2025 ML Vitebsk). The hatnote says it is not FC Vitebsk (a separate club of the town, staged as `fc-vitebsk`). Belarusian Premier League winners 2025 (and a 2026 entry the page also prints, left out), First League runners-up 2024. Vitebsky Central Sport Complex capacity 8,144, opening not printed (shared ground; the FC Vitebsk page prints the same capacity).",
+    "founded": 1983,
+    "nameHistory": [
+      {
+        "name": "Avtomobilist",
+        "from": 1983,
+        "to": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "KSM",
+        "from": 1984,
+        "to": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Dnepr",
+        "from": 1988,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Rogachev",
+        "from": 1998,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Rogachev-DYUSSh-1",
+        "from": 2001,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Dnepr-DYUSSh-1",
+        "from": 2002,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "RMKK",
+        "from": 2007,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Rogachev-MK",
+        "from": 2014,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Dnepr",
+        "from": 2017,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "Maxline",
+        "from": 2021,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      },
+      {
+        "name": "ML Vitebsk",
+        "from": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stade-lausanne-ouchy",
+    "name": "Lausanne-Ouchy",
+    "fullName": "Football Club Stade Lausanne Ouchy",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+    ],
+    "notes": "R-336: page prints founded 1901 as FC Signal Lausanne, Stade Lausanne from 1926; FC La Villa Ouchy 1895 was the forerunner of FC Ouchy-Olympic (year of that name not printed); FC Ouchy-Olympic and FC Stade Lausanne merged in 2001 (the merged name is not printed with a year). Swiss Promotion League 2019, Challenge League promotion play-off 2023; reached the 2025-26 Swiss Cup final for the first time (semi-final 2-0 v Grasshopper on 19 April 2026; the final result is staged as an event). Stade Olympique de la Pontaise capacity 15,700, played there since 2020, opening not printed. Not the staged `lausanne-fcc` or `lausanne-sports`.",
+    "founded": 1901,
+    "nameHistory": [
+      {
+        "name": "FC Signal Lausanne",
+        "from": 1901,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+        ]
+      },
+      {
+        "name": "Stade Lausanne",
+        "from": 1926,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scr-altach",
+    "name": "Altach",
+    "fullName": "Sportclub Rheindorf Altach",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SCR_Altach"
+    ],
+    "notes": "R-336: page prints founded 26 December 1929 as the football section of Turnerbund Altach; FA Turnerbund Altach from 1930; the section became independent on 5 March 1949 as Sportclub Rheindorf Altach; the page says the club temporarily ceased to exist in 1937 and was reorganised with the founding of Sportvereinigung Altach on 1 March 1946. Regionalliga 1991 and 1997, Second League 2005-06; no honours list; the page does not print the 2025-26 cup final (staged separately). CASHPOINT Arena (formerly Stadion Schnabelholz): capacity 8,500, opened June 1990.",
+    "founded": 1929,
+    "nameHistory": [
+      {
+        "name": "FA Turnerbund Altach",
+        "from": 1930,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SCR_Altach"
+        ]
+      },
+      {
+        "name": "SC Rheindorf Altach",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SCR_Altach"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mfk-karvina",
+    "name": "Karviná",
+    "fullName": "Městský fotbalový klub Karviná",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MFK_Karviná"
+    ],
+    "notes": "R-336: page prints founded 2003 (infobox) with the name chain from 1919 as listed (PKS Polonia Karwina 1919-38, SK Polonia Karwina 1945-48, Sokol Polonia Karvina 1948-51, Sokol OKD Mir 1951-53, Banik Karvina Mir 1953-61, Banik 1. maj 1961-94, FC Karvina-Vitkovice 1994-95, FC Karvina 1995-2003, MFK Karvina 2003-08, MFK OKD Karvina from 2008); mergers with FC Vitkovice Kovkor in 1994-95 and Jakl Karvina in 2003. Mestsky stadion capacity 4,833, opening not printed. 2025-26: reached the Czech Cup final (page reference titled Jablonec - Karvina 1:3; the staged cup event holds the result); on 15 June 2026 the FACR Ethics Committee administratively relegated the club over alleged match-fixing and on 28 June 2026 it withdrew its appeal. Page read to 100,000 characters.",
+    "founded": 2003,
+    "nameHistory": [
+      {
+        "name": "PKS Polonia Karwina",
+        "from": 1919,
+        "to": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "SK Polonia Karwina",
+        "from": 1945,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "Sokol Polonia Karviná",
+        "from": 1948,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "Sokol OKD Mír Karviná",
+        "from": 1951,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "Baník Karviná Mír",
+        "from": 1953,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "Baník 1. máj Karviná",
+        "from": 1961,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "FC Karviná-Vítkovice",
+        "from": 1994,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "FC Karviná",
+        "from": 1995,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "MFK Karviná",
+        "from": 2003,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      },
+      {
+        "name": "MFK OKD Karviná",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Karviná"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-sileks",
+    "name": "Sileks",
+    "fullName": "Fudbalski klub Sileks Kratovo",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sileks"
+    ],
+    "notes": "R-336: page prints founded 1965 in Kratovo; no former names. Macedonian First League 1995-96, 1996-97, 1997-98; Second League 2013-14 and 2021-22; Macedonian Republic Cup 1988-89 and 1989-90; Macedonian Cup 1993-94, 1996-97, 2020-21 and 2025-26 (the page is inconsistent: the history text says three cup wins, the honours list four, and mentions a 1997 Super Cup the list omits). Sileks Stadium (City Stadium Sileks) capacity 1,800, opening not printed.",
+    "founded": 1965
+  },
+  {
+    "id": "fc-chernihiv",
+    "name": "Chernihiv",
+    "fullName": "Football Club Chernihiv",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chernihiv"
+    ],
+    "notes": "R-336: page prints founded 7 December 2003 (infobox) and 18 June 2003 (history); former name YSB Chernihiv (year not printed, so no nameHistory row); no merger printed. Ukrainian Cup runners-up 2025-26 (lost the final 1-3 to Dynamo Kyiv), Chernihiv Oblast championship 2019, oblast cup 2012. Chernihiv Arena built in 2017, capacity 5,000 in the text (infobox 500); Yunist Stadium used since 2023, capacity not printed. Page read to 100,000 of 159,480 characters.",
+    "founded": 2003
+  },
+  {
+    "id": "nk-brinje-grosuplje",
+    "name": "Brinje Grosuplje",
+    "fullName": "Nogometni klub Brinje Grosuplje",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Brinje_Grosuplje"
+    ],
+    "notes": "R-336: page prints founded 3 July 2003; no former names. Slovenian Second League 2025-26, Third League (West) 2021-22; runners-up in the 2025-26 Slovenian Cup. The page says the club is not legally the successor of the defunct NK Grosuplje and that the Football Association of Slovenia keeps the two clubs' statistics separate. Brinje Football Park capacity 492, opening not printed.",
+    "founded": 2003
+  },
+  {
+    "id": "nk-aluminij",
+    "name": "Aluminij",
+    "fullName": "Nogometni klub Aluminij Kidričevo",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Aluminij"
+    ],
+    "notes": "R-336: page prints founded 1946 in Kidricevo; no former names. Slovenian Republic League 1965-66, Republic Cup 1965, Second League 2010-11, 2011-12 and 2024-25, Third League (East) 1996-97, Slovenian Cup 2025-26, MNZ Ptuj Cup 11 times. Aluminij Sports Park capacity 789, opening not printed.",
+    "founded": 1946
+  },
+  {
+    "id": "fk-decic-tuzi",
+    "name": "Dečić",
+    "fullName": "Fudbalski klub Dečić Tuzi",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dečić"
+    ],
+    "notes": "R-336: page prints founded 1926 in Tuzi; no former names. Montenegrin First League 2023-24, Cup 2024-25, runners-up in the 2025-26 cup; Second League 2012-13 and 2019-20, Republic League 2003-04. Stadion Tusko Polje capacity 2,000, built in 2006. Page read to 100,000 of 111,914 characters.",
+    "founded": 1926
+  },
+  {
+    "id": "fc-differdange-03",
+    "name": "Differdange 03",
+    "fullName": "Foussballclub Differdange 03",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Differdange_03"
+    ],
+    "notes": "R-336: page prints founded in 2003 by merging FA Red Boys Differdange and AS Differdange for 2003-04; earlier names SC Differdange, FA Red Boys Differdange and AS Differdange (years not printed). National Division eight titles (Red Boys 1922-23, 1925-26, 1930-31, 1931-32, 1932-33, 1978-79; Differdange 03 2023-24 and 2024-25); Luxembourg Cup winners 2025-26 (the header says 21 wins, the listed winners total 22: Red Boys 15, Differdange 03 7). Stade Municipal de la Ville de Differdange capacity 3,500, opening not printed; Stade du Thillenberg a former ground.",
+    "founded": 2003
+  },
+  {
+    "id": "fc-victoria-rosport",
+    "name": "Victoria Rosport",
+    "fullName": "Football Club Victoria Rosport",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Rosport"
+    ],
+    "notes": "R-336: page prints founded 1 October 1928 in Rosport, in the east of Luxembourg; no former names, titles or 2025-26 cup final printed (the staged cup final event holds that). Party-Rent-Arena capacity 1,500, opening not printed.",
+    "founded": 1928
+  },
+  {
+    "id": "fc-ferizaj",
+    "name": "Ferizaj",
+    "fullName": "Football Club Ferizaj",
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Ferizaj"
+    ],
+    "notes": "R-336: page prints founded 1923 as FK Borci (the FC Ferizaj name is from the 1953 re-establishment by local enthusiasts, so the Borci row has no end year); Kosovo First League 2012-13. Ferizaj Synthetic Grass Stadium capacity 3,000, opening not printed. The 2025-26 Kosovar Cup final against Dukagjini is staged as an event (the Dukagjini page cites a report that Ferizaj withdrew the team and did not receive the medals).",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "FK Borci",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Ferizaj"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-dukagjini",
+    "name": "Dukagjini",
+    "fullName": "Klubi Futbollistik Dukagjini Klinë",
+    "country": "kosovo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Dukagjini"
+    ],
+    "notes": "R-336: page prints founded 1958 in Klina; no former names. Independent League of Kosovo 1993-94, Kosovar Cup 2025-26 (the page says it won 2-1 against FC Ferizaj). Stadiumi 18 Qershori (18 June Stadium) capacity 3,000, opening not printed.",
+    "founded": 1958
+  },
+  {
+    "id": "fc-vaduz",
+    "name": "Vaduz",
+    "fullName": "Fussball Club Vaduz",
+    "country": "liechtenstein",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vaduz"
+    ],
+    "notes": "R-336: page prints founded 14 February 1932 in Vaduz; no former names, mergers or refoundation. Liechtenstein Cup 52 wins (the 2025-26 edition among them; no final details on the page), Liechtenstein championship 1932 and 1936, Swiss Challenge League four titles including 2025-26. Rheinpark Stadion capacity 7,584 (5,873 seated) in the infobox and history, 7,838 in the lead, officially opened 31 July 1998. A Liechtenstein club playing in the Swiss league system. Page read to 100,000 of 236,176 characters.",
+    "founded": 1932
+  },
+  {
+    "id": "gzira-united-fc",
+    "name": "Gżira United",
+    "fullName": "Gżira United Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gżira_United_F.C."
+    ],
+    "notes": "R-336: page prints founded 1947 in the harbour town of Gzira; no former names, mergers or refoundation. Maltese FA Trophy 1972-73, First Division (second level) 1963-64 and 2015-16, Second Division 1985-86, 1993-94, 1998-99 and 2011-12, Third Division 2008-09. Centenary Stadium capacity 3,000, opening not printed; the page does not print the 2025-26 FA Trophy final (staged as an event).",
+    "founded": 1947
+  },
+  {
+    "id": "1-fc-heidenheim",
+    "name": "Heidenheim",
+    "fullName": "1. Fußballclub Heidenheim 1846 e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+    ],
+    "notes": "R-336: page prints 1 January 1846 in the infobox and 14 August 1846 (Turngemeinde Heidenheim) in the text; names with years as listed (Turnverein 1872, VfR Heidenheim 1922 as the independent football side, VfL Heidenheim 04 1936, TSV 1846 1937, TSB 1846 1946, VfL Heidenheim 1890 1949); mergers 1919 (Turnerbund with Arbeiterturnverein 1904), 1936, 1937, 1946 and 27 May 1972 (TSB and VfL; the infobox gives 1 January 1972 as the current founding date); football section independent from 1 January 2007. The page prints no end year for any name, so the rows have none. 3. Liga 2013-14, Regionalliga Sued 2008-09, 2. Bundesliga 2022-23, Wuerttemberg Cup 1965, 2008, 2011-14; first Bundesliga season 2023-24 (8th); 2025-26 17th of 18, relegated. Voith-Arena capacity 15,000, opening year not printed (Albstadion 8,000 from June 1973, Voith-Arena name after a 2009 extension). Page read to 100,000 of 124,150 characters.",
+    "founded": 1846,
+    "nameHistory": [
+      {
+        "name": "Turnverein Heidenheim",
+        "from": 1872,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      },
+      {
+        "name": "VfR Heidenheim",
+        "from": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      },
+      {
+        "name": "VfL Heidenheim 04",
+        "from": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      },
+      {
+        "name": "TSV 1846 Heidenheim",
+        "from": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      },
+      {
+        "name": "TSB 1846 Heidenheim",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      },
+      {
+        "name": "VfL Heidenheim 1890",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "como-1907",
+    "name": "Como",
+    "fullName": "Como 1907 S.r.l.",
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Como_1907"
+    ],
+    "notes": "R-336: page prints founded 25 May 1907 as Como Foot-Ball Club; Associazione Calcio Comense 1927; Calcio Como 2005; Como 1907 2017; mergers with Minerva (1912), Esperia (1927) and AS Ardita (1938); declared bankrupt in December 2004 (Calcio Como S.p.A. liquidated), a further bankruptcy in 2016 and declared out of business in 2016-17, refounded in 2017 as Como 1907 S.r.l. in Serie D (kept as one id: the page presents it as the same club). Titles in the text: Coppa Volta 1927, Torneo Benefico Lombardo 1945, Coppa Italia Serie C 1996-97, Serie D girone B and Coppa Italia Serie D 2007-08 (honours section not in the part read); 2025-26 Serie A 4th of 20. Stadio Giuseppe Sinigaglia capacity 13,602, inaugurated 30 July 1927 and used from 1928. Page read to 100,000 of 245,036 characters.",
+    "founded": 1907,
+    "nameHistory": [
+      {
+        "name": "Como Foot-Ball Club",
+        "from": 1907,
+        "to": 1927,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Como_1907"
+        ]
+      },
+      {
+        "name": "Associazione Calcio Comense",
+        "from": 1927,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Como_1907"
+        ]
+      },
+      {
+        "name": "Calcio Como",
+        "from": 2005,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Como_1907"
+        ]
+      },
+      {
+        "name": "Como 1907",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Como_1907"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elche-cf",
+    "name": "Elche",
+    "fullName": "Elche Club de Fútbol, S.A.D.",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elche_CF"
+    ],
+    "notes": "R-336: page prints founded 10 January 1923 (infobox; \"the winter of 1923\" in the text) as Elche Foot-ball Club by the merger of all of the town's clubs; the season tables list Elche Football Club for 1929-30 to 1939-40 and Elche Club de Futbol from 1940-41. Segunda Division 1958-59 and 2012-13, Copa del Rey runners-up 1969; 2025-26 La Liga 15th of 20. Estadio Martinez Valero capacity 33,732, opening not printed. Page read to 100,000 of 159,553 characters.",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Elche Foot-ball Club",
+        "from": 1923,
+        "to": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Elche_CF"
+        ]
+      },
+      {
+        "name": "Elche Club de Fútbol",
+        "from": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Elche_CF"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "futebol-clube-de-famalicao",
+    "name": "Famalicão",
+    "fullName": "Futebol Clube de Famalicão",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Famalicão"
+    ],
+    "notes": "R-336: page prints founded 21 August 1931 in Vila Nova de Famalicao; no former names, mergers or refoundation. Segunda Divisao 1977-78 and 1987-88; first top-flight season 1946-47; 2025-26 Primeira Liga 5th of 18. Estadio Municipal 22 de Junho capacity 5,186, opened 1952.",
+    "founded": 1931
+  },
+  {
+    "id": "fc-vitebsk",
+    "name": "Vitebsk",
+    "fullName": "Football Club Vitebsk",
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vitebsk"
+    ],
+    "notes": "R-336: page prints founded 1960 as Krasnoye Znamya Vitebsk, with the renames and years listed (Dvina 1963, Vityaz 1985, KIM 1989, Dvina 1994, Lokomotiv-96 1996, Lokomotiv 2003, Vitebsk 2006). Belarusian Cup 1997-98, Premier League runners-up 1992-93 and 1994-95; the page prints no 2025 season. Not Maxline Vitebsk (`fc-maxline-vitebsk`): the page carries a hatnote \"not to be confused\". Vitebsky Central Sport Complex capacity 8,144, opening not printed.",
+    "founded": 1960,
+    "nameHistory": [
+      {
+        "name": "Krasnoye Znamya Vitebsk",
+        "from": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Dvina Vitebsk",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Vityaz Vitebsk",
+        "from": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "KIM Vitebsk",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Dvina Vitebsk",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Lokomotiv-96 Vitebsk",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Lokomotiv Vitebsk",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      },
+      {
+        "name": "Vitebsk",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vitebsk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-winterthur",
+    "name": "Winterthur",
+    "fullName": "Fussballclub Winterthur",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Winterthur"
+    ],
+    "notes": "R-336: page prints founded 1896 in Winterthur (canton Zurich); Vereinigte Fussballclubs Winterthur 1929-1946 (a fusion with two local teams tied to the 1929 name change). Swiss champions 1905-06, 1907-08 and 1916-17 (the page labels them Swiss Super League), second-level titles 1965-66, 1967-68, 1981-82 and 2021-22, Swiss Cup runners-up 1967-68 and 1974-75; 2025-26 Super League 12th of 12, relegated. Stadion Schuetzenwiese capacity 8,550 (1,901 seated in the infobox, 1,900 in the text), opening not printed.",
+    "founded": 1896,
+    "nameHistory": [
+      {
+        "name": "Vereinigte Fussballclubs Winterthur",
+        "from": 1929,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Winterthur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "futebol-clube-de-arouca",
+    "name": "Arouca",
+    "fullName": "Futebol Clube de Arouca",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Arouca"
+    ],
+    "notes": "R-336: page prints founded 25 December 1951 in Arouca (Porto metropolitan area); no former names, mergers or refoundation. Terceira Divisao 2007-08, Segunda Divisao 2009-10, Aveiro regional league 2002-03 and 2006-07; reached the Primeira Liga after 2012-13 (2013-14 is the first top-flight season in the table); 2025-26 Primeira Liga 8th of 18. Estadio Municipal de Arouca capacity 5,600, opening not printed.",
+    "founded": 1951
+  },
+  {
+    "id": "paris-fc",
+    "name": "Paris FC",
+    "fullName": "Paris Football Club",
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paris_FC"
+    ],
+    "notes": "R-336: page prints founded 1 August 1969; merged with Stade Saint-Germain in 1970 to form Paris Saint-Germain (the staged `paris-saint-germain-fc`), which split from Paris FC in 1972 (Paris FC kept its Division 1 place, PSG went to Division 3); names with years as listed (Paris Football Club 1972-83, Paris 1 in 1978-79 in the text, Racing Paris 1 1982-83 after a merger with the first team of Racing Club de France, Paris Football Club 83 1983-91, Paris FC 98 1991-96, Paris FC 2000 1996-2005, Paris Football Club from 2005). Ligue 2 runners-up 1977-78 and 2024-25, Ligue 3 runners-up 2014-15, Championnat National 1988-89 and 2005-06; 2025-26 Ligue 1 11th of 18. Stade Jean-Bouin capacity 20,000, opening not printed. Page read to 100,000 of 160,652 characters.",
+    "founded": 1969,
+    "nameHistory": [
+      {
+        "name": "Paris Football Club",
+        "from": 1972,
+        "to": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      },
+      {
+        "name": "Racing Paris 1",
+        "from": 1982,
+        "to": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      },
+      {
+        "name": "Paris Football Club 83",
+        "from": 1983,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      },
+      {
+        "name": "Paris FC 98",
+        "from": 1991,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      },
+      {
+        "name": "Paris FC 2000",
+        "from": 1996,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      },
+      {
+        "name": "Paris Football Club",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Paris_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1-fc-union-berlin",
+    "name": "Union Berlin",
+    "fullName": "1. Fußballclub Union Berlin e. V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+    ],
+    "notes": "R-336: page prints founded 20 January 1966, the predecessor FC Olympia Oberschoeneweide dating from 1906; names with years as listed (SC Union 06 Oberschoeneweide 1910, SG Oberschoeneweide 1945 after the Allies dissolved the club, SG Union Oberschoeneweide 1948, Union Oberschoeneweide 1950, BSG Motor Oberschoeneweide 1951, SC Motor Berlin 1955, TSC Oberschoeneweide 1957, TSC Berlin 1963, 1. FC Union Berlin 1966); the page calls the 1966 club the eastern continuation of the 1906 lineage and SC Union 06 Berlin (formed in the West around 1950) a separate club from the same origin. UNSURE PAIR: staged `sc-union-oberschoeneweide` is the shared 1906-1920s predecessor (its page treats SC Union 06 Berlin as the current club), kept as its own id; a producer call whether the East German line is to share it. Not `union-92-berlin`. Honours not in the part read (1968 East German Cup and 2008-09 3. Liga title mentioned in the text); 2025-26 Bundesliga 11th of 18. Stadion An der Alten Foersterei capacity 22,012, opened 1920. Page read to 100,000 of 277,062 characters.",
+    "founded": 1966,
+    "nameHistory": [
+      {
+        "name": "FC Olympia Oberschöneweide",
+        "from": 1906,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "SC Union 06 Oberschöneweide",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "SG Oberschöneweide",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "SG Union Oberschöneweide",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "BSG Motor Oberschöneweide",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "SC Motor Berlin",
+        "from": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "TSC Oberschöneweide",
+        "from": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "TSC Berlin",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      },
+      {
+        "name": "1. FC Union Berlin",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-telstar",
+    "name": "Telstar",
+    "fullName": "Sportclub Telstar",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Telstar"
+    ],
+    "notes": "R-336: page prints founded 17 July 1963 when the professional sections of VSV and Stormvogels merged; Stormvogels Telstar 2001-2008 after a merger with the amateur club Stormvogels. Eerste Divisie runners-up 1963-64, period title 2008-09, promotion play-offs winners 2025; 2025-26 Eredivisie 14th of 18 (37 points). BUKO Stadion (Sportpark Schoonenberg) capacity 6,000, opened 27 March 1948. Page read to 100,000 of 164,103 characters.",
+    "founded": 1963,
+    "nameHistory": [
+      {
+        "name": "Telstar",
+        "from": 1963,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SC_Telstar"
+        ]
+      },
+      {
+        "name": "Stormvogels Telstar",
+        "from": 2001,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SC_Telstar"
+        ]
+      },
+      {
+        "name": "Telstar",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SC_Telstar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oud-heverlee-leuven",
+    "name": "OH Leuven",
+    "fullName": "Oud-Heverlee Leuven",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+    ],
+    "notes": "R-336: page prints founded 2002 by the merger of F.C. Zwarte Duivels Oud-Heverlee (founded 1957), Daring Club Leuven (1922) and Stade Leuven (1905); the new club inherited the registration of Zwarte Duivels Oud-Heverlee; no former names printed. Belgian Second Division 2010-11, second-division play-offs 2015; 2025-26 Pro League 12th of 16. Den Dreef capacity 10,020, opening not printed. Page read to 100,000 of 155,735 characters. Not the staged `daring-club-de-bruxelles`.",
+    "founded": 2002
+  },
+  {
+    "id": "gil-vicente-fc",
+    "name": "Gil Vicente",
+    "fullName": "Gil Vicente Futebol Clube",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+    ],
+    "notes": "R-336: page prints founded 3 May 1924 in Barcelos as Gil Vicente Football Barcelense (the page notes the city mention in the name was later lost; no year). Segunda Liga 1998-99 and 2010-11; first top-flight season 1990-91; 2025-26 Primeira Liga 6th of 18. Estadio Cidade de Barcelos capacity 12,046, inaugurated 30 May 2004. Page read to 100,000 of 144,457 characters.",
+    "founded": 1924,
+    "nameHistory": [
+      {
+        "name": "Gil Vicente Football Barcelense",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moreirense-fc",
+    "name": "Moreirense",
+    "fullName": "Moreirense Futebol Clube",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moreirense_F.C."
+    ],
+    "notes": "R-336: page prints founded 1 November 1938 in Moreira de Conegos (Guimaraes municipality); no former names, mergers or refoundation. Taca da Liga 2016-17, Segunda Liga 2001-02, 2013-14 and 2022-23, Segunda Divisao 1994-95 and 2000-01; first top-flight season 2002-03; 2025-26 Primeira Liga 7th of 18. Parque de Jogos Comendador Joaquim de Almeida Freitas capacity 6,150, opening not printed.",
+    "founded": 1938
+  },
+  {
+    "id": "avs-futebol-sad",
+    "name": "AVS",
+    "fullName": "AVS Futebol SAD",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+    ],
+    "notes": "R-336: page prints founded 5 May 2023 in Vila das Aves, formed after the SAD of UD Vilafranquense relocated from Vila Franca de Xira; no former names printed. The page says the club has no relation to the defunct Clube Desportivo das Aves (dissolved 2020; the phoenix club is CD Aves 1930) apart from sharing its infrastructure. No honours printed. 2025-26: the infobox says 18th of 18 (relegated) in the Primeira Liga while the text says it is playing in the Liga Portugal 2 (inconsistent on the page; the staged table events hold the table). Estadio do CD Aves capacity 6,230, opening not printed.",
+    "founded": 2023
+  },
+  {
+    "id": "cf-estrela-da-amadora-sad",
+    "name": "Estrela da Amadora",
+    "fullName": "Club Football Estrela da Amadora SAD",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+    ],
+    "notes": "R-336: page prints founded 11 July 2020 by the merger of Clube Desportivo Estrela with Club Sintra Football (members voted 92% in favour in July 2020); the page calls the club the successor of Clube de Futebol Estrela da Amadora (founded 1932, extinct in 2011); after the 2011 closure supporters founded Clube Desportivo Estrela, which created a senior team in 2018. Kept as its own record: the 1932 club is not staged. No honours printed; 2025-26 Primeira Liga 15th of 18. Estadio Jose Gomes capacity 9,288, opening not printed.",
+    "founded": 2020
+  },
+  {
+    "id": "cd-santa-clara",
+    "name": "Santa Clara",
+    "fullName": "Clube Desportivo Santa Clara",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+    ],
+    "notes": "R-336: page prints founded 1921 in Ponta Delgada (Azores); no former names, mergers or refoundation. Segunda Liga 2000-01 and 2023-24, Segunda Divisao B 1997-98; 2025-26 Primeira Liga 13th of 18 (34 played, 9 won, 9 drawn, 16 lost, 36 points). Estadio de Sao Miguel capacity 12,500, opening not printed. Page read to 100,000 of 114,426 characters.",
+    "founded": 1921
+  },
+  {
+    "id": "hapoel-haifa-fc",
+    "name": "Hapoel Haifa",
+    "fullName": "Hapoel Haifa Football Club",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Haifa_F.C."
+    ],
+    "notes": "R-336: page prints founded 24 April 1924 in Haifa; no former names printed. Israeli champions 1998-99, State Cup 1962-63, 1965-66, 1973-74 and 2017-18, Toto Cup 2000-01 and 2012-13, Super Cup 2018; 2025-26 Israeli Premier League 10th of 14. Sammy Ofer Stadium capacity 30,950, opening not printed. Page read to 100,000 of 129,973 characters.",
+    "founded": 1924
   }
 ]

@@ -129,6 +129,336 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Víkingur_Reykjavík"
       ]
+    },
+    "sport-clube-uniao-torreense": {
+      "hook": "The Torres Vedras club that won the Taça de Portugal in 2025-26.",
+      "history": [
+        "Torreense was founded on 1 May 1917 in Torres Vedras as Sport União Torreense. It won the second division in 1954-55 and the Liga 3 in 2021-22.",
+        "In 2025-26 it won the Taça de Portugal. It plays at the Estádio Manuel Marques, built in 1925, capacity 2,431."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torreense"
+      ]
+    },
+    "fc-maxline-vitebsk": {
+      "hook": "A Vitebsk club moved from Rahachow in 2023, Belarusian champions in 2025.",
+      "history": [
+        "The club was founded in 1983 as Avtomobilist and played under many names, among them Dnepr, Rogachev and RMKK, before becoming Maxline in 2021 and ML Vitebsk in 2025. It represented Rahachow until 2023, when it moved to Vitebsk.",
+        "It won the Belarusian Premier League in 2025 after finishing second in the First League in 2024. It plays at the Vitebsky Central Sport Complex, capacity 8,144. It is not the older FC Vitebsk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Maxline_Vitebsk"
+      ]
+    },
+    "stade-lausanne-ouchy": {
+      "hook": "The Lausanne club formed in 2001 from Ouchy-Olympic and Stade Lausanne, Swiss Cup finalist in 2026.",
+      "history": [
+        "Stade Lausanne began in 1901 as FC Signal Lausanne and took the name Stade Lausanne in 1926. In 2001 it merged with FC Ouchy-Olympic, whose forerunner FC La Villa Ouchy dated from 1895.",
+        "It won the Swiss Promotion League in 2019 and reached the Swiss Cup final for the first time in 2026. Since 2020 it has played at the Stade Olympique de la Pontaise, capacity 15,700."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Lausanne_Ouchy"
+      ]
+    },
+    "scr-altach": {
+      "hook": "The Vorarlberg club of Altach, Austrian Cup finalist in 2026.",
+      "history": [
+        "Altach began on 26 December 1929 as the football section of the Turnerbund Altach and became the independent Sportclub Rheindorf Altach on 5 March 1949. The page says the club temporarily ceased to exist in 1937.",
+        "It won the Regionalliga in 1991 and 1997 and the Second League in 2005-06. It plays at the CASHPOINT Arena, formerly Stadion Schnabelholz, opened in June 1990, capacity 8,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SCR_Altach"
+      ]
+    },
+    "mfk-karvina": {
+      "hook": "The Karviná club of the Ostrava coalfield, Czech Cup finalist in 2026 and relegated by committee the same summer.",
+      "history": [
+        "The page traces the club from PKS Polonia Karwina in 1919 through names such as Baník Karviná and FC Karviná-Vítkovice, the latter after a 1994-95 merger with FC Vítkovice Kovkor. It has been MFK Karviná since 2003, after a merger with Jäkl Karviná, and MFK OKD Karviná since 2008.",
+        "It reached the 2025-26 Czech Cup final. On 15 June 2026 the Czech association's ethics committee relegated it administratively over alleged match-fixing, and on 28 June it withdrew its appeal. Its ground is the Městský stadion, capacity 4,833."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MFK_Karviná"
+      ]
+    },
+    "fk-sileks": {
+      "hook": "The Kratovo club, three times champion of North Macedonia in the 1990s.",
+      "history": [
+        "Sileks was founded in 1965 in the town of Kratovo. It won the Macedonian First League in 1995-96, 1996-97 and 1997-98.",
+        "Its honours list shows the Macedonian Cup in 1993-94, 1996-97, 2020-21 and 2025-26. It plays at the Sileks Stadium, capacity 1,800."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Sileks"
+      ]
+    },
+    "fc-chernihiv": {
+      "hook": "A Chernihiv club founded in 2003 that reached the Ukrainian Cup final in 2026.",
+      "history": [
+        "FC Chernihiv was founded in 2003 and was once called YSB Chernihiv. It won the Chernihiv Oblast championship in 2019 and the oblast cup in 2012.",
+        "In 2025-26 it reached the Ukrainian Cup final from the First League and lost 3-1 to Dynamo Kyiv. It plays at the Yunist Stadium, and the Chernihiv Arena, built in 2017, holds 5,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chernihiv"
+      ]
+    },
+    "nk-brinje-grosuplje": {
+      "hook": "A Grosuplje club founded in 2003 that reached the Slovenian Cup final in 2026.",
+      "history": [
+        "Brinje Grosuplje was founded on 3 July 2003. The page says it is not legally the successor of the defunct NK Grosuplje, and the Slovenian association keeps the two clubs' records apart.",
+        "It won the Third League West in 2021-22 and the Second League in 2025-26, and was runner-up in the 2025-26 cup. It plays at the Brinje Football Park, capacity 492."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Brinje_Grosuplje"
+      ]
+    },
+    "nk-aluminij": {
+      "hook": "The Kidričevo club that won the Slovenian Cup in 2025-26.",
+      "history": [
+        "Aluminij was founded in 1946 in Kidričevo. It won the Slovenian Republic League in 1965-66 and the Second League in 2010-11, 2011-12 and 2024-25.",
+        "In 2025-26 it won the Slovenian Cup. It plays at the Aluminij Sports Park, capacity 789."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Aluminij"
+      ]
+    },
+    "fk-decic-tuzi": {
+      "hook": "The Tuzi club, Montenegrin champions in 2023-24.",
+      "history": [
+        "Dečić was founded in 1926 in Tuzi. It won the Montenegrin First League in 2023-24 and the Montenegrin Cup in 2024-25.",
+        "It was runner-up in the 2025-26 cup. Its ground is the Stadion Tuško Polje, built in 2006, capacity 2,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Dečić"
+      ]
+    },
+    "fc-differdange-03": {
+      "hook": "The Differdange club formed in 2003 from Red Boys and AS Differdange.",
+      "history": [
+        "Differdange 03 was founded in 2003 by merging FA Red Boys Differdange and AS Differdange, in time for the 2003-04 season. Red Boys had won six league titles between 1922-23 and 1978-79.",
+        "As Differdange 03 it won the National Division in 2023-24 and 2024-25 and the Luxembourg Cup in 2025-26. It plays at the Stade Municipal de la Ville de Differdange, capacity 3,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Differdange_03"
+      ]
+    },
+    "fc-victoria-rosport": {
+      "hook": "The Rosport club of eastern Luxembourg, founded in 1928.",
+      "history": [
+        "Victoria Rosport was founded on 1 October 1928 in Rosport, in the east of Luxembourg.",
+        "It plays at the Party-Rent-Arena, capacity 1,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Rosport"
+      ]
+    },
+    "fc-ferizaj": {
+      "hook": "The Ferizaj club, begun in 1923 as FK Borci.",
+      "history": [
+        "Ferizaj was founded in 1923 as FK Borci and re-established in 1953 by local enthusiasts as FC Ferizaj. It won the Kosovo First League in 2012-13.",
+        "It plays at the Ferizaj Synthetic Grass Stadium, capacity 3,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Ferizaj"
+      ]
+    },
+    "kf-dukagjini": {
+      "hook": "The Klina club that won the Kosovar Cup in 2025-26.",
+      "history": [
+        "Dukagjini was founded in 1958 in Klina. It won the Independent League of Kosovo in 1993-94.",
+        "In 2025-26 it won the Kosovar Cup, beating FC Ferizaj 2-1 according to the page. It plays at the 18 Qershori Stadium, capacity 3,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KF_Dukagjini"
+      ]
+    },
+    "fc-vaduz": {
+      "hook": "The Vaduz club, founded in 1932, that plays in the Swiss league system and has won the Liechtenstein Cup 52 times.",
+      "history": [
+        "FC Vaduz was founded on 14 February 1932 and won the Liechtenstein championship in 1932 and 1936. It has won the Liechtenstein Cup 52 times, the 2025-26 edition among them.",
+        "It plays at the Rheinpark Stadion, officially opened on 31 July 1998, capacity 7,584. The page lists four Swiss Challenge League titles, the latest in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vaduz"
+      ]
+    },
+    "gzira-united-fc": {
+      "hook": "The harbour-town club of Gżira, founded in 1947, Maltese FA Trophy winner in 1972-73.",
+      "history": [
+        "Gżira United was founded in 1947. It won the Maltese FA Trophy in 1972-73 and the second-level First Division in 1963-64 and 2015-16.",
+        "It plays at the Centenary Stadium, capacity 3,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gżira_United_F.C."
+      ]
+    },
+    "1-fc-heidenheim": {
+      "hook": "The Heidenheim club, in the Bundesliga from 2023-24 to its relegation in 2026.",
+      "history": [
+        "The page traces the club to the Turngemeinde Heidenheim of 1846. It went through several names and mergers, and the present club dates from the merger of TSB and VfL on 27 May 1972; its football section became independent on 1 January 2007.",
+        "It won the 3. Liga in 2013-14 and the 2. Bundesliga in 2022-23, played its first Bundesliga season in 2023-24 (8th) and finished 17th of 18 in 2025-26. It plays at the Voith-Arena, capacity 15,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Heidenheim"
+      ]
+    },
+    "como-1907": {
+      "hook": "The Lombard club of Como on the lake, refounded in 2017 after bankruptcy and fourth in Serie A in 2025-26.",
+      "history": [
+        "Como was founded on 25 May 1907 as Como Foot-Ball Club and became Associazione Calcio Comense in 1927. It was declared bankrupt in December 2004 and again in 2016, and was refounded in 2017 as Como 1907, starting again in Serie D.",
+        "It finished 4th of 20 in Serie A in 2025-26. It plays at the Stadio Giuseppe Sinigaglia, inaugurated on 30 July 1927, capacity 13,602."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Como_1907"
+      ]
+    },
+    "elche-cf": {
+      "hook": "The Elche club of Alicante province, formed in 1923 from the town's clubs.",
+      "history": [
+        "Elche was founded in January 1923 as Elche Foot-ball Club, by the merger of all of the town's clubs. It won the second division in 1958-59 and 2012-13 and was Copa del Rey runner-up in 1969.",
+        "It finished 15th of 20 in La Liga in 2025-26. It plays at the Estadio Martínez Valero, capacity 33,732."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elche_CF"
+      ]
+    },
+    "futebol-clube-de-famalicao": {
+      "hook": "The club of Vila Nova de Famalicão, founded in 1931, fifth in the Primeira Liga in 2025-26.",
+      "history": [
+        "Famalicão was founded on 21 August 1931. It played its first top-flight season in 1946-47 and won the third-tier Segunda Divisão in 1977-78 and 1987-88.",
+        "It finished 5th of 18 in the Primeira Liga in 2025-26. It plays at the Estádio Municipal 22 de Junho, opened in 1952, capacity 5,186."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Famalicão"
+      ]
+    },
+    "fc-vitebsk": {
+      "hook": "The Vitebsk club founded in 1960, Belarusian Cup winner in 1998.",
+      "history": [
+        "FC Vitebsk was founded in 1960 as Krasnoye Znamya Vitebsk and was later called Dvina, Vityaz, KIM and Lokomotiv, taking the name Vitebsk in 2006. It won the Belarusian Cup in 1997-98.",
+        "It was Belarusian Premier League runner-up in 1992-93 and 1994-95. It plays at the Vitebsky Central Sport Complex, capacity 8,144. It is not Maxline Vitebsk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Vitebsk"
+      ]
+    },
+    "fc-winterthur": {
+      "hook": "The Winterthur club, Swiss champion three times before 1920 and relegated in 2026.",
+      "history": [
+        "Winterthur was founded in 1896. From 1929 to 1946 it played as Vereinigte Fussballclubs Winterthur, after a fusion with two local clubs.",
+        "It won the Swiss title in 1905-06, 1907-08 and 1916-17 and finished bottom of the 12-club Super League in 2025-26. It plays at the Stadion Schützenwiese, capacity 8,550."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Winterthur"
+      ]
+    },
+    "futebol-clube-de-arouca": {
+      "hook": "The Arouca club, founded in 1951, in the Primeira Liga since 2013-14.",
+      "history": [
+        "Arouca was founded on 25 December 1951. It won the third-tier Terceira Divisão in 2007-08 and the Segunda Divisão in 2009-10, and reached the Primeira Liga after 2012-13.",
+        "It finished 8th of 18 in 2025-26. It plays at the Estádio Municipal de Arouca, capacity 5,600."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Arouca"
+      ]
+    },
+    "paris-fc": {
+      "hook": "The Paris club founded in 1969 that merged into Paris Saint-Germain in 1970 and split from it in 1972.",
+      "history": [
+        "Paris FC was founded on 1 August 1969. In 1970 it merged with Stade Saint-Germain to form Paris Saint-Germain, and in 1972 the two split, Paris FC keeping its first-division place.",
+        "It was Ligue 2 runner-up in 1977-78 and 2024-25 and finished 11th of 18 in Ligue 1 in 2025-26. It plays at the Stade Jean-Bouin, capacity 20,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paris_FC"
+      ]
+    },
+    "1-fc-union-berlin": {
+      "hook": "The east Berlin club of Köpenick, founded in 1966 as the continuation of the Oberschöneweide line of 1906.",
+      "history": [
+        "The page traces Union Berlin to FC Olympia Oberschöneweide of 1906, through SC Union 06 Oberschöneweide, the postwar SG Oberschöneweide, Motor and TSC names, to the 1. FC Union Berlin of 20 January 1966. SC Union 06 Berlin, formed in the West around 1950, is a separate club of the same origin.",
+        "It won the East German cup in 1968 and the 3. Liga in 2008-09, and finished 11th of 18 in the Bundesliga in 2025-26. It plays at the Stadion An der Alten Försterei, opened in 1920, capacity 22,012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+      ]
+    },
+    "sc-telstar": {
+      "hook": "The IJmuiden-area club formed in 1963 when the professional sections of VSV and Stormvogels merged.",
+      "history": [
+        "Telstar was founded on 17 July 1963 by the merger of the professional sections of VSV and Stormvogels. It was called Stormvogels Telstar from 2001 to 2008, after a merger with the amateur club Stormvogels.",
+        "It won the 2025 promotion play-offs and finished 14th of 18 in the Eredivisie in 2025-26. It plays at the BUKO Stadion, opened in 1948, capacity 6,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Telstar"
+      ]
+    },
+    "oud-heverlee-leuven": {
+      "hook": "The Leuven club formed in 2002 from three local sides.",
+      "history": [
+        "Oud-Heverlee Leuven was founded in 2002 by the merger of Zwarte Duivels Oud-Heverlee (1957), Daring Club Leuven (1922) and Stade Leuven (1905), and inherited the registration of Zwarte Duivels.",
+        "It won the Belgian Second Division in 2010-11 and finished 12th of 16 in the Pro League in 2025-26. It plays at Den Dreef, capacity 10,020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+      ]
+    },
+    "gil-vicente-fc": {
+      "hook": "The Barcelos club, founded in 1924, sixth in the Primeira Liga in 2025-26.",
+      "history": [
+        "Gil Vicente was founded on 3 May 1924 as Gil Vicente Football Barcelense. It played its first top-flight season in 1990-91 and won the second division in 1998-99 and 2010-11.",
+        "It finished 6th of 18 in 2025-26. It plays at the Estádio Cidade de Barcelos, inaugurated on 30 May 2004, capacity 12,046."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gil_Vicente_F.C."
+      ]
+    },
+    "moreirense-fc": {
+      "hook": "The Moreira de Cónegos club, Taça da Liga winner in 2016-17.",
+      "history": [
+        "Moreirense was founded on 1 November 1938 in Moreira de Cónegos, in the municipality of Guimarães. It played its first top-flight season in 2002-03 and won the Taça da Liga in 2016-17.",
+        "It finished 7th of 18 in the Primeira Liga in 2025-26. It plays at the Parque de Jogos Comendador Joaquim de Almeida Freitas, capacity 6,150."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moreirense_F.C."
+      ]
+    },
+    "avs-futebol-sad": {
+      "hook": "A Vila das Aves club formed in 2023 when the SAD of UD Vilafranquense moved north.",
+      "history": [
+        "AVS Futebol SAD was founded on 5 May 2023 in Vila das Aves, after the SAD of UD Vilafranquense relocated from Vila Franca de Xira. The page says it has no relation to the defunct Desportivo das Aves beyond sharing its infrastructure.",
+        "It plays at the Estádio do CD Aves, capacity 6,230. The page puts it 18th of 18 in the 2025-26 Primeira Liga infobox."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+      ]
+    },
+    "cf-estrela-da-amadora-sad": {
+      "hook": "The Amadora club formed in 2020, successor of the Estrela da Amadora of 1932 that went extinct in 2011.",
+      "history": [
+        "Estrela da Amadora SAD was founded on 11 July 2020 by the merger of Clube Desportivo Estrela, founded by supporters after the 1932 club closed in 2011, with Club Sintra Football. The page calls it the successor of the 1932 club.",
+        "It finished 15th of 18 in the Primeira Liga in 2025-26. It plays at the Estádio José Gomes, capacity 9,288."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+      ]
+    },
+    "cd-santa-clara": {
+      "hook": "The Azores club of Ponta Delgada, founded in 1921.",
+      "history": [
+        "Santa Clara was founded in 1921 in Ponta Delgada, on the island of São Miguel in the Azores. It won the second division in 2000-01 and 2023-24.",
+        "It finished 13th of 18 in the Primeira Liga in 2025-26. It plays at the Estádio de São Miguel, capacity 12,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Santa_Clara"
+      ]
+    },
+    "hapoel-haifa-fc": {
+      "hook": "The Haifa club of the Hapoel sports movement, Israeli champion in 1998-99.",
+      "history": [
+        "Hapoel Haifa was founded on 24 April 1924. It won the Israeli championship in 1998-99 and the State Cup in 1962-63, 1965-66, 1973-74 and 2017-18.",
+        "It finished 10th of 14 in the Israeli Premier League in 2025-26. It plays at the Sammy Ofer Stadium, capacity 30,950."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Haifa_F.C."
+      ]
     }
   }
 }
