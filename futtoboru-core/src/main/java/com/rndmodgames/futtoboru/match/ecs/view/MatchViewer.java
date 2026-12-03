@@ -123,6 +123,10 @@ public final class MatchViewer {
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
+        var ball = world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class);
+        if (ball != null) {
+            frame.setWind(ball.physics().windX(), ball.physics().windY()); // C-12: read only, never written back
+        }
         frame.begin(frameSeconds, paused || replaying || introOn || outroOn || halfOn ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;

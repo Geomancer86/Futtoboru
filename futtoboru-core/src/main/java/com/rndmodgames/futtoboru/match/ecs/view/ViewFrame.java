@@ -46,6 +46,8 @@ public final class ViewFrame implements FrameContext {
     private boolean paused;
     private boolean replaying;
     private double wetness;
+    private double windX = Double.NaN;
+    private double windY = Double.NaN;
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
@@ -69,6 +71,8 @@ public final class ViewFrame implements FrameContext {
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
+    private boolean nets;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
     private final BallAids ballAids = new BallAids();
@@ -197,6 +201,20 @@ public final class ViewFrame implements FrameContext {
 
     public void setWetness(double wetness) {
         this.wetness = wetness;
+    }
+
+    /** FUT-03 C-12: the air over the ground this frame, m/s (the sim's ball wind, read only); NaN until set. */
+    public double windX() {
+        return windX;
+    }
+
+    public double windY() {
+        return windY;
+    }
+
+    public void setWind(double windX, double windY) {
+        this.windX = windX;
+        this.windY = windY;
     }
 
     /** Ground surface this frame (the match's {@code PitchConditions} at the centre spot; picks snow vs rain). */
@@ -364,6 +382,15 @@ public final class ViewFrame implements FrameContext {
      */
     public double tossShare(int kind) {
         return tossEra[kind];
+    }
+
+    /** FUT-03 D-15: whether the goals have nets on the match's day (none before 1891-92). */
+    public boolean nets() {
+        return nets;
+    }
+
+    public void setNets(boolean nets) {
+        this.nets = nets;
     }
 
     public void setTossEra(double hats, double sticks, double handkerchiefs) {
