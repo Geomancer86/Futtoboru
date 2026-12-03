@@ -8146,5 +8146,214 @@
       "https://www.wikidata.org/wiki/Q2569552"
     ],
     "notes": "R-269: very probably the same Internacional Edinho (Edimo Ferreira Campos, b. 1983); not confirmed by a page — probable only."
+  },
+  {
+    "keep": "alou-diarra-1981",
+    "drop": "alou-diarra-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-07-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "clemente-rodriguez-1981",
+    "drop": "clemente-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-07-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "iker-casillas-1981",
+    "drop": "iker-casillas-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-05-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "julio-cesar-caceres-1979",
+    "drop": "julio-cesar-caceres-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-10-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "martin-palermo-1973",
+    "drop": "martin-palermo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1973-11-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "nicolas-burdisso-1981",
+    "drop": "nicolas-burdisso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-04-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-samuel-1978",
+    "drop": "walter-samuel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1978-03-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "cristiano-ronaldo-1985",
+    "drop": "cristiano-ronaldo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1985-02-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dani-alves-1983",
+    "drop": "dani-alves-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dani_Alves",
+      "https://www.wikidata.org/wiki/Q172720"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-05-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "tiago-1981",
+    "drop": "tiago-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago",
+      "https://en.wikipedia.org/wiki/Tiago_Mendes"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-05-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "carlos-tevez-1984",
+    "drop": "carlos-tevez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1984-02-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "claudio-morel-1978",
+    "drop": "claudio-morel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1978-02-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "enrique-vera-1979",
+    "drop": "enrique-vera-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-03-10 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "thiago-silva-1984",
+    "drop": "thiago-silva-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1984-09-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "mariano-andujar-1983",
+    "drop": "mariano-andujar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-07-30 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "luis-ernesto-michel-1979",
+    "drop": "luis-ernesto-michel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-07-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "adolfo-bautista-1979",
+    "drop": "adolfo-bautista-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-05-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "alberto-medina-1983",
+    "drop": "alberto-medina-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-05-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "paul-aguilar-1986",
+    "drop": "paul-aguilar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1986-03-06 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

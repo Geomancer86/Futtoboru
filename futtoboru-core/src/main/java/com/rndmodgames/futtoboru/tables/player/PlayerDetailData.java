@@ -27,6 +27,14 @@ public final class PlayerDetailData {
     private PlayerDetailData() {
     }
 
+    /** AGE-01: @return the season name he retired in ("1889-90"), or null while he plays on */
+    public static String retiredSeasonText(Player p) {
+        if (p == null || p.getPerson() == null || p.getPerson().getRetiredSeason() == null) {
+            return null;
+        }
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(p.getPerson().getRetiredSeason());
+    }
+
     // ------------------------------------------------------------------------------------------- attribute bands
 
     /** @return the theme colour token of an attribute value band; a missing value is muted */

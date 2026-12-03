@@ -496,6 +496,14 @@ public class ContractManager {
         LocalDate day = now != null ? now.toLocalDate() : start.toLocalDate();
         Club mine = g.getCurrentClub();
         Summary summary = new Summary();
+        // AGE-01: a year older, every club alike; the men who retire never reach the settlement below
+        List<String> retired = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.season.Ageing.Retirement r
+                : com.rndmodgames.futtoboru.engine.season.Ageing.run(g, season, day)) {
+            if (mine != null && r.club() != null && mine.getId() != null && mine.getId().equals(r.club().getId())) {
+                retired.add(name(r.player()) + " (" + r.age() + ")");
+            }
+        }
         // clubs without engagements are not run by contracts (hand-built test clubs): left alone
         List<Club> settled = new ArrayList<>();
         // a club does not sign back a man it let go this rollover
@@ -608,7 +616,7 @@ public class ContractManager {
                     LanguageModLoader.format("contracts_close_season_title", ContractCalendar.seasonName(next)),
                     LanguageModLoader.format("contracts_close_season_body", ContractCalendar.seasonName(next),
                             lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none),
-                            lines(notRetainedElsewhere(g, mine, summary), none)),
+                            lines(notRetainedElsewhere(g, mine, summary), none), lines(retired, none)),
                     true);
         }
     }
