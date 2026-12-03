@@ -53,8 +53,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   he came back; a knock costs nothing); his body ratings (speed, acceleration, dexterity, stamina, endurance,
  *   strength) slide toward the bottom of the scale by that share. The engine's own contact injuries come on top.
  *   ECS-INJ ({@link EcsInjuries}): the outcome's list of men hurt is the engine's INJURY events (days out by their
- *   severity, on the match's own stream) plus the rolled men it played weakened, each man once; the stored stats
- *   count the men on it.
+ *   severity, on the match's own stream; a stand-in hurt is an unnamed record) plus the rolled men it played
+ *   weakened, each man once. The stats (live and stored, {@code MatchStats.fromEvents}) count the men hurt in play,
+ *   each once: the in-play records of the list.
  * - Events (E-17): the engine's event log goes on the outcome in its compact saved form, and each goal's minute comes
  *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
  * - Clock (E-19d, D14): a match nobody watches ({@link #play}) runs its competition's {@code unwatched} tick profile
@@ -239,12 +240,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         com.rndmodgames.futtoboru.system.Log.debug(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH,
                 "EcsMatchEngineAdapter", "Injuries of " + fixture.matchKey() + ": home " + homeHurt.describe()
                         + "; away " + awayHurt.describe());
-        String stats = com.rndmodgames.futtoboru.engine.report.MatchStats.withInjuries(r.stats(),
-                homeHurt.merged().size(), awayHurt.merged().size());
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
-                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), stats, null,
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null,
                 null, homeHurt.merged(), awayHurt.merged(), profile.encode(), toss, penalties(home, away, r));
     }
 

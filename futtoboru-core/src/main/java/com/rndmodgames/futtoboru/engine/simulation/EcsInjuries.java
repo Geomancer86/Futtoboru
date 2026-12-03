@@ -24,7 +24,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * worst severity (knock, passenger, carried off: the injury kinds of the same names) and the minute he first got it;
  * his days out are drawn from that kind's range in {@code injuries.json} on the match's own stream
  * ({@code fork(STREAM).fork("home"|"away")}, one draw per man in the order he was first hurt), so a match always gives
- * the same days. A stand-in for an empty place is nobody and is skipped.</li>
+ * the same days. A stand-in for an empty place hurt is on the list too, unnamed (no person id): he was a man on the
+ * field the stats count, though nobody's days out follow. So the list's in-play records are exactly the men the stats
+ * count ({@code MatchStats.fromEvents}: each man once), live and stored.</li>
  * <li><b>Before kick-off</b>: the instant result's roll ({@code MatchInjuries.roll}) is the input the adapter plays as
  * weakened men ({@link EcsMatchEngineAdapter#hurtShare}): a passenger or a man carried off goes into the match already
  * worth less, so he stays on the list as rolled. A rolled knock costs the engine nothing, so the engine never played
@@ -85,21 +87,17 @@ final class EcsInjuries {
     /** The side's men the engine hurt in play, once each at his worst, with his days out. */
     static List<MatchInjury> inPlay(MatchEventLog log, Team side, List<Long> personIds, InjuryRules rules,
             RandomSource rng) {
-        Map<Long, int[]> worst = new LinkedHashMap<>(); // person -> {severity, minute}
+        Map<Integer, int[]> worst = new LinkedHashMap<>(); // player ref -> {severity, minute}
         if (log != null) {
             for (MatchEvent e : log.of(MatchEventType.INJURY)) {
                 if (e.side() != side) {
                     continue;
                 }
-                int slot = MatchEvent.refSlot(e.actor());
-                Long id = personIds != null && slot >= 0 && slot < personIds.size() ? personIds.get(slot) : null;
-                if (id == null) {
-                    continue; // a stand-in, or nobody
-                }
+                int ref = e.actor() >= 0 ? e.actor() : -1 - worst.size(); // nobody named: a man of his own
                 int severity = Math.max(MatchEvent.KNOCK, Math.min(MatchEvent.CARRIED_OFF, e.severity()));
-                int[] w = worst.get(id);
+                int[] w = worst.get(ref);
                 if (w == null) {
-                    worst.put(id, new int[] { severity, e.minute() });
+                    worst.put(ref, new int[] { severity, e.minute() });
                 } else if (severity > w[0]) {
                     w[0] = severity;
                     w[1] = e.minute();
@@ -107,13 +105,15 @@ final class EcsInjuries {
             }
         }
         List<MatchInjury> out = new ArrayList<>();
-        for (Map.Entry<Long, int[]> m : worst.entrySet()) {
+        for (Map.Entry<Integer, int[]> m : worst.entrySet()) {
+            int slot = m.getKey() < 0 ? -1 : MatchEvent.refSlot(m.getKey());
+            Long id = personIds != null && slot >= 0 && slot < personIds.size() ? personIds.get(slot) : null;
             InjuryKind kind = kindOf(m.getValue()[0]);
             InjuryRules.Rule rule = rules.get(kind);
             int span = Math.max(0, rule.maxDays - rule.minDays);
             int days = rule.minDays + rng.nextInt(span + 1);
             int minute = Math.max(1, Math.min(MatchInjuries.MINUTES, m.getValue()[1]));
-            MatchInjury i = new MatchInjury(m.getKey(), kind, minute, null, days);
+            MatchInjury i = new MatchInjury(id, kind, minute, null, days); // id null: a stand-in, unnamed
             i.setInPlay(Boolean.TRUE);
             out.add(i);
         }
@@ -137,7 +137,7 @@ final class EcsInjuries {
         List<MatchInjury> out = new ArrayList<>(pre);
         for (MatchInjury p : play) {
             int at = -1;
-            for (int k = 0; k < out.size(); k++) {
+            for (int k = 0; k < out.size() && p.getPersonId() != null; k++) {
                 if (p.getPersonId().equals(out.get(k).getPersonId())) {
                     at = k;
                     break;

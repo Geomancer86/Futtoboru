@@ -58,9 +58,8 @@ class EcsInjuriesTests {
     private static Set<Long> eventMen(MatchEventLog log, Team side, List<Long> ids) {
         Set<Long> out = new HashSet<>();
         for (MatchEvent e : log.of(MatchEventType.INJURY)) {
-            Long id = e.side() == side ? ids.get(MatchEvent.refSlot(e.actor())) : null;
-            if (id != null) {
-                out.add(id);
+            if (e.side() == side) {
+                out.add(ids.get(MatchEvent.refSlot(e.actor()))); // null: the stand-in
             }
         }
         return out;
@@ -82,15 +81,16 @@ class EcsInjuriesTests {
 
         assertEquals(eventMen(log, Team.HOME, HOME), men(home.merged()));
         assertEquals(eventMen(log, Team.AWAY, AWAY), men(away.merged()));
-        assertEquals(List.of(107L, 109L), home.merged().stream().map(MatchInjury::getPersonId).toList(),
-                "in the order first hurt; the stand-in is nobody");
+        assertEquals(Arrays.asList(107L, null, 109L),
+                home.merged().stream().map(MatchInjury::getPersonId).toList(),
+                "in the order first hurt; the stand-in unnamed");
 
         MatchInjury m107 = home.merged().get(0);
         assertEquals(InjuryKind.CARRIED_OFF, m107.getKindEnum(), "a knock then carried off: out as carried off");
         assertEquals(log.get(4).minute(), m107.getMinute().intValue(), "the minute of his worst");
         assertTrue(m107.isInPlay());
         assertNull(m107.getReturnedMinute());
-        MatchInjury m109 = home.merged().get(1);
+        MatchInjury m109 = home.merged().get(2);
         assertEquals(InjuryKind.PASSENGER, m109.getKindEnum(), "a later knock does not lessen a passenger");
         assertEquals(log.get(5).minute(), m109.getMinute().intValue());
         assertEquals(InjuryKind.PASSENGER, away.merged().get(0).getKindEnum());
@@ -104,7 +104,7 @@ class EcsInjuriesTests {
         MatchEventLog log = log();
         EcsInjuries.Split home = EcsInjuries.of(log, Team.HOME, HOME, List.of(), narrow, RandomSource.seeded(1));
         assertEquals(40, home.merged().get(0).getDaysOut().intValue(), "carried off: the carried-off days");
-        assertEquals(10, home.merged().get(1).getDaysOut().intValue(), "passenger: the passenger days");
+        assertEquals(10, home.merged().get(2).getDaysOut().intValue(), "passenger: the passenger days");
 
         for (long seed = 0; seed < 50; seed++) {
             for (MatchInjury i : EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(seed))
@@ -133,9 +133,10 @@ class EcsInjuriesTests {
         EcsInjuries.Split home = EcsInjuries.of(log(), Team.HOME, HOME, rolled, RULES, RandomSource.seeded(3));
 
         assertEquals(Set.of(103L, 109L), men(home.preMatch()));
-        assertEquals(Set.of(107L, 109L), men(home.inPlay()));
-        assertEquals(Set.of(103L, 107L, 109L), men(home.merged()));
-        MatchInjury m109 = home.merged().stream().filter(i -> i.getPersonId() == 109L).findFirst().orElseThrow();
+        assertEquals(new HashSet<>(Arrays.asList(107L, null, 109L)), men(home.inPlay()));
+        assertEquals(new HashSet<>(Arrays.asList(103L, 107L, null, 109L)), men(home.merged()));
+        MatchInjury m109 = home.merged().stream().filter(i -> Long.valueOf(109L).equals(i.getPersonId())).findFirst()
+                .orElseThrow();
         assertEquals(InjuryKind.CARRIED_OFF, m109.getKindEnum(), "the worse of the two");
         assertFalse(m109.isInPlay());
         assertEquals(30, m109.getDaysOut().intValue());
@@ -155,15 +156,13 @@ class EcsInjuriesTests {
     }
 
     @Test
-    void theStoredStatsCountTheMenOnTheList() {
+    void theStatsCountTheMenHurtInPlayEachOnceAsTheListHasThem() {
         MatchEventLog log = log();
-        String saved = MatchStats.fromEvents(log, null).encode();
-        assertEquals(5, MatchStats.decode(saved).value(MatchStats.Row.INJURIES, true), "five INJURY events");
-        String fixed = MatchStats.withInjuries(saved, 2, 1);
-        assertEquals(2, MatchStats.decode(fixed).value(MatchStats.Row.INJURIES, true));
-        assertEquals(1, MatchStats.decode(fixed).value(MatchStats.Row.INJURIES, false));
-        assertEquals(MatchStats.decode(saved).value(MatchStats.Row.SHOTS, true),
-                MatchStats.decode(fixed).value(MatchStats.Row.SHOTS, true), "nothing else changes");
-        assertNull(MatchStats.withInjuries(null, 1, 1));
+        MatchStats s = MatchStats.fromEvents(log, null);
+        EcsInjuries.Split home = EcsInjuries.of(log, Team.HOME, HOME, List.of(), RULES, RandomSource.seeded(2));
+        EcsInjuries.Split away = EcsInjuries.of(log, Team.AWAY, AWAY, List.of(), RULES, RandomSource.seeded(2));
+        assertEquals(3, s.value(MatchStats.Row.INJURIES, true), "five events, three men (one a stand-in)");
+        assertEquals(home.inPlay().size(), s.value(MatchStats.Row.INJURIES, true));
+        assertEquals(away.inPlay().size(), s.value(MatchStats.Row.INJURIES, false));
     }
 }
