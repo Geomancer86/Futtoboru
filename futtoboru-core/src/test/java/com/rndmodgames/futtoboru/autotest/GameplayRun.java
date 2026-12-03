@@ -47,6 +47,12 @@ public final class GameplayRun {
         public int days;
         /** stop when this many seasons rolled over (1 May) and the next league season exists (0: no season stop) */
         public int seasons;
+        /** LG-1892h: stop on the morning of this day (null: no date stop) */
+        public LocalDate until;
+        /** LG-1892h: called once on the new game before the first day (era stubs of a lane's test) */
+        public java.util.function.Consumer<PlayerBot> setup;
+        /** LG-1892h: called after each day's checks (a probe of the run, e.g. a fingerprint on a date) */
+        public java.util.function.Consumer<GameplayRun> afterDay;
         /** the manual save + load on these days of each run (days since the start) */
         public Set<Integer> manualReloadDays = new HashSet<>();
         /** the autosave reloaded on the first autosave day of each of these months (1-12) */
@@ -176,11 +182,20 @@ public final class GameplayRun {
         startedAt = System.currentTimeMillis();
         long start = startedAt;
         bot = PlayerBot.newGame(plan.seed, plan.strategy);
+        if (plan.setup != null) {
+            plan.setup.accept(bot);
+        }
         bot.app.getGameEngine().getAutosave().setEnabled(true);
         noErrors();
         clubOfPlayer = clubOfPlayer(bot.game());
-        int budget = plan.days > 0 ? plan.days : plan.seasons * 420 + 60;
+        int budget = plan.days > 0 ? plan.days : plan.seasons > 0 ? plan.seasons * 420 + 60 : 0;
+        if (plan.until != null) {
+            budget = Math.max(budget, (int) java.time.temporal.ChronoUnit.DAYS.between(bot.today(), plan.until));
+        }
         while (true) {
+            if (plan.until != null && !bot.today().isBefore(plan.until)) {
+                break;
+            }
             if (plan.days > 0 && days >= plan.days) {
                 break;
             }
@@ -207,6 +222,9 @@ public final class GameplayRun {
 
     boolean nextSeasonReady() {
         for (League l : bot.game().getMainAuthority().getLeagues()) {
+            if (l.isLapsed()) {
+                continue; // LG-1892e: a lapsed league has no next season
+            }
             // ALL-01b: a league founded during the run (the Alliance, 1889) has had fewer seasons
             int first = l.getEditions().isEmpty() || l.getEditions().get(0).getStartDate() == null ? 1888
                     : l.getEditions().get(0).getStartDate().getYear();
@@ -287,6 +305,9 @@ public final class GameplayRun {
         }
         if (now.getMonthValue() == 9 && now.getDayOfMonth() == 1) {
             GameInvariants.clubsAtSeasonStart(w, bot.game(), bot.game().getActiveJobOpenings());
+        }
+        if (plan.afterDay != null) {
+            plan.afterDay.accept(this);
         }
         // saves and reloads
         if (plan.manualReloadDays.contains(days)) {

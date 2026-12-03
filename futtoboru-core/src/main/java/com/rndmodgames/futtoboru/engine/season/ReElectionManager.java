@@ -247,7 +247,11 @@ public class ReElectionManager {
             double reach = vote.hasSecondBallot() ? SECOND_REACH : 0.0; // LG-1892b: the same weights as the committee's
             double chance = APPLY_BASE + APPLY_PER_STANDING * Math.min(1.0, standing + reach);
             RandomSource dice = game.random().fork("reelection:apply:" + season.getId() + ":" + club.getId());
-            if (dice.nextDouble() < chance) {
+            boolean rolled = dice.nextDouble() < chance;
+            // LG-1892h: the Alliance resolved to form the Second Division (Mar 1892): every solvent club of another
+            // league applies when the meeting fills one; the dice above are drawn all the same (seeded stream kept)
+            boolean resolved = vote.hasSecondBallot() && otherLeague(club, league) != null && solvent(club);
+            if (rolled || resolved) {
                 vote.getApplicantIds().add(club.getId());
                 if (vote.hasSecondBallot() && firstOnly(standing, dice)) {
                     vote.setFirstOnly(club.getId(), true); // LG-1892b: the clause struck out
@@ -280,6 +284,14 @@ public class ReElectionManager {
             }
         }
         return true;
+    }
+
+    /** LG-1892h: a club deeper in debt than this is insolvent and does not apply as of right (D30: placeholder). */
+    static final java.math.BigDecimal INSOLVENT_DEBT = new java.math.BigDecimal("200");
+
+    /** LG-1892h: true unless the club owes more than {@link #INSOLVENT_DEBT} (1892: St George's did not apply). */
+    static boolean solvent(Club club) {
+        return club.getClubBalance() == null || club.getClubBalance().compareTo(INSOLVENT_DEBT.negate()) >= 0;
     }
 
     /** LG-1892b: an AI applicant strikes out the Second Division clause only when very sure of the First (seeded). */
