@@ -94,7 +94,11 @@ final class BackNumbersView extends VisTable {
         head.setName("back-numbers-head");
         head.setFontScale(UiTheme.fontScale("subheading"));
         head.setWrap(true);
-        add(head).growX().minWidth(none()).prefWidth(none()).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        add(head).growX().minWidth(none()).prefWidth(none()).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xxs")).row();
+        // PRESS-FIN (D46): the reader's judgement of the chosen paper, its stars as wide as the numbers kept of it
+        add(NewspaperView.reliability(chosen, com.rndmodgames.futtoboru.engine.messages.PaperReliability
+                .numbersRead(game, press, chosen.id()), null)).growX().minWidth(none()).prefWidth(none())
+                .padBottom(UiTheme.space("xs")).row();
         List<BackNumbers.Issue> issues = BackNumbers.issues(game, press, chosen.id());
         if (issues.isEmpty()) {
             VisLabel none = new VisLabel(LanguageModLoader.getValue("paper_back_none"));
@@ -125,13 +129,15 @@ final class BackNumbersView extends VisTable {
                 }
             });
             add(close).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
-            add(NewspaperView.of(opened, press)).growX().minWidth(none()).prefWidth(none()).row();
+            add(NewspaperView.of(opened, press, game)).growX().minWidth(none()).prefWidth(none()).row();
         }
     }
 
     private VisTextButton paperButton(Press.Paper p, boolean own) {
         String text = own ? LanguageModLoader.format("paper_back_name_yours", p.name()) : p.name();
-        VisTextButton b = button(text + "  ·  " + LanguageModLoader.getValue(toneKey(p.tone())),
+        String reliability = LanguageModLoader.getValue(
+                com.rndmodgames.futtoboru.engine.messages.PaperReliability.of(p).wordKey());
+        VisTextButton b = button(text + "  ·  " + LanguageModLoader.getValue(toneKey(p.tone())) + "  ·  " + reliability,
                 p.id().equals(paperId));
         b.setName("back-paper-" + p.id());
         b.getLabel().setAlignment(Align.left);

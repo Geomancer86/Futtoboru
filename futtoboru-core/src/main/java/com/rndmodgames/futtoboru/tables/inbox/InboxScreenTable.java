@@ -778,7 +778,7 @@ public class InboxScreenTable extends VisTable {
         }
         messageDetailTable.add().height(UiTheme.space("xs")).row();
         if (NewspaperView.isPaper(message)) {
-            messageDetailTable.add(NewspaperView.of(message)).growX().pad(UiTheme.space("xs")).row(); // F-09
+            messageDetailTable.add(NewspaperView.of(message, currentGame)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {
             String dateText = message.getMessageTime() != null ? message.getMessageTime().format(dateFormatter) : "";
             messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText)).growX()

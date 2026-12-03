@@ -366,6 +366,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             Message summary = com.rndmodgames.futtoboru.engine.season.SeasonSummaryLetter.build(ownClub, league,
                     edition, standings, currentGame.getGameDate());
             if (summary != null) {
+                // PRESS-FIN: the price line under the World option (engine/season is BOOK3PRO's: added here)
+                summary.setPlainTextMessage(summary.getPlainTextMessage() + "\n"
+                        + com.rndmodgames.futtoboru.engine.messages.PriceLine.seasonEnd(currentGame,
+                                currentGame.getGameDate().toLocalDate(),
+                                com.rndmodgames.localization.LanguageModLoader::getValue));
                 messageManager.deliverMessage(summary);
             }
         }
