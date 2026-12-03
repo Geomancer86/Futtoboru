@@ -7,7 +7,11 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.EnumMap;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.function.ToDoubleFunction;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
@@ -17,6 +21,7 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
@@ -111,6 +116,12 @@ public final class Signings {
     static final int AI_OVER_MINIMUM = 2;
     /** an AI club withdraws an open offer, or a reply it never followed, after this many days (R-07w, placeholder) */
     static final int AI_STALE_DAYS = 14;
+    /** AIP-02: an AI club strengthens its side while it has fewer than its squad size plus this many men (placeholder) */
+    static final int AI_IMPROVE_ROOM = 6;
+    /** AIP-02: ... and has signed fewer than this many men this season (placeholder, D30; aims at 2-5 a season) */
+    static final int AI_SIGNINGS_A_SEASON = 5;
+    /** AIP-02: how much better (ability, 0-1) its judges must rate a man than the weakest regular of his line */
+    static final double AI_IMPROVE_MARGIN = 0.01;
 
     private Signings() {
     }
@@ -579,11 +590,19 @@ public final class Signings {
     }
 
     /**
-     * Each Monday an AI club below its band's minimum squad plus {@link #AI_OVER_MINIMUM} (at most its squad size)
-     * and with no offer out puts terms to the best man of its list
-     * (by its trainer's estimate of his ability, SCT-03; one who asked for more gets what he asked, within {@link #AI_STRETCH} of the band): professional
-     * at what he would want (by the band's share of professionals, summer pay by its share, a job found at a club
-     * outside the League), else amateur.
+     * Each Monday an AI club with no offer out puts terms to a man of its list (by its judges' estimate of his ability,
+     * SCT-03; one who asked for more gets what he asked, within {@link #AI_STRETCH} of the band):
+     * <ul>
+     * <li>to fill: below its band's minimum squad plus {@link #AI_OVER_MINIMUM} (at most its squad size), the best man;
+     * <li>AIP-02, to strengthen: otherwise, while it has money beyond its reserve ({@link #inCredit}), has fewer than its squad
+     * size plus {@link #AI_IMPROVE_ROOM} men and signed fewer than {@link #AI_SIGNINGS_A_SEASON} this season, the best man its judges rate above the weakest
+     * regular of his line ({@link #weakestRegulars}) by {@link #AI_IMPROVE_MARGIN}.
+     * </ul>
+     * Professional at what he would want (by the band's share of professionals, summer pay by its share, a job found at
+     * a club outside the League) when it can carry the wage ({@link #carries}), else amateur; AIP-02: terms it can only
+     * make amateur (no money in hand, or the band's share) go to the best man of the list who
+     * would take them ({@link #takesAmateurTerms}) when the best would not. A list with nobody worth an offer sends the
+     * trainer to see a man ({@link #scout}), else puts an advert in ({@link CandidateSources#aiAdvertFor}).
      */
     static void aiOffers(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
@@ -594,43 +613,34 @@ public final class Signings {
             }
             ContractBand band = ContractManager.bandOf(game, club, season);
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
-            if (club.getPlayers().size() >= target || hasOpenOffer(game, club)) {
+            int size = club.getPlayers().size();
+            boolean fill = size < target;
+            if (!fill && (size >= band.getSquadSize() + AI_IMPROVE_ROOM || !inCredit(club)
+                    || signedThisSeason(game, club, season) >= AI_SIGNINGS_A_SEASON)) {
                 continue;
             }
-            Player best = null;
-            double bestAbility = 0;
+            if (hasOpenOffer(game, club)) {
+                continue;
+            }
             ClubJudges judges = ClubJudges.of(game, club, root); // SCT-03: its own judges' estimates, not the truth
-            for (ShortlistEntry e : Shortlists.listed(game, club)) {
-                Player p = Shortlists.man(game, e.getPlayer());
-                if (p == null || p.getPerson() == null || (p.getPerson().getBirthDate() != null
-                        && CandidatePools.age(p.getPerson(), now) < MIN_AGE)) {
-                    continue;
+            Map<Position.Line, Double> weakest = fill ? null : weakestRegulars(club, judges::ability);
+            List<Player> ranked = ranked(game, club, judges::ability, weakest, now);
+            if (ranked.isEmpty()) {
+                // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
+                if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
+                    CandidateSources.aiAdvertFor(game, club, fill ? null : weakestLine(weakest), now, root);
                 }
-                Offer last = lastOffer(game, club.getId(), p.getId());
-                if (last != null && !Offer.ASKED.equals(last.getStatus())) {
-                    continue; // he refused, or the committee would not pay him
-                }
-                double ability = judges.ability(p);
-                if (best == null || ability > bestAbility || (ability == bestAbility && p.getId() < best.getId())) {
-                    best = p;
-                    bestAbility = ability;
-                }
-            }
-            if (best == null) {
                 continue;
             }
-            if (Trials.aiTrial(game, club, best, now, root, judges)
-                    || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
-                continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
-            }
+            Player best = ranked.get(0);
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());
             boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
                     && !gentleman(game, best);
-            Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
+            int s = 0;
             if (pro) {
-                int s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
+                s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
                         : wantedShillings(game, club, best, day, root);
                 int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * AI_STRETCH);
                 if (s > cap) {
@@ -642,15 +652,19 @@ public final class Signings {
                     game.getOffers().add(no);
                     continue;
                 }
-                if (!affords(club, s * 12)
-                        || !Committee.previewSigning(game, club, Shortlists.pounds(s * 12)).approved()) {
-                    // S-02: a wage it cannot pay from money in hand: it asks him as an amateur instead; FIX-AIMONEY:
-                    // so too a wage its committee would vote down (beyond the club's means), as the secretary knows
-                    o.setKind(Offer.AMATEUR);
-                    o.setExpensesPence(pence(band.getAmateurExpenses()));
-                    send(game, club, o, now, root);
-                    continue;
-                }
+                // S-02: a wage it cannot pay from money in hand: it asks an amateur instead; FIX-AIMONEY: so too a wage
+                // its committee would vote down (beyond the club's means), as the secretary knows
+                pro = carries(game, club, s);
+            }
+            if (!pro) {
+                best = amateurChoice(game, club, best, ranked, now);
+            }
+            if (Trials.aiTrial(game, club, best, now, root, judges)
+                    || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
+                continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
+            }
+            Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
+            if (pro) {
                 o.setWeeklyPence(s * 12);
                 if (rng.nextDouble() < band.getSummerPayShare()) {
                     o.setSummerPence(pence(ContractTerms.summerFor(Shortlists.pounds(s * 12), band)));
@@ -665,6 +679,165 @@ public final class Signings {
             }
             send(game, club, o, now, root);
         }
+    }
+
+    /**
+     * AIP-02: the men of the club's list it may put terms to, best first by its judges' estimate (then id): of age,
+     * never refused nor voted down; with {@code weakest} (to strengthen) only those above the weakest regular of their
+     * line by {@link #AI_IMPROVE_MARGIN}.
+     */
+    static List<Player> ranked(SaveGame game, Club club, ToDoubleFunction<Player> judges,
+            Map<Position.Line, Double> weakest, LocalDateTime now) {
+        List<Player> men = new ArrayList<>();
+        Map<Long, Double> ability = new HashMap<>();
+        for (ShortlistEntry e : Shortlists.listed(game, club)) {
+            Player p = Shortlists.man(game, e.getPlayer());
+            if (!eligible(game, club, p, now) || ability.containsKey(p.getId())) {
+                continue;
+            }
+            double a = judges.applyAsDouble(p);
+            if (weakest != null && a <= weakest.getOrDefault(line(p), Double.NEGATIVE_INFINITY) + AI_IMPROVE_MARGIN) {
+                continue; // no better than the man the club already plays there
+            }
+            ability.put(p.getId(), a);
+            men.add(p);
+        }
+        men.sort(Comparator.comparing((Player p) -> -ability.get(p.getId())).thenComparing(Player::getId));
+        return men;
+    }
+
+    /** a man of the list the club may still put terms to: of age, never refused nor voted down */
+    static boolean eligible(SaveGame game, Club club, Player p, LocalDateTime now) {
+        if (p == null || p.getId() == null || p.getPerson() == null
+                || (p.getPerson().getBirthDate() != null && CandidatePools.age(p.getPerson(), now) < MIN_AGE)) {
+            return false;
+        }
+        Offer last = lastOffer(game, club.getId(), p.getId());
+        return last == null || Offer.ASKED.equals(last.getStatus()); // else he refused, or the committee would not pay
+    }
+
+    /**
+     * AIP-02: a club looking to strengthen with no man on its list known to be better sends its trainer to see the
+     * first man of the list he has not seen (one trip at a time, {@link WatchTrips#trainerWatches}).
+     *
+     * @return true when a trip is out
+     */
+    static boolean scout(SaveGame game, Club club, ClubJudges judges, LocalDateTime now, RandomSource root) {
+        for (ShortlistEntry e : Shortlists.listed(game, club)) {
+            Player p = Shortlists.man(game, e.getPlayer());
+            if (eligible(game, club, p, now) && WatchTrips.trainerWatches(game, club, p, now, root, judges)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** the regulars of each line in a 2-3-5 (goal, backs, half-backs, forwards) */
+    static final Map<Position.Line, Integer> LINE_SLOTS = Map.of(Position.Line.GOAL, 1, Position.Line.BACK, 2,
+            Position.Line.HALF, 3, Position.Line.FORWARD, 5);
+
+    /**
+     * AIP-02: per line, the judges' estimate of the club's weakest regular there (the last of its best men in the
+     * line's slots); a line it cannot fill from its own men is absent (any man there strengthens it).
+     */
+    static Map<Position.Line, Double> weakestRegulars(Club club, ToDoubleFunction<Player> judges) {
+        Map<Position.Line, List<Double>> byLine = new EnumMap<>(Position.Line.class);
+        for (Player p : club.getPlayers()) {
+            if (p != null) {
+                byLine.computeIfAbsent(line(p), k -> new ArrayList<>()).add(judges.applyAsDouble(p));
+            }
+        }
+        Map<Position.Line, Double> out = new EnumMap<>(Position.Line.class);
+        for (Map.Entry<Position.Line, List<Double>> e : byLine.entrySet()) {
+            int slots = LINE_SLOTS.getOrDefault(e.getKey(), 1);
+            List<Double> v = e.getValue();
+            if (v.size() >= slots) {
+                v.sort(Comparator.reverseOrder());
+                out.put(e.getKey(), v.get(slots - 1));
+            }
+        }
+        return out;
+    }
+
+    /** AIP-02: the line to advertise for: the first the club cannot fill, else the one with the weakest regular */
+    static Position.Line weakestLine(Map<Position.Line, Double> weakest) {
+        Position.Line out = null;
+        for (Position.Line l : Position.Line.values()) {
+            Double v = weakest.get(l);
+            if (v == null) {
+                return l;
+            }
+            if (out == null || v < weakest.get(out)) {
+                out = l;
+            }
+        }
+        return out;
+    }
+
+    /** a man with no position counts as a forward (the line with the most places) */
+    static Position.Line line(Player p) {
+        return p.getPosition() != null ? p.getPosition().getLine() : Position.Line.FORWARD;
+    }
+
+    /**
+     * AIP-02: whether a man would take amateur terms from the club, as its secretary can tell: an amateur at heart, or
+     * a young man of the club's own district ({@link #decide}'s {@link #AMATEUR_TERMS_ACCEPTED} case).
+     */
+    static boolean takesAmateurTerms(SaveGame game, Club club, Player p, LocalDateTime now) {
+        if (gentleman(game, p)) {
+            return true;
+        }
+        return distance(game, club, p, LOCAL_ONLY) <= 1.0 && ContractTerms.age(p, now.toLocalDate()) < 21;
+    }
+
+    /**
+     * AIP-02: the man to put amateur terms to: {@code best} when he would take them, else the first of {@code ranked}
+     * who would (no use asking a man who wants wages to play for his expenses), else {@code best} all the same.
+     */
+    static Player amateurChoice(SaveGame game, Club club, Player best, List<Player> ranked, LocalDateTime now) {
+        if (takesAmateurTerms(game, club, best, now)) {
+            return best;
+        }
+        for (Player p : ranked) {
+            if (takesAmateurTerms(game, club, p, now)) {
+                return p;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * S-02 and FIX-AIMONEY: an AI club puts a wage of {@code shillings} a week only with it in hand
+     * ({@link #affords}) and its committee's vote sure to pass it ({@code Committee.previewSigning}).
+     */
+    static boolean carries(SaveGame game, Club club, int shillings) {
+        return affords(club, shillings * 12)
+                && Committee.previewSigning(game, club, Shortlists.pounds(shillings * 12)).approved();
+    }
+
+    /** wants that add nothing to a move: {@link #distance} is then 1.0 only for a man of the club's own region */
+    private static final Wants LOCAL_ONLY = new Wants(1, false, 1, 1);
+
+    /**
+     * AIP-02: money in hand beyond S-02's reserve ({@link #RESERVE_WEEKS} weeks of the wage bill): only then does a club
+     * spend on strengthening (fares, papers, a man it does not need), so more signings never put it in debt.
+     */
+    static boolean inCredit(Club club) {
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return balance.signum() > 0 && balance.compareTo(
+                ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS))) > 0;
+    }
+
+    /** AIP-02: the men this club signed through an offer this season (the close season counts with the next) */
+    static int signedThisSeason(SaveGame game, Club club, int season) {
+        int n = 0;
+        for (Offer o : game.getOffers()) {
+            if (Offer.ACCEPTED.equals(o.getStatus()) && club.getId().equals(o.getClub()) && o.getMade() != null
+                    && CandidatePools.poolSeason(game, o.getMade().toLocalDate()) == season) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /**
