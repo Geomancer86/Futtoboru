@@ -33,7 +33,7 @@ final class OffBallRole {
         }
         anchor(i, slot, true, pc.ballX, pc.ballY);
         int s = tc.attackSign;
-        Position.Line line = tc.shape.slot(slot).position().getLine();
+        Position.Line line = tc.slot(slot).position().getLine();
         double tx = c.ax;
         double ty = c.ay;
         double dBall = AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY);
@@ -142,7 +142,7 @@ final class OffBallRole {
      */
     private void rush(int i, long tick) {
         int t = c.side[i];
-        int k = c.tactics[1 - t].playerIn(0);
+        int k = c.tactics[1 - t].keeperPlayer();
         int keeper = k < 0 ? -1 : c.member[1 - t][k];
         if (keeper < 0 || !c.onField(keeper)) {
             return;
@@ -193,7 +193,7 @@ final class OffBallRole {
         double ay = c.ay;
         double tx = ax;
         double ty = ay;
-        Position.Line line = tc.shape.slot(slot).position().getLine();
+        Position.Line line = tc.slot(slot).position().getLine();
         if (line == Position.Line.BACK || line == Position.Line.HALF) {
             int mark = -1;
             double md = p.markRadiusM;
@@ -270,7 +270,7 @@ final class OffBallRole {
      */
     void anchor(int i, int slot, boolean attacking, double ballX, double ballY) {
         TeamTacticsComponent tc = c.tactics[c.side[i]];
-        Shape.Slot sl = tc.shape.slot(slot);
+        Shape.Slot sl = tc.slot(slot);
         double hl = c.hl;
         double hw = c.hw;
         double onside = c.onside;

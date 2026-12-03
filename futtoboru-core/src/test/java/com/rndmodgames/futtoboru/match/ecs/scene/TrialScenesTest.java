@@ -146,9 +146,36 @@ class TrialScenesTest {
     }
 
     @Test
-    void thePracticeGameWaitsForTheEngine() {
+    void thePracticeGameIsSmallSidedAndTheSameWatchedAndHeadless() {
+        List<SceneParticipant> men = new ArrayList<>();
+        men.add(man(9, Position.GOALKEEPER, Side.A, Role.KEEPER, 13));
+        men.add(man(2, Position.HALF_BACK, Side.A, Role.MATE, 12));
+        men.add(man(3, Position.CENTRE_FORWARD, Side.A, Role.MATE, 12));
+        men.add(man(4, Position.INSIDE_LEFT, Side.A, Role.MATE, 12));
+        men.add(man(1, Position.CENTRE_FORWARD, Side.B, Role.TRIALIST, 16));
+        men.add(man(5, Position.FULL_BACK, Side.B, Role.MATE, 11));
+        men.add(man(6, Position.HALF_BACK, Side.B, Role.MATE, 11));
+        SceneInput in = new SceneInput(SceneType.PRACTICE_GAME, "scene:test:practice", DRY, men,
+                new SceneParams(2 * 60 * HZ, 0, 0, 1), 0);
+        SceneResult a = TrialScenes.play(in, RandomSource.seeded(1890L));
+        TrialScenes.Live live = TrialScenes.start(in, RandomSource.seeded(1890L));
+        assertEquals(9, live.participant(0, 0).participantId(), "side A's keeper keeps goal in slot 0");
+        assertEquals(1, live.participant(1, 0).participantId(), "side B has no keeper: its men in their order");
+        assertEquals(null, live.participant(1, 3), "4 v 3");
+        while (!live.finished()) {
+            live.tick();
+        }
+        SceneResult b = live.result();
+        assertEquals(a.finalStateHash(), b.finalStateHash(), "watched = headless");
+        assertEquals(2 * 60 * HZ, a.ticks());
+        assertFalse(a.events().isEmpty());
+        assertEquals(1, a.measures(1, DrillMeasure.TOUCHES).size(), "the trialist's touches are counted");
+    }
+
+    @Test
+    void aPracticeSideNeedsAtLeastOneMan() {
         SceneInput in = new SceneInput(SceneType.PRACTICE_GAME, "scene:p", DRY, List.of(),
                 SceneParams.defaults(SceneType.PRACTICE_GAME, HZ), 0);
-        assertThrows(UnsupportedOperationException.class, () -> TrialScenes.start(in, RandomSource.seeded(1L)));
+        assertThrows(IllegalArgumentException.class, () -> TrialScenes.start(in, RandomSource.seeded(1L)));
     }
 }

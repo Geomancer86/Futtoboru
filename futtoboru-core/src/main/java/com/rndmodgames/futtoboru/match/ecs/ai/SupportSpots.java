@@ -220,7 +220,7 @@ final class SupportSpots {
         if (far >= 0) {
             put(ph, fx, -side * p.farPostM, TeamPhaseComponent.SPOT_FAR_POST, far);
         }
-        int k = c.tactics[1 - t].playerIn(0);
+        int k = c.tactics[1 - t].keeperPlayer();
         int keeper = k < 0 ? -1 : c.member[1 - t][k];
         if (keeper < 0 || !c.onField(keeper)) {
             return;
@@ -290,10 +290,10 @@ final class SupportSpots {
         }
         TeamTacticsComponent tc = c.tactics[t];
         int slot = tc.slotOf[c.body[j].slot];
-        if (slot == TeamTacticsComponent.NO_SLOT || slot == 0) {
+        if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)) {
             return false;
         }
-        Position.Line line = tc.shape.slot(slot).position().getLine();
+        Position.Line line = tc.slot(slot).position().getLine();
         return forwardsOnly ? line == Position.Line.FORWARD : line != Position.Line.BACK;
     }
 
@@ -308,7 +308,7 @@ final class SupportSpots {
             }
             int slot = tc.slotOf[c.body[j].slot];
             if (skip != null && (slot == TeamTacticsComponent.NO_SLOT
-                    || tc.shape.slot(slot).position().getLine() == skip)) {
+                    || tc.slot(slot).position().getLine() == skip)) {
                 continue;
             }
             double mx = useSnap ? snap[4 * j] : c.body[j].x;

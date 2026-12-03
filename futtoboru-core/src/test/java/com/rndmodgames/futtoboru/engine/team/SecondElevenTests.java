@@ -63,6 +63,21 @@ class SecondElevenTests extends BaseTest {
         return out;
     }
 
+    /**
+     * RES-01b: the day's reserve matches between League clubs; the local-side fixtures of the clubs that had no first
+     * eleven match (re-pinned: {@code SecondEleven.playDay} now also returns those) are left out here.
+     */
+    private static List<SecondEleven.Played> leagueDay(SaveGame game, LocalDate day,
+            com.rndmodgames.futtoboru.engine.random.RandomSource root, TrainingRules rules) {
+        List<SecondEleven.Played> out = new ArrayList<>();
+        for (SecondEleven.Played p : SecondEleven.playDay(game, day, root, rules)) {
+            if (p.localSide() == null) {
+                out.add(p);
+            }
+        }
+        return out;
+    }
+
     /** A first-eleven match of {@code home} and {@code away} on {@code day}, kicked off and put in both played lists. */
     private static Match played(SaveGame game, long id, Club home, Club away, LocalDate day) {
         Match m = new Match();
@@ -161,9 +176,9 @@ class SecondElevenTests extends BaseTest {
         BigDecimal aBalance = a.getClubBalance();
         BigDecimal bBalance = b.getClubBalance();
 
-        assertTrue(SecondEleven.playDay(game, SATURDAY.minusDays(1), Futtoboru.randomOf(application), rules).isEmpty(),
+        assertTrue(leagueDay(game, SATURDAY.minusDays(1), Futtoboru.randomOf(application), rules).isEmpty(),
                 "no reserve matches on a Friday");
-        List<SecondEleven.Played> played = SecondEleven.playDay(game, SATURDAY, Futtoboru.randomOf(application), rules);
+        List<SecondEleven.Played> played = leagueDay(game, SATURDAY, Futtoboru.randomOf(application), rules);
         assertEquals(1, played.size());
         SecondEleven.Played p = played.get(0);
         assertEquals(b, p.home(), "the ground reversed: the first eleven's visitors are at home");
@@ -193,7 +208,7 @@ class SecondElevenTests extends BaseTest {
         List<Club> ai2 = clubs(again);
         played(again, 990002L, ai2.get(0), ai2.get(1), SATURDAY);
         TeamSheets.squadById(ai2.get(1)).get(man.getId()).setFitAgainOn(SATURDAY.minusDays(2).atStartOfDay());
-        SecondEleven.Played p2 = SecondEleven.playDay(again, SATURDAY, Futtoboru.randomOf(application), rules).get(0);
+        SecondEleven.Played p2 = leagueDay(again, SATURDAY, Futtoboru.randomOf(application), rules).get(0);
         assertEquals(p.homeGoals(), p2.homeGoals());
         assertEquals(p.awayGoals(), p2.awayGoals());
     }
@@ -206,7 +221,7 @@ class SecondElevenTests extends BaseTest {
         for (int i = 0; i < pairs; i++) {
             played(game, 990100L + i, ai.get(2 * i), ai.get(2 * i + 1), SATURDAY);
         }
-        List<SecondEleven.Played> played = SecondEleven.playDay(game, SATURDAY, Futtoboru.randomOf(application),
+        List<SecondEleven.Played> played = leagueDay(game, SATURDAY, Futtoboru.randomOf(application),
                 TrainingRules.of(DatabaseLoader.getInstance()));
         assertEquals(pairs, played.size());
         Set<Club> fielded = new HashSet<>();
@@ -229,7 +244,7 @@ class SecondElevenTests extends BaseTest {
         played(game, 990003L, other, preston, SATURDAY);
         SecondEleven.takeOver(preston, SATURDAY);
         Long mine = preston.getSecondSheet().selectedIds().get(0);
-        List<SecondEleven.Played> played = SecondEleven.playDay(game, SATURDAY, Futtoboru.randomOf(application),
+        List<SecondEleven.Played> played = leagueDay(game, SATURDAY, Futtoboru.randomOf(application),
                 TrainingRules.of(DatabaseLoader.getInstance()));
         assertEquals(1, played.size());
         Message digest = InboxBudget.reservesPlayed(game, SATURDAY);

@@ -24,6 +24,10 @@ public class Trial implements Serializable {
     private String status;
     /** his mark in tenths (1.0 to 10.0 as 10..100) once he has played */
     private Integer markTenths;
+    /** RES-01b: the side he met when he played for the reserves instead of the friendly (null: the friendly) */
+    private String reserveSide;
+    /** RES-01b: the attribute the trainer liked (a {@code Perception.Attr} id), or null */
+    private String reserveAttr;
 
     public Trial() {
     }
@@ -81,5 +85,21 @@ public class Trial implements Serializable {
 
     public void lapse() {
         this.status = LAPSED;
+    }
+
+    /** RES-01b: he played for the second eleven v {@code side}; the trial is done */
+    public void playInReserves(int markTenths, String side, String attr) {
+        play(markTenths);
+        this.reserveSide = side;
+        this.reserveAttr = attr;
+    }
+
+    /** @return the side he met in the second eleven, or null when he played (or will play) in the friendly */
+    public String getReserveSide() {
+        return reserveSide;
+    }
+
+    public String getReserveAttr() {
+        return reserveAttr;
     }
 }

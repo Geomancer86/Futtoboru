@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
+import com.rndmodgames.futtoboru.match.ecs.body.Lineup;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
@@ -23,8 +24,10 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
  *
  * The scene's stream is {@code root.fork(input.forkName())}. Drills are scripted ({@link Drills}); a trial match is
  * the ECS match itself (11 v 11, the 1888 Laws, short halves) between side A (home) and side B (away), each side's
- * men in their sheet's slot order and stand-ins in the slots left empty. {@link SceneType#PRACTICE_GAME} (small
- * sides) needs n v n spawning in the engine and is refused until FUT-03 adds it.
+ * men in their sheet's slot order and stand-ins in the slots left empty. {@link SceneType#PRACTICE_GAME} (ENG-NVN) is
+ * the same match with small sides: each side is exactly its participants (1 to 11, uneven allowed) in
+ * {@link Lineup#small} places, with a keeper in slot 0 when one of its men has {@link SceneParticipant.Role#KEEPER},
+ * else none.
  */
 public final class TrialScenes {
 
@@ -71,10 +74,7 @@ public final class TrialScenes {
             throw new IllegalArgumentException("input and root are required");
         }
         RandomSource rng = root.fork(input.forkName());
-        if (input.type() == SceneType.PRACTICE_GAME) {
-            throw new UnsupportedOperationException("PRACTICE_GAME needs small sides in the engine (FUT-03 request)");
-        }
-        if (input.type() == SceneType.TRIAL_MATCH) {
+        if (input.type() == SceneType.TRIAL_MATCH || input.type() == SceneType.PRACTICE_GAME) {
             return new MatchLive(input, rng);
         }
         return new DrillLive(Drills.of(input, rng, new PhysicsParams()));
@@ -149,22 +149,70 @@ public final class TrialScenes {
     private static final class MatchLive implements Live {
         private final SceneInput input;
         private final EcsMatchEngine.Live live;
-        private final SceneParticipant[][] slots = new SceneParticipant[2][11];
+        private final SceneParticipant[][] slots = new SceneParticipant[2][];
 
         MatchLive(SceneInput input, RandomSource rng) {
             this.input = input;
             Shape shape = Shape.TWO_THREE_FIVE;
-            List<AthleteInputs> a = new ArrayList<>();
-            List<AthleteInputs> b = new ArrayList<>();
-            fill(shape, SceneParticipant.Side.A, a, slots[0]);
-            fill(shape, SceneParticipant.Side.B, b, slots[1]);
+            TeamSheet a;
+            TeamSheet b;
+            String key;
+            if (input.type() == SceneType.PRACTICE_GAME) {
+                a = small(SceneParticipant.Side.A, 0);
+                b = small(SceneParticipant.Side.B, 1);
+                key = "practice:";
+            } else {
+                List<AthleteInputs> la = new ArrayList<>();
+                List<AthleteInputs> lb = new ArrayList<>();
+                slots[0] = new SceneParticipant[11];
+                slots[1] = new SceneParticipant[11];
+                fill(shape, SceneParticipant.Side.A, la, slots[0]);
+                fill(shape, SceneParticipant.Side.B, lb, slots[1]);
+                a = new TeamSheet(shape, la);
+                b = new TeamSheet(shape, lb);
+                key = "trial:";
+            }
             int half = input.params().halfMinutes() > 0 ? input.params().halfMinutes()
                     : SceneParams.DEFAULT_HALF_MINUTES;
-            EcsMatchInput match = new EcsMatchInput("trial:" + input.forkName(), input.pitch(), 0.0, half,
-                    new EcsMatchInput.Side(new TeamSheet(shape, a), TeamStyle.DRIBBLING),
-                    new EcsMatchInput.Side(new TeamSheet(shape, b), TeamStyle.DRIBBLING), false,
-                    Math.max(1, input.spectators()));
+            EcsMatchInput match = new EcsMatchInput(key + input.forkName(), input.pitch(), 0.0, half,
+                    new EcsMatchInput.Side(a, TeamStyle.DRIBBLING), new EcsMatchInput.Side(b, TeamStyle.DRIBBLING),
+                    false, Math.max(1, input.spectators()));
             this.live = new EcsMatchEngine().start(match, rng);
+        }
+
+        /**
+         * ENG-NVN: a practice side, exactly its participants: the first {@link SceneParticipant.Role#KEEPER} keeps goal
+         * (slot 0), the rest in their order take the other places; no keeper among them: an all-outfield side.
+         */
+        private TeamSheet small(SceneParticipant.Side side, int t) {
+            List<SceneParticipant> mine = new ArrayList<>();
+            SceneParticipant keeper = null;
+            for (SceneParticipant p : input.participants()) {
+                if (p.side() != side) {
+                    continue;
+                }
+                if (keeper == null && p.role() == SceneParticipant.Role.KEEPER) {
+                    keeper = p;
+                } else {
+                    mine.add(p);
+                }
+            }
+            if (keeper != null) {
+                mine.add(0, keeper);
+            }
+            if (mine.size() < Lineup.MIN_SIZE || mine.size() > Lineup.MAX_SIZE) {
+                throw new IllegalArgumentException("a practice side has 1 to 11 men, side " + side + " has "
+                        + mine.size());
+            }
+            Lineup places = Lineup.small(mine.size(), keeper != null);
+            slots[t] = mine.toArray(new SceneParticipant[0]);
+            List<AthleteInputs> out = new ArrayList<>(mine.size());
+            for (int s = 0; s < mine.size(); s++) {
+                AthleteInputs in = mine.get(s).athlete();
+                com.rndmodgames.futtoboru.data.Position pos = places.slot(s).position();
+                out.add(in.position() == pos ? in : repositioned(in, pos));
+            }
+            return TeamSheet.smallSided(out, keeper != null);
         }
 
         private void fill(Shape shape, SceneParticipant.Side side, List<AthleteInputs> out, SceneParticipant[] who) {
@@ -237,7 +285,7 @@ public final class TrialScenes {
             }
             List<DrillMeasure> measures = new ArrayList<>();
             for (int t = 0; t < 2; t++) {
-                for (int s = 0; s < 11; s++) {
+                for (int s = 0; s < slots[t].length; s++) {
                     SceneParticipant p = slots[t][s];
                     if (p == null || p.role() != SceneParticipant.Role.TRIALIST) {
                         continue;
@@ -263,7 +311,7 @@ public final class TrialScenes {
 
         @Override
         public SceneParticipant participant(int team, int slot) {
-            return team >= 0 && team < 2 && slot >= 0 && slot < 11 ? slots[team][slot] : null;
+            return team >= 0 && team < 2 && slot >= 0 && slot < slots[team].length ? slots[team][slot] : null;
         }
     }
 }

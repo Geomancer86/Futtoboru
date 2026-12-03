@@ -170,7 +170,37 @@ New Game, seed 1888, a club outside the League (for example Nottingham Forest or
 | B.7 | Alliance champion (if you win). | A flag letter, no money; History has the Alliance's own entry. | Prize money paid, or History shows only the League. |
 | B.8 | Save Game (`variantB`) each 1 May, Quit, Load. | As 5.5. | Load differs. |
 
+## Variant E: an ECS world (playtest Fri 4 Dec 2026, E-06)
+The physics engine is still opt-in; this run tells the producer whether it can become the default (E-06).
+Start: New Game, seed 1888, any League club; on the World step set **Match engine of this world** to **New (beta)**
+(the summary shows the badge; it cannot be changed once the career begins). Every match in this world, AI ones too,
+plays on the new engine. Save as `ecsworld` at each stop. On the match day hub pick **Watch (beta)** to watch.
+Tick each line; note the fixture next to any that fails.
+
+**Watched matches** (watch at least three, one wet or windy if the calendar gives one)
+- [ ] AI: men keep a shape, pass into space and to feet, play one-twos and cut-backs, two men jump for high balls. Good: it reads as football, not a swarm round the ball.
+- [ ] Light and dusk: late kick-offs darken with a light map. Settings, Match tab, Lighting: if the machine cannot make it, a **Reduced** mark with a why tooltip and a flat dusk wash instead, never a crash or a black pitch.
+- [ ] Pitch patches: worn and muddy patches tint the pitch and the ball behaves on them (slows in mud). Good: visible, not noisy.
+- [ ] Speech lines: shouts and captain's calls appear now and then. Good: a few a minute, not a wall of text.
+- [ ] Orders (O): at half time every order is open; at a dead ball only the era's ones (1888: shape and style at the break only). Each shows words + stars and a why tooltip. Good: the side visibly changes after the order.
+- [ ] Next incident (N): jumps to the next goal, disputed goal, injury, sending-off or penalty in the same match. Good: the score and clock agree with the ticker afterwards.
+- [ ] Each man (M): the stats panel switches to each man's shots, saves, fouls and offsides. Good: the men add up to the side's totals.
+- [ ] Space pause, 1 2 4 speed, S stats, Esc menu all work; the note "Match engine: ECS (beta)" is shown.
+
+**Around the match**
+- [ ] Trial day (R-06): Candidates or Shortlist, Trial day on a man (not on a match day). Good: the trainer's letter comes, Watch the trial day plays the drills, and the letter's words match what you saw.
+- [ ] Injuries: a man hurt in play is in the match stats and on the injury list, once, with the same name; nobody is listed hurt who was not hurt in the match.
+- [ ] 1891 officials and nets (only with a save from Sep 1891 on): the referee on the pitch and two linesmen, no umpires drawn on the touchline; goal nets; report lines say linesmen.
+
+**Result, saves, speed**
+- [ ] Result screen: the ticker tells this match's own events (shots, saves, near misses, fouls, corners); the report names the referee; each man's counts with stars and a word. Good: nothing in the lines that did not happen on the pitch.
+- [ ] Save and load: Save Game `ecsworld`, Quit, Load. Good: same date, table and results; Watch again on an old match still plays.
+- [ ] Match-day speed: time Continue on a Saturday without watching. Good: a few seconds per match day; note the seconds if over 10.
+
 ## How to report
+For an ECS world also note: **season**, **date in game**, **fixture** (home v away), **watched or not**, and a
+**screenshot** of the moment (viewer or result screen); copy the `ecsworld` save next to the report.
+
 Copy the template below to `docs/playtest/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
 in the same day and commit it with the fixes it started. Each "Report if" is one line: **date in game**, **screen and
 button**, **what you saw**, **what you expected**. Add the **seed** (1888, or the number in the save), the **jar name**
@@ -225,3 +255,4 @@ Reports go in `docs/playtest/`. The bot's season (A-01) and the playthrough
 | 8 End of 1891-92 and the 1892 meeting | | | [ ] | |
 | A Second Division club (from 16 Dec) | | | [ ] | |
 | B Non-League start, the Alliance | | | [ ] | |
+| E ECS world (Fri 4 Dec) | | | [ ] | |
