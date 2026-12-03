@@ -1,0 +1,22 @@
+[
+  {
+    "keep": "joao-moutinho-1986",
+    "drop": "joao-moutinho-sc-braga-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moutinho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 1986-09-08 as the staged dated man (Wikidata, day precision)."
+  },
+  {
+    "keep": "lucas-cepeda-2002",
+    "drop": "lucas-cepeda-elche-cf-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Cepeda",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 2002-10-31 as the staged dated man (Wikidata, day precision)."
+  }
+]
