@@ -25,6 +25,8 @@ public final class MatchViewer {
     private boolean replayAtMatchSpeed;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    /** E-02: what the era gate needs to know about this match; null = unknown (every era-gated look stays off). */
+    private AtmosphereContext atmosphere;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -66,6 +68,15 @@ public final class MatchViewer {
             interpolation.capture();
             recorder.record(interpolation, world.tickCount(), frame);
         };
+    }
+
+    /** E-02: the match's atmosphere context, set once by the match screen before the first frame; passes ignore it yet. */
+    public void setAtmosphere(AtmosphereContext atmosphere) {
+        this.atmosphere = atmosphere;
+    }
+
+    public AtmosphereContext atmosphere() {
+        return atmosphere;
     }
 
     /**
