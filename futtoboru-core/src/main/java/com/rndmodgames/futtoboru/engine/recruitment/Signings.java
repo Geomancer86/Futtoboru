@@ -377,6 +377,52 @@ public final class Signings {
         return SENT;
     }
 
+    // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
+
+    /** WHYNOT: bundle keys for why the club cannot make this man an offer now (read-only, see {@link #whyNot}). */
+    public static final String WHY_GONE = "signing_why_gone";
+    public static final String WHY_OWN = "signing_why_own";
+    public static final String WHY_TOO_YOUNG = "signing_why_too_young";
+    public static final String WHY_WAITING = "signing_why_waiting";
+    public static final String WHY_ELSEWHERE = "signing_why_elsewhere";
+    public static final String WHY_NO_PROFESSIONALS = "signing_why_no_professionals";
+
+    /**
+     * WHYNOT (2026-12-03 playtest, "say quickly why I cannot sign them"): in one plain line, why {@code club} cannot
+     * offer this man terms now, or null when it may. Read-only: it surfaces the very checks {@link #send} already
+     * makes (too young, an offer already out) and the FA registration rules ({@link Registrations}) so the player
+     * reads the reason beside the greyed action instead of a bare "no". No eligibility is changed here.
+     *
+     * @return a bundle key ({@code WHY_*}), or null when the club may make him an offer
+     */
+    public static String whyNot(SaveGame game, Club club, Player man, LocalDate day) {
+        if (game == null || club == null || man == null || man.getId() == null || man.getPerson() == null) {
+            return WHY_GONE;
+        }
+        if (club.getPlayers().contains(man) || club.getContractForPlayer(man.getId()) != null) {
+            return WHY_OWN; // already engaged to us: there is no offer to make
+        }
+        if (man.getPerson().getBirthDate() != null && CandidatePools.age(man.getPerson(), day.atStartOfDay()) < MIN_AGE) {
+            return WHY_TOO_YOUNG;
+        }
+        if (openOffer(game, club.getId(), man.getId()) != null) {
+            return WHY_WAITING;
+        }
+        if (Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day)) != null) {
+            return WHY_ELSEWHERE; // another club's registered man this season: an approach, not an offer form
+        }
+        return null;
+    }
+
+    /**
+     * WHYNOT: when the club may sign the man but only as an amateur, because professionals are not engaged yet (the era
+     * rule), the one line that says so, so "offer him a job" (a found day-job, part of professional terms) reads its
+     * reason. Null once professionals are allowed. Read-only.
+     */
+    public static String whyNoProfessional(LocalDate day) {
+        return Registrations.professionalsAllowed(day) ? null : WHY_NO_PROFESSIONALS;
+    }
+
     /** His answer to an offer (status, reason, the wage he asks). */
     public record Answer(String status, String reason, Integer askedPence) {
     }

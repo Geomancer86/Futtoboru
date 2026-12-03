@@ -154,6 +154,9 @@ public class PlayerDetailScreenTable extends VisTable {
                     shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
                     com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, shown, futtoboru.random()),
                     () -> updateDynamicComponents(shown))).left().pad(UiTheme.space("xs"));
+            // WHYNOT (2026-12-03 playtest): say quickly whether the club may sign him, and if not why (read-only)
+            contentTable.row();
+            contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
             return;
         }
 
@@ -175,6 +178,31 @@ public class PlayerDetailScreenTable extends VisTable {
     /** U-20: a section's table in a card, added to the current target */
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> place(VisTable section) {
         return target.add(Cards.wrap(section)).left().top().growX().pad(UiTheme.space("xs"));
+    }
+
+    /** WHYNOT (2026-12-03 playtest): a card saying whether the player's own club may sign this man, and if not why. */
+    private VisTable signingWhyNotCard(com.rndmodgames.futtoboru.system.SaveGame save, Player man) {
+        VisTable card = new VisTable(true);
+        com.rndmodgames.futtoboru.data.Club mine = save.getCurrentClub();
+        java.time.LocalDate day = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        VisLabel line;
+        String why = mine == null || day == null
+                || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, mine) ? null
+                : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNot(save, mine, man, day);
+        if (why != null) {
+            line = new VisLabel(LanguageModLoader.getValue(why));
+            line.setColor(UiTheme.color("state.negative"));
+        } else {
+            String era = day == null ? null
+                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(day);
+            line = new VisLabel(era != null ? LanguageModLoader.getValue(era)
+                    : LanguageModLoader.getValue("signing_why_may_offer"));
+            line.setColor(UiTheme.color("text.secondary"));
+        }
+        line.setWrap(true);
+        line.setName("whynot-offer");
+        card.add(line).left().top().width(UiTheme.size("col.wide"));
+        return Cards.wrap(card);
     }
 
     /**
