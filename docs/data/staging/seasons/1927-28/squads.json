@@ -287,5 +287,101 @@
       "giovanni-vincenzi-1905"
     ],
     "notes": "R-279: Divisione Nazionale champions; Rosa of the club season page (coach Tony Cargnelli) Source https://it.wikipedia.org/wiki/Foot_Ball_Club_Torino_1927-1928"
+  },
+  {
+    "club": "pec",
+    "players": [
+      "de-bont-pec-1927-1865",
+      "de-groot-pec-1927-1865",
+      "admiraal-pec-1927-1865",
+      "van-der-gronde-pec-1927-1865",
+      "van-der-bend-pec-1927-1865",
+      "manni-pec-1927-1865",
+      "w-de-bruijn-pec-1927-1865",
+      "palland-pec-1927-1865",
+      "p-de-bruijn-pec-1927-1865",
+      "evers-pec-1927-1865",
+      "albrecht-pec-1927-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 17 June 1928, Sportpark Berestein, Hilversum, lost 2-0 (ht 0-1) to RCH: the XI by surname/initial only. XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1927/28"
+  },
+  {
+    "club": "rch-heemstede",
+    "players": [
+      "kos-rch-heemstede-1927-1865",
+      "van-es-rch-heemstede-1927-1865",
+      "prefost-rch-heemstede-1927-1865",
+      "de-vos-rch-heemstede-1927-1865",
+      "nieuwenhuis-rch-heemstede-1927-1865",
+      "nagtegeller-rch-heemstede-1927-1865",
+      "hanze-rch-heemstede-1927-1865",
+      "muller-rch-heemstede-1927-1865",
+      "verkerk-rch-heemstede-1927-1865",
+      "ruys-rch-heemstede-1927-1865",
+      "brugman-rch-heemstede-1927-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 17 June 1928, Hilversum, RCH 2-0 PEC: the XI by surname only. XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1927/28"
+  },
+  {
+    "club": "servette-fc",
+    "players": [
+      "berger-servette-fc-1927-1865",
+      "jaggi-iii-servette-fc-1927-1865",
+      "bouvier-servette-fc-1927-1865",
+      "richard-servette-fc-1927-1865",
+      "pichler-servette-fc-1927-1865",
+      "baltensberger-servette-fc-1927-1865",
+      "luthy-servette-fc-1927-1865",
+      "jaggi-iv-servette-fc-1927-1865",
+      "passello-servette-fc-1927-1865",
+      "thurling-servette-fc-1927-1865",
+      "bailly-servette-fc-1927-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 25 March 1928, Stade des Charmilles, Geneva, Servette 5-1 (ht 3-1) Grasshopper Club Zürich: the XI by surname only; coach Teddy Duckworth. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1927/28"
+  },
+  {
+    "club": "grasshopper-club-zurich",
+    "players": [
+      "pasche-grasshopper-club-zurich-1927-1865",
+      "weiler-ii-grasshopper-club-zurich-1927-1865",
+      "de-weck-grasshopper-club-zurich-1927-1865",
+      "regamey-grasshopper-club-zurich-1927-1865",
+      "neuenschwander-grasshopper-club-zurich-1927-1865",
+      "de-lavallaz-grasshopper-club-zurich-1927-1865",
+      "tschirren-grasshopper-club-zurich-1927-1865",
+      "locher-grasshopper-club-zurich-1927-1865",
+      "weiler-i-grasshopper-club-zurich-1927-1865",
+      "abegglen-ii-grasshopper-club-zurich-1927-1865",
+      "frankenfeldt-grasshopper-club-zurich-1927-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 25 March 1928 lost 5-1 to Servette: the XI by surname only; coach Izidor Kürschner. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1927/28"
+  },
+  {
+    "club": "viktoria-zizkov",
+    "players": [
+      "vaclav-benda-i-1907",
+      "jaroslav-bily-1865",
+      "adolf-klindera-1865",
+      "jan-baier-1865",
+      "jan-dvoracek-1898",
+      "vaclav-holubec-1865",
+      "karel-hromadka-1903",
+      "antonin-klicpera-1901",
+      "vilem-konig-1865",
+      "vaclav-krizek-1865",
+      "jiri-mares-1897",
+      "ladislav-matus-1865",
+      "karel-meduna-1897",
+      "otto-novak-1902",
+      "karel-podrazil-1905",
+      "jaroslav-srba-1905",
+      "frantisek-stehlik-1904",
+      "karel-steiner-1895",
+      "matej-sybal-mikse-1865",
+      "vojtech-sybal-mikse-1903",
+      "jan-stepan-1865",
+      "vaclav-vanik-vana-1905"
+    ],
+    "notes": "R-283: The champions of the 1927/28 Středočeská 1. liga as the cs.wikipedia page lists them (\"Soupisky mužstev\"); coach Antonín Breburda; Jan Štěpán is printed with \"(Matěj)\" after the name, not staged. Source: https://cs.wikipedia.org/wiki/St%C5%99edo%C4%8Desk%C3%A1_1._liga_1927/1928"
   }
 ]

@@ -86,3 +86,23 @@ Zero cells after (target countries): Netherlands 1910-11, 1913-23 and 1928; Belg
 1. Wikidata second pass for the placeholders by the national football databases (eu-football.info, worldfootball) if a lane may use them; Austria 1910-11 (Rapid or WAF) and Hungary 1914-16 pages.
 2. Dutch and Belgian champions' squads from club history sites (Sparta, HVV, Union SG, Cercle); Spanish regional champions through club pages (FC Barcelona, Español, Athletic, Real Unión season pages).
 3. England wartime regional leagues from a club heritage site; Swiss Serie A champions 1910-24 from fr/de club pages.
+
+## Fold (R-283, 2026-12-02)
+- `incoming/R-283/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 458 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

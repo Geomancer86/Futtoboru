@@ -119,5 +119,27 @@
     ],
     "ground": "estadio-do-lumiar",
     "notes": "R-151: XI of the Campeonato de Portugal final 28 June 1925 (lost 1-2 to Porto): the second list on the page, assigned to Sporting because Jaime Gonçalves (50') is in it. Jorge Vieira captain. Page layout does not label the lists. The page prints \"Cipriano\" alone: Cipriano Nunes of the 1923 list is assumed. Calendar-year season 1925. The XI of the final only, not the whole squad. Source: https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+  },
+  {
+    "club": "slavia-prague",
+    "players": [
+      "josef-sloup-staplik-1897",
+      "josef-capek-1902",
+      "frantisek-dobias-1865",
+      "emanuel-hlinak-1900",
+      "josef-kratochvil-1905",
+      "josef-kuchar-i-1901",
+      "zdenek-kummermann-kumr-1865",
+      "karel-nytl-1892",
+      "josef-pleticha-1902",
+      "frantisek-plodr-1899",
+      "jindrich-protiva-1865",
+      "emil-seifert-1900",
+      "josef-silny-1902",
+      "rudolf-sloup-stapl-1895",
+      "jindrich-soltys-1902",
+      "jan-vanik-1865"
+    ],
+    "notes": "R-283: The champions of the 1925 Asociační liga as the cs.wikipedia page lists them (\"Soupiska\"; appearances/minutes/goals not stored); coach John William Madden. Source: https://cs.wikipedia.org/wiki/Asocia%C4%8Dn%C3%AD_liga_1925"
   }
 ]

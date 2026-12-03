@@ -230,5 +230,107 @@
       "lucien-verdin-1865"
     ],
     "notes": "R-279: Coupe de France final 8 May 1927 lost 3-0 to Olympique de Marseille (second list unlabelled on the page, attributed as the other finalist) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1926-1927"
+  },
+  {
+    "club": "vitesse-arnhem",
+    "players": [
+      "spanjaard-vitesse-arnhem-1926-1865",
+      "horsten-vitesse-arnhem-1926-1865",
+      "tap-vitesse-arnhem-1926-1865",
+      "de-boer-vitesse-arnhem-1926-1865",
+      "vaags-vitesse-arnhem-1926-1865",
+      "hendriks-vitesse-arnhem-1926-1865",
+      "de-natris-vitesse-arnhem-1926-1865",
+      "van-bochove-vitesse-arnhem-1926-1865",
+      "mulder-vitesse-arnhem-1926-1865",
+      "gresnich-vitesse-arnhem-1926-1865",
+      "gerritsen-vitesse-arnhem-1926-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 19 June 1927, Monnikenhuize, Arnhem, lost 3-1 (ht 1-0) to VUC: the XI by surname only. XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1926/27"
+  },
+  {
+    "club": "vuc",
+    "players": [
+      "muezerie-vuc-1926-1865",
+      "lelieveld-vuc-1926-1865",
+      "hendriks-vuc-1926-1865",
+      "van-der-zalm-vuc-1926-1865",
+      "van-der-wildt-vuc-1926-1865",
+      "van-leersum-vuc-1926-1865",
+      "humans-vuc-1926-1865",
+      "klein-vuc-1926-1865",
+      "dill-vuc-1926-1865",
+      "hendriks-vuc-1926-1865-2",
+      "van-gelder-vuc-1926-1865"
+    ],
+    "notes": "R-283: KNVB Beker final 19 June 1927, Arnhem, VUC 3-1 Vitesse: the XI by surname only (two men named Hendriks, the page prints no first names). XI only, not a full squad. Source: https://nl.wikipedia.org/wiki/KNVB_Beker_1926/27"
+  },
+  {
+    "club": "cercle-brugge",
+    "players": [
+      "andre-dhondt-1865",
+      "louis-baes-1899",
+      "rene-renson-1865",
+      "benoit-brilleman-1865",
+      "florimond-martens-1865",
+      "eugeen-van-hoorickx-1865",
+      "arthur-ruysschaert-1910",
+      "henri-van-poucke-1906",
+      "roger-proot-1905",
+      "michel-vanderbauwhede-1901",
+      "charles-vernimme-1865"
+    ],
+    "notes": "R-283: Coupe de Belgique final 22 May 1927, Parc Duden, Forest, R. CS Brugeois 2-1 Tubantia F&AC (the page names the club \"R. CS Brugeois\", staged as cercle-brugge; the lists are unlabelled and attributed by the goalscorers Vernimme and Ruysschaert). XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1926-1927"
+  },
+  {
+    "club": "tubantia-fac",
+    "players": [
+      "martens-tubantia-fac-1926-1865",
+      "docx-tubantia-fac-1926-1865",
+      "dumont-tubantia-fac-1926-1865",
+      "peeters-tubantia-fac-1926-1865",
+      "mees-tubantia-fac-1926-1865",
+      "engelen-tubantia-fac-1926-1865",
+      "lambert-tubantia-fac-1926-1865",
+      "cohen-tubantia-fac-1926-1865",
+      "vervloedt-tubantia-fac-1926-1865",
+      "joris-tubantia-fac-1926-1865",
+      "van-hoof-tubantia-fac-1926-1865"
+    ],
+    "notes": "R-283: Coupe de Belgique final 22 May 1927 lost 2-1 to R. CS Brugeois: the second list by surname only (attributed by the goalscorer Vervloedt). XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1926-1927"
+  },
+  {
+    "club": "grasshopper-club-zurich",
+    "players": [
+      "pasche-grasshopper-club-zurich-1926-1865",
+      "gottenkieny-grasshopper-club-zurich-1926-1865",
+      "de-weck-grasshopper-club-zurich-1926-1865",
+      "neuenschwander-grasshopper-club-zurich-1926-1865",
+      "weiler-ii-grasshopper-club-zurich-1926-1865",
+      "de-lavallaz-grasshopper-club-zurich-1926-1865",
+      "frankenfeldt-grasshopper-club-zurich-1926-1865",
+      "trello-abegglen-iii-1865",
+      "weiler-i-grasshopper-club-zurich-1926-1865",
+      "xam-abegglen-ii-1865",
+      "tschirren-grasshopper-club-zurich-1926-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 3 April 1927, Förrlibuck Zurich, GC 3-1 Young Fellows (ht 0-0): the XI as printed. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1926/27"
+  },
+  {
+    "club": "young-fellows-zurich",
+    "players": [
+      "sedlacek-young-fellows-zurich-1926-1865",
+      "jean-haag-1865",
+      "hubeli-young-fellows-zurich-1926-1865",
+      "mazocco-young-fellows-zurich-1926-1865",
+      "gyurkovics-young-fellows-zurich-1926-1865",
+      "heinrich-young-fellows-zurich-1926-1865",
+      "hachler-young-fellows-zurich-1926-1865",
+      "winkler-young-fellows-zurich-1926-1865",
+      "leiber-young-fellows-zurich-1926-1865",
+      "muntwyler-young-fellows-zurich-1926-1865",
+      "kehrli-young-fellows-zurich-1926-1865"
+    ],
+    "notes": "R-283: Swiss Cup final 3 April 1927 lost 3-1 to Grasshopper Club Zürich: the XI as printed. XI only, not a full squad. Source: https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1926/27"
   }
 ]

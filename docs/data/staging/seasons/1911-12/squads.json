@@ -726,5 +726,117 @@
       "visconti-pro-vercelli-1911-1865"
     ],
     "notes": "R-279: Prima Categoria champions; Rosa of the club season page (no coach printed; final XI not printed) Source https://it.wikipedia.org/wiki/Società_Ginnastica_Pro_Vercelli_1911-1912"
+  },
+  {
+    "club": "racing-club-de-bruxelles",
+    "players": [
+      "roger-fischlin-1865",
+      "emile-andrieu-1865",
+      "maurice-mahy-1865",
+      "hector-raemaekers-1883",
+      "alphonse-wright-1887",
+      "camille-van-hoorden-1879",
+      "adolphe-becquevort-1891",
+      "maurice-bunyan-1894",
+      "camille-nys-1888",
+      "cyrille-bunyan-1865",
+      "rene-piron-1865"
+    ],
+    "notes": "R-283: Coupe de Belgique final 1911-12, Racing CB 1-0 RC de Gand (Cyrille Bunyan 86), Jette: the \"Titulaires\" XI. The page is inconsistent on the date (Whit Monday 1912 in the text, 1 June 1913 printed). XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1911-1912"
+  },
+  {
+    "club": "rc-de-gand",
+    "players": [
+      "maurice-colman-1865",
+      "guillaume-visser-1865",
+      "julien-de-croebele-1865",
+      "leon-demol-1865",
+      "rene-schietse-1865",
+      "albert-parmentier-1865",
+      "jean-meulders-1865",
+      "carlos-strubbe-1865",
+      "alois-de-wulf-1865",
+      "harold-austin-1865",
+      "gyselinck-rc-de-gand-1911-1865"
+    ],
+    "notes": "R-283: Coupe de Belgique final 1911-12, lost 1-0 to Racing CB: the \"Titulaires\" XI (Gyselinck by surname only). XI only, not a full squad. Source: https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1911-1912"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "eduard-bauer-1894",
+      "august-blaha-1865",
+      "fritz-brandstetter-1892",
+      "josef-brandstetter-1891",
+      "leopold-grundwald-1891",
+      "josef-hagler-1893",
+      "josef-jech-1886",
+      "josef-kaltenbrunner-1888",
+      "josef-klima-1865",
+      "josef-koceny-1865",
+      "johann-kowarik-1865",
+      "heinrich-korner-1865",
+      "heinrich-krczal-1865",
+      "richard-kuthan-1891",
+      "rudolf-kuhn-1865",
+      "franz-schediwy-1865",
+      "josef-schediwy-1876",
+      "josef-tauschinsky-1865"
+    ],
+    "notes": "R-283: The champions of the Austrian championship 1911/12 as the de.wikipedia page lists them (Die Meistermannschaft, sourced there to Austria Soccer); section leader Dionys Schönecker. Match-by-match line-ups are not printed. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1911/12"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "alajos-fritz-1885",
+      "gyula-rumbold-1887",
+      "imre-payer-1888",
+      "janos-weinber-1888",
+      "sandor-brody-1884",
+      "zoltan-blum-1892",
+      "ferenc-weisz-1885",
+      "mihaly-pataki-1893",
+      "karoly-korody-1887",
+      "imre-schlosser-1889",
+      "gaspar-borbas-1884",
+      "karoly-szeitler-1888",
+      "ferenc-manglitz-1865",
+      "gyula-ungar-1890",
+      "geza-geiser-1865",
+      "geza-halasz-1865",
+      "endre-krizsan-1891",
+      "jeno-medgyessy-1865",
+      "janos-varga-1865"
+    ],
+    "notes": "R-283: The champions of the 1911-12 Hungarian championship as the hu.wikipedia season page lists the players (squad paragraph plus the \"also played\" clause where printed). Source: https://hu.wikipedia.org/wiki/1911%E2%80%931912-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "lajos-banyai-1888",
+      "gyula-biro-1890",
+      "ferenc-csudor-1886",
+      "laszlo-domonkos-1887",
+      "leo-ellinger-1865",
+      "odon-holits-1886",
+      "gyula-kertesz-i-1888",
+      "vilmos-kertesz-1890",
+      "adolf-kertesz-1892",
+      "miksa-knapp-1890",
+      "jeno-konrad-1894",
+      "izidor-kurschner-1885",
+      "joe-lane-1865",
+      "jozsef-molnar-1865",
+      "bela-racz-1893",
+      "erno-rooz-i-1865",
+      "bela-sebestyen-i-1865",
+      "gyula-sebestyen-1890",
+      "karoly-szanto-1865",
+      "imre-taussig-1894",
+      "antal-vago-1891",
+      "gyula-weisz-1865",
+      "ferenc-zsigo-1865"
+    ],
+    "notes": "R-283: The runners-up of the 1911-12 Hungarian championship as the hu.wikipedia season page lists the players. Source: https://hu.wikipedia.org/wiki/1911%E2%80%931912-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
   }
 ]
