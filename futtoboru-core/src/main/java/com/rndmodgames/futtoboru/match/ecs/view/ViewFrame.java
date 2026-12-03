@@ -67,6 +67,7 @@ public final class ViewFrame implements FrameContext {
     private boolean cupClimax;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
+    private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
@@ -106,6 +107,11 @@ public final class ViewFrame implements FrameContext {
     @Override
     public double frameSeconds() {
         return frameSeconds;
+    }
+
+    /** FUT-03 D-06: the ball trail and squash state (view only). */
+    public BallAids ballAids() {
+        return ballAids;
     }
 
     @Override

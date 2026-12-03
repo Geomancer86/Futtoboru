@@ -102,6 +102,7 @@ public class SettingsScreen implements Screen {
     static final String TEXT_SIZE = "text_size";
     static final String HIGH_CONTRAST = "high_contrast";
     static final String COLOUR_BLIND = "colour_blind_safe";
+    static final String LARGE_BALL = "large_ball";
     static final String MATCH_ENGINE = "match_engine";
     /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
     static final String SHOW_FIGURES = "show_figures";
@@ -257,6 +258,7 @@ public class SettingsScreen implements Screen {
         model.add(TAB_ACCESS, TEXT_SIZE, AccessOptions.NORMAL, AccessOptions.textSize());
         model.add(TAB_ACCESS, HIGH_CONTRAST, Boolean.toString(false), Boolean.toString(AccessOptions.highContrast()));
         model.add(TAB_ACCESS, COLOUR_BLIND, Boolean.toString(false), Boolean.toString(AccessOptions.colourBlindSafe()));
+        model.add(TAB_ACCESS, LARGE_BALL, Boolean.toString(false), Boolean.toString(AccessOptions.largeBall()));
         model.add(TAB_ACCESS, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
         model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
@@ -450,6 +452,7 @@ public class SettingsScreen implements Screen {
         row(pane, TEXT_SIZE, text("text_size"), size, text("text_size_help"));
         row(pane, HIGH_CONTRAST, text("high_contrast"), toggle(HIGH_CONTRAST), text("high_contrast_help"));
         row(pane, COLOUR_BLIND, text("colour_blind_safe"), toggle(COLOUR_BLIND), text("colour_blind_safe_help"));
+        row(pane, LARGE_BALL, text("large_ball"), toggle(LARGE_BALL), text("large_ball_help"));
         row(pane, REDUCE_MOTION, text("reduce_motion"), toggle(REDUCE_MOTION), text("reduce_motion_help"));
     }
 
@@ -591,6 +594,8 @@ public class SettingsScreen implements Screen {
         matchSwitch(pane, MatchGraphics.WEATHER, "settings_match_gfx_weather");
         matchSwitch(pane, MatchGraphics.SHADOWS, "settings_match_gfx_shadows");
         matchSwitch(pane, MatchGraphics.MARKS, "settings_match_gfx_marks");
+        matchSwitch(pane, MatchGraphics.BALL_AIDS, "settings_match_gfx_ball_aids");
+        matchSwitch(pane, MatchGraphics.CARRIER_RING, "settings_match_gfx_carrier_ring");
         matchSwitch(pane, MatchGraphics.GROUND, "settings_match_gfx_ground");
         matchSwitch(pane, MatchGraphics.SHAKE, "settings_match_gfx_shake");
 
@@ -843,6 +848,9 @@ public class SettingsScreen implements Screen {
             break;
         case COLOUR_BLIND:
             game.preferences.updateColourBlindSafe(Boolean.parseBoolean(value));
+            break;
+        case LARGE_BALL:
+            game.preferences.updateLargeBall(Boolean.parseBoolean(value));
             break;
         case REDUCE_MOTION:
             game.preferences.updateReducedMotion(Boolean.parseBoolean(value));

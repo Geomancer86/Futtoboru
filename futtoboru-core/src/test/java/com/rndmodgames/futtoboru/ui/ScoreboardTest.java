@@ -81,8 +81,7 @@ class ScoreboardTest {
     }
 
     private static boolean far(Color a, Color b) {
-        return com.rndmodgames.futtoboru.match.ecs.view.KitColours.distance(Color.rgb888(a),
-                Color.rgb888(b)) >= com.rndmodgames.futtoboru.match.ecs.view.KitColours.CLASH_DISTANCE;
+        return !com.rndmodgames.futtoboru.match.ecs.view.KitColours.clash(Color.rgb888(a), Color.rgb888(b));
     }
 
     @Test

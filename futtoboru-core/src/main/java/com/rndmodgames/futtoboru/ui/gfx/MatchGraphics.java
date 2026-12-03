@@ -28,9 +28,13 @@ public final class MatchGraphics {
     public static final String SHADOWS = "gfx_shadows";
     public static final String MARKS = "gfx_marks";
     public static final String GROUND = "gfx_ground";
+    /** FUT-03 D-06: ball rim, trail, bounce squash and drop line; D-04: the ring under the ball carrier */
+    public static final String BALL_AIDS = "gfx_ball_aids";
+    public static final String CARRIER_RING = "gfx_carrier_ring";
     public static final String SHAKE = "gfx_shake";
 
-    public static final List<String> SWITCHES = List.of(CROWD, WEATHER, SHADOWS, MARKS, GROUND, SHAKE);
+    public static final List<String> SWITCHES = List.of(CROWD, WEATHER, SHADOWS, MARKS, GROUND, SHAKE, BALL_AIDS,
+            CARRIER_RING);
     public static final List<String> QUALITY_CHOICES = List.of(AUTO, GraphicsQuality.LOW, GraphicsQuality.MEDIUM,
             GraphicsQuality.HIGH);
     public static final List<String> CAMERA_CHOICES = List.of(CLOSE, WIDE);
@@ -59,6 +63,10 @@ public final class MatchGraphics {
             return List.of("touchline", "skyline", "smoke");
         case SHAKE:
             return List.of("camera_fx");
+        case BALL_AIDS:
+            return List.of("ball_aids");
+        case CARRIER_RING:
+            return List.of("carrier_ring");
         default:
             throw new IllegalArgumentException("not a match graphics switch: " + switchId);
         }
