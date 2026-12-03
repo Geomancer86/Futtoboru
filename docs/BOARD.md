@@ -10,8 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | FIN-OD [resumed 3 Dec from WIP 6277c759]: overdraft with Bank Rate (club in debt pays interest following Bank Rate, Baring crisis 1890; letters + why line; AI clubs same), ERA_ECONOMY_MONEY §7 (a) | WORKSTATION | `ws/FIN-OD` | 2026-12-03 |
-| FIX-HEADLESS (D31): Jenkins DEV #331-#333 StatPanelsLayoutTest 'Headless application did not finish create() in 60 s' in BaseTest.preload (passes alone locally in 1.4 s: order-dependent hang); find + fix in the shared test base | WORKSTATION | `ws/FIX-HEADLESS` | 2026-12-03 |
-| E06-PLUMB (FUT-03 card 1, given to WS): MatchSimulator switch to ECS behind the existing setting, new-career ECS default (off until producer flips), save fixture per tag, instant result kept as fallback | WORKSTATION | `ws/E06-PLUMB` | 2026-12-03 |
 | ECS-PARITY (FUT-03 card 2): match report, ticker and stored stats read ECS counts (consumer side; prep MATCH-06/STAT-01) | WORKSTATION | `ws/ECS-PARITY` | 2026-12-03 |
 | E19-SOAK (FUT-03 card 4): seeded whole-season soak on ECS, timing + outcome checks (Jenkins-only tag) | WORKSTATION | `ws/E19-SOAK` | 2026-12-03 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
