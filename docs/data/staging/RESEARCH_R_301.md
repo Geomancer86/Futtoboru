@@ -32,3 +32,9 @@ Model: Sonnet. Sources through the fetch tool only: en.wikipedia.org (league sea
 1. Scottish clubs in Europe 2014-18 (Rangers 2016-18, Hearts, Aberdeen, Hibernian, Motherwell, Inverness qualifiers) and Celtic's 2016-18 qualifying rounds from the UEFA qualifying-round pages (not the season pages).
 2. Wales/NI/RoI results lists under the 2010s title (try the national team's "results" pages by year), the RoI v Bosnia play-off, Euro 2016 qualifying match XIs, and the finalists' squads with Wikidata births for the Scottish cup final men.
 3. Welsh and Irish clubs in Europe 2014-18 (The New Saints, Bala, Connah's Quay, Linfield, Crusaders, Cork City, Shamrock Rovers) from the UEFA qualifying-round pages.
+
+## Fold (R-301, 2026-12-03)
+- `incoming/R-301/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
