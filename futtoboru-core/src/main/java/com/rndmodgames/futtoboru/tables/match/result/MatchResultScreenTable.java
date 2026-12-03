@@ -824,6 +824,7 @@ public class MatchResultScreenTable extends VisTable {
     /** PT-C02b: "Preston North End: three men out of their places; a tired eleven" per side, then the men hurt. */
     private VisTable whyTable(Match match, Club homeClub, Club awayClub) {
         VisTable table = new VisTable();
+        table.setName("result-why");
         table.top().left();
         boolean any = false;
         any |= addWhy(table, homeClub, match.getHomeWhy());
