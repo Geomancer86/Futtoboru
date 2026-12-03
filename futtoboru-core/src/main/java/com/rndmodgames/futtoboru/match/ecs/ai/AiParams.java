@@ -90,6 +90,50 @@ public final class AiParams {
      */
     public double keeperLongRushMinM = 22, keeperLongRushMaxM = 32, keeperLongBallMps = 6;
 
+    // ---- B-06H stage 3: GOAP short plans (MATCH_AI_HYBRID 6; placeholder under D30, CAL-C tunes) -----------------
+    /** GOAP on: the 3-4 men nearest the ball plan short moves. Off: the stage 2 match (no plans, no planner calls). */
+    public boolean plans = true;
+    /** Men of a side who may plan: the man on the ball and his mates up to this time-to-ball rank (0 = only him). */
+    public int planMaxRank = 2;
+    /** The current plan step adds this to the matching on-ball option (utility still decides). */
+    public double planBonus = 0.3;
+    /** A step that has not come off in this long drops the plan, s. */
+    public double planStepMaxS = 1.5;
+    /** At a review, a plan whose bonused option scores below this (bonus excluded) is dropped. */
+    public double planFloorU = 0.05;
+    /** A plan partner's slot on the plan board expires after this long, s. */
+    public double planBoardS = 4.0;
+    /** Symbols: pressure (0..1) at or above this is UNDER_PRESSURE; SPACE_AHEAD with no opponent within this, m. */
+    public double planPressure = 0.6, planSpaceAheadM = 7;
+    /** A mate open for a short ball: within this, m, and no opponent within planOpenM of him. */
+    public double planShortM = 22, planOpenM = 4;
+    /** IN_CHANNEL: this far from touch (m) or less, in the opponents' half; NEAR_BYLINE: within this of the goal line, m. */
+    public double planChannelM = 18, planBylineM = 14;
+    /** CUTBACK_MATE: a mate behind the ball's line within this of the penalty spot, m; CROSS_TARGET: a mate in the box. */
+    public double planCutbackM = 14;
+    /** A pass in flight toward a man is BALL_COMING for him within this, m. */
+    public double planBallComingM = 25;
+    /** The one-two runner sets off for this long after his pass (a run like a run in behind), s. */
+    public double planRunS = 1.5;
+
+    // ---- B-06H Football sense (MATCH_AI_HYBRID 7, IQ-07 to IQ-11; placeholder under D30) ---------------------------
+    /** Football sense on: effective sense scales noise, reactions, options seen, duty, reviews and plan depth. */
+    public boolean sense = true;
+    /** Concentration lost with fatigue in the effective sense ({@code concentrationLoss}). */
+    public double senseConcentrationLoss = 0.5;
+    /** Band edges of effective sense: low below senseLow, high from senseHigh. */
+    public double senseLow = 0.35, senseHigh = 0.70;
+    /** Extra reaction ticks (30 Hz reference) at most; the perception ring grows by this. */
+    public int senseMaxExtraTicks = 5;
+    /** Ball-watching: role targets pulled toward the ball by {@code (1 - adherence) * senseBallPull}. */
+    public double senseBallPull = 0.3;
+    /** Era simplicity: utility added to the dribble, the clear and the long lofted kick by {@code (1 - sense) * this * eraSimplicity}. */
+    public double senseSimplicity = 0.25;
+    /** The season's era factor on simplicity (1.0 in 1888; the E-02 era table lowers it later). */
+    public double eraSimplicity = 1.0;
+    /** A plan partner needs at least this effective sense (mid). */
+    public double partnerMinSense = 0.35;
+
     // ---- shape -----------------------------------------------------------------------------------------------------
 
     /** How far the block follows the ball along the pitch, share of the ball's position (attacking / defending). */
@@ -358,6 +402,13 @@ public final class AiParams {
         req(trees != null && spotReachedM > 0 && mateFreeM >= 0 && retreatMarginM >= 0 && keeperChargeM >= 0
                 && keeperSpaceM >= 0 && penaltyKeeperOutM >= 0 && penaltyKeeperOutM <= 6 * 0.9144
                 && keeperLongRushMinM >= 0 && keeperLongRushMaxM >= keeperLongRushMinM && keeperLongBallMps >= 0, "stage 2 trees");
+        req(planMaxRank >= 0 && planMaxRank <= 10 && planBonus >= 0 && planStepMaxS > 0 && planBoardS > 0
+                && planPressure >= 0 && planSpaceAheadM >= 0 && planShortM > 0 && planOpenM >= 0 && planChannelM >= 0
+                && planBylineM >= 0 && planCutbackM >= 0 && planBallComingM >= 0 && planRunS >= 0, "stage 3 plans");
+        req(senseConcentrationLoss >= 0 && senseConcentrationLoss <= 1 && senseLow >= 0 && senseHigh >= senseLow
+                && senseHigh <= 1 && senseMaxExtraTicks >= 0 && senseMaxExtraTicks <= 15 && senseBallPull >= 0
+                && senseBallPull <= 1 && senseSimplicity >= 0 && eraSimplicity >= 0 && partnerMinSense >= 0,
+                "football sense");
         req(perceptionNoiseGain >= 0 && concentrationNoiseGain >= 0 && concentrationFatigueLoss >= 0
                 && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
                 && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0

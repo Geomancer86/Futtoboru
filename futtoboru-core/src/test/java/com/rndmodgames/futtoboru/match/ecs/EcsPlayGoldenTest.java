@@ -54,6 +54,9 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * all five matches move. No tuning.
  * Re-pinned by AI-S2 (FUT-03 B-06H stage 2, ecs-0.31): behaviour trees for the restarts and the 1888 keeper (B-12,
  * B-13; the tree cursor hashed on the brain); all five matches move. No tuning.
+ * Re-pinned by AI-S3 (FUT-03 B-06H stage 3, ecs-0.32): GOAP short plans (plan on the brain, plan board on the team
+ * phase), Football sense in the engine (skill sense and condition hashed; noise, late reactions, options seen, duty,
+ * reviews); all five matches move (dry m1 now 2-0, gale 2-0, unwatched dry 4-3). No tuning.
  * Re-pinned by CAL-MEN2 (FUT-03 CAL pass, ecs-0.30): worst keeper dive reach 0.10 to 0.22 m and trip appeal 0.2 to
  * 0.17 in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN1 (FUT-03 CAL pass, ecs-0.28): trip/push appeals 0.2/0.1, dribbleSpaceM 4.7 and awayNoiseGain
@@ -67,11 +70,11 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0x50873013751f17eaL;
-    static final long GOLDEN_PLAY_RAIN = 0x9c22151952832f28L;
+    static final long GOLDEN_PLAY_DRY = 0x4599d636af56780fL;
+    static final long GOLDEN_PLAY_RAIN = 0x2edb3ae7db383c29L;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x4dc2648ade164730L;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x44f4d2ba3f8fba83L;
+    static final long GOLDEN_UNWATCHED_DRY = 0x95910c943e10c63eL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x7142322e91d14d58L;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
@@ -106,7 +109,7 @@ class EcsPlayGoldenTest {
      * ECS-WIND (ecs-0.19): a gale down the ground, the home captain winning the toss and taking it at his back first.
      * DRY and RAIN above are still days with the engine's own coin, so ECS-WIND left them as they were.
      */
-    static final long GOLDEN_PLAY_GALE = 0xe07b2852891efe81L;
+    static final long GOLDEN_PLAY_GALE = 0x8c8f169a93e3b2e8L;
 
     @Test
     void aGaleIsDeterministicAndPinnedByAGoldenHash() {

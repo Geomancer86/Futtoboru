@@ -189,7 +189,7 @@ class ActionDrillTest {
      * Two minutes of the drill in rain. Same rule as BallPhysicsTest.GOLDEN: identical on every machine; update only
      * in a PR that changes action, ball or body physics on purpose (and bump EcsMatchEngine.ENGINE_VERSION).
      */
-    static final long GOLDEN_DRILL = 0xeec9db9f0d48e295L; // ENG-MEN2 (ecs-0.29): B-14 skill shares, set-piece tag, previous touch hashed; A-07 shared ranking; B-07 steering
+    static final long GOLDEN_DRILL = 0x12825fbfecbd3a15L; // AI-S3 (ecs-0.32): skill sense and kick-off condition hashed
 
     @Test
     void drillIsDeterministicAndPinnedByAGoldenHash() {

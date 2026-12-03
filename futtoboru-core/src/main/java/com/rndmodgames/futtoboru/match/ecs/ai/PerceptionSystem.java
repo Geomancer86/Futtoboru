@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
@@ -47,6 +48,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private final int thinks;
     private final int reaction;
     private final int history;
+    /** B-06H IQ-08: the most extra reaction ticks Football sense adds (at this tick rate), 0 with sense off. */
+    private final int maxExtra;
 
     /** A-09: the perceivers' shared roster slice (Decision reads the same one). */
     private MatchRoster.Slice players;
@@ -74,7 +77,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         this.think = world.params().thinkEveryTicks;
         this.thinks = world.params().thinksPerCycle;
         this.reaction = world.params().ticks(p.reactionTicks); // E-19d: the same reaction time at any tick rate
-        this.history = reaction + 1;
+        this.maxExtra = p.sense ? world.params().ticks(p.senseMaxExtraTicks) : 0;
+        this.history = reaction + maxExtra + 1; // IQ-08: the ring grows to reaction + maxExtra + 1
         this.pastBall = new double[history][6];
     }
 
@@ -137,9 +141,22 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             BodyComponent me = body[i];
             SkillComponent sk = skill[i];
             AthleteComponent ath = athlete[i];
-            double scale = p.perceptionScale(sk.perception, sk.concentration, ath != null ? ath.reserve : 1);
-            perception[i].refresh(p, i, past[from], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back,
-                    pastBall[from], scale);
+            double reserve = ath != null ? ath.reserve : 1;
+            double scale = p.perceptionScale(sk.perception, sk.concentration, reserve);
+            int at2 = from;
+            long back2 = back;
+            if (p.sense) {
+                // B-06H IQ-07/IQ-08: Football sense scales his noise and adds late reactions, worse when tired
+                double eff = Sense.effective(sk.sense, reserve, sk.condition, sk.concentration,
+                        p.senseConcentrationLoss);
+                scale *= Sense.noise(eff);
+                int extra = world.params().ticks(Sense.extraReactionTicks(eff, Sense.fatigue(reserve, sk.condition),
+                        sk.concentration, p.senseMaxExtraTicks));
+                back2 = Math.min(reaction + Math.min(extra, maxExtra), recorded - 1);
+                at2 = (int) ((tick - back2) % history);
+            }
+            perception[i].refresh(p, i, past[at2], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back2,
+                    pastBall[at2], scale);
         }
     }
 

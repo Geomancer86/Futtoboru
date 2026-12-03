@@ -247,7 +247,7 @@ class MatchWorldTest {
      * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
      * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x417059572333e0faL; // AI-S2 (ecs-0.31): behaviour-tree cursor hashed on the brain; restart trees, 1888 keeper
+    static final long GOLDEN_SHORT_PLAY = 0x9fa785a50af9624eL; // AI-S3 (ecs-0.32): GOAP plans (brain, plan board) and Football sense (skill) hashed
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

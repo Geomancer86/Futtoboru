@@ -318,6 +318,18 @@ plan is dropped when: possession is lost, the partner leaves the board or the fi
 support-spot grid instead of raw positions, and `RECEIVE` partners run to the chosen spot. Dribbling sides keep their
 backers-up and use one spot.
 
+**Shipped (AI-S3, `ecs-0.32`).** `match/ecs/ai/plan/` (`Planner`: node pool 128, heap by (f, g, insertion), closed
+table 256 with a generation stamp, depth <= 3; `FootballActions`: symbols, the 11 actions, plan masks from the
+profiles' `plans`; `PlanBoard` on `TeamPhaseComponent`: 2 slots, the token, counters) and `ai/PlanRole` (sensing,
+scheduler, bonus, invalidation). As built: the goal `CHANCE` is also set by a pass to feet facing upfield and by a
+returned one-two; `SHOOT` is never planned (the shot is utility's and breaks a plan); only plans of 2-3 steps are kept
+(a one-step plan is utility's own pick); planners are the man on the ball or the ball coming to him, rank <=
+`planMaxRank` (2); a man with no plan re-plans at his review period; a partner (`RECEIVE`) runs to his spot
+(`planTx/planTy`), the one-two giver to the space 12 m ahead for `planRunS`. Counters `PlanBoard.plans` (planner runs),
+`made`, `madeBy[]`, `done[]` (hashed); the bench prints planner runs a match. B-09 has not landed: S3-07 (support
+spots feeding the symbols) is open; the symbols read raw believed positions. Numbers in `AiParams` (stage 3 and sense
+blocks) are placeholders for CAL-C.
+
 ## 7. Football sense in the engine
 
 `SkillComponent.sense` is the attribute on the unit scale (same `unit` mapping as the other skills, 3..23 -> 0..1).
@@ -353,6 +365,15 @@ senseEff   = sense * focus
 
 Sense never changes the physics of a kick or a touch: technique still does that. It changes what he sees, when, and
 what he chooses.
+
+**Shipped (AI-S3, `ecs-0.32`).** IQ-06: `footballIq` is the twentieth `Traits` rating (`AthleteInputs.footballIq()`,
+`SkillComponent.sense`, hashed with the kick-off `condition`); the adapter reads `Player.footballIq` or derives it;
+engine snapshot `S4:` (an `S3:` snapshot derives it from its saved perception, positioning, teamwork, concentration).
+IQ-07 noise multiplier as built: 1.5 at 0, 1.0 at 0.5 (the average man reads as before), 0.75 at 1, linear each side.
+IQ-08 extra ticks round half down (+1 for the fresh average man). IQ-09 options seen in `OnBallRole.markSeen`; era
+simplicity on dribble, clear and lofted passes over 30 m (`eraSimplicity` 1.0 until the E-02 era table). IQ-10 ball pull
+in `OffBallRole.defend`; reviews gate changes between `MARK`, `SHAPE` and `RECOVER` only. IQ-11 depth 0/2/3 and
+`partnerMinSense`. `AiParams.sense` / `AiParams.plans` switch each part off.
 
 ## 8. Determinism
 

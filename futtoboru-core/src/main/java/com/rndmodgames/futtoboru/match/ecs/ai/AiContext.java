@@ -114,6 +114,14 @@ final class AiContext {
     double onside;
     /** Team-mates quicker to the ball than player i ({@link AiReading#ranking}). */
     int rank;
+    /**
+     * B-06H Football sense of player i this think ({@link #sense}): effective sense (0..1) and band (0 low, 1 mid,
+     * 2 high). With sense off: his rating and the high band (every option seen, depth 3).
+     */
+    double senseEff = 0.5;
+    int senseBand = 2;
+    /** B-06H stage 3: the GOAP plans (set by the decision system). */
+    PlanRole plans;
 
     AiContext(MatchWorld world, PitchGeometry pitch) {
         this.world = world;
@@ -181,6 +189,19 @@ final class AiContext {
             brain[i].profile = slot == TeamTacticsComponent.NO_SLOT ? -1
                     : brains.indexOf(tc.shape.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
         }
+    }
+
+    /** B-06H IQ-07: player i's effective Football sense and band for this think, into {@link #senseEff}. */
+    void sense(int i) {
+        SkillComponent sk = skill[i];
+        if (!p.sense) {
+            senseEff = sk.sense;
+            senseBand = 2;
+            return;
+        }
+        senseEff = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.effective(sk.sense, athlete[i].reserve,
+                sk.condition, sk.concentration, p.senseConcentrationLoss);
+        senseBand = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.band(senseEff, p.senseLow, p.senseHigh);
     }
 
     long secondsToTicks(double s) {

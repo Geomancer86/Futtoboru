@@ -50,6 +50,13 @@ final class OnBallRole {
     private double shotY, shotZ, shotPower;
     // B-03: the weight (power) of the last pass raced
     private double passPower = 0.5;
+    // B-06H IQ-09: the pass options he sees this think (scratch, no allocation)
+    private boolean[] seen = new boolean[0];
+    private int[] cand = new int[0];
+    private double[] candKey = new double[0];
+    private double[] candDist = new double[0];
+    /** S3-04: the best raw score (no whim, no bonus) of an option his plan step bonuses this think, -1 none. */
+    private double stepU;
 
     /**
      * B-05: the touch directions, as turns from the way to goal: the half circle in steps of 22.5 degrees and straight
@@ -270,6 +277,11 @@ final class OnBallRole {
         BrainComponent brain = c.brain[i];
         double stick = t.stick;
         double shotU = -1;
+        stepU = -1;
+        PlanRole plans = c.plans;
+        // B-06H IQ-09: a man of low or mid Football sense sees only his first few pass options; era simplicity
+        boolean capped = markSeen(i, pressure);
+        double simple = p.sense ? (1 - c.senseEff) * p.senseSimplicity * p.eraSimplicity : 0;
 
         // shoot
         double wShot = rnd.nextDouble() * p.whim;
@@ -302,6 +314,9 @@ final class OnBallRole {
             if (sj == 0 && pressure < 0.7) {
                 continue; // back to the keeper only in trouble
             }
+            if (capped && !seen[j]) {
+                continue; // IQ-09: he does not see this man
+            }
             double mx = pc.x(j) + pc.vx(j) * 0.6;
             double my = pc.y(j) + pc.vy(j) * 0.6;
             double dp = AiGeometry.dist(bx, by, mx, my);
@@ -327,10 +342,14 @@ final class OnBallRole {
             if (c.index[j] == giver) {
                 u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
             }
-            consider(u + wGround + stickJ, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
+            double pb = plans.bonus(i, ActionIntent.PASS, j, true, 0, 0); // S3-04: the plan's pass
+            if (pb > 0 && u > stepU) {
+                stepU = u;
+            }
+            consider(u + wGround + stickJ + pb, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
             if (dp > 15) {
                 double ul = p.wLoft * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
-                        * (believedOnside ? 1 : p.offsidePassFactor);
+                        * (believedOnside ? 1 : p.offsidePassFactor) + (dp > 30 ? simple : 0);
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
             // through ball: into the path of a man running in behind who is onside as the passer sees him
@@ -345,7 +364,10 @@ final class OnBallRole {
                             * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8)
                             * laneT * tech
                             * (dl <= shortM ? 1 : shortM / dl);
-                    consider(ut + wGround + stickJ, ActionIntent.PASS, j, lx, ly, 0, passPower);
+                    if (pb > 0 && ut > stepU) {
+                        stepU = ut;
+                    }
+                    consider(ut + wGround + stickJ + pb, ActionIntent.PASS, j, lx, ly, 0, passPower);
                 }
             }
         }
@@ -355,18 +377,22 @@ final class OnBallRole {
         if (fwd > hl - 28 && Math.abs(by) > 15) {
             int inBox = attackersNear(i, gx - s * 9, 0, 12);
             double u = p.wCross * t.uCross * (0.5 + 0.5 * sk.technique) * (inBox > 0 ? 1 : 0.3);
-            consider(u + wCross + sticky(brain, stick, ActionIntent.CROSS, -1), ActionIntent.CROSS, -1, gx - s * 7, by > 0 ? -2 : 2, 1.7, 0.5);
+            double cb = plans.bonus(i, ActionIntent.CROSS, -1, false, 0, 0); // S3-05: the channel run's cross
+            if (cb > 0 && u > stepU) {
+                stepU = u;
+            }
+            consider(u + wCross + cb + sticky(brain, stick, ActionIntent.CROSS, -1), ActionIntent.CROSS, -1, gx - s * 7, by > 0 ? -2 : 2, 1.7, 0.5);
         }
 
         // clear from the own third
         double wClear = rnd.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
-            double u = p.wClear * t.uClear * (0.25 + pressure);
+            double u = p.wClear * t.uClear * (0.25 + pressure) + simple;
             consider(u + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1), ActionIntent.CLEAR, -1, c.clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
             // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
             // (it did from the other half, and rolled dead: ~57 goal kicks a match)
-            consider(0.35 * pressure * t.uClear + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
+            consider(0.35 * pressure * t.uClear + simple + wClear + sticky(brain, stick, ActionIntent.CLEAR, -1),
                     ActionIntent.CLEAR, -1, c.clearX(bx + s * 40, s), c.clampY(by), 0, 1);
         }
 
@@ -429,11 +455,15 @@ final class OnBallRole {
         }
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
         double u = p.wDribble * t.uDribble * dStyle * (0.35 + 0.65 * sk.dribbling) * (0.25 + 0.75 * bestV)
-                * (1 - p.dribblePressurePenalty * pressure);
+                * (1 - p.dribblePressurePenalty * pressure) + simple;
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;
-        consider(u + wDribble + dStick, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
+        double db = plans.bonus(i, ActionIntent.DRIBBLE_TOUCH, -1, false, ddx, ddy); // S3-05: turn, carry
+        if (db > 0 && u > stepU) {
+            stepU = u;
+        }
+        consider(u + wDribble + dStick + db, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
 
         // S1-06 dribble commitment: a chosen dribble holds (the whims above were all drawn, their result unused)
         long tick = c.world.tickCount();
@@ -448,6 +478,7 @@ final class OnBallRole {
             bestPower = dPower;
         }
         brain.choose(bestIntent, bestMate, ddx, ddy, pressure, tick);
+        plans.played(i, bestIntent, bestMate, stepU, tick); // S3-04: a step that came off, the shot, the review
 
         ac.set(bestIntent, bestX, bestY, bestZ, bestPower, c.armTicks);
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
@@ -566,6 +597,58 @@ final class OnBallRole {
             }
         }
         return best;
+    }
+
+    /**
+     * B-06H IQ-09: marks in {@link #seen} the first N pass candidates of player i (N by his Football sense band:
+     * 2 low, 4 mid, all high), ordered by the angle off his facing (dot product, no trig), then distance, then index.
+     * Candidates are the mates the pass loop would score (the keeper only under pressure). False when he sees all.
+     */
+    private boolean markSeen(int i, double pressure) {
+        if (!p.sense) {
+            return false;
+        }
+        int cap = com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.optionsSeen(c.senseBand);
+        int n = c.cached;
+        if (seen.length < n) {
+            seen = new boolean[n];
+            cand = new int[n];
+            candKey = new double[n];
+            candDist = new double[n];
+        }
+        BodyComponent b = c.body[i];
+        PerceptionComponent pc = c.perception[i];
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        int m = 0;
+        for (int j = 0; j < n; j++) {
+            seen[j] = false;
+            if (j == i || c.side[j] != c.side[i] || !c.onField(j)
+                    || tc.slotOf[c.body[j].slot] == 0 && pressure < 0.7) {
+                continue;
+            }
+            double dx = pc.x(j) - b.x;
+            double dy = pc.y(j) - b.y;
+            double d = Math.sqrt(dx * dx + dy * dy) + 1e-9;
+            double key = (dx * b.fx + dy * b.fy) / d;
+            // insertion by (key desc, distance asc, index asc)
+            int k = m++;
+            while (k > 0 && (candKey[k - 1] < key || candKey[k - 1] == key && candDist[k - 1] > d)) {
+                cand[k] = cand[k - 1];
+                candKey[k] = candKey[k - 1];
+                candDist[k] = candDist[k - 1];
+                k--;
+            }
+            cand[k] = j;
+            candKey[k] = key;
+            candDist[k] = d;
+        }
+        if (m <= cap) {
+            return false;
+        }
+        for (int k = 0; k < cap; k++) {
+            seen[cand[k]] = true;
+        }
+        return true;
     }
 
     /** S1-06: the stick bonus when this option (not a dribble) is his current choice, else 0. */

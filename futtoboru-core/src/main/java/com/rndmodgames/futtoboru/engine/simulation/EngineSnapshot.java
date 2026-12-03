@@ -16,19 +16,26 @@ import com.rndmodgames.futtoboru.match.ecs.body.Traits;
  * F-07b: the exact inputs the ECS engine was built from for one match, compact, so "watch again" does not depend on
  * the players' ratings of today. Saved on the match as {@code "S3:" + Base64} (about 1 KB of data): the crowd
  * size, then per side the shape, the style and eleven athletes (position, 32 ratings in 1/8 steps, age, condition
- * in 1/100, shin pads). B-04 added tackling and concentration (S2); B-14 the nineteen {@link Traits} (S3). An S1 or
- * S2 snapshot is still read, the missing ratings average. The ratings are quantised BEFORE the match is played, so
+ * in 1/100, shin pads). B-04 added tackling and concentration (S2); B-14 the nineteen {@link Traits} (S3); B-06H
+ * IQ-06 Football sense, the twentieth trait (S4). An S1 or S2 snapshot is still read, the missing ratings average;
+ * an S3 snapshot derives Football sense from its perception, positioning, teamwork and concentration (no dice, as the
+ * game does for a player without a sourced value). The ratings are quantised BEFORE the match is played, so
  * the played match and its replay read the same numbers.
  */
 final class EngineSnapshot {
 
-    static final String PREFIX = "S3:";
+    static final String PREFIX = "S4:";
+    /** The B-14 format (nineteen traits, no Football sense: derived). */
+    static final String PREFIX_V3 = "S3:";
     /** The B-04 format (no B-14 traits: read as average). */
     static final String PREFIX_V2 = "S2:";
     /** The F-07b format before B-04 (no tackling, no concentration, no traits: read as average). */
     static final String PREFIX_V1 = "S1:";
     private static final int RATINGS_V2 = 13;
     private static final int RATINGS = RATINGS_V2 + Traits.COUNT;
+    private static final int RATINGS_V3 = RATINGS - 1;
+    /** Index of Football sense in the ratings (the last trait). */
+    private static final int IQ = RATINGS - 1;
     private static final int RATINGS_V1 = 11;
 
     /** The decoded snapshot. */
@@ -49,10 +56,12 @@ final class EngineSnapshot {
 
     /** The snapshot, or null when the text is not a snapshot this version reads. */
     static Decoded decode(String text) {
-        if (text == null || !(text.startsWith(PREFIX) || text.startsWith(PREFIX_V2) || text.startsWith(PREFIX_V1))) {
+        if (text == null || !(text.startsWith(PREFIX) || text.startsWith(PREFIX_V3) || text.startsWith(PREFIX_V2)
+                || text.startsWith(PREFIX_V1))) {
             return null;
         }
-        int ratings = text.startsWith(PREFIX) ? RATINGS : text.startsWith(PREFIX_V2) ? RATINGS_V2 : RATINGS_V1;
+        int ratings = text.startsWith(PREFIX) ? RATINGS : text.startsWith(PREFIX_V3) ? RATINGS_V3
+                : text.startsWith(PREFIX_V2) ? RATINGS_V2 : RATINGS_V1;
         try {
             ByteBuffer b = ByteBuffer.wrap(Base64.getDecoder().decode(text.substring(PREFIX.length())));
             if (b.remaining() != 4 + 2 * sideBytes(ratings)) {
@@ -72,6 +81,9 @@ final class EngineSnapshot {
                     for (int k = 0; k < ratings; k++) {
                         r[k] = (b.get() & 0xFF) / 8.0;
                     }
+                    if (ratings == RATINGS_V3) {
+                        r[IQ] = derivedIq(r);
+                    }
                     double age = b.get() & 0xFF;
                     double condition = (b.get() & 0xFF) / 100.0;
                     int pads = b.get();
@@ -85,6 +97,16 @@ final class EngineSnapshot {
         } catch (RuntimeException e) {
             return null;
         }
+    }
+
+    /**
+     * Football sense of an S3 snapshot's athlete from his saved perception, positioning, teamwork and concentration
+     * ({@code PlayerAttributeGenerator.deriveFootballIq}, whole numbers).
+     */
+    static double derivedIq(double[] r) {
+        int t = RATINGS_V2;
+        return com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator.deriveFootballIq(
+                (float) r[t + 4], (float) r[t + 5], (float) r[t + 6], (float) r[12]);
     }
 
     /** Bytes of one side: shape, style and eleven athletes (position, the ratings, age, condition, pads). */
