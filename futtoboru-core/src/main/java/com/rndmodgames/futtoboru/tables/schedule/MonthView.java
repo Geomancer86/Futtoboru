@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.engine.temporal.Postponements;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -195,7 +196,7 @@ final class MonthView {
         String line = FriendlyArranger.fill(text("calendar_fixture"), text(kindKey(entry.kind())), side(entry),
                 opponent(entry));
         return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
-                : line + " - " + text(state(entry.match()));
+                : line + " - " + stateText(entry.match());
     }
 
     private static String side(CalendarData.Entry entry) {
@@ -210,8 +211,22 @@ final class MonthView {
         if (Boolean.TRUE.equals(match.getIsPlayed())) {
             return "schedule_played";
         }
+        if (match.getPostponedFrom() != null) {
+            return "schedule_rearranged"; // POST-01: a frozen or flooded ground put it off
+        }
         return Boolean.TRUE.equals(match.getIsAccepted()) || match.getMatchType() == null
                 || match.getMatchType() != Match.FRIENDLY_MATCH ? "schedule_fixed" : "schedule_awaiting_answer";
+    }
+
+    /** The state line of a fixture; POST-01: a rearranged one names the day it was first fixed for and why. */
+    static String stateText(Match match) {
+        String key = state(match);
+        if ("schedule_rearranged".equals(key)) {
+            boolean flood = Postponements.Cause.FLOOD.id.equals(match.getPostponedWhy());
+            String why = text(flood ? "schedule_why_flood" : "schedule_why_frost");
+            return FriendlyArranger.fill(text(key), GameFormat.mediumDate(match.getPostponedFrom().toLocalDate()), why);
+        }
+        return text(key);
     }
 
     static String kindKey(CalendarData.Kind kind) {
@@ -321,7 +336,7 @@ final class MonthView {
             who.setColor(lineColor(entry));
             lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
             String where = neutralGround(entry.match(), save);
-            VisLabel state = new VisLabel(where != null ? where : text(state(entry.match())),
+            VisLabel state = new VisLabel(where != null ? where : stateText(entry.match()),
                     UiTheme.style("label.small"));
             state.setColor(UiTheme.color("text.secondary"));
             state.setEllipsis(true);

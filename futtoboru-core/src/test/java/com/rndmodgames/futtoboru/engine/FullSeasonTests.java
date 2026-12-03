@@ -502,7 +502,10 @@ class FullSeasonTests extends BaseTest {
             LocalDate d = m.getMatchDateTime().toLocalDate();
             leagueFirst = leagueFirst == null || d.isBefore(leagueFirst) ? d : leagueFirst;
             leagueLast = leagueLast == null || d.isAfter(leagueLast) ? d : leagueLast;
-            assertEquals(DayOfWeek.SATURDAY, d.getDayOfWeek(), "league match " + m.getId() + " on " + d);
+            // POST-01: a match put off by frost was fixed for a Saturday and rearranged for a weekday (not Fri/Sun)
+            LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d;
+            assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "league match " + m.getId() + " on " + fixed);
+            assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + m.getId());
             assertTrue(!d.isBefore(LocalDate.of(1888, 9, 1)) && !d.isAfter(LocalDate.of(1889, 4, 30)),
                     "league match " + m.getId() + " within September 1888 - April 1889: " + d);
         }
@@ -527,7 +530,8 @@ class FullSeasonTests extends BaseTest {
                 assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + d);
                 assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + path);
             } else {
-                assertEquals(DayOfWeek.SATURDAY, d.getDayOfWeek(), "cup tie " + path + " on " + d);
+                LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d; // POST-01
+                assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "cup tie " + path + " on " + fixed);
                 Month month = d.getMonth();
                 assertTrue(month == Month.FEBRUARY || month == Month.MARCH, "32-club proper round in Feb-Mar: " + path + " " + d);
                 finalDay = finalDay == null || d.isAfter(finalDay) ? d : finalDay; // the last tie is the final
@@ -778,6 +782,42 @@ class FullSeasonTests extends BaseTest {
             String text = first.message(type).getPlainTextMessage();
             assertTrue(text.contains(day), type + " names " + day + ": " + text);
         }
+    }
+
+    /**
+     * POST-01: over the seeded 1888-89 season frost and flood put off a few League and Cup matches (plausible, few:
+     * placeholder odds); each one was still played, a League match by the closing, and both seeds put off the same.
+     */
+    @Test
+    void frostPutsOffAFewMatchesAndEachIsStillPlayed() {
+        List<Match> all = new ArrayList<>(first.leagueMatches);
+        all.addAll(first.cupMatches);
+        int putOff = 0;
+        LocalDate closing = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forSeason(1888).leagueClosing();
+        StringBuilder which = new StringBuilder();
+        for (Match m : all) {
+            if (m.getPostponedFrom() == null) {
+                continue;
+            }
+            putOff++;
+            which.append(m.getPostponedFrom().toLocalDate()).append("->").append(m.getMatchDateTime().toLocalDate())
+                    .append(' ');
+            assertTrue(Boolean.TRUE.equals(m.getIsPlayed()), "a postponed match is played: " + m.getId());
+            assertTrue(m.getMatchDateTime().isAfter(m.getPostponedFrom()), "rearranged later");
+            if (m.getMatchType() == Match.LEAGUE_MATCH) {
+                assertFalse(m.getMatchDateTime().toLocalDate().isAfter(closing), "by the closing: " + which);
+            }
+        }
+        int again = 0;
+        for (Match m : second.leagueMatches) {
+            again += m.getPostponedFrom() != null ? 1 : 0;
+        }
+        for (Match m : second.cupMatches) {
+            again += m.getPostponedFrom() != null ? 1 : 0;
+        }
+        System.out.println("POST-01 season postponements: " + putOff + " " + which);
+        assertEquals(putOff, again, "the same seed puts off the same matches");
+        assertTrue(putOff <= 12, "few postponements: " + putOff + " " + which);
     }
 
     @Test

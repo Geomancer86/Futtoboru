@@ -183,6 +183,18 @@ public class Match implements Serializable {
     /** E-05 (S10): the minute the referee abandoned the match (a total lamp failure); null: played out. */
     private Integer abandonedAtMinute;
 
+    /**
+     * POST-01: the day the fixture was first fixed for, when a frozen or flooded ground postponed it (the match date
+     * is then the rearranged day); null: never postponed, an older save.
+     */
+    private LocalDateTime postponedFrom;
+
+    /** POST-01: how many times the ground was unfit on the match's day; null: never. */
+    private Integer postponements;
+
+    /** POST-01: why it was last called off ("frost" or "flood"); null: never postponed. */
+    private String postponedWhy;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -696,5 +708,29 @@ public class Match implements Serializable {
 
     public void setAbandonedAtMinute(Integer abandonedAtMinute) {
         this.abandonedAtMinute = abandonedAtMinute;
+    }
+
+    public LocalDateTime getPostponedFrom() {
+        return postponedFrom;
+    }
+
+    public void setPostponedFrom(LocalDateTime postponedFrom) {
+        this.postponedFrom = postponedFrom;
+    }
+
+    public Integer getPostponements() {
+        return postponements;
+    }
+
+    public void setPostponements(Integer postponements) {
+        this.postponements = postponements;
+    }
+
+    public String getPostponedWhy() {
+        return postponedWhy;
+    }
+
+    public void setPostponedWhy(String postponedWhy) {
+        this.postponedWhy = postponedWhy;
     }
 }
