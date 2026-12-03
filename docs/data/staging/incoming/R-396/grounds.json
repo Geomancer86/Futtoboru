@@ -1,0 +1,173 @@
+[
+ {
+  "id": "churchfields-lane-radford",
+  "name": "Churchfields Lane (Churchville)",
+  "description": "Notts Olympic ground in Radford, Nottingham, used from 1884; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notts_Olympic_F.C."
+  ],
+  "notes": "R-396: Opening 1884 as the club ground; capacity and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadio-del-lido-locarno",
+  "name": "Stadio del Lido (Locarno)",
+  "description": "Home ground of FC Locarno in Locarno, Ticino; capacity 11,000 (1,000 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Locarno"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "szojka-ferenc-stadion-salgotarjan",
+  "name": "Szojka Ferenc Stadion",
+  "description": "Home ground of Salgótarjáni BTC in Salgótarján; capacity 7,000 (2,500 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadion-an-der-gellertstrasse-chemnitz",
+  "name": "Stadion an der Gellertstraße",
+  "description": "Chemnitz stadium opened on 13 May 1934 with 25,000 spectators; the football home of the police club PSV Chemnitz, taken over by the city in 1950 and now the home of Chemnitzer FC.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+  ],
+  "notes": "R-396: Capacity not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "campo-de-bouzas-vigo",
+  "name": "Campo de Bouzas (Vigo)",
+  "description": "Old ground of Real Fortuna in Bouzas, Vigo, opened in 1908; capacity not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+  ],
+  "notes": "R-396: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sportplatz-prussia-samland-koenigsberg",
+  "name": "Sportplatz Prussia-Samland",
+  "description": "Ground of Prussia-Samland Königsberg on Steffeckstraße at the western edge of Amalienau, Königsberg; capacity 6,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SV_Prussia-Samland_K%C3%B6nigsberg"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadion-russheide-bielefeld",
+  "name": "Stadion Rußheide",
+  "description": "Home ground of VfB Fichte Bielefeld in Bielefeld (Bezirkssportanlage Rußheide); capacity about 12,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/VfB_Fichte_Bielefeld"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "wackerplatz-berlin",
+  "name": "Wackerplatz",
+  "description": "Home ground of BFC Alemannia 90 in northern Berlin; capacity 5,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BFC_Alemannia_90"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "estadio-sociedad-sportiva-argentina-palermo",
+  "name": "Estadio de la Sociedad Sportiva Argentina",
+  "description": "Stadium of the Sociedad Sportiva Argentina in Palermo, Buenos Aires, beside the Hipódromo Argentino (Av. Vértiz and Av. Dorrego); grandstands from 1900, capacity 10,000 with extra stands for 1909; taken over by the Army in 1914.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sociedad_Sportiva_Argentina"
+  ],
+  "notes": "R-396: Coordinates not read; the venue of the 1905 Tie Cup final and first Copa Lipton (venue disputed on the Uruguay results page). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "estadio-da-praia-vermelha-rio",
+  "name": "Estádio da Praia Vermelha",
+  "description": "Ground of Sport Club Brasil in Urca, Rio de Janeiro; capacity not printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Sport_Club_Brasil"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "campo-del-arrabal-zaragoza",
+  "name": "Campo del Arrabal",
+  "description": "Ground in Zaragoza opened on 12 March 1922; home of Patria Aragón; capacity 8,000.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Patria_Arag%C3%B3n"
+  ],
+  "notes": "R-396: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "campo-de-coya-vigo",
+  "name": "Campo de Coya",
+  "description": "Ground in Vigo of Real Vigo Sporting Club; capacity not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Vigo_Sporting_Club"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "tunavallen-eskilstuna",
+  "name": "Tunavallen",
+  "description": "Home ground of IFK Eskilstuna in Eskilstuna; capacity 8,800; attendance record 22,491 (against GAIS, 1963).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/IFK_Eskilstuna"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "motala-idrottspark",
+  "name": "Motala Idrottspark",
+  "description": "Home ground of Motala AIF in Motala; capacity 8,500; record attendance 13,058 (against Örgryte IS, 1957-58).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motala_AIF"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "sportplatz-spielmanngasse-wien",
+  "name": "Sportplatz Spielmanngasse",
+  "description": "Ground of Brigittenauer AC in Brigittenau, Vienna; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brigittenauer_AC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadion-frantiska-kloze-kladno",
+  "name": "Stadion Františka Kloze",
+  "description": "Home ground of SK Kladno in Kladno, named after the club legend František Kloz; capacity 4,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Kladno"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stade-josy-barthel-luxembourg",
+  "name": "Stade Josy Barthel",
+  "description": "Stadium in Luxembourg City, home of CA Spora Luxembourg; capacity 8,054.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CA_Spora_Luxembourg"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "el-sekka-el-hadid-stadium-cairo",
+  "name": "El Sekka El Hadid Stadium",
+  "description": "Home ground of El Sekka El Hadid SC in Cairo; capacity 25,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/El_Sekka_El_Hadid_SC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "lovisenlund-larvik",
+  "name": "Lovisenlund",
+  "description": "Football ground of Larvik Turn & IF in Larvik, Vestfold; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Larvik_Turn_%26_IF"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ }
+]

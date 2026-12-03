@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "club",
+  "id": "fk-inter-bratislava",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "ŠK Apollo Bratislava",
+    "from": 1940,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "TKNB Bratislava",
+    "from": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "Sokol SNB Bratislava",
+    "from": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "TJ Červená Hviezda Bratislava",
+    "from": 1952,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "TJ Internacionál Slovnaft Bratislava",
+    "from": 1965,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "TJ Internacionál Slovnaft ZŤS Bratislava",
+    "from": 1986,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "AŠK Inter Slovnaft Bratislava",
+    "from": 1991,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   },
+   {
+    "name": "FK Inter Bratislava",
+    "from": 2004,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Inter_Bratislava"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Inter_Bratislava",
+   "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+  ],
+  "notes": "R-396: Červená Hviezda Bratislava (the 1959-60 European Cup first round, Rangers tie) is the staged club: the 1959-60 European Cup page links the label to the FK Inter Bratislava article, which prints TJ Červená Hviezda Bratislava from 1952 (end year not printed; a 1962 merger with TJ Iskra Slovnaft and TJ Slovnaft, then the 1965 rename to Internacionál Slovnaft). Later names Inter Bratislava o.z. 2009 and FK Inter Bratislava a.s. 2014 left out."
+ },
+ {
+  "kind": "club",
+  "id": "fk-austria-wien",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "Wiener Amateur-SV",
+    "from": 1910,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+    ]
+   },
+   {
+    "name": "FK Austria Wien",
+    "from": 1926,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Austria_Wien",
+   "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
+  ],
+  "notes": "R-396: SV Amateure / Amateure of the 1919-20 and 1923-25 Austrian events is this staged club: the FK Austria Wien page prints Wiener Amateur-SV from December 1910 and the change to Austria Wien in 1926 (it does not print the short form SV Amateure; the List of Austrian football champions page links the label SV Amateure to this FK Austria Wien article). Rows: 1910 (December) and 1926 as printed."
+ },
+ {
+  "kind": "club",
+  "id": "neuchatel-xamax",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "FC Cantonal",
+    "from": 1906,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS",
+   "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nationalliga_A"
+  ],
+  "notes": "R-396: Cantonal Neuchâtel (1949-50 Nationalliga B table, 1950 Switzerland XI) is the staged club: the 1949-50 Nationalliga A/B page links FC Cantonal Neuchâtel to the Neuchâtel Xamax FCS article, which prints FC Cantonal founded 1906, merged with FC Xamax in 1970 (page does not print the name FC Cantonal Neuchâtel; it lists the 1915-16 Swiss title under the club)."
+ },
+ {
+  "kind": "club",
+  "id": "msv-duisburg",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "Meidericher Spielverein",
+    "from": 1902,
+    "sources": [
+     "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ]
+   },
+   {
+    "name": "MSV Duisburg",
+    "from": 1967,
+    "sources": [
+     "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MSV_Duisburg",
+   "https://en.wikipedia.org/wiki/1931_German_football_championship"
+  ],
+  "notes": "R-396: Meidericher SpV (1928-29 and 1930-31 national round of 16, the 1931 page links the label to the Meidericher SpV redirect) is the staged club: the MSV Duisburg page is the target of the redirect and prints Meidericher Spielverein founded 1902, merged with Sportclub Viktoria Meiderich in 1905, Meidericher SV until 1966 (no start year printed, no row) and MSV Duisburg from 1967."
+ }
+]
