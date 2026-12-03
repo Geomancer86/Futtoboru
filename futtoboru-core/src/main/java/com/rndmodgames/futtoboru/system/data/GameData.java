@@ -123,6 +123,8 @@ public class GameData {
     /** D28 Q12: an origin's attribute nudge is a whole number in -2..2; literacy moves one level at most. */
     static final int NUDGE_MAX = 2;
     static final int LITERACY_SHIFT_MAX = 1;
+    /** VAL-03: a cup edition's qualifying rounds, at most (same as validate.py). */
+    static final int CUP_QUALIFYING_MAX = 10;
     /** R-11a: the rate fields of a language_rate row; readWriteIfSigns has one share per level 1..4. */
     static final String[] RATE_FIELDS = { "speaks", "only", "signsMen", "signsWomen", "parentsBorn",
             "readWriteIfSigns" };
@@ -195,6 +197,9 @@ public class GameData {
         ENUMS.put("origin_club_kind", new TreeSet<>(Arrays.asList("church", "sunday-school", "works", "junior",
                 "school", "scottish")));
         // P2-14: the season calendar and a cup's neutral grounds (same lists as tools/data/validate.py)
+        ENUMS.put("cup_exempt_rule", new TreeSet<>(Arrays.asList("previous-run")));
+        ENUMS.put("season_history_kind", new TreeSet<>(Arrays.asList("agm", "election", "re-election", "vote",
+                "adjustment", "other")));
         ENUMS.put("weekday", new TreeSet<>(Arrays.asList("monday", "tuesday", "wednesday", "thursday", "friday",
                 "saturday", "sunday")));
         ENUMS.put("cup_round", new TreeSet<>(Arrays.asList("quarter-final", "semi-final", "final")));
@@ -280,7 +285,19 @@ public class GameData {
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
                 "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
-                "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues");
+                "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
+                "format", "obj:cup_format");
+        // GD-PACK (VAL-03): a cup edition's entry rule; a season's real AGM outcomes (reference only, D17); a sourced
+        // move of a man between two squads of one season. Same fields as tools/data/validate.py.
+        spec("cup_format", "qualifyingRounds", "int!", "properClubs", "int!", "exempt", "obj:cup_exempt!",
+                "sources", "strs", "notes", "str");
+        spec("cup_exempt", "rule", "enum:cup_exempt_rule!", "round", "str!", "plusLeague", "bool", "count", "int!",
+                "confidence", "enum:data_confidence!", "notes", "str");
+        spec("season_history", "id", "str!", "kind", "enum:season_history_kind!", "date", "date", "clubs", "refs:club",
+                "summary", "str!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str",
+                "edition", "str", "points", "int");
+        spec("squad_move", "person", "ref:person!", "from", "ref:club!", "to", "ref:club!", "date", "date",
+                "source", "str!");
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
         // (engine/cup/NeutralVenues); a date rule needs exactly one anchor (checkRules), as in validate.py
         spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str");
@@ -298,7 +315,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
-                "notes", "str", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
+                "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
         spec("squad_rating", "tier", "int!", "roles", "enums:rating_role!", "source", "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
@@ -492,6 +509,8 @@ public class GameData {
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
+        // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
+        SEASON_FILES.put("history.json", new String[] { "season_history", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
         SEASON_FILES.put("region_modifiers.json", new String[] { "region", REGION });
         SEASON_FILES.put("results.json", new String[] { "result", null });
@@ -777,6 +796,67 @@ public class GameData {
         for (JsonValue x = t == null || !t.isObject() ? null : t.child; x != null; x = x.next) {
             if (x.isObject()) {
                 out.put(x.name, x);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * GD-PACK: a cup edition's entry rule ({@code format}), or null when the edition has none (every edition of the
+     * shipped core data, a League). It is a rule, not reference: it may steer the cup draw
+     * ({@link com.rndmodgames.futtoboru.engine.cup.CupEntry}); {@code participants} stay start state / reference.
+     */
+    public CupFormat cupFormat(DataRecord edition) {
+        JsonValue f = edition == null ? null : edition.raw("format");
+        if (f == null || !f.isObject()) {
+            return null;
+        }
+        JsonValue e = f.get("exempt");
+        return new CupFormat(f.getInt("qualifyingRounds", 0), f.getInt("properClubs", 0),
+                e == null ? null : e.getString("rule", null), e == null ? null : e.getString("round", null),
+                e != null && e.getBoolean("plusLeague", false), e == null ? 0 : e.getInt("count", 0),
+                e == null ? null : e.getString("confidence", null));
+    }
+
+    /**
+     * GD-PACK: the sourced moves a squad declares ({@code moves}): the man belongs to both clubs' squads at that
+     * season's dates, so registration (later) must read him in both. Ids are canonical; empty when none.
+     */
+    public List<SquadMove> squadMoves(DataRecord squad) {
+        List<SquadMove> out = new ArrayList<>();
+        JsonValue moves = squad == null ? null : squad.raw("moves");
+        for (JsonValue m = moves == null || !moves.isArray() ? null : moves.child; m != null; m = m.next) {
+            String person = resolve(PERSON, m.getString("person", null));
+            String from = resolve(CLUB, m.getString("from", null));
+            String to = resolve(CLUB, m.getString("to", null));
+            if (person != null && from != null && to != null) {
+                out.add(new SquadMove(person, from, to, m.getString("date", null), m.getString("source", null)));
+            }
+        }
+        return out;
+    }
+
+    /** @return every sourced move of a season's squads, in file order */
+    public List<SquadMove> squadMoves(String season) {
+        List<SquadMove> out = new ArrayList<>();
+        for (DataRecord sq : records("squad", season)) {
+            for (SquadMove m : squadMoves(sq)) {
+                if (!out.contains(m)) { // both squads may declare the same move
+                    out.add(m);
+                }
+            }
+        }
+        return out;
+    }
+
+    /** @return the canonical club ids whose squad of a season holds the man (two for a man with a move), file order */
+    public List<String> squadClubsOf(String personId, String season) {
+        String person = resolve(PERSON, personId);
+        List<String> out = new ArrayList<>();
+        for (DataRecord sq : records("squad", season)) {
+            if (person != null && sq.refs("players").contains(person) && sq.ref("club") != null
+                    && !out.contains(sq.ref("club"))) {
+                out.add(sq.ref("club"));
             }
         }
         return out;
@@ -1476,6 +1556,43 @@ public class GameData {
         case "calendar":
             countTwice(v.get("cups"), "competition", where + ".cups", " calendars");
             break;
+        case "cup_format": {
+            JsonValue q = v.get("qualifyingRounds");
+            if (q != null && q.isLong() && (q.asLong() < 0 || q.asLong() > CUP_QUALIFYING_MAX)) {
+                report.error(where + ".qualifyingRounds", q.asLong() + " is outside 0-" + CUP_QUALIFYING_MAX);
+            }
+            JsonValue p = v.get("properClubs");
+            if (p != null && p.isLong() && (p.asLong() < 2 || Long.bitCount(p.asLong()) != 1)) {
+                report.error(where + ".properClubs", p.asLong() + " is not a power of two");
+            }
+            break;
+        }
+        case "cup_exempt": {
+            JsonValue c = v.get("count");
+            if (c != null && c.isLong() && c.asLong() < 0) {
+                report.error(where + ".count", "can't be negative");
+            }
+            break;
+        }
+        case "season_history": {
+            boolean adjustment = "adjustment".equals(v.getString("kind", null));
+            JsonValue clubs = v.get("clubs");
+            if (adjustment) {
+                if (clubs == null || !clubs.isArray() || clubs.size != 1) {
+                    report.error(where + ".clubs", "an `adjustment` names exactly one club");
+                }
+                if (v.getString("edition", null) == null) {
+                    report.error(where + ".edition", "an `adjustment` names its edition");
+                }
+                JsonValue pts = v.get("points");
+                if (pts == null || !pts.isLong() || pts.asLong() == 0) {
+                    report.error(where + ".points", "an `adjustment` needs a non-zero whole `points` (signed)");
+                }
+            } else if (v.get("edition") != null || v.get("points") != null) {
+                report.error(where, "`edition`/`points` belong to kind `adjustment` only");
+            }
+            break;
+        }
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");

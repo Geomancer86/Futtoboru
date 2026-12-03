@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.CupFormat;
 
 /**
  * CUP-02: the entry of a cup's next edition, decided by rule from this save's world, never a copy of last year's list
@@ -89,6 +90,20 @@ public final class CupEntry {
      */
     public static Entry next(SaveGame game, CompetitionEdition last, Collection<Match> lastMatches,
             int calendarRounds) {
+        return next(game, last, lastMatches, calendarRounds, null);
+    }
+
+    /**
+     * GD-PACK: as {@link #next(SaveGame, CompetitionEdition, Collection, int)} with the entry rule of the season pack
+     * (edition {@code format}); its first round proper size, exempt count and qualifying rounds replace the
+     * placeholders {@link #PROPER_CLUBS}, {@link #EXEMPT_COUNT} and {@link #MAX_QUALIFYING_ROUNDS}. Null: the
+     * placeholders. Nothing calls it with a format yet: the 16 Dec lane feeds the new season's edition format.
+     */
+    public static Entry next(SaveGame game, CompetitionEdition last, Collection<Match> lastMatches,
+            int calendarRounds, CupFormat format) {
+        int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
+        int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
+        int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
         League league = Leagues.footballLeague(game);
         Set<Long> countries = countries(game, last, league);
         List<Club> eligible = new ArrayList<>();
@@ -104,22 +119,22 @@ public final class CupEntry {
             eligibleIds.add(c.getId());
         }
 
-        List<Long> exempt = exempt(last, lastMatches, league, eligibleIds);
+        List<Long> exempt = exempt(last, lastMatches, league, eligibleIds, exemptCount);
         List<Long> others = new ArrayList<>();
         for (Long id : eligibleIds) {
             if (!exempt.contains(id)) {
                 others.add(id);
             }
         }
-        int places = PROPER_CLUBS - exempt.size();
-        int maxRounds = Math.max(0, Math.min(MAX_QUALIFYING_ROUNDS, calendarRounds));
+        int places = properClubs - exempt.size();
+        int maxRounds = Math.max(0, Math.min(maxQualifying, calendarRounds));
         int rounds = 0;
         while (rounds < maxRounds && (long) places << rounds < others.size()) {
             rounds++;
         }
-        if (rounds == 0 && exempt.size() + others.size() > PROPER_CLUBS) {
+        if (rounds == 0 && exempt.size() + others.size() > properClubs) {
             // no qualifying round fits: the first round proper takes the exempt clubs and the first others
-            others = cut(game, others, league, PROPER_CLUBS - exempt.size());
+            others = cut(game, others, league, properClubs - exempt.size());
         } else if (rounds > 0 && others.size() > (long) places << rounds) {
             others = cut(game, others, league, places << rounds);
         }
@@ -148,6 +163,12 @@ public final class CupEntry {
     /** The clubs that reached the last {@link #EXEMPT_LAST} of last season, furthest first, topped up by the table */
     static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
             Set<Long> eligible) {
+        return exempt(last, lastMatches, league, eligible, EXEMPT_COUNT);
+    }
+
+    /** As above with the exempt count of the entry rule (the {@link #EXEMPT_LAST} reach stays the placeholder) */
+    static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
+            Set<Long> eligible, int exemptCount) {
         Map<Long, Integer> furthest = new HashMap<>();
         int finalRound = 0;
         if (lastMatches != null) {
@@ -177,11 +198,11 @@ public final class CupEntry {
         furthest.entrySet().stream()
                 .filter(e -> e.getValue() >= reached && eligible.contains(e.getKey()))
                 .sorted(Map.Entry.<Long, Integer>comparingByValue().reversed().thenComparing(Map.Entry.comparingByKey()))
-                .limit(EXEMPT_COUNT)
+                .limit(exemptCount)
                 .forEach(e -> out.add(e.getKey()));
-        if (league != null && out.size() < EXEMPT_COUNT) {
+        if (league != null && out.size() < exemptCount) {
             for (Long id : lastTable(league)) {
-                if (out.size() >= EXEMPT_COUNT) {
+                if (out.size() >= exemptCount) {
                     break;
                 }
                 if (eligible.contains(id) && !out.contains(id)) {
