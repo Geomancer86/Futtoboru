@@ -74,6 +74,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "spirits-rule",
          # DIS-01 discipline rules
          "discipline-rule",
+         # CAL-01e club running-cost figures
+         "finance-rule",
          # RET-02b retained-list advice weights
          "advice-rule",
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
@@ -435,6 +437,9 @@ SPECS = {
                      "sources": ("strs", True), "notes": ("str", False)},
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
+    # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
+    "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                     "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -469,6 +474,7 @@ PACK_FILES = {
     "morale/rules.json": ("spirits_rule", "spirits-rule"),
     "inbox/delegation.json": ("delegation_rule", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
+    "finances/rules.json": ("finance_rule", "finance-rule"),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
