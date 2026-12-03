@@ -133,4 +133,55 @@ class PreMatchSceneTest {
         assertEquals(plain.stateHash(), shown.stateHash());
         assertNotEquals(before, shown.stateHash());
     }
+
+    @Test
+    void walkOutStartsAtTheGroundsPavilionDoorElseTheStockSpot() {
+        GroundStands stands = GroundStands.load();
+        // Wellington Road: its pavilion stands on the near touchline, west of halfway
+        GroundStands.Layout wellington = stands.layout("wellington-road");
+        assertTrue(wellington.hasPavilion());
+        PreMatchScene s = scene(Team.HOME);
+        s.setStands(wellington);
+        double[] door = s.entry();
+        assertTrue(door[1] < -pitch.halfWidth(), "the near-side pavilion: out beyond the near touchline");
+        assertTrue(door[0] < 0, "west of halfway");
+        PreMatchScene.Placement ref = at(s, SpawnRole.OFFICIAL, 0, 0, -40, 0);
+        assertEquals(door[0], ref.x, 1e-9);
+        assertEquals(door[1], ref.y, 1e-9);
+        PreMatchScene.Placement player = at(s, SpawnRole.HOME_PLAYER, 3, -12, 6, 0);
+        assertEquals(door[1], player.y, 1e-9, "players leave from the same touchline");
+        PreMatchScene.Placement end = at(s, SpawnRole.HOME_PLAYER, 3, -12, 6, WALK_END);
+        assertEquals(-12, end.x, 1e-9);
+        assertEquals(6, end.y, 1e-9);
+
+        // a ground with no pavilion (Pikes Lane: banks only) and no stands at all keep the stock pavilion spot
+        double[] stock = scene(Team.HOME).entry();
+        assertEquals(PreMatchScene.PAVILION_X * pitch.halfLength(), stock[0], 1e-9);
+        assertEquals(pitch.halfWidth() + PreMatchScene.ENTRY_BEYOND_M, stock[1], 1e-9);
+        PreMatchScene pikes = scene(Team.HOME);
+        pikes.setStands(stands.layout("pikes-lane"));
+        assertEquals(stock[0], pikes.entry()[0], 1e-9);
+        assertEquals(stock[1], pikes.entry()[1], 1e-9);
+        PreMatchScene none = scene(Team.HOME);
+        none.setStands(null);
+        PreMatchScene.Placement ref0 = at(none, SpawnRole.OFFICIAL, 0, 0, -40, 0);
+        assertEquals(stock[0], ref0.x, 1e-9);
+        assertEquals(stock[1], ref0.y, 1e-9);
+    }
+
+    @Test
+    void anEndPavilionSendsThePlayersOutFromBehindTheGoal() {
+        String json = "{\"schemaVersion\":1,\"grounds\":{\"deepdale\":{\"status\":\"placeholder\","
+                + "\"far\":{\"open\":\"ropes\",\"openShare\":0.25},\"near\":{\"open\":\"ropes\",\"openShare\":0.25},"
+                + "\"left\":{\"open\":\"bank\",\"openShare\":0.2,\"structures\":[{\"kind\":\"pavilion\",\"at\":0.5,\"length\":10,\"share\":0.05}]},"
+                + "\"right\":{\"open\":\"bank\",\"openShare\":0.25}}}}";
+        GroundStands.Layout layout = GroundStands.parse(json, java.util.Set.of("deepdale")).layout("deepdale");
+        PreMatchScene s = scene(Team.HOME);
+        s.setStands(layout);
+        double[] door = s.entry();
+        assertEquals(-pitch.halfLength() - PreMatchScene.ENTRY_BEYOND_M, door[0], 1e-9);
+        assertEquals(0.5 * pitch.halfWidth(), door[1], 1e-9);
+        PreMatchScene.Placement player = at(s, SpawnRole.AWAY_PLAYER, 2, 20, -10, 0);
+        assertEquals(door[0], player.x, 1e-9, "behind the left goal line");
+    }
 }

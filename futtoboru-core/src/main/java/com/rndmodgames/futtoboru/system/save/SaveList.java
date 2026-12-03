@@ -24,7 +24,14 @@ public final class SaveList {
         /** made with an older version (no save format): cannot be loaded */
         OLDER,
         /** made with a newer version: cannot be loaded */
-        NEWER
+        NEWER,
+        /** POLISH-01: the world seed was typed at New Career */
+        CHOSEN_SEED;
+
+        /** @return true for a badge that says why the save cannot be loaded (drawn as a warning) */
+        public boolean problem() {
+            return this == DAMAGED || this == OLDER || this == NEWER;
+        }
     }
 
     private SaveList() {
@@ -58,6 +65,9 @@ public final class SaveList {
                 badges.add(Badge.DAMAGED);
                 break;
             }
+        }
+        if (save.isLoadable() && save.isSeedTyped()) {
+            badges.add(Badge.CHOSEN_SEED); // POLISH-01
         }
         return badges;
     }

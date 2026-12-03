@@ -370,7 +370,28 @@ public class SaveLoadSystem {
         return new SaveSummary(file, version, name, manager, club, gameDate, savedAt != null ? savedAt : fileTime(file),
                 status, managerId, s != null ? s.getString("managerDataId", null) : null,
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
-                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null));
+                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null))
+                .withSeed(headerSeed(root, s), headerSeedTyped(root, s));
+    }
+
+    /** POLISH-01: the world seed from the header, else from the game's own fields (saves written before it). */
+    private static Long headerSeed(JsonValue root, JsonValue summary) {
+        if (summary != null && summary.has("seed") && summary.get("seed").isNumber()) {
+            return summary.getLong("seed");
+        }
+        JsonValue g = root.get("game");
+        return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** POLISH-01: whether the seed was typed at New Career (header flag, else the game's world options). */
+    private static boolean headerSeedTyped(JsonValue root, JsonValue summary) {
+        if (summary != null && summary.has("seedTyped")) {
+            return summary.getBoolean("seedTyped", false);
+        }
+        JsonValue g = root.get("game");
+        JsonValue world = g != null ? g.get("world") : null;
+        return world != null && world.isObject()
+                && "true".equals(world.getString(com.rndmodgames.futtoboru.system.newgame.WorldOptions.SEED_TYPED, null));
     }
 
     private static LocalDateTime parse(String s) {

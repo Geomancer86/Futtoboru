@@ -360,6 +360,7 @@ public final class MatchWatchView {
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium()));
+        scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {

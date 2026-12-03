@@ -51,7 +51,7 @@ import com.rndmodgames.futtoboru.system.Log;
  *
  * <pre>
  * { "saveVersion": 2, "gameVersion", "dataVersion", "packs": [{id, version, dataVersion}], "savedAt",
- *   "summary": {name, manager, club, clubDataId, gameDate},          (for the load list)
+ *   "summary": {name, manager, club, clubDataId, gameDate, seed, seedTyped},  (for the load list)
  *   "game": { the SaveGame's own fields },
  *   "authorities": [...], "competitions": [...], "editions": [...], "leagues": [...],
  *   "clubs": [...], "persons": [...], "players": [...], "matches": [...] }
@@ -205,6 +205,13 @@ public final class SaveCodec {
             json.writeValue("season", com.rndmodgames.futtoboru.data.Season.label(start)); // same text, no machine locale
         }
         writePosition(json, club);
+        // POLISH-01: the world seed for the load list, and whether it was typed at New Career (optional fields)
+        if (game.getSeed() != null) {
+            json.writeValue("seed", game.getSeed());
+            if (com.rndmodgames.futtoboru.system.newgame.WorldOptions.seedTyped(game)) {
+                json.writeValue("seedTyped", true);
+            }
+        }
         json.writeObjectEnd();
     }
 

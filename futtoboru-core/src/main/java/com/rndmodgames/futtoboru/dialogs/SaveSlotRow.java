@@ -64,6 +64,15 @@ final class SaveSlotRow {
         return s.getSeason() != null ? s.getSeason() : SaveList.season(s.getGameDate());
     }
 
+    /** POLISH-01: @return the world seed, "1234 (chosen seed)" when typed at New Career, or null */
+    static String seed(SaveSummary s) {
+        if (s.getSeed() == null) {
+            return null;
+        }
+        String seed = Long.toString(s.getSeed());
+        return s.isSeedTyped() ? LanguageModLoader.format("load_seed_chosen", seed) : seed;
+    }
+
     /** @return the real date and time it was saved, or null */
     static String savedAt(SaveSummary s) {
         return s.getSavedAt() != null ? GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt())
