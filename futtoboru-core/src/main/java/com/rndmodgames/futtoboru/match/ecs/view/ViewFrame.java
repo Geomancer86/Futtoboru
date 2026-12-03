@@ -48,6 +48,7 @@ public final class ViewFrame implements FrameContext {
     private double tickSeconds = 1.0 / 30;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
+    private boolean crowdNeutral;
     private double crowdMood;
     private CrowdSystem crowd;
     private final GoalMoment moment = new GoalMoment();
@@ -163,6 +164,15 @@ public final class ViewFrame implements FrameContext {
     /** The ground's capacity (E-21-CROWD): the crowd fills as {@link #crowdSize()} over it; 0 = unknown. */
     public int crowdCapacity() {
         return crowdCapacity;
+    }
+
+    /** A neutral ground (cup semi-final or final): the crowd is split about 0.8 / 0.2 by half, not home everywhere. */
+    public boolean crowdNeutral() {
+        return crowdNeutral;
+    }
+
+    public void setCrowdNeutral(boolean neutral) {
+        this.crowdNeutral = neutral;
     }
 
     public void setCrowdCapacity(int crowdCapacity) {
