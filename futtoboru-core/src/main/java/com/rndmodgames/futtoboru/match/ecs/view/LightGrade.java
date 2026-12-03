@@ -49,10 +49,7 @@ public final class LightGrade {
         if (kickOff == null) {
             return 0;
         }
-        double lat = Double.isNaN(latitude) ? DEFAULT_LATITUDE : latitude;
-        double lon = Double.isNaN(longitude) ? DEFAULT_LONGITUDE : longitude;
-        double hours = clockHours(kickOff) + wallMinutes(matchSeconds) / 60.0;
-        double elevation = sunElevation(kickOff.getDayOfYear(), hours, lat, lon);
+        double elevation = elevationAt(kickOff, matchSeconds, latitude, longitude);
         return MAX_ALPHA * darkness(elevation - Math.max(0, weatherDim));
     }
 
@@ -89,14 +86,59 @@ public final class LightGrade {
      * @param longitude  degrees east
      */
     public static double sunElevation(int dayOfYear, double clockHours, double latitude, double longitude) {
-        double declination = Math.toRadians(-23.44 * Math.cos(2 * Math.PI / 365 * (dayOfYear + 10)));
-        double b = 2 * Math.PI * (dayOfYear - 81) / 364.0;
-        double equationMinutes = 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b);
-        double solarHours = clockHours + longitude / 15.0 + equationMinutes / 60.0;
-        double hourAngle = Math.toRadians(15 * (solarHours - 12));
+        double declination = declination(dayOfYear);
+        double hourAngle = hourAngle(dayOfYear, clockHours, longitude);
         double phi = Math.toRadians(latitude);
         double s = Math.sin(phi) * Math.sin(declination)
                 + Math.cos(phi) * Math.cos(declination) * Math.cos(hourAngle);
         return Math.toDegrees(Math.asin(Math.max(-1, Math.min(1, s))));
+    }
+
+    /**
+     * FUT-03 C-02: sun azimuth in degrees clockwise from north (180 = due south, about 219 at 3 pm on 21 December in
+     * Lancashire), from the same declination and hour angle as {@link #sunElevation}.
+     */
+    public static double sunAzimuth(int dayOfYear, double clockHours, double latitude, double longitude) {
+        double dec = declination(dayOfYear);
+        double ha = hourAngle(dayOfYear, clockHours, longitude);
+        double phi = Math.toRadians(latitude);
+        double a = 180 + Math.toDegrees(Math.atan2(Math.sin(ha),
+                Math.cos(ha) * Math.sin(phi) - Math.tan(dec) * Math.cos(phi)));
+        return ((a % 360) + 360) % 360;
+    }
+
+    /** Sun elevation (degrees) at a moment of the match; NaN coordinates mean {@link #DEFAULT_LATITUDE} and longitude. */
+    public static double elevationAt(LocalDateTime kickOff, double matchSeconds, double latitude, double longitude) {
+        return sunElevation(kickOff.getDayOfYear(), matchHours(kickOff, matchSeconds), lat(latitude), lon(longitude));
+    }
+
+    /** Sun azimuth (degrees from north) at a moment of the match; NaN coordinates as {@link #elevationAt}. */
+    public static double azimuthAt(LocalDateTime kickOff, double matchSeconds, double latitude, double longitude) {
+        return sunAzimuth(kickOff.getDayOfYear(), matchHours(kickOff, matchSeconds), lat(latitude), lon(longitude));
+    }
+
+    private static double matchHours(LocalDateTime kickOff, double matchSeconds) {
+        return clockHours(kickOff) + wallMinutes(matchSeconds) / 60.0;
+    }
+
+    private static double lat(double latitude) {
+        return Double.isNaN(latitude) ? DEFAULT_LATITUDE : latitude;
+    }
+
+    private static double lon(double longitude) {
+        return Double.isNaN(longitude) ? DEFAULT_LONGITUDE : longitude;
+    }
+
+    /** Solar declination in radians for a day of the year. */
+    private static double declination(int dayOfYear) {
+        return Math.toRadians(-23.44 * Math.cos(2 * Math.PI / 365 * (dayOfYear + 10)));
+    }
+
+    /** Hour angle in radians (0 at local solar noon, positive in the afternoon), with the equation of time. */
+    private static double hourAngle(int dayOfYear, double clockHours, double longitude) {
+        double b = 2 * Math.PI * (dayOfYear - 81) / 364.0;
+        double equationMinutes = 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b);
+        double solarHours = clockHours + longitude / 15.0 + equationMinutes / 60.0;
+        return Math.toRadians(15 * (solarHours - 12));
     }
 }
