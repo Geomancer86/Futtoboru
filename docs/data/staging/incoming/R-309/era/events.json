@@ -897,5 +897,931 @@
    "https://en.wikipedia.org/wiki/2022_Scottish_Cup_final"
   ],
   "notes": "R-309: 2021-22 Scottish Cup final: Rangers 2-0 Heart of Midlothian a.e.t., 21 May 2022 (15:00), Hampden Park, Glasgow, attendance 50,319, referee Willie Collum. Scorers: Ryan Jack 94', Scott Wright 97'; man of the match Calvin Bassey. Rangers XI (manager Giovanni van Bronckhorst; captain James Tavernier): Jon McLaughlin (off 119'); James Tavernier; Connor Goldson; Leon Balogun; Calvin Bassey; Steven Davis (off 81'); John Lundstram; Scott Arfield (off 81'); Amad (booked 59', off 63'); Joe Aribo (off 106'); Ryan Kent. Substitutes used: Ryan Jack 81' (for Davis), Glen Kamara 81' (for Arfield), Scott Wright 63' (for Amad), Fashion Sakala 106' (for Aribo), Allan McGregor 119' (for McLaughlin); not used: Leon King, Aaron Ramsey, Alex Lowry, James Sands, Cedric Itten, Kemar Roofe. Hearts XI (manager Robbie Neilson; captain Craig Gordon): Craig Gordon; John Souttar; Craig Halkett (booked 106'); Stephen Kingsley; Nathaniel Atkinson; Peter Haring (booked 4'); Cameron Devlin (off 106'); Alex Cochrane (off 100'); Liam Boyce (off 76'); Ellis Simms; Barrie McKay (off 82'). Substitutes used: Andy Halliday 76' (for Boyce), Josh Ginnelly 82' (for McKay), Gary Mackay-Steven 100' (for Cochrane), Aaron McEneff 106' (for Devlin); not used: Ross Stewart, Michael Smith, Taylor Moore, Toby Sibbick, Ben Woodburn (the page lists nine Hearts substitutes, not eleven). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20180907-scotland-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-09-07",
+  "effective": "2018-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180907-scotland-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20180907.html"
+  ],
+  "notes": "R-309: Friendly: Scotland 0-4 Belgium (HT 0-1), 2018-09-07, Hampden Park, attendance 20,196, referee Luca Banti (Italy). Scorers as printed: Romelu Lukaku 28', Eden Hazard 46', Michy Batshuayi 52' and 60' (Belgium). Scotland XI (Alex McLeish; captain as printed in the XI): Craig Gordon; Ryan Fraser; Andy Robertson (captain); John Souttar; Charlie Mulgrew; Kieran Tierney; John McGinn; Kevin McDonald; Leigh Griffiths; Callum McGregor; Stuart Armstrong. Scotland substitutes (minute, for whom): Stephen O'Donnell 68' (Mulgrew), Graeme Shinnie 73' (McGinn), Robert Snodgrass 53' (McDonald), Steven Naismith 46' (Griffiths), Johnny Russell 68' (McGregor), Ryan Jack 53' (Armstrong). Belgium XI: Thibaut Courtois; Vincent Kompany; Jan Vertonghen; Dedryck Boyata; Timothy Castagne; Moussa Dembele; Youri Tielemans; Eden Hazard; Romelu Lukaku; Thorgan Hazard; Dries Mertens. Belgium substitutes: Thomas Vermaelen, Thomas Meunier, Birger Verstraete, Hans Vanaken, Michy Batshuayi, Yannick Ferreira Carrasco (minutes and replaced players not printed). Managers: Alex McLeish (Scotland); Belgium manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20180910-scotland-v-albania",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-09-10",
+  "effective": "2018-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180910-scotland-v-albania",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20180910.html"
+  ],
+  "notes": "R-309: UEFA Nations League C (2019 qualifying, round 1 of 4): Scotland 2-0 Albania (HT 0-0), 2018-09-10, Hampden Park, attendance 17,455, referee Matej Jug (Slovenia). Scorers as printed: Berat Gjimshiti (own goal) 47', Steven Naismith 68' (Scotland). Scotland XI (Alex McLeish; captain as printed in the XI): Allan McGregor; Stephen O'Donnell; Andy Robertson; John Souttar (captain); Charlie Mulgrew; Kieran Tierney; John McGinn; Kevin McDonald; Steven Naismith; Callum McGregor; Johnny Russell. Scotland substitutes (minute, for whom): Stuart Armstrong 46' (McDonald), Scott McTominay 79' (C. McGregor), Leigh Griffiths 70' (Russell). Albania XI: Thomas Strakosha; Freddie Veseli; Elseid Hysaj; Berat Gjimshiti (captain); Egzon Binaku; Sabien Lilaj; Ledian Memushaj; Taulant Xhaka; Enis Gavazaj; Emanuele Ndoj; Bekim Balaj. Albania substitutes: Enea Mihaj, Herdi Prenga, Rey Manaj (minutes not printed). Managers: Alex McLeish (Scotland); Albania manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20181011-scotland-v-israel-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-10-11",
+  "effective": "2018-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181011-scotland-v-israel-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20181011.html"
+  ],
+  "notes": "R-309: UEFA Nations League C (round 2 of 4): Israel 2-1 Scotland (HT 1-0), 2018-10-11, Sammy Ofer Stadium, Haifa, attendance 10,234, referee Daniel Stefanski (Poland). Scorers as printed: Charlie Mulgrew 25' (pen) (Scotland); Dor Peretz 52', Kieran Tierney (own goal) 74' (Israel). Scotland XI (Alex McLeish; captain as printed in the XI): Allan McGregor; Stephen O'Donnell; Andy Robertson (captain); John Souttar; Charlie Mulgrew; Kieran Tierney; John McGinn; Kevin McDonald; Steven Naismith; Callum McGregor; Johnny Russell. Scotland substitutes (minute, for whom): Scott McKenna 46' (Mulgrew), Oli McBurnie 76' (Naismith), James Forrest 67' (Russell). Israel XI: Ariel Harush; Shiran Yeini; Taleb Twatiha; Omri Ben Harush; Eytan Tibi; Eli Dasa; Bibras Natkho (captain); Beram Kayal; Dor Peretz; Ben Sahar; Moanes Dabour. Israel substitutes: Eliran Atar, Dan Einbinder, Dia Seba (minutes not printed). Managers: Alex McLeish (Scotland); Israel manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20181014-scotland-v-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-10-14",
+  "effective": "2018-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181014-scotland-v-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20181014.html"
+  ],
+  "notes": "R-309: Friendly: Scotland 1-3 Portugal (HT 0-1), 2018-10-14, Hampden Park, attendance 19,684, referee Ruddy Buquet (France). Scorers as printed: Steven Naismith 93' (Scotland); Helder Costa 43', Eder 74', Bruma 84' (Portugal). Scotland XI (Alex McLeish; captain as printed in the XI): Craig Gordon; Stephen O'Donnell; Andy Robertson; Jack Hendry (captain); Scott McKenna; John McGinn; James Forrest; Stuart Armstrong; Oli McBurnie; Steven Naismith; Callum McGregor. Scotland substitutes (minute, for whom): Graeme Shinnie 66' (McGinn), Kevin McDonald 76' (Armstrong), Gary Mackay-Steven 75' (McBurnie). Portugal XI: Beto (captain); Cedric Soares; Luis Neto; Ruben Dias; Kevin Rodrigues; Sergio Oliveira; Danilo Pereira; Bruno Fernandes; Bruma; Eder; Helder Costa. Portugal substitutes: Claudio Ramos, Pedro Mendes, Renato Sanches, Rafa Silva, Gedson Fernandes, William Carvalho (minutes not printed). Managers: Alex McLeish (Scotland); Portugal manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20181117-scotland-v-albania-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-17",
+  "effective": "2018-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181117-scotland-v-albania-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20181117.html"
+  ],
+  "notes": "R-309: UEFA Nations League C (round 3 of 4): Albania 0-4 Scotland (HT 0-2), 2018-11-17, Loro Boriçi Stadium, Shkoder, attendance 8,632, referee Vladislav Bezborodov (Russia). Scorers as printed: Ryan Fraser 14', Steven Fletcher 45' (pen), James Forrest 55' and 67' (Scotland). Scotland XI (Alex McLeish; captain as printed in the XI): Allan McGregor; Callum Paterson; Andy Robertson (captain); David Bates; Scott McKenna; Callum McGregor; James Forrest; Stuart Armstrong; Steven Fletcher; Ryan Christie; Ryan Fraser. Scotland substitutes (minute, for whom): Scott McTominay 61' (Armstrong), Matt Phillips 68' (Fletcher), Johnny Russell 73' (Fraser). Albania XI: Etrit Berisha; Freddie Veseli; Egzon Binaku (captain); Berat Gjimshiti; Mergim Mavraj; Myrto Uzuni; Ergis Kace; Taulant Xhaka; Ledian Memushaj; Rey Manaj; Eros Grezda. Albania substitutes: Kastriot Dermaku 52' (Gjimshiti), Adrian Ismajli 27' (Kace), Bekim Balaj 62' (Manaj). Managers: Alex McLeish (Scotland); Albania manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20181120-scotland-v-israel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-20",
+  "effective": "2018-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181120-scotland-v-israel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20181120.html"
+  ],
+  "notes": "R-309: UEFA Nations League C (round 4 of 4): Scotland 3-2 Israel (HT 2-1), 2018-11-20, Hampden Park, attendance 21,281, referee Tobias Welz (Germany). Scorers as printed: James Forrest 34', 43', 64' (Scotland); Beram Kayal 9', Eran Zahavi 75' (Israel). Scotland XI (Alex McLeish; captain as printed in the XI): Allan McGregor; Callum Paterson; Andy Robertson; David Bates (captain); Scott McKenna; Callum McGregor; James Forrest; Stuart Armstrong; Steven Fletcher; Ryan Christie; Ryan Fraser. Scotland substitutes (minute, for whom): Matt Phillips 76' (Armstrong), Scott McTominay 87' (Fletcher), Graeme Shinnie 76' (Fraser). Israel XI: Ariel Harush; Shiran Yeini; Taleb Twatiha; Omri Ben Harush; Loai Taha; Eli Dasa; Bibras Natkho (captain); Eran Zahavi; Beram Kayal; Dor Peretz; Moanes Dabour. Israel substitutes: Tomer Hemed 85' (Twatiha), Almog Cohen 67' (Taha), Dia Seba 73' (Peretz). Managers: Alex McLeish (Scotland); Israel manager not printed. Scotland won Nations League group C1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190321-scotland-v-kazakhstan-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-03-21",
+  "effective": "2019-03-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190321-scotland-v-kazakhstan-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190321.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 1 of 10): Kazakhstan 3-0 Scotland (HT 2-0 as printed on the page; the Wikipedia list gives no scorers), 2019-03-21, Astana Arena, attendance 27,641, referee Srdan Jovanovic (Serbia). Scorers as printed: Yuriy Pertsukh 6', Yan Vorogovskiy 10', Baktiyor Zainutdinov 51' (Kazakhstan). Scotland XI (Alex McLeish; captain as printed in the XI): Scott Bain; Liam Palmer; Graeme Shinnie; John McGinn; David Bates; Scott McKenna; James Forrest; Callum McGregor (captain); Oli McBurnie; Stuart Armstrong; Oliver Burke. Scotland substitutes (minute, for whom): Scott McTominay 70' (McGinn), Marc McNulty 81' (Forrest), Johnny Russell 61' (McBurnie). Kazakhstan XI: Dmytro Nepohodov; Yan Vorogovskiy; Gafurzhan Suyumbayev; Temirlan Yerlanov; Yevgeniy Postnikov; Sergey Malyi; Yuriy Pertsukh; Islambek Kuat; Baktiyor Zainutdinov; Roman Murtazayev; Aleksandr Merkel. Kazakhstan substitutes: Yeldos Akhmetov 81' (Yerlanov), Serikzhan Muzhikov 84' (Zainutdinov), Bayurzhan Turysbek 68' (Merkel). Managers: Alex McLeish (Scotland); Kazakhstan manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190324-scotland-v-san-marino-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-03-24",
+  "effective": "2019-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190324-scotland-v-san-marino-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190324.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying: San Marino 0-2 Scotland, 2019-03-24, San Marino Stadium, Serravalle, attendance 4,077, referee Manuel Schuttengruber (Austria). Scorers as printed: Kenny McLean 4', Johnny Russell 74' (Scotland). Scotland XI (Alex McLeish; captain as printed in the XI): Scott Bain; Stephen O'Donnell; Andy Robertson; David Bates (captain); Scott McKenna; Callum McGregor; Johnny Russell; Kenny McLean; Callum Paterson; Stuart Armstrong; Ryan Fraser. Scotland substitutes (minute, for whom): Marc McNulty 37' (Paterson), Scott McTominay 56' (C. McGregor), James Forrest 71' (Armstrong). San Marino XI: Simone Benedettini; Manuel Battistini; Mirko Palazzi; Davide Simoncini; Michele Cevoli; Marcello Mularoni; Alessandro Golinucci; Enrico Golinucci; Marco Bernardi; Matteo Vitaioli; Jose Adolfo Hirsch. San Marino substitutes: Lorenzo Lunadei 86' (Simoncini), Nicola Nanni 60' (Vitaioli), Andrea Grandoni 77' (Hirsch). Managers: Alex McLeish (Scotland); San Marino manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190608-scotland-v-cyprus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-06-08",
+  "effective": "2019-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190608-scotland-v-cyprus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190608.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 3 of 10): Scotland 2-1 Cyprus (HT 0-0), 2019-06-08, Hampden Park, attendance 31,277, referee Ola Hobber Nilsen (Norway). Scorers as printed: Andy Robertson 61', Oliver Burke 89' (Scotland); Ioannis Kousoulos 87' (Cyprus). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Charlie Mulgrew (captain); Scott McKenna; Kenny McLean; James Forrest; John McGinn; Eamonn Brophy; Callum McGregor; Ryan Fraser. Scotland substitutes (minute, for whom): Scott McTominay 79' (McGinn), Oliver Burke 73' (Brophy), Stuart Armstrong 88' (C. McGregor). Cyprus XI: Urko Pardo; Konstantinos Laifis; Nicholas Ioannou; Ioannis Kousoulos; Giorgos Efraim; Renato Margaca; Kostakis Artymatas; Mihalis Ioannou; Pieros Sotiriou; Andreas Makris; Matija Spoljaric. Cyprus substitutes: Anthony Georgiou 66' (M. Ioannou), Ioannis Pittas 80' (Makris), Ioannis Kosti 70' (Spoljaric). Managers: Stephen Clarke (Scotland); Cyprus manager not printed. The page names Stephen Clarke as Scotland manager from this match (Alex McLeish before). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190611-scotland-v-belgium-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-06-11",
+  "effective": "2019-06-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190611-scotland-v-belgium-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190611.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 4 of 10): Belgium 3-0 Scotland, 2019-06-11, King Baudouin Stadium, Brussels, attendance 32,482, referee Petr Ardeleanu (Czech Republic). Scorers as printed: Romelu Lukaku 45' and 57', Kevin De Bruyne 92' (Belgium). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Greg Taylor; Charlie Mulgrew (captain); Scott McKenna; Kenny McLean; Johnny Russell; Scott McTominay; Oliver Burke; Callum McGregor; Stuart Armstrong. Scotland substitutes (minute, for whom): James Forrest 67' (Russell), Ryan Fraser 32' (Armstrong). Belgium XI: Thibaut Courtois; Thomas Meunier; Thorgan Hazard; Toby Alderweireld; Vincent Kompany; Jan Vertonghen; Axel Witsel; Kevin De Bruyne; Romelu Lukaku; Eden Hazard (captain); Youri Tielemans. Belgium substitutes: Dries Mertens 78' (Tielemans), Yannick Ferreira Carrasco 90' (T. Hazard), Thomas Vermaelen 90' (Kompany). Managers: Stephen Clarke (Scotland); Belgium manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190906-scotland-v-russia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-09-06",
+  "effective": "2019-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190906-scotland-v-russia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190906.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 5 of 10): Scotland 1-2 Russia (HT 1-1), 2019-09-06, Hampden Park, attendance 32,432, referee Anastasios Sidiropoulos (Greece). Scorers as printed: John McGinn 10' (Scotland); Artem Dzyuba 40', Stephen O'Donnell (own goal) 59' (Russia). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Charlie Mulgrew (captain); Liam Cooper; Scott McTominay; James Forrest; John McGinn; Oli McBurnie; Callum McGregor; Ryan Fraser. Scotland substitutes (minute, for whom): Matt Phillips 78' (McTominay), Ryan Christie 62' (Forrest), Kenny McLean 62' (McGinn). Russia XI: Guilherme Marinato; Mario Fernandes; Fyodor Kudryashov; Andrei Semyonov; Georgi Dzhikiya; Yuri Zhirkov; Magomed Ozdoyev; Aleksandr Golovin; Artem Dzyuba (captain); Aleksei Ionov; Roman Zobnin. Russia substitutes: Dmitri Barinov 66' (Zobnin), Aleksandr Yerokhin 80' (Ionov), Ilzat Akhmetov 89' (Golovin). Managers: Stephen Clarke (Scotland); Russia manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20190909-scotland-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-09-09",
+  "effective": "2019-09-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20190909-scotland-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20190909.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 6 of 10): Scotland 0-4 Belgium (HT 0-3), 2019-09-09, Hampden Park, attendance 25,524, referee Pawel Gil (Poland). Scorers as printed: Romelu Lukaku 9', Thomas Vermaelen 24', Toby Alderweireld 32', Kevin De Bruyne 82' (Belgium). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Charlie Mulgrew (captain); Liam Cooper; Scott McTominay; Ryan Christie; Kenny McLean; Robert Snodgrass; Callum McGregor; Matt Phillips. Scotland substitutes (minute, for whom): John McGinn 85' (Christie), Stuart Armstrong 67' (C. McGregor), Johnny Russell 76' (Phillips). Belgium XI: Thibaut Courtois; Toby Alderweireld; Thomas Vermaelen; Thomas Meunier; Jan Vertonghen; Leander Dendoncker; Kevin De Bruyne (captain); Youri Tielemans; Romelu Lukaku; Dries Mertens; Nacer Chadli. Belgium substitutes: Benito Raman 89' (Meunier), Yari Verschaeren 85' (Tielemans), Yannick Ferreira Carrasco 77' (Chadli). Managers: Stephen Clarke (Scotland); Belgium manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20191010-scotland-v-russia-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-10-10",
+  "effective": "2019-10-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20191010-scotland-v-russia-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20191010.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 7 of 10): Russia 4-0 Scotland (HT 0-0), 2019-10-10, Luzhniki Stadium, Moscow, attendance 65,703, referee Jakob Kehlet (Denmark). Scorers as printed: Artem Dzyuba 57' and 70', Magomed Ozdoyev 60', Aleksandr Golovin 84' (Russia). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Liam Palmer; Andy Robertson; Charlie Mulgrew (captain); Michael Devlin; John Fleck; Robert Snodgrass; John McGinn; Oliver Burke; Callum McGregor; Ryan Fraser. Scotland substitutes (minute, for whom): Lawrence Shankland 46' (Burke), Ryan Christie 68' (Fraser), Stuart Armstrong 81' (Fleck). Russia XI: Guilherme Marinato; Mario Fernandes; Fyodor Kudryashov; Andrei Semyonov; Georgi Dzhikiya; Yuri Zhirkov; Magomed Ozdoyev; Aleksandr Golovin; Artem Dzyuba; Aleksei Ionov; Dmitri Barinov. Russia substitutes: Denis Cheryshev, Nikolay Komlichenko, Ilzat Akhmetov (minutes not printed; the table lists them against Zhirkov, Dzyuba and Ionov but does not say who replaced whom). Managers: Stephen Clarke (Scotland); Russia manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20191013-scotland-v-san-marino",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-10-13",
+  "effective": "2019-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20191013-scotland-v-san-marino",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20191013.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 8 of 10): Scotland 6-0 San Marino (HT 3-0), 2019-10-13, Hampden Park, attendance 20,699, referee Jerome Brisard (France). Scorers as printed: John McGinn 12', 27', 45'; Lawrence Shankland 65'; Stuart Findlay 67'; Stuart Armstrong 86' (Scotland). Scotland XI (Stephen Clarke; captain as printed in the XI): Jon McLaughlin; Liam Palmer; Andy Robertson; Stuart Findlay (captain); Michael Devlin; James Forrest; Scott McTominay; John McGinn; Lawrence Shankland; Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Stuart Armstrong 70' (McGinn), Johnny Russell 70' (C. McGregor). San Marino XI: Aldo Simoncini; Cristian Brolli; Manuel Battistini; Alessandro D'Addario; Alex Gasperoni; Mattia Giardi; Alessandro Golinucci; Luca Censoni; Marcello Mularoni; Filippo Berardi; Nicola Nanni. San Marino substitutes: Andrea Grandoni 46' (D'Addario), Jose Adolfo Hirsch 46' (Giardi), Luca Ceccaroli 80' (Berardi). Managers: Stephen Clarke (Scotland); San Marino manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20191116-scotland-v-cyprus-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-11-16",
+  "effective": "2019-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20191116-scotland-v-cyprus-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20191116.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 9 of 10): Cyprus 1-2 Scotland (HT 1-0 as printed, with Scotland's first goal at 12'), 2019-11-16, GSP Stadium, Nicosia, attendance 7,595, referee Harald Lechner (Austria). Scorers as printed: Ryan Christie 12', John McGinn 53' (Scotland); Giorgos Efraim 47' (Cyprus). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Liam Palmer; Greg Taylor; Ryan Jack; Declan Gallagher; Scott McKenna; James Forrest; John McGinn; Steven Naismith (captain); Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Oliver Burke 72' (Forrest), Oli McBurnie 62' (Naismith), Michael Devlin 92' (Christie). Cyprus XI: Urko Pardo; Jason Dimitriou; Nicholas Ioannou; Ioannis Kousoulos; Andreas Karo; Giorgos Merkis; Fotis Papoulis; Haralambos Kyriakou; Pieros Sotiriou; Ioannis Kosti; Giorgos Efraim. Cyprus substitutes: Grigoris Kastanos 77' (Karo), Dimitris Theodorou 42' (Kyriakou), Matija Spoljaric 74' (Kosti). Managers: Stephen Clarke (Scotland); Cyprus manager not printed. The half-time score as printed does not match the scorer minutes (Scotland's goal at 12' before a 1-0 interval for Cyprus); not corrected. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20191119-scotland-v-kazakhstan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-11-19",
+  "effective": "2019-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20191119-scotland-v-kazakhstan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20191119.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 qualifying (round 10 of 10): Scotland 3-1 Kazakhstan (HT 0-1), 2019-11-19, Hampden Park, attendance 19,515, referee Bas Nijhuis (Netherlands). Scorers as printed: John McGinn 48' and 90', Steven Naismith 64' (Scotland); Baktiyor Zainutdinov 34' (Kazakhstan). Scotland XI (Stephen Clarke; captain as printed in the XI): David Marshall; Liam Palmer; Greg Taylor; Ryan Jack; Declan Gallagher; Scott McKenna; James Forrest; John McGinn; Steven Naismith (captain); Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Oliver Burke 77' (Naismith), John Fleck 83' (Christie), Stuart Armstrong 91' (McGinn). Kazakhstan XI: Dmytro Nepohodov; Yuriy Logvinenko; Dmitriy Shomko; Sergey Malyi; Gafurzhan Suyumbayev; Aleksandr Marochkin; Aybol Abiken; Baktiyor Zainutdinov; Bauyrzhan Islamkhan (captain); Yuriy Pertsukh; Aleksey Shchetkin. Kazakhstan substitutes: Maxim Fedin 74' (Islamkhan), Islambek Kuat 74' (Pertsukh), Abat Aymbetov 83' (Shchetkin). Managers: Stephen Clarke (Scotland); Kazakhstan manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20200904-scotland-v-israel-nl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-09-04",
+  "effective": "2020-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20200904-scotland-v-israel-nl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20200904.html"
+  ],
+  "notes": "R-309: UEFA Nations League B (2020-21): Scotland 1-1 Israel (HT 1-0), 2020-09-04, Hampden Park, attendance 0 (behind closed doors), referee Slavko Vincic (Slovenia). Scorers as printed: Ryan Christie 45' (pen) (Scotland); Eran Zahavi 73' (Israel). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Scott McTominay; Andy Robertson; Ryan Jack (captain); Scott McKenna; Kieran Tierney; James Forrest; John McGinn; Lyndon Dykes; Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Stuart Armstrong 79' (McGinn), Oliver Burke 74' (Dykes). Israel XI: Ofir Marciano; Eli Dasa; Eytan Tibi; Hatem Abd Elhamed; Taleb Twatiha; Bibras Natkho (captain); Eran Zahavi; Dor Peretz; Moanes Dabour; Nir Bitton; Manor Solomon. Israel substitutes: Yonatan Cohen 72' (Peretz), Shon Weissman 79' (Dabour), Dan Glazer 90' (Solomon). Managers: Steve Clarke (Scotland); Israel manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20200907-scotland-v-czech-republic-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-09-07",
+  "effective": "2020-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20200907-scotland-v-czech-republic-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20200907.html"
+  ],
+  "notes": "R-309: UEFA Nations League B: Czech Republic 1-2 Scotland (HT 1-1), 2020-09-07, Andruv Stadion, Olomouc, attendance 0, referee Serdar Gozubuyuk (Netherlands). Scorers as printed: Lyndon Dykes 27', Ryan Christie 52' (pen) (Scotland); Jakub Pesek 11' (Czech Republic). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Liam Palmer; Andy Robertson; Liam Cooper (captain); Scott McKenna; Scott McTominay; Stuart Armstrong; John Fleck; Lyndon Dykes; Kenny McLean; Ryan Christie. Scotland substitutes (minute, for whom): Callum McGregor 80' (Armstrong), John McGinn 71' (Fleck), Callum Paterson 67' (Dykes). Czech Republic XI: Ales Mandous; Jaroslav Zeleny; Tomas Holes; Roman Hubnik (captain); Vaclav Jemelka; Adam Janos; Marek Havlik; Tomas Malinsky; Lukas Budinsky; Jakub Pesek; Stanislav Tecl. Czech Republic substitutes: Antonin Rusek 82' (Havlik), Radim Breite 55' (Budinsky), Roman Potocny 76' (Pesek). Managers: Steve Clarke (Scotland); Czech Republic manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201008-scotland-v-israel-playoff-sf",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-10-08",
+  "effective": "2020-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201008-scotland-v-israel-playoff-sf",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201008.html"
+  ],
+  "notes": "R-309: Euro 2020 qualifying play-off semi-final (the page prints 'UEFA Nations League 2019 Playoff SF'): Scotland 0-0 Israel a.e.t. (HT 0-0), Scotland winning 5-4 on penalties, 2020-10-08, Hampden Park, attendance 0, referee Ovidiu Hategan (Romania). Scorers as printed: none (penalty scorers not printed). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Scott McTominay (captain); Declan Gallagher; Liam Cooper; John McGinn; Ryan Jack; Lyndon Dykes; Callum Paterson; Oli McBurnie. Scotland substitutes (minute, for whom): Kenny McLean 113' (O'Donnell), Ryan Fraser 83' (Jack), Callum Paterson 91' (Dykes; the page also lists Paterson in the XI, as printed), Lawrence Shankland 73' (McBurnie). Israel XI: Ofir Marciano; Eli Dasa; Eytan Tibi; Hatem Abd Elhamed; Shiran Yeini; Bibras Natkho (captain); Eran Zahavi; Eyal Golasa; Moanes Dabour; Nir Bitton; Manor Solomon. Israel substitutes: Mohammad Abu Fani 69' (Natkho), Ilay Elmkies 100' (Golasa), Shon Weissman 83' (Dabour). Managers: Steve Clarke (Scotland); Israel manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201011-scotland-v-slovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-10-11",
+  "effective": "2020-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201011-scotland-v-slovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201011.html"
+  ],
+  "notes": "R-309: UEFA Nations League B: Scotland 1-0 Slovakia (HT 0-0), 2020-10-11, Hampden Park, attendance 0, referee Davide Massa (Italy). Scorers as printed: Lyndon Dykes 54' (Scotland). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Scott McTominay (captain); Declan Gallagher; Andrew Considine; John McGinn; Kenny McLean; Lyndon Dykes; John Fleck; Ryan Fraser. Scotland substitutes (minute, for whom): Ryan Jack 89' (McGinn), Oli McBurnie 72' (Dykes), Callum McGregor 72' (Fleck), Callum Paterson 85' (Fraser). Slovakia XI: Dusan Kuciak; Jakub Holubek; Branislav Ninaj; Martin Valjent; Martin Koscelnik; Jan Gregus; Marek Hamsik (captain); Matus Bero; Ivan Schranz; Lukas Haraslin; Robert Bozenik. Slovakia substitutes: Juraj Kucka 62' (Hamsik), Ondrej Duda 22' (Bero), Robert Mak 62' (Schranz), Albert Rusnak 76' (Haraslin), Pavol Safranko 76' (Bozenik). Managers: Steve Clarke (Scotland); Slovakia manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201014-scotland-v-czech-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-10-14",
+  "effective": "2020-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201014-scotland-v-czech-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201014.html"
+  ],
+  "notes": "R-309: UEFA Nations League B: Scotland 1-0 Czech Republic (HT 1-0), 2020-10-14, Hampden Park, attendance 0, referee Felix Zwayer (Germany). Scorers as printed: Ryan Fraser 6' (Scotland). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Greg Taylor; Scott McTominay; Declan Gallagher; Andrew Considine; John McGinn (captain); Ryan Jack; Lyndon Dykes; Callum McGregor; Ryan Fraser. Scotland substitutes (minute, for whom): Oli McBurnie 65' (Dykes), Kenny McLean 70' (Fraser), Paul Hanlon 79' (Taylor), Callum Paterson 79' (McGinn). Czech Republic XI: Tomas Vaclik; Ondrej Kudela; Ondrej Celustka; Jan Boril; Vladimir Coufal; Vladimir Darida (captain); Lukas Masopust; Lukas Provod; Tomas Soucek; Matej Vydra; Alex Kral. Czech Republic substitutes: David Hovorka 20' (Celustka), Tomas Poznar 65' (Masopust), Petr Sevcik 65' (Provod), Michael Rabusic 77' (Vydra), Pavel Kaderabek 77' (Kral). Managers: Steve Clarke (Scotland); Czech Republic manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201112-scotland-v-serbia-playoff-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-11-12",
+  "effective": "2020-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201112-scotland-v-serbia-playoff-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201112.html"
+  ],
+  "notes": "R-309: Euro 2020 qualifying play-off final (the page prints 'UEFA Nations League 2019 Playoff Final'): Serbia 1-1 Scotland a.e.t. (HT 0-0), Scotland winning 5-4 on penalties, 2020-11-12, Stadion Rajko Mitic, Belgrade, attendance 0, referee Antonio Mateu Lahoz (Spain). Scorers as printed: Ryan Christie 52' (Scotland); Luka Jovic 90' (Serbia). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Scott McTominay (captain); Declan Gallagher; Kieran Tierney; John McGinn; Ryan Jack; Lyndon Dykes; Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Leigh Griffiths 118' (O'Donnell), Kenny McLean 83' (McGinn), Oli McBurnie 82' (Dykes), Callum Paterson 87' (Christie). Serbia XI: Predrag Rajkovic; Stefan Mitrovic; Nikola Milenkovic; Darko Lazovic; Nemanja Gudelj; Filip Kostic; Sasa Lukic; Sergej Milinkovic-Savic; Nemanja Maksimovic; Dusan Tadic; Aleksandar Mitrovic (captain). Serbia substitutes: Uros Spajic 108' (S. Mitrovic), Filip Mladenovic 59' (Kostic), Aleksandar Katai 70' (Milinkovic-Savic), Luka Jovic 70' (Maksimovic). Managers: Steve Clarke (Scotland); Serbia manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201115-scotland-v-slovakia-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-11-15",
+  "effective": "2020-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201115-scotland-v-slovakia-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201115.html"
+  ],
+  "notes": "R-309: UEFA Nations League B: Slovakia 1-0 Scotland (printed on the page as 0-1; half-time also printed 0-1), 2020-11-15, Stadion Antona Malatinskeho, Trnava, attendance 0, referee Istvan Kovacs (Romania). Scorers as printed: Jan Gregus 32' (Slovakia). Scotland XI (Steve Clarke; captain as printed in the XI): Craig Gordon; Liam Palmer; Kieran Tierney; Scott McKenna; Liam Cooper; Andrew Considine; John McGinn (captain); Kenny McLean; Oli McBurnie; Stuart Armstrong; Ryan Christie. Scotland substitutes (minute, for whom): Leigh Griffiths 68' (Considine), Lawrence Shankland 86' (Armstrong). Slovakia XI: Marek Rodak; Peter Pekarik; Robert Mazan; Lubomir Satka; Milan Skriniar; Marek Hamsik (captain); Juraj Kucka; Jan Gregus; Patrik Hrosovsky; Ondrej Duda; Michal Duris. Slovakia substitutes: Albert Rusnak 68' (Hamsik), Stanislav Lobotka 61' (Kucka), Pavol Safranko 93' (Duris). Managers: Steve Clarke (Scotland); Slovakia manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20201118-scotland-v-israel-away",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-11-18",
+  "effective": "2020-11-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20201118-scotland-v-israel-away",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20201118.html"
+  ],
+  "notes": "R-309: UEFA Nations League B: Israel 1-0 Scotland (HT 0-1 as printed), 2020-11-18, Netanya Stadium, attendance 0, referee Pawel Raczkowski (Poland). Scorers as printed: Manor Solomon 44' (Israel). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Scott McTominay (captain); Declan Gallagher; Kieran Tierney; John McGinn; Ryan Jack; Lyndon Dykes; Callum McGregor; Ryan Christie. Scotland substitutes (minute, for whom): Leigh Griffiths 61' (McGinn), Oli McBurnie 61' (Dykes), Oliver Burke 73' (O'Donnell), Scott McKenna 73' (Gallagher), Kenny McLean 82' (McGregor). Israel XI: Ofir Marciano; Shiran Yeini; Eytan Tibi; Eli Dasa; Sun Menahem; Bibras Natkho (captain); Nir Bitton; Manor Solomon; Eran Zahavi; Shon Weissman; Neta Lavi. Israel substitutes: Eyal Golasa 62' (Natkho), Orel Dgani 78' (Yeini), Mohammad Abu Fani 78' (Lavi), Yonatan Cohen 84' (Solomon). Managers: Steve Clarke (Scotland); Israel manager not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20210614-scotland-v-czech-republic-euro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-06-14",
+  "effective": "2021-06-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20210614-scotland-v-czech-republic-euro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20210614.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 finals, group D (round 1 of 3): Scotland 0-2 Czech Republic (HT 0-1), 2021-06-14, Hampden Park, attendance 9,847, referee Daniel Siebert (Germany). Scorers as printed: Patrik Schick 42', 52' (Czech Republic). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Jack Hendry (captain); Grant Hanley; Liam Cooper; John McGinn; Scott McTominay; Lyndon Dykes; Ryan Christie; Stuart Armstrong. Scotland substitutes (minute, for whom): James Forrest 79' (O'Donnell), Callum McGregor 67' (Hendry), Kevin Nisbet 79' (Dykes), Che Adams 46' (Christie), Ryan Fraser 67' (Armstrong). Czech Republic XI: Tomas Vaclik; Vladimir Coufal; Jan Boril; Ondrej Celustka; Alex Kral; Tomas Kalas; Lukas Masopust; Vladimir Darida (captain); Patrik Schick; Tomas Soucek; Jakub Jankto. Czech Republic substitutes: Tomas Holes 67' (Kral), Matej Vydra 72' (Masopust), Petr Sevcik 87' (Darida), Michael Krmencik 87' (Schick), Adam Hlozek 72' (Jankto). Managers: Steve Clarke (Scotland); Czech Republic manager not printed. The page's XI lists Hendry as captain; the Scotland captain at this match is as printed there. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20210622-scotland-v-croatia-euro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-06-22",
+  "effective": "2021-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20210622-scotland-v-croatia-euro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scotland/games/20210622.html"
+  ],
+  "notes": "R-309: UEFA Euro 2020 finals, group D (round 3 of 3): Scotland 1-3 Croatia (HT 1-1), 2021-06-22, Hampden Park, attendance 9,896, referee Fernando Rapallini (Argentina). Scorers as printed: Callum McGregor 42' (Scotland); Nikola Vlasic 17', Luka Modric 62', Ivan Perisic 77' (Croatia). Scotland XI (Steve Clarke; captain as printed in the XI): David Marshall; Stephen O'Donnell; Andy Robertson; Scott McTominay (captain); Grant Hanley; Kieran Tierney; John McGinn; Callum McGregor; Lyndon Dykes; Che Adams; Stuart Armstrong. Scotland substitutes (minute, for whom): Nathan Patterson 83' (O'Donnell), Scott McKenna 33' (Hanley), Kevin Nisbet 83' (Adams), Ryan Fraser 70' (Armstrong). Croatia XI: Dominik Livakovic; Josip Juranovic; Josko Gvardiol; Dejan Lovren; Marcelo Brozovic; Domagoj Vida; Nikola Vlasic; Mateo Kovacic; Bruno Petkovic; Luka Modric; Ivan Perisic. Croatia substitutes: Borna Barisic 71' (Gvardiol), Andrej Kramaric 70' (Petkovic), Luka Ivanusec 76' (Vlasic), Ante Rebic 81' (Perisic). Managers: Steve Clarke (Scotland); Croatia manager not printed. Scotland's second group match was v England (not staged by brief). The Scotland XI: the Croatia page sits third in the group after the England match. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-1213-celtic-europa-league-group-b-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-13",
+  "effective": "2018-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-1213-celtic-europa-league-group-b-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Celtic in the 2018-19 Europa League group B: second, 9 points. Celtic's six matches: 20 Sep 2018 Celtic 1-0 Rosenborg; 4 Oct Red Bull Salzburg 3-1 Celtic; 25 Oct RB Leipzig 2-0 Celtic; 8 Nov Celtic 2-1 RB Leipzig; 29 Nov Rosenborg 0-1 Celtic; 13 Dec Celtic 1-2 Red Bull Salzburg. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Red Bull Salzburg 6-0-0 17-6 18; 2 Celtic 3-0-3 6-8 9; 3 RB Leipzig 2-1-3 9-8 7; 4 Rosenborg 0-1-5 4-14 1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-1025-rangers-europa-league-group-g-2018-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-10-25",
+  "effective": "2018-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-1025-rangers-europa-league-group-g-2018-19",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Rangers in the 2018-19 Europa League group G: third, 6 points; the page text read prints no position number for Villarreal and the order is as printed. Only three results were read: 20 Sep 2018 Villarreal 2-2 Rangers; 4 Oct Rangers 3-1 Rapid Wien; 25 Oct Rangers 0-0 Spartak Moscow (event dated at the last of them); Rangers' other three matches were not read. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Villarreal 2-4-0 12-5 10; 2 Rapid Wien 3-1-2 6-9 10; 3 Rangers 1-3-2 8-8 6; 4 Spartak Moscow 1-2-3 8-12 5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-1212-celtic-europa-league-group-e-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-12-12",
+  "effective": "2019-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-1212-celtic-europa-league-group-e-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Celtic in the 2019-20 Europa League group E: first, 13 points. Matches: 19 Sep 2019 Rennes 1-1 Celtic; 3 Oct Celtic 2-0 CFR Cluj; 24 Oct Celtic 2-1 Lazio; 7 Nov Lazio 1-2 Celtic; 28 Nov Celtic 3-1 Rennes; 12 Dec CFR Cluj 2-0 Celtic. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Celtic 4-1-1 10-6 13; 2 CFR Cluj 4-0-2 6-4 12; 3 Lazio 2-0-4 6-9 6; 4 Rennes 1-1-4 5-8 4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-1212-rangers-europa-league-group-g-2019-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-12-12",
+  "effective": "2019-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-1212-rangers-europa-league-group-g-2019-20",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Rangers in the 2019-20 Europa League group G: second, 9 points. Matches: 19 Sep 2019 Rangers 1-0 Feyenoord; 3 Oct Young Boys 2-1 Rangers; 24 Oct Porto 1-1 Rangers; 7 Nov Rangers 2-0 Porto; 28 Nov Feyenoord 2-2 Rangers; 12 Dec Rangers 1-1 Young Boys. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Porto 3-1-2 8-9 10; 2 Rangers 2-3-1 8-6 9; 3 Young Boys 2-2-2 8-7 8; 4 Feyenoord 1-2-3 7-9 5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-1022-celtic-europa-league-group-h-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-10-22",
+  "effective": "2020-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-1022-celtic-europa-league-group-h-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Celtic in the 2020-21 Europa League group H: fourth, 4 points. The only dated Celtic match read: 22 Oct 2020 Celtic 1-3 Milan (event date). The other five scores come from the page's grid, with home and away read by the summariser and no dates: Milan 4-2 Celtic, Lille 2-2 Celtic, Sparta Prague 4-1 Celtic, Celtic 3-2 Lille, Celtic 1-4 Sparta Prague. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Milan 4-1-1 12-7 13; 2 Lille 3-2-1 14-8 11; 3 Sparta Prague 2-0-4 10-12 6; 4 Celtic 1-1-4 10-19 4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-1210-rangers-europa-league-group-d-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-12-10",
+  "effective": "2020-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-1210-rangers-europa-league-group-d-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Rangers in the 2020-21 Europa League group D: first, 4 wins and 2 draws, 13-7, 14 points (only the Rangers row was read, so no full table is checked). Matches: 22 Oct 2020 Standard Liege 0-2 Rangers; 29 Oct Rangers 1-0 Lech Poznan; 5 Nov Benfica 3-3 Rangers; 26 Nov Rangers 2-2 Benfica; 3 Dec Rangers 3-2 Standard Liege; 10 Dec Lech Poznan 0-2 Rangers. Rangers' goals in the six scores add to 13 and the goals against to 7, as in the row. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0916-celtic-europa-league-group-g-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-09-16",
+  "effective": "2021-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0916-celtic-europa-league-group-g-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Celtic in the 2021-22 Europa League group G: third, 9 points. The only dated Celtic match read: 16 Sep 2021 Real Betis 4-3 Celtic (event date). The other scores come from the page's grid with home and away read by the summariser and no dates: Bayer Leverkusen 3-2 Celtic, Celtic 0-4 Bayer Leverkusen, Celtic 3-2 Real Betis, Celtic 2-0 Ferencvaros, Ferencvaros 2-3 Celtic. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Bayer Leverkusen 4-1-1 14-5 13; 2 Real Betis 3-1-2 12-12 10; 3 Celtic 3-0-3 13-15 9; 4 Ferencvaros 1-0-5 5-12 3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-1209-rangers-europa-league-group-a-2021-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-12-09",
+  "effective": "2021-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-1209-rangers-europa-league-group-a-2021-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_group_stage"
+  ],
+  "notes": "R-309: Rangers in the 2021-22 Europa League group A: second, 8 points. Matches: 16 Sep 2021 Rangers 0-2 Lyon; 30 Sep Sparta Prague 1-0 Rangers; 21 Oct Rangers 2-0 Brondby; 4 Nov Brondby 1-1 Rangers; 25 Nov Rangers 2-0 Sparta Prague; 9 Dec Lyon 1-1 Rangers. Full table (W-D-L GF-GA Pts; checked in code (4 rows, games = W+D+L, 3W+D less printed deductions = points, wins = losses, GF = GA, points descending): no defects): 1 Lyon 5-1-0 16-5 16; 2 Rangers 2-2-2 6-5 8; 3 Sparta Prague 2-1-3 6-9 7; 4 Brondby 0-2-4 2-11 2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2022-0518-europa-league-final-eintracht-frankfurt-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2022-05-18",
+  "effective": "2022-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2022-0518-europa-league-final-eintracht-frankfurt-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_UEFA_Europa_League_final"
+  ],
+  "notes": "R-309: 2022 UEFA Europa League final: Eintracht Frankfurt 1-1 Rangers a.e.t., Frankfurt winning 5-4 on penalties, 18 May 2022 (21:00 UTC+2), Estadio Ramon Sanchez Pizjuan, Seville, attendance 38,842, referee Slavko Vincic (Slovenia). Half-time not printed (first-half statistics list 0 goals each). Goals: Joe Aribo 57' (Rangers), Rafael Santos Borre 69' (Frankfurt). Penalties (kick order not printed): Frankfurt scored Lenz, Hrustic, Kamada, Kostic, Borre; Rangers scored Tavernier, Davis, Arfield, Roofe and Aaron Ramsey missed. Man of the match Kevin Trapp. Eintracht Frankfurt XI (manager Oliver Glasner): Kevin Trapp; Evan Ndicka (off 100'); Tuta (off 58'); Almamy Toure; Ansgar Knauff; Djibril Sow (off 106'); Sebastian Rode (captain, off 90'); Filip Kostic; Jesper Lindstrom (off 70'); Daichi Kamada; Rafael Santos Borre. Substitutes used: Makoto Hasebe 58', Jens Petter Hauge 70', Kristijan Jakic 90', Christopher Lenz 100', Ajdin Hrustic 106'; not used: Jens Grahl, Timothy Chandler, Danny da Costa, Aymen Barkok, Sam Lammers, Ragnar Ache, Goncalo Paciencia. Rangers XI (manager Giovanni van Bronckhorst): Allan McGregor; James Tavernier (captain); Connor Goldson; Calvin Bassey; Borna Barisic (off 117'); Ryan Jack (off 74'); John Lundstram; Ryan Kent; Scott Wright (booked 73', off 74'); Glen Kamara (off 91'); Joe Aribo (booked 62', off 101'). Substitutes used: Steven Davis 74' (for Jack), Fashion Sakala 74' (for Wright), Scott Arfield 91' (for Kamara), James Sands 101' (for Aribo), Aaron Ramsey 117' (for Barisic), Kemar Roofe 117' (for Sakala); not used: Robby McCrorie, Jon McLaughlin, Leon Balogun, Leon King, Amad Diallo, Alex Lowry. Frankfurt had no cards. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2018-0710-shkendija-the-new-saints-champions-league-qr1",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-07-10",
+  "effective": "2018-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2018-0710-shkendija-the-new-saints-champions-league-qr1",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_qualifying_phase_and_play-off_round"
+  ],
+  "notes": "R-309: 2018-19 Champions League first qualifying round: Shkendija (North Macedonia) 5-0 The New Saints (Wales) on 10 July 2018 and The New Saints 4-0 Shkendija on 17 July 2018 (second leg printed 0-4 from Shkendija's side); Shkendija went through 5-4 on aggregate. Same round, dates of each tie not printed (first legs 10 and 11 July, second legs 17 and 18 July 2018): Alashkert (Armenia) v Celtic, first leg 0-3 and second leg 0-3 as printed from Alashkert's side, Celtic 6-0 on aggregate (Scotland; first-leg and second-leg venues as printed in the table); Ludogorets Razgrad 7-0 and 2-0 v Crusaders (Northern Ireland), 9-0 on aggregate; Cork City (Ireland) v Legia Warsaw 0-1 and 0-3 as printed from Cork's side, Legia 4-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0709-first-qualifying-round-dundalk-celtic-new-saints-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-07-09",
+  "effective": "2019-07-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0709-first-qualifying-round-dundalk-celtic-new-saints-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Champions_League_qualifying_phase_and_play-off_round"
+  ],
+  "notes": "R-309: 2019-20 Champions League first qualifying round (first legs 9-10 July, second legs 16-17 July 2019; each tie's day is not printed, so the event date is the first possible first-leg day). As printed, leg scores are from the first named team's side; the page does not make home and away clear in the summary: Dundalk v Riga 0-0 and 0-0 a.e.t., 0-0 on aggregate, Dundalk won 5-4 on penalties; Celtic v Sarajevo legs printed 1-3 and 1-2 (Celtic's score first in this reading is not certain), aggregate 2-5, Celtic advanced; The New Saints v Feronikeli 2-2 and 1-0, aggregate 3-2, The New Saints advanced; Linfield v Rosenborg 0-2 and 0-4, aggregate 0-6, Rosenborg advanced. The aggregates printed for Celtic (2-5) and the Sarajevo legs do not agree with Celtic advancing in the order read; recheck the page before use. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2019-0627-progres-niederkorn-cardiff-met-europa-league-prelim",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2019-06-27",
+  "effective": "2019-06-27",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2019-0627-progres-niederkorn-cardiff-met-europa-league-prelim",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019%E2%80%9320_UEFA_Europa_League_qualifying_phase_and_play-off_round"
+  ],
+  "notes": "R-309: 2019-20 Europa League preliminary round: Progres Niederkorn (Luxembourg) 1-0 Cardiff Metropolitan University and Cardiff Met 2-1 on the second leg (printed 1-2 from Progres' side), 2-2 on aggregate, Progres Niederkorn advanced on away goals. The page prints only the windows: first legs 27 June, second legs 2 and 4 July 2019. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2020-0808-linfield-champions-league-prelim-2020-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2020-08-08",
+  "effective": "2020-08-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2020-0808-linfield-champions-league-prelim-2020-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Champions_League_qualifying_phase_and_play-off_round"
+  ],
+  "notes": "R-309: 2020-21 Champions League single-leg qualifying, as printed: preliminary round semi-final 8 August 2020 Tre Fiori 0-2 Linfield; final 11 August 2020 Drita 0-3 Linfield (awarded after Drita's players tested positive for COVID-19); first qualifying round 18 August 2020 Legia Warsaw 1-0 Linfield and Celtic 6-0 KR; 19 August 2020 Connah's Quay Nomads 0-2 Sarajevo (Connah's Quay listed first, venue not read); Celje 3-0 Dundalk (date not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2021-0707-champions-league-qr1-shamrock-connahs-quay-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2021-07-07",
+  "effective": "2021-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2021-0707-champions-league-qr1-shamrock-connahs-quay-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Champions_League_qualifying_phase_and_play-off_round"
+  ],
+  "notes": "R-309: 2021-22 Champions League first qualifying round as read: Slovan Bratislava 2-0 Shamrock Rovers (7 July 2021) and Shamrock Rovers 2-1 Slovan Bratislava (13 July 2021), Slovan Bratislava 3-2 on aggregate; Connah's Quay Nomads v Alashkert 2-2 and 0-1 a.e.t. (as the summariser printed them, Connah's Quay's score first; dates not printed), Alashkert advanced 3-2 on aggregate; Linfield v Zalgiris 1-3 and 1-2 (Zalgiris advanced 5-2 as printed; dates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
  }
 ]
