@@ -26,8 +26,8 @@ import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
  * end of the month (D30: placeholder rule; a week's pay at least, the summer pay in the close season, an amateur's
  * expenses are not a wage). He leaves the squad and the books ({@link ContractManager#leave}) and joins the men any
  * club may approach: the free agents and his old region's candidates, under the usual registration rules (R-07: his
- * pending registration lapses; any club that signs him later needs the FA Council's consent for a second registration
- * in the season). No club goes under {@link #MIN_MEN} men.
+ * pending registration lapses; any club that signs him later as a professional needs the FA Council's consent for a
+ * second registration in the season, an amateur needs none: {@code recruitment/rules.json}). No club goes under {@link #MIN_MEN} men.
  * <p>
  * The player's club asks first ({@link #payUpPence}, {@link CandidateSources#canAfford}, BUG-06). An AI club at debt
  * level 2 or 3 releases its least-picked man by the same {@link #release} (D31), at most one man a month.
