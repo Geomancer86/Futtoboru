@@ -120,7 +120,7 @@ class ViewPassesTest {
             v.frame(1.0 / 60);
         }
         ActorPass actors = w.engine().getSystem(ActorPass.class);
-        assertEquals(26 + 8, actors.size(), "26 actors, 4 posts, 4 corner flags");
+        assertEquals(26 + 8 + 2, actors.size(), "26 actors, 4 posts, 4 corner flags, 2 trainers");
         double lastY = Double.POSITIVE_INFINITY;
         int balls = 0;
         for (int i = 0; i < actors.size(); i++) {

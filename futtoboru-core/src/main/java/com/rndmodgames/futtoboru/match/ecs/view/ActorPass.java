@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawRecord;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
+import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
@@ -45,6 +46,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     public static final int BALL = 1;
     public static final int POST = 2;
     public static final int FLAG = 3;
+    /** ANIM-02: a trainer ({@code ref} = team, 0 home, 1 away). */
+    public static final int TRAINER = 4;
 
     /** Placeholder kits: shirt, knickers, socks per role (home, away, official). */
     private static final int[][] KITS = { { ArtMath.RED, ArtMath.WHITE, ArtMath.NAVY },
@@ -67,9 +70,11 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<BallComponent> balls = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
     private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
+    private final ComponentMapper<OfficialComponent> officials = ComponentMapper.getFor(OfficialComponent.class);
     private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
+    private final TrainerFigures trainers = new TrainerFigures();
     private final DepthSort sort = new DepthSort();
     private int[] kinds = new int[64];
     private int[] refs = new int[64];
@@ -98,6 +103,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 case ACTOR -> actor(batch, art, interpolation.get(refs[e]), kits[e]);
                 case BALL -> ball(batch, art, interpolation.get(refs[e]));
                 case POST -> post(batch, art.white(), refs[e]);
+                case TRAINER -> trainer(batch, art, refs[e]);
                 default -> flag(batch, art.white(), refs[e], frame.viewSeconds());
             }
         }
@@ -132,10 +138,14 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             entry(id.role == SpawnRole.BALL ? BALL : ACTOR, i, kit, -t.y, id.index);
         }
         feedCues();
+        feedTrainers();
         PitchGeometry pitch = view.pitch();
         for (int k = 0; k < 4; k++) {
             entry(POST, k, 0, -postY(pitch, k), 100_000 + k);
             entry(FLAG, k, 0, -flagY(pitch, k), 200_000 + k);
+        }
+        for (int team = 0; team < 2; team++) {
+            entry(TRAINER, team, 0, -trainerY(team), 300_000 + team);
         }
         sort.sort();
     }
@@ -172,6 +182,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 if (PoseCues.claim(law)) {
                     appeal(cues, law, now);
                 }
+                officials(cues, law, now);
             }
         }
         cues.setThrowReady(throwTaker());
@@ -186,7 +197,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             BodyComponent b = bodies.get(t.entity);
-            if (b == null || b.team.ordinal() != law.appealingTeam || b.slot == 0) {
+            if (b == null || b.team.ordinal() != law.appealingTeam) {
                 continue;
             }
             double d = (b.x - law.x) * (b.x - law.x) + (b.y - law.y) * (b.y - law.y);
@@ -205,6 +216,103 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         for (int a : best) {
             cues.start(a, PoseCues.Cue.APPEAL, Double.NaN, now);
         }
+    }
+
+    /**
+     * ANIM-02: the umpire of the half where a claim was made raises his flag at once; the referee signals
+     * {@link PoseCues#SIGNAL_DELAY_S} after any decision with a restart. Read only, from the view transforms.
+     */
+    private void officials(PoseCues cues, LawRecord law, double now) {
+        boolean flag = PoseCues.claim(law) || (law.type == LawRecord.OFFSIDE && law.given);
+        boolean signal = PoseCues.decision(law);
+        if (!flag && !signal) {
+            return;
+        }
+        int umpire = -1;
+        double umpireD = Double.MAX_VALUE;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            OfficialComponent o = officials.get(t.entity);
+            if (o == null) {
+                continue;
+            }
+            int key = ids.get(t.entity).index;
+            if (signal && o.isReferee()) {
+                cues.startLater(key, PoseCues.Cue.SIGNAL, now, PoseCues.SIGNAL_DELAY_S);
+            } else if (flag && !o.isReferee() && Math.abs(t.x - law.x) < umpireD) {
+                umpireD = Math.abs(t.x - law.x);
+                umpire = key;
+            }
+        }
+        if (umpire >= 0) {
+            cues.start(umpire, PoseCues.Cue.FLAG, Double.NaN, now);
+        }
+    }
+
+    // ---- trainers (ANIM-02) ------------------------------------------------------------------------------------------
+
+    /** Y of a trainer at rest: just behind the touchline on the far side, as the touchline people stand. */
+    private double trainerY(int team) {
+        return view.trainers().y(team);
+    }
+
+    /**
+     * Steps both trainers by this frame's time (zero while paused), after naming the man each should attend: the
+     * first man of the side lying off ({@code InjuryComponent.OFF}) that has not been seen to yet. Read only.
+     */
+    private void feedTrainers() {
+        TrainerLife life = view.trainers();
+        life.setPitch(view.pitch().halfLength(), view.pitch().halfWidth());
+        if (interpolation.replay() != null) {
+            return;
+        }
+        double dt = view.paused() ? 0 : view.frameSeconds();
+        int[] key = { -1, -1 };
+        double[] x = new double[2];
+        double[] y = new double[2];
+        boolean[] carried = new boolean[2];
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            InjuryComponent inj = injuries.get(t.entity);
+            BodyComponent b = bodies.get(t.entity);
+            if (inj == null || b == null || !inj.isOff()) {
+                continue;
+            }
+            int team = b.team.ordinal();
+            int k = ids.get(t.entity).index;
+            if (team > 1 || life.seen(k) || (key[team] >= 0 && (key[team] == life.current(team)
+                    || (k != life.current(team) && key[team] < k)))) {
+                continue;
+            }
+            key[team] = k;
+            x[team] = t.x;
+            y[team] = t.y;
+            carried[team] = inj.carriedOff;
+        }
+        for (int team = 0; team < 2; team++) {
+            life.update(dt, team, key[team], x[team], y[team], carried[team]);
+        }
+    }
+
+    private void trainer(Batch batch, ViewArt art, int team) {
+        TrainerLife life = view.trainers();
+        ReplayBuffer clip = interpolation.replay();
+        double x;
+        double y;
+        int anim;
+        int dir;
+        if (clip != null && clip.hasTrainers()) {
+            x = clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_X);
+            y = clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_Y);
+            anim = (int) clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_ANIM);
+            dir = (int) clip.trainerAt(interpolation.replayAt(), team, ReplayBuffer.T_DIR);
+        } else {
+            x = life.x(team);
+            y = life.y(team);
+            anim = life.anim(team);
+            dir = life.dir(team);
+        }
+        trainers.draw(batch, art, view, x, y, anim, dir);
     }
 
     private BodyComponent bodyOf(int index) {
@@ -353,6 +461,11 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             double dt = view.tickSeconds();
             p.vx = (t.currX() - t.prevX()) / dt;
             p.vy = (t.currY() - t.prevY()) / dt;
+            if (officials.get(t.entity) != null) {
+                PoseCues cues = view.cues();
+                p.cue = cues.cue(id.index, view.viewSeconds());
+                p.cueAge = cues.age(id.index, view.viewSeconds());
+            }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }

@@ -26,7 +26,9 @@ public final class PoseCues {
         NONE("", 0, 0), KICK("kick", 4, 10), HEADER("header", 3, 8), THROW("throwin", 2, 4),
         THROW_READY("throwin", 1, 4), CATCH("catch", 3, 8), PUNCH("punch", 3, 10), DIVE("dive", 3, 7),
         /** ANIM-01 (appended: the replay buffer stores the ordinal): first touch, standing tackle, appeal, keeper's bounce. */
-        TRAP("trap", 3, 8), TACKLE("tackle", 4, 10), APPEAL("appeal", 3, 4, 1.0), BOUNCE("bounce", 4, 6);
+        TRAP("trap", 3, 8), TACKLE("tackle", 4, 10), APPEAL("appeal", 3, 4, 1.0), BOUNCE("bounce", 4, 6),
+        /** ANIM-02 (appended): an umpire's raised flag, the referee's signal; officials only. */
+        FLAG("flag", 2, 2, 1.5), SIGNAL("signal", 2, 2, 1.2);
 
         public final String anim;
         public final int frames;
@@ -65,6 +67,8 @@ public final class PoseCues {
     public static final long TACKLE_WINDOW_TICKS = 30;
     /** The men of the claiming side nearest a claim who raise an arm. */
     public static final int APPEALERS = 3;
+    /** The referee signals this long after the decision (s). */
+    public static final double SIGNAL_DELAY_S = 0.4;
     /** Kick cues start on the contact frame (the wind-up was shown before). */
     private static final int KICK_CONTACT_FRAME = 1;
 
@@ -149,7 +153,7 @@ public final class PoseCues {
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
             case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : Cue.NONE;
             case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;
-            case ActionRecord.TOUCHED -> !keeper && r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
+            case ActionRecord.TOUCHED -> r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
             default -> Cue.NONE;
         };
     }
@@ -176,6 +180,13 @@ public final class PoseCues {
                 || r.type == LawRecord.HANDBALL || r.type == LawRecord.CARRYING;
     }
 
+    /** The law records the referee decides on with a signal: a foul, offside, handball, carrying or goal with a restart. */
+    public static boolean decision(LawRecord r) {
+        boolean type = r.type == LawRecord.FOUL || r.type == LawRecord.OFFSIDE || r.type == LawRecord.HANDBALL
+                || r.type == LawRecord.CARRYING || r.type == LawRecord.DISPUTED_GOAL || r.type == LawRecord.GOAL;
+        return type && r.restartType >= 0;
+    }
+
     /** Reads one law decision: a throw-in taken is thrown; a rough or from-behind foul is a hack by the offender. */
     public void onLaw(LawRecord r, double now) {
         if (r.type == LawRecord.FOUL && r.offender >= 0
@@ -193,6 +204,11 @@ public final class PoseCues {
     /** Who stands ready to throw in (arms overhead), -1 nobody; set by the pass from the play state. */
     public void setThrowReady(int actor) {
         throwReady = actor;
+    }
+
+    /** ANIM-02: starts a cue {@code delay} seconds after {@code now} (nothing shows before). */
+    public void startLater(int actor, Cue c, double now, double delay) {
+        start(actor, c, Double.NaN, now + delay);
     }
 
     /** Starts a cue for man {@code actor} at view time {@code now}; {@code heading} NaN = keep his facing. */
@@ -225,7 +241,7 @@ public final class PoseCues {
             return Cue.NONE;
         }
         Cue c = actor < cue.length ? cue[actor] : Cue.NONE;
-        if (c != Cue.NONE && age(actor, now) < c.seconds()) {
+        if (c != Cue.NONE && now >= start[actor] && age(actor, now) < c.seconds()) {
             return c;
         }
         return actor == throwReady ? Cue.THROW_READY : Cue.NONE;
