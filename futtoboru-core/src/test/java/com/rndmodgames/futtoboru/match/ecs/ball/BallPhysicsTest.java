@@ -419,8 +419,10 @@ class BallPhysicsTest {
      * it only in a PR that intentionally changes the physics (and bump EcsMatchEngine.ENGINE_VERSION).
      * Re-pinned by E-14 (ecs-0.3): the full simulation now includes the action system, which adds a
      * {@code PossessionComponent} to the ball (hashed); the ball's flight is unchanged.
+     * Re-pinned by ENG-MEN2 (ecs-0.29): the possession record hashes the previous touch (B-14 one-twos); the flight
+     * is unchanged.
      */
-    static final long GOLDEN = 0x374bc8c5e47bad57L;
+    static final long GOLDEN = 0x32621d753d5ff2d7L;
 
     @Test
     void sameInputGivesTheSameBitsOnEveryMachine() {

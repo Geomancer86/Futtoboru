@@ -262,7 +262,7 @@ final class SetPieceRole {
         }
         c.go(i, sx, sy, 1.5);
         if (!c.act[i].armed()) {
-            c.act[i].set(intent, tx, ty, tz, power, c.armTicks);
+            c.act[i].set(intent, tx, ty, tz, power, c.armTicks).setPiece = play.restartType().ordinal(); // B-14
         }
     }
 

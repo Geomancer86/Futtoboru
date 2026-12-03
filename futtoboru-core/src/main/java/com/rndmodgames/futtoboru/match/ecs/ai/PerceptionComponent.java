@@ -41,6 +41,8 @@ public final class PerceptionComponent implements Component, HashedComponent {
     /** The view-cone limit and its square, and the noise factor in front / behind (index of PerceptionSystem.side). */
     private double lim, lim2;
     private final double[] kSide = {1, 1};
+    /** B-14: the noise factor of this refresh ({@link AiParams#perceptionScale}). */
+    private double scale = 1;
     /** Scratch: the distance of the last {@link #look}. */
     private double lookD;
 
@@ -94,10 +96,16 @@ public final class PerceptionComponent implements Component, HashedComponent {
 
     /**
      * A refresh by {@link PerceptionSystem}: takes the lagged player snapshot ({@code 4 * n}: x, y, vx, vy), the
-     * observer {@code i} and his present body, and the noise key; fills the ball belief now, the rest when read.
+     * observer {@code i} and his present body, the noise key and his noise factor (B-14); fills the ball belief now,
+     * the rest when read.
      */
     void refresh(AiParams params, int i, double[] snap, double meX, double meY, double meVx, double meVy,
             double meFx, double meFy, long seed, long seen, double[] sb) {
+        refresh(params, i, snap, meX, meY, meVx, meVy, meFx, meFy, seed, seen, sb, 1);
+    }
+
+    void refresh(AiParams params, int i, double[] snap, double meX, double meY, double meVx, double meVy,
+            double meFx, double meFy, long seed, long seen, double[] sb, double scale) {
         p = params;
         self = i;
         seenTick = seen;
@@ -113,7 +121,9 @@ public final class PerceptionComponent implements Component, HashedComponent {
         truth[SLOTS * i + 3] = meVy;
         gen++;
 
-        kSide[1] = p.behindFactor;
+        this.scale = scale;
+        kSide[0] = scale; // B-14: his perception and concentration (tiring) scale every belief's noise
+        kSide[1] = p.behindFactor * scale;
         lim = p.viewCosLimit;
         lim2 = lim * lim;
         double k = look(sb[0], sb[1]);
@@ -197,6 +207,7 @@ public final class PerceptionComponent implements Component, HashedComponent {
         h.mix("per.my", meY);
         h.mix("per.mfx", meFx);
         h.mix("per.mfy", meFy);
+        h.mix("per.scale", scale);
         for (int j = 0; j < truth.length; j++) {
             h.mix("per.t", truth[j]);
         }

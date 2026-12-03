@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchInput;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
@@ -70,6 +72,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * (League best elevens 13.2, generated best elevens 9.9). Relative strength between men and clubs is kept.
      */
     static final double RATED_SCALE_OFFSET = 3.3;
+
+    /** B-14: a man's condition (0..100) before training first counts it (the training rules' default start). */
+    static final double CONDITION_START = TrainingRules.DEFAULTS.value("condition-start");
 
     private final EcsMatchEngine engine;
     private final TickProfiles ticks;
@@ -492,7 +497,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new AthleteInputs(a.position(), toward(a.speed(), k), toward(a.acceleration(), k),
                 toward(a.dexterity(), k), toward(a.stamina(), k), toward(a.endurance(), k), toward(a.strength(), k),
                 a.age(), a.condition(), a.shinPads(), a.kicking(), a.technique(), a.heading(), a.handling(),
-                a.dribbling(), a.tackling(), a.concentration());
+                a.dribbling(), a.tackling(), a.concentration(), a.traits());
     }
 
     /** Every rating moved by {@code shift} (clamped to 3..23); age and condition kept. */
@@ -504,7 +509,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 sh(a.dexterity(), shift), sh(a.stamina(), shift), sh(a.endurance(), shift), sh(a.strength(), shift),
                 a.age(), a.condition(), a.shinPads(), sh(a.kicking(), shift), sh(a.technique(), shift),
                 sh(a.heading(), shift), sh(a.handling(), shift), sh(a.dribbling(), shift), sh(a.tackling(), shift),
-                sh(a.concentration(), shift));
+                sh(a.concentration(), shift), a.traits().map(r -> sh(r, shift)));
     }
 
     private static double sh(double r, double shift) {
@@ -517,7 +522,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     static AthleteInputs standIn(Position pos) {
         double r = STAND_IN_RATING;
-        return new AthleteInputs(pos, r, r, r, r, r, r, 25, 1.0, null, r, r, r, r, r, r, r);
+        return new AthleteInputs(pos, r, r, r, r, r, r, 25, 1.0, null, r, r, r, r, r, r, r, Traits.uniform(r));
     }
 
     /** The player's ratings for the body and ball simulation, playing at {@code slot}'s position. */
@@ -531,9 +536,31 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         double handling = (v(p.getShotStopping()) + v(p.getHandToHand())) / 2;
         return new AthleteInputs(slot, v(p.getSpeed()), v(p.getAcceleration()), v(p.getDexterity()),
-                v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, 1.0, null, v(p.getKicking()),
-                v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()), v(p.getTackling()),
-                v(p.getConcentration()));
+                v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, condition(p), null,
+                v(p.getKicking()), v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()),
+                v(p.getTackling()), v(p.getConcentration()), traits(p));
+    }
+
+    /**
+     * B-14: the nineteen ratings the engine did not read before ENG-MEN2, in {@link Traits#NAMES} order; average where
+     * the player has none.
+     */
+    static Traits traits(Player p) {
+        return new Traits(v(p.getJumping()), v(p.getCourage()), v(p.getDetermination()), v(p.getLeadership()),
+                v(p.getPerception()), v(p.getPositioning()), v(p.getTeamwork()), v(p.getLongShots()),
+                v(p.getTrickShots()), v(p.getOneTwos()), v(p.getFreeKicks()), v(p.getCornerKicks()),
+                v(p.getPenaltyKicks()), v(p.getThrowIns()), v(p.getMarking()), v(p.getAreaControl()),
+                v(p.getPunching()), v(p.getRushingOut()), v(p.getAreaPositioning()));
+    }
+
+    /**
+     * B-14: his real condition at kick-off, 0..1 (G-09, 0..100 on the player); before training first counts it, the
+     * training rules' start value ({@link #CONDITION_START}, as {@code Training#conditionOf} reads it).
+     */
+    static double condition(Player p) {
+        Double c = p.getCondition();
+        double v = c != null && !c.isNaN() ? c : CONDITION_START;
+        return Math.max(0, Math.min(1, v / 100.0));
     }
 
     /** A rating on the 3..23 scale; average when the player has none. */

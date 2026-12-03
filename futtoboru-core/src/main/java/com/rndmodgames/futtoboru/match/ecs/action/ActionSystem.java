@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.KitComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -514,7 +515,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held) {
                     return NOT_IN_REACH;
                 }
-                double top = a.headMaxZ + lerp(a.jumpMinM, a.jumpMaxM, skill[i].heading) * f;
+                SkillComponent hs = skill[i];
+                double top = a.headMaxZ
+                        + lerp(a.jumpMinM, a.jumpMaxM, hs.heading + (hs.jumping - hs.heading) * a.jumpingShare) * f;
                 return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
             case TACKLE: // B-04: only while lunging, with the longer foot
                 if (poss.held || b.lungeTicks <= 0) {
@@ -531,6 +534,36 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
                 return d <= b.radius + a.footReachM * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
         }
+    }
+
+    private static final int THROW_IN_RESTART = RestartType.THROW_IN.ordinal();
+    private static final int FREE_KICK_RESTART = RestartType.FREE_KICK.ordinal();
+    private static final int CORNER_RESTART = RestartType.CORNER_KICK.ordinal();
+    private static final int PENALTY_RESTART = RestartType.PENALTY_KICK.ordinal();
+
+    /**
+     * B-14: the skill a kick is played with: technique for a pass or cross, kicking otherwise; a restart's taker shares
+     * his free-kick, corner or penalty rating in it ({@link ActionParams#setPieceShare}); a shot at a ball off the
+     * ground shares trickShots, a shot from beyond {@link ActionParams#longShotFromM} longShots.
+     */
+    private double kickSkill(SkillComponent s, ActionCommand cmd, BallComponent ball) {
+        ActionIntent intent = cmd.intent;
+        double sk = intent == ActionIntent.PASS || intent == ActionIntent.CROSS ? s.technique : s.kicking;
+        int sp = cmd.setPiece;
+        if (sp >= 0) {
+            double r = sp == FREE_KICK_RESTART ? s.freeKicks
+                    : sp == CORNER_RESTART ? s.cornerKicks : sp == PENALTY_RESTART ? s.penaltyKicks : -1;
+            return r < 0 ? sk : sk + (r - sk) * a.setPieceShare;
+        }
+        if (intent == ActionIntent.SHOT) {
+            if (ball.z > a.trickShotMinZ) {
+                return sk + (s.trickShots - sk) * a.trickShotShare;
+            }
+            if (horizontal(ball, cmd.targetX, cmd.targetY) > a.longShotFromM) {
+                return sk + (s.longShots - sk) * a.longShotShare;
+            }
+        }
+        return sk;
     }
 
     /** May a keeper of {@code team} use his hands at (x, y) under this season's law? */
@@ -572,7 +605,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 ball.vy = b.vy;
                 ball.vz = 0;
             }
-            double sk = intent == ActionIntent.PASS || intent == ActionIntent.CROSS ? s.technique : s.kicking;
+            double sk = kickSkill(s, cmd, ball);
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
             if (intent == ActionIntent.SHOT) {
                 factor *= lerp(a.shotNoiseAtSoft, 1, cmd.power); // B-02: placed is truer than struck
@@ -661,13 +694,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             }
         } else if (intent == ActionIntent.KEEPER_PUNCH) {
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
-            double maxOut = lerp(a.punchDriveMin, a.punchDriveMax, s.handling) + a.punchRestitution * incoming;
+            double ps = s.handling + (s.punching - s.handling) * a.punchingShare; // B-14
+            double maxOut = lerp(a.punchDriveMin, a.punchDriveMax, ps) + a.punchRestitution * incoming;
             double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz,
                     solver.loftTime(d, ball.z, tz, a.lobLoft), 0, ball.massKg, surface);
             capSolved(maxOut);
-            redirect(ball, s.handling, factor, 0);
+            redirect(ball, ps, factor, 0);
             endRecord(ActionRecord.PUNCHED, ball, 0, lastImpulse, true, 0);
         } else if (intent == ActionIntent.THROW_IN) {
             if (mine) {
@@ -683,13 +717,15 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             ball.spin = 0;
             ball.state = BallComponent.AIR;
             double factor = noiseFactor(i, ball, cmd.targetX, cmd.targetY, sat);
-            double maxOut = lerp(a.throwSpeedMin, a.throwSpeedMax, s.technique);
+            double ts = cmd.setPiece == THROW_IN_RESTART ? s.technique + (s.throwIns - s.technique) * a.setPieceShare
+                    : s.technique; // B-14: a throw-in by throwIns, the keeper's throw by technique
+            double maxOut = lerp(a.throwSpeedMin, a.throwSpeedMax, ts);
             double tz = cmd.targetZ < 0 ? 0 : cmd.targetZ;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
             solver.air(ball.x, ball.y, ball.z, cmd.targetX, cmd.targetY, tz,
                     solver.loftTime(d, ball.z, tz, a.lobLoft), 0, ball.massKg, surface);
             capSolved(maxOut);
-            redirect(ball, s.technique, factor, 0);
+            redirect(ball, ts, factor, 0);
             endRecord(ActionRecord.THROWN, ball, 0, lastImpulse, mine, steps);
         }
         poss.touch(index[i], b.team.ordinal(), intent, tick);

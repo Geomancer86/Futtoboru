@@ -50,6 +50,12 @@ final class AiContext {
     /** B-06H stage 1: phase thresholds, confirm and recover time. */
     final TeamPhase.Limits phaseLimits;
     final long confirmTicks, recoverTicks;
+    /** B-14: the one-two window in ticks. */
+    final long oneTwoWindowTicks;
+    /** B-07: the steering combiner is on (a weight above 0). */
+    final boolean steering;
+    /** B-07: the largest body radius (a far-body reject that never drops a man steering would see). */
+    private final double maxRadius;
     /**
      * B-06H S1-07: the brain profiles of {@link AiParams#brains} resolved at this tick rate (holds, hysteresis, stick,
      * dribble hold, utility), by profile index, and the engine defaults for a man no profile serves.
@@ -74,6 +80,8 @@ final class AiContext {
     /** B-06H: each player's behaviour record (detached, unhashed, if the world has none). */
     BrainComponent[] brain = new BrainComponent[0];
     RandomSource[] whims = new RandomSource[0];
+    /** A-07: the seed of each player's {@code ai:rank:<index>} fork, the key of his counter-based self-misjudgement. */
+    long[] rankSeed = new long[0];
     /** The offside snapshot tick each player last judged himself on, and what he concluded (E-16b). */
     long[] judgedSnapshot = new long[0];
     boolean[] believesOffside = new boolean[0];
@@ -138,6 +146,13 @@ final class AiContext {
                 secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
         this.confirmTicks = secondsToTicks(p.possessionConfirmS);
         this.recoverTicks = secondsToTicks(p.recoverS);
+        this.oneTwoWindowTicks = secondsToTicks(p.oneTwoWindowS);
+        this.steering = p.separationWeight > 0 || p.avoidWeight > 0;
+        double rMax = 0;
+        for (double r : bp.radiusByPosition) {
+            rMax = Math.max(rMax, r);
+        }
+        this.maxRadius = rMax;
     }
 
     /** The shape knobs of side {@code team}'s current phase (S1-03). */
@@ -246,7 +261,10 @@ final class AiContext {
 
     // ---- moving ------------------------------------------------------------------------------------------------------
 
-    /** Move toward (x, y) at up to {@code speed}, slowing on arrival; round a man lying in the way (E-21-PUSH). */
+    /**
+     * Move toward (x, y) at up to {@code speed}, slowing on arrival; round a man lying in the way (E-21-PUSH); B-07:
+     * steered off team-mates close by and round a man standing on his path ({@link #steer}).
+     */
     void go(int i, double x, double y, double speed) {
         BodyComponent b = body[i];
         double d = AiGeometry.dist(b.x, b.y, x, y);
@@ -258,7 +276,90 @@ final class AiContext {
         if (lyingCount > 0 && steerRound(i, x, y, d, s)) {
             return;
         }
+        if (steering && steer(i, x, y, d, s)) {
+            return;
+        }
         move[i].toward(b.x, b.y, x, y, s);
+    }
+
+    /**
+     * B-07 (FUT-03, option A): a small steering combiner before the move command. The wanted heading (unit, toward
+     * the target) plus separation from each team-mate closer than {@link AiParams#separationM} (away from him,
+     * stronger as they close, {@link AiParams#separationWeight}) plus a sidestep from the nearest man standing on the
+     * straight path within {@link AiParams#avoidLookM} and short of the target (team-mate or opponent; the man at the
+     * target itself is never avoided), {@link AiParams#avoidWeight}. Only off the ball: a target within
+     * {@link AiParams#steerFromBallM} of the ball (going for it, pressing, the man on it) runs straight. The sum is renormalised
+     * and played at the same pace: the main target keeps priority. True bodies (a reflex, as {@link #steerRound}); no
+     * draws, no allocation. True if it changed his heading.
+     */
+    private boolean steer(int i, double x, double y, double d, double speed) {
+        BodyComponent b = body[i];
+        double ux = (x - b.x) / d;
+        double uy = (y - b.y) / d;
+        double sx = 0;
+        double sy = 0;
+        double sepM = p.separationM;
+        double sep2 = sepM * sepM;
+        double look = Math.min(d, p.avoidLookM);
+        double bestT = AiGeometry.INF;
+        double bestCross = 0;
+        double bestClear = 0;
+        int team = side[i];
+        // only off the ball: going for the ball or the man on it, the contest is the point (the 1888 scrimmage)
+        double bdx = x - ball.x;
+        double bdy = y - ball.y;
+        if (bdx * bdx + bdy * bdy <= p.steerFromBallM * p.steerFromBallM) {
+            return false;
+        }
+        // beyond this nobody can be separated from or stepped round (|t| <= look and |cross| < clear)
+        double reach = Math.max(sepM, look + b.radius + maxRadius + p.avoidClearM);
+        double reach2 = reach * reach;
+        for (int j = 0; j < cached; j++) {
+            BodyComponent o = body[j];
+            double rx = o.x - b.x;
+            double ry = o.y - b.y;
+            double r2 = rx * rx + ry * ry;
+            if (r2 > reach2 || j == i || o.onGround() || injury[j] != null && injury[j].isOff()) {
+                continue; // far, himself, lying down (steerRound's) or gone off
+            }
+            if (side[j] == team && r2 < sep2 && r2 > 1e-12) {
+                double r = Math.sqrt(r2);
+                double w = (1 - r / sepM) / r; // unit away from him, times the closeness
+                sx -= rx * w;
+                sy -= ry * w;
+            }
+            double t = rx * ux + ry * uy;
+            if (t <= 0 || t > look || t >= bestT) {
+                continue;
+            }
+            double clear = b.radius + o.radius + p.avoidClearM;
+            if (t > d - clear) {
+                continue; // he stands at the target: the man he goes for
+            }
+            double cross = ux * ry - uy * rx; // > 0: he stands to the left of the line
+            if (cross >= clear || cross <= -clear) {
+                continue;
+            }
+            bestT = t;
+            bestCross = cross;
+            bestClear = clear;
+        }
+        double vx = ux + p.separationWeight * sx;
+        double vy = uy + p.separationWeight * sy;
+        if (bestT < AiGeometry.INF) {
+            double side = bestCross > 0 ? -1 : 1; // step to the side away from him: left normal is (-uy, ux)
+            double w = p.avoidWeight * (1 - bestT / (look + 1e-9)) * (1 - Math.abs(bestCross) / bestClear);
+            vx += -side * uy * w;
+            vy += side * ux * w;
+        } else if (sx == 0 && sy == 0) {
+            return false;
+        }
+        double n = Math.sqrt(vx * vx + vy * vy);
+        if (n < 1e-6 || vx * ux + vy * uy <= 0) {
+            return false; // never steered backwards off his target: keep the straight line
+        }
+        move[i].toward(b.x, b.y, b.x + vx / n * d, b.y + vy / n * d, speed);
+        return true;
     }
 
     /** The men on the ground this tick (knocked down, or injured off and not yet helped off). */
@@ -320,9 +421,11 @@ final class AiContext {
         return a.stamina < 0.2 ? 0.8 * a.topSpeed : a.topSpeed;
     }
 
+    /** Cruising pace: falls as the match reserve empties; B-14: a determined man keeps more of it. */
     double cruise(int i) {
         AthleteComponent a = athlete[i];
-        return a.topSpeed * cruiseShare * (0.75 + 0.25 * a.reserve);
+        double loss = 0.25 * (1 - a.reserve) * (1 - p.determinationPaceGain * (skill[i].determination - 0.5));
+        return a.topSpeed * cruiseShare * (1 - loss);
     }
 
     // ---- small helpers -----------------------------------------------------------------------------------------------
@@ -368,6 +471,7 @@ final class AiContext {
         perception = players.perception;
         brain = new BrainComponent[n];
         whims = new RandomSource[n];
+        rankSeed = new long[n];
         judgedSnapshot = new long[n];
         java.util.Arrays.fill(judgedSnapshot, -1);
         believesOffside = new boolean[n];
@@ -393,6 +497,7 @@ final class AiContext {
             index[i] = players.index[i];
             side[i] = body[i].team.ordinal();
             whims[i] = world.random().fork("ai:decision:" + index[i]);
+            rankSeed[i] = world.random().fork("ai:rank:" + index[i]).getSeed();
             if (athlete[i] == null || move[i] == null || act[i] == null) {
                 throw new IllegalStateException("an AI player needs athlete, move and action components");
             }

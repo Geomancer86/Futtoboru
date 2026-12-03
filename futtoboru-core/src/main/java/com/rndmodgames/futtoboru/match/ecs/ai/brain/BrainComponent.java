@@ -28,6 +28,12 @@ public final class BrainComponent implements Component, HashedComponent {
     public long choiceSince;
     /** The current dribble's direction (unit vector) and the pressure on him when the choice was made. */
     public double choiceDx, choiceDy, choicePressure;
+    /**
+     * A-07: his time to the ball in his side's shared ranking of this think round (s, from the shared lagged snapshot)
+     * and the same time as he misjudges it himself; the round they belong to (-1 none).
+     */
+    public double rankTime, rankSelf;
+    public long rankRound = -1;
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
@@ -93,5 +99,8 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.choiceDx", choiceDx);
         h.mix("brain.choiceDy", choiceDy);
         h.mix("brain.choicePressure", choicePressure);
+        h.mix("brain.rankTime", rankTime);
+        h.mix("brain.rankSelf", rankSelf);
+        h.mix("brain.rankRound", rankRound);
     }
 }

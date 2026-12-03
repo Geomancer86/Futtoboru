@@ -10,20 +10,25 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 
 /**
  * F-07b: the exact inputs the ECS engine was built from for one match, compact, so "watch again" does not depend on
- * the players' ratings of today. Saved on the match as {@code "S2:" + Base64} (about 380 bytes of data): the crowd
- * size, then per side the shape, the style and eleven athletes (position, thirteen ratings in 1/8 steps, age,
- * condition, shin pads). B-04 added tackling and concentration (S2); an S1 snapshot is still read, both average. The ratings are quantised to 1/8 BEFORE the match is played, so the played match and its replay read
- * the same numbers.
+ * the players' ratings of today. Saved on the match as {@code "S3:" + Base64} (about 1 KB of data): the crowd
+ * size, then per side the shape, the style and eleven athletes (position, 32 ratings in 1/8 steps, age, condition
+ * in 1/100, shin pads). B-04 added tackling and concentration (S2); B-14 the nineteen {@link Traits} (S3). An S1 or
+ * S2 snapshot is still read, the missing ratings average. The ratings are quantised BEFORE the match is played, so
+ * the played match and its replay read the same numbers.
  */
 final class EngineSnapshot {
 
-    static final String PREFIX = "S2:";
-    /** The F-07b format before B-04 (no tackling, no concentration: read as average). */
+    static final String PREFIX = "S3:";
+    /** The B-04 format (no B-14 traits: read as average). */
+    static final String PREFIX_V2 = "S2:";
+    /** The F-07b format before B-04 (no tackling, no concentration, no traits: read as average). */
     static final String PREFIX_V1 = "S1:";
-    private static final int RATINGS = 13;
+    private static final int RATINGS_V2 = 13;
+    private static final int RATINGS = RATINGS_V2 + Traits.COUNT;
     private static final int RATINGS_V1 = 11;
 
     /** The decoded snapshot. */
@@ -44,10 +49,10 @@ final class EngineSnapshot {
 
     /** The snapshot, or null when the text is not a snapshot this version reads. */
     static Decoded decode(String text) {
-        if (text == null || !(text.startsWith(PREFIX) || text.startsWith(PREFIX_V1))) {
+        if (text == null || !(text.startsWith(PREFIX) || text.startsWith(PREFIX_V2) || text.startsWith(PREFIX_V1))) {
             return null;
         }
-        int ratings = text.startsWith(PREFIX) ? RATINGS : RATINGS_V1;
+        int ratings = text.startsWith(PREFIX) ? RATINGS : text.startsWith(PREFIX_V2) ? RATINGS_V2 : RATINGS_V1;
         try {
             ByteBuffer b = ByteBuffer.wrap(Base64.getDecoder().decode(text.substring(PREFIX.length())));
             if (b.remaining() != 4 + 2 * sideBytes(ratings)) {
@@ -72,7 +77,7 @@ final class EngineSnapshot {
                     int pads = b.get();
                     players.add(new AthleteInputs(pos, r[0], r[1], r[2], r[3], r[4], r[5], age, condition,
                             pads == 0 ? null : Boolean.valueOf(pads == 2), r[6], r[7], r[8], r[9], r[10], r[11],
-                            r[12]));
+                            r[12], Traits.of(java.util.Arrays.copyOfRange(r, RATINGS_V2, RATINGS))));
                 }
                 sheets[i] = new TeamSheet(shape, players);
             }
@@ -95,6 +100,9 @@ final class EngineSnapshot {
             for (double r : new double[] { a.speed(), a.acceleration(), a.dexterity(), a.stamina(), a.endurance(),
                     a.strength(), a.kicking(), a.technique(), a.heading(), a.handling(), a.dribbling(), a.tackling(),
                     a.concentration() }) {
+                b.put((byte) Math.max(0, Math.min(255, Math.round(r * 8))));
+            }
+            for (double r : a.traits().toArray()) {
                 b.put((byte) Math.max(0, Math.min(255, Math.round(r * 8))));
             }
             b.put((byte) Math.max(1, Math.min(255, Math.round(a.age()))));

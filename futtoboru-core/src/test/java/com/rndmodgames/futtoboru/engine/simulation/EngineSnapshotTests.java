@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 
 /** F-07b: a match keeps the engine inputs it was played with, so watching it again ignores later rating changes. */
 public class EngineSnapshotTests extends BaseTest {
@@ -28,8 +29,8 @@ public class EngineSnapshotTests extends BaseTest {
         players.set(3, odd);
         TeamSheet home = new TeamSheet(Shape.TWO_THREE_FIVE, players);
         String text = EngineSnapshot.encode(3000, home, TeamStyle.COMBINATION, sheet, TeamStyle.DRIBBLING);
-        assertTrue(text.startsWith("S2:"));
-        assertTrue(text.length() < 560, "size " + text.length());
+        assertTrue(text.startsWith("S3:"));
+        assertTrue(text.length() < 1080, "size " + text.length());
         EngineSnapshot.Decoded d = EngineSnapshot.decode(text);
         assertNotNull(d);
         assertEquals(3000, d.attendance());
@@ -48,6 +49,58 @@ public class EngineSnapshotTests extends BaseTest {
                 TeamStyle.DRIBBLING));
         assertEquals(21.5, t.homeSheet().players().get(5).tackling(), 0);
         assertEquals(6.25, t.homeSheet().players().get(5).concentration(), 0);
+        // B-14: the nineteen traits and the real condition ride in the snapshot (S3)
+        double[] r = new double[Traits.COUNT];
+        for (int k = 0; k < r.length; k++) {
+            r[k] = 3 + k * 0.875;
+        }
+        AthleteInputs rich = sheet.players().get(7).withTraits(Traits.of(r)).withCondition(0.63);
+        players.set(7, rich);
+        TeamSheet traits = new TeamSheet(Shape.TWO_THREE_FIVE, players);
+        EngineSnapshot.Decoded u = EngineSnapshot.decode(EngineSnapshot.encode(10, traits, TeamStyle.DRIBBLING, sheet,
+                TeamStyle.DRIBBLING));
+        assertEquals(rich, u.homeSheet().players().get(7));
+        assertEquals(Traits.of(r), u.homeSheet().players().get(7).traits());
+        assertEquals(0.63, u.homeSheet().players().get(7).condition(), 0);
+    }
+
+    @Test
+    void anOldS2SnapshotStillDecodesWithAverageTraits() {
+        java.nio.ByteBuffer b = java.nio.ByteBuffer.allocate(4 + 2 * (2 + 11 * 17));
+        b.putInt(77);
+        for (int side = 0; side < 2; side++) {
+            b.put((byte) 0).put((byte) 0);
+            for (int s = 0; s < 11; s++) {
+                b.put((byte) 0);
+                for (int k = 0; k < 13; k++) {
+                    b.put((byte) (k == 11 ? 20 * 8 : 13 * 8));
+                }
+                b.put((byte) 25).put((byte) 100).put((byte) 0);
+            }
+        }
+        EngineSnapshot.Decoded d = EngineSnapshot.decode(
+                "S2:" + java.util.Base64.getEncoder().withoutPadding().encodeToString(b.array()));
+        assertNotNull(d);
+        assertEquals(77, d.attendance());
+        assertEquals(20, d.homeSheet().players().get(0).tackling(), 0);
+        assertEquals(Traits.AVERAGE, d.awaySheet().players().get(10).traits());
+        assertEquals(1.0, d.awaySheet().players().get(10).condition(), 0);
+    }
+
+    @Test
+    void theAdapterReadsTheNineteenRatingsAndTheRealCondition() {
+        Player p = new Player();
+        p.setJumping(21f);
+        p.setAreaPositioning(5f);
+        p.setCondition(64.0);
+        AthleteInputs in = EcsMatchEngineAdapter.inputs(p, com.rndmodgames.futtoboru.data.Position.GOALKEEPER,
+                null);
+        assertEquals(21, in.traits().jumping(), 0);
+        assertEquals(5, in.traits().areaPositioning(), 0);
+        assertEquals(AthleteInputs.AVERAGE, in.traits().marking(), 0);
+        assertEquals(0.64, in.condition(), 1e-12);
+        p.setCondition(null);
+        assertEquals(EcsMatchEngineAdapter.CONDITION_START / 100, EcsMatchEngineAdapter.condition(p), 1e-12);
     }
 
     @Test
@@ -80,7 +133,7 @@ public class EngineSnapshotTests extends BaseTest {
         Match match = world.leagueMatch(world.club(0), world.club(1));
         assertTrue(recorder.play(match, sim));
         assertNotNull(match.getEngineSnapshot());
-        assertTrue(match.getEngineSnapshot().startsWith("S2:"));
+        assertTrue(match.getEngineSnapshot().startsWith("S3:"));
 
         for (var club : new com.rndmodgames.futtoboru.data.Club[] { world.club(0), world.club(1) }) {
             for (Player p : club.getPlayers()) {
