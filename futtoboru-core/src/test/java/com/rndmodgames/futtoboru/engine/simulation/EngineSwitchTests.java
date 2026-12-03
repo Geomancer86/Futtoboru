@@ -33,7 +33,19 @@ class EngineSwitchTests extends BaseTest {
     }
 
     private static SaveGame reload(SaveGame game) {
-        LoadResult loaded = SaveCodec.decode(SaveCodec.encode(game, "E06-FLIP", SAVED));
+        return decode(SaveCodec.encode(game, "E06-FLIP", SAVED));
+    }
+
+    /** SAVE-RED: the game written as a save of before E06-FLIP (version 4), then loaded */
+    private static SaveGame reloadOld(SaveGame game) {
+        String text = SaveCodec.encode(game, "E06-FLIP", SAVED)
+                .replaceFirst("\"saveVersion\"\\s*:\\s*" + SaveCodec.SAVE_VERSION, "\"saveVersion\": 4");
+        assertTrue(text.contains("\"saveVersion\": 4"), "written as an older save");
+        return decode(text);
+    }
+
+    private static SaveGame decode(String text) {
+        LoadResult loaded = SaveCodec.decode(text);
         assertNotNull(loaded.getGame(), String.valueOf(loaded.getMessage()));
         return loaded.getGame();
     }
@@ -47,7 +59,7 @@ class EngineSwitchTests extends BaseTest {
         MatchEngines.select(MatchEngine.INSTANT);
         SaveGame old = new SaveGame();
         old.setGameDate(LocalDateTime.of(1888, 10, 6, 0, 0));
-        SaveGame game = reload(old);
+        SaveGame game = reloadOld(old);
         assertEquals(MatchEngine.ECS, MatchEngines.idFor(game), "plays on ECS from its next match");
         assertEquals(WorldOptions.ENGINE_SWITCHED, game.getWorld().get(WorldOptions.MATCH_ENGINE_CHOICE));
         assertFalse(WorldOptions.enginePicked(game));
@@ -68,7 +80,7 @@ class EngineSwitchTests extends BaseTest {
         MatchEngines.select(MatchEngine.INSTANT);
         SaveGame old = new SaveGame();
         old.getWorld().put(WorldOptions.MATCH_ENGINE, MatchEngine.INSTANT); // CRAM-WORLD, before E06-FLIP: no choice mark
-        SaveGame game = reload(old);
+        SaveGame game = reloadOld(old);
         assertEquals(MatchEngine.ECS, MatchEngines.idFor(game));
         assertEquals(1, letters(game));
     }
@@ -77,7 +89,7 @@ class EngineSwitchTests extends BaseTest {
     void anOldEcsWorldStaysWithNoLetter() {
         SaveGame old = new SaveGame();
         old.getWorld().put(WorldOptions.MATCH_ENGINE, MatchEngine.ECS);
-        SaveGame game = reload(old);
+        SaveGame game = reloadOld(old);
         assertEquals(MatchEngine.ECS, MatchEngines.idFor(game));
         assertTrue(WorldOptions.enginePicked(game), "it was the player's pick");
         assertEquals(0, letters(game));
@@ -88,10 +100,24 @@ class EngineSwitchTests extends BaseTest {
         MatchEngines.select(MatchEngine.INSTANT);
         SaveGame picked = new SaveGame();
         WorldOptions.record(picked, null, MatchEngine.INSTANT);
-        SaveGame game = reload(picked);
+        SaveGame game = reloadOld(picked);
         assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(game));
         assertEquals(0, letters(game));
         assertNull(EngineSwitch.onLoad(game), "nothing to switch");
+    }
+
+    @Test
+    void aSaveWrittenAfterTheFlipLoadsAndSavesBackUnchanged() {
+        MatchEngines.select(MatchEngine.INSTANT);
+        SaveGame tool = new SaveGame(); // no engine in its world, written by this version (SAVE-RED)
+        tool.setGameDate(LocalDateTime.of(1888, 10, 6, 0, 0));
+        tool.setKnowledgeCounted(true); // R-04's own load step, not this test's
+        String text = SaveCodec.encode(tool, "E06-FLIP", SAVED);
+        SaveGame game = decode(text);
+        assertEquals(0, letters(game), "no letter");
+        assertNull(game.getWorld().get(WorldOptions.MATCH_ENGINE_CHOICE));
+        assertEquals(MatchEngine.INSTANT, MatchEngines.idFor(game));
+        assertEquals(text, SaveCodec.encode(game, "E06-FLIP", SAVED), "a second save is the same text");
     }
 
     @Test

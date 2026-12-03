@@ -35,6 +35,8 @@ public final class SaveMigrations {
         STEPS.put(1, SaveMigrations::addPositionAndDribbling);
         STEPS.put(2, SaveMigrations::addLanguages);
         STEPS.put(3, SaveMigrations::addFootballIq);
+        // SAVE-RED: v4 -> v5 changes no field; the load switches a v4 career to the ECS engine (EngineSwitch)
+        STEPS.put(4, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

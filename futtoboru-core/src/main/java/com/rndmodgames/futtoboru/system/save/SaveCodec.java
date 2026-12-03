@@ -75,9 +75,14 @@ public final class SaveCodec {
     /**
      * The format written by this version of the game (2: players have {@code position} and {@code dribbling}, E-01;
      * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a;
-     * 4: players have {@code footballIq}, FUT-03 IQ-02).
+     * 4: players have {@code footballIq}, FUT-03 IQ-02;
+     * 5: no new field, it marks a save written after the ECS engine became the default (E06-FLIP, D53 C-6), so only a
+     * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED).
      */
-    public static final int SAVE_VERSION = 4;
+    public static final int SAVE_VERSION = 5;
+
+    /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
+    public static final int ENGINE_SWITCH_BEFORE = 5;
 
     static final String SAVE_VERSION_FIELD = "saveVersion";
 
@@ -313,10 +318,17 @@ public final class SaveCodec {
     public static final class Parsed {
         private final JsonValue root;
         private final LoadResult failure;
+        /** SAVE-RED: the version the file was written with (before any migration) */
+        private final int fileVersion;
 
         private Parsed(JsonValue root, LoadResult failure) {
+            this(root, failure, SAVE_VERSION);
+        }
+
+        private Parsed(JsonValue root, LoadResult failure, int fileVersion) {
             this.root = root;
             this.failure = failure;
+            this.fileVersion = fileVersion;
         }
 
         /** True when the text cannot become a game (unreadable, older or newer version); build says why. */
@@ -350,7 +362,7 @@ public final class SaveCodec {
                 return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
             }
         }
-        return new Parsed(root, null);
+        return new Parsed(root, null, version);
     }
 
     /**
@@ -388,8 +400,11 @@ public final class SaveCodec {
                         DatabaseLoader.getInstance().getCountryByDataId("england"));
                 // PT-B01: a draw message read in the inbox is no longer mandatory
                 SaveDefaults.clearReadMandatoryDraws(result.getGame().getAllMessages());
-                // E06-FLIP (D53 C-6): a career from before the ECS default plays on it from its next match, with a letter
-                com.rndmodgames.futtoboru.engine.simulation.EngineSwitch.onLoad(result.getGame());
+                // E06-FLIP (D53 C-6): a career from before the ECS default plays on it from its next match, with a letter;
+                // SAVE-RED: only a save written before it (version < 5), so a newer save loads and saves back unchanged
+                if (parsed.fileVersion < ENGINE_SWITCH_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.simulation.EngineSwitch.onLoad(result.getGame());
+                }
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
