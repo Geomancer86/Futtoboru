@@ -1006,8 +1006,8 @@ class FullSeasonTests extends BaseTest {
                     readDrawMessages();
                     break;
                 case FuttoboruGameEngine.MATCH_PREVIEW_ACTION:
-                    engine.getMatchResult(); // the Match Result button, then Continue
-                    engine.continueGame();
+                    // the Match Result button, then Continue (PERF-2: the player's match computed with the day's)
+                    engine.playMatchAndContinue();
                     break;
                 default:
                     engine.continueGame();

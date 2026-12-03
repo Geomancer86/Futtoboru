@@ -723,6 +723,73 @@ public class FuttoboruGameEngine {
      * in a row; split or not, the same seed plays the same day.
      */
     public DayAdvance startDay() {
+        return startDay(null);
+    }
+
+    /**
+     * PERF-2: "Play match and continue" in one: the player's match (readied by {@link #startMatchResult()}, not
+     * watched, not stopped at the interval) and the day. On a match day it can share ({@link #canShareDay}) the match
+     * becomes the day's first task, computed beside the others by {@link DayAdvance#compute()} and applied and recorded
+     * by {@link #finishDay} before them; otherwise it is played and recorded here first, as Match Result then Continue
+     * did. Same results, letters and order either way.
+     */
+    public DayAdvance startDay(PlayerMatch player) {
+        if (player != null && !canShareDay(player)) {
+            finishMatchResult(player, player.compute());
+            player = null;
+        }
+        DayAdvance day = startDayWith(player);
+        if (player != null && day.blocked()) {
+            finishMatchResult(player, player.compute()); // nothing else plays today; the draw waits as before
+        }
+        return day;
+    }
+
+    /**
+     * PERF-2: true when the player's match may be computed with the day's others and recorded after the day's start
+     * with nothing changed: the ECS engine (the instant engine plays its day on the render thread), no match at the
+     * interval, not a cup tie (recording it may set the next round's clubs, which the day's start would pick up), and
+     * no letter due today (its delivery, and its id, must still come after the match's letters).
+     */
+    public boolean canShareDay(PlayerMatch player) {
+        if (player == null || !player.slow() || atInterval != null) {
+            return false;
+        }
+        Match m = player.prepared.match();
+        if (m.getMatchType() != null && m.getMatchType() == Match.CUP_MATCH) {
+            return false;
+        }
+        SaveGame game = gameInstance.getCurrentGame();
+        LocalDateTime today = game.getGameDate();
+        if (game.getScheduledMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message message : game.getScheduledMessages()) {
+                if (message != null && message.getScheduledDate() != null
+                        && !message.getScheduledDate().isAfter(today)) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    /**
+     * PERF-2: the Match Result button then Continue (the season runs' and "Play match and continue"'s path): the
+     * player's match and the day, the match computed beside the day's others ({@link #startDay(PlayerMatch)}).
+     */
+    public void playMatchAndContinue() {
+        Log.info(Log.ENGINE_MATCH, "MATCH RESULT - SIMULATING MATCH");
+        DayAdvance day = startDay(startMatchResult());
+        if (day.blocked()) {
+            return;
+        }
+        List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes = new ArrayList<>();
+        if (day.needsCompute()) {
+            step("matches.compute", () -> outcomes.addAll(day.compute()));
+        }
+        finishDay(day, outcomes);
+    }
+
+    private DayAdvance startDayWith(PlayerMatch player) {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
@@ -766,6 +833,11 @@ public class FuttoboruGameEngine {
          */
         Log.info(Log.ENGINE_GAME, "STEP 3.5: Simulating matches for current date: " + current);
         DayAdvance day = new DayAdvance(current, new MatchSimulator(gameInstance));
+        if (player != null) {
+            // PERF-2: the player's match is the day's first task; not collected again (recorded first in finishDay)
+            day.player = player;
+            day.simulatedToday.add(player.prepared.match());
+        }
         step("matches.simulate", () -> collectMatches(day));
         return day;
     }
@@ -781,7 +853,17 @@ public class FuttoboruGameEngine {
             return;
         }
         LocalDateTime current = day.current;
-        step("matches.apply", () -> finishMatches(day, outcomes));
+        List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> dayOutcomes = outcomes;
+        if (day.player != null) {
+            // PERF-2: the player's match first, as when it was played before the day began
+            PlayerMatch player = day.player;
+            day.player = null;
+            boolean computed = outcomes.size() == day.prepared.size() + 1;
+            finishMatchResult(player, computed ? outcomes.get(0) : player.compute());
+            dayOutcomes = computed ? outcomes.subList(1, outcomes.size()) : outcomes;
+        }
+        List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> applied = dayOutcomes;
+        step("matches.apply", () -> finishMatches(day, applied));
         // RES-01: on a Saturday every club's second eleven plays its first eleven's opponent's, the ground reversed
         step("reserves.play", () -> {
             List<com.rndmodgames.futtoboru.engine.team.SecondEleven.Played> played =
@@ -1355,6 +1437,8 @@ public class FuttoboruGameEngine {
         final List<Match> matchesToReschedule = new ArrayList<>();
         final Set<Match> simulatedToday = new HashSet<>();
         final List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+        /** PERF-2: the player's match computed as the day's first task, recorded first; null when none. */
+        PlayerMatch player;
         int matchesFound;
         int matchesSimulated;
 
@@ -1374,15 +1458,17 @@ public class FuttoboruGameEngine {
 
         /** True when matches wait for {@link #compute()} (the ECS engine's day); false: finishDay at once. */
         public boolean needsCompute() {
-            return !prepared.isEmpty();
+            return !prepared.isEmpty() || player != null;
         }
 
         /**
-         * The readied matches' outcomes, in order. Any thread (E-19a: reads only each match's fixture and its own
-         * random stream); the game state is not touched until finishDay.
+         * The readied matches' outcomes, in order (PERF-2: the player's match first when it shares the day). Any
+         * thread (E-19a: reads only each match's fixture and its own random stream); the game state is not touched
+         * until finishDay.
          */
         public List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> compute() {
-            return simulator.computeAll(prepared);
+            return player == null ? simulator.computeAll(prepared)
+                    : simulator.computeAll(player.simulator, player.prepared, prepared);
         }
     }
 
