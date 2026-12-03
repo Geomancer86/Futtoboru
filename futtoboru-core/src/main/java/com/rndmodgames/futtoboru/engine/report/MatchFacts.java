@@ -73,6 +73,29 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
     public record Incident(MatchEventType type, int minute, boolean home, String name, int detail) {
     }
 
+    /**
+     * MATCH-05: a penalty kick as the report and the feed tell it.
+     *
+     * @param taker the taker's surname, null when unknown
+     */
+    public record Penalty(int minute, boolean home, String taker,
+            com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.Result result) {
+    }
+
+    /** MATCH-05: the penalty kicks of a played match in minute order, empty when none (before the 1891 laws). */
+    public static List<Penalty> penalties(SaveGame game, Match match) {
+        List<Penalty> out = new ArrayList<>();
+        Club homeClub = game.getClubById(match.getHomeClubId());
+        Club awayClub = game.getClubById(match.getAwayClubId());
+        for (com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.Kick k
+                : com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.decode(match.getPenalties())) {
+            Club own = k.home() ? homeClub : awayClub;
+            Club other = k.home() ? awayClub : homeClub;
+            out.add(new Penalty(k.minute(), k.home(), surname(game, k.takerId(), own, other), k.result()));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
     /** @return the facts of a played match of {@code game} */
     public static MatchFacts of(SaveGame game, Match match) {
         Club homeClub = game.getClubById(match.getHomeClubId());

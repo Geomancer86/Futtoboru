@@ -69,6 +69,19 @@ public class TeamSheetEditor extends VisTable {
         this.menu = menu;
     }
 
+    /** MATCH-05: the day whose laws the sheet is shown under (the penalty-kick picker from the 1891 laws); null: 1888 */
+    private java.time.LocalDate lawsDate;
+
+    /** MATCH-05: the game day, so the sheet shows the penalty-kick picker only when the laws have the kick. */
+    public void setLawsDate(java.time.LocalDate lawsDate) {
+        this.lawsDate = lawsDate;
+    }
+
+    /** MATCH-05: true when the sheet shows the penalty-kick row (tests). */
+    boolean showsPenaltyTaker() {
+        return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
+    }
+
     public TeamSheetEditor() {
         super(true);
     }
@@ -129,6 +142,15 @@ public class TeamSheetEditor extends VisTable {
         head.add(editable ? captainBox(squad) : new VisLabel(captain != null ? name(captain) : "-")).left()
                 .width(UiTheme.size("col.wide"));
         head.row();
+        // MATCH-05: the penalty man, only under laws that have the kick
+        if (showsPenaltyTaker()) {
+            head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_penalty_taker")),
+                    "tip_team_sheet_penalty_taker")).left().width(UiTheme.size("col.number"));
+            Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(sheet, squad);
+            head.add(editable ? penaltyBox(squad) : new VisLabel(taker != null ? name(taker) : "-")).left()
+                    .width(UiTheme.size("col.wide"));
+            head.row();
+        }
         tactics.add(head).left();
         tactics.row();
         if (editable) {
@@ -565,6 +587,36 @@ public class TeamSheetEditor extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 sheet.setCaptainId(box.getSelected().id);
+                TeamSheetEditor.this.changed();
+            }
+        });
+        return box;
+    }
+
+    /** MATCH-05: the penalty man: one of the eleven, or "-" for the best from the spot on the day. */
+    private VisSelectBox<Choice> penaltyBox(Map<Long, Player> squad) {
+        Array<Choice> items = new Array<>();
+        Choice none = new Choice(null, LanguageModLoader.getValue("team_sheet_penalty_best"));
+        items.add(none);
+        Choice selected = none;
+        for (Long id : sheet.selectedIds()) {
+            Player p = squad.get(id);
+            if (p != null) {
+                Choice c = new Choice(id, name(p));
+                items.add(c);
+                if (id.equals(sheet.getPenaltyTakerId())) {
+                    selected = c;
+                }
+            }
+        }
+        VisSelectBox<Choice> box = new VisSelectBox<>();
+        box.setName("penaltyTaker");
+        box.setItems(items);
+        box.setSelected(selected);
+        box.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                sheet.setPenaltyTakerId(box.getSelected().id);
                 TeamSheetEditor.this.changed();
             }
         });
