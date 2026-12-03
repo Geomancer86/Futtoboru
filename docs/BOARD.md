@@ -10,16 +10,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| ECS-CAREER2 (D31): the 1888 → May 1893 seeded career (League1892CareerBotTest, 1892 era stubbed) on the ECS default: the 1892 ballots, the Second Division, test matches and replays, the Alliance's fate, invariants and determinism under ECS; fix B3-side breaks, engine repros to WS | BOOK3PRO | `b3/ECS-CAREER2` | 2026-12-03 |
-| PREP-DRY2 dry-run promotion of 1890-91, 1891-92, 1892-93 (promote --dry-run --strict, in season order on one core copy) + GameData load; blockers listed in staging README so PACK-90/91/92 are 45-min jobs; plus sam-thomson-1862 1891-92 and the tom-mcinnes-1873 split in Forest 1893-98 | BOOK3PRO | `b3/PREP-DRY2` | 2026-12-03 |
-| GAP-1.0d 1.0 gap analysis after E-06 flipped (D53 C-4; producer Q-5 B met): what 1.0 still needs on the ECS default (engine-side cards, perf, viewer, calibration) next to the 16 Dec core push; dated cut and B3/WS card list | BOOK3PRO | `b3/GAP-1.0d` | 2026-12-03 |
-| B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
+| TM-NEUTRAL (GAP-1.0d card 3): a test-match or replay neutral ground must be in another town than both clubs and >= 15 km (placeholder) from each club's ground — no Bootle at Anfield; GroundPlaces town check, seeds 1-6 | BOOK3PRO | `b3/TM-NEUTRAL` | 2026-12-03 |
+| CAL-PROBE (GAP-1.0d card 4, input for WS CAL-E per D55 Q-9 A): ECS career harness prints per-season goals (open play / penalties / set pieces), H/D/A, mean XI ratings, sendings-off, injuries next to the real per-season bands; harness only | BOOK3PRO | `b3/CAL-PROBE` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 | ENG-LINESMEN: 1891+ linesmen partisanship: bias only via flags the referee accepts, small weight (LawsSystem/OfficialComponent) | WORKSTATION | `ws/ENG-LINESMEN` | 2026-12-03 |
+| B3 grounds (producer pick, chained one lane): GRD-VIS ground works drawn (stands/banking/fence in viewer + ground art, saved per ground) → STANDS-ALL stands + locations for the ~28 generic grounds → WEAR-01 season-long pitch wear → PITCH-01 per-ground pitch size/slope/surface in engine (E-12, result-changing: CAL with WS) + viewer | BOOK3PRO | `b3/GRD-VIS`, `b3/STANDS-ALL`, `b3/WEAR-01`, `b3/PITCH-01` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

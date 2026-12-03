@@ -78,16 +78,39 @@ def _needs(season_dir: Path) -> dict[str, set]:
     return need
 
 
-def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False) -> Result:
-    """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it."""
+# Fields validate.py allows but the Java loader's schema (GameData.spec) rejects today: left in the copy, GameData
+# reports an error. PACK-89 must add them to the Java spec or drop them; the dry run drops them AFTER validating
+# (the validator needs them for squad rule 9) so a Java test can still load the copy. Re-applied each chained season.
+JAVA_UNKNOWN = {"clubs.json": ("amateurDual",)}
+
+
+def _strip_unknown_to_java(core: Path) -> None:
+    files = [(core / "clubs.json", JAVA_UNKNOWN["clubs.json"])]
+    files += [(p, JAVA_UNKNOWN["clubs.json"]) for p in sorted(core.glob("seasons/*/squads.json"))]
+    for path, fields in files:
+        recs = _read(path)
+        if not any(isinstance(r, dict) and f in r for r in recs for f in fields):
+            continue
+        for r in recs:
+            for f in fields:
+                if isinstance(r, dict):
+                    r.pop(f, None)
+        _write(path, recs)
+
+
+def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
+                   fresh: bool = True) -> Result:
+    """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
+    `fresh=False` (chained runs) promotes into the copy a previous season already built, copying nothing from `root`."""
     res = Result()
     season_dir = staging / "seasons" / season
     if not (season_dir / "season.json").exists():
         res.blockers.append(f"no staged season `{season}` ({season_dir / 'season.json'} missing)")
         return res
-    if out.exists():
-        shutil.rmtree(out)
-    shutil.copytree(root, out)
+    if fresh:
+        if out.exists():
+            shutil.rmtree(out)
+        shutil.copytree(root, out)
     core = out / "core"
     if (core / "seasons" / season).exists():
         res.blockers.append(f"core already has seasons/{season}")
@@ -156,14 +179,21 @@ def render(season: str, res: Result, out: Path) -> list[str]:
 
 
 def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False) -> int:
-    res = promote_season(season, staging, root, out, strict)
-    print("\n".join(render(season, res, out)))
-    return 1 if res.blockers or res.errors else 0
+    """`season` may be one season or a comma list (`1889-90,1890-91,1892-93`): chained in order on ONE copy."""
+    seasons = [x.strip() for x in season.split(",") if x.strip()]
+    bad = 0
+    for i, s in enumerate(seasons):
+        res = promote_season(s, staging, root, out, strict, fresh=(i == 0))
+        print("\n".join(render(s, res, out)))
+        bad |= 1 if res.blockers or res.errors else 0
+    if (out / "core" / "clubs.json").exists():
+        _strip_unknown_to_java(out / "core")  # only at the end: later seasons still validate with the field
+    return bad
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--season", required=True)
+    ap.add_argument("--season", required=True, help="one season, or a comma list chained in order on one copy")
     ap.add_argument("--dry-run", action="store_true", required=True, help="always: the real core is never written")
     ap.add_argument("--out", type=Path, required=True, help="folder for the temp gamedata copy (replaced)")
     ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)

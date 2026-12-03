@@ -202,6 +202,44 @@ class PostponementsTests extends BaseTest {
         assertTrue(letters.get(0).getPlainTextMessage().contains("cancelled"), letters.get(0).getPlainTextMessage());
     }
 
+    /**
+     * ECS-CAREER2 (seed 1888 ECS career, 1 Feb 1890): a qualifying replay called off on the Friday went to the Saturday
+     * of the next round, which was then played before its open draw. A replay's next round is the one its first tie
+     * feeds; a tie with no free day before that round is played on the day whatever the ground.
+     */
+    @Test
+    void aCupReplayThatTheNextRoundCannotWaitForIsPlayedOnTheDay() {
+        RandomSource root = RandomSource.seeded(SEED);
+        SaveGame game = new SaveGame();
+        Club a = club(game, "South Shore", ground(root, FROSTY_SATURDAY, true));
+        Club b = club(game, "Derby", "elsewhere");
+        Match first = match(Match.CUP_MATCH, b, a, FROSTY_SATURDAY.minusDays(3));
+        first.setBracketPath("R1M1");
+        b.getScheduledMatches().remove(first);
+        a.getScheduledMatches().remove(first);
+        first.setIsPlayed(true);
+        a.getPlayedMatches().add(first);
+        b.getPlayedMatches().add(first);
+        Match replay = match(Match.CUP_MATCH, a, b, FROSTY_SATURDAY);
+        replay.setBracketPath("R1M1R");
+        replay.setParentMatch1Id(first.getId());
+        Match nextRound = new Match();
+        nextRound.setId(nextId++);
+        nextRound.setMatchType(Match.CUP_MATCH);
+        nextRound.setParentMatch1Id(first.getId()); // the next round names the first tie, not the replay
+        nextRound.setMatchDateTime(FROSTY_SATURDAY.plusDays(1).atTime(KICK_OFF));
+        club(game, "Bye", "x").getScheduledMatches().add(nextRound);
+
+        assertEquals(FROSTY_SATURDAY.plusDays(1), Postponements.nextRoundDay(game, replay), "found through the first tie");
+        assertTrue(Postponements.daily(game, FROSTY_SATURDAY, root, null).isEmpty(), "played whatever the ground");
+        assertEquals(FROSTY_SATURDAY, replay.getMatchDateTime().toLocalDate());
+
+        // with a fortnight to the next round the replay is put off to a free day before it
+        nextRound.setMatchDateTime(FROSTY_SATURDAY.plusDays(14).atTime(KICK_OFF));
+        assertEquals(1, Postponements.daily(game, FROSTY_SATURDAY, root, null).size());
+        assertTrue(replay.getMatchDateTime().toLocalDate().isBefore(FROSTY_SATURDAY.plusDays(14)));
+    }
+
     @Test
     void aMatchPutOffTwiceIsPlayedOnTheThird() {
         RandomSource root = RandomSource.seeded(SEED);

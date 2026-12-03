@@ -28,6 +28,9 @@ POSES = {
     "keeper-punt-dropkick": [("kit", "keeper/punt"), ("kit", "keeper/dropkick"), ("kit", "keeper/kick")],
     "throwin-goalkick": [("kit", "player/throwin"), ("kit", "player/kick"), ("kit", "player/pass")],
     "shoulder-charge": [("kit", "player/brace"), ("kit", "player/stagger"), ("kit", "keeper/stagger")],
+    # ANIM-09 (round 2): the tired idle next to the plain idle and the dejected pose; the keeper's dive landing and get-up
+    "tired-idle": [("kit", "player/idle"), ("kit", "player/tired"), ("kit", "player/dejected")],
+    "heading-dive-land": [("kit", "player/jump"), ("kit", "player/land"), ("kit", "keeper/dive_land")],
 }
 HAIR = [(40, 30, 22), (90, 60, 30), (150, 110, 60), (200, 170, 100), (30, 30, 30), (170, 80, 40), (190, 190, 190)]
 

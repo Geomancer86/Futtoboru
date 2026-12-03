@@ -75,7 +75,7 @@ def test_double_squad_men_and_sourced_moves():
     sr.check_season_packs(rep, {}, [], {"1888-89": squads}, [], [], [], strict_dupes=True)   # out of the 1889-92 range
     assert rep.errors == []
     rep = Rep()
-    sr.check_season_packs(rep, {}, [], {"1889-90": squads}, [], [], [])                       # default: not yet strict
+    sr.check_season_packs(rep, {}, [], {"1889-90": squads}, [], [], [], strict_dupes=False)       # explicit lax
     assert rep.errors == []
 
 

@@ -60,6 +60,9 @@ public class Stadium implements Serializable {
     private boolean isOwned; // true if club owns stadium, false if rented
     private BigDecimal annualRent; // Annual rent if stadium is rented (0 if owned)
 
+    /** GRD-VIS: the works built at this ground, oldest first (optional in saves) */
+    private java.util.List<GroundBuilt> built = new java.util.ArrayList<>();
+
     // 
     public Long getId() {
         return id;
@@ -191,6 +194,13 @@ public class Stadium implements Serializable {
             return name;
         }
         return "Unknown Stadium";
+    }
+
+    public java.util.List<GroundBuilt> getBuilt() {
+        if (built == null) {
+            built = new java.util.ArrayList<>();
+        }
+        return built;
     }
 
     public String getDataId() {

@@ -179,6 +179,12 @@ public final class Postponements {
             if (callOff == null) {
                 continue;
             }
+            if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH
+                    && cupCannotWait(game, match, today)) {
+                Log.info(Log.ENGINE_SCHEDULING, "Postponements", home.getName() + " v " + away.getName() + " on "
+                        + today + ": ground unfit (" + callOff.cause().id + ") but played, the next round cannot wait");
+                continue;
+            }
             Postponed p = putOff(game, match, home, away, callOff, today, before);
             out.add(p);
             Log.info(Log.ENGINE_SCHEDULING, "Postponements", home.getName() + " v " + away.getName() + " on " + today
@@ -296,20 +302,57 @@ public final class Postponements {
         return d;
     }
 
-    /** The date of the tie the winner goes on to (null when none is dated). */
-    private static LocalDate nextRoundDay(SaveGame game, Match tie) {
+    /**
+     * The date of the tie the winner goes on to (null when none is dated). A replay's winner goes on through the tie
+     * it replays (ECS-CAREER2: the next round names the first tie as its parent, never the replay).
+     */
+    static LocalDate nextRoundDay(SaveGame game, Match tie) {
+        Set<Long> ids = new java.util.HashSet<>();
+        for (Match m = tie; m != null && m.getId() != null && ids.add(m.getId()); ) {
+            boolean replay = m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+            m = replay && m.getParentMatch1Id() != null ? matchOf(game, m, m.getParentMatch1Id()) : null;
+        }
         for (Club club : game.getAllClubs()) {
             if (club == null || club.getScheduledMatches() == null) {
                 continue;
             }
             for (Match m : club.getScheduledMatches()) {
-                if (m != null && m.getMatchDateTime() != null && tie.getId() != null
-                        && (tie.getId().equals(m.getParentMatch1Id()) || tie.getId().equals(m.getParentMatch2Id()))) {
+                if (m != null && m.getMatchDateTime() != null && !Boolean.TRUE.equals(m.getIsPlayed())
+                        && !ids.contains(m.getId())
+                        && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R")) // a replay of the tie
+                        && (ids.contains(m.getParentMatch1Id()) || ids.contains(m.getParentMatch2Id()))) {
                     return m.getMatchDateTime().toLocalDate();
                 }
             }
         }
         return null;
+    }
+
+    /** The match {@code id} among the matches of the clubs of {@code tie} (a replay is between the same clubs). */
+    private static Match matchOf(SaveGame game, Match tie, Long id) {
+        for (Long clubId : new Long[] { tie.getHomeClubId(), tie.getAwayClubId() }) {
+            Club c = game.getClubById(clubId);
+            if (c == null) {
+                continue;
+            }
+            for (List<Match> list : java.util.Arrays.asList(c.getPlayedMatches(), c.getScheduledMatches())) {
+                for (Match m : list != null ? list : List.<Match>of()) {
+                    if (m != null && id.equals(m.getId())) {
+                        return m;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * ECS-CAREER2 (placeholder rule, D30): a cup tie with no free day left before the next round is played on the day
+     * whatever the ground (the next round, drawn or to be drawn, cannot wait for it).
+     */
+    static boolean cupCannotWait(SaveGame game, Match tie, LocalDate today) {
+        LocalDate next = nextRoundDay(game, tie);
+        return next != null && !cupDate(game, tie, today).isBefore(next);
     }
 
     /** Both clubs have no other match that day (and, when {@code rested}, none the day before or after). */
