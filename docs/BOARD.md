@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | E06-FLIP (D53 C-4/C-6): ECS default for every match and every career (old saves too, from the next match); legacy engines stay player-pickable modes + fallback; re-pin seeded tests to an explicit engine | WORKSTATION | `ws/E06-FLIP` | 2026-12-03 |
 | TRN-02 (D53 C-1, B3 crossing): AI clubs change trainers; a dismissed trainer is on the market | WORKSTATION | `ws/TRN-02` | 2026-12-03 |
-| RES-02 (D53 C-1, B3 crossing): who plays in the second eleven; minutes count for condition, marks, judges | WORKSTATION | `ws/RES-02` | 2026-12-03 |
 | GATE-02 (D53 C-1, B3 crossing): AI prices, holiday/cup prices, season tickets + subscriptions at the annual meeting | WORKSTATION | `ws/GATE-02` | 2026-12-03 |
 | GRD-02 (D53 C-1, B3 crossing): turnstiles and gatemen, less of the gate goes missing | WORKSTATION | `ws/GRD-02` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
