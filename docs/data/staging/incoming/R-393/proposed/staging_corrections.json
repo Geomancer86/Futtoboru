@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "club",
+    "id": "jabaquara-atletico-clube-santos",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Hespanha Foot Ball Club",
+        "from": 1914,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+        ]
+      },
+      {
+        "name": "Jabaquara",
+        "from": 1942,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+        ]
+      }
+    ],
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+    ],
+    "notes": "R-393: Unsure pair decided: Hespanha (Paulista 1936-39 tables) is the founding name of Jabaquara. The club page prints founded 15 Nov 1914 in Santos as Hespanha Foot Ball Club and renamed Jabaquara in 1942 (political pressure, not explained); the R-135 note says the tables print Hespanha in 1941 and 1942 and Jabaquara from 1943, which fits a change during 1942. Same id."
+  },
+  {
+    "kind": "club",
+    "id": "crusaders",
+    "field": "notes",
+    "old": null,
+    "new": "R-393: the 1890-91 FA Cup page links the Crusaders first-round tie (17 Jan 1891, 0-2 v Birmingham St George's) to Brentwood F.C. (1877), so the staged id is confirmed by the page (not an inference); the Crusaders F.C. (England) 1859 club is a different club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+      "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)"
+    ],
+    "notes": "R-393: Unsure pair decided: Crusaders of 1890-91 = the staged Brentwood/Crusaders club (link target read on the cup page). The Brentwood page itself prints a 1889 qualifying loss to Royal Arsenal and the last tie in 1892-93, not the 1890-91 ties."
+  }
+]

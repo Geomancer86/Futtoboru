@@ -1,0 +1,356 @@
+{
+  "club": {
+    "winsford-united": {
+      "hook": "Un club de la ciudad salinera de Winsford, en Cheshire, fundado en 1883 como Over Wanderers.",
+      "history": [
+        "El Over Wanderers se fundó en 1883 y pocos años después pasó a llamarse Winsford United (no consta el año) y se mudó al campo que hoy es el Barton Stadium. Tras la Primera Guerra Mundial el club se reconstituyó bajo la dirección de R. G. Barton.",
+        "Ganó la Cheshire League en 1920-21 y 1976-77 y llegó a la primera ronda de la Copa de Inglaterra en tres ocasiones: 1975-76, 1991-92 y 1997-98."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+      ]
+    },
+    "club-atletico-colegiales-argentina": {
+      "hook": "Un club de Buenos Aires fundado por anarquistas en 1908 que jugó en los años veinte como Sportivo del Norte.",
+      "history": [
+        "El Colegiales nació el 1 de abril de 1908 como Club Atlético Libertarios Unidos, fundado por un grupo de anarquistas con José Garrone como primer presidente. En 1919, tras la prohibición gubernamental de toda expresión anarquista, adoptó el nombre Sportivo del Norte y llegó a Primera División en 1920, donde terminó octavo.",
+        "En 1924 se trasladó al barrio de Colegiales y en 1925 pasó a llamarse Club Atlético Colegiales. Ganó la Primera B en 1928 y más tarde se asentó en el Estadio Libertarios Unidos, en Florida Oeste."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
+        "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "dorogi-fc": {
+      "hook": "Un club minero de Dorog, Hungría, que jugó la mayor parte de 1945 a 1966 en primera como Dorogi Bányász.",
+      "history": [
+        "El Dorogi FC se fundó en Dorog en 1914 y jugó como Dorogi AC desde 1919. En 1949 pasó a llamarse Dorogi Tárna y desde 1951 casi siempre Dorogi Bányász, el nombre minero que llevó durante casi toda su etapa en primera.",
+        "Jugó en la primera división de 1945-46 a 1966 con breves interrupciones y perdió la final de la Copa húngara de 1951-52. El nombre actual data de 1998-99 y su campo es el Buzánszky Jenő Stadion."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dorogi_FC",
+        "https://en.wikipedia.org/wiki/England_v_Hungary_(1953)"
+      ]
+    },
+    "gorton-villa": {
+      "hook": "Un club de Mánchester que ganó la Combination en 1890-91 y se disolvió en 1893 con nueve directivos endeudados.",
+      "history": [
+        "El Gorton Villa se formó en 1883 y cambió de campo varias veces en el este de Mánchester hasta instalarse en Chapman Lane. Jugó la fase previa de la Copa de Inglaterra todos los años desde 1888-89 sin pasar nunca de la segunda ronda.",
+        "Fue socio fundador de la Combination y la ganó en 1890-91. Cuando la Lancashire League lo rechazó en 1893, los nueve directivos disolvieron el club en agosto, cada uno con una deuda de 21 libras; sus aficionados se repartieron entre el Ardwick y el Fairfield."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gorton_Villa_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "nantwich-town": {
+      "hook": "Un club de Cheshire de 1884, los Dabbers de Nantwich, que recibió al Liverpool en su primer partido de Copa.",
+      "history": [
+        "El Nantwich se formó en 1884 y jugó al fútbol local antes de entrar en la Shropshire League en 1891-92 y luego en la Combination. Su primer partido destacado, en 1892, fue en casa contra el Liverpool, en el debut del club de Anfield en la Copa de Inglaterra.",
+        "Más tarde fue el Nantwich Town, ayudó a fundar la Cheshire County League tras la Primera Guerra Mundial y ganó la FA Vase en 2005-06. Jugó en Jackson Avenue hasta 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nantwich_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "whitburn-fc-england": {
+      "hook": "Un equipo de aldea de Durham fundado en 1882, de ámbar y negro, que jugó en la primera Northern Alliance y desapareció en 1932.",
+      "history": [
+        "El Whitburn se fundó en septiembre de 1882 y jugó en Seabank hasta que en 1887 se trasladó a un terreno entre Lizard Lane y Bryers Street, inaugurado con un 12-1 al Hebburn. Fue socio fundador de la Northern Football Alliance en 1890 pero no fue reelegido en 1893.",
+        "El equipo del pueblo ganó la Wearside League en 1896-97, su único título, y se disolvió en junio de 1932 por deudas y por la incertidumbre sobre su campo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whitburn_F.C._(England)",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "gateshead-ner": {
+      "hook": "El equipo de los talleres del North Eastern Railway en Gateshead, socio fundador de la Northern Alliance.",
+      "history": [
+        "El Gateshead NER se formó en 1888 por la North Eastern Railway en sus talleres de Gateshead y jugaba en Park Lane. Fue socio fundador de la Northern Football Alliance y habitual de las rondas previas de la Copa de Inglaterra.",
+        "Su mejor recorrido fue el de 1891-92, cuando ganó 7-2 al Ashington y 10-4 en Whitburn antes de caer en Bishop Auckland. Dimitió de la Alliance en 1903 y se liquidó ese junio."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gateshead_NER_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "whitby-town": {
+      "hook": "Un club costero de North Yorkshire fundado en 1880 como Streaneshalch, ganador de la FA Vase en 1996-97.",
+      "history": [
+        "El Whitby Town nació en octubre de 1880 como Streaneshalch F.C., pasó a llamarse Whitby Church Temperance y, a fines de 1882, Whitby Football Club. Ganó la Scarborough and East Riding County Cup en 1886-87 y 1889-90 y jugó las rondas previas de la Copa de Inglaterra en esos años.",
+        "El Whitby United de 1926 fue la fusión del Whitby Whitehall Swifts y el Whitby Town, y el nombre Town volvió en 1949. Los Blues juegan en el Turnbull Ground, perdieron la final de la Copa de Aficionados de 1965 ante el Hendon y ganaron la FA Vase en 1997."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whitby_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "tennis-borussia-berlin": {
+      "hook": "El club violeta de Berlín-Westend, fundado en 1902 como sociedad de tenis y ping-pong, que llegó a los cuartos de final del campeonato alemán de 1928.",
+      "history": [
+        "El Tennis Borussia se fundó el 9 de abril de 1902 como Berliner Tennis- und Ping-Pong-Gesellschaft Borussia y en 1913 pasó a ser el Berliner Tennis-Club Borussia. Los Violetas ganaron el título de Berlín-Brandeburgo en 1932 y la Gauliga Berlin-Brandenburg en 1941, con un 8-2 al Hertha en la final.",
+        "Tras la guerra fue durante una temporada la SG Charlottenburg, recuperó su nombre y ganó cinco veces la Oberliga Berlin entre 1947 y 1958. Jugó dos temporadas de Bundesliga en los años setenta y el Mommsenstadion tiene capacidad para 15.005 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin",
+        "https://en.wikipedia.org/wiki/1928_German_football_championship"
+      ]
+    },
+    "sportivo-dock-sud": {
+      "hook": "El club de Dock Sud, en Avellaneda, apodado Los Inundados, que fue tercero en la Primera argentina de 1924.",
+      "history": [
+        "El Sportivo Dock Sud se formó el 1 de septiembre de 1916 con los hombres de un Club Atlético Dock Sud anterior, fundado en 1914 y disuelto poco después. El club del barrio portuario de Avellaneda ganó la Intermedia en 1921 y entró en la Primera División en 1922.",
+        "Jugó en primera hasta 1926 y terminó tercero en 1924. Más tarde ganó la Segunda de 1932 y la liga amateur de 1933, y sigue jugando en el Estadio de Los Inmigrantes, con capacidad para 5.000 personas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "club-san-fernando": {
+      "hook": "Un club polideportivo de San Fernando que jugó la Primera argentina de 1922 a 1931 y luego destacó en hockey.",
+      "history": [
+        "El Club San Fernando tomó su nombre el 3 de marzo de 1923, cuando se fusionaron Social Unión y el Club Atlético San Fernando, fundado en 1905; su equipo de fútbol ya jugaba en Primera División en 1922. Descendió tras terminar último en 1931 y ese año se desafilió de la asociación argentina.",
+        "El club verde, azul y blanco mantuvo el fútbol como actividad interna y se hizo más conocido por el hockey sobre césped, con 17 títulos masculinos del Metropolitano desde 1958, además del básquetbol y el rugby."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_San_Fernando",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "boca-alumni": {
+      "hook": "Un club de La Boca fundado en 1907 que tomó sus colores del Alumni y jugó la Primera argentina de 1922 a 1926.",
+      "history": [
+        "El Boca Alumni se fundó el 1 de septiembre de 1907 en un bar de La Boca y tomó prestados los colores del Alumni. Pasó por Wilde y Villa Dominico hasta instalarse en un campo de la naviera Mihanovich en la Isla Maciel, Dock Sud.",
+        "Jugó en Primera División de 1922 a 1926, bajó a la segunda en 1927 y se desafilió de la asociación argentina en 1931. Su último partido oficial, una derrota 2-1 ante el Progresista, fue suspendido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boca_Alumni",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "old-wykehamists": {
+      "hook": "Los antiguos alumnos del Winchester College, que llegaron a la cuarta ronda de la Copa de Inglaterra en 1884 y 1885.",
+      "history": [
+        "Los Old Wykehamists jugaron su primer partido en octubre de 1876 en la Westminster School y se inscribieron ese invierno en la Copa de Inglaterra, de la que se retiraron en 1876-77 y 1877-78. Llegaron a la cuarta ronda en 1883-84, donde cayeron ante el Blackburn Olympic, y otra vez en 1884-85, con un 7-0 en contra frente al Queen's Park en Hampden Park.",
+        "En 1885-86 vencieron 10-0 al Luton Wanderers en el Oval, su mayor victoria copera. Disputaron las rondas previas hasta 1892-93 y después ganaron ocho veces la Arthur Dunn Cup entre 1920 y 1961."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Wykehamists_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "beeston-fc-nottinghamshire": {
+      "hook": "Un equipo de aldea de Nottinghamshire fundado en 1873 que ganó la copa del condado en 1889-90 y se fue apagando hasta 1896.",
+      "history": [
+        "El Beeston se fundó en 1873, según su propia versión, y jugó sobre todo amistosos hasta 1889, cuando se inscribió en la Copa de Inglaterra y, con Walter Luntley y George Lutin, llegados del Nottingham Forest, ganó la Nottinghamshire Senior Cup al vencer 3-1 al Newark.",
+        "En 1890-91 ganó una protesta al Newark por un jugador no apto y luego perdió 6-1 en Rotherham Town. El club nunca entró en una liga y su último partido conocido fue en 1896."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beeston_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "psim-yogyakarta": {
+      "hook": "El club de Yogyakarta fundado en 1929 que ganó la Perserikatan indonesia en 1932 y de nuevo en 1941-43.",
+      "history": [
+        "El PSIM se fundó el 5 de septiembre de 1929 como Perserikatan Sepak Raga Mataram y adoptó su nombre actual, Perserikatan Sepakbola Indonesia Mataram, el 27 de julio de 1930. Fue subcampeón de la primera Perserikatan en 1931 y ganó el título en 1932.",
+        "Volvió a ser campeón a comienzos de los años cuarenta (1941-1943 según la página) y más tarde ganó la segunda categoría en 2005 y 2024-25, y regresó a la máxima en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSIM_Yogyakarta",
+        "https://en.wikipedia.org/wiki/Perserikatan"
+      ]
+    },
+    "psm-makassar": {
+      "hook": "El club rojo de Makassar, fundado en 1915 como unión de fútbol de la época holandesa, cinco veces campeón de la Perserikatan.",
+      "history": [
+        "El PSM Makassar nació el 2 de noviembre de 1915 como Makassarsche Voetbalbond y pasó a ser Persatuan Sepakbola Makassar cuando la ocupación japonesa cambió los nombres neerlandeses. Los Peces Rojos ganaron cinco veces el campeonato de la Perserikatan entre 1957 y 1992.",
+        "Su campo fue el Estadio Andi Mattalatta (Mattoangin), inaugurado el 6 de julio de 1957 y demolido en 2020; desde 2022-23 juega en el estadio Gelora B.J. Habibie de Parepare."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSM_Makassar",
+        "https://en.wikipedia.org/wiki/Perserikatan"
+      ]
+    },
+    "belper-town": {
+      "hook": "Un club de Derbyshire fundado en 1883, los Nailers de Belper, que cayó 3-2 ante el Wednesday en la Copa de 1887-88.",
+      "history": [
+        "El Belper Town se fundó en 1883 y jugó en la Derbyshire Senior League desde 1890. En 1887-88 llegó a la primera ronda de la Copa de Inglaterra y perdió 3-2 ante el Wednesday.",
+        "El club se hundió en 1911-12, se refundó en 1951 y desde entonces juega en Christchurch Meadow; ganó la Midland League en 1979-80."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Belper_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "matlock-town": {
+      "hook": "Los Gladiadores de Matlock, en Derbyshire, formados en 1878 y ganadores del FA Trophy en 1975.",
+      "history": [
+        "El Matlock nació en 1878 como Matlock Football Club, se inscribió en la Copa de Inglaterra en 1885 y ganó la Derbyshire Senior League en 1890-91 y 1891-92. Su breve paso por la Midland League terminó en 1895-96 con 28 derrotas en 28 partidos.",
+        "Rebautizado Matlock Town tras la Primera Guerra Mundial, juega en Causeway Lane y ganó el FA Trophy en 1974-75."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Matlock_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "old-st-pauls": {
+      "hook": "Un equipo de antiguos alumnos de Londres fundado en 1885 que perdió la semifinal de la London Senior Cup de 1888-89 ante el Royal Arsenal.",
+      "history": [
+        "El Old St Paul's se formó en 1885 con antiguos alumnos de la St Paul's School de Hammersmith y jugó en Victoria Park y luego en Chobham Farm, en Leyton. Llegó a las semifinales de la London Senior Cup en 1888-89 y perdió 3-1 ante el Royal Arsenal.",
+        "Su única participación en la Copa de Inglaterra fue en 1889-90, cuando superó tres rondas previas antes de caer ante el Clapton. En 1890 se fusionó con el City Ramblers y adoptó su nombre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_St_Paul%27s_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "gimnastico-futbol-club-valencia": {
+      "hook": "El club azulgrana de Valencia, fundado en 1909 en un patronato católico de obreros, que se fusionó con el Levante en 1939.",
+      "history": [
+        "El Gimnástico nació el 7 de septiembre de 1909 dentro del Patronato de la Juventud Obrera, jugó en el Parque de la Pechina y en el Campo de la Soledad y hacia 1917-18 era el club principal de Valencia. Se proclamó primer campeón regional en 1919 y ganó el título en 1920-21.",
+        "Desde 1925 jugó en el Estadio de Vallejo, pasó cinco temporadas en Tercera y dos en Segunda (cuarto en 1935-36), y en 1939 se fusionó con el Levante FC en la Unión Deportiva Levante-Gimnástico, origen del Levante UD."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gimn%C3%A1stico_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+      ]
+    },
+    "petone-fc": {
+      "hook": "El club de Petone, en Lower Hutt, los Settlers, campeón de la Chatham Cup en 1928, 1930 y 1949.",
+      "history": [
+        "El Petone se fundó a finales de la década de 1890 (1898 según la ficha) y desciende de un Petone United que jugó desde 1889 y cerró en 1895. Ganó la Chatham Cup, el trofeo nacional de eliminatorias de Nueva Zelanda, en 1928, 1930 y 1949.",
+        "Los Settlers juegan en Memorial Park, en Petone, adoptaron el nombre Petone Football Club en 2009 y ganaron la Central League en 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Petone_FC",
+        "https://en.wikipedia.org/wiki/Chatham_Cup"
+      ]
+    },
+    "waterside-karori": {
+      "hook": "El club de los estibadores de Wellington, fundado en 1921, que ganó tres Chatham Cup seguidas desde 1938.",
+      "history": [
+        "El Waterside fue fundado en 1921 por estibadores de Kaiwharawhara y ganó la Chatham Cup, el trofeo nacional de eliminatorias de Nueva Zelanda, en 1938, 1939, 1940 y 1947, vistiendo de blanco y negro. En 1978 pasó a llamarse Columbus Waterside.",
+        "En 1987 el Waterside se unió al Karori Swifts, un club nacido en 1894 como Wellington Swifts, para formar el Waterside Karori, que juega en Karori Park."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waterside_Karori",
+        "https://en.wikipedia.org/wiki/Chatham_Cup"
+      ]
+    },
+    "dalhousie-athletic-club": {
+      "hook": "Un club del Maidan de Calcuta que empezó como Trades Club y ganó el IFA Shield en 1897 y 1905.",
+      "history": [
+        "El Dalhousie Athletic Club empezó como el Trades Club de Calcuta (1874 o 1878, las fuentes difieren) y tomó el nombre Dalhousie hacia 1880. Juega desde una carpa del Maidan y ganó la Trades Cup en 1889.",
+        "Ganó el IFA Shield en 1897 y 1905 y la liga de Calcuta en 1910, 1921, 1928 y 1929, y perdió cinco finales del Shield."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalhousie_AC",
+        "https://en.wikipedia.org/wiki/IFA_Shield"
+      ]
+    },
+    "calcutta-customs-club": {
+      "hook": "El club de fútbol de la aduana de Calcuta, formado en 1892, cuatro veces derrotado en la final del IFA Shield.",
+      "history": [
+        "El Calcutta Customs Club se fundó en 1892 como club deportivo de la aduana de Calcuta. Llegó cuatro veces a la final del IFA Shield, en 1908, 1909, 1915 y 1939, y nunca la ganó.",
+        "Pertenece a la aduana de Kolkata, sigue en la liga de fútbol de Calcuta y es más conocido por sus títulos de hockey."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcutta_Customs_Club",
+        "https://en.wikipedia.org/wiki/IFA_Shield"
+      ]
+    },
+    "breslauer-sc-08": {
+      "hook": "Un club de Breslau fundado en 1908 que llegó a las semifinales del campeonato alemán de 1929 antes de fusionarse en 1933 con los Sportfreunde.",
+      "history": [
+        "El Breslauer SC 08 se fundó en 1908 y jugaba en el campo de la Roonstrasse. Ganó el título del sudeste de Alemania en 1926 y 1928 y llegó varias veces a la fase nacional; en 1925 cayó en los cuartos de final ante el 1. FC Nürnberg.",
+        "En 1929 venció 4-3 al Bayern de Múnich y cayó ante el SpVgg Fürth en semifinales. En 1933 se fusionó con el Vereinigte Breslauer Sportfreunde para formar el Breslauer SpVg 02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Breslauer_SC_08",
+        "https://en.wikipedia.org/wiki/1925_German_football_championship"
+      ]
+    },
+    "hyderabad-city-police-fc": {
+      "hook": "El equipo de la policía de Hyderabad, fundado en 1939, los City Afghans, que dominó las copas indias en los años cincuenta.",
+      "history": [
+        "El Hyderabad City Police FC se fundó en 1939 bajo la policía del Nizam y ganó la Madura Cup en 1947. En los años cincuenta se llevó la Durand Cup (1950-51, 1954 y 1957-58 según la página del club) y nueve veces la Rovers Cup.",
+        "Más tarde jugó como Andhra Pradesh Police y volvió a ganar la Durand Cup en 1961."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyderabad_City_Police_FC",
+        "https://en.wikipedia.org/wiki/Durand_Cup"
+      ]
+    },
+    "1-fc-lok-stendal": {
+      "hook": "Los ferroviarios de Stendal, quince temporadas en la Oberliga de Alemania Oriental y finalistas de la Copa FDGB de 1966.",
+      "history": [
+        "La BSG Lokomotive Stendal surgió del equipo Eintracht formado en 1949 con los conjuntos de la Reichsbahn y del RAW y jugaba en el Stadion am Hölzchen. Pasó quince temporadas en la Oberliga de Alemania Oriental entre 1949 y 1968 y fue cuarta en 1956.",
+        "Perdió la final de la Copa FDGB de 1966 por 1-0 ante la BSG Chemie Leipzig. Después de 1990 el club se refundó como FSV Lok Altmark y en 2002 pasó a ser el 1. FC Lok Stendal, de rojo y negro."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal",
+        "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1950/51"
+      ]
+    },
+    "club-union-callao": {
+      "hook": "Un club del Callao fundado en 1908, los Canarios, que fue último en sus tres temporadas de Primera peruana en los años cincuenta.",
+      "history": [
+        "El Unión Callao se fundó en 1908 y en 1942 compró la categoría deportiva del Sportivo Águila para entrar en las ligas regionales de Lima y Callao. Ganó el título regional de 1945 y la Segunda División en 1950, 1952 y 1954.",
+        "Jugó la Primera División en 1951, 1953 y 1955 y terminó último en las tres. Descendido en 1955, se apagó en las ligas del Callao y dejó de competir oficialmente tras 1963."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uni%C3%B3n_Callao",
+        "https://en.wikipedia.org/wiki/1951_Peruvian_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "sc-westfalia-herne": {
+      "hook": "El club de Herne fundado en 1904 que ganó el título de Alemania Occidental en 1959 y jugó la fase final del campeonato alemán.",
+      "history": [
+        "El Westfalia Herne se fundó el 13 de junio de 1904 en una sala del castillo de Strünkede y jugó en la Gauliga Westfalen en los años treinta. Vestido de azul y blanco desde 1914, fue campeón de Alemania Occidental (Oberliga West) en 1959.",
+        "En la fase final del campeonato alemán de 1958-59, con sus partidos como local en Dortmund, venció 3-1 al Hamburger SV. Un escándalo fiscal de su patrocinador Goldin le costó la licencia en 1979."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/Westfalia_Herne",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
+      ]
+    },
+    "sportivo-villa-urquiza": {
+      "hook": "Un club de barrio de Buenos Aires fundado en 1916 que jugó la Primera desde 1923 y pasó a ser General San Martín en 1925.",
+      "history": [
+        "El Sportivo Villa Urquiza se fundó el 1 de julio de 1916 y ascendió de la Segunda a la Primera División en 1922, cuando se anularon las divisiones antiguas. Debutó en primera el 11 de marzo de 1923 contra el Palermo.",
+        "En 1925 se fusionó con el Club General San Martín y siguió con ese nombre, descendió en 1926 y se desafilió de la AFA en 1935."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sportivo_Villa_Urquiza",
+        "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "new-bedford-whalers": {
+      "hook": "El club de fútbol de New Bedford fundado en 1913, revivido dos veces, que ganó la American Soccer League en la primavera de 1932.",
+      "history": [
+        "El New Bedford F.C. se fundó en septiembre de 1913 y adoptó el nombre Whalers en 1915; ganó la liga del sur de Nueva Inglaterra en 1914-15 y 1916-17. Un segundo equipo, formado en 1924 por antiguos hombres del Fall River Rovers, fue segundo en la American Soccer League en 1925-26 y 1927-28.",
+        "Se fusionó con el Fall River F.C. en abril de 1931; el nombre Whalers se recuperó ese otoño bajo el dueño Sam Mark y ganó el título de la ASL y la National Challenge Cup en la primavera de 1932, antes de disolverse durante la temporada de otoño."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Bedford_Whalers",
+        "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+      ]
+    },
+    "once-deportivo-de-manizales": {
+      "hook": "Un club de Manizales de 1948, uno de los diez fundadores del fútbol profesional colombiano, que se fusionó con el Once Caldas en 1961.",
+      "history": [
+        "El Once Deportivo se fundó en Manizales en 1948 y fue uno de los diez clubes que iniciaron el campeonato profesional. Jugó cuatro temporadas en primera, de 1948 a 1951, con tres novenos puestos, y su campo era el Estadio Fernando Londoño Londoño.",
+        "Dejó la primera división tras 1951 y, según su artículo en español, se fusionó en 1961 con el Deportes Caldas para formar el Once Caldas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Once_Deportivo_de_Manizales",
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+      ]
+    }
+  },
+  "person": {}
+}

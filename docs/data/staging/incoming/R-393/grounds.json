@@ -1,0 +1,112 @@
+[
+  {
+    "id": "barton-stadium-winsford",
+    "name": "Barton Stadium",
+    "description": "Barton Stadium, off Kingsway in Wharton, Winsford, Cheshire; capacity 3,000 (103 seated); home of Winsford United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+    ],
+    "notes": "R-393: Opening date not printed; the ground was earlier the Bean Latham and Great Western playing fields (the page is inconsistent); renamed after R. G. Barton; once had a greyhound track. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "estadio-libertarios-unidos-florida-oeste",
+    "name": "Estadio Libertarios Unidos",
+    "description": "Estadio Libertarios Unidos, Florida Oeste, Vicente López, Buenos Aires province; capacity 8,500 after a 2005 stand; pitch 92 x 65 m; home of Colegiales since 1948.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+    ],
+    "notes": "R-393: Used since 1948 (page); opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8500
+  },
+  {
+    "id": "buzanszky-jeno-stadion-dorog",
+    "name": "Buzánszky Jenő Stadion",
+    "description": "Buzánszky Jenő Stadion, Dorog, Hungary; capacity 4,000; home of Dorogi FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dorogi_FC"
+    ],
+    "notes": "R-393: Opening date and earlier grounds not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4000
+  },
+  {
+    "id": "abbey-hey-park-gorton",
+    "name": "Abbey Hey Park",
+    "description": "Abbey Hey Park, Gorton, Manchester; ground of Gorton Villa in 1890-91, opened with a win over Hyde before 3,000 spectators.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorton_Villa_F.C."
+    ],
+    "notes": "R-393: Capacity not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "park-lane-gateshead",
+    "name": "Park Lane",
+    "description": "Park Lane, Gateshead, ground of Gateshead NER (the Ellison Arms served for facilities).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_NER_F.C."
+    ],
+    "notes": "R-393: Capacity and opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "turnbull-ground-whitby",
+    "name": "Turnbull Ground",
+    "description": "Turnbull Ground, Upgang Lane, Whitby; capacity 3,500 including 505 covered seats; home of Whitby Town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+    ],
+    "notes": "R-393: Opening date and earlier grounds not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3500
+  },
+  {
+    "id": "mommsenstadion-berlin",
+    "name": "Mommsenstadion",
+    "description": "Mommsenstadion, Westend, Berlin; capacity 15,005; home of Tennis Borussia Berlin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin"
+    ],
+    "notes": "R-393: Opening year not printed. The page gives coordinates 52 30 01 N 13 15 50 E for the club (not read as the stadium site, so not staged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15005
+  },
+  {
+    "id": "estadio-de-los-inmigrantes-dock-sud",
+    "name": "Estadio de Los Inmigrantes",
+    "description": "Estadio de Los Inmigrantes, Dock Sud, Avellaneda Partido; capacity 5,000; home of Sportivo Dock Sud.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud"
+    ],
+    "notes": "R-393: Opening year not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "andi-mattalatta-stadium-makassar",
+    "name": "Andi Mattalatta Stadium",
+    "description": "Andi Mattalatta (Mattoangin) Stadium, Makassar; opened 6 July 1957, capacity about 15,000; home of PSM Makassar until demolished on 21 October 2020.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSM_Makassar"
+    ],
+    "notes": "R-393: Renovated 2000; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000,
+    "opened": 1957
+  },
+  {
+    "id": "christchurch-meadow-belper",
+    "name": "Christchurch Meadow",
+    "description": "Christchurch Meadow, Belper, Derbyshire; capacity 2,650 (500 seated); home of Belper Town since 1951.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belper_Town_F.C."
+    ],
+    "notes": "R-393: Opening date not printed (the club moved there in 1951 from the Acorn Ground); record gate 3,200 v Ilkeston Town 1955; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2650
+  },
+  {
+    "id": "stadion-am-hoelzchen-stendal",
+    "name": "Stadion am Hölzchen",
+    "description": "Stadion am Hölzchen, Stendal; built 1909 by F.C. Viktoria and the city; capacity about 15,000 after 1968, 10,000 from 1999, 6,000 after 2005; home of Lok Stendal.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+    ],
+    "notes": "R-393: Called Wilhelm-Helfers-Kampfbahn from 1951 until reopened under the old name on 13 Feb 2005; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000,
+    "opened": 1909
+  }
+]
