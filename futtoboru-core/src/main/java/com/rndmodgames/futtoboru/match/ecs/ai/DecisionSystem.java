@@ -339,9 +339,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             c.runUntil[i] = 0; // the ball is lost: no more run in behind
         }
         reading.judgeOffside(i);
-        reading.ranking(i, slot == 0);
+        reading.ranking(i, tc.keeperSlot(slot));
         c.sense(i); // B-06H IQ-07: his effective Football sense this think
-        if (slot == 0) {
+        if (tc.keeperSlot(slot)) {
             RoleMachine.step(brain, Role.KEEPER.ordinal(), tick, c.tuning(i).holdTicks, true);
             keeper.keeper(i, ourBall); // the keeper, or the outfielder who took over in goal
             return;
@@ -417,7 +417,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 && tc.attackSign * (c.body[i].x - c.perception[i].ballX) > p.recoverAheadM) {
             return Role.RECOVER.ordinal(); // B-19: a half-back called "back!" and he is ahead of the ball
         }
-        Position.Line line = tc.shape.slot(slot).position().getLine();
+        Position.Line line = tc.slot(slot).position().getLine();
         return (line == Position.Line.BACK || line == Position.Line.HALF ? Role.MARK : Role.SHAPE).ordinal();
     }
 }

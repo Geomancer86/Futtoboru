@@ -4,6 +4,7 @@ import com.badlogic.ashley.core.Component;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.match.ecs.HashedComponent;
 import com.rndmodgames.futtoboru.match.ecs.StateHash;
+import com.rndmodgames.futtoboru.match.ecs.body.Lineup;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
@@ -36,8 +37,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     private TeamInstruction pendingInstruction;
     /** +1 when attacking the EAST goal (+x), -1 when attacking WEST. Follows the laws' ends (half-time). */
     public int attackSign;
+    /** ENG-NVN: men on the side's sheet (11 at eleven a side). */
+    public final int size;
+    /** ENG-NVN: a small side's own places (fixed: no shape change); null at eleven a side (the shape's). */
+    private final Lineup small;
+    /** The places played now: the shape's, or {@link #small}'s. */
+    private Lineup lineup;
     /** Shape slot played now by the player of original slot k, or {@link #NO_SLOT} when he is off. */
-    public final int[] slotOf = new int[11];
+    public final int[] slotOf;
     /** Players of this side already handled as off / moved as passengers (bit per original slot). */
     public int offMask, passengerMask;
     /** Original slot of the player who takes the current restart, -1 none. */
@@ -51,16 +58,53 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public int[] penaltyOrder = new int[0];
 
     public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends) {
+        this(team, shape, style, ends, null);
+    }
+
+    /**
+     * ENG-NVN: a side playing {@code places}; null or eleven in {@code shape}'s own places: the shape's (orders may
+     * change it). Any other lineup is a small side's, kept all match.
+     */
+    public TeamTacticsComponent(Team team, Shape shape, TeamStyle style, MatchEnds ends, Lineup places) {
         if (team == null || shape == null || style == null || ends == null) {
             throw new IllegalArgumentException("team, shape, style and ends are required");
         }
         this.team = team;
         this.shape = shape;
         this.style = style;
+        this.small = places == null || places.equals(Lineup.of(shape)) ? null : places;
+        this.lineup = small != null ? small : Lineup.of(shape);
+        this.size = lineup.size();
+        this.slotOf = new int[size];
         setEnds(ends);
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             slotOf[k] = k;
         }
+    }
+
+    /** ENG-NVN: the place of shape slot {@code s} now (position, kick-off spot). */
+    public Shape.Slot slot(int s) {
+        return lineup.slot(s);
+    }
+
+    /** ENG-NVN: the slot of the man who kicks off. */
+    public int kickerSlot() {
+        return lineup.kickerSlot();
+    }
+
+    /** ENG-NVN: true for a side with a goalkeeper's slot (slot 0); a small side may play without. */
+    public boolean hasKeeper() {
+        return lineup.keeper();
+    }
+
+    /** ENG-NVN: true when {@code s} is the keeper's slot (slot 0 of a side that has one). */
+    public boolean keeperSlot(int s) {
+        return s == 0 && lineup.keeper();
+    }
+
+    /** ENG-NVN: original slot of the man keeping goal now, -1 when nobody does. */
+    public int keeperPlayer() {
+        return lineup.keeper() ? playerIn(0) : -1;
     }
 
     /** Read only (view): the shape held for the next dead ball, null when none. */
@@ -132,23 +176,24 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         Shape next = pendingShape;
         pendingShape = null;
-        if (next == shape) {
-            return;
+        if (next == shape || small != null) {
+            return; // ENG-NVN: a small side keeps its places
         }
         int off = offMask;
         int passengers = passengerMask;
         shape = next;
+        lineup = Lineup.of(next);
         offMask = 0;
         passengerMask = 0;
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             slotOf[k] = k;
         }
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             if ((off & (1 << k)) != 0) {
                 goneOff(k, -1);
             }
         }
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             if ((passengers & (1 << k)) != 0 && (off & (1 << k)) == 0) {
                 passenger(k);
             }
@@ -163,7 +208,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** Original slot of the player in shape slot {@code s} now, or -1 when nobody plays there. */
     public int playerIn(int s) {
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             if (slotOf[k] == s) {
                 return k;
             }
@@ -173,7 +218,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** Players still on the field. */
     public int onField() {
-        return 11 - Integer.bitCount(offMask);
+        return size - Integer.bitCount(offMask);
     }
 
     /**
@@ -191,7 +236,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         if (hole == NO_SLOT) {
             return;
         }
-        if (hole == 0) {
+        if (keeperSlot(hole)) {
             if (keeperPick >= 0 && slotOf[keeperPick] != NO_SLOT) {
                 int vacated = slotOf[keeperPick];
                 slotOf[keeperPick] = 0;
@@ -204,18 +249,18 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** Fills a back or half-back slot with the forward nearest across; a forward's hole stays open. */
     private void fillFromFront(int hole) {
-        if (isForward(shape.slot(hole).position())) {
+        if (isForward(slot(hole).position())) {
             return;
         }
-        double lateral = shape.slot(hole).lateral();
+        double lateral = slot(hole).lateral();
         int best = -1;
         double bestGap = Double.MAX_VALUE;
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             int s = slotOf[k];
-            if (s == NO_SLOT || !isForward(shape.slot(s).position())) {
+            if (s == NO_SLOT || !isForward(slot(s).position())) {
                 continue;
             }
-            double gap = Math.abs(shape.slot(s).lateral() - lateral);
+            double gap = Math.abs(slot(s).lateral() - lateral);
             if (gap < bestGap) {
                 bestGap = gap;
                 best = k;
@@ -233,13 +278,13 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         passengerMask |= 1 << k;
         int s = slotOf[k];
-        if (s <= 0 || isWing(shape.slot(s).position())) {
+        if (s < 0 || keeperSlot(s) || isWing(slot(s).position())) {
             return;
         }
-        Position wing = shape.slot(s).lateral() >= 0 ? Position.LEFT_WING : Position.RIGHT_WING;
-        for (int j = 0; j < 11; j++) {
+        Position wing = slot(s).lateral() >= 0 ? Position.LEFT_WING : Position.RIGHT_WING;
+        for (int j = 0; j < size; j++) {
             int o = slotOf[j];
-            if (o > 0 && shape.slot(o).position() == wing && (passengerMask & (1 << j)) == 0) {
+            if (o >= 0 && !keeperSlot(o) && slot(o).position() == wing && (passengerMask & (1 << j)) == 0) {
                 slotOf[j] = s;
                 slotOf[k] = o;
                 return;
@@ -262,7 +307,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         h.mix("tac.shape", shape.ordinal());
         h.mix("tac.style", style.ordinal());
         h.mix("tac.attack", attackSign);
-        for (int k = 0; k < 11; k++) {
+        for (int k = 0; k < size; k++) {
             h.mix("tac.slot", slotOf[k]);
         }
         h.mix("tac.off", offMask);

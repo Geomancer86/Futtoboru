@@ -611,7 +611,7 @@ public final class VoiceSystem extends EntitySystem implements SimSystem, Adjudi
     private Position.Line line(int i) {
         TeamTacticsComponent tc = tactics[side[i]];
         int slot = tc.slotOf[body[i].slot];
-        return slot == TeamTacticsComponent.NO_SLOT ? null : tc.shape.slot(slot).position().getLine();
+        return slot == TeamTacticsComponent.NO_SLOT ? null : tc.slot(slot).position().getLine();
     }
 
     /** The pitch's half length, m (the shot distance is measured to the goal centre). */

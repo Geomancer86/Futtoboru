@@ -7,7 +7,7 @@ package com.rndmodgames.futtoboru.match.ecs.scene;
 public enum SceneType {
     /** First XI v Reserves, 11 v 11, the season's Laws, two short halves; no table, no cup. */
     TRIAL_MATCH,
-    /** Small sides on an evening: needs n v n spawning in the engine (an FUT-03 request), refused until then. */
+    /** Small sides on an evening (ENG-NVN): n v m of the scene's men, keepers or not, the season's Laws, short halves. */
     PRACTICE_GAME,
     /** Two to six men race 100 yards. */
     SPRINT,
