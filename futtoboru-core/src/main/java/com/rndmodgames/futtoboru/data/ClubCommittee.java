@@ -73,6 +73,9 @@ public class ClubCommittee implements Serializable {
     /** COM-01: the motions put to this committee, newest first (optional in saves). */
     private List<CommitteeMotion> motions = new ArrayList<>();
 
+    /** GRD-01a: ground works paid for and not yet built (optional in saves). */
+    private List<GroundWork> groundWorks = new ArrayList<>();
+
     public ClubCommittee() {
     }
 
@@ -308,5 +311,13 @@ public class ClubCommittee implements Serializable {
         while (motions.size() > MAX_MOTIONS) {
             motions.remove(motions.size() - 1);
         }
+    }
+
+    /** GRD-01a: the works under way, oldest first (never null). */
+    public List<GroundWork> getGroundWorks() {
+        if (groundWorks == null) {
+            groundWorks = new ArrayList<>();
+        }
+        return groundWorks;
     }
 }

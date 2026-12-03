@@ -14,12 +14,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ECS-SOAK2 (FUT-03 handed): second E19 seed set + 4-season ECS soak 1888-92 with save size and outcome drift per season (nightly only) | WORKSTATION | `ws/ECS-SOAK2` | 2026-12-03 |
 | VOICE-ERA (FUT-03 handed): E-02 era-table rows unlocking touchline instructions in later seasons (data + validate; no voice/** code) | WORKSTATION | `ws/VOICE-ERA` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| GRD-01a close-season ground works, part 1: a work (stand, banking, fencing, press seats) proposed as a motion through Motions, paid from money in hand, ready by a date, raising capacity/gate; AI clubs by balance; why line; placeholder price list (GAP-1.0b card 15) | BOOK3PRO | `b3/GRD-01a` | 2026-12-03 |
+| GRD-01b ground works part 2: the patron's/committee loan for a work the purse can't meet (repaid from the gate), a real gate/comfort effect per work (stand → price/crowd, fencing, press seats), a ground-works line on the club/ground screen; AI too | BOOK3PRO | `b3/GRD-01b` | 2026-12-03 |
 | RS-SQ93b research: sourced men for 1892-93 clubs still under 11 (Walsall 2, Bootle 3, Northwich 3, Burton Swifts 3, Grimsby 5, Crewe 5, Accrington 8, Lincoln 8, Darwen 8, Bolton 8) via 11v11 line-ups, Wayback club histories, newspapers; staging only | BOOK3PRO | `b3/RS-SQ93b` | 2026-12-03 |
 | B3 viewer life (producer pick, tour approved): ANIM-08 heading duels (both men jump) + keeper dive landing/get-up → ANIM-09 tired men late on + wind on hair/caps + live tour shots of run-ups/flags — view-only | BOOK3PRO | `b3/ANIM-08`, `b3/ANIM-09` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
+| CAL-D: FUT-03 CAL pass after ENG-FIX1 + ECS-INJ2 (ecs-0.37): contract green, goals spread (0-0s, blowouts), wet days, injuries, plan bonus | WORKSTATION | `ws/CAL-D` | 2026-12-03 |
+| ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

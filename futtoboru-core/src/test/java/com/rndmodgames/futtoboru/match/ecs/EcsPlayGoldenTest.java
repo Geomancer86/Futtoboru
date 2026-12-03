@@ -71,6 +71,10 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * Re-pinned by CAL-C (FUT-03 CAL pass "team and era", ecs-0.36): voices (emit 0.02, cooldown 2700, hold 240, order
  * gap 3600), era simplicity 0.13, heading readiness x1.3, away noise 0.45 and wet ball noise 0.3 in engine/ticks.json;
  * the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
+ * Re-pinned by ENG-FIX1 (FUT-03 carry-overs, ecs-0.37): GOAP one-twos and cut-backs that come off (plan timing, board
+ * expiry per step, the return into the giver's run, the channel where the cross is on), the aerial duel (new
+ * {@code action:duel} fork) and the cover man and marker jumping for a high ball; all five matches move
+ * (dry m1 now 2-3, gale 5-2, unwatched dry 7-1). No tuning.
  * Re-pinned by CAL-MEN2 (FUT-03 CAL pass, ecs-0.30): worst keeper dive reach 0.10 to 0.22 m and trip appeal 0.2 to
  * 0.17 in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN1 (FUT-03 CAL pass, ecs-0.28): trip/push appeals 0.2/0.1, dribbleSpaceM 4.7 and awayNoiseGain
@@ -84,11 +88,11 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0xc24b82d5a5d085a6L;
-    static final long GOLDEN_PLAY_RAIN = 0x921e33387c06e568L;
+    static final long GOLDEN_PLAY_DRY = 0xafdc0155895a6ad3L;
+    static final long GOLDEN_PLAY_RAIN = 0x0c4fe801bf2196daL;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0xec7df202fa5eaf73L;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x0e1c9eec306728c8L;
+    static final long GOLDEN_UNWATCHED_DRY = 0xfc4867549242b9cdL;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x7848097c41349a0dL;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
@@ -123,7 +127,7 @@ class EcsPlayGoldenTest {
      * ECS-WIND (ecs-0.19): a gale down the ground, the home captain winning the toss and taking it at his back first.
      * DRY and RAIN above are still days with the engine's own coin, so ECS-WIND left them as they were.
      */
-    static final long GOLDEN_PLAY_GALE = 0x268bedc1a0a04b55L;
+    static final long GOLDEN_PLAY_GALE = 0x6090c3d2591dca89L;
 
     @Test
     void aGaleIsDeterministicAndPinnedByAGoldenHash() {

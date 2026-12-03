@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.36"; // CAL-C (FUT-03 CAL pass, team and era): voices, era simplicity, heading, home/wet noise in engine/ticks.json; voice.orderGapTicks
+    public static final String ENGINE_VERSION = "ecs-0.37"; // ENG-FIX1 (FUT-03 carry-overs): GOAP one-twos and cut-backs come off, real aerial duels
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;

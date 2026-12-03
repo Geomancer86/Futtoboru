@@ -8,6 +8,9 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.SkillComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
+import com.rndmodgames.futtoboru.match.ecs.ai.plan.FootballActions;
+import com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 
 /**
@@ -63,6 +66,11 @@ final class OnBallRole {
      * back (fixed constants, no trig at run time).
      */
     private static final int DRIBBLE_DIRS = 10;
+    /**
+     * Where the cross option is on: the ball within this of the goal line, m, and wider than {@code CROSS_WIDE_M}
+     * from the middle (ENG-FIX1: shared with the plans' channel, {@link PlanRole}).
+     */
+    static final double CROSS_FROM_M = 28, CROSS_WIDE_M = 15;
     private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
             0.7071067811865476, 0.3826834323650898, 0.3826834323650898, 0, 0, -1};
     private static final double[] DIR_SIN = {0, 0.3826834323650898, -0.3826834323650898, 0.7071067811865476,
@@ -90,7 +98,7 @@ final class OnBallRole {
             return;
         }
         if (p.aerial && !low) {
-            aerial(i); // B-11: meet the ball in the air where he can play it, head or chest, by his readiness
+            aerial(i, false); // B-11: meet the ball in the air where he can play it, head or chest, by his readiness
         } else if (headable && d <= b.radius + ap.headReachM + 1.2 && !c.act[i].armed()) {
             header(i);
         } else if (!low && !headable && d < 2.5 && pc.ballVz < 0 && !c.act[i].armed()) {
@@ -104,7 +112,36 @@ final class OnBallRole {
         }
     }
 
+    /**
+     * ENG-FIX1 (B-11): a marker whose man ({@link AiParams#aerialContestM} or nearer, going for the ball: ON_BALL) is
+     * after a high ball jumps with him when he can meet it with his head in time ({@link #aerial} head only). True
+     * while he does (he runs to the meeting point, the header armed there).
+     */
+    boolean contestMarked(int i) {
+        PerceptionComponent pc = c.perception[i];
+        if (!p.aerial || p.aerialContestM <= 0 || pc.ballZ <= ap.footMaxZ * 0.9) {
+            return false;
+        }
+        BodyComponent b = c.body[i];
+        boolean near = false;
+        for (int j = 0; j < c.cached && !near; j++) {
+            near = c.side[j] != c.side[i] && c.onField(j) && c.brain[j].role == Role.ON_BALL.ordinal()
+                    && AiGeometry.dist(b.x, b.y, pc.x(j), pc.y(j)) <= p.aerialContestM;
+        }
+        if (!near || !aerial(i, true)) {
+            return false;
+        }
+        c.go(i, c.ix, c.iy, c.sprint(i));
+        return true;
+    }
+
     void press(int i) {
+        if (p.aerial && c.perception[i].ballZ > ap.footMaxZ * 0.9 && aerial(i, true)) {
+            // ENG-FIX1 (B-11): a high ball he can meet with his head in time: the cover man jumps with the man going
+            // for it (the aerial duel needs two men arriving; only the first to the ball went before)
+            c.go(i, c.ix, c.iy, c.sprint(i));
+            return;
+        }
         if (p.unitDefending && cover(i)) {
             return; // B-08: the second defender covers on the ball-goal line
         }
@@ -376,9 +413,10 @@ final class OnBallRole {
      * the head (between the head band's foot and his jump top) if he is willing ({@link AiContext#willHead}), else on the chest
      * as it drops, else at his feet once it is low. He runs there ({@link AiContext#ix}, {@code iy}) and arms the
      * header or the chest control when the meeting is within an armed action's wait. Nothing reachable: the ground
-     * intercept from the ranking stands. Beliefs only, no draws, no allocation.
+     * intercept from the ranking stands. ENG-FIX1: {@code headOnly} looks only for a header (the cover man contesting);
+     * true when a meeting point was found. Beliefs only, no draws, no allocation.
      */
-    private void aerial(int i) {
+    private boolean aerial(int i, boolean headOnly) {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         double g = c.world.params().gravity;
@@ -393,12 +431,12 @@ final class OnBallRole {
             double t = k * p.aerialStepS;
             double bz = pc.ballZ + pc.ballVz * t - 0.5 * g * t * t;
             if (bz < 0) {
-                return; // it lands first: the ground intercept stands
+                return false; // it lands first: the ground intercept stands
             }
             double px = pc.ballX + pc.ballVx * t;
             double py = pc.ballY + pc.ballVy * t;
             if (Math.abs(px) > c.hl || Math.abs(py) > c.hw) {
-                return; // over a line first
+                return false; // over a line first
             }
             double vzt = pc.ballVz - g * t;
             int kind;
@@ -406,6 +444,8 @@ final class OnBallRole {
             if (will && bz >= ap.headMinZ && bz <= top) {
                 kind = 0;
                 reach = reachH;
+            } else if (headOnly) {
+                continue;
             } else if (vzt < 0 && bz > ap.footMaxZ && bz <= ap.chestMaxZ) {
                 kind = 1;
                 reach = reachC;
@@ -430,8 +470,55 @@ final class OnBallRole {
                             c.armTicks);
                 }
             }
+            return true;
+        }
+        return false;
+    }
+
+    /**
+     * ENG-FIX1 the plan's ball into space: for the board's one-two return (he is the partner, {@code j} the giver) the
+     * space the giver runs to ({@code planTx/planTy}, or {@link AiParams#planRunPastM} beyond the giver or the ball,
+     * short of the offside line), a first-time ball into his path; for his own cut-back step ({@code j} his partner)
+     * the spot the partner runs to. The giver was level with or behind the partner when the partner had the ball (the
+     * give is short), and the cut-back mate still on his way, so the pass to their feet scored no progress and nearly
+     * always lost to the dribble. Scored as a through ball (the race, progress and openness at that point), with the
+     * plan bonus. No draws (the ground whim is reused).
+     */
+    private void planBall(int i, int j, double bx, double by, double dg, double gx, int s, SkillComponent sk,
+            BrainTuning t, double style, double shortM, double whim, BrainComponent brain, double stick) {
+        boolean cut = brain.planId != 0;
+        if (cut ? brain.planSteps[brain.planStep] != FootballActions.CUT_BACK || j != brain.planPartner
+                : c.brain[j].planId != FootballActions.PLAN_ONE_TWO) {
             return;
         }
+        double pb = c.plans.bonus(i, ActionIntent.PASS, j, true, 0, 0);
+        if (pb <= 0) {
+            return;
+        }
+        double lx;
+        double ly = c.brain[j].planTy;
+        if (cut) {
+            lx = c.brain[j].planTx;
+        } else {
+            double runT = Math.max(s * c.brain[j].planTx,
+                    Math.max(s * c.perception[i].x(j), s * bx) + p.planRunPastM);
+            lx = c.clampX(s * Math.min(runT, Math.max(s * bx, c.onside - 0.5)));
+        }
+        double dl = AiGeometry.dist(bx, by, lx, ly);
+        if (dl < 6 || dl > 45 || !cut && s * (lx - bx) <= 0 || Math.abs(lx) > c.hl - 3 || Math.abs(ly) > c.hw - 1) {
+            return;
+        }
+        double shotRange = p.shotRangeM + c.tactics[c.side[i]].talkEffect.shotRangeM();
+        double gain = dg < shotRange + 8 ? dg - AiGeometry.dist(lx, ly, gx, 0) : s * (lx - bx);
+        double lane = passRace(bx, by, lx, ly, dl);
+        double u = p.wThrough * t.uPass * style * AiGeometry.clamp(0.5 + gain / 30, 0.1, 1.5)
+                * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8) * lane * (0.6 + 0.4 * sk.technique)
+                * (dl <= shortM ? 1 : shortM / dl);
+        if (u > stepU) {
+            stepU = u;
+        }
+        consider(u + whim + sticky(brain, stick, ActionIntent.PASS, j) + pb, ActionIntent.PASS, j, lx, ly, 0,
+                passPower);
     }
 
     /** B-11: the top of a man's header reach, standing tall and jumping (as {@code ActionSystem} reaches), m. */
@@ -540,6 +627,7 @@ final class OnBallRole {
             if (capped && !seen[j]) {
                 continue; // IQ-09: he does not see this man
             }
+            planBall(i, j, bx, by, dg, gx, s, sk, t, style, shortM, wGround, brain, stick); // ENG-FIX1
             double mx = pc.x(j) + pc.vx(j) * 0.6;
             double my = pc.y(j) + pc.vy(j) * 0.6;
             double dp = AiGeometry.dist(bx, by, mx, my);
@@ -600,7 +688,7 @@ final class OnBallRole {
 
         // cross from wide in the last third
         double wCross = rnd.nextDouble() * p.whim;
-        if (fwd > hl - 28 && Math.abs(by) > 15) {
+        if (fwd > hl - CROSS_FROM_M && Math.abs(by) > CROSS_WIDE_M) {
             double cx = gx - s * 7;
             double cy = by > 0 ? -2 : 2;
             double cz = 1.7;
@@ -657,6 +745,7 @@ final class OnBallRole {
         double ddx = gdx;
         double ddy = gdy;
         double bestV = -1;
+        double bestScore = -1;
         double bestSpace = 0;
         for (int k = 0; k < DRIBBLE_DIRS; k++) {
             double cx = gdx * DIR_COS[k] - gdy * DIR_SIN[k];
@@ -668,7 +757,11 @@ final class OnBallRole {
             }
             double space = AiGeometry.clamp01(r.nearestGathered(px, py) / p.dribbleSpaceM);
             double v = space * (0.35 + 0.65 * (0.5 + 0.5 * (cx * gdx + cy * gdy)));
-            if (v > bestV) {
+            // ENG-FIX1: a carry or turn step's bonus counts in the direction choice too (it was read only on the
+            // best direction, which inside the last 30 m points at the goal, so up the wing to the line never had it)
+            double score = v + plans.bonus(i, ActionIntent.DRIBBLE_TOUCH, -1, false, cx, cy);
+            if (score > bestScore) {
+                bestScore = score;
                 bestV = v;
                 bestSpace = space;
                 ddx = cx;
@@ -723,8 +816,11 @@ final class OnBallRole {
         // S1-06 dribble commitment: a chosen dribble holds (the whims above were all drawn, their result unused)
         long tick = c.world.tickCount();
         boolean lostControl = c.poss.lastTouchTick > brain.choiceSince && c.poss.lastTouchIndex != c.index[i];
-        if (bestIntent != ActionIntent.DRIBBLE_TOUCH && brain.dribbleHeld(tick, t.dribbleHoldTicks, pressure,
-                p.dribbleBreakPressure, shotU, p.shotBreakU, lostControl)) {
+        // ENG-FIX1: nor over a plan step's kick (the one-two's return, the cut-back): it held the return 1 in 5
+        boolean planKick = bestIntent != ActionIntent.DRIBBLE_TOUCH
+                && plans.bonus(i, bestIntent, bestMate, bestZ == 0, 0, 0) > 0;
+        if (bestIntent != ActionIntent.DRIBBLE_TOUCH && !planKick && brain.dribbleHeld(tick, t.dribbleHoldTicks,
+                pressure, p.dribbleBreakPressure, shotU, p.shotBreakU, lostControl)) {
             bestIntent = ActionIntent.DRIBBLE_TOUCH;
             bestMate = -1;
             bestX = tx;
@@ -990,6 +1086,19 @@ final class OnBallRole {
         }
         for (int k = 0; k < cap; k++) {
             seen[cand[k]] = true;
+        }
+        // ENG-FIX1: the man his plan is built round is always seen (his partner, or the one-two giver he returns to):
+        // the cap hid him, and the give and the return never had an option to bonus
+        int mate = c.brain[i].planPartner;
+        if (c.brain[i].planId != 0 && mate >= 0) {
+            seen[mate] = true;
+        }
+        if (p.plans && c.phases[c.side[i]] != null) {
+            PlanBoard board = c.phases[c.side[i]].board;
+            int k = board.partnerSlot(i, c.world.tickCount());
+            if (k >= 0 && board.owner[k] >= 0) {
+                seen[board.owner[k]] = true;
+            }
         }
         return true;
     }
