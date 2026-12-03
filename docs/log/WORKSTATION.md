@@ -902,3 +902,4 @@
 - 2026-12-03 · CLAIM · ENG-FIX1 · FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real
 - 2026-12-03 · CLAIM · PERF-1 · FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change)
 - 2026-12-03 · RESUME · research loop restarted after the weekly reset; CLAIM R-367, R-368, R-369.
+- 2026-12-03 · RESUME · WS PM after weekly reset · released merged claims on BOARD; relaunch: FIN-OD (finish parked WIP), research R-367, R-368, R-369 (new: 1890-91/1891-92 pack gaps, not 1889-90 = B3 SJ-89), CLAIM ENG-PERF (FUT-03 carry-over, perf only, goldens identical; FUT-03 session is stopped). Playtest jar: build from green develop right before Fri 4 Dec.
