@@ -43,5 +43,5 @@ outcomes stay in `proposed/` (never play data, D17): `competition_football-allia
 `league_1891-92_reference`, `league_1892_reference`, `league_1892-93_reference`. Conflicts (21 differing squad records,
 tool rule: top-level record kept, sources and notes merged): ALL-00 darwen x4 seasons, newton-heath 1888-89,
 sunderland-albion 1889-91, birmingham-st-georges 1889-92; RS-90 preston 1890-91; RS-90b derby 1889-91; RS-91 preston and derby
-1891-92; RS-92 burton-swifts, walsall, grimsby-town, crewe-alexandra 1892-93. New validator warnings (+51, 0 errors): 46
+1891-92; RS-92 burton-swifts, walsall, grimsby-town, crewe-alexandra 1892-93. Validator warnings net +51 (0 errors; new kinds): 46
 "no position" (men now in more squads), 17 thin squads, 7 men listed in two squads (Alliance/League moves, not merged).
