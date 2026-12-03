@@ -490,7 +490,8 @@ public class MatchSimulator {
         if (ground != null && ground.getCapacity() != null) {
             // 60-90% attendance for v1.0
             int capacity = ground.getCapacity();
-            int attendance = (int)(capacity * (0.6 + gate.nextDouble() * 0.3));
+            int attendance = (int)(capacity * (0.6 + gate.nextDouble() * 0.3)
+                    * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match)); // ALL-01e
             match.setAttendance(attendance);
         } else {
             // Default attendance if no stadium data

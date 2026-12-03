@@ -79,12 +79,86 @@ class AllianceSeasonBotTest extends BaseTest {
             assertFalse(f90.getParticipantClubsIds().contains(id), "a club in both 1890-91 seasons");
         }
 
+        // ALL-01e probe: Sheffield Wednesday's books (a tenant at Olive Grove, £200 a year, outside the League)
+        Club wednesday = null;
+        for (Club c : g.getAllClubs()) {
+            if (c != null && "sheffield-wednesday".equals(c.getDataId())) {
+                wednesday = c;
+            }
+        }
+        assertNotNull(wednesday);
+        com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME,
+                "ALL01E-PROBE " + books(g, wednesday, alliance));
+        // seed 1888 measured: the £200 estimate cut to about £93-95 a year (GroundRent), Sept 1890 balance -£87
+        // (was -£332 paying the full rent); outside both leagues (it declined the Alliance while in debt)
+        java.math.BigDecimal rent = java.math.BigDecimal.ZERO;
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : wednesday.getExpensesHistory()) {
+            if (e != null && e.getPeriodStart() != null && e.getPeriodStart().getYear() == 1889
+                    && e.getPeriodStart().getMonthValue() >= 9) {
+                rent = rent.add(e.getStadiumRent());
+            }
+        }
+        assertTrue(rent.compareTo(new java.math.BigDecimal("100")) < 0, "Olive Grove's rent bears on the gates: " + rent);
+        assertTrue(wednesday.getClubBalance().compareTo(new java.math.BigDecimal("-150")) > 0,
+                "a frugal club outside the League is not sunk by its rent: " + books(g, wednesday, alliance));
+
         Club own = g.getCurrentClub();
         if (own != null && a89.getParticipantClubsIds().contains(own.getId())) {
             AnnualMeetingRecord r = AnnualMeeting.find(g, own.getId(), 1889);
             assertNotNull(r, "the player's Alliance club held its annual meeting");
             assertEquals(alliance.getName(), r.getLeagueName());
         }
+    }
+
+    /** One line per football year (May-April): gates by kind, subscriptions, rent, wages, all costs; then today. */
+    static String books(SaveGame g, Club club, League alliance) {
+        StringBuilder sb = new StringBuilder(club.getName()).append(Leagues.lists(alliance, club) ? " (Alliance)" : "");
+        for (int year = 1888; year <= 1890; year++) {
+            java.time.LocalDateTime from = java.time.LocalDateTime.of(year, 5, 1, 0, 0);
+            java.time.LocalDateTime to = from.plusYears(1);
+            java.math.BigDecimal league = java.math.BigDecimal.ZERO;
+            java.math.BigDecimal friendly = java.math.BigDecimal.ZERO;
+            int leagueGames = 0;
+            int friendlies = 0;
+            for (com.rndmodgames.futtoboru.data.MatchIncome i : club.getMatchIncomes()) {
+                if (i == null || i.getMatchDate() == null || i.getMatchDate().isBefore(from) || !i.getMatchDate().isBefore(to)) {
+                    continue;
+                }
+                if (i.getMatchType() != null && i.getMatchType() == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH) {
+                    league = league.add(i.getTicketRevenue());
+                    leagueGames++;
+                } else {
+                    friendly = friendly.add(i.getTicketRevenue());
+                    friendlies++;
+                }
+            }
+            java.math.BigDecimal subs = java.math.BigDecimal.ZERO;
+            java.math.BigDecimal rent = java.math.BigDecimal.ZERO;
+            java.math.BigDecimal wages = java.math.BigDecimal.ZERO;
+            java.math.BigDecimal costs = java.math.BigDecimal.ZERO;
+            for (com.rndmodgames.futtoboru.data.ClubExpenses e : club.getExpensesHistory()) {
+                if (e == null || e.getPeriodStart() == null || e.getPeriodStart().isBefore(from)
+                        || !e.getPeriodStart().isBefore(to)) {
+                    continue;
+                }
+                subs = subs.add(e.getSubscriptions());
+                rent = rent.add(e.getStadiumRent());
+                wages = wages.add(e.getPlayerWages());
+                costs = costs.add(e.getTotalExpenses());
+            }
+            sb.append(" | ").append(year).append(": league gates ").append(league).append(" (").append(leagueGames)
+                    .append("), other gates ").append(friendly).append(" (").append(friendlies).append("), subs ")
+                    .append(subs).append(", rent ").append(rent).append(", men's wages ").append(wages)
+                    .append(", costs ").append(costs);
+        }
+        int paid = 0;
+        for (com.rndmodgames.futtoboru.data.PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && !c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0) {
+                paid++;
+            }
+        }
+        return sb.append(" | ").append(g.getGameDate().toLocalDate()).append(" balance ").append(club.getClubBalance())
+                .append(", paid men ").append(paid).append(" of ").append(club.getPlayers().size()).toString();
     }
 
     private static CompetitionEdition edition(League league, int year) {

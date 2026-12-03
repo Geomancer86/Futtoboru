@@ -142,7 +142,9 @@ public class ExpenseCalculator {
         BigDecimal[] other = calculateOtherExpenses(monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);
         BigDecimal otherCosts = other[0].add(other[1]).add(other[2]).add(other[3]);
-        BigDecimal rent = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(calculateStadiumRent(stadium), level);
+        // ALL-01e: the rent the club's gates can bear (GroundRent), a playing week's share of it
+        BigDecimal rent = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(calculateStadiumRent(
+                GroundRent.annual(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())), level);
         if (closeSeason) {
             // a tenant's ground goes back to its summer use (most 1888 League grounds were cricket grounds let to
             // the football club for the winter): no rent, upkeep or groundsman of his; an owner keeps one man on it.
@@ -324,12 +326,7 @@ public class ExpenseCalculator {
      * From Stadium data: annualRent / 35 (FIX-ECO: the year's rent is paid over the playing weeks, when the club
      * has the ground; nothing in the close season)
      */
-    private BigDecimal calculateStadiumRent(Stadium stadium) {
-        if (stadium == null || stadium.isOwned()) {
-            return BigDecimal.ZERO;
-        }
-
-        BigDecimal annualRent = stadium.getAnnualRent();
+    private BigDecimal calculateStadiumRent(BigDecimal annualRent) {
         if (annualRent == null || annualRent.compareTo(BigDecimal.ZERO) <= 0) {
             return BigDecimal.ZERO;
         }

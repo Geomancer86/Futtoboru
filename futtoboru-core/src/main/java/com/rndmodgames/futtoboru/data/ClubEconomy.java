@@ -58,6 +58,11 @@ public class ClubEconomy {
                 }
             }
         }
+        if (ContractBand.ALLIANCE.equals(standing)) {
+            // ALL-01e: an Alliance club keeps the economy of a club outside the League (subscriptions, overheads,
+            // friendlies) until a data season gives the Alliance its own; its league gate is LeagueGate's share
+            return forStanding(economies, ContractBand.OTHER);
+        }
         return defaults(standing);
     }
 

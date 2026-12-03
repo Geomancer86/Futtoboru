@@ -269,7 +269,9 @@ public class MatchScheduler {
                     attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd();
                     baseMinPerDay = 5; // Lower minimum for friendlies
                 }
-                // League and Cup matches use full multiplier (1.0)
+                // League and Cup matches use full multiplier (1.0); ALL-01e: an Alliance match its league's share
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.LeagueGate
+                        .crowdFactor(game.getCurrentGame(), scheduled);
                 
                 // GATE-01: the crowd's answer to the club's price (1.0 at the data price)
                 attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.GatePrice.crowd(game.getCurrentGame(), club,
