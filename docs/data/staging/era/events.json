@@ -569968,7 +569968,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "R-320: Argentine Primera División 2025, Torneo Apertura: champion Platense (first title) beat Huracán 1-0 in the final on 1 June 2025 (venue and scorer not printed in the text read). Zone tables not read (they fall beyond the 100,000-character window read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+    "notes": "R-320: Argentine Primera División 2025, Torneo Apertura: champion Platense (first title) beat Huracán 1-0 in the final on 1 June 2025 (venue and scorer not printed in the text read). R-322: zone tables Apertura 2025 (15 clubs per zone, 16 matches each: 14 in-zone matches plus one interzonal match, so each zone alone does not balance; checked in code: W+D+L = played, points = 3W+D, points in printed order, sums over both zones) [no flags]: Zone A: 1 Argentinos Juniors 9-6-1 24-9 33; 2 Boca Juniors 10-3-3 24-11 33; 3 Racing 9-1-6 26-16 28; 4 Huracán 7-6-3 19-12 27; 5 Tigre 8-3-5 18-12 27; 6 Independiente Rivadavia 7-6-3 20-17 27; 7 Barracas Central 7-5-4 20-18 26; 8 Estudiantes (LP) 5-6-5 18-19 21; 9 Newell's Old Boys 5-4-7 12-15 19; 10 Defensa y Justicia 5-4-7 18-22 19; 11 Central Córdoba (SdE) 5-3-8 21-22 18; 12 Belgrano 3-8-5 13-23 17; 13 Aldosivi 4-3-9 18-28 15; 14 Banfield 3-5-8 14-19 14; 15 Unión 3-5-8 11-17 14 | Zone B: 1 Rosario Central 10-5-1 22-8 35; 2 River Plate 8-7-1 21-9 31; 3 Independiente 8-5-3 23-12 29; 4 San Lorenzo 7-6-3 14-10 27; 5 Deportivo Riestra 5-9-2 13-7 24; 6 Platense 6-5-5 13-11 23; 7 Lanús 4-8-4 13-11 20; 8 Instituto 5-3-8 16-20 18; 9 Godoy Cruz 3-8-5 8-18 17; 10 Atlético Tucumán 5-1-10 17-21 16; 11 Gimnasia y Esgrima (LP) 4-4-8 9-18 16; 12 Sarmiento (J) 2-9-5 11-19 15; 13 Vélez Sarsfield 4-2-10 7-22 14; 14 Talleres (C) 2-7-7 11-15 13; 15 San Martín (SJ) 2-3-11 5-18 9 (columns: team, W-D-L, GF-GA, points; printed order; no deductions printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
   },
   {
     "id": "press-20251213-estudiantes-lp-champions-torneo-clausura-2025-argentina",
@@ -569991,7 +569991,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2025_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "R-320: Argentine Primera División 2025, Torneo Clausura: champion Estudiantes (LP) (7th title as printed) over Racing; final 13 December 2025: 1-1 after extra time, Estudiantes won 5-4 on penalties (venue and scorers not printed in the text read). Zone tables not read (beyond the 100,000-character window read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+    "notes": "R-320: Argentine Primera División 2025, Torneo Clausura: champion Estudiantes (LP) (7th title as printed) over Racing; final 13 December 2025: 1-1 after extra time, Estudiantes won 5-4 on penalties (venue and scorers not printed in the text read). The page also names Rosario Central as \"Campeón de Liga\", a title the AFA created and awarded retroactively (a controversial decision, not in the season's regulations). R-322: zone tables Clausura 2025 (15 clubs per zone, 16 matches each: 14 in-zone matches plus one interzonal match, so each zone alone does not balance; checked in code: W+D+L = played, points = 3W+D, points in printed order, sums over both zones) [no flags]: Zone A: 1 Boca Juniors 8-5-3 28-12 29; 2 Unión 6-7-3 20-13 25; 3 Racing 7-4-5 16-13 25; 4 Central Córdoba (SdE) 5-9-2 17-11 24; 5 Argentinos Juniors 7-3-6 18-13 24; 6 Barracas Central 5-8-3 19-17 23; 7 Tigre 5-7-4 14-13 22; 8 Estudiantes (LP) 6-3-7 17-18 21; 9 Banfield 6-3-7 15-21 21; 10 Belgrano 4-8-4 13-11 20; 11 Huracán 5-5-6 10-15 20; 12 Defensa y Justicia 5-4-7 14-19 19; 13 Aldosivi 5-3-8 13-18 18; 14 Independiente Rivadavia 3-7-6 14-17 16; 15 Newell's Old Boys 3-5-8 13-23 14 | Zone B: 1 Rosario Central 8-7-1 18-8 31; 2 Lanús 9-3-4 20-13 30; 3 Deportivo Riestra 8-4-4 19-12 28; 4 Vélez Sarsfield 7-5-4 19-12 26; 5 San Lorenzo 6-6-4 13-11 24; 6 River Plate 6-4-6 20-15 22; 7 Gimnasia y Esgrima (LP) 7-1-8 14-16 22; 8 Talleres (C) 5-6-5 9-12 21; 9 Sarmiento (J) 5-5-6 13-17 20; 10 San Martín (SJ) 4-7-5 13-16 19; 11 Independiente 4-6-6 14-13 18; 12 Atlético Tucumán 5-3-8 17-22 18; 13 Instituto 3-7-6 9-17 16; 14 Godoy Cruz 1-9-6 11-19 12; 15 Platense 2-6-8 12-25 12 (columns: team, W-D-L, GF-GA, points; printed order; no deductions printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
   },
   {
     "id": "press-2023-palmeiras-champions-campeonato-brasileiro-serie-a-2023-brazil",
@@ -578938,5 +578938,810 @@
       "https://www.londonhearts.com/scotland/games/20250609.html"
     ],
     "notes": "R-321: Friendly, Mon 9 June 2025, Rheinpark Stadion, Vaduz, attendance 4,036, referee Julian Weinberger (Austria): Liechtenstein 0-4 Scotland (half-time 2-0; Che Adams 4', 26' and 90', George Hirst 48'). Scotland (manager Stephen Clarke; captain Andy Robertson): Ross Doohan (Aberdeen), Anthony Ralston (Celtic), Andy Robertson (Liverpool), Jack Hendry (Al Ettifaq), Scott McKenna (UD Las Palmas), Lennon Miller (Motherwell), John McGinn (Aston Villa), Billy Gilmour (Napoli), George Hirst (Ipswich Town), Che Adams (Torino), Lewis Ferguson (Bologna); substitutes: Josh Doig (Sassuolo, 59', for Robertson), Andrew Irving (West Ham United, 59', for McGinn), Nathan Patterson (Everton, 68', for Ralston), Tommy Conway (68', for Hirst), Connor Barron (Rangers, 78', for Gilmour), Kieron Bowie (Hibernian, 78', for Ferguson). Liechtenstein: XI, substitutes and manager not printed; bookings not clearly printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20230409-palmeiras-champions-campeonato-paulista-serie-a1-2023-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-04-09",
+    "effective": "2023-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230409-palmeiras-champions-campeonato-paulista-serie-a1-2023-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Campeonato_Paulista"
+    ],
+    "notes": "R-322: Campeonato Paulista Serie A1 2023 (Brazil, São Paulo state): champion Palmeiras (25th title) beat Água Santa 5-2 on aggregate: Água Santa 2-1 Palmeiras (2 April 2023, Arena Barueri; Bruno Mezenga 44', 90+2'; Endrick 53') and Palmeiras 4-0 Água Santa (9 April 2023, Allianz Parque; Gabriel Menino 15', 27', Endrick 34', José López 73'). No shoot-out. Four groups of four (each club plays the other groups only, 12 matches); no deductions printed. Relegated: São Bento, Ferroviária. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Group A: 1 Red Bull Bragantino 6-2-4 15-10 20; 2 Botafogo 4-2-6 14-17 14; 3 Santos 3-5-4 14-17 14; 4 Internacional de Limeira 3-2-7 4-18 11 | Group B: 1 São Paulo 7-2-3 23-10 23; 2 Água Santa 7-2-3 13-9 23; 3 Mirassol 4-3-5 14-14 15; 4 Guarani 4-2-6 14-14 14 | Group C: 1 Corinthians 6-4-2 19-10 22; 2 Ituano 3-3-6 11-18 12; 3 São Bento 2-4-6 5-14 10; 4 Ferroviária 2-3-7 11-18 9 | Group D: 1 Palmeiras 8-4-0 18-5 28; 2 São Bernardo 8-2-2 21-9 26; 3 Santo André 4-2-6 9-14 14; 4 Portuguesa 2-4-6 10-18 10 | Overall: 1 Palmeiras 11-4-1 25-7 37; 2 Água Santa 8-4-4 16-15 28; 3 Red Bull Bragantino 7-3-4 18-11 24; 4 Ituano 3-4-7 12-20 13; 5 São Bernardo 8-2-3 21-10 26; 6 São Paulo 7-3-3 23-10 24; 7 Corinthians 6-5-2 20-11 23; 8 Botafogo 4-2-7 14-19 14; 9 Mirassol 4-3-5 14-14 15; 10 Guarani 4-2-6 14-14 14; 11 Santo André 4-2-6 9-14 14; 12 Santos 3-5-4 14-17 14; 13 Internacional de Limeira 3-2-7 4-18 11; 14 Portuguesa 2-4-6 10-18 10; 15 São Bento 2-4-6 5-14 10; 16 Ferroviária 2-3-7 11-18 9 [flags: Overall: points not in descending printed order] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20240407-palmeiras-champions-campeonato-paulista-serie-a1-2024-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-04-07",
+    "effective": "2024-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240407-palmeiras-champions-campeonato-paulista-serie-a1-2024-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Campeonato_Paulista"
+    ],
+    "notes": "R-322: Campeonato Paulista Serie A1 2024 (Brazil, São Paulo state): champion Palmeiras beat Santos 2-1 on aggregate: Santos 1-0 Palmeiras (31 March 2024, Vila Belmiro) and Palmeiras 2-0 Santos (7 April 2024, Allianz Parque). No shoot-out. Four groups of four (12 matches each, other groups only); no deductions printed. Relegated: Santo André, Ituano. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Group A: 1 Santos 8-1-3 18-10 25; 2 Portuguesa 3-1-8 8-17 10; 3 Santo André 1-5-6 8-17 8; 4 Ituano 1-3-8 5-19 6 | Group B: 1 Palmeiras 8-4-0 20-9 28; 2 Ponte Preta 4-5-3 15-11 17; 3 Água Santa 4-3-5 8-11 15; 4 Guarani 2-4-6 10-14 10 | Group C: 1 Red Bull Bragantino 6-3-3 13-9 21; 2 Internacional de Limeira 5-2-5 17-15 17; 3 Corinthians 4-2-6 14-14 14; 4 Mirassol 3-5-4 17-17 14 | Group D: 1 São Paulo 6-4-2 20-12 22; 2 Novorizontino 6-4-2 16-10 22; 3 São Bernardo 6-3-3 14-9 21; 4 Botafogo 3-3-6 8-16 12 | Overall: 1 Palmeiras 11-4-1 28-11 37; 2 Santos 10-2-4 22-13 32; 3 Red Bull Bragantino 7-3-4 17-12 24; 4 Novorizontino 6-5-3 17-12 23; 5 São Paulo 6-5-2 21-13 23; 6 Internacional de Limeira 5-2-6 17-18 17; 7 Ponte Preta 4-5-4 16-16 17; 8 Portuguesa 3-2-8 8-17 11; 9 São Bernardo 6-3-3 14-9 21; 10 Água Santa 4-3-5 8-11 15; 11 Corinthians 4-2-6 14-14 14; 12 Mirassol 3-5-4 17-17 14; 13 Botafogo 3-3-6 8-16 12; 14 Guarani 2-4-6 10-14 10; 15 Santo André 1-5-6 8-17 8; 16 Ituano 1-3-8 5-19 6 [flags: Overall: sum GF 230 v sum GA 229 | Overall: points not in descending printed order | groups together: sum GF 211 v sum GA 210] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20250327-corinthians-champions-campeonato-paulista-serie-a1-2025-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-03-27",
+    "effective": "2025-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250327-corinthians-champions-campeonato-paulista-serie-a1-2025-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Campeonato_Paulista"
+    ],
+    "notes": "R-322: Campeonato Paulista Serie A1 2025 (Brazil, São Paulo state): champion Corinthians beat Palmeiras 1-0 on aggregate: Palmeiras 0-1 Corinthians (16 March 2025, Allianz Parque) and Corinthians 0-0 Palmeiras (27 March 2025, Neo Química Arena). No shoot-out. Four groups of four (12 matches each, other groups only); no deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Group A: 1 Corinthians 8-3-1 20-13 27; 2 Mirassol 5-1-6 21-21 16; 3 Botafogo 2-5-5 8-13 11; 4 Internacional de Limeira 0-7-5 9-19 7 | Group B: 1 Santos 5-3-4 20-14 18; 2 Red Bull Bragantino 5-2-5 14-13 17; 3 Guarani 3-4-5 14-14 13; 4 Portuguesa 2-7-3 15-16 13 | Group C: 1 São Paulo 5-4-3 18-13 19; 2 Novorizontino 4-6-2 13-11 18; 3 Noroeste 1-5-6 12-19 8; 4 Água Santa 1-4-7 10-23 7 | Group D: 1 São Bernardo 7-2-3 19-16 23; 2 Palmeiras 6-5-1 21-10 23; 3 Ponte Preta 6-4-2 12-8 22; 4 Velo Clube 3-4-5 13-16 13 | Overall: 1 Corinthians 11-4-1 25-14 37; 2 Palmeiras 8-6-2 25-11 30; 3 São Paulo 6-4-4 19-14 22; 4 Santos 6-3-5 23-16 21; 5 São Bernardo 7-2-4 19-19 23; 6 Novorizontino 4-6-3 13-12 18; 7 Red Bull Bragantino 5-2-6 14-15 17; 8 Mirassol 5-1-7 21-23 16; 9 Ponte Preta 6-4-2 12-8 22; 10 Guarani 3-4-5 14-14 13; 11 Velo Clube 3-4-5 13-16 13; 12 Portuguesa 2-7-3 15-16 13; 13 Botafogo 2-5-5 8-13 11; 14 Noroeste 1-5-6 12-19 8; 15 Água Santa 1-4-7 10-23 7; 16 Internacional de Limeira 0-7-5 9-19 7 [flags: Overall: points not in descending printed order] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20230409-fluminense-champions-campeonato-carioca-2023-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-04-09",
+    "effective": "2023-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230409-fluminense-champions-campeonato-carioca-2023-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Campeonato_Carioca"
+    ],
+    "notes": "R-322: Campeonato Carioca 2023 (Brazil, Rio de Janeiro state): champion Fluminense (33rd title) beat Flamengo 4-3 on aggregate: Flamengo 2-0 Fluminense (1 April 2023, Maracanã) and Fluminense 4-1 Flamengo (9 April 2023, Maracanã). No shoot-out. Taça Guanabara (single 12-club league, Fluminense first) printed with no deductions; Botafogo won the Taça Rio (a knockout, no table); Resende relegated. The Torneio Independência (Volta Redonda first) is a second league table of the lower clubs. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Taça Guanabara: 1 Fluminense 8-1-2 20-4 25; 2 Vasco da Gama 7-2-2 20-6 23; 3 Flamengo 7-2-2 19-6 23; 4 Volta Redonda 6-2-3 27-15 20; 5 Botafogo 6-1-4 13-6 19; 6 Audax Rio 4-4-3 14-13 16; 7 Nova Iguaçu 3-4-4 8-11 13; 8 Portuguesa 3-4-4 9-14 13; 9 Bangu 3-3-5 6-17 12; 10 Madureira 2-3-6 5-18 9; 11 Boavista 1-3-7 11-23 6; 12 Resende 1-1-9 3-22 4 | Torneio Independência: 1 Volta Redonda 4-2-1 22-9 14; 2 Nova Iguaçu 3-3-1 8-3 12; 3 Audax Rio 3-3-1 12-8 12; 4 Bangu 3-2-2 5-7 11; 5 Portuguesa 2-4-1 7-5 10; 6 Madureira 2-1-4 5-15 7; 7 Boavista 1-2-4 9-13 5; 8 Resende 1-1-5 3-11 4 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20240407-flamengo-champions-campeonato-carioca-2024-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-04-07",
+    "effective": "2024-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240407-flamengo-champions-campeonato-carioca-2024-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Campeonato_Carioca"
+    ],
+    "notes": "R-322: Campeonato Carioca 2024 (Brazil, Rio de Janeiro state, 17 January to 7 April): champion Flamengo (38th title) beat Nova Iguaçu 4-0 on aggregate: Nova Iguaçu 0-3 Flamengo (30 March 2024, Maracanã) and Flamengo 1-0 Nova Iguaçu (7 April 2024, Maracanã). No shoot-out. Taça Guanabara (single 12-club league) printed with no deductions; Botafogo won the Taça Rio (a knockout, no table; final Botafogo 4-0 Boavista on aggregate); Audax Rio relegated. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Taça Guanabara: 1 Flamengo 8-3-0 23-1 27; 2 Nova Iguaçu 7-3-1 18-13 24; 3 Vasco da Gama 6-4-1 20-10 22; 4 Fluminense 6-3-2 17-11 21; 5 Botafogo 6-2-3 19-11 20; 6 Boavista 5-3-3 18-21 18; 7 Portuguesa 3-5-3 9-12 14; 8 Sampaio Corrêa 3-1-7 14-17 10; 9 Madureira 3-1-7 9-13 10; 10 Volta Redonda 2-3-6 12-19 9; 11 Bangu 2-2-7 12-24 8; 12 Audax Rio 0-0-11 1-20 0 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20250316-flamengo-champions-campeonato-carioca-2025-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-03-16",
+    "effective": "2025-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250316-flamengo-champions-campeonato-carioca-2025-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Campeonato_Carioca"
+    ],
+    "notes": "R-322: Campeonato Carioca 2025 (Brazil, Rio de Janeiro state, 11 January to 16 March): champion Flamengo (39th title; Taça Guanabara winner) beat Fluminense 2-1 on aggregate: Fluminense 1-2 Flamengo (12 March 2025, Maracanã) and Flamengo 0-0 Fluminense (16 March 2025, Maracanã). No shoot-out reported. Taça Rio won by Sampaio Corrêa (a knockout; the page's bracket figures were unclear). Taça Guanabara (single 12-club league) printed with no deductions; Bangu relegated. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Taça Guanabara: 1 Flamengo 7-2-2 25-5 23; 2 Volta Redonda 6-2-3 13-12 20; 3 Fluminense 4-5-2 13-9 17; 4 Vasco da Gama 4-5-2 13-9 17; 5 Sampaio Corrêa 4-4-3 13-11 16; 6 Nova Iguaçu 4-4-3 8-9 16; 7 Madureira 4-3-4 11-8 15; 8 Boavista 2-8-1 10-8 14; 9 Botafogo 4-1-6 11-12 13; 10 Maricá 3-3-5 11-17 12; 11 Portuguesa 3-1-7 12-24 10; 12 Bangu 0-4-7 4-20 4 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241231-curcc-champions-primera-division-uruguay-2024-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-31",
+    "effective": "2024-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241231-curcc-champions-primera-division-uruguay-2024-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-322: Uruguayan Primera División 2024: champion Peñarol (52nd title; the club is staged as curcc) won both the Apertura and the Clausura and topped the aggregate table (93 points, Nacional 86), so no championship playoff was played. Torneo Intermedio final 4 August 2024, Estadio Centenario: Nacional 1-1 Peñarol, Nacional won 8-7 on penalties. Rampla Juniors, Fénix and Deportivo Maldonado were relegated (relegation table). The title day is not printed in the text read, so the date is the year placeholder 31 December. No point deductions printed. Tables in order: Apertura, Intermedio Serie A, Intermedio Serie B, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): uru2024_apertura: 1 Peñarol 13-2-0 31-7 41; 2 Nacional 10-4-1 31-16 34; 3 Defensor Sporting 8-4-3 31-17 28; 4 Boston River 8-3-4 21-17 27; 5 Progreso 7-3-5 25-25 24; 6 Cerro Largo 6-3-6 16-16 21; 7 Racing 5-4-6 22-22 19; 8 Liverpool 4-6-5 22-24 18; 9 Montevideo Wanderers 5-3-7 15-20 18; 10 Cerro 4-5-6 19-25 17; 11 Deportivo Maldonado 4-3-8 14-19 15; 12 Rampla Juniors 4-3-8 15-27 15; 13 River Plate 3-5-7 20-25 14; 14 Danubio 3-5-7 13-19 14; 15 Fénix 3-4-8 11-17 13; 16 Miramar Misiones 2-5-8 18-28 11 | uru2024_intermedio_serie_a: 1 Peñarol 4-2-1 10-5 14; 2 Montevideo Wanderers 4-1-2 11-9 13; 3 Defensor Sporting 3-2-2 7-5 11; 4 Fénix 3-1-3 10-9 10; 5 River Plate 2-2-3 8-9 8; 6 Progreso 2-2-3 8-11 8; 7 Racing 1-3-3 8-10 6; 8 Deportivo Maldonado 1-3-3 5-9 6 | uru2024_intermedio_serie_b: 1 Nacional 5-1-1 18-5 16; 2 Danubio 4-2-1 11-11 14; 3 Cerro Largo 3-2-2 6-7 11; 4 Cerro 3-1-3 8-5 10; 5 Miramar Misiones 3-1-3 7-10 10; 6 Rampla Juniors 2-2-3 8-12 8; 7 Boston River 2-1-4 6-8 7; 8 Liverpool 1-0-6 4-10 3 | uru2024_clausura: 1 Peñarol 12-2-1 32-5 38; 2 Nacional 11-3-1 37-11 36; 3 Racing 7-6-2 16-10 27; 4 Boston River 8-2-5 19-15 26; 5 Danubio 6-7-2 14-7 25; 6 Cerro Largo 6-4-5 15-11 22; 7 Defensor Sporting 5-5-5 17-17 20; 8 Miramar Misiones 4-7-4 11-15 19; 9 Liverpool 4-6-5 15-16 18; 10 River Plate 5-3-7 15-20 18; 11 Montevideo Wanderers 4-5-6 15-20 17; 12 Rampla Juniors 4-4-7 12-19 16; 13 Fénix 4-2-9 14-28 14; 14 Cerro 2-6-7 9-20 12; 15 Deportivo Maldonado 2-3-10 12-24 9; 16 Progreso 1-5-9 9-24 8 | uru2024_aggregate: 1 Peñarol 29-6-2 73-17 93; 2 Nacional 26-8-3 86-32 86; 3 Boston River 18-6-13 46-40 60; 4 Defensor Sporting 16-11-10 55-39 59; 5 Cerro Largo 15-9-13 37-34 54; 6 Danubio 13-14-10 38-37 53; 7 Racing 13-13-11 46-42 52; 8 Montevideo Wanderers 13-9-15 41-49 48; 9 River Plate 10-10-17 43-54 40; 10 Miramar Misiones 9-13-15 36-53 40; 11 Progreso 10-10-17 42-60 40; 12 Liverpool 9-12-16 41-50 39; 13 Cerro 9-12-16 36-50 39; 14 Rampla Juniors 10-9-18 35-58 39; 15 Fénix 10-7-20 35-54 37; 16 Deportivo Maldonado 7-9-21 31-52 30 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251130-nacional-champions-primera-division-uruguay-2025-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-30",
+    "effective": "2025-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251130-nacional-champions-primera-division-uruguay-2025-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-322: Uruguayan Primera División 2025: champion Nacional (50th title) beat Peñarol in the championship final: Peñarol 2-2 Nacional (23 November 2025) and Nacional 1-0 Peñarol after extra time (30 November 2025), 3-2 on aggregate; the semi-final on 16 November 2025 was Liverpool 1-2 Peñarol after extra time. Torneo Intermedio final 6 July 2025: Peñarol 0-0 Nacional after extra time, Peñarol won 5-3 on penalties. Apertura champion Liverpool (32 points), Clausura champion Peñarol (35 points). Printed adjustments: Cerro one point deducted (Apertura and aggregate) and Nacional three points deducted (Clausura and aggregate). Tables in order: Apertura, Intermedio Serie A, Intermedio Serie B, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): uru2025_apertura: 1 Liverpool 9-5-1 22-9 32; 2 Nacional 9-4-2 35-16 31; 3 Juventud 9-3-3 23-15 30; 4 Peñarol 8-3-4 21-17 27; 5 Defensor Sporting 7-3-5 17-12 24; 6 Racing 6-5-4 14-10 23; 7 Boston River 6-4-5 16-17 22; 8 Cerro Largo 5-6-4 15-16 21; 9 Plaza Colonia 5-4-6 13-13 19; 10 Montevideo City Torque 4-5-6 16-22 17; 11 Progreso 3-6-6 17-27 15; 12 Cerro 3-6-6 13-20 14 (adj -1); 13 Montevideo Wanderers 2-6-7 12-17 12; 14 Danubio 1-9-5 12-17 12; 15 Miramar Misiones 3-3-9 16-24 12; 16 River Plate 2-4-9 10-20 10 | uru2025_intermedio_serie_a: 1 Peñarol 5-1-1 15-5 16; 2 Defensor Sporting 4-2-1 12-10 14; 3 Montevideo Wanderers 3-3-1 6-5 12; 4 Plaza Colonia 1-5-1 6-7 8; 5 Liverpool 2-2-3 10-12 8; 6 Cerro 2-2-3 7-9 8; 7 River Plate 1-2-4 6-10 5; 8 Cerro Largo 0-3-4 7-11 3 | uru2025_intermedio_serie_b: 1 Nacional 7-0-0 16-6 21; 2 Juventud 5-0-2 14-11 15; 3 Racing 4-1-2 11-6 13; 4 Danubio 3-1-3 11-11 10; 5 Boston River 2-1-4 8-12 7; 6 Progreso 2-0-5 4-10 6; 7 Montevideo City Torque 1-2-4 10-12 5; 8 Miramar Misiones 1-1-5 2-8 4 | uru2025_clausura: 1 Peñarol 11-2-2 30-12 35; 2 Nacional 8-6-1 25-11 27 (adj -3); 3 Montevideo City Torque 8-3-4 28-17 27; 4 Boston River 6-8-1 26-10 26; 5 Cerro Largo 7-4-4 19-14 25; 6 Liverpool 7-4-4 19-16 25; 7 Defensor Sporting 7-2-6 13-16 23; 8 Cerro 7-3-5 13-13 24; 9 Danubio 6-3-6 18-13 21; 10 Progreso 5-3-7 17-23 18; 11 Racing 4-5-6 14-22 17; 12 Juventud 4-4-7 8-13 16; 13 River Plate 3-5-7 12-18 14; 14 Miramar Misiones 3-4-8 17-26 13; 15 Plaza Colonia 2-2-11 9-26 8; 16 Montevideo Wanderers 1-4-10 7-25 7 | uru2025_aggregate: 1 Nacional 24-10-3 76-33 79 (adj -3); 2 Peñarol 24-6-7 66-34 78; 3 Liverpool 18-11-8 51-37 65; 4 Juventud 18-7-12 45-39 61; 5 Defensor Sporting 18-7-12 42-38 61; 6 Boston River 14-13-10 50-39 55; 7 Racing 14-11-12 39-38 53; 8 Montevideo City Torque 13-10-14 54-51 49; 9 Cerro Largo 12-13-12 41-41 49; 10 Cerro 12-11-14 33-42 46 (adj -1); 11 Danubio 10-13-14 41-41 43; 12 Progreso 10-9-18 38-60 39; 13 Plaza Colonia 8-11-18 28-46 35; 14 Montevideo Wanderers 6-13-18 25-47 31; 15 River Plate 6-11-20 28-48 29; 16 Miramar Misiones 7-8-22 35-58 29 [flags: uru2025_clausura: points not in descending printed order] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231208-huachipato-champions-campeonato-nacional-primera-division-chile-2023-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-08",
+    "effective": "2023-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231208-huachipato-champions-campeonato-nacional-primera-division-chile-2023-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Chilean_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-322: Chilean Primera División 2023 (single 30-round league): champion Huachipato (third title) clinched it on the final round, 8 December 2023, with a 2-0 win over Audax Italiano while second-placed Cobresal lost 1-0 to Unión Española. Colo-Colo (the defending champion) had 3 points deducted as printed. Magallanes and Curicó Unido relegated to Primera B. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Final table: 1 Huachipato 17-6-7 48-30 57; 2 Cobresal 16-8-6 56-39 56; 3 Colo-Colo 15-9-6 45-29 51 (adj -3); 4 Palestino 14-7-9 46-40 49; 5 Coquimbo Unido 14-5-11 43-42 47; 6 Everton 13-6-11 42-39 45; 7 Universidad Católica 11-9-10 48-43 42; 8 Unión La Calera 10-11-9 42-41 41; 9 Universidad de Chile 11-7-12 40-42 40; 10 Unión Española 10-9-11 40-36 39; 11 O'Higgins 9-8-13 37-39 35; 12 Ñublense 9-8-13 33-39 35; 13 Audax Italiano 10-5-15 36-43 35; 14 Deportes Copiapó 8-10-12 32-45 34; 15 Magallanes 8-5-17 36-49 29; 16 Curicó Unido 6-5-19 30-58 23 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241110-colo-colo-champions-campeonato-nacional-primera-division-chile-2024-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-10",
+    "effective": "2024-11-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241110-colo-colo-champions-campeonato-nacional-primera-division-chile-2024-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Chilean_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-322: Chilean Primera División 2024 (single 30-round league): champion Colo-Colo (34th title) clinched it on the final day, 10 November 2024, with a 1-1 draw against Deportes Copiapó. Cobreloa and Deportes Copiapó relegated. No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Final table: 1 Colo-Colo 21-4-5 49-21 67; 2 Universidad de Chile 19-8-3 53-24 65; 3 Deportes Iquique 14-6-10 53-48 48; 4 Palestino 13-7-10 46-33 46; 5 Universidad Católica 13-7-10 44-34 46; 6 Unión Española 13-6-11 53-45 45; 7 Everton 12-9-9 47-41 45; 8 Coquimbo Unido 12-9-9 37-34 45; 9 Ñublense 11-7-12 40-34 40; 10 Audax Italiano 10-4-16 36-39 34; 11 Unión La Calera 9-7-14 29-40 34; 12 Huachipato 9-7-14 28-44 34; 13 Cobresal 8-9-13 42-51 33; 14 O'Higgins 8-7-15 34-53 31; 15 Cobreloa 9-4-17 33-62 31; 16 Deportes Copiapó 7-3-20 40-61 24 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251102-coquimbo-unido-champions-campeonato-nacional-primera-division-chile-2025-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-02",
+    "effective": "2025-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251102-coquimbo-unido-champions-campeonato-nacional-primera-division-chile-2025-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Chilean_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-322: Chilean Primera División 2025 (single 30-round league): champion Coquimbo Unido (first title) clinched it four matches before the end with a 2-0 win over Unión La Calera on 2 November 2025. Deportes Iquique and Unión Española relegated. No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Final table: 1 Coquimbo Unido 23-6-1 49-17 75; 2 Universidad Católica 17-7-6 44-26 58; 3 O'Higgins 16-8-6 43-34 56; 4 Universidad de Chile 17-4-9 58-32 55; 5 Audax Italiano 16-4-10 51-43 52; 6 Palestino 14-7-9 42-31 49; 7 Cobresal 14-5-11 38-38 47; 8 Colo-Colo 12-8-10 46-36 44; 9 Huachipato 12-7-11 43-42 43; 10 Ñublense 8-9-13 31-40 33; 11 Deportes Limache 8-7-15 36-43 31; 12 Unión La Calera 8-5-17 28-39 29; 13 Deportes La Serena 7-6-17 32-52 27; 14 Everton 6-8-16 27-44 26; 15 Deportes Iquique 6-6-18 34-60 24; 16 Unión Española 6-3-21 33-58 21 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20230624-millonarios-champions-torneo-apertura-2023-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-24",
+    "effective": "2023-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230624-millonarios-champions-torneo-apertura-2023-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2023-I (Torneo Apertura, Liga BetPlay Dimayor): champion Millonarios (16th title). Final: first leg 21 June 2023 0-0 (listed at the Atanasio Girardot ground) and second leg 24 June 2023 1-1 at Millonarios' El Campín; 1-1 on aggregate, Millonarios won 3-2 on penalties (the finalist opponent is not named in the text read, so none is stated). Table below is the first-stage league only (20 clubs, 20 matches; the knockout phase is not staged). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura first stage: 1 Águilas Doradas 11-6-3 32-21 39; 2 Millonarios 10-8-2 30-18 38; 3 Atlético Nacional 9-8-3 26-14 35; 4 América de Cali 9-5-6 32-23 32; 5 Boyacá Chicó 7-9-4 24-18 30; 6 Alianza Petrolera 9-3-8 27-22 30; 7 Independiente Medellín 8-5-7 29-24 29; 8 Deportivo Pasto 8-5-7 22-21 29; 9 Junior 7-7-6 17-17 28; 10 Santa Fe 7-5-8 29-25 26; 11 La Equidad 5-11-4 20-17 26; 12 Deportivo Pereira 6-7-7 24-25 25; 13 Deportes Tolima 5-9-6 23-26 24; 14 Deportivo Cali 5-8-7 20-26 23; 15 Atlético Bucaramanga 4-8-8 15-21 20; 16 Envigado 4-8-8 14-20 20; 17 Once Caldas 4-8-8 17-24 20; 18 Jaguares 4-7-9 16-26 19; 19 Unión Magdalena 3-10-7 16-30 19; 20 Atlético Huila 5-3-12 20-35 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231213-junior-champions-torneo-finalizacion-2023-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-13",
+    "effective": "2023-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231213-junior-champions-torneo-finalizacion-2023-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2023-II (Torneo Finalización, Liga BetPlay Dimayor): champion Junior (10th title) beat Independiente Medellín on penalties: first leg Junior 3-2 Independiente Medellín (10 December 2023, Estadio Metropolitano Roberto Meléndez, Barranquilla; goals Bacca 4', 71', Enamorado 16' for Junior as listed) and second leg Independiente Medellín 2-1 Junior (13 December 2023, Estadio Atanasio Girardot); 4-4 on aggregate, Junior won 5-3 on penalties. Table below is the first-stage league only (20 clubs, 20 matches). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Finalización first stage: 1 Águilas Doradas 12-8-0 35-12 44; 2 Independiente Medellín 10-9-1 30-15 39; 3 América de Cali 10-7-3 35-19 37; 4 Deportes Tolima 11-4-5 23-17 37; 5 Atlético Nacional 10-3-7 33-21 33; 6 Junior 8-6-6 29-17 30; 7 Millonarios 8-6-6 21-20 30; 8 Deportivo Cali 7-7-6 25-25 28; 9 Alianza Petrolera 8-4-8 18-24 28; 10 La Equidad 5-11-4 19-20 26; 11 Atlético Bucaramanga 7-5-8 20-22 26; 12 Deportivo Pasto 6-7-7 16-20 25; 13 Santa Fe 6-6-8 21-29 24; 14 Once Caldas 5-7-8 21-22 22; 15 Unión Magdalena 5-7-8 21-32 22; 16 Atlético Huila 4-7-9 18-22 19; 17 Deportivo Pereira 5-4-11 19-28 19; 18 Boyacá Chicó 3-10-7 15-26 19; 19 Jaguares 3-5-12 7-21 14; 20 Envigado 2-7-11 18-32 13 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20240615-atletico-bucaramanga-champions-torneo-apertura-2024-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-15",
+    "effective": "2024-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240615-atletico-bucaramanga-champions-torneo-apertura-2024-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2024-I (Torneo Apertura): champion Atlético Bucaramanga (first title) beat Santa Fe on penalties: Atlético Bucaramanga 1-0 Santa Fe (8 June 2024) and Santa Fe 3-2 Atlético Bucaramanga (15 June 2024); 3-3 on aggregate, Bucaramanga won the shoot-out (printed as 5-6). Table below is the first-stage league only (20 clubs, 19 matches). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura first stage: 1 Atlético Bucaramanga 11-5-3 24-10 38; 2 Deportes Tolima 11-5-3 31-18 38; 3 Deportivo Pereira 10-4-5 28-18 34; 4 Santa Fe 10-4-5 22-12 34; 5 La Equidad 9-6-4 22-14 33; 6 Millonarios 9-4-6 28-20 31; 7 Junior 8-5-6 24-21 29; 8 Once Caldas 8-5-6 16-16 29; 9 Independiente Medellín 8-5-6 22-31 29; 10 América de Cali 6-7-6 22-16 25; 11 Águilas Doradas 7-4-8 20-19 25; 12 Atlético Nacional 6-6-7 21-20 24; 13 Fortaleza 6-6-7 18-20 24; 14 Jaguares 5-7-7 17-20 22; 15 Deportivo Cali 5-6-8 24-24 21; 16 Deportivo Pasto 5-4-10 15-21 19; 17 Boyacá Chicó 5-3-11 22-35 18; 18 Envigado 3-7-9 15-25 16; 19 Alianza 4-4-11 15-29 16; 20 Patriotas 4-3-12 8-25 15 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241222-atletico-nacional-champions-torneo-finalizacion-2024-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-22",
+    "effective": "2024-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241222-atletico-nacional-champions-torneo-finalizacion-2024-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2024-II (Torneo Finalización): champion Atlético Nacional (18th title) beat Deportes Tolima 3-1 on aggregate: Deportes Tolima 1-1 Atlético Nacional (18 December 2024, Estadio Manuel Murillo Toro, Ibagué; Ramírez 75' for Tolima, Asprilla 35' for Nacional) and Atlético Nacional 2-0 Deportes Tolima (22 December 2024, Estadio Atanasio Girardot; Morelos 6', Román 31'). No shoot-out. Table below is the first-stage league only (20 clubs, 19 matches). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Finalización first stage: 1 Santa Fe 10-7-2 26-12 37; 2 América de Cali 11-4-4 27-16 37; 3 Millonarios 10-5-4 27-13 35; 4 Deportes Tolima 10-4-5 25-12 34; 5 Atlético Nacional 9-5-5 27-20 32; 6 Junior 8-7-4 26-16 31; 7 Once Caldas 9-4-6 21-19 31; 8 Deportivo Pasto 9-3-7 25-18 30; 9 Independiente Medellín 7-8-4 23-15 29; 10 Atlético Bucaramanga 8-4-7 21-17 28; 11 Fortaleza 7-6-6 23-20 27; 12 Deportivo Pereira 7-6-6 19-18 27; 13 La Equidad 5-7-7 20-26 22; 14 Águilas Doradas 5-6-8 18-27 21; 15 Patriotas 5-5-9 23-29 20; 16 Alianza 4-5-10 17-25 17; 17 Deportivo Cali 4-5-10 15-28 17; 18 Jaguares 3-6-10 9-24 15; 19 Boyacá Chicó 4-3-12 13-34 15; 20 Envigado 3-4-12 9-25 13 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20250629-santa-fe-champions-torneo-apertura-2025-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-29",
+    "effective": "2025-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250629-santa-fe-champions-torneo-apertura-2025-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2025-I (Torneo Apertura): champion Santa Fe (10th title) beat Independiente Medellín 2-1 on aggregate: Santa Fe 0-0 Independiente Medellín (24 June 2025, Estadio El Campín) and Independiente Medellín 1-2 Santa Fe (29 June 2025, Estadio Atanasio Girardot). No shoot-out. Table below is the first-stage league only (20 clubs, 20 matches). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura first stage: 1 América de Cali 11-6-3 29-12 39; 2 Millonarios 11-5-4 30-17 38; 3 Junior 10-7-3 26-16 37; 4 Deportes Tolima 10-6-4 30-19 36; 5 Atlético Nacional 10-5-5 37-21 35; 6 Santa Fe 9-6-5 28-23 33; 7 Once Caldas 10-3-7 26-22 33; 8 Independiente Medellín 8-8-4 19-11 32; 9 Atlético Bucaramanga 8-5-7 24-20 29; 10 Alianza 8-5-7 23-21 29; 11 Deportivo Pasto 8-5-7 20-20 29; 12 Deportivo Pereira 7-7-6 22-21 28; 13 Deportivo Cali 5-9-6 14-17 24; 14 Águilas Doradas 4-9-7 17-19 21; 15 Llaneros 6-2-12 20-28 20; 16 Fortaleza 5-5-10 15-25 20; 17 Boyacá Chicó 4-8-8 14-31 20; 18 Envigado 5-3-12 16-29 18; 19 Unión Magdalena 1-8-11 14-30 11; 20 La Equidad 2-4-14 13-35 10 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251216-junior-champions-torneo-finalizacion-2025-categoria-primera-a-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-16",
+    "effective": "2025-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251216-junior-champions-torneo-finalizacion-2025-categoria-primera-a-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-322: Categoría Primera A 2025-II (Torneo Finalización): champion Junior (11th title) beat Deportes Tolima 4-0 on aggregate: Junior 3-0 Deportes Tolima (12 December 2025, Estadio Metropolitano Roberto Meléndez, Barranquilla) and Deportes Tolima 0-1 Junior (16 December 2025, Estadio Manuel Murillo Toro, Ibagué). No shoot-out. Table below is the first-stage league only (20 clubs, 20 matches). No deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Finalización first stage: 1 Independiente Medellín 12-4-4 46-28 40; 2 Deportes Tolima 12-2-6 29-17 38; 3 Atlético Nacional 10-7-3 38-24 37; 4 Atlético Bucaramanga 11-4-5 31-20 37; 5 Junior 10-5-5 35-25 35; 6 Fortaleza 9-8-3 25-19 35; 7 Santa Fe 8-7-5 21-17 31; 8 América de Cali 8-5-7 23-19 29; 9 Alianza 8-5-7 24-22 29; 10 Águilas Doradas 7-6-7 29-27 27; 11 Once Caldas 7-6-7 21-24 27; 12 Millonarios 7-5-8 23-26 26; 13 Llaneros 7-4-9 17-25 25; 14 Deportivo Cali 5-6-9 22-28 21; 15 Unión Magdalena 6-3-11 22-32 21; 16 Envigado 4-8-8 18-22 20; 17 Deportivo Pasto 4-7-9 26-28 19; 18 Deportivo Pereira 4-6-10 19-36 18; 19 Boyacá Chicó 3-7-10 14-29 16; 20 La Equidad 3-5-12 14-29 14 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231217-ldu-quito-champions-campeonato-ecuatoriano-serie-a-2023-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-17",
+    "effective": "2023-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231217-ldu-quito-champions-campeonato-ecuatoriano-serie-a-2023-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Ecuadorian_Serie_A"
+    ],
+    "notes": "R-322: Ecuadorian Serie A 2023: champion LDU Quito (12th domestic title) beat Independiente del Valle in the final (third stage): Independiente del Valle 0-0 LDU Quito (10 December 2023, Estadio Banco Guayaquil, Quito) and LDU Quito 1-1 Independiente del Valle (17 December 2023, Estadio Rodrigo Paz Delgado, Quito); 1-1 on aggregate, LDU won 3-0 on penalties. First stage topped by Independiente del Valle (34), second stage by LDU Quito (36), aggregate table LDU 62. Gualaceo and Guayaquil City relegated. No point deductions printed. Tables in order: first stage, second stage, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): First stage: 1 Independiente del Valle 11-1-3 31-15 34; 2 El Nacional 10-0-5 32-25 30; 3 LDU Quito 7-5-3 29-17 26; 4 Barcelona 8-2-5 30-20 26; 5 Aucas 7-3-5 17-19 24; 6 Universidad Católica 7-3-5 22-25 24; 7 Delfín 7-3-5 18-23 24; 8 Deportivo Cuenca 7-0-8 24-21 21; 9 Orense 6-3-6 17-21 21; 10 Técnico Universitario 5-3-7 21-15 18; 11 Gualaceo 5-3-7 17-23 18; 12 Cumbayá 4-5-6 10-13 17; 13 Emelec 3-5-7 18-20 14; 14 Libertad 2-7-6 20-26 13; 15 Mushuc Runa 3-4-8 14-25 13; 16 Guayaquil City 3-3-9 17-29 12 | Second stage: 1 LDU Quito 11-3-1 21-4 36; 2 Barcelona 9-5-1 24-15 32; 3 Aucas 6-7-2 22-15 25; 4 Delfín 5-9-1 19-12 24; 5 El Nacional 5-8-2 25-19 23; 6 Emelec 5-7-3 14-8 22; 7 Universidad Católica 5-7-3 15-12 22; 8 Independiente del Valle 6-3-6 18-15 21; 9 Técnico Universitario 4-7-4 20-17 19; 10 Mushuc Runa 5-4-6 14-19 19; 11 Orense 4-4-7 15-15 16; 12 Deportivo Cuenca 3-7-5 12-16 16; 13 Libertad 4-3-8 12-18 15; 14 Guayaquil City 2-4-9 5-18 10; 15 Cumbayá 1-6-8 14-26 9; 16 Gualaceo 1-4-10 9-30 7 | Aggregate: 1 LDU Quito 18-8-4 50-21 62; 2 Barcelona 17-7-6 54-35 58; 3 Independiente del Valle 17-4-9 49-30 55; 4 El Nacional 15-8-7 57-44 53; 5 Aucas 13-10-7 39-34 49; 6 Delfín 12-12-6 37-35 48; 7 Universidad Católica 12-10-8 37-37 46; 8 Técnico Universitario 9-10-11 41-32 37; 9 Deportivo Cuenca 10-7-13 36-37 37; 10 Orense 10-7-13 32-36 37; 11 Emelec 8-12-10 32-28 36; 12 Mushuc Runa 8-8-14 28-44 32; 13 Libertad 6-10-14 32-44 28; 14 Cumbayá 5-11-14 24-39 26; 15 Gualaceo 6-7-17 26-53 25; 16 Guayaquil City 5-7-18 22-47 22 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241214-ldu-quito-champions-campeonato-ecuatoriano-serie-a-2024-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-14",
+    "effective": "2024-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241214-ldu-quito-champions-campeonato-ecuatoriano-serie-a-2024-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Ecuadorian_Serie_A"
+    ],
+    "notes": "R-322: Ecuadorian Serie A 2024: champion LDU Quito (13th title) beat Independiente del Valle 3-1 on aggregate: LDU Quito 3-0 Independiente del Valle (7 December 2024, Quito) and Independiente del Valle 1-0 LDU Quito (14 December 2024, Quito); no penalties. Printed deductions: El Nacional -3 (first stage), Libertad -4 (first stage), Deportivo Cuenca -3 (second stage), Emelec -3 (second stage); the aggregate carries them. Imbabura and Cumbayá relegated (24 points each). Tables in order: first stage, second stage, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): First stage: 1 Independiente del Valle 10-5-0 23-8 35; 2 Barcelona 9-4-2 24-8 31; 3 LDU Quito 9-3-3 27-17 30; 4 Aucas 8-5-2 31-18 29; 5 Universidad Católica 7-4-4 31-20 25; 6 Emelec 6-7-2 17-12 25; 7 El Nacional 8-0-7 17-16 21 (adj -3); 8 Mushuc Runa 5-3-7 18-19 18; 9 Macará 4-6-5 11-13 18; 10 Deportivo Cuenca 3-7-5 25-24 16; 11 Técnico Universitario 4-4-7 14-21 16; 12 Orense 3-6-6 10-17 15; 13 Cumbayá 4-2-9 8-19 14; 14 Imbabura 3-4-8 17-29 13; 15 Delfín 2-3-10 8-23 9; 16 Libertad 1-5-9 8-25 4 (adj -4) | Second stage: 1 LDU Quito 11-2-2 33-14 35; 2 Independiente del Valle 9-3-3 33-14 30; 3 Universidad Católica 8-2-5 28-24 26; 4 Barcelona 7-4-4 30-21 25; 5 Orense 7-4-4 18-16 25; 6 Mushuc Runa 5-8-2 27-24 23; 7 Libertad 6-5-4 20-18 23; 8 Técnico Universitario 6-4-5 25-15 22; 9 Delfín 6-4-5 21-22 22; 10 El Nacional 5-4-6 16-20 19; 11 Aucas 4-4-7 16-22 16; 12 Macará 4-3-8 15-27 15; 13 Deportivo Cuenca 4-4-7 15-21 13 (adj -3); 14 Imbabura 3-2-10 17-31 11; 15 Cumbayá 2-4-9 17-34 10; 16 Emelec 3-3-9 12-20 9 (adj -3) | Aggregate: 1 Independiente del Valle 19-8-3 56-22 65; 2 LDU Quito 20-5-5 60-31 65; 3 Barcelona 16-8-6 54-29 56; 4 Universidad Católica 15-6-9 59-44 51; 5 Aucas 12-9-9 47-40 45; 6 Mushuc Runa 10-11-9 45-43 41; 7 El Nacional 13-4-13 33-36 40 (adj -3); 8 Orense 10-10-10 28-33 40; 9 Técnico Universitario 10-8-12 39-36 38; 10 Emelec 9-10-11 29-32 34 (adj -3); 11 Macará 8-9-13 26-40 33; 12 Delfín 8-7-15 29-45 31; 13 Deportivo Cuenca 7-11-12 40-45 29 (adj -3); 14 Libertad 7-10-13 28-43 27 (adj -4); 15 Imbabura 6-6-18 34-60 24; 16 Cumbayá 6-6-18 25-53 24 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251206-independiente-del-valle-champions-campeonato-ecuatoriano-serie-a-2025-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-independiente-del-valle-champions-campeonato-ecuatoriano-serie-a-2025-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Ecuadorian_Serie_A"
+    ],
+    "notes": "R-322: Ecuadorian Serie A 2025 (14 February to 21 December; first stage ended 28 September): champion Independiente del Valle (2nd title), clinched on 6 December 2025 with three matches left; a league format with no final. After a 16-club first stage (30 matches) the clubs split into two hexagonals (carried-over first-stage points) and a relegation group of four; El Nacional's 9-point deduction is printed in the second hexagonal; Vinotinto Ecuador relegated and El Nacional relegated as printed. The hexagonal and relegation-group tables carry first-stage matches against clubs outside the group, so their sums are not expected to balance and are not summed. Tables in order: first stage, first hexagonal, second hexagonal, relegation group. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): First stage: 1 Independiente del Valle 18-10-2 55-23 64; 2 Barcelona 16-6-8 46-33 54; 3 LDU Quito 14-9-7 48-31 51; 4 Universidad Católica 13-10-7 58-39 49; 5 Orense 13-8-9 34-32 47; 6 Libertad 12-10-8 42-36 46; 7 Deportivo Cuenca 13-7-10 35-29 46; 8 Emelec 11-9-10 30-34 42; 9 Aucas 11-8-11 38-41 41; 10 Macará 9-11-10 32-30 38; 11 El Nacional 9-7-14 32-46 34; 12 Delfín 6-13-11 26-42 31; 13 Técnico Universitario 7-7-16 26-46 28; 14 Vinotinto Ecuador 7-6-17 34-43 27; 15 Mushuc Runa 7-6-17 38-50 27; 16 Manta 5-11-14 34-53 26 | First hexagonal: 1 Independiente del Valle 23-13-4 67-30 82; 2 LDU Quito 19-12-9 68-41 69; 3 Barcelona 19-10-11 56-47 67; 4 Universidad Católica 14-16-10 67-50 58; 5 Orense 16-10-14 44-48 58; 6 Libertad 14-14-12 54-51 56 | Second hexagonal: 1 Macará 17-11-12 53-35 62; 2 Deportivo Cuenca 17-8-15 51-41 59; 3 Aucas 16-10-14 59-54 58; 4 Emelec 15-10-15 42-49 55; 5 Delfín 8-15-17 33-62 39; 6 El Nacional 12-9-19 44-70 36 (adj -9) | Relegation group: 1 Manta 9-12-15 46-59 39; 2 Mushuc Runa 9-9-18 42-55 36; 3 Técnico Universitario 8-9-19 31-54 33; 4 Vinotinto Ecuador 8-8-20 40-51 32 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20230520-libertad-champions-torneo-apertura-2023-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-20",
+    "effective": "2023-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230520-libertad-champions-torneo-apertura-2023-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2023_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Apertura 2023 (12 clubs, 22 rounds): champion Club Libertad, which won the title on matchday 19 by beating Olimpia 1-0 on 20 May 2023 (the page's table is updated to matches played on 11 June 2023, the end of the tournament). No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura 2023: 1 Libertad 16-3-3 39-15 51; 2 Cerro Porteño 11-8-3 40-29 41; 3 Sportivo Trinidense 11-5-6 34-21 38; 4 Guaraní 8-9-5 29-24 33; 5 Nacional 9-6-7 23-21 33; 6 Olimpia 8-7-7 32-26 31; 7 Sportivo Ameliano 7-9-6 27-28 30; 8 Sportivo Luqueño 6-9-7 27-28 27; 9 General Caballero JLM 6-6-10 21-28 24; 10 Guaireña 3-8-11 15-31 17; 11 Resistencia 4-5-13 14-35 17; 12 Tacuary 4-3-15 16-31 15 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231112-libertad-champions-torneo-clausura-2023-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-12",
+    "effective": "2023-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231112-libertad-champions-torneo-clausura-2023-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2023_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Clausura 2023 (12 clubs, 22 rounds): champion Club Libertad, which clinched it on matchday 20 by beating Sportivo Luqueño 1-0 (the page dates the title match 12 November 2023; the table is updated to matches played on 1 December 2023). Guaireña and Resistencia marked relegated. No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Clausura 2023: 1 Libertad 14-6-2 45-14 48; 2 Cerro Porteño 10-10-2 41-21 40; 3 Nacional 8-8-6 33-23 32; 4 Guaraní 9-5-8 20-29 32; 5 Olimpia 8-7-7 28-26 31; 6 Tacuary 7-8-7 24-29 29; 7 Sportivo Trinidense 7-6-9 34-35 27; 8 Sportivo Ameliano 8-3-11 32-34 27; 9 General Caballero JLM 6-7-9 18-24 25; 10 Sportivo Luqueño 6-6-10 24-28 24; 11 Guaireña 6-6-10 29-41 24; 12 Resistencia 5-4-13 20-44 19 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20240606-libertad-champions-torneo-apertura-2024-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-06",
+    "effective": "2024-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240606-libertad-champions-torneo-apertura-2024-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Apertura 2024 (12 clubs, 22 rounds): champion Club Libertad (25th title, third in a row), decided on the last matchday; the exact day is not printed in the text read, so the date is the end of the tournament as printed (table updated to matches played on 6 June 2024). No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura 2024: 1 Libertad 14-6-2 42-16 48; 2 Cerro Porteño 13-6-3 40-17 45; 3 Olimpia 9-9-4 28-21 36; 4 Sportivo Luqueño 10-5-7 25-22 35; 5 Guaraní 8-7-7 31-25 31; 6 2 de Mayo 9-4-9 28-25 31; 7 Sol de América 7-5-10 26-39 26; 8 Tacuary 5-8-9 26-38 23; 9 Sportivo Ameliano 6-5-11 17-32 23; 10 Nacional 6-4-12 24-35 22; 11 Sportivo Trinidense 6-3-13 30-34 21; 12 General Caballero JLM 3-10-9 22-35 19 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241129-olimpia-champions-torneo-clausura-2024-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-29",
+    "effective": "2024-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241129-olimpia-champions-torneo-clausura-2024-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2024_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Clausura 2024 (12 clubs, 22 rounds): champion Olimpia, which clinched the title on matchday 20 with a 0-0 draw against Sportivo 2 de Mayo; the day is not printed in the text read, so the date is the end of the tournament as printed (table updated to matches played on 29 November 2024). Sol de América and Tacuary marked relegated. No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Clausura 2024: 1 Olimpia 12-8-2 29-13 44; 2 Guaraní 7-14-1 22-15 35; 3 2 de Mayo 9-7-6 25-18 34; 4 Sportivo Ameliano 9-6-7 21-16 33; 5 Nacional 8-9-5 22-16 33; 6 Cerro Porteño 8-5-9 26-28 29; 7 General Caballero JLM 6-10-6 18-21 28; 8 Sportivo Luqueño 6-8-8 27-32 26; 9 Libertad 7-5-10 23-29 26; 10 Sportivo Trinidense 6-7-9 25-28 25; 11 Sol de América 5-6-11 22-26 21; 12 Tacuary 4-5-13 17-35 17 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20250601-libertad-champions-torneo-apertura-2025-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-01",
+    "effective": "2025-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250601-libertad-champions-torneo-apertura-2025-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2025_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Apertura 2025 (12 clubs, 22 rounds): champion Club Libertad (26th title), decided on the last matchday, which the calendar places on 1 June 2025 (table updated to matches played on 2 June 2025). No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura 2025: 1 Libertad 12-8-2 35-15 44; 2 Cerro Porteño 11-6-5 33-18 39; 3 Guaraní 12-2-8 27-24 38; 4 Sportivo Trinidense 8-10-4 27-22 34; 5 Olimpia 8-9-5 27-22 33; 6 Sportivo Ameliano 7-8-7 23-20 29; 7 Deportivo Recoleta 6-9-7 29-31 27; 8 Nacional 7-4-11 23-28 25; 9 General Caballero JLM 5-7-10 19-26 22; 10 Sportivo Luqueño 4-10-8 13-25 22; 11 2 de Mayo 2-12-8 15-26 18; 12 Atlético Tembetary 3-9-10 17-31 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251130-cerro-porteno-champions-torneo-clausura-2025-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-30",
+    "effective": "2025-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251130-cerro-porteno-champions-torneo-clausura-2025-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2025_(Paraguay)"
+    ],
+    "notes": "R-322: Paraguayan Primera División, Torneo Clausura 2025 (12 clubs, 22 rounds): champion Cerro Porteño (35th title in the Primera División); the title day is not printed in the text read, so the date is the last round as printed (table updated to matches played on 30 November 2025). No point deductions printed. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Clausura 2025: 1 Cerro Porteño 13-7-2 33-18 46; 2 Guaraní 14-3-5 44-20 45; 3 Nacional 9-8-5 26-17 35; 4 Sportivo Trinidense 8-9-5 25-21 33; 5 2 de Mayo 9-6-7 28-27 33; 6 Recoleta 9-5-8 35-30 32; 7 Libertad 6-8-8 26-24 26; 8 Olimpia 6-8-8 33-38 26; 9 Sportivo Luqueño 7-4-11 27-36 25; 10 General Caballero JLM 6-6-10 22-33 24; 11 Sportivo Ameliano 5-4-13 22-40 19; 12 Atlético Tembetary 3-6-13 20-37 15 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231108-universitario-champions-liga-1-2023-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-08",
+    "effective": "2023-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231108-universitario-champions-liga-1-2023-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Liga_1_(Peru)"
+    ],
+    "notes": "R-322: Peruvian Liga 1 2023: champion Universitario (27th title) beat Alianza Lima 3-1 on aggregate in the final (the two best aggregate clubs went straight to the final): Universitario 1-1 Alianza Lima (4 November 2023, Estadio Monumental, Lima; Valera penalty 63'; Costa 90+4') and Alianza Lima 0-2 Universitario (8 November 2023, Estadio Alejandro Villanueva; Flores 3', Calcaterra 82'). No shoot-out. Apertura champion Alianza Lima (42 points), Clausura champion Universitario (39). Printed deductions: Deportivo Garcilaso -1 (unpaid debts, Clausura and aggregate), Sport Boys -4 and Deportivo Municipal -5 (aggregate). Tables in order: Apertura, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Alianza Lima 14-0-4 37-16 42; 2 Sporting Cristal 9-8-1 33-18 35; 3 Universitario 11-1-6 29-14 34; 4 Cusco 10-2-6 24-22 32; 5 Sport Huancayo 8-3-7 30-25 27; 6 Universidad César Vallejo 7-6-5 25-23 27; 7 Carlos A. Mannucci 8-3-7 17-18 27; 8 Deportivo Garcilaso 6-7-5 32-27 25; 9 Melgar 6-7-5 24-22 25; 10 Deportivo Municipal 7-3-8 19-21 24; 11 Cienciano 7-3-8 23-28 24; 12 Atlético Grau 6-5-7 31-21 23; 13 Alianza Atlético 6-5-7 32-33 23; 14 ADT 5-6-7 23-23 21; 15 UTC 5-6-7 16-22 21; 16 Unión Comercio 5-4-9 24-40 19; 17 Binacional 5-3-10 28-34 18; 18 Sport Boys 5-3-10 13-26 18; 19 Academia Cantolao 2-3-13 9-36 9 | Clausura: 1 Universitario 11-6-1 28-8 39; 2 Melgar 11-5-2 31-13 38; 3 Alianza Lima 10-7-1 18-6 37; 4 Sporting Cristal 10-6-2 31-13 36; 5 ADT 9-7-2 21-13 34; 6 Sport Huancayo 8-5-5 22-14 29; 7 Deportivo Garcilaso 7-6-5 24-20 26 (adj -1); 8 Universidad César Vallejo 7-3-8 25-19 24; 9 Cienciano 6-6-6 21-20 24; 10 Sport Boys 6-5-7 15-23 23; 11 Carlos A. Mannucci 5-5-8 16-22 20; 12 UTC 3-10-5 21-23 19; 13 Cusco 4-6-8 18-23 18; 14 Atlético Grau 4-6-8 17-27 18; 15 Binacional 5-2-11 25-34 17; 16 Unión Comercio 4-5-9 18-32 17; 17 Academia Cantolao 5-2-11 12-26 17; 18 Alianza Atlético 4-4-10 14-25 16; 19 Deportivo Municipal 4-0-14 17-33 12 | Aggregate: 1 Alianza Lima 24-7-5 55-22 79; 2 Universitario 22-7-7 57-22 73; 3 Sporting Cristal 19-14-3 64-31 71; 4 Melgar 17-12-7 55-35 63; 5 Sport Huancayo 16-8-12 52-39 56; 6 ADT 14-13-9 44-36 55; 7 Deportivo Garcilaso 13-13-10 56-47 51 (adj -1); 8 Universidad César Vallejo 14-9-13 50-42 51; 9 Cusco 14-8-14 42-45 50; 10 Cienciano 13-9-14 44-48 48; 11 Carlos A. Mannucci 13-8-15 33-40 47; 12 Atlético Grau 10-11-15 48-48 41; 13 UTC 8-16-12 37-45 40; 14 Alianza Atlético 10-9-17 46-58 39; 15 Sport Boys 11-8-17 28-49 37 (adj -4); 16 Unión Comercio 9-9-18 42-72 36; 17 Binacional 10-5-21 53-68 35; 18 Deportivo Municipal 11-3-22 36-54 31 (adj -5); 19 Academia Cantolao 7-5-24 21-62 26 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241103-universitario-champions-liga-1-2024-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-03",
+    "effective": "2024-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241103-universitario-champions-liga-1-2024-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Liga_1_(Peru)"
+    ],
+    "notes": "R-322: Peruvian Liga 1 2024: champion Universitario (28th title) won both the Apertura (40 points) and the Clausura (37), so no playoff was played; the title was clinched on 3 November 2024. Sporting Cristal declared runners-up on the aggregate table. No deductions printed. Tables in order: Apertura, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Universitario 12-4-1 32-7 40; 2 Sporting Cristal 13-1-3 44-20 40; 3 Melgar 12-2-3 36-19 38; 4 Alianza Lima 11-0-6 32-16 33; 5 Cusco 9-2-6 22-21 29; 6 ADT 8-4-5 29-24 28; 7 Cienciano 6-8-3 20-20 26; 8 Comerciantes Unidos 6-4-7 22-31 22; 9 Los Chankas 6-3-8 25-26 21; 10 Universidad César Vallejo 4-8-5 19-24 20; 11 Atlético Grau 4-7-6 19-17 19; 12 Sport Boys 5-4-8 18-20 19; 13 Sport Huancayo 5-4-8 18-29 19; 14 UTC 4-4-9 21-29 16; 15 Deportivo Garcilaso 3-5-9 20-26 14; 16 Alianza Atlético 3-5-9 11-19 14; 17 Carlos A. Mannucci 3-5-9 11-34 14; 18 Unión Comercio 1-6-10 17-34 9 | Clausura: 1 Universitario 11-4-2 31-10 37; 2 Alianza Lima 11-3-3 24-12 36; 3 Sporting Cristal 10-4-3 47-15 34; 4 Melgar 9-5-3 30-16 32; 5 Atlético Grau 8-8-1 25-11 32; 6 Cusco 9-4-4 29-22 31; 7 Alianza Atlético 8-6-3 17-15 30; 8 Cienciano 8-2-7 28-24 26; 9 ADT 6-5-6 18-16 23; 10 Deportivo Garcilaso 7-2-8 17-17 23; 11 Sport Huancayo 5-4-8 21-28 19; 12 Los Chankas 4-6-7 17-21 18; 13 Carlos A. Mannucci 4-5-8 23-30 17; 14 Sport Boys 4-4-9 14-31 16; 15 UTC 3-6-8 14-24 15; 16 Comerciantes Unidos 3-4-10 14-29 13; 17 Universidad César Vallejo 2-4-11 15-31 10; 18 Unión Comercio 2-2-13 13-45 8 | Aggregate: 1 Universitario 23-8-3 63-17 77; 2 Sporting Cristal 23-5-6 91-35 74; 3 Melgar 21-7-6 66-35 70; 4 Alianza Lima 22-3-9 57-27 69; 5 Cusco 18-6-10 50-44 60; 6 Cienciano 14-10-10 48-44 52; 7 Atlético Grau 12-15-7 44-28 51; 8 ADT 14-9-11 47-40 51; 9 Alianza Atlético 11-11-12 28-34 44; 10 Los Chankas 10-9-15 42-47 39; 11 Sport Huancayo 10-8-16 39-57 38; 12 Deportivo Garcilaso 10-7-17 37-43 37; 13 Sport Boys 9-8-17 32-51 35; 14 Comerciantes Unidos 9-8-17 36-60 35; 15 UTC 7-10-17 35-53 31; 16 Carlos A. Mannucci 7-10-17 34-64 31; 17 Universidad César Vallejo 6-12-16 34-55 30; 18 Unión Comercio 3-8-23 30-79 17 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251026-universitario-champions-liga-1-2025-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-10-26",
+    "effective": "2025-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251026-universitario-champions-liga-1-2025-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Liga_1_(Peru)"
+    ],
+    "notes": "R-322: Peruvian Liga 1 2025: champion Universitario (29th title, third in a row) won both the Apertura (39 points) and the Clausura (40) and clinched the title with a 2-1 win over ADT on 26 October 2025; the playoffs decided the runner-up and Libertadores places only (stage 1: Sporting Cristal 1-1 Alianza Lima on 2 December and Alianza Lima 3-3 Sporting Cristal on 6 December 2025, Sporting Cristal won 5-4 on penalties; stage 2: Sporting Cristal 1-0 Cusco on 10 December and Cusco 2-0 Sporting Cristal on 14 December 2025, Cusco 2-1 on aggregate). Binacional is marked disqualified: its Clausura row is all zeros (matches annulled) and the aggregate lists it last on 18 matches, as printed. No point deductions printed. Tables in order: Apertura, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Universitario 12-3-3 38-12 39; 2 Alianza Lima 11-4-3 23-11 37; 3 Cusco 10-4-4 34-20 34; 4 Alianza Atlético 11-1-6 28-18 34; 5 Sporting Cristal 10-2-6 31-24 32; 6 Melgar 8-7-3 28-20 31; 7 Sport Huancayo 9-3-6 23-21 30; 8 Deportivo Garcilaso 8-3-7 28-19 27; 9 ADT 6-6-6 24-30 24; 10 Cienciano 5-8-5 29-25 23; 11 Los Chankas 5-8-5 24-25 23; 12 Atlético Grau 5-7-6 23-24 22; 13 Sport Boys 5-5-8 26-28 20; 14 Juan Pablo II College 5-4-9 20-28 19; 15 UTC 5-4-9 17-34 19; 16 Binacional 4-6-8 20-33 18; 17 Ayacucho 4-3-11 14-27 15; 18 Comerciantes Unidos 2-5-11 17-31 11; 19 Alianza Universidad 2-5-11 16-33 11 | Clausura: 1 Universitario 12-4-1 29-13 40; 2 Cusco 11-3-3 29-15 36; 3 Sporting Cristal 9-4-4 29-13 31; 4 Alianza Lima 9-4-4 30-19 31; 5 Cienciano 8-3-6 25-21 27; 6 Los Chankas 9-0-8 21-28 27; 7 Comerciantes Unidos 7-5-5 20-21 26; 8 Melgar 6-7-4 24-17 25; 9 Deportivo Garcilaso 6-7-4 20-21 25; 10 ADT 7-4-6 19-20 25; 11 Alianza Atlético 6-5-6 15-12 23; 12 Sport Huancayo 5-3-9 28-28 18; 13 Alianza Universidad 5-2-10 23-33 17; 14 Atlético Grau 4-4-9 19-24 16; 15 Sport Boys 4-4-9 14-25 16; 16 Juan Pablo II College 3-5-9 13-23 14; 17 Ayacucho 4-2-11 16-29 14; 18 UTC 3-4-10 16-28 13; 19 Binacional 0-0-0 0-0 0 | Aggregate: 1 Universitario 24-7-4 67-25 79; 2 Cusco 21-7-7 63-35 70; 3 Alianza Lima 20-8-7 53-30 68; 4 Sporting Cristal 19-6-10 60-37 63; 5 Alianza Atlético 17-6-12 43-30 57; 6 Melgar 14-14-7 52-37 56; 7 Deportivo Garcilaso 14-10-11 48-40 52; 8 Cienciano 13-11-11 54-46 50; 9 Los Chankas 14-8-13 45-53 50; 10 ADT 13-10-12 43-50 49; 11 Sport Huancayo 14-6-15 51-49 48; 12 Atlético Grau 9-11-15 42-48 38; 13 Comerciantes Unidos 9-10-16 37-52 37; 14 Sport Boys 9-9-17 40-53 36; 15 Juan Pablo II College 8-9-18 33-51 33; 16 UTC 8-8-19 33-62 32; 17 Ayacucho 8-5-22 30-56 29; 18 Alianza Universidad 7-7-21 39-66 28; 19 Binacional 4-6-8 20-33 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231126-the-strongest-champions-primera-division-bolivia-2023-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-26",
+    "effective": "2023-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231126-the-strongest-champions-primera-division-bolivia-2023-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-322: Bolivian Primera División 2023 (single league of 17 clubs, 32 matches each): champion The Strongest (16th title), clinched on 26 November 2023 with a 1-1 draw against Always Ready with two games in hand. Promotion/relegation play-off: San Antonio Bulo Bulo 2-0 Libertad Gran Mamoré (13 December 2023, Estadio Félix Capriles) and Libertad Gran Mamoré 2-0 San Antonio Bulo Bulo (16 December 2023, Estadio Gran Mamoré); 2-2 on aggregate, San Antonio won 4-2 on penalties and was promoted. Printed deduction: Jorge Wilstermann 6 points. The page's aggregate table also counts the league cup matches (clubs on 40 or 42 matches) and is staged as printed. Tables in order: league, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): League: 1 The Strongest 19-8-5 65-34 65; 2 Bolívar 17-6-9 84-42 57; 3 Always Ready 16-9-7 54-36 57; 4 Nacional Potosí 16-6-10 72-46 54; 5 Aurora 14-9-9 45-31 51; 6 Real Tomayapo 13-10-9 36-34 49; 7 Real Santa Cruz 13-7-12 31-42 46; 8 Jorge Wilstermann 12-13-7 39-27 43 (adj -6); 9 Oriente Petrolero 11-10-11 44-42 43; 10 Universitario de Vinto 9-14-9 30-28 41; 11 Independiente Petrolero 13-1-18 33-45 40; 12 Royal Pari 8-11-13 40-53 35; 13 Guabirá 10-5-17 34-49 35; 14 Blooming 9-6-17 37-56 33; 15 Libertad Gran Mamoré 9-6-17 32-65 33; 16 Vaca Díez 8-8-16 42-61 32; 17 Palmaflor del Trópico 8-5-19 32-59 29 | Aggregate: 1 Bolívar 25-6-11 108-49 81; 2 The Strongest 22-11-7 75-40 77; 3 Always Ready 20-12-10 74-53 72; 4 Aurora 17-13-10 50-35 64; 5 Nacional Potosí 19-9-14 92-63 66; 6 Real Tomayapo 16-13-13 44-48 61; 7 Jorge Wilstermann 17-15-10 59-38 60 (adj -6); 8 Universitario de Vinto 13-17-12 47-45 56; 9 Blooming 16-7-19 53-64 55; 10 Real Santa Cruz 14-10-16 35-53 52; 11 Oriente Petrolero 12-13-17 51-61 49; 12 Guabirá 13-7-20 43-56 46; 13 Royal Pari 12-12-18 54-68 48; 14 Independiente Petrolero 15-3-24 43-62 48; 15 Libertad Gran Mamoré 13-7-22 42-82 46; 16 Vaca Díez 12-8-22 56-82 44; 17 Palmaflor del Trópico 10-9-21 37-64 39 [flags: Aggregate: points not in descending printed order] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241222-bolivar-champions-primera-division-bolivia-2024-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-22",
+    "effective": "2024-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241222-bolivar-champions-primera-division-bolivia-2024-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-322: Bolivian Primera División 2024 (Apertura and Clausura, 16 clubs): champion Bolívar (31st title) won the Clausura and beat Apertura winner San Antonio Bulo Bulo 2-0 in a single-match championship final on 22 December 2024 (Estadio Félix Capriles, Cochabamba; attendance 13,000; the final was planned as two legs). Apertura final: Universitario de Vinto 1-2 San Antonio Bulo Bulo (1 May 2024, Estadio Félix Capriles) and San Antonio Bulo Bulo 1-1 Universitario de Vinto (5 May 2024, Entre Ríos), 3-2 on aggregate for San Antonio. Apertura quarter-finals included San Antonio 2-1 Bolívar on aggregate. Real Santa Cruz and Royal Pari relegated. No deductions printed. The Apertura first stage was four groups of four (8 matches each, the groups play other groups' clubs as well, so the group sums do not balance on their own). Tables in order: Apertura groups A-D, Clausura, aggregate. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura Group A: 1 The Strongest 5-1-2 17-15 16; 2 San Antonio Bulo Bulo 4-2-2 15-7 14; 3 Real Tomayapo 3-2-3 10-12 11; 4 Real Santa Cruz 1-1-6 8-17 4 | Apertura Group B: 1 Aurora 4-2-2 14-7 14; 2 Nacional Potosí 4-2-2 13-11 14; 3 Blooming 4-2-2 12-12 14; 4 Royal Pari 2-2-4 7-10 8 | Apertura Group C: 1 Universitario de Vinto 4-2-2 8-7 14; 2 Independiente Petrolero 3-2-3 10-11 11; 3 Guabirá 3-1-4 12-11 10; 4 Always Ready 1-3-4 6-10 6 | Apertura Group D: 1 Bolívar 5-1-2 19-13 16; 2 GV San José 3-2-3 12-14 11; 3 Oriente Petrolero 3-1-4 9-13 10; 4 Jorge Wilstermann 1-2-5 12-14 5 | Clausura: 1 Bolívar 20-7-3 76-25 67; 2 The Strongest 18-6-6 62-34 60; 3 GV San José 14-6-10 62-40 48; 4 Aurora 12-12-6 49-40 48; 5 Always Ready 13-7-10 48-37 46; 6 Nacional Potosí 13-7-10 52-47 46; 7 Blooming 13-6-11 36-43 45; 8 Jorge Wilstermann 11-11-8 35-30 44; 9 Real Tomayapo 13-4-13 41-41 43; 10 Independiente Petrolero 9-9-12 48-58 36; 11 Oriente Petrolero 10-5-15 44-58 35; 12 Universitario de Vinto 9-7-14 36-47 34; 13 San Antonio Bulo Bulo 8-7-15 40-58 31; 14 Guabirá 8-6-16 36-53 30; 15 Royal Pari 7-8-15 30-46 29; 16 Real Santa Cruz 6-4-20 30-68 22 | Aggregate: 1 Bolívar 25-8-5 95-38 83; 2 The Strongest 23-7-8 79-49 76; 3 Aurora 16-14-8 63-47 62; 4 Nacional Potosí 17-9-12 65-58 60; 5 GV San José 17-8-13 74-54 59; 6 Blooming 17-8-13 48-55 59; 7 Real Tomayapo 16-6-16 51-53 54; 8 Always Ready 14-10-14 54-47 52; 9 Jorge Wilstermann 12-13-13 47-44 49; 10 Universitario de Vinto 13-9-16 44-54 48; 11 Independiente Petrolero 12-11-15 58-69 47; 12 San Antonio Bulo Bulo 12-9-17 55-65 45; 13 Oriente Petrolero 13-6-19 53-71 45; 14 Guabirá 11-7-20 48-64 40; 15 Royal Pari 9-10-19 37-56 37; 16 Real Santa Cruz 7-5-26 38-85 26 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251211-always-ready-champions-primera-division-bolivia-2025-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-11",
+    "effective": "2025-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251211-always-ready-champions-primera-division-bolivia-2025-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Bolivian_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-322: Bolivian Primera División 2025 (single league of 16 clubs, 30 matches each): champion Always Ready (4th title), clinched on 11 December 2025 with a 6-0 win over Guabirá (the penultimate matchday). Promotion/relegation play-off (annulled for Jorge Wilstermann after a CAS ruling, ABB replaced them): San Juan 3-1 ABB (21 December 2025) and ABB 2-0 San Juan (23 December 2025, El Alto); 3-3 on aggregate, ABB won 5-3 on penalties and stayed up. The page's table has no deduction column: a 33-point deduction for Aurora is not reflected (the 37 points shown are after the CAS overturned it). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): League: 1 Always Ready 22-5-3 91-34 71; 2 Bolívar 21-5-4 82-32 68; 3 The Strongest 21-1-8 77-48 64; 4 San Antonio Bulo Bulo 13-7-10 62-54 46; 5 Blooming 14-4-12 53-56 46; 6 Independiente Petrolero 13-6-11 56-57 45; 7 Nacional Potosí 12-7-11 51-41 43; 8 Guabirá 13-4-13 59-63 43; 9 GV San José 12-5-13 46-50 41; 10 Aurora 11-4-15 53-63 37; 11 Real Tomayapo 9-8-13 40-53 35; 12 Oriente Petrolero 9-6-15 45-58 33; 13 Real Oruro 8-7-15 60-66 31; 14 Universitario de Vinto 6-8-16 32-60 26; 15 ABB 6-8-16 33-64 26; 16 Jorge Wilstermann 4-7-19 30-71 19 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20231125-deportivo-tachira-champions-primera-division-de-venezuela-2023-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-25",
+    "effective": "2023-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231125-deportivo-tachira-champions-primera-division-de-venezuela-2023-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2023"
+    ],
+    "notes": "R-322: Venezuelan Primera División 2023 (single tournament: regular phase of 15 clubs, a four-club final phase and a one-match final): champion Deportivo Táchira (10th title) beat Caracas in the single-match final on 25 November 2023 (Polideportivo de Pueblo Nuevo, San Cristóbal): 1-1 after extra time (Castillo 84' for Táchira, Ortega 90+1' for Caracas), Táchira won 4-1 on penalties (referee Jesús Valenzuela). Mineros de Guayana marked relegated. No deductions printed. Tables in order: regular phase, final phase (four clubs). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Regular phase: 1 Deportivo Táchira 19-7-2 47-17 64; 2 Academia Puerto Cabello 19-3-6 49-19 60; 3 Portuguesa 13-7-8 32-26 46; 4 Caracas 10-15-3 44-27 45; 5 Carabobo 11-12-5 35-21 45; 6 Deportivo La Guaira 9-12-7 37-33 39; 7 Metropolitanos 11-6-11 37-37 39; 8 Rayo Zuliano 8-12-8 33-39 36; 9 Estudiantes de Mérida 9-6-13 39-41 33; 10 Angostura 8-6-14 32-41 30; 11 Monagas 8-6-14 29-41 30; 12 Zamora 8-6-14 31-50 30; 13 Universidad Central 6-9-13 27-36 27; 14 Hermanos Colmenárez 5-9-14 25-37 24; 15 Mineros de Guayana 4-8-16 25-57 20 | Final phase: 1 Deportivo Táchira 3-3-0 8-3 12; 2 Caracas 2-3-1 5-4 9; 3 Portuguesa 1-3-2 6-9 6; 4 Academia Puerto Cabello 0-3-3 3-6 3 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20241208-deportivo-tachira-champions-primera-division-de-venezuela-2024-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-08",
+    "effective": "2024-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241208-deportivo-tachira-champions-primera-division-de-venezuela-2024-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2024"
+    ],
+    "notes": "R-322: Venezuelan Primera División 2024 (Apertura, Clausura and a two-leg final): champion Deportivo Táchira (11th title) beat Carabobo in the Final Absoluta: Táchira 1-1 Carabobo (1 December 2024; Mendoza 58' for Táchira, González 41' for Carabobo) and Carabobo 0-0 Táchira (8 December 2024), 1-1 on aggregate, Táchira won 4-2 on penalties. Apertura winner Carabobo (final 2 June 2024: Carabobo 3-0 Metropolitanos, Valencia), Clausura winner Deportivo Táchira (final 24 November 2024: Táchira 4-1 Carabobo, San Cristóbal). No deductions printed. The semi-final group tables are staged as printed and are not expected to balance on their own. Tables in order: Apertura (14 clubs), Apertura semi-final groups A and B, Clausura, Clausura groups A and B, accumulated (26 matches). Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Universidad Central 6-7-0 17-8 25; 2 Angostura 7-3-3 16-13 24; 3 Inter de Barinas 7-1-5 14-12 22; 4 Portuguesa 6-3-4 17-12 21; 5 Carabobo 5-6-2 13-9 21; 6 Metropolitanos 6-3-4 19-18 21; 7 Academia Puerto Cabello 5-5-3 15-11 20; 8 Deportivo La Guaira 5-5-3 14-14 20; 9 Deportivo Táchira 5-4-4 13-10 19; 10 Monagas 5-4-4 19-18 19; 11 Caracas 2-6-5 10-13 12; 12 Estudiantes de Mérida 2-2-9 14-24 8; 13 Rayo Zuliano 1-4-8 16-23 7; 14 Zamora 0-5-8 10-22 5 | Apertura group A: 1 Metropolitanos 4-2-0 13-6 14; 2 Deportivo La Guaira 3-0-3 8-8 9; 3 Universidad Central 2-2-2 9-8 8; 4 Inter de Barinas 0-2-4 5-13 2 | Apertura group B: 1 Carabobo 3-2-1 10-5 11; 2 Portuguesa 2-2-2 10-10 8; 3 Academia Puerto Cabello 1-3-2 5-7 6; 4 Angostura 1-3-2 9-12 6 | Clausura: 1 Deportivo Táchira 7-6-0 17-5 27; 2 Monagas 7-4-2 22-14 25; 3 Rayo Zuliano 7-2-4 18-15 23; 4 Estudiantes de Mérida 6-4-3 20-14 22; 5 Carabobo 5-5-3 17-13 20; 6 Caracas 5-5-3 15-12 20; 7 Deportivo La Guaira 5-5-3 13-11 20; 8 Zamora 6-2-5 15-14 20; 9 Universidad Central 5-4-4 18-17 19; 10 Metropolitanos 4-6-3 16-16 18; 11 Academia Puerto Cabello 2-6-5 13-15 12; 12 Portuguesa 3-2-8 12-21 11; 13 Angostura 1-3-9 9-21 6; 14 Inter de Barinas 0-2-11 8-26 2 | Clausura group A: 1 Deportivo Táchira 5-1-0 14-3 16; 2 Rayo Zuliano 2-1-3 9-11 7; 3 Caracas 2-0-4 7-10 6; 4 Zamora 1-2-3 7-13 5 | Clausura group B: 1 Carabobo 4-2-0 9-2 14; 2 Deportivo La Guaira 4-1-1 10-4 13; 3 Estudiantes de Mérida 2-0-4 6-11 6; 4 Monagas 0-1-5 4-12 1 | Accumulated: 1 Deportivo Táchira 12-10-4 30-15 46; 2 Universidad Central 11-11-4 35-25 44; 3 Monagas 12-8-6 41-32 44; 4 Carabobo 10-11-5 30-22 41; 5 Deportivo La Guaira 10-10-6 27-25 40; 6 Metropolitanos 10-9-7 35-34 39; 7 Academia Puerto Cabello 7-11-8 28-26 32; 8 Caracas 7-11-8 25-25 32; 9 Portuguesa 9-5-12 29-33 32; 10 Estudiantes de Mérida 8-6-12 34-38 30; 11 Rayo Zuliano 8-6-12 34-38 30; 12 Angostura 8-6-12 25-33 30; 13 Zamora 6-7-13 25-36 25; 14 Inter de Barinas 7-3-16 22-38 24 [flags: Clausura: sum GF 213 v sum GA 214] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
+  },
+  {
+    "id": "press-20251206-universidad-central-champions-primera-division-de-venezuela-2025-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-universidad-central-champions-primera-division-de-venezuela-2025-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2025"
+    ],
+    "notes": "R-322: Venezuelan Primera División 2025 (Apertura, Clausura and a two-leg final): champion Universidad Central (2nd league title; it won the Apertura and the Final Absoluta) beat Carabobo 3-1 on aggregate: Universidad Central 1-1 Carabobo (30 November 2025, Estadio Olímpico de la UCV) and Carabobo 0-2 Universidad Central (6 December 2025, Estadio Misael Delgado); no penalties. Apertura final 14 June 2025: Universidad Central 1-0 Deportivo Táchira (single match, Estadio Olímpico de la UCV); Clausura final 23 November 2025: Carabobo 1-0 Academia Puerto Cabello (Estadio Misael Delgado). Printed deduction: Portuguesa 3 points in the Clausura and the accumulated table; Yaracuyanos marked relegated. In the Clausura group A two clubs show 5 matches played, as printed. Semi-final group tables are staged as printed and not expected to balance on their own. Tables in order: Apertura, Apertura groups A and B, Clausura, Clausura groups A and B, accumulated. Table(s) (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sums of GF and GA, sum W = sum L): Apertura: 1 Deportivo La Guaira 7-5-1 20-11 26; 2 Carabobo 7-5-1 13-7 26; 3 Universidad Central 7-4-2 15-9 25; 4 Deportivo Táchira 6-5-2 19-10 23; 5 Academia Puerto Cabello 6-3-4 14-10 21; 6 Anzoátegui 5-5-3 17-12 20; 7 Portuguesa 5-3-5 14-14 18; 8 Metropolitanos 4-4-5 17-18 16; 9 Caracas 4-4-5 12-15 16; 10 Monagas 4-3-6 17-21 15; 11 Rayo Zuliano 4-2-7 13-17 14; 12 Estudiantes de Mérida 3-1-9 15-23 10; 13 Zamora 2-3-8 10-17 9; 14 Yaracuyanos 1-5-7 12-24 8 | Apertura group A: 1 Universidad Central 3-3-0 15-11 12; 2 Deportivo La Guaira 3-1-2 10-7 10; 3 Portuguesa 0-4-2 6-9 4; 4 Anzoátegui 0-4-2 8-12 4 | Apertura group B: 1 Deportivo Táchira 5-0-1 11-5 15; 2 Carabobo 2-2-2 10-9 8; 3 Metropolitanos 1-3-2 7-9 6; 4 Academia Puerto Cabello 0-3-3 4-9 3 | Clausura: 1 Deportivo La Guaira 10-1-2 29-8 31; 2 Deportivo Táchira 8-3-2 23-12 27; 3 Carabobo 7-4-2 14-8 25; 4 Monagas 6-4-3 19-15 22; 5 Caracas 6-3-4 17-17 21; 6 Zamora 6-1-6 11-15 19; 7 Academia Puerto Cabello 4-6-3 12-10 18; 8 Metropolitanos 5-2-6 21-19 17; 9 Universidad Central 5-2-6 19-18 17; 10 Estudiantes de Mérida 5-1-7 11-16 16; 11 Rayo Zuliano 4-1-8 10-19 13; 12 Anzoátegui 3-2-8 10-18 11; 13 Yaracuyanos 3-1-9 11-21 10; 14 Portuguesa 3-1-9 10-21 7 (adj -3) | Clausura group A: 1 Academia Puerto Cabello 4-1-0 11-4 13; 2 Deportivo La Guaira 2-2-2 5-7 8; 3 Zamora 2-1-2 5-5 7; 4 Monagas 1-0-5 5-10 3 | Clausura group B: 1 Carabobo 4-2-0 10-2 14; 2 Caracas 2-3-1 7-7 9; 3 Deportivo Táchira 1-3-2 7-7 6; 4 Metropolitanos 0-2-4 4-12 2 | Accumulated: 1 Deportivo La Guaira 17-6-3 49-19 57; 2 Carabobo 14-9-3 27-15 51; 3 Deportivo Táchira 14-8-4 42-22 50; 4 Universidad Central 12-6-8 34-27 42; 5 Academia Puerto Cabello 10-9-7 26-20 39; 6 Monagas 10-7-9 36-36 37; 7 Caracas 10-7-9 29-32 37; 8 Metropolitanos 9-6-11 38-37 33; 9 Anzoátegui 8-7-11 27-30 31; 10 Zamora 8-4-14 21-32 28; 11 Rayo Zuliano 8-3-15 23-36 27; 12 Estudiantes de Mérida 8-2-16 26-39 26; 13 Portuguesa 8-4-14 24-35 25 (adj -3); 14 Yaracuyanos 4-6-16 23-45 18 [no flags: every row W+D+L = played, points by the printed rule, sum GF = sum GA, sum W = sum L] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified."
   }
 ]

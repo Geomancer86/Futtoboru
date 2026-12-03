@@ -337050,9 +337050,13 @@
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
-      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup"
+      "https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup",
+      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final",
+      "https://en.wikipedia.org/wiki/2024_Recopa_Sudamericana",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2023"
     ],
-    "notes": "R-289: 2014 FIFA World Cup squad of Brazil (shirt 6, DF; club Real Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Marcelo (footballer, born 1988). Same name as placeholder-birth id(s) marcelo-1865 (not merged here: birth year unknown there). R-297: 2018 FIFA World Cup squad of Brazil (shirt 12, DF; club Real Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate marcelo-real-madrid-1865. R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent."
+    "notes": "R-289: 2014 FIFA World Cup squad of Brazil (shirt 6, DF; club Real Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Marcelo (footballer, born 1988). Same name as placeholder-birth id(s) marcelo-1865 (not merged here: birth year unknown there). R-297: 2018 FIFA World Cup squad of Brazil (shirt 12, DF; club Real Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate marcelo-real-madrid-1865. R-287: no sourced birth (Wikidata exact-label query returned no usable row for the club, or more than one birth date); 1865 placeholder as in the Burnley precedent. Merged duplicate marcelo-fluminense-1865. R-320: Fluminense F.C. (fluminense; XI or bench printed on the page named in sources, press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fluminense F.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "paulinho-1988",
@@ -339493,9 +339497,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
+      "https://en.wikipedia.org/wiki/2024_Recopa_Sudamericana"
     ],
-    "notes": "R-289: 2014 FIFA World Cup squad of Ecuador (shirt 22, GK; club LDU Quito (ECU) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) alexander-dominguez-1865 (not merged here: birth year unknown there). R-310: 2022 FIFA World Cup squad of Ecuador (shirt 22, GK; club LDU Quito (ECU) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+    "notes": "R-289: 2014 FIFA World Cup squad of Ecuador (shirt 22, GK; club LDU Quito (ECU) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) alexander-dominguez-1865 (not merged here: birth year unknown there). R-310: 2022 FIFA World Cup squad of Ecuador (shirt 22, GK; club LDU Quito (ECU) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged. Merged duplicate alexander-dominguez-ldu-quito-1865. R-320: Liga Deportiva Universitaria de Quito (ldu-quito; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Liga Deportiva Universitaria de Quito in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "carlos-gruezo-1995",
@@ -353676,9 +353682,12 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores_final",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2025"
     ],
-    "notes": "R-297: 2018 FIFA World Cup squad of Spain (shirt 7, MF; club Atlético Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-297: 2018 FIFA World Cup squad of Spain (shirt 7, MF; club Atlético Madrid (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate saul-1865. R-320: Clube de Regatas do Flamengo (flamengo; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Clube de Regatas do Flamengo in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "sawomir-peszko-1985",
@@ -362921,9 +362930,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final"
     ],
-    "notes": "R-310: 2022 FIFA World Cup squad of Argentina (shirt 9, FW; club Manchester City (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-310: 2022 FIFA World Cup squad of Argentina (shirt 9, FW; club Manchester City (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate julian-alvarez-argentina-1865. R-320: Argentina national football team (argentina; XI or bench printed on the page named in sources, press-20240714-copa-america-2024-final-argentina-v-colombia). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Argentina national football team in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "thiago-almada-2001",
@@ -372021,19 +372032,6 @@
     "notes": "R-320: Botafogo F.R. (botafogo; XI or bench printed on the page named in sources, press-20241130-copa-libertadores-2024-final-botafogo-v-atletico-mineiro, press-20250220-recopa-sudamericana-2025-first-leg-racing-v-botafogo, press-20250227-recopa-sudamericana-2025-second-leg-botafogo-v-racing). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Botafogo F.R. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
-    "id": "alexander-dominguez-ldu-quito-1865",
-    "firstName": "Alexander",
-    "lastName": "Domínguez",
-    "born": "1865",
-    "country": "ecuador",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final",
-      "https://en.wikipedia.org/wiki/2024_Recopa_Sudamericana"
-    ],
-    "notes": "R-320: Liga Deportiva Universitaria de Quito (ldu-quito; XI or bench printed on the page named in sources, press-20231028-copa-sudamericana-2023-final-ldu-quito-v-fortaleza, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Liga Deportiva Universitaria de Quito in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
-  },
-  {
     "id": "alexis-canelo-1865",
     "firstName": "Alexis",
     "lastName": "Canelo",
@@ -373573,19 +373571,6 @@
     "notes": "R-320: Club Atlético Lanús (lanus; XI or bench printed on the page named in sources, press-20251122-copa-sudamericana-2025-final-lanus-v-atletico-mineiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Club Atlético Lanús in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
-    "id": "julian-alvarez-argentina-1865",
-    "firstName": "Julián",
-    "lastName": "Álvarez",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
-      "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final"
-    ],
-    "notes": "R-320: Argentina national football team (argentina; XI or bench printed on the page named in sources, press-20240714-copa-america-2024-final-argentina-v-colombia). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Argentina national football team in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
-  },
-  {
     "id": "juninho-1865",
     "firstName": "",
     "lastName": "Juninho",
@@ -374067,21 +374052,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2024"
     ],
     "notes": "R-320: Botafogo F.R. (botafogo; XI or bench printed on the page named in sources, press-20241130-copa-libertadores-2024-final-botafogo-v-atletico-mineiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Botafogo F.R. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
-  },
-  {
-    "id": "marcelo-fluminense-1865",
-    "firstName": "",
-    "lastName": "Marcelo",
-    "born": "1865",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final",
-      "https://en.wikipedia.org/wiki/2024_Recopa_Sudamericana",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2023"
-    ],
-    "notes": "R-320: Fluminense F.C. (fluminense; XI or bench printed on the page named in sources, press-20231104-copa-libertadores-2023-final-fluminense-v-boca-juniors, press-20240222-recopa-sudamericana-2024-first-leg-ldu-quito-v-fluminense, press-20240229-recopa-sudamericana-2024-second-leg-fluminense-v-ldu-quito). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Fluminense F.C. in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "marcelo-benevenuto-1865",
@@ -375017,20 +374987,6 @@
       "https://en.wikipedia.org/wiki/2025_Copa_Sudamericana_final"
     ],
     "notes": "R-320: Club Atlético Lanús (lanus; XI or bench printed on the page named in sources, press-20251122-copa-sudamericana-2025-final-lanus-v-atletico-mineiro). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Club Atlético Lanús in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
-  },
-  {
-    "id": "saul-1865",
-    "firstName": "",
-    "lastName": "Saúl",
-    "born": "1865",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/2025_Copa_Libertadores_final",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2025"
-    ],
-    "notes": "R-320: Clube de Regatas do Flamengo (flamengo; XI or bench printed on the page named in sources, press-20251129-copa-libertadores-2025-final-flamengo-v-palmeiras). No birth date confirmed against a club statement: the Wikidata rows for the exact name did not carry Clube de Regatas do Flamengo in the club list (or none was returned, or two items share the name), so no birth was taken; 1865 placeholder as in core. Country = the club's or the national team's country (nationality not read)."
   },
   {
     "id": "sebastian-gonzalez-1865",

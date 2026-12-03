@@ -33,3 +33,13 @@ The list holds 45 placeholders and 56 placeholder/dated-id pairs. Dated men born
 1. The Argentine 2024 aggregate and Copa de la Liga 2025 tables; Uruguay Intermedio finals; Colombia knock-out phases.
 2. Minor clubs named by the new tables with no id (list above), from their club pages.
 3. Wikidata births for the 228 R-320 placeholders by club squad pages.
+
+## Fold (R-322, 2026-12-03)
+- `incoming/R-322/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 35 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
