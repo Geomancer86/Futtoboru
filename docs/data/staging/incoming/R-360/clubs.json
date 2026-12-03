@@ -1,0 +1,530 @@
+[
+  {
+    "id": "club-academia-del-balompie-boliviano",
+    "name": "ABB",
+    "fullName": "Club Academia del Balompié Boliviano",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_ABB"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 28 June 1985 by officials of Banco do Brasil as Asociación Atlética Banco do Brasil (AABB; the founding place is not printed, the club is from La Paz); later renamed Academia del Balompié Boliviano (year not printed). Home kit yellow shirt, blue shorts. Home ground Estadio Municipal de El Alto (Villa Ingenio, El Alto), capacity 25,000, opened 16 July 2017. Copa Bolivia de Ascenso 2013; Campeonato Paceño 2008 and 2011; Segunda Categoría 2002; Tercera Categoría 2001 (the page also lists an Ascenso title of 1983, before the club's founding: not used). Title from the link on the 2025 Copa Simón Bolívar page.",
+    "founded": 1985,
+    "nameHistory": [
+      {
+        "name": "Asociación Atlética Banco do Brasil",
+        "from": 1985,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_ABB"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-universitario-de-pando",
+    "name": "Universitario de Pando",
+    "fullName": "Club Universitario de Pando",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Universitario_de_Pando"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 9 March 1995 by students of the Universidad Amazónica de Pando (individual founders and founding place not printed); based in Cobija, capital of the department of Pando; nicknames Jaguar pandino and Orgullo Pandino; home kit yellow with green. Ground Roberto Jordan Cuéllar: the infobox gives 25,000 and the text about 4,000, so no capacity is staged. Campeonato Pandino 2012/13 and 2024; the honours list shows a Copa Simón Bolívar title for 2013/14 (the text calls it the Campeonato Nacional B 2013/14, so the listing is ambiguous). Title from the link on the 2025 Copa Simón Bolívar page.",
+    "founded": 1995
+  },
+  {
+    "id": "club-deportivo-torre-fuerte",
+    "name": "Torre Fuerte",
+    "fullName": "Club Deportivo Torre Fuerte",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Torre_Fuerte"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 7 August 2009 in Villa Primero de Mayo, Santa Cruz de la Sierra, by Alain Ojeda Muñoz and a group of friends; green home kit. Ground Municipal Villa Primero de Mayo, capacity 7,000, opened 12 November 2015. Asociación Cruceña de Fútbol (ACF) Primera A 2019-I (runner-up 2018-I), Primera B 2016-17, Primera de Ascenso 2012-13. The 2025 Copa Simón Bolívar page prints the name without a link; the link title comes from the 2024 and 2021 edition pages of the same cup.",
+    "founded": 2009
+  },
+  {
+    "id": "anapolis-futebol-clube",
+    "name": "Anápolis",
+    "fullName": "Anápolis Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1polis_Futebol_Clube"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 1 May 1946 in Anápolis, Goiás, by a group of cart drivers (carroceiros; no individual names printed); first named Vila Nova Carroceiro Futebol Clube, then União Esportiva Operária (1946), then Anápolis Futebol Clube (1951). Kit black and white; nicknames Tricolor da Boa Vista, Galo da Comarca, Time dos Carroceiros. Ground Estádio Jonas Duarte, capacity 21,170 (opening year not printed). Campeonato Goiano 1965; runner-up Série D 2024. Title from the link on the 2025 Série C page; not the staged atletico-clube-de-portugal.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Vila Nova Carroceiro Futebol Clube",
+        "from": 1946,
+        "to": 1946,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/An%C3%A1polis_Futebol_Clube"
+        ]
+      },
+      {
+        "name": "União Esportiva Operária",
+        "from": 1946,
+        "to": 1951,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/An%C3%A1polis_Futebol_Clube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "athletic-club-minas-gerais",
+    "name": "Athletic",
+    "fullName": "Athletic Club",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Athletic_Club_(Minas_Gerais)"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 27 June 1909 as Atlético Futebol Clube (founding place not printed); renamed Athletic Club on 10 August 1913. Omar Telles Barbosa convened the founding meeting and was first president (the page does not call the board founders). Black and white kit; nicknames Esquadrão de Aço and Alvinegro Gigante. Ground Estádio Joaquim Portugal, Matosinhos, São João del-Rei, Minas Gerais, capacity 6,000 (opening year not printed). Campeonato Mineiro do Interior 2022 and 2023; Recopa Mineira 2023; runner-up Série C 2024. Title from the link on the 2025 Campeonato Mineiro Módulo I page (the 2025 Série C page does not link the club).",
+    "founded": 1909,
+    "nameHistory": [
+      {
+        "name": "Atlético Futebol Clube",
+        "from": 1909,
+        "to": 1913,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Athletic_Club_(Minas_Gerais)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botafogo-futebol-clube-joao-pessoa",
+    "name": "Botafogo-PB",
+    "fullName": "Botafogo Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Botafogo_Futebol_Clube_(Jo%C3%A3o_Pessoa)"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 28 September 1931 in a house at Rua Borges da Fonseca 45 (today Avenida Dom Pedro II), João Pessoa, Paraíba; first board Beraldo de Oliveira (president), Manoel Feitosa, Livonete Pessoa, José de Melo, Edson de Moura Machado, Enock Lins. Black and white with a red star added in the 1970s; nicknames Belo, Botafogo Paraibano, Xerifão do Nordeste. Ground Estádio José Américo de Almeida Filho (Almeidão), capacity 25,770 (opening year not printed). Série D 2013; Campeonato Paraibano many times from 1936 (1936, 1937, 1938, 1944, 1945 ... 2019). DECISION: a different club from the staged botafogo-football-club (Botafogo of Rio) and botafogo-futebol-clube-ribeirao-preto; this is the Botafogo of João Pessoa. Title from the link on the 2025 Série C page.",
+    "founded": 1931
+  },
+  {
+    "id": "centro-sportivo-alagoano",
+    "name": "CSA",
+    "fullName": "Centro Sportivo Alagoano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Centro_Sportivo_Alagoano"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 7 September 1913 in Maceió, Alagoas, as Centro Sportivo Sete de Setembro, by Jonas de Oliveira, Osório Gatto, Entiquio Gomes Filho, Antenor Barbosa Reis, Francisco Rocha Cavalcante, Arestides Ataíde de Oliveira, Antônio Miguel de Oliveira and Vicente Grossi; Centro Sportivo Floriano Peixoto in 1915; Centro Sportivo Alagoano on 13 April 1918. Blue and white; nicknames Azulão do Mutange, Alviceleste. Home ground Estádio Rei Pelé, Maceió (staged as estadio-rei-pele-maceio), capacity 20,000 on the page. Série C 2017; Campeonato Alagoano 40 titles (first 1928, latest in the list 2021). Title from the link on the 2025 Série C page; not the staged steaua-bucuresti.",
+    "founded": 1913,
+    "nameHistory": [
+      {
+        "name": "Centro Sportivo Sete de Setembro",
+        "from": 1913,
+        "to": 1915,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Centro_Sportivo_Alagoano"
+        ]
+      },
+      {
+        "name": "Centro Sportivo Floriano Peixoto",
+        "from": 1915,
+        "to": 1918,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Centro_Sportivo_Alagoano"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sociedade-esportiva-e-recreativa-caxias-do-sul",
+    "name": "Caxias",
+    "fullName": "Sociedade Esportiva e Recreativa Caxias do Sul",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 10 April 1935 in Caxias do Sul, Rio Grande do Sul, by the merger of Rio Branco (president Germano Pisani proposed it) and Ruy Barbosa (president Silvio Toigo, first president of the new club) as Grêmio Esportivo Flamengo; Associação Caxias de Futebol on 14 December 1971; Sociedade Esportiva e Recreativa Caxias do Sul about 1975 (year not printed). Grená, blue and white; nicknames Grená, Maior do Interior. Ground Estádio Francisco Stédile (Centenário), capacity 22,132, current stadium of 1976. Campeonato Gaúcho 2000; Série B gaúcha 1962; Copa FGF 2007. DECISION: a different club from the staged duque-de-caxias-futebol-clube (Duque de Caxias, Rio de Janeiro) and from Juventude of the same city. Title from the link on the 2025 Série C page.",
+    "founded": 1935,
+    "nameHistory": [
+      {
+        "name": "Grêmio Esportivo Flamengo",
+        "from": 1935,
+        "to": 1971,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul"
+        ]
+      },
+      {
+        "name": "Associação Caxias de Futebol",
+        "from": 1971,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "floresta-esporte-clube",
+    "name": "Floresta",
+    "fullName": "Floresta Esporte Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Floresta_Esporte_Clube"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 9 November 1954 by Felipe Santiago (founding place not printed; Ceará club); originally named Às de Ouro (year of the change not printed); green and white; nicknames Verdão da Vila, Lobo da Vila Manoel Sátiro. Own ground Estádio Felipe Santiago, capacity 2,000; also uses Estádio Presidente Vargas and Arena Castelão in Fortaleza. Taça Fares Lopes 2017; Taça dos Campeões Cearenses 2018; runner-up Série D 2020. Title from the link on the 2025 Série C page.",
+    "founded": 1954
+  },
+  {
+    "id": "associacao-olimpica-de-itabaiana",
+    "name": "Itabaiana",
+    "fullName": "Associação Olímpica de Itabaiana",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ol%C3%ADmpica_de_Itabaiana"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 10 July 1938 in Itabaiana, Sergipe, from the merger of the amateur clubs Brasil Football Club and Balípodo Club Santa Cruz (founders not named), as Botafogo Sport Club; Itabaiana Sport Club on 6 October 1938; Associação Olímpica de Itabaiana in the early 1950s (no year printed, so not in nameHistory). Blue, red and white; nickname Tremendão. Ground Estádio Etelvino Mendonça (Mendonção), opened 7 March 1971 as Estádio Presidente Emílio Garrastazu Médici, renamed 2016; capacity 10,000 in the infobox, about 11,000 in the text. Campeonato Sergipano Série A1: 11 titles (1969 to 2023). Title from the link on the 2025 Série C page.",
+    "founded": 1938,
+    "nameHistory": [
+      {
+        "name": "Botafogo Sport Club",
+        "from": 1938,
+        "to": 1938,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ol%C3%ADmpica_de_Itabaiana"
+        ]
+      },
+      {
+        "name": "Itabaiana Sport Club",
+        "from": 1938,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ol%C3%ADmpica_de_Itabaiana"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maringa-futebol-clube",
+    "name": "Maringá",
+    "fullName": "Maringá Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Maring%C3%A1_Futebol_Clube_(2010)"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 7 July 2010 in Maringá, Paraná (founding place not printed) by Felipe Camargo Anselmo as Grêmio Metropolitano Maringá (social project first called Sociedade Esportiva Alvorada Club); Metropolitano Maringá on 2 September 2013; Maringá Futebol Clube (year not printed). Black, white and green; nickname Dogão. Ground Estádio Regional Willie Davids, capacity 16,226 (infobox) or 21,600 (text). Copa Paraná 2015 and 2017; Paranaense second division 2013 and 2017; third division 2010. Title from the link on the 2025 Série C page.",
+    "founded": 2010,
+    "nameHistory": [
+      {
+        "name": "Grêmio Metropolitano Maringá",
+        "from": 2010,
+        "to": 2013,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Maring%C3%A1_Futebol_Clube_(2010)"
+        ]
+      },
+      {
+        "name": "Metropolitano Maringá",
+        "from": 2013,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Maring%C3%A1_Futebol_Clube_(2010)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retro-futebol-clube-brasil",
+    "name": "Retrô",
+    "fullName": "Retrô Futebol Clube Brasil",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Retr%C3%B4_Futebol_Clube_Brasil"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 15 February 2016 in Camaragibe, Pernambuco (founders not printed); yellow and blue; nicknames Soberano de Camaragibe, Azulão. The infobox lists the Arena de Pernambuco (capacity 44,300) as ground (city and opening not printed there; no ground staged). Série D 2024 (national title). Title from the link on the 2025 Série C page.",
+    "founded": 2016
+  },
+  {
+    "id": "ypiranga-futebol-clube-erechim",
+    "name": "Ypiranga (Erechim)",
+    "fullName": "Ypiranga Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ypiranga_Futebol_Clube_(Erechim)"
+    ],
+    "notes": "R-360: pt Wikipedia (title taken from the 2025 league page links): founded 18 August 1924 at a meeting at the Hotel Lourenço Antunes de Oliveira in Erechim, Rio Grande do Sul, by 24 men named on the page (Arthur Incerti, Favorino Pinto, Fioravante Tagliari, Florêncio Antunes de Oliveira and others); green and yellow; nicknames Canarinho, Canario Verde (as printed). Ground Estádio Colosso da Lagoa, capacity 22,000, officially inaugurated 2 September 1970. Gaúcho access division 1967, 1989, 2008, 2014, 2019; Campeonato do Interior 2009 and 2023; Taça Farroupilha 2025. DECISION: a different club from the staged club-athletico-ypiranga-sao-paulo (Ypiranga of São Paulo). Title from the link on the 2025 Série C page.",
+    "founded": 1924
+  },
+  {
+    "id": "club-atletico-vinotinto",
+    "name": "Atlético Vinotinto",
+    "fullName": "Club Atlético Vinotinto",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Vinotinto"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): launched at a press conference on 10 May 2022 (Ministry of Sport recognition 21 September 2022); the club originated in Quito (founding place not printed); Franco Oliva Hernández is named as the originator; granate and white. The page gives the Estadio Olímpico Atahualpa, Quito (capacity 35,258, opened 25 November 1951; staged as estadio-olimpico-atahualpa) as its ground. Runner-up of the Segunda Categoría 2024. After its Serie B place was sold, operations moved to Guayaquil and the club was renamed Atlético Fútbol Club in 2026 (no nameHistory entry: the new name is not a staged club). Title from the link on the 2025 Serie B page.",
+    "founded": 2022
+  },
+  {
+    "id": "chacaritas-futbol-club",
+    "name": "Chacaritas",
+    "fullName": "Chacaritas Fútbol Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chacaritas_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 22 July 1960 in Pelileo, Tungurahua (founders not printed); yellow and blue; nicknames El Chaca, Los Auriazules. Ground Estadio Ciudad de Pelileo, capacity 8,000, opened 1996. Segunda Categoría de Ecuador 2019; Segunda Categoría de Tungurahua 1992, 2017, 2019. Title from the link on the 2025 Serie B page.",
+    "founded": 1960
+  },
+  {
+    "id": "club-deportivo-independiente-juniors",
+    "name": "Independiente Juniors",
+    "fullName": "Club Deportivo Independiente Juniors",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Independiente_Juniors"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 13 July 2017 in Cotopaxi province (founding city and founders not printed) as Club Deportivo Alianza Cotopaxi; renamed Independiente Juniors on promotion to the Serie B for 2019; black and blue; nickname El Mini-Negriazul. Ground Chubb Arena, Sangolquí, capacity 1,000, opened 20 March 2021. Segunda Categoría de Ecuador 2018; Serie B runner-up 2022. Distinct from club-atletico-independiente (name-only match). Title from the link on the 2025 Serie B page.",
+    "founded": 2017,
+    "nameHistory": [
+      {
+        "name": "Club Deportivo Alianza Cotopaxi",
+        "from": 2017,
+        "to": 2019,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Independiente_Juniors"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leones-futbol-club",
+    "name": "Leones",
+    "fullName": "Leones Fútbol Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Leones_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 4 November 2017 in Atuntaqui, Imbabura (founders not printed) as Club Leones del Norte; renamed Leones Fútbol Club in July 2024; red and white (black added in the 2024 rebrand); nicknames La Manada, El Felino. Plays at the Estadio Olímpico de Ibarra (staged as estadio-olimpico-de-ibarra). Segunda Categoría de Ecuador 2023; Serie B 2025 runner-up (Grupo Ascenso); Imbabura provincial 2020 to 2023. Distinct from itagui-leones (Colombia). Title from the link on the 2025 Serie B page.",
+    "founded": 2017,
+    "nameHistory": [
+      {
+        "name": "Club Leones del Norte",
+        "from": 2017,
+        "to": 2024,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Leones_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "san-antonio-futbol-club",
+    "name": "San Antonio",
+    "fullName": "San Antonio Fútbol Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Antonio_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 25 May 2012 in Quito, parish of San Antonio de Pichincha, re-founded by the Mantilla Paredes family (Dr. Amilcar Mantilla lifetime president); later moved to Cotacachi and then Ibarra (no years printed); nicknames El Santo, El Mini-Camaratta; light blue and navy home kit. Plays at the Estadio Olímpico de Ibarra (staged as estadio-olimpico-de-ibarra). Segunda Categoría de Ecuador runner-up 2023; Imbabura provincial champion 2015. Title from the link on the 2025 Serie B page.",
+    "founded": 2012
+  },
+  {
+    "id": "club-12-de-junio-villa-hayes",
+    "name": "12 de Junio",
+    "fullName": "Club 12 de Junio de Villa Hayes",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_12_de_Junio"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 12 June 1936 in Villa Hayes (the page gives the city, not a founding place) by several veterans of the Chaco War and prominent citizens (no names); navy blue and white; nicknames El Auriazul, León Chaqueño. Ground Estadio Facundo de León Fossati, Villa Hayes, 5,000 (opening not printed; works from October 2024 planned 12,000 by 2027). Liga Villahayense de Fútbol 1982, 1985, 1991, 1999, 2011, 2019; Primera División B Nacional 2023. Title from the link on the 2025 División Intermedia page.",
+    "founded": 1936
+  },
+  {
+    "id": "encarnacion-futbol-club",
+    "name": "Encarnación",
+    "fullName": "Encarnación Fútbol Club",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Encarnaci%C3%B3n_FC"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 28 February 2023 in Encarnación, Itapúa (founding place not printed), formed on the basis of the clubs of the Liga Encarnacena de Fútbol; nicknames El Rayo Sureño, Los Sureños; kit colours given only as hex codes. Ground Estadio Villa Alegre, 16,000 (opening 2022 in the infobox, 2023 in the text). Campeonato Nacional de Interligas 2022-23 is credited to its predecessor, the Selección de la Liga Encarnacena. Title from the link on the 2025 División Intermedia page.",
+    "founded": 2023
+  },
+  {
+    "id": "club-fernando-de-la-mora",
+    "name": "Fernando de la Mora",
+    "fullName": "Club Fernando de la Mora",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Fernando_de_la_Mora"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 25 December 1925 in the district of Lambaré, then part of Asunción (founders not printed) as Triunfo F.C.; Club Triunfo on 26 August 1928; Fernando de la Mora on 13 April 1941 after a merger of Triunfo and San Vicente; red; nicknames El Matador, El Rojo de Palomar. Ground Estadio Emiliano Ghezzi, about 6,000 (opening not printed). Segunda División 1930 (runner-up 2005); Tercera División 1949, 1950, 1958, 2003. DECISION: a different club from sport-colombia-fernando-de-la-mora (Sport Colombia, name-only match). Title from the link on the 2025 División Intermedia page.",
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "Triunfo F.C.",
+        "from": 1925,
+        "to": 1928,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Fernando_de_la_Mora"
+        ]
+      },
+      {
+        "name": "Club Triunfo",
+        "from": 1928,
+        "to": 1941,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Fernando_de_la_Mora"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pastoreo-futbol-club",
+    "name": "Pastoreo",
+    "fullName": "Pastoreo Fútbol Club",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Pastoreo_FC"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 14 June 2020 after an assembly, uniting the teams of the Liga Deportiva de Pastoreo; based in Doctor Juan Manuel Frutos, Caaguazú (founding place and founders not printed); red and blue (hex codes only). Played its 2024 and 2025 home matches at the Estadio Bosque Grande, Caaguazú, capacity 5,000, owned by the Liga Caaguaceña de Fútbol (opening not printed); a remodel of its own ground is planned for 2026. The Interligas title 2019-20 was won by the league selection before the club existed. Title from the link on the 2025 División Intermedia page (the other link, Pastoreo Fútbol Club, redirects to it).",
+    "founded": 2020
+  },
+  {
+    "id": "dynamo-puerto-futbol-club",
+    "name": "Dynamo Puerto",
+    "fullName": "Dynamo Puerto Fútbol Club",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Dynamo_Puerto_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 20 October 2017 in Puerto La Cruz, Anzoátegui, as a project of the Fundación Social Deportiva Kariña (no founders named); light blue and dark blue; nickname El búfalo dorado. The infobox gives the Estadio José Antonio Anzoátegui, Puerto La Cruz (staged as estadio-jose-antonio-anzoategui-puerto-la-cruz) as ground, while the text names the Estadio Francisco Massiani: inconsistent. No honours printed. Title from the link on the 2025 Segunda División page. Barquisimeto and Héroes de Falcón are linked there but their es pages do not exist (404), so no record.",
+    "founded": 2017
+  },
+  {
+    "id": "club-atletico-artigas",
+    "name": "Artigas",
+    "fullName": "Club Atlético Artigas",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Artigas"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 18 March 1927 in La Teja, Montevideo, by Sixto Causeglia (first president), Antonio Spinetti (secretary), Raymundo Cumbrao, Ernesto Acosta, Héctor Alcardi, Alejandro Malaina and Gregorio Mattos; blue, white and red; nicknames Artiguenses, Tricolores. Ground Estadio Matías González, Artigas, capacity 7,000 (opening not printed); sometimes plays at Estadio Atilio Paiva Olivera in Rivera. Administration became a Sociedad Anónima Deportiva in 2022. Honours are third and fourth tier titles (Divisional Extra 1938, Divisional Intermedia 1947, Primera División Amateur 2024). Title from the link on the 2025 Segunda División page.",
+    "founded": 1927
+  },
+  {
+    "id": "club-sportivo-cerrito",
+    "name": "Cerrito",
+    "fullName": "Club Sportivo Cerrito",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Cerrito"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 28 October 1929 (founding place not printed; based in the Cerrito de la Victoria district of Montevideo); Esteban Marino is named as one of the founders; yellow and green; nicknames Auriverdes, El Cerri, Gitanos. Ground Parque Maracaná, Cerrito de la Victoria, opened 2008 (first official match 20 September 2008), capacity 8,000 in the infobox (3,364 seated in the text). Segunda División 2003 and 2020; Tercera División 1951, 1970, 1982, 1998, 2015-16. Title from the link on the 2025 Segunda División page (the plain title Cerrito Football Club is a 404).",
+    "founded": 1929
+  },
+  {
+    "id": "uruguay-montevideo-football-club",
+    "name": "Uruguay Montevideo",
+    "fullName": "Uruguay Montevideo Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uruguay_Montevideo_Football_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 5 January 1921 in the Pueblo Victoria neighbourhood of Montevideo (founders not printed); celeste and black; nicknames La Celestina, Celeste de Pueblo Victoria; called Mita Uruguay Montevideo in the 1990s under the sponsor Mita (years not printed, so not in nameHistory). Ground Parque ANCAP, Montevideo, capacity 3,000, club there from 1976 (opening not printed). Divisional Extra 1936; Divisional Intermedia 1950, 1955, 1957, 1965; Primera División Amateur 2020. Title from the link on the 2025 Segunda División page.",
+    "founded": 1921
+  },
+  {
+    "id": "internacional-futbol-club-de-palmira",
+    "name": "Inter de Palmira",
+    "fullName": "Internacional Fútbol Club de Palmira",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Inter_de_Palmira"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 10 January 2024 in Palmira, Valle del Cauca (founders not printed; the infobox names Ignacio Martán as owner and Óscar Arturo Martán as president), as a sports brand of the defunct Cortuluá with the same owners, after an agreement with the municipality of Palmira; lime green home kit (hex only). Ground Estadio Francisco Rivera Escobar, Palmira, capacity 15,300, opened 1954. No honours printed. The 2025 Primera B page links the redirect Internacional Fútbol Club de Palmira, which leads to the page Inter de Palmira. Distinct from cortulua-futbol-club (the predecessor of Tuluá).",
+    "founded": 2024
+  },
+  {
+    "id": "orsomarso-sportivo-clube",
+    "name": "Orsomarso",
+    "fullName": "Orsomarso Sportivo Clube",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Orsomarso_Sportivo_Clube"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 25 July 2012 (infobox) from a sports school in El Carmelo, municipality of Candelaria; initiative of José Gabriel Sangiovanni, owner and coach 2017 to 2019; current base Yumbo, Valle del Cauca; blue and white; nicknames Orso, Los Blanquiazules. Ground Estadio Municipal Raúl Miranda, Yumbo, capacity 3,500, opened 1960. Runner-up in the Primera B Apertura 2024. The licence passed through earlier names (Industrial Itagüí, Deportivo Antioquia, Itagüí F.C., Uniautónoma F.C.); Orsomarso is listed from 2016. Title from the link on the 2025 Primera B page.",
+    "founded": 2012
+  },
+  {
+    "id": "asociacion-deportiva-comerciantes-futbol-club",
+    "name": "Comerciantes FC",
+    "fullName": "Asociación Deportiva Comerciantes Fútbol Club",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Comerciantes_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 20 August 2017 in Iquitos (the page says it registered in the Liga Distrital de Belén, Maynas, Loreto; founders not printed); green, blue and white; nicknames La Fuerza Emprendedora, Fuerza Loretana. Ground Estadio Max Augustin, Iquitos, capacity 24,576, opened 1942. Liga Departamental de Loreto 2019; Copa Perú runner-up 2022. DECISION: NOT comerciantes-unidos (Cutervo, Cajamarca). Title from the link on the 2025 Liga 2 page (Liga2 2025 (Perú)).",
+    "founded": 2017
+  },
+  {
+    "id": "futbol-club-san-marcos",
+    "name": "FC San Marcos",
+    "fullName": "Fútbol Club San Marcos",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_San_Marcos_(%C3%81ncash)"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 10 February 2022 in the town of San Marcos, Huari province, Áncash (founders not printed); nickname Leones; home kit white with green stripes. Ground Estadio Rosas Pampa, Huaraz (staged as estadio-rosas-pampa-huaraz; capacity 18,000 in the infobox, 20,000 in the text; opened 1945). Copa Perú runner-up 2023; Áncash departmental champion 2023. Not the Nicaraguan FC San Marcos nor cd-san-marcos-de-arica. Title from the link on the 2025 Liga 2 page.",
+    "founded": 2022
+  },
+  {
+    "id": "club-atletico-central-norte-salta",
+    "name": "Central Norte",
+    "fullName": "Club Atlético Central Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 9 March 1921 in Salta; Pedro Pastore, a soft-drink businessman and official of Gimnasia y Tiro, started the team and offered his house as headquarters; black shirt; nicknames Cuervo, Azabache (formerly Ferroviarios). Ground Estadio Doctor Luis Güemes, Avenida Entre Ríos 1498, capacity 6,500, opened 2 August 1955; often plays at the larger Estadio Padre Ernesto Martearena. Liga Salteña titles from 1923-24; Torneo del Interior 1986; Torneo Argentino B 2005-06 and 2009-10; Torneo Regional Federal Amateur 2019. DECISION: the 2025 Primera Nacional page links Club Atlético Central Norte (Salta); the other Central Norte clubs (Tucumán, Resistencia) are not this one. Distinct from central-football-club-montevideo (name-only match).",
+    "founded": 1921
+  },
+  {
+    "id": "club-atletico-defensores-de-belgrano",
+    "name": "Defensores de Belgrano",
+    "fullName": "Club Atlético Defensores de Belgrano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_Belgrano"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 25 May 1906 as Defensores de Belgrano Foot-ball Club by a group of young people to play in the independent leagues of Buenos Aires (founding place and founders not printed); red and black (taken from Misiones Football Club of Montevideo, the page says); nicknames El Dragón, La Máquina del Bajo. Ground Estadio Juan Pasquale, Núñez, Buenos Aires (Avenida Comodoro Rivadavia 1450), capacity 10,000 in the infobox (9,000 in the text), opened 25 May 1910. Segunda División 1914, 1917, 1967; Tercera 1953, 1958, 1972, 2000-01. CORRECTION of RESEARCH_R_357: the 2025 Primera Nacional page links this title with the locality Buenos Aires, and the page does not mention Villa Ramallo; the Defensores de Belgrano of the table is this club. Distinct from club-atletico-belgrano (Córdoba).",
+    "founded": 1906
+  }
+]
