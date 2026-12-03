@@ -42,6 +42,11 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * FA commission pending from DIS-02) and <b>Supporters' petitions</b> ({@link PetitionScorer}), both through the
  * delegate's own eyes ({@link DelegateEyes}) so a poor judge picks worse. AI clubs get no such letters (DIS-01 and the
  * petitions answer an AI club's case at once), so these two run for the player's desk only.
+ *
+ * <p>DEL-01b adds <b>a man's own unrest</b> ({@link UnrestScorer}, MOR-02 letters: mend / refuse / list / release by
+ * his worth as the delegate sees him) and <b>trainer applicants</b> ({@link TrainerApplicantScorer}, TRN-01: engage the
+ * best by the delegate's own eye on each man's craft, or decline them all). AI clubs answer both at once without a
+ * letter ({@code UnrestRequests.settle}, {@code TrainerHiring.aiChoose}), so these too serve the player's desk.
  */
 public final class InboxDelegate {
 
@@ -68,20 +73,32 @@ public final class InboxDelegate {
     public static final String OPT_HEAR = "hear";
     public static final String OPT_PROMISE = "promise";
     public static final String OPT_STAND = "stand";
+    /** DEL-01b: a man's unrest options (mend = better terms or a promised place, by his complaint) */
+    public static final String OPT_MEND = "mend";
+    public static final String OPT_REFUSE = "refuse";
+    public static final String OPT_LIST = "list";
+    public static final String OPT_RELEASE = "release";
+    /** DEL-01b: trainer applicants (engage the best of them; or {@link #OPT_DECLINE} them all) */
+    public static final String OPT_ENGAGE = "engage";
 
     private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer(),
-            new DisciplineScorer(), new PetitionScorer());
+            new DisciplineScorer(), new PetitionScorer(), new UnrestScorer(), new TrainerApplicantScorer());
 
     private InboxDelegate() {
     }
 
     /**
      * A delegate's pick: the option, its rating in words+stars from his view, the bundle key of the chosen option, and
-     * (DEL-01a) his one-line reason as a stored spec ({@link WhyLine}), null when the scorer gives none.
+     * (DEL-01a) his one-line reason as a stored spec ({@link WhyLine}), null when the scorer gives none, and (DEL-01b)
+     * the men in his order when the answer picks among men (trainer applicants), empty otherwise.
      */
-    public record Choice(String optionId, PerceptionStars.Rating score, String whyKey, String why) {
+    public record Choice(String optionId, PerceptionStars.Rating score, String whyKey, String why, List<Long> order) {
         public Choice(String optionId, PerceptionStars.Rating score, String whyKey) {
-            this(optionId, score, whyKey, null);
+            this(optionId, score, whyKey, null, List.of());
+        }
+
+        public Choice(String optionId, PerceptionStars.Rating score, String whyKey, String why) {
+            this(optionId, score, whyKey, why, List.of());
         }
     }
 
@@ -233,7 +250,13 @@ public final class InboxDelegate {
             return policy.getKey() != null && policy.getKey().equals(letter.getMessageType());
         }
         if (DelegationPolicy.SCOPE_CATEGORY.equals(policy.getScope())) {
-            return letter.getCategory() != null && letter.getCategory().name().equals(policy.getKey());
+            if (letter.getCategory() == null || !letter.getCategory().name().equals(policy.getKey())) {
+                return false;
+            }
+            // DEL-01b: a letter with its own message-type rule (the trainer applicants sit in RECRUITMENT) is not
+            // swept up by the category's standing policy; it has its own
+            com.rndmodgames.futtoboru.system.data.DataRecord rule = DelegationCatalog.ruleFor(letter);
+            return rule == null || !DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(rule.str("scope"));
         }
         return false;
     }

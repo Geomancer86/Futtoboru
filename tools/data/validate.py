@@ -316,7 +316,12 @@ SPECS = {
                            "repeat": ("num", False), "faPending": ("num", False), "worthScale": ("num", False),
                            "ownMinutes": ("num", False), "gapDays": ("num", False), "replyDays": ("num", False),
                            "hearGain": ("num", False), "promiseGain": ("num", False), "standGain": ("num", False),
-                           "lapseLoss": ("num", False), "strengthScale": ("num", False)},
+                           "lapseLoss": ("num", False), "strengthScale": ("num", False),
+                           # DEL-01b: a man's unrest; trainer applicants
+                           "mendIdeal": ("num", False), "refuseIdeal": ("num", False), "listIdeal": ("num", False),
+                           "releaseIdeal": ("num", False), "homeRefusePenalty": ("num", False),
+                           "interviewMinutes": ("num", False), "perShilling": ("num", False),
+                           "declineBelow": ("num", False)},
     "language_rate": {"area": ("ref:area", False), "countries": ("refs:country", False), "bornFrom": ("int", True),
                       "bornUntil": ("int", True), "speaks": ("shares:language", False),
                       "only": ("shares:language", False), "signsMen": ("num", False), "signsWomen": ("num", False),
