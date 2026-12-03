@@ -311,6 +311,7 @@ public final class MatchWatchView {
         // England); the pitch's compass bearing is not stored, so the view hashes one from the ground seed (placeholder)
         frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(),
                 GroundPlaces.latitude(homeClub.getDataId()), GroundPlaces.longitude(homeClub.getDataId()));
+        frame.setPlace(homeClub.getDataId()); // C-11 / E-07: the town's smoke level (view only)
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);

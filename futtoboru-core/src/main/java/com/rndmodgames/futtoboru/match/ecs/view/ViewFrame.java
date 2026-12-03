@@ -51,6 +51,7 @@ public final class ViewFrame implements FrameContext {
     private LocalDateTime kickOff;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
+    private String place;
     private double groundBearing = Double.NaN;
     private int crowdSize = DEFAULT_CROWD;
     private int crowdCapacity;
@@ -225,6 +226,15 @@ public final class ViewFrame implements FrameContext {
         this.kickOff = kickOff;
         this.latitude = latitude;
         this.longitude = longitude;
+    }
+
+    /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
+    public String place() {
+        return place;
+    }
+
+    public void setPlace(String clubDataId) {
+        this.place = clubDataId;
     }
 
     /** Length of one simulation tick (velocities from two captured positions). */
