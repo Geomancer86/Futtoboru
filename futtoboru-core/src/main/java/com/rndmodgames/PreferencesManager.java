@@ -43,6 +43,8 @@ public class PreferencesManager {
 	// GRAPHIC SETTINGS
 	public static final String SETTINGS_FULLSCREEN_PREF = "settings.fullscreen";
 	public static final String SETTINGS_RESOLUTION_PREF = "settings.resolution";
+	/** FULLSCREEN-2X: "enabled" once the player applied a window mode in Settings; that choice is never overridden */
+	public static final String SETTINGS_WINDOW_CHOSEN_PREF = "settings.window_chosen";
 	/** U-03a: "0" = Auto (UiScale.AUTO), "1.0" = 100%, "2.0" = 200%; global, not per save game */
 	public static final String SETTINGS_UI_SCALE_PREF = "settings.ui_scale";
 	/** SET-QOL: "enabled" (default) or "disabled"; the desktop launcher reads it before the window opens */
@@ -202,6 +204,14 @@ public class PreferencesManager {
 	public void updateFullScreen(boolean fullscreen) {
 		
 		updateUserPreference(SETTINGS_FULLSCREEN_PREF, fullscreen ? ENABLED : DISABLED);
+	}
+	
+	/**
+	 * FULLSCREEN-2X: the player applied a window mode in Settings; the launcher no longer picks one by display size
+	 */
+	public void markWindowChosen() {
+		
+		updateUserPreference(SETTINGS_WINDOW_CHOSEN_PREF, ENABLED);
 	}
 	
 	/**

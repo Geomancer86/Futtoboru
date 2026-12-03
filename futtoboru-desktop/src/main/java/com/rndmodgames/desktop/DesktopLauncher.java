@@ -114,8 +114,21 @@ public class DesktopLauncher {
         int[] size = UiScale.windowSize(saved.getString(PreferencesManager.SETTINGS_RESOLUTION_PREF, null));
         configuration.setWindowedMode(size[0], size[1]);
         configuration.setWindowSizeLimits(UiScale.MIN_WIDTH, UiScale.MIN_HEIGHT, -1, -1);
-        if (PreferencesManager.ENABLED.equals(saved.getString(PreferencesManager.SETTINGS_FULLSCREEN_PREF, null))) {
-            configuration.setFullscreenMode(Lwjgl3ApplicationConfiguration.getDisplayMode());
+        // FULLSCREEN-2X: borderless fullscreen when saved, or on a first run on a display large enough for an exact
+        // 2x interface (2560x1440: a maximized window there is 2560x1377 and gets 1x); a window mode the player
+        // applied in Settings is never overridden
+        com.badlogic.gdx.Graphics.DisplayMode display = Lwjgl3ApplicationConfiguration.getDisplayMode();
+        String savedFullscreen = saved.getString(PreferencesManager.SETTINGS_FULLSCREEN_PREF, null);
+        boolean borderless = DisplayOptions.startBorderless(savedFullscreen,
+                saved.getString(PreferencesManager.SETTINGS_WINDOW_CHOSEN_PREF, null), display.width, display.height);
+        if (borderless) {
+            configuration.setDecorated(false);
+            configuration.setWindowedMode(display.width, display.height);
+            if (DisplayOptions.saveAutoPick(savedFullscreen, true)) {
+                saved.putString(PreferencesManager.SETTINGS_FULLSCREEN_PREF, PreferencesManager.ENABLED);
+                saved.flush();
+            }
+            Log.info(Log.SYSTEM_INIT, "DesktopLauncher", "borderless fullscreen " + display.width + "x" + display.height);
         }
 
         // TODO: set Futtoboru icon

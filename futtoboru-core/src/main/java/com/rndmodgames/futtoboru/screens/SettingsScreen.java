@@ -9,6 +9,7 @@ import java.util.Map;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Graphics;
 import com.badlogic.gdx.Input.Keys;
 import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.files.FileHandle;
@@ -241,10 +242,21 @@ public class SettingsScreen implements Screen {
         return game.preferences != null && game.preferences.prefs != null ? game.preferences.getMatchSetting(id) : null;
     }
 
+    /** FULLSCREEN-2X: the default window mode is what a first run picks on this display (borderless at 2560x1440+) */
+    private static String defaultWindowMode() {
+        Graphics.DisplayMode mode = null;
+        try {
+            mode = Gdx.graphics != null ? Gdx.graphics.getDisplayMode() : null;
+        } catch (RuntimeException headless) {
+            mode = null;
+        }
+        return mode != null && DisplayOptions.fitsExactDouble(mode.width, mode.height) ? FULLSCREEN : WINDOWED;
+    }
+
     /** the values in use now, and their defaults */
     private void loadModel() {
         PreferencesManager prefs = game.preferences;
-        model.add(TAB_DISPLAY, WINDOW, WINDOWED, Futtoboru.FULLSCREEN ? FULLSCREEN : WINDOWED);
+        model.add(TAB_DISPLAY, WINDOW, defaultWindowMode(), Futtoboru.FULLSCREEN ? FULLSCREEN : WINDOWED);
         model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
         model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
         boolean hasPrefs = prefs != null && prefs.prefs != null;
@@ -402,7 +414,7 @@ public class SettingsScreen implements Screen {
 
     private void buildDisplay(Table pane) {
 
-        ShellChoice window = skin.segmented(new String[] { text("window_mode_windowed"), text("fullscreen") },
+        ShellChoice window = skin.segmented(new String[] { text("window_mode_windowed"), text("window_mode_borderless") },
                 FULLSCREEN.equals(model.get(WINDOW)) ? 1 : 0, i -> change(WINDOW, i == 1 ? FULLSCREEN : WINDOWED));
         row(pane, WINDOW, text("window_mode"), window, text("window_mode_help"));
 
@@ -993,6 +1005,10 @@ public class SettingsScreen implements Screen {
         Futtoboru.RESOLUTION = resolution;
         game.updateScreenResolution(resolution);
         Futtoboru.FULLSCREEN = FULLSCREEN.equals(windowMode);
+        // FULLSCREEN-2X: the player's own pick; the launcher never picks by display size again
+        if (game.preferences != null && game.preferences.prefs != null) {
+            game.preferences.markWindowChosen();
+        }
         game.setScreen();
     }
 
