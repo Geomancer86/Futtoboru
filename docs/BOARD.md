@@ -9,6 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
+| WHY-ECS (FUT-04 bug, D31): on ECS worlds the result why reads the played match; pre-match causes second, 'on paper' | WORKSTATION | `ws/WHY-ECS` | 2026-12-03 |
+| ERA-KIT (FUT-04 bug, D31): viewer uses the real season's kits, neutral kit for unknown clubs | WORKSTATION | `ws/ERA-KIT` | 2026-12-03 |
+| STAR-PIXEL (FUT-04 bug, D31): pixel-shape stars drawn at size, no linear squeeze | WORKSTATION | `ws/STAR-PIXEL` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | MOD-01b pack-folder loader (D56): packs in `<game>/mods/data/<pack>/` load after core, validated like core, save header lists packs; first step to pack A (1893-98) | WORKSTATION | `ws/MOD-01b` | 2026-12-03 |
 | SAVE-93 (GAP-1.0d card 6): save size and load time of the seed 1888 career on 1 May 1893 (ECS and instant worlds) against the 1.0 rule <= 30 MB; what grows per season; trim only if over | BOOK3PRO | `b3/SAVE-93` | 2026-12-03 |
