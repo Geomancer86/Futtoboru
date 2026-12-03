@@ -24,3 +24,26 @@ PAOK: Tsiftsis, Kenny, Michailidis, Kędziora, Meïté, Ozdoyev, Konstantelias, 
 1. Wikipedia player-page births for the 336 placeholders, batches by club.
 2. Surname-only men of the Greek, Club World Cup and Saudi lists through a page that prints the full names.
 3. XIs of the 2025-26 cup finals that print none (Austria, Switzerland, Czech, Poland, Denmark ...) from the national federation pages.
+
+## Fold (R-339, 2026-12-03)
+- `incoming/R-339/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 448 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024-25/squads.json`: 2 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/2025-26/squads.json`: 31 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2025/squads.json`: 6 new, 0 identical, 6 differing, 6 squads unioned
+- `seasons/2026/squads.json`: 2 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2024-25/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2024-25/squads.json: `paris-saint-germain-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2024-25/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `palestra-italia-sao-paulo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `clube-de-regatas-do-flamengo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `club-atletico-lanus` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `atletico-mineiro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `inter-miami-cf` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025/squads.json: `vancouver-whitecaps-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2025-26/squads.json: `paris-saint-germain-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `club-atletico-lanus` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `clube-de-regatas-do-flamengo` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `deportivo-toluca` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2026/squads.json: `tigres-uanl` differs from the top-level record (top-level kept, sources/notes merged)

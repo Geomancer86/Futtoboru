@@ -228,10 +228,12 @@
       "lee-kang-in-2001",
       "senny-mayulu-2006",
       "dro-fernandez-1865",
-      "ibrahim-mbaye-2008"
+      "ibrahim-mbaye-2008",
+      "bradley-barcola-2002",
+      "quentin-ndjantou-2007"
     ],
     "ground": "parc-des-princes",
-    "notes": "R-331: the XI, substitutes used and named unused substitutes of press-20260530-champions-league-final-paris-saint-germain-arsenal as printed on the final pages named in those events. Players listed once even if in several matches; one entry per club per season."
+    "notes": "R-331: the XI, substitutes used and named unused substitutes of press-20260530-champions-league-final-paris-saint-germain-arsenal as printed on the final pages named in those events. Players listed once even if in several matches; one entry per club per season. R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Paris Saint-Germain in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
   },
   {
     "club": "celtic",
@@ -318,5 +320,591 @@
       "fraser-taylor-1865"
     ],
     "notes": "R-331: the XI, substitutes used and named unused substitutes of press-20251214-scottish-league-cup-final-st-mirren-celtic as printed on the final pages named in those events. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "guglielmo-vicario-1996",
+      "cristian-romero-1998",
+      "kevin-danso-1998",
+      "micky-van-de-ven-2001",
+      "pedro-porro-1999",
+      "joao-palhinha-1995",
+      "pape-matar-sarr-2002",
+      "rodrigo-bentancur-1997",
+      "djed-spence-2000",
+      "mohammed-kudus-2000",
+      "richarlison-1997"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Tottenham Hotspur in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "juan-musso-1994",
+      "nahuel-molina-1998",
+      "marc-pubill-2003",
+      "robin-le-normand-1996",
+      "matteo-ruggeri-2002",
+      "giuliano-simeone-2002",
+      "marcos-llorente-1995",
+      "koke-1992",
+      "ademola-lookman-1997",
+      "antoine-griezmann-1991",
+      "julian-alvarez-20000130"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Athletic Club de Madrid in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "real-sociedad",
+    "players": [
+      "unai-marrero-2001",
+      "jon-aramburu-2002",
+      "jon-martin-2006",
+      "duje-caleta-car-1996",
+      "sergio-gomez-2000",
+      "benat-turrientes-2002",
+      "carlos-soler-1997",
+      "ander-barrenetxea-real-sociedad-1865",
+      "luka-sucic-2002",
+      "goncalo-guedes-1996",
+      "mikel-oyarzabal-1997"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Real Sociedad in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "az-alkmaar",
+    "players": [
+      "rome-jayden-owusu-oduro-az-alkmaar-1865",
+      "elijah-dijkstra-2006",
+      "wouter-goes-az-alkmaar-1865",
+      "alexandre-penetra-az-alkmaar-1865",
+      "mees-de-wit-az-alkmaar-1865",
+      "jordy-clasie-1991",
+      "kees-smit-az-alkmaar-1865",
+      "peer-koopmeiners-2000",
+      "sven-mijnans-2000",
+      "troy-parrott-2002",
+      "ro-zangelo-daal-az-alkmaar-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for AZ in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "nec-nijmegen",
+    "players": [
+      "jasper-cillessen-1989",
+      "eli-dasa-1992",
+      "philippe-sandler-nec-nijmegen-1865",
+      "deveron-fonville-2003",
+      "sami-ouaissa-nec-nijmegen-1865",
+      "kodai-sano-2003",
+      "darko-nejasmic-nec-nijmegen-1865",
+      "basar-onal-nec-nijmegen-1865",
+      "tjaronn-chery-nec-nijmegen-1865",
+      "noe-lebreton-nec-nijmegen-1865",
+      "bryan-linssen-nec-nijmegen-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for NEC in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "edoardo-motta-lazio-1865",
+      "adam-marusic-1992",
+      "mario-gila-2000",
+      "alessio-romagnoli-1995",
+      "nuno-tavares-lazio-1865",
+      "toma-basic-lazio-1865",
+      "patric-lazio-1865",
+      "kenneth-taylor-2002",
+      "gustav-isaksen-2001",
+      "tijjani-noslin-lazio-1865",
+      "mattia-zaccagni-1995"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Lazio in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "josep-martinez-1998",
+      "yann-bisseck-1865",
+      "manuel-akanji-1995",
+      "alessandro-bastoni-1999",
+      "denzel-dumfries-1996",
+      "nicolo-barella-1997",
+      "piotr-zielinski-1994",
+      "petar-sucic-2003",
+      "federico-dimarco-1997",
+      "marcus-thuram-1997",
+      "lautaro-martinez-1997"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Internazionale in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "union-saint-gilloise",
+    "players": [
+      "kjell-scherpen-union-saint-gilloise-1865",
+      "kevin-mac-allister-1997",
+      "christian-burgess-union-saint-gilloise-1865",
+      "ross-sykes-1999",
+      "anan-khalaily-union-saint-gilloise-1865",
+      "rob-schoofs-union-saint-gilloise-1865",
+      "adem-zorgane-union-saint-gilloise-1865",
+      "guilherme-smith-union-saint-gilloise-1865",
+      "besfort-zeneli-2002",
+      "anouar-ait-el-hadj-2002",
+      "mateo-biondic-union-saint-gilloise-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Union Saint-Gilloise in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "colin-coosemans-1992",
+      "ilay-camara-rsc-anderlecht-1865",
+      "lucas-hey-rsc-anderlecht-1865",
+      "moussa-diarra-rsc-anderlecht-1865",
+      "ali-maamar-rsc-anderlecht-1865",
+      "marco-kana-2002",
+      "nathan-saliba-2004",
+      "mihajlo-cvetkovic-rsc-anderlecht-1865",
+      "nathan-de-cat-rsc-anderlecht-1865",
+      "tristan-degreef-rsc-anderlecht-1865",
+      "thorgan-hazard-1993"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Anderlecht in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "rc-lens",
+    "players": [
+      "robin-risser-2004",
+      "kyllian-antonio-rc-lens-1865",
+      "ismaelo-ganiou-rc-lens-1865",
+      "malang-sarr-1999",
+      "saud-abdulhamid-1999",
+      "adrien-thomasson-rc-lens-1865",
+      "mamadou-sangare-rc-lens-1865",
+      "matthieu-udol-rc-lens-1865",
+      "florian-thauvin-1993",
+      "odsonne-edouard-rc-lens-1865",
+      "allan-saint-maximin-1997"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Lens in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "maxime-dupe-ogc-nice-1865",
+      "antoine-mendy-2004",
+      "dante-ogc-nice-1865",
+      "kojo-peprah-oppong-2004",
+      "jonathan-clauss-1992",
+      "melvin-bard-ogc-nice-1865",
+      "hicham-boudaoui-1999",
+      "djibril-coulibaly-ogc-nice-1865",
+      "sofiane-diop-ogc-nice-1865",
+      "elye-wahi-2003",
+      "mohamed-ali-cho-ogc-nice-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Nice in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "jonas-urbig-fc-bayern-muenchen-1865",
+      "konrad-laimer-1997",
+      "dayot-upamecano-1998",
+      "jonathan-tah-1996",
+      "josip-stanisic-2000",
+      "joshua-kimmich-1995",
+      "aleksandar-pavlovic-2004",
+      "michael-olise-2001",
+      "jamal-musiala-2003",
+      "luis-diaz-1997",
+      "harry-kane-1993"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Bayern München in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "alexander-nubel-1996",
+      "luca-jaquez-2003",
+      "jeff-chabot-1998",
+      "ramon-hendriks-vfb-stuttgart-1865",
+      "jamie-leweling-2001",
+      "chema-andres-2005",
+      "angelo-stiller-2001",
+      "maximilian-mittelstadt-1997",
+      "deniz-undav-1996",
+      "chris-fuhrich-1998",
+      "ermedin-demirovic-1998"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for VfB Stuttgart in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "rui-silva-1994",
+      "georgios-vagiannidis-2001",
+      "eduardo-quaresma-2002",
+      "goncalo-inacio-2001",
+      "maximiliano-araujo-2000",
+      "morten-hjulmand-1999",
+      "hidemasa-morita-1995",
+      "geny-catamo-2001",
+      "francisco-trincao-1999",
+      "pedro-goncalves-sporting-clube-de-portugal-1865",
+      "luis-suarez-1997"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Sporting in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "sport-clube-uniao-torreense",
+    "players": [
+      "lucas-paes-sport-clube-uniao-torreense-1865",
+      "david-bruno-sport-clube-uniao-torreense-1865",
+      "mohamed-ali-diadie-sport-clube-uniao-torreense-1865",
+      "stopira-sport-clube-uniao-torreense-1865",
+      "javi-vazquez-sport-clube-uniao-torreense-1865",
+      "guilherme-liberato-sport-clube-uniao-torreense-1865",
+      "leo-azevedo-sport-clube-uniao-torreense-1865",
+      "luis-quintero-sport-clube-uniao-torreense-1865",
+      "costinha-sport-clube-uniao-torreense-1865",
+      "dany-jean-sport-clube-uniao-torreense-1865",
+      "kevin-zohi-sport-clube-uniao-torreense-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Torreense in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "trabzonspor",
+    "players": [
+      "andre-onana-1996",
+      "wagner-pina-2002",
+      "chibuike-nwaiwu-trabzonspor-1865",
+      "stefan-savic-1991",
+      "mustafa-eskihellac-trabzonspor-1865",
+      "benjamin-bouchouari-trabzonspor-1865",
+      "tim-jabol-folcarelli-1999",
+      "oleksandr-zubkov-1996",
+      "ernest-muci-trabzonspor-1865",
+      "felipe-augusto-trabzonspor-1865",
+      "paul-onuachu-trabzonspor-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Trabzonspor in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "konyaspor",
+    "players": [
+      "bahadir-han-gungordu-konyaspor-1865",
+      "adamo-nagalo-2002",
+      "ugurcan-yazgili-konyaspor-1865",
+      "adil-demirbag-konyaspor-1865",
+      "berkan-kutlu-konyaspor-1865",
+      "melih-ibrahimoglu-konyaspor-1865",
+      "marko-jevtovic-konyaspor-1865",
+      "deniz-turuc-konyaspor-1865",
+      "diogo-goncalves-1997",
+      "enis-bardhi-konyaspor-1865",
+      "jackson-muleka-konyaspor-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Konyaspor in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "paok-thessaloniki",
+    "players": [
+      "abdul-rahman-baba-1994",
+      "taison-paok-thessaloniki-1865",
+      "andrija-zivkovic-1996"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for PAOK in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "fc-chernihiv",
+    "players": [
+      "maksym-tatarenko-fc-chernihiv-1865",
+      "yehor-kartushov-fc-chernihiv-1865",
+      "oleksiy-zenchenko-fc-chernihiv-1865",
+      "anatoliy-romanchenko-fc-chernihiv-1865",
+      "eduard-halstyan-fc-chernihiv-1865",
+      "pavlo-shushko-fc-chernihiv-1865",
+      "artur-bybik-fc-chernihiv-1865",
+      "yehor-shalfyeyev-fc-chernihiv-1865",
+      "maksym-serdyuk-fc-chernihiv-1865",
+      "andriy-porokhnya-fc-chernihiv-1865",
+      "denys-bezborodko-fc-chernihiv-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Chernihiv in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "dynamo-kyiv",
+    "players": [
+      "ruslan-neshcheret-2002",
+      "kostyantyn-vivcharenko-2002",
+      "taras-mykhavko-2005",
+      "kristian-bilovar-dynamo-kyiv-1865",
+      "oleksandr-karavayev-1992",
+      "volodymyr-brazhko-2002",
+      "mykola-shaparenko-1998",
+      "vitaliy-buyalskyi-1993",
+      "shola-ogundana-dynamo-kyiv-1865",
+      "nazar-voloshyn-2003",
+      "matviy-ponomarenko-dynamo-kyiv-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Dynamo Kyiv in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "spartak-moscow",
+    "players": [
+      "aleksandr-maksimenko-1998",
+      "gedson-fernandes-spartak-moscow-1865",
+      "christopher-wooh-2001",
+      "alexander-djiku-1994",
+      "roman-zobnin-1994",
+      "ruslan-litvinov-2001",
+      "nail-umyarov-spartak-moscow-1865",
+      "pablo-solari-2001",
+      "esequiel-barco-1999",
+      "marquinhos-spartak-moscow-1865",
+      "manfred-ugalde-2002"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Spartak Moscow in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "fc-krasnodar",
+    "players": [
+      "stanislav-agkatsev-2002",
+      "giovanni-gonzalez-1994",
+      "vitor-tormena-1996",
+      "diego-costa-1988",
+      "lucas-olaza-1994",
+      "kevin-pina-1997",
+      "douglas-augusto-1997",
+      "joao-batxi-fc-krasnodar-1865",
+      "eduard-spertsyan-2000",
+      "nikita-krivtsov-2002",
+      "jhon-cordoba-1993"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Krasnodar in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "fc-ferizaj",
+    "players": [
+      "kai-mckenzie-lyle-fc-ferizaj-1865",
+      "mexhit-neziri-fc-ferizaj-1865",
+      "kosovar-sadiki-fc-ferizaj-1865",
+      "ardit-iljazi-fc-ferizaj-1865",
+      "jakup-berisha-fc-ferizaj-1865",
+      "alban-shabani-fc-ferizaj-1865",
+      "kushtrim-shabani-fc-ferizaj-1865",
+      "filip-gligorov-1993",
+      "ruben-silva-richards-fc-ferizaj-1865",
+      "ade-oguns-fc-ferizaj-1865",
+      "betim-haxhimusa-fc-ferizaj-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Ferizaj in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "kf-dukagjini",
+    "players": [
+      "egzon-lekaj-kf-dukagjini-1865",
+      "tun-bardhoku-kf-dukagjini-1865",
+      "besir-iseni-kf-dukagjini-1865",
+      "elton-basriu-kf-dukagjini-1865",
+      "albion-pllana-kf-dukagjini-1865",
+      "vitor-hugo-kf-dukagjini-1865",
+      "erlis-xhemajli-kf-dukagjini-1865",
+      "altin-merlaku-kf-dukagjini-1865",
+      "dienit-isufi-kf-dukagjini-1865",
+      "dardan-morina-kf-dukagjini-1865",
+      "hekuran-berisha-kf-dukagjini-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Dukagjini in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "mamelodi-sundowns",
+    "players": [
+      "ronwen-williams-1992",
+      "keanu-cupido-mamelodi-sundowns-1865",
+      "khulumani-ndamane-2004",
+      "khuliso-mudau-1995",
+      "aubrey-modiba-1995",
+      "teboho-mokoena-1997",
+      "jayden-adams-2001",
+      "nuno-santos-mamelodi-sundowns-1865",
+      "kutlwano-letlhaku-mamelodi-sundowns-1865",
+      "tashreeq-matthews-mamelodi-sundowns-1865",
+      "brayan-leon-mamelodi-sundowns-1865",
+      "denis-onyango-1985",
+      "zuko-mdunyelwa-mamelodi-sundowns-1865",
+      "divine-lunga-mamelodi-sundowns-1865",
+      "kegan-johannes-mamelodi-sundowns-1865",
+      "marcelo-allende-mamelodi-sundowns-1865",
+      "themba-zwane-1989",
+      "arthur-sales-mamelodi-sundowns-1865",
+      "monnapule-saleng-mamelodi-sundowns-1865",
+      "lebo-mothiba-mamelodi-sundowns-1865",
+      "grant-kekana-mamelodi-sundowns-1865",
+      "thato-sibiya-mamelodi-sundowns-1865",
+      "iqraam-rayners-1995"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Mamelodi Sundowns in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "far-rabat",
+    "players": [
+      "ahmed-reda-tagnaouti-1996",
+      "to-carneiro-far-rabat-1865",
+      "anas-bach-far-rabat-1865",
+      "yunis-abdelhamid-far-rabat-1865",
+      "marouane-louadni-far-rabat-1865",
+      "khalid-ait-ouarkhane-far-rabat-1865",
+      "mohamed-rabie-hrimat-far-rabat-1865",
+      "abdelfattah-hadraf-far-rabat-1865",
+      "ahmed-hammoudan-far-rabat-1865",
+      "reda-slim-1999",
+      "youssef-el-fahli-far-rabat-1865",
+      "ayoub-el-khayati-far-rabat-1865",
+      "jamal-ech-chamakh-far-rabat-1865",
+      "nouh-mohamed-el-abd-far-rabat-1865",
+      "ayoub-ait-khassou-far-rabat-1865",
+      "taoufik-razko-far-rabat-1865",
+      "jalal-eddine-el-khfiyef-far-rabat-1865",
+      "nolan-mbemba-far-rabat-1865",
+      "mouhcine-bouriga-far-rabat-1865",
+      "hamza-khabba-1996",
+      "fallou-mendy-far-rabat-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for AS FAR in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "al-ahli-saudi-fc",
+    "players": [
+      "edouard-mendy-1992",
+      "rayan-hamed-al-ahli-saudi-fc-1865",
+      "merih-demiral-1998",
+      "roger-ibanez-1998",
+      "zakaria-hawsawi-al-ahli-saudi-fc-1865",
+      "valentin-atangana-al-ahli-saudi-fc-1865",
+      "franck-kessie-1996",
+      "riyad-mahrez-1991",
+      "enzo-millot-2002",
+      "galeno-al-ahli-saudi-fc-1865",
+      "ivan-toney-1996",
+      "firas-al-buraikan-2000",
+      "mohammed-sulaiman-al-ahli-saudi-fc-1865",
+      "ziyad-aljohani-2001",
+      "ricardo-mathias-al-ahli-saudi-fc-1865",
+      "abdulrahman-al-sanbi-al-ahli-saudi-fc-1865",
+      "abdullah-abdoh-al-ahli-saudi-fc-1865",
+      "mohammed-abdulrahman-al-ahli-saudi-fc-1865",
+      "matteo-dams-al-ahli-saudi-fc-1865",
+      "yazan-madani-al-ahli-saudi-fc-1865",
+      "eid-al-muwallad-al-ahli-saudi-fc-1865",
+      "saleh-abu-al-shamat-al-ahli-saudi-fc-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Al-Ahli (Saudi Arabia) in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "auckland-fc",
+    "players": [
+      "michael-woud-1999",
+      "hiroki-sakai-1990",
+      "jake-girdwood-reich-auckland-fc-1865",
+      "dan-hall-auckland-fc-1865",
+      "nando-pijnaker-1999",
+      "callan-elliot-1999",
+      "cameron-howieson-auckland-fc-1865",
+      "louis-verstraete-auckland-fc-1865",
+      "jesse-randall-2002",
+      "lachlan-brook-auckland-fc-1865",
+      "sam-cosgrove-auckland-fc-1865",
+      "james-hilton-auckland-fc-1865",
+      "francis-de-vries-1994",
+      "luka-vicelich-auckland-fc-1865",
+      "felipe-gallegos-auckland-fc-1865",
+      "van-fitzharris-auckland-fc-1865",
+      "liam-gillion-2002",
+      "logan-rogerson-1998"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Auckland FC in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "sydney-fc",
+    "players": [
+      "harrison-devenish-meares-sydney-fc-1865",
+      "rhyan-grant-1991",
+      "alexandar-popovic-sydney-fc-1865",
+      "jordan-courtney-perkins-sydney-fc-1865",
+      "ben-garuccio-sydney-fc-1865",
+      "wataru-kamijo-sydney-fc-1865",
+      "paul-okon-engstler-2005",
+      "akol-akon-sydney-fc-1865",
+      "tiago-quintal-sydney-fc-1865",
+      "piero-quispe-sydney-fc-1865",
+      "apostolos-stamatelopoulos-sydney-fc-1865",
+      "gus-hoefsloot-sydney-fc-1865",
+      "joel-king-2000",
+      "rhys-youlley-sydney-fc-1865",
+      "ahmet-arslan-sydney-fc-1865",
+      "victor-campuzano-sydney-fc-1865",
+      "joe-lolley-sydney-fc-1865",
+      "patrick-wood-sydney-fc-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Sydney FC in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "usm-alger",
+    "players": [
+      "oussama-benbot-1994",
+      "che-malone-usm-alger-1865",
+      "hocine-dehiri-usm-alger-1865",
+      "saadi-radouani-1995",
+      "haithem-loucif-usm-alger-1865",
+      "zakaria-draoui-usm-alger-1865",
+      "brahim-benzaza-usm-alger-1865",
+      "islam-merili-usm-alger-1865",
+      "aime-tendeng-2001",
+      "ahmed-khaldi-usm-alger-1865",
+      "dramane-kamagate-usm-alger-1865",
+      "kamel-soufi-usm-alger-1865",
+      "safieddine-atmania-usm-alger-1865",
+      "rayane-mahrouz-usm-alger-1865",
+      "ilyes-chetti-usm-alger-1865",
+      "glody-likonza-1998",
+      "omar-boularas-usm-alger-1865",
+      "moncif-boutaoui-usm-alger-1865",
+      "mohamed-bouderbala-usm-alger-1865",
+      "riad-benayad-usm-alger-1865",
+      "walid-kourdi-usm-alger-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for USM Alger in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
+  },
+  {
+    "club": "zamalek-sc",
+    "players": [
+      "el-mahdy-soliman-1987",
+      "hossam-abdelmaguid-2001",
+      "mahmoud-hamdy-1995",
+      "mohamed-ismail-zamalek-sc-1865",
+      "mahmoud-bentayg-1999",
+      "ahmed-fatouh-1998",
+      "mohamed-shehata-zamalek-sc-1865",
+      "adam-kaied-zamalek-sc-1865",
+      "abdallah-el-said-1985",
+      "chico-banza-zamalek-sc-1865",
+      "oday-dabbagh-1998",
+      "mohamed-awad-1992",
+      "mohamed-ibrahim-1992",
+      "ahmed-abdel-rahim-zamalek-sc-1865",
+      "ahmed-rabie-zamalek-sc-1865",
+      "el-sayed-osama-zamalek-sc-1865",
+      "nasser-mansi-zamalek-sc-1865",
+      "seifeddine-jaziri-1993",
+      "ahmed-sherif-zamalek-sc-1865",
+      "juan-alvina-zamalek-sc-1865",
+      "mohamed-el-sayed-zamalek-sc-1865"
+    ],
+    "notes": "R-339: men named in the line-ups (XI, substitutes used, printed bench) of the 2025-26 finals staged for Zamalek in this season (era events dated 2025-07 to 2026-07, R-318/R-319/R-327/R-332/R-333/R-334/R-337); not the full squad. Season 2025-26 by match date: 2024-25 for the FIFA Club World Cup (July 2025) of split-year clubs; calendar years for South American, MLS, Mexican, Japanese and Nordic clubs; A-League and others 2025-26."
   }
 ]
