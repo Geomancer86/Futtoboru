@@ -70,6 +70,22 @@ final class AiGeometry {
         return d < INF ? d : INF;
     }
 
+    /**
+     * PERF-1: true when a pass-race margin {@code m = (start + max(0, sqrt(q2) - reachM) / speed) - ball} is surely
+     * not below {@code best}, so a scan keeping the smallest margin may skip it without its root and get the same bits.
+     * {@code lb} is {@code start - ball} as computed (m is never below it: rounding is monotone and the reach term is
+     * not negative). Otherwise the man's reach term would have to make up {@code best - lb}: skipped only when his
+     * squared distance is beyond that by a micrometre plus a relative 1e-9, far above any rounding of m (pitch-sized
+     * values, errors near 1e-14), so a margin that could win is always computed in full.
+     */
+    static boolean raceCannotBeat(double q2, double lb, double best, double reachM, double speed) {
+        if (lb >= best) {
+            return true;
+        }
+        double thr = (reachM + speed * (best - lb)) * (1 + 1e-9) + 1e-6;
+        return q2 > thr * thr;
+    }
+
     static double clamp(double v, double lo, double hi) {
         return v < lo ? lo : (v > hi ? hi : v);
     }

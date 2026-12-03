@@ -393,8 +393,13 @@ final class AiReading {
             }
             double qx = x0 + sx * t - ox;
             double qy = y0 + sy * t - oy;
-            double q = Math.sqrt(qx * qx + qy * qy);
             double tBall = (v0 - Math.sqrt(Math.max(0, v0sq - 2 * a * t * len))) / a;
+            double q2 = qx * qx + qy * qy;
+            if (AiGeometry.raceCannotBeat(q2, p.startDelayS - tBall, best, p.passRaceReachM,
+                    p.passRaceOppSpeedMps)) {
+                continue; // PERF-1: his margin is surely not below the best so far (same answer, no root)
+            }
+            double q = Math.sqrt(q2);
             double tOpp = p.startDelayS + Math.max(0, q - p.passRaceReachM) / p.passRaceOppSpeedMps;
             double m = tOpp - tBall;
             if (m < best) {
