@@ -53,9 +53,7 @@ public class LanguageBundleKeysTest {
      * Classes that may keep hard-coded English, with the reason. Keep this list short: a dev tool only, never a screen
      * the player reaches in normal play.
      */
-    static final Map<String, String> DEV_ONLY = Map.of(
-            "com/rndmodgames/futtoboru/screens/MatchEngineDebugScreen.java",
-            "dev-only match engine test bench (main menu 'Match Engine Debug'), replaced by the E-21 viewer");
+    static final Map<String, String> DEV_ONLY = Map.of();
 
     /**
      * Sources another lane is converting right now: skipped by both checks until it merges. Remove the entry then

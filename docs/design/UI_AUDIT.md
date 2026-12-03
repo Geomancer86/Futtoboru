@@ -99,6 +99,9 @@ MainGameScreen = MainGameMenuTable (top bar) + left button column + content tabl
 | `components/*` | Menu buttons, `CountryAndCitySelectBox`, `AutoFocusScrollPane`, `SocialNetworkLinksComponent` | various | working |
 
 ### 1.4 The 11 stub screens (ROADMAP U-04)
+**Done:** the stubs are deleted (U-04a, bb717005; `NewGameScreen` replaced by `NewCareerScreen`) and Home is a
+dashboard (U-04c, `HomeDashboard`, 5ba47076). Screen ids are the `GameScreenId` enum (866313a6).
+
 
 All 11 are in `tables/main/`. Each is about 34 lines with a single `VisTextButton("<X> screen placeholder")`.
 **Only `HomeScreenTable` is reachable.** The other ten are not referenced anywhere in the code.
@@ -128,6 +131,9 @@ constant pair (`LEAGUE_SCREEN = 500`, `WORLD_SCREEN = 600`, private and never us
 The measurements come from a regex scan of the UI scope. Comments are skipped.
 
 ### 2.1 Summary
+**Status:** counts are from the audit. Since then no `setDebug` is left (U-02a, bb717005), no `new Stage(` is left
+under `tables/`, and header tooltips exist (`UiTooltips.header`).
+
 
 | Category | Count | Files | Notes |
 |---|---|---|---|
@@ -146,6 +152,8 @@ The measurements come from a regex scan of the UI scope. Comments are skipped.
 | Hard-coded English labels | about 283 `new VisLabel/VisTextButton("...")` | | Compared with 124 `LanguageModLoader.getValue(...)` calls. i18n is out of Phase 3 scope, but U-02 touches the same lines |
 
 ### 2.2 `setDebug(true)`
+**Done:** all removed (U-02a, bb717005).
+
 
 | File | Lines |
 |---|---|
@@ -460,6 +468,9 @@ avoid restructuring those files before slice 2. "soft" files: `dialogs/LoadGameD
 | U-04c | Home dashboard (finish `HomeScreenTable`) | `tables/main/HomeScreenTable` (+ read-only `SaveGame` getters) | reads `SaveGame` (LOCK, read only) | **after slice 2** (data ids change) |
 | U-04d | Options `PopupMenu` with Load / Settings / Quit wired (hide the rest until done) | `menu/topmenu/MainGameMenuTable`, `dialogs/LoadGameDialog` | **LOCK (WS P2-1)**; LoadGameDialog soft and P2-5 saves | after P2-1 and P2-5 |
 | U-05 | `docs/design/INTERFACE_GUIDE.md` + our own screenshots in `docs/design/img/` | docs only | none | outline **now**; screenshots after U-02/U-03 so they show the final look |
+
+**Status (2 Dec):** done are U-02a and U-04a (bb717005), U-04c (5ba47076) and U-05 (`INTERFACE_GUIDE.md`,
+0a5e10e5). `SplashScreen` was kept, not deleted: `Futtoboru.java` shows it at start.
 
 **Can start now, with no lock overlap:** U-01a, U-02a, U-02c, U-04a, the U-05 outline, and U-02b for the three main screens.
 **After BOOK3PRO's P2-4 slice 2:** U-02b (rest), U-02d, U-04b, U-04c. **After WORKSTATION P2-1:** U-02e for
