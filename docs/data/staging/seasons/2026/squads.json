@@ -446,9 +446,31 @@
       "alan-franco-1998",
       "alan-minda-2003",
       "angelo-preciado-1998",
-      "junior-alonso-1993"
+      "junior-alonso-1993",
+      "everson-1865",
+      "natanael-1865",
+      "ruan-tressoldi-atletico-mineiro-1865",
+      "vitao-sport-club-internacional-porto-alegre-1865",
+      "renan-lodi-1998",
+      "kevin-castano-2000",
+      "mamady-cisse-atletico-mineiro-1865",
+      "tomas-cuello-atletico-mineiro-1865",
+      "fred-atletico-mineiro-1865",
+      "kaua-pascini-atletico-mineiro-1865",
+      "bernard-1992",
+      "gabriel-delfim-1865",
+      "leo-duarte-atletico-mineiro-1865",
+      "vitor-hugo-1865",
+      "alexsander-1865",
+      "gustavo-scarpa-1994",
+      "igor-gomes-1865",
+      "tomas-perez-atletico-mineiro-1865",
+      "victor-hugo-santos-futebol-clube-1865",
+      "mateo-cassierra-atletico-mineiro-1865",
+      "thiago-borbas-atletico-mineiro-1865",
+      "dudu-1992"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-367: men printed in the XI or on the bench of the club's 2026 final, press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (XI and substitutes); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "atletico-nacional",
@@ -523,9 +545,31 @@
   {
     "club": "boca-juniors",
     "players": [
-      "leandro-paredes-1994"
+      "leandro-paredes-1994",
+      "alvaro-montero-1995",
+      "leandro-lozano-argentinos-juniors-1865",
+      "lautaro-di-lollo-boca-juniors-1865",
+      "facundo-herrera-2006",
+      "lautaro-blanco-boca-juniors-1865",
+      "santiago-ascacibar-estudiantes-la-plata-1865",
+      "milton-delgado-boca-juniors-1865",
+      "tomas-aranda-2007",
+      "miguel-merentiel-1865",
+      "sebastian-villa-1996",
+      "leandro-brey-boca-juniors-1865",
+      "nicolas-figal-1994",
+      "malcom-braida-boca-juniors-1865",
+      "ayrton-costa-boca-juniors-1865",
+      "rodrigo-battaglia-1991",
+      "carlos-palacios-boca-juniors-1865",
+      "tomas-belmonte-boca-juniors-1865",
+      "williams-alarcon-boca-juniors-1865",
+      "alan-velasco-boca-juniors-1865",
+      "leonel-flores-2007",
+      "adam-bareiro-river-plate-buenos-aires-1865",
+      "enner-valencia-1989"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-367: men printed in the XI or on the bench of the club's 2026 final, press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (XI and substitutes); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "bologna-fc-1909",
@@ -2125,9 +2169,24 @@
       "joaquin-piquerez-1998",
       "jose-manuel-lopez-2000",
       "mauricio-2001",
-      "ramon-sosa-1999"
+      "ramon-sosa-1999",
+      "carlos-miguel-palmeiras-1865",
+      "murilo-cerqueira-1997",
+      "alexander-barboza-1865",
+      "agustin-giay-1865",
+      "marlon-freitas-1865",
+      "lucas-evangelista-palestra-italia-sao-paulo-1865",
+      "marcelo-lomba-1865",
+      "bruno-fuchs-1999",
+      "khellven-2001",
+      "benedetti-1865",
+      "arthur-gabriel-palestra-italia-sao-paulo-1865",
+      "andreas-pereira-1996",
+      "larson-palestra-italia-sao-paulo-1865",
+      "felipe-anderson-1993",
+      "vitor-roque-2005"
     ],
-    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad."
+    "notes": "R-330: men of the 2026 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2026; not a full club squad. R-367: men printed in the XI or on the bench of the club's 2026 final, press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (XI and substitutes); calendar-year season 2026; not a full club squad."
   },
   {
     "club": "panathinaikos",
@@ -4050,5 +4109,34 @@
       "joao-paulo-1998"
     ],
     "notes": "R-343: the one 2026 FIFA World Cup squad man printed with club FCSB (ROU) (R-330, Cape Verde shirt 8); FCSB = steaua-bucuresti (R-326 decision). Source: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "fernando-muslera-1986",
+      "santiago-nunez-estudiantes-la-plata-1865",
+      "leandro-gonzalez-pirez-estudiantes-la-plata-1865",
+      "marcos-rojo-1865",
+      "eros-mancuso-fortaleza-esporte-clube-1865",
+      "ezequiel-piovi-estudiantes-la-plata-1865",
+      "alexis-castro-estudiantes-la-plata-1865",
+      "gaston-benedetti-estudiantes-la-plata-1865",
+      "tiago-palacios-estudiantes-la-plata-1865",
+      "guido-carrillo-estudiantes-la-plata-1865",
+      "joaquin-tobio-burgos-estudiantes-la-plata-1865",
+      "fabricio-iacovich-estudiantes-la-plata-1865",
+      "eric-meza-estudiantes-la-plata-1865",
+      "tomas-palacios-internazionale-milano-1865",
+      "jose-sosa-1985",
+      "miguel-monsalve-gremio-porto-alegre-1865",
+      "jalil-elias-estudiantes-la-plata-1865",
+      "bautista-kociubinski-estudiantes-la-plata-1865",
+      "edwuin-cetre-estudiantes-la-plata-1865",
+      "adolfo-gaich-estudiantes-la-plata-1865",
+      "lucas-alario-1992",
+      "fabricio-perez-estudiantes-la-plata-1865",
+      "joaquin-correa-1994"
+    ],
+    "notes": "R-367: men printed in the XI or on the bench of the club's 2026 final, press-20261128-copa-libertadores-2026-final-palmeiras-estudiantes (XI and substitutes); calendar-year season 2026; not a full club squad."
   }
 ]

@@ -707,6 +707,8 @@ public class FriendlyArranger {
             if (other != null) {
                 other.getScheduledMatches().remove(friendly);
             }
+            // FIN-OD (D31): tickets already sold for it are handed back
+            com.rndmodgames.futtoboru.engine.finances.GateRefund.refund(friendly, club, other);
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Friendly " + friendly.getId() + " on " + day
                     + " called off: a competition match that day"
                     + (friendly.getExhibition() != null ? " (the lamp firm keeps the deposit)" : ""));

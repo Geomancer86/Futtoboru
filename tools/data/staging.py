@@ -37,7 +37,7 @@ import assign_ids  # noqa: E402
 import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
-LIST_FILES = ["clubs.json", "grounds.json", "people.json", "era/events.json"]
+LIST_FILES = ["clubs.json", "grounds.json", "people.json", "era/events.json", "competitions.json"]
 LINK_FILES = ["institutions.json", "club_links.json"]  # DATA-INST: new kinds; core has none yet, so only additions
 TEXT_FILE = "text/en/history.json"
 PLACE_KINDS = {"city", "town", "village", "district"}

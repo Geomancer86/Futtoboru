@@ -188,6 +188,8 @@ public final class Postponements {
         if (match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {
             home.getScheduledMatches().remove(match);
             away.getScheduledMatches().remove(match);
+            // FIN-OD (D31): a friendly called off is not played again: its takings are handed back
+            com.rndmodgames.futtoboru.engine.finances.GateRefund.refund(match, home, away);
             return new Postponed(match, callOff, today, null);
         }
         LocalDate day = match.getMatchType() == Match.LEAGUE_MATCH ? leagueDate(game, match, today)

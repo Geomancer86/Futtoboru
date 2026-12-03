@@ -118,6 +118,19 @@ public final class MatchStats {
     }
 
     /**
+     * ECS-INJ: the saved stats {@code saved} with the men hurt of each side set to {@code home} / {@code away} (the
+     * match's list of men hurt, so the stats and the list agree); {@code saved} as it is when it does not decode.
+     */
+    public static String withInjuries(String saved, int home, int away) {
+        MatchStats s = decode(saved);
+        if (s == null) {
+            return saved;
+        }
+        s.set(Row.INJURIES, home, away);
+        return s.encode();
+    }
+
+    /**
      * @return the stats of a saved form ({@code T2:}, or the older {@code T1:} whose missing rows stay unknown), null
      *         when it is not one this version reads
      */
