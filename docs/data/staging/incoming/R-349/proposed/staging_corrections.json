@@ -1,0 +1,2714 @@
+[
+  {
+    "kind": "person",
+    "id": "nahuel-losada-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-04-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nahuel_Losada",
+      "https://www.wikidata.org/wiki/Q26996198"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q26996198 prints the birth date 1993-04-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "nahuel-losada-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nahuel_Losada",
+      "https://www.wikidata.org/wiki/Q26996198"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gonzalo-perez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_P%C3%A9rez_(footballer)",
+      "https://www.wikidata.org/wiki/Q98569701"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q98569701 prints the birth date 2001-01-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gonzalo-perez-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "uruguay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_P%C3%A9rez_(footballer)",
+      "https://www.wikidata.org/wiki/Q98569701"
+    ],
+    "notes": "R-349: Wikidata Q98569701: country for sport (P1532) Uruguay; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "gonzalo-perez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_P%C3%A9rez_(footballer)",
+      "https://www.wikidata.org/wiki/Q98569701"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "sasha-marcich-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sasha_Marcich",
+      "https://www.wikidata.org/wiki/Q118189174"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q118189174 prints the birth date 1998-05-29 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "sasha-marcich-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sasha_Marcich",
+      "https://www.wikidata.org/wiki/Q118189174"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-medina-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-10-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Medina_(footballer,_born_2006)",
+      "https://www.wikidata.org/wiki/Q132673497"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q132673497 prints the birth date 2006-10-24 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-medina-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Medina_(footballer,_born_2006)",
+      "https://www.wikidata.org/wiki/Q132673497"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-cardozo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-05-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cardozo_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q28058690"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q28058690 prints the birth date 1997-05-30 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-cardozo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cardozo_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q28058690"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "ramiro-carrera-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-10-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramiro_Carrera",
+      "https://www.wikidata.org/wiki/Q15918650"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q15918650 prints the birth date 1993-10-24 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ramiro-carrera-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramiro_Carrera",
+      "https://www.wikidata.org/wiki/Q15918650"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "lautaro-morales-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-12-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lautaro_Morales",
+      "https://www.wikidata.org/wiki/Q101132565"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q101132565 prints the birth date 1999-12-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lautaro-morales-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lautaro_Morales",
+      "https://www.wikidata.org/wiki/Q101132565"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "ezequiel-munoz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-10-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ezequiel_Mu%C3%B1oz",
+      "https://www.wikidata.org/wiki/Q923903"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q923903 prints the birth date 1990-10-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ezequiel-munoz-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ezequiel_Mu%C3%B1oz",
+      "https://www.wikidata.org/wiki/Q923903"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "nicolas-morgantini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-09-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Morgantini",
+      "https://www.wikidata.org/wiki/Q20687247"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q20687247 prints the birth date 1994-09-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "nicolas-morgantini-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Morgantini",
+      "https://www.wikidata.org/wiki/Q20687247"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "armando-mendez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Armando_M%C3%A9ndez",
+      "https://www.wikidata.org/wiki/Q88094634"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q88094634 prints the birth date 1996-03-31 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "armando-mendez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Armando_M%C3%A9ndez",
+      "https://www.wikidata.org/wiki/Q88094634"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-dejesus-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-04-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_Dejes%C3%BAs",
+      "https://www.wikidata.org/wiki/Q124837380"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q124837380 prints the birth date 2001-04-21 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-dejesus-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "paraguay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_Dejes%C3%BAs",
+      "https://www.wikidata.org/wiki/Q124837380"
+    ],
+    "notes": "R-349: Wikidata Q124837380: country for sport (P1532) Paraguay; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-dejesus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_Dejes%C3%BAs",
+      "https://www.wikidata.org/wiki/Q124837380"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "franco-watson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-07-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Watson",
+      "https://www.wikidata.org/wiki/Q117327769"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q117327769 prints the birth date 2002-07-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "franco-watson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Watson",
+      "https://www.wikidata.org/wiki/Q117327769"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "juan-ramirez-lanus-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-05-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Ram%C3%ADrez_(footballer,_born_1993)",
+      "https://www.wikidata.org/wiki/Q3810829"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q3810829 prints the birth date 1993-05-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "juan-ramirez-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Ram%C3%ADrez_(footballer,_born_1993)",
+      "https://www.wikidata.org/wiki/Q3810829"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "walter-bou-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1993-08-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Bou",
+      "https://www.wikidata.org/wiki/Q19362957"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q19362957 prints the birth date 1993-08-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "walter-bou-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Bou",
+      "https://www.wikidata.org/wiki/Q19362957"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "alexis-canelo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-02-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexis_Canelo",
+      "https://www.wikidata.org/wiki/Q21938001"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q21938001 prints the birth date 1992-02-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "alexis-canelo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexis_Canelo",
+      "https://www.wikidata.org/wiki/Q21938001"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "dylan-aquino-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-06-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dylan_Aquino",
+      "https://www.wikidata.org/wiki/Q128544639"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q128544639 prints the birth date 2005-06-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "dylan-aquino-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dylan_Aquino",
+      "https://www.wikidata.org/wiki/Q128544639"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "tomas-guidara-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1996-03-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Guidara",
+      "https://www.wikidata.org/wiki/Q45091204"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q45091204 prints the birth date 1996-03-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tomas-guidara-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Guidara",
+      "https://www.wikidata.org/wiki/Q45091204"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "franco-petroli-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1998-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Petroli",
+      "https://www.wikidata.org/wiki/Q19333417"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q19333417 prints the birth date 1998-06-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "franco-petroli-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Petroli",
+      "https://www.wikidata.org/wiki/Q19333417"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "matias-sepulveda-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1999-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Sep%C3%BAlveda",
+      "https://www.wikidata.org/wiki/Q27786411"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q27786411 prints the birth date 1999-03-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "matias-sepulveda-club-atletico-lanus-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "chile",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Sep%C3%BAlveda",
+      "https://www.wikidata.org/wiki/Q27786411"
+    ],
+    "notes": "R-349: Wikidata Q27786411: country for sport (P1532) Chile; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "matias-sepulveda-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Sep%C3%BAlveda",
+      "https://www.wikidata.org/wiki/Q27786411"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-de-martis-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-06-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thom%C3%A1s_de_Martis",
+      "https://www.wikidata.org/wiki/Q135854952"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q135854952 prints the birth date 2008-06-26 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-de-martis-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thom%C3%A1s_de_Martis",
+      "https://www.wikidata.org/wiki/Q135854952"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-besozzi-club-atletico-lanus-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2003-01-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Besozzi",
+      "https://www.wikidata.org/wiki/Q103967738"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Copa Sudamericana final / 2026 Recopa Sudamericana on en.wikipedia; Wikidata Q103967738 prints the birth date 2003-01-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-besozzi-club-atletico-lanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Besozzi",
+      "https://www.wikidata.org/wiki/Q103967738"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "dyogo-alves-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-01-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dyogo_Alves",
+      "https://www.wikidata.org/wiki/Q136379066"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q136379066 prints the birth date 2004-01-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "dyogo-alves-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dyogo_Alves",
+      "https://www.wikidata.org/wiki/Q136379066"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "leo-ortiz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-01-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A9o_Ortiz",
+      "https://www.wikidata.org/wiki/Q55816003"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q55816003 prints the birth date 1996-01-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "leo-ortiz-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A9o_Ortiz",
+      "https://www.wikidata.org/wiki/Q55816003"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "cleiton-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2003-04-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cleiton_(footballer,_born_2003)",
+      "https://www.wikidata.org/wiki/Q110881805"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q110881805 prints the birth date 2003-04-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "cleiton-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cleiton_(footballer,_born_2003)",
+      "https://www.wikidata.org/wiki/Q110881805"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "joao-victor-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Victor_(footballer,_born_January_2007)",
+      "https://www.wikidata.org/wiki/Q131516105"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q131516105 prints the birth date 2007-01-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "joao-victor-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Victor_(footballer,_born_January_2007)",
+      "https://www.wikidata.org/wiki/Q131516105"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "erick-pulgar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-01-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erick_Pulgar",
+      "https://www.wikidata.org/wiki/Q16911636"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q16911636 prints the birth date 1994-01-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "erick-pulgar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erick_Pulgar",
+      "https://www.wikidata.org/wiki/Q16911636"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "allan-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1997-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q20916833"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q20916833 prints the birth date 1997-03-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "allan-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q20916833"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "evertton-araujo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evertton_Ara%C3%BAjo",
+      "https://www.wikidata.org/wiki/Q126365061"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q126365061 prints the birth date 2003-02-28 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "evertton-araujo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evertton_Ara%C3%BAjo",
+      "https://www.wikidata.org/wiki/Q126365061"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "luiz-araujo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-06-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Ara%C3%BAjo_(footballer)",
+      "https://www.wikidata.org/wiki/Q25175962"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q25175962 prints the birth date 1996-06-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "luiz-araujo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Ara%C3%BAjo_(footballer)",
+      "https://www.wikidata.org/wiki/Q25175962"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "everton-flamengo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-03-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_Soares",
+      "https://www.wikidata.org/wiki/Q17385902"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q17385902 prints the birth date 1996-03-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "everton-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_Soares",
+      "https://www.wikidata.org/wiki/Q17385902"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "everton-soares-clube-de-regatas-do-flamengo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1996-03-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_Soares",
+      "https://www.wikidata.org/wiki/Q17385902"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q17385902 prints the birth date 1996-03-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "everton-soares-clube-de-regatas-do-flamengo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_Soares",
+      "https://www.wikidata.org/wiki/Q17385902"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "juninho-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-11-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juninho_(footballer,_born_1996)",
+      "https://www.wikidata.org/wiki/Q50841898"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q50841898 prints the birth date 1996-11-21 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "juninho-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juninho_(footballer,_born_1996)",
+      "https://www.wikidata.org/wiki/Q50841898"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-henrique-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-12-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Henrique_(footballer,_born_1990)",
+      "https://www.wikidata.org/wiki/Q19956526"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q19956526 prints the birth date 1990-12-30 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-henrique-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Henrique_(footballer,_born_1990)",
+      "https://www.wikidata.org/wiki/Q19956526"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "michael-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-03-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_(footballer,_born_March_1996)",
+      "https://www.wikidata.org/wiki/Q60048692"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q60048692 prints the birth date 1996-03-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "michael-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_(footballer,_born_March_1996)",
+      "https://www.wikidata.org/wiki/Q60048692"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "wallace-yan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_Yan",
+      "https://www.wikidata.org/wiki/Q130635636"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 CR Flamengo season on en.wikipedia; Wikidata Q130635636 prints the birth date 2005-02-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "wallace-yan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_Yan",
+      "https://www.wikidata.org/wiki/Q130635636"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "cassiano-kiala-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2009-01-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cassiano_Kiala",
+      "https://www.wikidata.org/wiki/Q134462732"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q134462732 prints the birth date 2009-01-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "cassiano-kiala-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cassiano_Kiala",
+      "https://www.wikidata.org/wiki/Q134462732"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "bastian-assomo-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2010-01-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bastian_Assomo",
+      "https://www.wikidata.org/wiki/Q139562854"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q139562854 prints the birth date 2010-01-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bastian-assomo-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bastian_Assomo",
+      "https://www.wikidata.org/wiki/Q139562854"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "deniz-ofli-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deniz_Ofli",
+      "https://www.wikidata.org/wiki/Q137435615"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q137435615 prints the birth date 2007-03-29 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "deniz-ofli-fc-bayern-muenchen-1865",
+    "field": "country",
+    "old": "germany",
+    "new": "turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deniz_Ofli",
+      "https://www.wikidata.org/wiki/Q137435615"
+    ],
+    "notes": "R-349: Wikidata Q137435615: country for sport (P1532) Turkey; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "deniz-ofli-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deniz_Ofli",
+      "https://www.wikidata.org/wiki/Q137435615"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "jannis-bartl-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2006-06-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jannis_B%C3%A4rtl",
+      "https://www.wikidata.org/wiki/Q137509520"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q137509520 prints the birth date 2006-06-24 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "jannis-bartl-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jannis_B%C3%A4rtl",
+      "https://www.wikidata.org/wiki/Q137509520"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "wisdom-mike-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-09-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wisdom_Mike",
+      "https://www.wikidata.org/wiki/Q132171805"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q132171805 prints the birth date 2008-09-24 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "wisdom-mike-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wisdom_Mike",
+      "https://www.wikidata.org/wiki/Q132171805"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "leonard-prescott-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2009-09-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonard_Prescott",
+      "https://www.wikidata.org/wiki/Q137716242"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q137716242 prints the birth date 2009-09-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "leonard-prescott-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonard_Prescott",
+      "https://www.wikidata.org/wiki/Q137716242"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "erblin-osmani-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2009-05-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erblin_Osmani",
+      "https://www.wikidata.org/wiki/Q138752701"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q138752701 prints the birth date 2009-05-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "erblin-osmani-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erblin_Osmani",
+      "https://www.wikidata.org/wiki/Q138752701"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "jonas-urbig-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2003-08-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonas_Urbig",
+      "https://www.wikidata.org/wiki/Q116752839"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q116752839 prints the birth date 2003-08-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "jonas-urbig-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonas_Urbig",
+      "https://www.wikidata.org/wiki/Q116752839"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "vincent-manuba-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2005-07-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincent_Manuba",
+      "https://www.wikidata.org/wiki/Q121878164"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q121878164 prints the birth date 2005-07-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "vincent-manuba-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincent_Manuba",
+      "https://www.wikidata.org/wiki/Q121878164"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "filip-pavic-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2010-01-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filip_Pavi%C4%87",
+      "https://www.wikidata.org/wiki/Q137435622"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q137435622 prints the birth date 2010-01-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "filip-pavic-fc-bayern-muenchen-1865",
+    "field": "country",
+    "old": "germany",
+    "new": "croatia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filip_Pavi%C4%87",
+      "https://www.wikidata.org/wiki/Q137435622"
+    ],
+    "notes": "R-349: Wikidata Q137435622: single citizenship (P27) Croatia; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "filip-pavic-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filip_Pavi%C4%87",
+      "https://www.wikidata.org/wiki/Q137435622"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "david-santos-daiber-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Santos_Daiber",
+      "https://www.wikidata.org/wiki/Q134713602"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q134713602 prints the birth date 2007-01-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "david-santos-daiber-fc-bayern-muenchen-1865",
+    "field": "country",
+    "old": "germany",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Santos_Daiber",
+      "https://www.wikidata.org/wiki/Q134713602"
+    ],
+    "notes": "R-349: Wikidata Q134713602: country for sport (P1532) Portugal; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "david-santos-daiber-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Santos_Daiber",
+      "https://www.wikidata.org/wiki/Q134713602"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "leon-klanac-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-03-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Klanac",
+      "https://www.wikidata.org/wiki/Q134926727"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q134926727 prints the birth date 2007-03-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "leon-klanac-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Klanac",
+      "https://www.wikidata.org/wiki/Q134926727"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "maycon-cardozo-fc-bayern-muenchen-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-10-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maycon_Cardozo",
+      "https://www.wikidata.org/wiki/Q135728711"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Bayern Munich season on en.wikipedia; Wikidata Q135728711 prints the birth date 2008-10-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "maycon-cardozo-fc-bayern-muenchen-1865",
+    "field": "country",
+    "old": "germany",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maycon_Cardozo",
+      "https://www.wikidata.org/wiki/Q135728711"
+    ],
+    "notes": "R-349: Wikidata Q135728711: single citizenship (P27) Brazil; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "maycon-cardozo-fc-bayern-muenchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maycon_Cardozo",
+      "https://www.wikidata.org/wiki/Q135728711"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "william-gomes-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2006-03-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gomes",
+      "https://www.wikidata.org/wiki/Q124055329"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q124055329 prints the birth date 2006-03-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "william-gomes-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gomes",
+      "https://www.wikidata.org/wiki/Q124055329"
+    ],
+    "notes": "R-349: Wikidata Q124055329: country for sport (P1532) Brazil; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "william-gomes-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gomes",
+      "https://www.wikidata.org/wiki/Q124055329"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "victor-froholdt-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2006-02-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Froholdt",
+      "https://www.wikidata.org/wiki/Q123349034"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q123349034 prints the birth date 2006-02-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "victor-froholdt-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Froholdt",
+      "https://www.wikidata.org/wiki/Q123349034"
+    ],
+    "notes": "R-349: Wikidata Q123349034: country for sport (P1532) Denmark; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "victor-froholdt-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Froholdt",
+      "https://www.wikidata.org/wiki/Q123349034"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gabri-veiga-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2002-05-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabri_Veiga",
+      "https://www.wikidata.org/wiki/Q99485150"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q99485150 prints the birth date 2002-05-27 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gabri-veiga-al-ahli-saudi-fc-1865",
+    "field": "country",
+    "old": "saudi-arabia",
+    "new": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabri_Veiga",
+      "https://www.wikidata.org/wiki/Q99485150"
+    ],
+    "notes": "R-349: Wikidata Q99485150: country for sport (P1532) Spain; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "gabri-veiga-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabri_Veiga",
+      "https://www.wikidata.org/wiki/Q99485150"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "pablo-rosario-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1997-01-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pablo_Rosario",
+      "https://www.wikidata.org/wiki/Q20972416"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q20972416 prints the birth date 1997-01-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "pablo-rosario-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pablo_Rosario",
+      "https://www.wikidata.org/wiki/Q20972416"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "claudio-ramos-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1991-11-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cl%C3%A1udio_Ramos_(footballer)",
+      "https://www.wikidata.org/wiki/Q5137255"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q5137255 prints the birth date 1991-11-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "claudio-ramos-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cl%C3%A1udio_Ramos_(footballer)",
+      "https://www.wikidata.org/wiki/Q5137255"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "nehuen-perez-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2000-06-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nehu%C3%A9n_P%C3%A9rez",
+      "https://www.wikidata.org/wiki/Q58754676"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q58754676 prints the birth date 2000-06-24 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "nehuen-perez-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "argentina",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nehu%C3%A9n_P%C3%A9rez",
+      "https://www.wikidata.org/wiki/Q58754676"
+    ],
+    "notes": "R-349: Wikidata Q58754676: country for sport (P1532) Argentina; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "nehuen-perez-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nehu%C3%A9n_P%C3%A9rez",
+      "https://www.wikidata.org/wiki/Q58754676"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "dominik-prpic-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-05-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dominik_Prpi%C4%87",
+      "https://www.wikidata.org/wiki/Q116762661"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q116762661 prints the birth date 2004-05-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "dominik-prpic-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "croatia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dominik_Prpi%C4%87",
+      "https://www.wikidata.org/wiki/Q116762661"
+    ],
+    "notes": "R-349: Wikidata Q116762661: country for sport (P1532) Croatia; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "dominik-prpic-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dominik_Prpi%C4%87",
+      "https://www.wikidata.org/wiki/Q116762661"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "alan-varela-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2001-07-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Varela",
+      "https://www.wikidata.org/wiki/Q104375627"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q104375627 prints the birth date 2001-07-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "alan-varela-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "argentina",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Varela",
+      "https://www.wikidata.org/wiki/Q104375627"
+    ],
+    "notes": "R-349: Wikidata Q104375627: country for sport (P1532) Argentina; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "alan-varela-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Varela",
+      "https://www.wikidata.org/wiki/Q104375627"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "joao-costa-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1996-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Costa_(footballer,_born_1996)",
+      "https://www.wikidata.org/wiki/Q21621085"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q21621085 prints the birth date 1996-02-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "joao-costa-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Costa_(footballer,_born_1996)",
+      "https://www.wikidata.org/wiki/Q21621085"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-05-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q111936083 prints the birth date 2004-05-21 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "diogo-fernandes-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2005-02-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diogo_Fernandes_(Portuguese_footballer)",
+      "https://www.wikidata.org/wiki/Q137673249"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q137673249 prints the birth date 2005-02-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "diogo-fernandes-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diogo_Fernandes_(Portuguese_footballer)",
+      "https://www.wikidata.org/wiki/Q137673249"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "tiago-silva-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-07-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Silva_(footballer,_born_2007)",
+      "https://www.wikidata.org/wiki/Q139940162"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q139940162 prints the birth date 2007-07-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tiago-silva-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Silva_(footballer,_born_2007)",
+      "https://www.wikidata.org/wiki/Q139940162"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "bernardo-lima-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernardo_Lima",
+      "https://www.wikidata.org/wiki/Q134612249"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q134612249 prints the birth date 2008-03-26 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bernardo-lima-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernardo_Lima",
+      "https://www.wikidata.org/wiki/Q134612249"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "francisco-moura-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1999-08-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Moura",
+      "https://www.wikidata.org/wiki/Q56308263"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q56308263 prints the birth date 1999-08-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "francisco-moura-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Moura",
+      "https://www.wikidata.org/wiki/Q56308263"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "yann-karamoh-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1998-07-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Karamoh",
+      "https://www.wikidata.org/wiki/Q23902246"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q23902246 prints the birth date 1998-07-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "yann-karamoh-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Karamoh",
+      "https://www.wikidata.org/wiki/Q23902246"
+    ],
+    "notes": "R-349: Wikidata Q23902246: country for sport (P1532) France; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "yann-karamoh-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Karamoh",
+      "https://www.wikidata.org/wiki/Q23902246"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "oskar-pietuszewski-futebol-clube-do-porto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-05-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oskar_Pietuszewski",
+      "https://www.wikidata.org/wiki/Q131520969"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 FC Porto season on en.wikipedia; Wikidata Q131520969 prints the birth date 2008-05-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "oskar-pietuszewski-futebol-clube-do-porto-1865",
+    "field": "country",
+    "old": "portugal",
+    "new": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oskar_Pietuszewski",
+      "https://www.wikidata.org/wiki/Q131520969"
+    ],
+    "notes": "R-349: Wikidata Q131520969: country for sport (P1532) Poland; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "oskar-pietuszewski-futebol-clube-do-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oskar_Pietuszewski",
+      "https://www.wikidata.org/wiki/Q131520969"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "carlos-miguel-palmeiras-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-10-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Miguel_(footballer,_born_1998)",
+      "https://www.wikidata.org/wiki/Q115518500"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q115518500 prints the birth date 1998-10-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "carlos-miguel-palmeiras-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Miguel_(footballer,_born_1998)",
+      "https://www.wikidata.org/wiki/Q115518500"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-giay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Giay",
+      "https://www.wikidata.org/wiki/Q112854266"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q112854266 prints the birth date 2004-01-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-giay-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "argentina",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Giay",
+      "https://www.wikidata.org/wiki/Q112854266"
+    ],
+    "notes": "R-349: Wikidata Q112854266: country for sport (P1532) Argentina; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-giay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Giay",
+      "https://www.wikidata.org/wiki/Q112854266"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "anibal-moreno-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-05-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/An%C3%ADbal_Moreno",
+      "https://www.wikidata.org/wiki/Q60842143"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q60842143 prints the birth date 1999-05-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "anibal-moreno-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "argentina",
+    "sources": [
+      "https://en.wikipedia.org/wiki/An%C3%ADbal_Moreno",
+      "https://www.wikidata.org/wiki/Q60842143"
+    ],
+    "notes": "R-349: Wikidata Q60842143: country for sport (P1532) Argentina; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "anibal-moreno-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/An%C3%ADbal_Moreno",
+      "https://www.wikidata.org/wiki/Q60842143"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "jefte-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-12-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jeft%C3%A9",
+      "https://www.wikidata.org/wiki/Q123463461"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q123463461 prints the birth date 2003-12-21 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "jefte-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jeft%C3%A9",
+      "https://www.wikidata.org/wiki/Q123463461"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-rodrigues-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q48851846"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q48851846 prints the birth date 1997-03-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-rodrigues-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Rodrigues_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q48851846"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-lomba-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1986-12-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_Lomba",
+      "https://www.wikidata.org/wiki/Q6756582"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q6756582 prints the birth date 1986-12-18 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-lomba-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_Lomba",
+      "https://www.wikidata.org/wiki/Q6756582"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "murilo-palmeiras-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-03-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Murilo_Cerqueira",
+      "https://www.wikidata.org/wiki/Q32984822"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q32984822 prints the birth date 1997-03-27 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "murilo-palmeiras-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Murilo_Cerqueira",
+      "https://www.wikidata.org/wiki/Q32984822"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-evangelista-palestra-italia-sao-paulo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1995-02-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Evangelista",
+      "https://www.wikidata.org/wiki/Q14755607"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q14755607 prints the birth date 1995-02-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-evangelista-palestra-italia-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Evangelista",
+      "https://www.wikidata.org/wiki/Q14755607"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "luighi-palestra-italia-sao-paulo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2006-04-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luighi",
+      "https://www.wikidata.org/wiki/Q123440263"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q123440263 prints the birth date 2006-04-30 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "luighi-palestra-italia-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luighi",
+      "https://www.wikidata.org/wiki/Q123440263"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "benedetti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-06-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Benedetti",
+      "https://www.wikidata.org/wiki/Q132173087"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 SE Palmeiras season on en.wikipedia; Wikidata Q132173087 prints the birth date 2006-06-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "benedetti-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Benedetti",
+      "https://www.wikidata.org/wiki/Q132173087"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "yarek-gasiorowski-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2005-01-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yarek_Gasiorowski",
+      "https://www.wikidata.org/wiki/Q114270349"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q114270349 prints the birth date 2005-01-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "yarek-gasiorowski-psv-eindhoven-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yarek_Gasiorowski",
+      "https://www.wikidata.org/wiki/Q114270349"
+    ],
+    "notes": "R-349: Wikidata Q114270349: country for sport (P1532) Spain; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "yarek-gasiorowski-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yarek_Gasiorowski",
+      "https://www.wikidata.org/wiki/Q114270349"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "ruben-van-bommel-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-08-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruben_van_Bommel",
+      "https://www.wikidata.org/wiki/Q113472436"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q113472436 prints the birth date 2004-08-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ruben-van-bommel-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruben_van_Bommel",
+      "https://www.wikidata.org/wiki/Q113472436"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "couhaib-driouech-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2002-04-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Couhaib_Driouech",
+      "https://www.wikidata.org/wiki/Q99485151"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q99485151 prints the birth date 2002-04-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "couhaib-driouech-psv-eindhoven-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "morocco",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Couhaib_Driouech",
+      "https://www.wikidata.org/wiki/Q99485151"
+    ],
+    "notes": "R-349: Wikidata Q99485151: country for sport (P1532) Morocco; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "couhaib-driouech-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Couhaib_Driouech",
+      "https://www.wikidata.org/wiki/Q99485151"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "mauro-junior-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1999-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauro_J%C3%BAnior",
+      "https://www.wikidata.org/wiki/Q30185287"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q30185287 prints the birth date 1999-05-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mauro-junior-psv-eindhoven-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauro_J%C3%BAnior",
+      "https://www.wikidata.org/wiki/Q30185287"
+    ],
+    "notes": "R-349: Wikidata Q30185287: country for sport (P1532) Brazil; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "mauro-junior-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauro_J%C3%BAnior",
+      "https://www.wikidata.org/wiki/Q30185287"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "myron-boadu-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2001-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Myron_Boadu",
+      "https://www.wikidata.org/wiki/Q38223926"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q38223926 prints the birth date 2001-01-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "myron-boadu-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Myron_Boadu",
+      "https://www.wikidata.org/wiki/Q38223926"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "niek-schiks-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-02-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niek_Schiks",
+      "https://www.wikidata.org/wiki/Q116052666"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q116052666 prints the birth date 2004-02-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "niek-schiks-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niek_Schiks",
+      "https://www.wikidata.org/wiki/Q116052666"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "kiliann-sildillia-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2002-05-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiliann_Sildillia",
+      "https://www.wikidata.org/wiki/Q108077699"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q108077699 prints the birth date 2002-05-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kiliann-sildillia-psv-eindhoven-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiliann_Sildillia",
+      "https://www.wikidata.org/wiki/Q108077699"
+    ],
+    "notes": "R-349: Wikidata Q108077699: country for sport (P1532) France; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "kiliann-sildillia-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiliann_Sildillia",
+      "https://www.wikidata.org/wiki/Q108077699"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "noah-fernandez-psv-eindhoven-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2008-01-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noah_Fernandez",
+      "https://www.wikidata.org/wiki/Q135811161"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025%E2%80%9326 PSV Eindhoven season on en.wikipedia; Wikidata Q135811161 prints the birth date 2008-01-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "noah-fernandez-psv-eindhoven-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noah_Fernandez",
+      "https://www.wikidata.org/wiki/Q135811161"
+    ],
+    "notes": "R-349: Wikidata Q135811161: country for sport (P1532) Belgium; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "noah-fernandez-psv-eindhoven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noah_Fernandez",
+      "https://www.wikidata.org/wiki/Q135811161"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-garcia-basso-racing-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Garc%C3%ADa_Basso",
+      "https://www.wikidata.org/wiki/Q8191985"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q8191985 prints the birth date 1992-03-26 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-garcia-basso-racing-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Garc%C3%ADa_Basso",
+      "https://www.wikidata.org/wiki/Q8191985"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "juan-nardoni-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-07-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Nardoni",
+      "https://www.wikidata.org/wiki/Q66929490"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q66929490 prints the birth date 2002-07-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "juan-nardoni-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Nardoni",
+      "https://www.wikidata.org/wiki/Q66929490"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "maximiliano-salas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-12-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maximiliano_Salas",
+      "https://www.wikidata.org/wiki/Q23011966"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q23011966 prints the birth date 1997-12-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "maximiliano-salas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maximiliano_Salas",
+      "https://www.wikidata.org/wiki/Q23011966"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "adrian-martinez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-07-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adri%C3%A1n_Mart%C3%ADnez_(footballer,_born_July_1992)",
+      "https://www.wikidata.org/wiki/Q62064989"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q62064989 prints the birth date 1992-07-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "adrian-martinez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adri%C3%A1n_Mart%C3%ADnez_(footballer,_born_July_1992)",
+      "https://www.wikidata.org/wiki/Q62064989"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-sosa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-05-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Sosa",
+      "https://www.wikidata.org/wiki/Q56378908"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q56378908 prints the birth date 1999-05-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-sosa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Sosa",
+      "https://www.wikidata.org/wiki/Q56378908"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gaston-martirena-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-01-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gast%C3%B3n_Martirena",
+      "https://www.wikidata.org/wiki/Q109225751"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q109225751 prints the birth date 2000-01-05 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gaston-martirena-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "uruguay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gast%C3%B3n_Martirena",
+      "https://www.wikidata.org/wiki/Q109225751"
+    ],
+    "notes": "R-349: Wikidata Q109225751: country for sport (P1532) Uruguay; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "gaston-martirena-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gast%C3%B3n_Martirena",
+      "https://www.wikidata.org/wiki/Q109225751"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-rodriguez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-02-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Rodr%C3%ADguez_(footballer,_born_2002)",
+      "https://www.wikidata.org/wiki/Q116937501"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q116937501 prints the birth date 2002-02-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-rodriguez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Rodr%C3%ADguez_(footballer,_born_2002)",
+      "https://www.wikidata.org/wiki/Q116937501"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "german-conti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germ%C3%A1n_Conti",
+      "https://www.wikidata.org/wiki/Q16298483"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q16298483 prints the birth date 1994-06-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "german-conti-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germ%C3%A1n_Conti",
+      "https://www.wikidata.org/wiki/Q16298483"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-arias-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1987-09-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Arias_(footballer)",
+      "https://www.wikidata.org/wiki/Q28005145"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q28005145 prints the birth date 1987-09-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-arias-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "chile",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Arias_(footballer)",
+      "https://www.wikidata.org/wiki/Q28005145"
+    ],
+    "notes": "R-349: Wikidata Q28005145: country for sport (P1532) Chile; the staged country was the club's country (nationality not read)."
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-arias-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Arias_(footballer)",
+      "https://www.wikidata.org/wiki/Q28005145"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "nazareno-colombo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-03-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nazareno_Colombo",
+      "https://www.wikidata.org/wiki/Q65786123"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q65786123 prints the birth date 1999-03-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "nazareno-colombo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nazareno_Colombo",
+      "https://www.wikidata.org/wiki/Q65786123"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "facundo-cambeses-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-04-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Cambeses",
+      "https://www.wikidata.org/wiki/Q30881099"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q30881099 prints the birth date 1997-04-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "facundo-cambeses-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Cambeses",
+      "https://www.wikidata.org/wiki/Q30881099"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-rojas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-06-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q26263573"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q26263573 prints the birth date 1997-06-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-rojas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Rojas_(footballer,_born_1997)",
+      "https://www.wikidata.org/wiki/Q26263573"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-solari-racing-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-01-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Solari_(footballer,_born_1998)",
+      "https://www.wikidata.org/wiki/Q116973009"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q116973009 prints the birth date 1998-01-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-solari-racing-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Solari_(footballer,_born_1998)",
+      "https://www.wikidata.org/wiki/Q116973009"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-almendra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-02-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Almendra",
+      "https://www.wikidata.org/wiki/Q47157434"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q47157434 prints the birth date 2000-02-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "agustin-almendra-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Almendra",
+      "https://www.wikidata.org/wiki/Q47157434"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "facundo-mura-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-03-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Mura",
+      "https://www.wikidata.org/wiki/Q60842138"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q60842138 prints the birth date 1999-03-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "facundo-mura-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facundo_Mura",
+      "https://www.wikidata.org/wiki/Q60842138"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-quiros-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-03-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Quir%C3%B3s",
+      "https://www.wikidata.org/wiki/Q116212761"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q116212761 prints the birth date 2003-03-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "santiago-quiros-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Quir%C3%B3s",
+      "https://www.wikidata.org/wiki/Q116212761"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "gonzalo-escudero-racing-club-avellaneda-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2007-04-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_Escudero_(footballer)",
+      "https://www.wikidata.org/wiki/Q119463587"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q119463587 prints the birth date 2007-04-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gonzalo-escudero-racing-club-avellaneda-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_Escudero_(footballer)",
+      "https://www.wikidata.org/wiki/Q119463587"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "fabian-sanchez-racing-club-avellaneda-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2001-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabi%C3%A1n_S%C3%A1nchez_(footballer,_born_2001)",
+      "https://www.wikidata.org/wiki/Q102155276"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q102155276 prints the birth date 2001-08-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "fabian-sanchez-racing-club-avellaneda-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabi%C3%A1n_S%C3%A1nchez_(footballer,_born_2001)",
+      "https://www.wikidata.org/wiki/Q102155276"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  },
+  {
+    "kind": "person",
+    "id": "adrian-balboa-racing-club-avellaneda-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1994-01-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adri%C3%A1n_Balboa",
+      "https://www.wikidata.org/wiki/Q16149950"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 Racing Club de Avellaneda season on en.wikipedia; Wikidata Q16149950 prints the birth date 1994-01-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "adrian-balboa-racing-club-avellaneda-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adri%C3%A1n_Balboa",
+      "https://www.wikidata.org/wiki/Q16149950"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page."
+  }
+]
