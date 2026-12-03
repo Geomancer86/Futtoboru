@@ -1,0 +1,38 @@
+[
+ {
+  "keep": "tommy-mccairns-1873",
+  "drop": "thomas-mccairns-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tommy_McCairns"
+  ],
+  "notes": "R-429: one man. Both ids cite the Wikipedia article Tommy_McCairns (full name Thomas McCairns, born 22 Dec 1873 Dinsdale; Grimsby Town 1893-1898); the -1865 id is the Ironopolis club-article spelling with the placeholder year."
+ },
+ {
+  "keep": "jack-l-jones-1869",
+  "drop": "jack-jones-1869",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
+  ],
+  "notes": "R-429: one man. Both ids cite the Wikipedia article for John Leonard Jones (born 1869 Rhuddlan; Grimsby Town 1893-1894, 28 league apps, ever-present after Sep 1893 debut)."
+ },
+ {
+  "keep": "eric-regan-1865",
+  "drop": "eric-regan-ardwick-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eric_Regan_(footballer)"
+  ],
+  "notes": "R-429: one man. The Wikipedia article for Eric J. Regan (half-back) lists Ardwick 1893-94 (21 league apps) and Burslem Port Vale 1894-95 (5 apps); no birth date printed, 1865 stays the placeholder year."
+ },
+ {
+  "keep": "bernard-pumfrey-1873",
+  "drop": "bernard-pumfrey-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
+  ],
+  "notes": "R-429: one man. Both ids cite the Wikipedia article Bernard_Pumfrey (born May 1873; Small Heath full back 1892-94, Gainsborough Trinity 1894-1901); the Small Heath 1893-94 page prints him once."
+ }
+]

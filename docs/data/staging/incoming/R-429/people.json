@@ -1,0 +1,50 @@
+[
+ {
+  "id": "john-whitehead-everton-1865",
+  "firstName": "John",
+  "lastName": "Whitehead",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+  ],
+  "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (2 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+ },
+ {
+  "id": "jack-walker-everton-1865",
+  "firstName": "Jack",
+  "lastName": "Walker",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+  ],
+  "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (3 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+ },
+ {
+  "id": "harry-reay-everton-1865",
+  "firstName": "Harry",
+  "lastName": "Reay",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season"
+  ],
+  "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (1 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality not printed: club country used. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+ },
+ {
+  "id": "alex-sands-burslem-port-vale-1865",
+  "firstName": "Alex",
+  "lastName": "Sands",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+  ],
+  "notes": "R-429: named in the squad table of the Wikipedia 1893-94 season page of this club (1 apps in all competitions as printed); no birth source found, 1865 is a placeholder year (Burnley precedent). Nationality printed on the page. Club-suffixed id: same-name men staged at other clubs are not shown to be the same man."
+ }
+]
