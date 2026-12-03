@@ -52,6 +52,7 @@ turf
 gatemen
 discipline
 drink.habits
+constitution
 drink.rumours
 fa-commission
 unrest

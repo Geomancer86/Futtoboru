@@ -256,6 +256,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(spirits),
                 com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
+        addMakeupRows(infoTable);
         addWordRows(infoTable);
 
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
@@ -495,6 +496,28 @@ public class PlayerDetailScreenTable extends VisTable {
      * a few matches. Each asks first (nothing changes until yes); one word a week; his promises are listed under it
      * (the minute book).
      */
+    /** VH-3a: the words the club's judges hold on his constitution and temper (never a number; unknown until seen enough). */
+    private void addMakeupRows(VisTable infoTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        boolean known = com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown.known(save, currentPlayer);
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_constitution"))).left().width(UiTheme.size("col.label"));
+        if (known) {
+            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.injuries.Constitution.wordKey(currentPlayer)),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(
+                            com.rndmodgames.futtoboru.engine.injuries.Constitution.stars(currentPlayer)),
+                    null, false)).left();
+        } else {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        }
+        infoTable.row();
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_temper"))).left().width(UiTheme.size("col.label"));
+        infoTable.add(known ? new VisLabel(LanguageModLoader.getValue(
+                com.rndmodgames.futtoboru.engine.discipline.Temperament.wordKey(currentPlayer)))
+                : Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        infoTable.row();
+    }
+
     private void addWordRows(VisTable infoTable) {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;

@@ -223,13 +223,15 @@ public final class DisciplineCases {
     /** VH-5a: his chance of an offence over an average man's: the drink part of the weights moves with his habit. */
     static double habitScale(Map<String, Double> rules, Club club, Player p) {
         double other = 0;
+        double otherHis = 0;
         for (String k : KINDS) {
             if (!DRINK.equals(k)) {
                 other += rules.get("kind-" + k);
+                otherHis += rules.get("kind-" + k) * (hotKind(k) ? Temperament.offenceFactor(p) : 1.0);
             }
         }
         double drink = weight(rules, DRINK, club);
-        return (other + drink * DrinkHabits.factor(p)) / (other + drink);
+        return (otherHis + drink * DrinkHabits.factor(p)) / (other + drink);
     }
 
     private static String drawKind(RandomSource r, Map<String, Double> rules, Club club, Player p) {
@@ -249,7 +251,15 @@ public final class DisciplineCases {
 
     private static double weight(Map<String, Double> rules, String kind, Club club, Player p) {
         double w = weight(rules, kind, club);
+        if (hotKind(kind)) {
+            return w * Temperament.offenceFactor(p); // VH-3a: a hot head is late and insolent more often
+        }
         return DRINK.equals(kind) ? w * DrinkHabits.factor(p) : w;
+    }
+
+    /** VH-3a: the offences a man's temperament moves (lateness, insolence). */
+    static boolean hotKind(String kind) {
+        return LATE_TRAIN.equals(kind) || INSOLENCE.equals(kind);
     }
 
     private static double weight(Map<String, Double> rules, String kind, Club club) {
@@ -397,7 +407,7 @@ public final class DisciplineCases {
             }
             case LEAVE_OUT -> {
                 p.setSuspendedUntil(nextMatchDay(club, today));
-                Spirits.shift(p, rules.get("out-spirits"));
+                Spirits.shift(p, Temperament.swing(p, rules.get("out-spirits"))); // VH-3a
             }
             default -> Spirits.shift(p, rules.get("accept-gain"));
         }
@@ -475,6 +485,11 @@ public final class DisciplineCases {
         StringBuilder text = new StringBuilder(LanguageModLoader.format(kindKey(c.getKind()), name, day(c.getOffenceDate())));
         if (c.isRepeat()) {
             text.append(" ").append(LanguageModLoader.getValue("discipline_repeat"));
+        }
+        // VH-3a: a quick temper is on the trainer's note once the club has seen enough of him
+        if (hotKind(c.getKind()) && com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown.known(game, p)) {
+            text.append("\n").append(LanguageModLoader.format("drink_note_line", name,
+                    LanguageModLoader.getValue(Temperament.wordKey(p))));
         }
         // DIS-03: the why line: what the posted scale says, and how many times this year
         text.append("\n").append(LanguageModLoader.format("rules_letter_scale",
