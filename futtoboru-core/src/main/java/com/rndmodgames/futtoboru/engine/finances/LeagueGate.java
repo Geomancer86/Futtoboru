@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.finances;
 
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.fans.Supporters;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
@@ -26,10 +27,14 @@ public final class LeagueGate {
 
     /** @return the share of a full sale {@code match} draws: {@link #ALLIANCE_CROWD} for another league's match, else 1.0 */
     public static double crowdFactor(SaveGame game, Match match) {
+        // FAN-02: the home crowd's mood scales every match's sale, in a modest band
+        double mood = match != null && game != null && match.getHomeClubId() != null
+                ? Supporters.crowdFactor(game.getClubById(match.getHomeClubId())) : 1.0;
         if (match == null || match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH) {
-            return 1.0;
+            return mood;
         }
-        return isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId())) ? ALLIANCE_CROWD : 1.0;
+        return mood * (isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId()))
+                ? ALLIANCE_CROWD : 1.0);
     }
 
     /** @return the share a home league match of a club in {@code league} draws (the committee's means) */

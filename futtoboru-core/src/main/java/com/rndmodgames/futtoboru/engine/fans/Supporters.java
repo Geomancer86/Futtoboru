@@ -50,6 +50,32 @@ public final class Supporters {
         return club.getSupporters();
     }
 
+    /** FAN-02: the most the mood moves a crowd, either way (placeholder, D30): devoted +10%, angry -10% */
+    public static final double CROWD_BAND = 0.10;
+    /** FAN-02: the committee hears a warm crowd from this mood and a cross one below {@link #CROSS_BELOW} */
+    public static final int WARM_FROM = 60;
+    public static final int CROSS_BELOW = 40;
+
+    /** FAN-02: the share of the crowd a mood draws: 1.0 at an even mood, within 1 +/- {@link #CROWD_BAND} */
+    public static double crowdFactor(int mood) {
+        return 1.0 + (Math.max(0, Math.min(100, mood)) - SupportersMood.EVEN) / (double) SupportersMood.EVEN * CROWD_BAND;
+    }
+
+    /** FAN-02: the crowd a club's supporters bring (1.0 for no club or no mood yet) */
+    public static double crowdFactor(Club club) {
+        return club == null || club.getSupporters() == null ? 1.0 : crowdFactor(club.getSupporters().getMood());
+    }
+
+    /** FAN-02: the gate "why" line for a club's secretary: the crowd's word and stars, and what it does to the sale */
+    public static String gateLine(Club club) {
+        int mood = club == null || club.getSupporters() == null ? SupportersMood.EVEN : club.getSupporters().getMood();
+        int percent = (int) Math.round(Math.abs(crowdFactor(mood) - 1.0) * 100);
+        String key = percent == 0 ? "gate_crowd_even" : mood < SupportersMood.EVEN ? "gate_crowd_low" : "gate_crowd_high";
+        String word = com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars
+                .withText(LanguageModLoader.getValue(bandKey(mood)), stars(mood));
+        return LanguageModLoader.format("gate_crowd_head", word) + " " + LanguageModLoader.format(key, percent);
+    }
+
     /** @return the band 0 (angry) to 4 (devoted) of a mood */
     public static int band(int mood) {
         for (int i = 0; i < BAND_LIMITS.length; i++) {
