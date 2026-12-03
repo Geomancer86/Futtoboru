@@ -415,6 +415,10 @@ public class GameData {
                 "share", "num!", "minDays", "int!", "maxDays", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         spec("influenza_arrival", "region", "str!", "date", "date!");
+        // CALL-UP (D44): an international match day; a capped man is called away from his club that day
+        spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
+                "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -473,6 +477,7 @@ public class GameData {
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
+        PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
@@ -1663,6 +1668,12 @@ public class GameData {
         case "influenza_wave":
             checkSourced(v, where);
             checkInfluenza(v, where);
+            return;
+        case "international_match":
+            checkSourced(v, where);
+            if (v.getString("home", "").equals(v.getString("away", null))) {
+                report.error(where, "a side cannot play itself");
+            }
             return;
         case "committee_rule":
         case "spirits_rule":

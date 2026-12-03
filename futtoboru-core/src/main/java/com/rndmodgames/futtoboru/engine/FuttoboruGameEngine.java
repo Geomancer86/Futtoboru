@@ -794,6 +794,9 @@ public class FuttoboruGameEngine {
         // FLU-01: an influenza wave in a club's region lays men abed, every club; the player's club gets the letters
         step("injuries.influenza", () -> com.rndmodgames.futtoboru.engine.injuries.Influenza.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // CALL-UP (D44): a Home Championship day takes the chosen men of every club away; letter a week before
+        step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);

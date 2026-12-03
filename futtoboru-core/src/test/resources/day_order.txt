@@ -25,6 +25,7 @@ matches.apply
 era.announce
 injuries.recover
 injuries.influenza
+internationals.callups
 scripts
 authority.schedule
 alliance.founding
