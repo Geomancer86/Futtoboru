@@ -806,3 +806,4 @@
 - 2026-12-03 · CLAIM · CAL-SHOT · FUT-03 CAL pass for waves AI stage 1 + Shot and save (ecs-0.25): bring goals/game, H/D/A, stronger-side, 0-0s back into bands via data knobs
 - 2026-12-03 · CLAIM · VIEW-DIVE · FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders)
 - 2026-12-03 · MERGE · VIEW-DIVE @ 776bd5cd · FUT-03 view for B-01: keeper parry (3f) + divedown (4f) poses baked x8 (placeholders), dive frames by launch direction, ground phase off the generic fall; replay flags F_DIVE/F_DIVED, Cue.PARRY appended. View-only. Branch deleted (D49).
+- 2026-12-03 · CLAIM · IQ-ATTR-2 · FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs
