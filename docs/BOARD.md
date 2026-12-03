@@ -18,7 +18,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
-| FIX-FLAKY-POST tests that start an unseeded new game and expect a match on a given day can fail when POST-01's frost/flood postpones it (FriendlyArrangerTests failed on seeds 6, 7) — find and pin them, or make them postponement-proof (D31) | BOOK3PRO | `b3/FIX-FLAKY-POST` | 2026-12-03 |
+| RS-92 research the 1892 gaps (LEAGUE_1892.md): Second Division vote figures, who proposed two divisions and test matches, the annual meeting's date/place, the 1892-93 Second Division squads + reference results/tables + 1893 test matches; staging only | BOOK3PRO | `b3/RS-92` | 2026-12-03 |
 | LG-1892f test matches: bottom three of the First v top three of the Second, neutral ground, replay if drawn, winners take the First Division place before the meetings (LEAGUE_1892.md; era stubbed until LG-1892a) | BOOK3PRO | `b3/LG-1892f` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
@@ -27,6 +27,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | VIEW-DIVE: FUT-03 view: keeper dive + parry poses for B-01 (view-only, placeholders) | WORKSTATION | `ws/VIEW-DIVE` | 2026-12-03 |
 | IQ-ATTR-2: FUT-03 Football IQ slices IQ-04..06 (recruitment perception, player screen, growth/drift/judges) - no match/ecs | WORKSTATION | `ws/IQ-ATTR-2` | 2026-12-03 |
 | STARS-FIX: D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop | WORKSTATION | `ws/STARS-FIX` | 2026-12-03 |
+| ENG-MEN1: FUT-03 wave 'Between men' part 1 (result-changing, serial): B-03 pass safety race + weight, B-05 close control, B-04 tackle + B-16 trips/pushes/handball | WORKSTATION | `ws/ENG-MEN1` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
