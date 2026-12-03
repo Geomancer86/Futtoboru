@@ -8422,13 +8422,15 @@
       ]
     },
     "montreal-impact-apsl": {
-      "hook": "Montreal club, APSL champions in 1994.",
+      "hook": "Montreal club founded in 1992, APSL champions in 1994 and 2015 CONCACAF Champions League finalists.",
       "history": [
-        "Montreal Impact played in the APSL from 1993 (seventh that year). In 1994 they finished third and won the championship, beating Colorado Foxes 1-0 in the final at Claude-Robillard Stadium on 15 October (Jean Harbor 21; 8,169 present)."
+        "Montreal Impact played in the APSL from 1993 (seventh that year). In 1994 they finished third and won the championship, beating Colorado Foxes 1-0 in the final at Claude-Robillard Stadium on 15 October (Jean Harbor 21; 8,169 present).",
+        "The club was founded on 10 December 1992 when the Saputo family bought an APSL franchise, joined MLS in 2012, played at Saputo Stadium from 2008, and lost the 2015 CONCACAF Champions League final to Club América; it became CF Montréal in 2021."
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
-        "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+        "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season",
+        "https://en.wikipedia.org/wiki/CF_Montr%C3%A9al"
       ]
     },
     "vancouver-86ers": {
@@ -15866,6 +15868,46 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Akhisar_Belediyespor"
+      ]
+    },
+    "queretaro-fc": {
+      "hook": "The Gallos Blancos of Querétaro, Liga MX runners-up in Clausura 2015.",
+      "history": [
+        "Querétaro were founded on 8 July 1950 as Club Querétaro A.C., from the winners of a tournament organised by Alfonso Niembro and Raúl Ayala, and have played at Estadio Corregidora since it opened in 1985.",
+        "They won the Primera División A three times, were promoted in 2006 and 2008, and reached their first Liga MX final in Clausura 2015, which they lost to Santos Laguna."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quer%C3%A9taro_F.C."
+      ]
+    },
+    "shanghai-port": {
+      "hook": "Shanghai SIPG, Chinese champions in 2018, renamed Shanghai Port in 2021.",
+      "history": [
+        "The club was founded on 25 December 2005 by the former international Xu Genbao as Shanghai East Asia, took the Port name in 2012-13 and was Shanghai SIPG from 2013 to 2020.",
+        "It won League One in 2012 and the Chinese Super League in 2018, and finished runners-up in 2015, 2017 and 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanghai_Port_F.C."
+      ]
+    },
+    "jiangsu-fc": {
+      "hook": "Jiangsu Suning, Chinese Super League runners-up in 2016 and champions in 2020, dissolved in 2021.",
+      "history": [
+        "The Nanjing club grew out of the Jiangsu provincial team of 1958 and turned professional on 28 March 1994, playing as Jiangsu Sainty and, from 2016, Jiangsu Suning.",
+        "It won the FA Cup in 2015, was Super League runners-up in 2016 and champions in 2020, and was dissolved on 28 February 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jiangsu_F.C."
+      ]
+    },
+    "hapoel-ironi-kiryat-shmona": {
+      "hook": "The Kiryat Shmona side that won the Israeli championship in 2011-12.",
+      "history": [
+        "Ironi Kiryat Shmona were formed in 2000 when Hapoel and Maccabi Kiryat Shmona merged on the initiative of the businessman Izzy Sheratzky, and took Hapoel's place in Liga Alef.",
+        "They won the Israeli Premier League in 2011-12, the State Cup in 2013-14 and the Super Cup in 2015, and were relegated in 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ironi_Kiryat_Shmona_F.C."
       ]
     }
   },

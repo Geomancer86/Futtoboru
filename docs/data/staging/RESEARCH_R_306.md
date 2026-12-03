@@ -29,3 +29,15 @@ Every page read through the fetch tool (en.wikipedia.org; es.wikipedia.org for t
 1. Wikidata births for the CAF/CONCACAF/A-League final XIs; XI squads as people records.
 2. Liga MX Apertura 2016 and Clausura 2017 missing rows; Liga MX finals match details from the dedicated final articles.
 3. CONCACAF 2018 semi-finals; remaining finalists/champions club pages (Gyeongnam, Jiangsu done; Hapoel Be'er Sheva, Shandong etc. already staged).
+
+## Fold (R-306, 2026-12-03)
+- `incoming/R-306/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `montreal-impact-apsl` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `montreal-impact-apsl` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `montreal-impact-apsl` differs (the longer text kept, sources unioned)
