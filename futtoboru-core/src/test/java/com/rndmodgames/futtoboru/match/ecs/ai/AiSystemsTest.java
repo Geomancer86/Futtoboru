@@ -158,7 +158,11 @@ class AiSystemsTest {
 
     @Test
     void perceptionIsDelayedNoisyAndStaggered() {
-        Match m = new Match(7, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45);
+        // the base reaction time: Football sense off (with it on, each man reads late by his own extra ticks, IQ-08)
+        PhysicsParams base = new PhysicsParams();
+        base.ai = new AiParams();
+        base.ai.sense = false;
+        Match m = new Match(7, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 45, base);
         PhysicsParams p = m.w.params();
         m.w.runTicks(600);
         int refreshed = 0;
@@ -321,12 +325,13 @@ class AiSystemsTest {
         PhysicsParams p = new PhysicsParams();
         p.ai = new AiParams();
         p.ai.brains = brains;
+        p.ai.plans = false; // stage 3 plans come from the profiles' plan lists (GoapPlansTest)
         return p;
     }
 
     @Test
     void stageOneBrainsPlayTheEngineDefaultsAndAPhaseSetMovesTheShape() {
-        long shipped = play(new PhysicsParams());
+        long shipped = play(withBrains(BrainProfiles.loadDefault()));
         assertEquals(play(withBrains(BrainProfiles.NONE)), shipped,
                 "brains.json ships every phase set and profile at the engine's values");
         BrainProfiles pushed = BrainProfiles.parse(("{'version': 1, 'phases': {'BUILD_UP': {'pushAttackM': 16},"

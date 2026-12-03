@@ -135,6 +135,11 @@ class EcsPerfBenchTest {
             wallSum += wall / 1e9;
             System.out.printf("BENCH match %d wall %.2f s (%.2f us/tick, timers included)%n", m, wall / 1e9,
                     wall / 1e3 / n);
+            com.rndmodgames.futtoboru.match.ecs.ai.DecisionSystem ds = w.engine()
+                    .getSystem(com.rndmodgames.futtoboru.match.ecs.ai.DecisionSystem.class);
+            if (ds != null) {
+                System.out.printf("BENCH match %d GOAP planner runs %d (B-06H S3-06)%n", m, ds.plansMade());
+            }
         }
         double sum = 0;
         for (int i = 0; i < total.length; i++) {

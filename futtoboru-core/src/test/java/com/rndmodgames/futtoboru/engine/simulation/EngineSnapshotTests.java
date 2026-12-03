@@ -29,8 +29,8 @@ public class EngineSnapshotTests extends BaseTest {
         players.set(3, odd);
         TeamSheet home = new TeamSheet(Shape.TWO_THREE_FIVE, players);
         String text = EngineSnapshot.encode(3000, home, TeamStyle.COMBINATION, sheet, TeamStyle.DRIBBLING);
-        assertTrue(text.startsWith("S3:"));
-        assertTrue(text.length() < 1080, "size " + text.length());
+        assertTrue(text.startsWith("S4:"));
+        assertTrue(text.length() < 1110, "size " + text.length());
         EngineSnapshot.Decoded d = EngineSnapshot.decode(text);
         assertNotNull(d);
         assertEquals(3000, d.attendance());
@@ -88,6 +88,55 @@ public class EngineSnapshotTests extends BaseTest {
     }
 
     @Test
+    void anOldS3SnapshotDerivesFootballSense() {
+        int ratings = 13 + Traits.COUNT - 1;
+        java.nio.ByteBuffer b = java.nio.ByteBuffer.allocate(4 + 2 * (2 + 11 * (ratings + 4)));
+        b.putInt(55);
+        for (int side = 0; side < 2; side++) {
+            b.put((byte) 0).put((byte) 0);
+            for (int s = 0; s < 11; s++) {
+                b.put((byte) 0);
+                for (int k = 0; k < ratings; k++) {
+                    // perception 20, positioning 16, teamwork 12, concentration 8; the rest 13
+                    int v = k == 13 + 4 ? 20 : k == 13 + 5 ? 16 : k == 13 + 6 ? 12 : k == 12 ? 8 : 13;
+                    b.put((byte) (v * 8));
+                }
+                b.put((byte) 25).put((byte) 100).put((byte) 0);
+            }
+        }
+        EngineSnapshot.Decoded d = EngineSnapshot.decode(
+                "S3:" + java.util.Base64.getEncoder().withoutPadding().encodeToString(b.array()));
+        assertNotNull(d);
+        AthleteInputs a = d.homeSheet().players().get(4);
+        assertEquals(20, a.traits().perception(), 0);
+        // (35 * 20 + 25 * 16 + 20 * 12 + 20 * 8 + 50) / 100 = 15
+        assertEquals(15, a.footballIq(), 0);
+        // and a new snapshot carries it as it was played
+        AthleteInputs sharp = TeamSheet.stub(Shape.TWO_THREE_FIVE).players().get(4).withTraits(a.traits()
+                .map(r -> r == 15 ? 21.5 : r));
+        java.util.List<AthleteInputs> players = new java.util.ArrayList<>(TeamSheet.stub(Shape.TWO_THREE_FIVE).players());
+        players.set(4, sharp);
+        TeamSheet sheet = new TeamSheet(Shape.TWO_THREE_FIVE, players);
+        EngineSnapshot.Decoded e = EngineSnapshot.decode(EngineSnapshot.encode(1, sheet, TeamStyle.COMBINATION,
+                sheet, TeamStyle.COMBINATION));
+        assertEquals(21.5, e.homeSheet().players().get(4).footballIq(), 0);
+    }
+
+    @Test
+    void theAdapterReadsFootballSenseOrDerivesIt() {
+        Player p = new Player();
+        p.setFootballIq(19f);
+        assertEquals(19, EcsMatchEngineAdapter.inputs(p, com.rndmodgames.futtoboru.data.Position.HALF_BACK, null)
+                .footballIq(), 0);
+        p.setFootballIq(null);
+        p.setPerception(20f);
+        p.setPositioning(16f);
+        p.setTeamwork(12f);
+        p.setConcentration(8f);
+        assertEquals(15, EcsMatchEngineAdapter.footballIq(p), 0);
+    }
+
+    @Test
     void theAdapterReadsTheNineteenRatingsAndTheRealCondition() {
         Player p = new Player();
         p.setJumping(21f);
@@ -133,7 +182,7 @@ public class EngineSnapshotTests extends BaseTest {
         Match match = world.leagueMatch(world.club(0), world.club(1));
         assertTrue(recorder.play(match, sim));
         assertNotNull(match.getEngineSnapshot());
-        assertTrue(match.getEngineSnapshot().startsWith("S3:"));
+        assertTrue(match.getEngineSnapshot().startsWith("S4:"));
 
         for (var club : new com.rndmodgames.futtoboru.data.Club[] { world.club(0), world.club(1) }) {
             for (Player p : club.getPlayers()) {

@@ -43,6 +43,19 @@ public final class BrainComponent implements Component, HashedComponent {
     public int btTree = -1, btRoot = -1, btNode = -1, btSpot = -1;
     public long btSince, btRestart = -1;
     public int btBounces;
+    /**
+     * B-06H stage 3: the GOAP plan in hand ({@code PlanRole}): plan id ({@code FootballActions.PLAN_*}, 0 none), its
+     * steps ({@code FootballActions} indices) and length, the current step and since when, the partner (AI player
+     * order, -1 none) and his board slot; the tick of his next plan review (re-plan period, from his Football sense);
+     * where a plan sends him off the ball (a partner's spot, the one-two runner's space) and until when.
+     */
+    public int planId, planLen, planStep, planPartner = -1, planSlot = -1;
+    public final int[] planSteps = new int[3];
+    public long planSince, planCheckAt;
+    public double planTx, planTy;
+    public long planRunUntil;
+    /** B-06H IQ-10: the tick of his next duty-role review (ball-watching: a low-sense man reviews late). */
+    public long nextReview;
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
@@ -58,6 +71,15 @@ public final class BrainComponent implements Component, HashedComponent {
         btNode = -1;
         btSpot = -1;
         btRestart = -1;
+    }
+
+    /** Drops the plan in hand (not the board slot: the caller frees it). */
+    public void planDrop() {
+        planId = 0;
+        planLen = 0;
+        planStep = 0;
+        planPartner = -1;
+        planSlot = -1;
     }
 
     /** Forgets the on-ball choice (a new role, the ball lost): the next choice gets no stickiness. */
@@ -127,5 +149,19 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.btSince", btSince);
         h.mix("brain.btRestart", btRestart);
         h.mix("brain.btBounces", btBounces);
+        h.mix("brain.planId", planId);
+        h.mix("brain.planLen", planLen);
+        h.mix("brain.planStep", planStep);
+        h.mix("brain.planPartner", planPartner);
+        h.mix("brain.planSlot", planSlot);
+        for (int k = 0; k < planSteps.length; k++) {
+            h.mix("brain.planSteps", planSteps[k]);
+        }
+        h.mix("brain.planSince", planSince);
+        h.mix("brain.planCheckAt", planCheckAt);
+        h.mix("brain.planTx", planTx);
+        h.mix("brain.planTy", planTy);
+        h.mix("brain.planRunUntil", planRunUntil);
+        h.mix("brain.nextReview", nextReview);
     }
 }

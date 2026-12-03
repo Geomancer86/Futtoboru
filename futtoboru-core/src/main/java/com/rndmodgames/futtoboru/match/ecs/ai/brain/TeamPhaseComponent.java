@@ -30,6 +30,9 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
     public int streakTeam = -1;
     public int streakCount;
     public long seenTouches;
+    /** B-06H S3-03: the side's plan board (two partner slots, the plan token, the plans counter). */
+    public final com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard board =
+            new com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard();
 
     public TeamPhaseComponent(int team) {
         this.team = team;
@@ -88,5 +91,6 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
         h.mix("phase.streakTeam", streakTeam);
         h.mix("phase.streak", streakCount);
         h.mix("phase.touches", seenTouches);
+        board.hashInto(h);
     }
 }

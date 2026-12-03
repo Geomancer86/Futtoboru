@@ -75,6 +75,13 @@ public final class SkillComponent implements Component, HashedComponent {
     public final double rushingOut;
     /** B-14: a keeper narrows the angle by standing out on the ball's line ({@code KeeperRole#keeperPosition}). */
     public final double areaPositioning;
+    /**
+     * B-06H IQ-06: Football sense ({@code footballIq}, MATCH_AI_HYBRID 7): what he sees, when, and what he chooses
+     * ({@code Sense}); never the physics of a kick.
+     */
+    public final double sense;
+    /** B-06H IQ-07: his condition at kick-off (0..1, not a skill: the {@code Sense} fatigue term). */
+    public final double condition;
 
     public SkillComponent(double kicking, double technique, double heading, double handling, double dribbling) {
         this(kicking, technique, heading, handling, dribbling, 0.5, 0.5);
@@ -117,6 +124,44 @@ public final class SkillComponent implements Component, HashedComponent {
         this.punching = traits[16];
         this.rushingOut = traits[17];
         this.areaPositioning = traits[18];
+        this.sense = traits[19];
+        this.condition = 1;
+    }
+
+    private SkillComponent(SkillComponent s, double condition) {
+        this.kicking = s.kicking;
+        this.technique = s.technique;
+        this.heading = s.heading;
+        this.handling = s.handling;
+        this.dribbling = s.dribbling;
+        this.tackling = s.tackling;
+        this.concentration = s.concentration;
+        this.jumping = s.jumping;
+        this.courage = s.courage;
+        this.determination = s.determination;
+        this.leadership = s.leadership;
+        this.perception = s.perception;
+        this.positioning = s.positioning;
+        this.teamwork = s.teamwork;
+        this.longShots = s.longShots;
+        this.trickShots = s.trickShots;
+        this.oneTwos = s.oneTwos;
+        this.freeKicks = s.freeKicks;
+        this.cornerKicks = s.cornerKicks;
+        this.penaltyKicks = s.penaltyKicks;
+        this.throwIns = s.throwIns;
+        this.marking = s.marking;
+        this.areaControl = s.areaControl;
+        this.punching = s.punching;
+        this.rushingOut = s.rushingOut;
+        this.areaPositioning = s.areaPositioning;
+        this.sense = s.sense;
+        this.condition = condition;
+    }
+
+    /** The same skills with this kick-off condition (0..1). */
+    public SkillComponent withCondition(double c) {
+        return new SkillComponent(this, c < 0 ? 0 : (c > 1 ? 1 : c));
     }
 
     private static double[] uniform(double u) {
@@ -132,7 +177,7 @@ public final class SkillComponent implements Component, HashedComponent {
         }
         return new SkillComponent(unit(in.kicking(), p), unit(in.technique(), p), unit(in.heading(), p),
                 unit(in.handling(), p), unit(in.dribbling(), p), unit(in.tackling(), p),
-                unit(in.concentration(), p), t);
+                unit(in.concentration(), p), t).withCondition(in.condition());
     }
 
     private static double unit(double rating, BodyParams p) {
@@ -168,5 +213,7 @@ public final class SkillComponent implements Component, HashedComponent {
         h.mix("skill.punching", punching);
         h.mix("skill.rushingOut", rushingOut);
         h.mix("skill.areaPositioning", areaPositioning);
+        h.mix("skill.sense", sense);
+        h.mix("skill.condition", condition);
     }
 }

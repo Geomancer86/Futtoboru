@@ -104,6 +104,11 @@ public record AthleteInputs(Position position, double speed, double acceleration
                 condition, shinPads, kicking, technique, heading, handling, dribbling, tackling, concentration, t);
     }
 
+    /** B-06H IQ-06: Football sense (3..23), the last of the {@link Traits}. */
+    public double footballIq() {
+        return traits.footballIq();
+    }
+
     /** B-14: the same player at this kick-off condition (0..1). */
     public AthleteInputs withCondition(double c) {
         return new AthleteInputs(position, speed, acceleration, dexterity, stamina, endurance, strength, age, c,

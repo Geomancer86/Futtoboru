@@ -117,6 +117,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         super(SystemPriority.DECISION);
         this.c = new AiContext(world, pitch);
         this.reading = new AiReading(c);
+        c.plans = new PlanRole(c, reading); // B-06H stage 3
         this.onBall = new OnBallRole(c, reading);
         this.offBall = new OffBallRole(c);
         this.keeper = new KeeperRole(c, reading);
@@ -184,6 +185,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         phases(tick);
+        c.plans.housekeeping(!play.inPlay() || c.poss.held); // S3-03: a dead or held ball ends every plan
         if (play.fullTime()) {
             for (int i = 0; i < c.cached; i++) {
                 c.move[i].stop();
@@ -210,6 +212,11 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
+    }
+
+    /** B-06H S3-06: GOAP plans made by both sides so far this match (the bench reports it per match). */
+    public long plansMade() {
+        return c.plans.plans();
     }
 
     /**
@@ -255,6 +262,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             int holder = c.byIndex(c.poss.holderIndex);
             if (holder >= 0 && holder != i) {
                 brain.clear();
+                c.plans.drop(i);
                 offBall.anchor(i, slot, c.side[holder] == c.side[i], pc.ballX, pc.ballY);
                 c.go(i, c.ax, c.ay, c.cruise(i));
             }
@@ -262,6 +270,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         if (!c.play.inPlay()) {
             brain.clear(); // a dead ball is an interrupt: after the restart he picks freely
+            c.plans.drop(i);
             setPiece.deadBall(i, slot, tick);
             return;
         }
@@ -277,6 +286,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         reading.judgeOffside(i);
         reading.ranking(i, slot == 0);
+        c.sense(i); // B-06H IQ-07: his effective Football sense this think
         if (slot == 0) {
             RoleMachine.step(brain, Role.KEEPER.ordinal(), tick, c.tuning(i).holdTicks, true);
             keeper.keeper(i, ourBall); // the keeper, or the outfielder who took over in goal
@@ -287,13 +297,29 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         Role current = Role.of(brain.role);
         boolean interrupt = passenger || current != null && current.attacking() != ourBall
                 || current == Role.ON_BALL && c.kicked(i);
+        if (c.p.sense && !interrupt && current != null && current != Role.of(wanted) && duty(current)
+                && duty(Role.of(wanted))) {
+            // B-06H IQ-10 ball-watching: he changes duty only at his reviews (a low-sense man reviews late)
+            if (tick < brain.nextReview) {
+                wanted = current.ordinal();
+            } else {
+                brain.nextReview = tick + c.secondsToTicks(com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense
+                        .reviewS(c.senseBand));
+            }
+        }
         Role role = Role.of(RoleMachine.step(brain, wanted, tick, c.tuning(i).holdTicks, interrupt));
+        c.plans.think(i, tick, ourBall); // B-06H stage 3: validate, advance or make his plan
         switch (role) {
             case ON_BALL, FIRST_DEFENDER -> onBall.onBall(i, ourBall);
             case COVER -> onBall.press(i);
             case SUPPORT, RECEIVE -> offBall.support(i, slot, tc);
             default -> offBall.defend(i, slot); // MARK, SHAPE, RECOVER
         }
+    }
+
+    /** IQ-10: the defending duties a man reviews at his own pace (shape, marking, recovering). */
+    private static boolean duty(Role r) {
+        return r == Role.MARK || r == Role.SHAPE || r == Role.RECOVER;
     }
 
     /**
@@ -313,7 +339,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return Role.COVER.ordinal();
         }
         if (ourBall) {
-            return (tick < c.runUntil[i] ? Role.RECEIVE : Role.SUPPORT).ordinal();
+            BrainComponent br = c.brain[i];
+            boolean planRun = br.planId != 0 && tick < br.planRunUntil; // S3-04: the one-two giver's run
+            return (tick < c.runUntil[i] || planRun || c.plans.partner(i, tick) ? Role.RECEIVE : Role.SUPPORT)
+                    .ordinal();
         }
         if (p.roleHolds) {
             TeamPhaseComponent ph = c.phases[c.side[i]];

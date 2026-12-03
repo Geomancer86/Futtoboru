@@ -85,7 +85,7 @@ class SetPieceTreesTest {
                     t = new double[] {old.jumping, old.courage, old.determination, old.leadership, old.perception,
                             old.positioning, old.teamwork, old.longShots, old.trickShots, old.oneTwos, old.freeKicks,
                             old.cornerKicks, old.penaltyKicks, old.throwIns, old.marking, old.areaControl,
-                            old.punching, old.rushingOut, old.areaPositioning};
+                            old.punching, old.rushingOut, old.areaPositioning, old.sense};
                 }
                 t[trait] = value;
                 double head = old != null ? old.heading : 0.5;

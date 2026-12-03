@@ -550,7 +550,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 v(p.getPerception()), v(p.getPositioning()), v(p.getTeamwork()), v(p.getLongShots()),
                 v(p.getTrickShots()), v(p.getOneTwos()), v(p.getFreeKicks()), v(p.getCornerKicks()),
                 v(p.getPenaltyKicks()), v(p.getThrowIns()), v(p.getMarking()), v(p.getAreaControl()),
-                v(p.getPunching()), v(p.getRushingOut()), v(p.getAreaPositioning()));
+                v(p.getPunching()), v(p.getRushingOut()), v(p.getAreaPositioning()), footballIq(p));
     }
 
     /**
@@ -564,6 +564,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     }
 
     /** A rating on the 3..23 scale; average when the player has none. */
+    /** B-06H IQ-06: his Football sense; derived (no dice) where the player has none yet. */
+    static double footballIq(Player p) {
+        Float iq = p.getFootballIq();
+        if (iq != null && !iq.isNaN()) {
+            return iq;
+        }
+        return com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator.deriveFootballIq(
+                p.getPerception(), p.getPositioning(), p.getTeamwork(), p.getConcentration());
+    }
+
     private static double v(Float rating) {
         return rating == null || rating.isNaN() ? AthleteInputs.AVERAGE : rating;
     }

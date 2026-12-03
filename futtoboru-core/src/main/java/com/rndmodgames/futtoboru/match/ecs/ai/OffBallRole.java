@@ -24,6 +24,13 @@ final class OffBallRole {
     void support(int i, int slot, TeamTacticsComponent tc) {
         PerceptionComponent pc = c.perception[i];
         BodyComponent b = c.body[i];
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent br = c.brain[i];
+        long now = c.world.tickCount();
+        if (now < br.planRunUntil && (br.planId != 0 || c.plans.partner(i, now))) {
+            // B-06H stage 3: a plan's partner to his spot, the one-two giver into the space ahead
+            c.go(i, br.planTx, br.planTy, c.athlete[i].stamina > 0.4 ? 0.9 * c.athlete[i].topSpeed : c.cruise(i));
+            return;
+        }
         anchor(i, slot, true, pc.ballX, pc.ballY);
         int s = tc.attackSign;
         Position.Line line = tc.shape.slot(slot).position().getLine();
@@ -117,6 +124,13 @@ final class OffBallRole {
                 tx = ax + (mx - ax) * w;
                 ty = ay + (my - ay) * w;
             }
+        }
+        if (p.sense) {
+            // B-06H IQ-10 ball-watching: his duty target drifts toward the ball by (1 - adherence) * ball pull
+            double pull = (1 - com.rndmodgames.futtoboru.match.ecs.ai.brain.Sense.adherence(c.senseEff))
+                    * p.senseBallPull;
+            tx += (pc.ballX - tx) * pull;
+            ty += (pc.ballY - ty) * pull;
         }
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
