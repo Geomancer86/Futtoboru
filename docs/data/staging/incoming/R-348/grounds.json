@@ -376,5 +376,354 @@
     ],
     "notes": "R-348: Wexford (Crossabeg); capacity 2,500 (609 temporary seats) in the infobox; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 2500
+  },
+  {
+    "id": "freethiel-stadion",
+    "name": "Freethiel Stadion",
+    "description": "Freethiel Stadion, Waasland-Beveren ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waasland-Beveren"
+    ],
+    "notes": "R-348: Beveren; capacity 8,190; the club moved there in summer 2010; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8190
+  },
+  {
+    "id": "kehrwegstadion",
+    "name": "Kehrwegstadion",
+    "description": "Kehrwegstadion, Eupen ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.A.S._Eupen"
+    ],
+    "notes": "R-348: Eupen; capacity 8,363; in use since 1945, stand built 1947, new all-seater stand inaugurated 2 January 1994; opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8363
+  },
+  {
+    "id": "stade-du-pairay",
+    "name": "Stade du Pairay",
+    "description": "Stade du Pairay, Seraing ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R.F.C._Seraing_(1922)"
+    ],
+    "notes": "R-348: Seraing; capacity 8,207; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8207
+  },
+  {
+    "id": "stadion-kranjcevica",
+    "name": "Stadion Kranjčevićeva",
+    "description": "Stadion Kranjčevićeva, Rudeš ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Rude%C5%A1"
+    ],
+    "notes": "R-348: Zagreb; capacity 5,350 (top-flight matches of NK Rudeš); opening not printed. The club's own ŠC Rudeš (capacity 1,612) is not a separate record. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5350
+  },
+  {
+    "id": "stadion-branko-cavlovic-cavlek",
+    "name": "Stadion Branko Čavlović-Čavlek",
+    "description": "Stadion Branko Čavlović-Čavlek, Karlovac 1919 ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Karlovac"
+    ],
+    "notes": "R-348: Karlovac; capacity and opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stadion-lucko",
+    "name": "Stadion Lučko",
+    "description": "Stadion Lučko, Lučko ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Lu%C4%8Dko"
+    ],
+    "notes": "R-348: Lučko, Zagreb; capacity 1,500; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1500
+  },
+  {
+    "id": "stadion-borovo-naselje",
+    "name": "Stadion Borovo naselje",
+    "description": "Stadion Borovo naselje, Vukovar 1991 ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_Vukovar_1991"
+    ],
+    "notes": "R-348: Vukovar; capacity 6,000; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "ds-arena-hobro",
+    "name": "DS Arena",
+    "description": "DS Arena, Hobro IK ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hobro_IK"
+    ],
+    "notes": "R-348: Hobro; capacity 7,500; the page says Hobro Stadium was inaugurated in 1958 and DS Arena has been the primary ground since 1958. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7500
+  },
+  {
+    "id": "helsingor-stadion",
+    "name": "Helsingør Stadion",
+    "description": "Helsingør Stadion, FC Helsingør ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Helsing%C3%B8r"
+    ],
+    "notes": "R-348: Helsingør; capacity 4,500; the club moved there in summer 2019; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "hvidovre-stadion",
+    "name": "Hvidovre Stadion",
+    "description": "Hvidovre Stadion, Hvidovre IF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hvidovre_IF"
+    ],
+    "notes": "R-348: Hvidovre (Pro Ventilation Arena); capacity 12,000 (4,600 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12000
+  },
+  {
+    "id": "nord-energi-arena",
+    "name": "Nord Energi Arena",
+    "description": "Nord Energi Arena, Vendsyssel FF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vendsyssel_FF"
+    ],
+    "notes": "R-348: Hjørring (Hjørring Stadion); capacity 7,500; opened 1930, renovated 2014 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7500
+  },
+  {
+    "id": "koge-idraetspark",
+    "name": "Køge Idrætspark",
+    "description": "Køge Idrætspark, HB Køge ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HB_K%C3%B8ge"
+    ],
+    "notes": "R-348: Køge; capacity 8,000 (3,440 seated); used from 2019; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8000
+  },
+  {
+    "id": "stadio-aldo-olivieri",
+    "name": "Stadio Aldo Olivieri",
+    "description": "Stadio Aldo Olivieri, ChievoVerona ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.C._ChievoVerona"
+    ],
+    "notes": "R-348: Verona (Chievo); capacity 2,900; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2900
+  },
+  {
+    "id": "stadio-carlo-castellani",
+    "name": "Stadio Carlo Castellani",
+    "description": "Stadio Carlo Castellani, Empoli ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Empoli_F.C."
+    ],
+    "notes": "R-348: Empoli (Computer Gross Arena by sponsorship); capacity 16,800; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 16800
+  },
+  {
+    "id": "stadio-ciro-vigorito",
+    "name": "Stadio Ciro Vigorito",
+    "description": "Stadio Ciro Vigorito, Benevento ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benevento_Calcio"
+    ],
+    "notes": "R-348: Benevento (originally Santa Colomba); capacity 16,867 in the infobox, 25,000 in the text (infobox kept); opened 1979, construction began 1976 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 16867
+  },
+  {
+    "id": "stadio-mario-rigamonti",
+    "name": "Stadio Mario Rigamonti",
+    "description": "Stadio Mario Rigamonti, Brescia ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brescia_Calcio"
+    ],
+    "notes": "R-348: Brescia; capacity 19,500 in the infobox, 19,550 in the lead (infobox kept); the renovated stadium was completed and named in 1959, original opening not stated. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 19500
+  },
+  {
+    "id": "stadio-sandro-cabassi",
+    "name": "Stadio Sandro Cabassi",
+    "description": "Stadio Sandro Cabassi, Carpi ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carpi_F.C._1909"
+    ],
+    "notes": "R-348: Carpi; capacity 5,500; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5500
+  },
+  {
+    "id": "stadio-adriatico-pescara",
+    "name": "Stadio Adriatico - Giovanni Cornacchia",
+    "description": "Stadio Adriatico - Giovanni Cornacchia, Pescara ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Delfino_Pescara_1936"
+    ],
+    "notes": "R-348: Pescara; capacity 20,476; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 20476
+  },
+  {
+    "id": "stadio-arechi",
+    "name": "Stadio Arechi",
+    "description": "Stadio Arechi, Salernitana ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.S._Salernitana_1919"
+    ],
+    "notes": "R-348: Salerno; capacity 37,800; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 37800
+  },
+  {
+    "id": "neftyanik-stadium-ufa",
+    "name": "Neftyanik Stadium",
+    "description": "Neftyanik Stadium, Ufa ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ufa"
+    ],
+    "notes": "R-348: Ufa; capacity 15,234; the club moved there after renovation in 2015; opening not printed (BetBoom Arena until July 2022). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15234
+  },
+  {
+    "id": "gazovik-stadium-orenburg",
+    "name": "Gazovik Stadium",
+    "description": "Gazovik Stadium, Orenburg ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Orenburg"
+    ],
+    "notes": "R-348: Orenburg; capacity 10,046; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10046
+  },
+  {
+    "id": "lenin-stadium-khabarovsk",
+    "name": "Lenin Stadium",
+    "description": "Lenin Stadium, SKA-Khabarovsk ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_SKA-Khabarovsk"
+    ],
+    "notes": "R-348: Khabarovsk; capacity 14,800; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 14800
+  },
+  {
+    "id": "trud-stadium-tomsk",
+    "name": "Trud Stadium",
+    "description": "Trud Stadium, Tom Tomsk ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tom_Tomsk"
+    ],
+    "notes": "R-348: Tomsk; capacity 10,028; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10028
+  },
+  {
+    "id": "central-stadium-krasnoyarsk",
+    "name": "Central Stadium, Krasnoyarsk",
+    "description": "Central Stadium, Krasnoyarsk, Yenisey Krasnoyarsk ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Yenisey_Krasnoyarsk"
+    ],
+    "notes": "R-348: Krasnoyarsk; capacity 15,000; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000
+  },
+  {
+    "id": "forthbank-stadium",
+    "name": "Forthbank Stadium",
+    "description": "Forthbank Stadium, Stirling Albion ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+    ],
+    "notes": "R-348: Stirling; capacity 3,808 (2,508 seated); opened 1993 as printed; Annfield Stadium was the home 1945-1992. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3808
+  },
+  {
+    "id": "excelsior-stadium-airdrie",
+    "name": "Excelsior Stadium",
+    "description": "Excelsior Stadium, Airdrie United ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(2002)"
+    ],
+    "notes": "R-348: Airdrie (New Broomfield); capacity 10,101, all seated; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10101
+  },
+  {
+    "id": "galabank",
+    "name": "Galabank",
+    "description": "Galabank, Annan Athletic ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annan_Athletic_F.C."
+    ],
+    "notes": "R-348: Annan; capacity 2,504 (500 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2504
+  },
+  {
+    "id": "shielfield-park",
+    "name": "Shielfield Park",
+    "description": "Shielfield Park, Berwick Rangers ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+    ],
+    "notes": "R-348: Berwick-upon-Tweed; capacity 4,099 (1,366 seated); the club settled there in 1954; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4099
+  },
+  {
+    "id": "balmoral-stadium-cove",
+    "name": "Balmoral Stadium",
+    "description": "Balmoral Stadium, Cove Rangers ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cove_Rangers_F.C."
+    ],
+    "notes": "R-348: Altens, Aberdeen; capacity 2,602 (410 seated); opened 2018 as printed (the first match there was abandoned after a serious injury). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2602
+  },
+  {
+    "id": "borough-briggs",
+    "name": "Borough Briggs",
+    "description": "Borough Briggs, Elgin City ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+    ],
+    "notes": "R-348: Elgin; capacity 4,520 (478 seated); played there since 1921 when it replaced Cooper Park; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4520
+  },
+  {
+    "id": "balmoor-stadium",
+    "name": "Balmoor Stadium",
+    "description": "Balmoor Stadium, Peterhead ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peterhead_F.C."
+    ],
+    "notes": "R-348: Peterhead; capacity 3,150 (about 1,000 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3150
+  },
+  {
+    "id": "gradski-stadion-kavadarci",
+    "name": "Gradski Stadion Kavadarci",
+    "description": "Gradski Stadion Kavadarci, Tikveš ground.",
+    "sources": [
+      "https://mk.wikipedia.org/wiki/%D0%A4%D0%9A_%D0%A2%D0%B8%D0%BA%D0%B2%D0%B5%D1%88"
+    ],
+    "notes": "R-348: Kavadarci; capacity 7,500; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7500
+  },
+  {
+    "id": "stade-achille-hammerel",
+    "name": "Stade Achille Hammerel",
+    "description": "Stade Achille Hammerel, Racing Union ground.",
+    "sources": [
+      "https://lb.wikipedia.org/wiki/Racing_FC_Union_L%C3%ABtzebuerg"
+    ],
+    "notes": "R-348: Luxembourg City (Verluerekascht); capacity 5,814; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5814
+  },
+  {
+    "id": "stadionul-concordia-chiajna",
+    "name": "Stadionul Concordia",
+    "description": "Stadionul Concordia, Concordia Chiajna ground.",
+    "sources": [
+      "https://ro.wikipedia.org/wiki/CS_Concordia_Chiajna"
+    ],
+    "notes": "R-348: Chiajna; capacity 5,123; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5123
+  },
+  {
+    "id": "imisli-city-stadium",
+    "name": "İmişli City Stadium",
+    "description": "İmişli City Stadium, İmişli ground.",
+    "sources": [
+      "https://az.wikipedia.org/wiki/%C4%B0mi%C5%9Fli_FK"
+    ],
+    "notes": "R-348: İmişli; capacity 8,500; opened March 2006 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8500
   }
 ]
