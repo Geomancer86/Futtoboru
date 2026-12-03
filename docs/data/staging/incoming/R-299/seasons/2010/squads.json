@@ -1,0 +1,418 @@
+[
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "antonio-rukavina-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"1860 Munich (GER)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "tsg-hoffenheim",
+    "players": [
+      "chinedu-obasi-1986",
+      "isaac-vorsah-1988",
+      "prince-tagoe-1986"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"1899 Hoffenheim (GER)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "adelaide-united",
+    "players": [
+      "eugene-galekovic-1981"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Adelaide United (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "ac-ajaccio",
+    "players": [
+      "carl-medjani-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Ajaccio (FRA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "al-ain-fc",
+    "players": [
+      "jorge-valdivia-1983"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Al Ain (UAE)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "al-jazira-club",
+    "players": [
+      "michael-beauchamp-1981"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Al Jazira (UAE)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-spartak-vladikavkaz",
+    "players": [
+      "sani-kaita-1986"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Alania Vladikavkaz (RUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "ud-almeria",
+    "players": [
+      "kalu-uche-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Almería (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "club-america-mexico-city",
+    "players": [
+      "guillermo-ochoa-1985",
+      "jean-beausejour-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"América (MEX)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "april-25-sc",
+    "players": [
+      "choe-kum-chol-1987",
+      "ji-yun-nam-1976",
+      "kim-kum-il-1987",
+      "mun-in-guk-1978",
+      "nam-song-chol-1982",
+      "pak-nam-chol-i-1985",
+      "ri-kwang-chon-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"April 25 (PRK)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "catania-fc",
+    "players": [
+      "mariano-andujar-1983",
+      "takayuki-morimoto-1988"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Catania (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "jaguares-de-chiapas",
+    "players": [
+      "oscar-perez-1973"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Chiapas (MEX)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "chivas-usa",
+    "players": [
+      "jonathan-bornstein-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Chivas USA (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "colon-santa-fe",
+    "players": [
+      "ariel-garce-1979",
+      "diego-pozo-1978"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Colón (ARG)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "coton-sport-garoua",
+    "players": [
+      "vincent-aboubakar-1992"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Cotonsport Garoua (CMR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "defensor-montevideo",
+    "players": [
+      "martin-silva-1983"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Defensor Sporting (URU)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "entente-de-setif",
+    "players": [
+      "abdelkader-laifaoui-1981",
+      "faouzi-chaouchi-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"ES Sétif (ALG)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-tokyo",
+    "players": [
+      "yasuyuki-konno-1983",
+      "yuto-nagatomo-1986"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"FC Tokyo (JPN)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "getafe-cf",
+    "players": [
+      "derek-boateng-1983"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Getafe (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "gold-coast-united",
+    "players": [
+      "jason-culina-1980",
+      "shane-smeltz-1981"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Gold Coast United (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "granada-cf",
+    "players": [
+      "jonathan-mensah-1990"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Granada (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "grenoble-foot-38",
+    "players": [
+      "bostjan-cesar-1982",
+      "daisuke-matsui-1981"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Grenoble (FRA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-groningen",
+    "players": [
+      "thomas-enevoldsen-1987",
+      "tim-matavz-1989"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Groningen (NED)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "gimcheon-sangmu",
+    "players": [
+      "kim-jung-woo-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Gwangju Sangmu (KOR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "zhejiang-professional-fc",
+    "players": [
+      "jerry-palacios-1982",
+      "mauricio-sabillon-1978"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Hangzhou Greentown (CHN)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "jeonbuk-hyundai-motors",
+    "players": [
+      "lee-dong-gook-1979"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Jeonbuk Hyundai Motors (KOR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "kawasaki-frontale",
+    "players": [
+      "eiji-kawashima-1983",
+      "jong-tae-se-1984",
+      "junichi-inamoto-1979",
+      "kengo-nakamura-1980"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Kawasaki Frontale (JPN)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "la-galaxy",
+    "players": [
+      "edson-buddle-1981",
+      "landon-donovan-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"LA Galaxy (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-lorient",
+    "players": [
+      "yazid-mansouri-1978"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Lorient (FRA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "1-fsv-mainz-05",
+    "players": [
+      "radoslav-zabavnik-1980"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Mainz 05 (GER)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "cd-marathon",
+    "players": [
+      "walter-martinez-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Marathón (HON)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "nk-maribor",
+    "players": [
+      "elvedin-dzinic-1985",
+      "suad-filekovic-1978"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Maribor (SVN)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "melbourne-victory",
+    "players": [
+      "glen-moss-1983"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Melbourne Victory (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "moroka-swallows",
+    "players": [
+      "siyabonga-nomvethe-1977"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Moroka Swallows (RSA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-motagua",
+    "players": [
+      "amado-guevara-1976",
+      "emilio-izaguirre-1986",
+      "georgie-welcome-1985",
+      "ricardo-canales-1982",
+      "sergio-mendoza-1981"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Motagua (HON)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "malaga-cf",
+    "players": [
+      "duda-1980",
+      "patrick-mtiliga-1981",
+      "victor-obinna-1987"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Málaga (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "cd-nacional-madeira",
+    "players": [
+      "nejc-pecnik-1986",
+      "rafik-halliche-1986"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Nacional (POR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "newcastle-jets",
+    "players": [
+      "jeremy-brockie-1987"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Newcastle Jets (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "cd-olimpia",
+    "players": [
+      "boniek-garcia-1984",
+      "danilo-turcios-1978",
+      "donis-escober-1981",
+      "johnny-palacios-1986",
+      "noel-valladares-1977",
+      "ramon-nunez-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Olimpia (HON)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "omonia-nicosia",
+    "players": [
+      "christos-patsatzoglou-1979"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Omonia (CYP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "palermo-fc",
+    "players": [
+      "edinson-cavani-1987",
+      "javier-pastore-1989",
+      "mark-bresciano-1980",
+      "simon-kjaer-1989"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Palermo (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "platense-puerto-cortes",
+    "players": [
+      "osman-chavez-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Platense (HON)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "real-cd-espana",
+    "players": [
+      "carlos-pavon-1973"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Real España (HON)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "real-salt-lake",
+    "players": [
+      "robbie-findley-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Real Salt Lake (USA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "reggina-1914",
+    "players": [
+      "carlos-carmona-1987"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Reggina (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "us-sassuolo-calcio",
+    "players": [
+      "carl-valeri-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Sassuolo (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "fc-saturn-ramenskoye",
+    "players": [
+      "martin-jakubko-1980"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Saturn Moscow Oblast (RUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "seongnam-fc",
+    "players": [
+      "jung-sung-ryong-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Seongnam Ilhwa Chunma (KOR)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "ac-siena",
+    "players": [
+      "abdelkader-ghezzal-1984",
+      "alexandros-tziolis-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Siena (ITA)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "slovan-bratislava",
+    "players": [
+      "kornel-salata-1985"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Slovan Bratislava (SVK)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "cd-veracruz",
+    "players": [
+      "cuauhtemoc-blanco-1973"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Veracruz (MEX)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "villarreal-cf",
+    "players": [
+      "diego-godin-1986",
+      "joan-capdevila-1978",
+      "nilmar-1984"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Villarreal (ESP)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  },
+  {
+    "club": "wellington-phoenix",
+    "players": [
+      "ben-sigmund-1981",
+      "dave-mulligan-1982",
+      "leo-bertos-1981",
+      "mark-paston-1976",
+      "tim-brown-1981",
+      "tony-lochhead-1982"
+    ],
+    "notes": "R-299: men of the 2010 FIFA World Cup squads whose printed club is this club (printed as \"Wellington Phoenix (AUS)\"), as the squads page prints them (club as at the tournament); calendar-year season 2010; not a full club squad."
+  }
+]
