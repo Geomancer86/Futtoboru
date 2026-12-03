@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| DIS-03b (D31 gap from DIS-03): AI committees vote changes to their own rule book (stricter after drink spreads or repeat offenders; softer when spirits sink), by the same motion and vote path as the player | BOOK3PRO | `b3/DIS-03b` | 2026-12-03 |
 | RES-03b (parity RES-03, after RES-03a): reserve competitions in play — load the staged 1888-93 reserve editions (`club:reserves` → that club's second eleven) as optional data with defaults (no gamedata/core edit before 16 Dec), fixtures for second elevens in them (instant result), tables, the second sheet plays them; AI the same | BOOK3PRO | `b3/RES-03b` | 2026-12-03 |
 | PERF-2: Match day wall time: player's unwatched match joins the pool instead of running serially first (MatchSimulator dispatch, bit-identical) | WORKSTATION | `ws/PERF-2` | 2026-12-03 |
 | ENG-NVN: n v n spawning for R-06 practice games (TeamSheet/BodySpawner/AiSetup, bit-identical at 11) | WORKSTATION | `ws/ENG-NVN` | 2026-12-03 |
