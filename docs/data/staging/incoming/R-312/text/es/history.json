@@ -1,0 +1,27 @@
+{
+ "club": {
+  "deportivo-binacional": {
+   "hook": "Club de Puno, en la frontera con Bolivia, campeón de la Liga 1 de 2019 dos años después de la Copa Perú.",
+   "history": [
+    "El Binacional fue fundado el 18 de diciembre de 2010 como Club Deportivo Binacional de Desaguadero, por iniciativa del alcalde de la ciudad, Juan Carlos Aquino, y viste de celeste y azul. Sus apodos son El Poderoso del Sur y El Puma del Sur.",
+    "Ganó la Copa Perú en 2017, subió a la primera división en 2018 y en 2019 se llevó el Apertura y luego la final de la Liga 1 ante Alianza Lima, por 4-3 en el global. Jugó la Copa Libertadores en 2020, descendió tras 2023 y juega en el Estadio Guillermo Briceño Rosamedina de Juliaca."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Binacional",
+    "https://en.wikipedia.org/wiki/Deportivo_Binacional"
+   ]
+  },
+  "metropolitanos-fc": {
+   "hook": "Club caraqueño de color violeta, campeón venezolano de 2022 en los penales.",
+   "history": [
+    "El Metropolitanos Fútbol Club fue fundado el 3 de agosto de 2012 y viste de violeta; su apodo es Los Violetas. Llegó a la Primera División al cierre de la temporada 2013-14 y ganó la Segunda División en 2016.",
+    "En 2022 conquistó su primer título nacional al vencer al Monagas por 4-3 en los penales tras un 0-0 en la final jugada en el Estadio Olímpico de la UCV de Caracas, su sede."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Metropolitanos_F%C3%BAtbol_Club",
+    "https://en.wikipedia.org/wiki/Metropolitanos_F.C."
+   ]
+  }
+ },
+ "person": {}
+}
