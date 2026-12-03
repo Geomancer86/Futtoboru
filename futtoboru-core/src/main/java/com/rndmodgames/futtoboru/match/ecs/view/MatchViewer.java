@@ -127,6 +127,7 @@ public final class MatchViewer {
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
+        frame.setPatches(world.pitch() instanceof com.rndmodgames.futtoboru.match.ecs.PatchPitch p ? p : null); // A-10, read only
         var ball = world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class);
         if (ball != null) {
             frame.setWind(ball.physics().windX(), ball.physics().windY()); // C-12: read only, never written back

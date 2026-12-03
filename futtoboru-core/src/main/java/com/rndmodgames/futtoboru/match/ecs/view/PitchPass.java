@@ -22,11 +22,16 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 public final class PitchPass extends EntitySystem implements DrawPass {
 
     private static final int EARTH = 0x5D5646;
+    /** The quality module of the surface marks, whose knob "patches" is the spans per row of the A-10 patch tint. */
+    private static final String MODULE = "marks";
 
     private final ViewFrame view;
     private static final int MUD = 0x4A3B26;
 
     private double mud;
+    private final PatchTint patches = new PatchTint();
+    private int patchSpans;
+    private boolean patchesOn;
     private int rowsDrawn;
     private int lineQuads;
 
@@ -55,6 +60,14 @@ public final class PitchPass extends EntitySystem implements DrawPass {
         Batch batch = view.batch();
         mud = ViewWeather.mud(view.wetness(), view.tick() * view.tickSeconds());
 
+        patchesOn = false;
+        patchSpans = 0;
+        if (view.patches() != null && view.quality().on(MODULE)) {
+            patchSpans = (int) view.quality().knob(MODULE, "patches");
+            patchesOn = patchSpans > 0
+                    && patches.prepare(view.patches().groundSeed(), view.patches().day().surfaceAt(0, 0));
+        }
+
         batch.begin();
         ViewColors.set(batch, EARTH, 1f);
         batch.draw(white, 0, 0, width, Math.max(0, farRow));
@@ -80,6 +93,9 @@ public final class PitchPass extends EntitySystem implements DrawPass {
             if (mud > 0) {
                 mudRow(batch, white, cam, wy, sy, sxa, sxb);
             }
+            if (patchesOn) {
+                patchRow(batch, white, cam, wy, sy, sxa, sxb);
+            }
         }
         ViewColors.white(batch);
         drawLines(batch, white, cam, image);
@@ -94,9 +110,33 @@ public final class PitchPass extends EntitySystem implements DrawPass {
         float w = (sxb - sxa) / parts;
         for (int i = 0; i < parts; i++) {
             double wx = cam.worldX(sxa + (i + 0.5f) * w, wy);
-            float a = ViewWeather.mudAlpha(mud, wx, wy, hl, view.groundSeed());
+            float a = ViewWeather.mudAlpha(mud, wx, wy, hl, view.mudSeed());
             if (a > 0.01f) {
                 ViewColors.set(batch, MUD, a);
+                batch.draw(white, sxa + i * w, sy, w + 1, 1);
+            }
+        }
+        ViewColors.white(batch);
+    }
+
+    /**
+     * A-10: the sim's pitch patches over one ground row: soft-edged dark mud where the ground is wetter than the day,
+     * lighter turf where it is firmer, in {@code patchSpans} spans across the row (the knob {@code marks.patches}).
+     */
+    private void patchRow(Batch batch, TextureRegion white, ViewCamera cam, double wy, int sy, float sxa, float sxb) {
+        double hl = view.pitch().halfLength();
+        double hw = view.pitch().halfWidth();
+        if (Math.abs(wy) > hw) {
+            return;
+        }
+        float strength = (float) (0.6 + 0.4 * Math.min(1, view.tick() * view.tickSeconds() / ViewWeather.MUD_FULL_SECONDS));
+        float w = (sxb - sxa) / patchSpans;
+        for (int i = 0; i < patchSpans; i++) {
+            double wx = cam.worldX(sxa + (i + 0.5f) * w, wy);
+            float level = patches.level(wx, wy, hl, hw);
+            float a = PatchTint.alpha(level, strength);
+            if (a > 0.01f) {
+                ViewColors.set(batch, PatchTint.colour(level), a);
                 batch.draw(white, sxa + i * w, sy, w + 1, 1);
             }
         }

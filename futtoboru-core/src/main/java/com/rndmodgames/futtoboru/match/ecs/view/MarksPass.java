@@ -381,8 +381,8 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     }
 
     private void ensureGrid() {
-        if (puddleSeed != view.groundSeed()) {
-            puddleSeed = view.groundSeed();
+        if (puddleSeed != view.mudSeed()) {
+            puddleSeed = view.mudSeed();
             Arrays.fill(puddle, 0);
         }
         if (wear.length == 0) {

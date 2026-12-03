@@ -34,6 +34,7 @@ public final class ViewFrame implements FrameContext {
     private PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
     private PitchArt.Style pitchStyle = PitchArt.Style.of1888();
     private long groundSeed = DEFAULT_COSMETIC_SEED;
+    private com.rndmodgames.futtoboru.match.ecs.PatchPitch patches;
     private ActorSprites sprites = ActorSprites.NONE;
     private ViewCamera viewCamera = new ViewCamera(pitch);
     private ViewArt art;
@@ -606,6 +607,24 @@ public final class ViewFrame implements FrameContext {
         this.viewCamera = new ViewCamera(pitch);
         viewCamera.resizeView(w, h);
         disposeArt();
+    }
+
+    /**
+     * A-10: the sim's patched ground for this match (read only; {@code null} on a firm day or a bare world), set each
+     * frame by {@link MatchViewer}. The patch cells are drawn from it and the viewer's own mud is seeded from the same
+     * ground ({@link #mudSeed()}).
+     */
+    public com.rndmodgames.futtoboru.match.ecs.PatchPitch patches() {
+        return patches;
+    }
+
+    public void setPatches(com.rndmodgames.futtoboru.match.ecs.PatchPitch patches) {
+        this.patches = patches;
+    }
+
+    /** The seed of the mud and puddles: the sim's ground seed when the match has patches, else {@link #groundSeed()}. */
+    public long mudSeed() {
+        return patches != null ? patches.groundSeed() : groundSeed;
     }
 
     /** Seed of the ground's look (mud patches repeat from it). */
