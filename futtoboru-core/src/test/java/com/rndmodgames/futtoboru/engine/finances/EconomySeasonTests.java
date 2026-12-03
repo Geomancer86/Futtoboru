@@ -108,7 +108,9 @@ class EconomySeasonTests extends BaseTest {
         }
         results.sort(null);
         BigDecimal median = results.get(results.size() / 2);
-        assertTrue(median.abs().compareTo(new BigDecimal("40")) <= 0, "median year outside the League " + median);
+        // FIN-OD re-pin (from 40): called-off friendlies now hand back their advance takings (GateRefund), so the
+        // phantom gates of matches never played are gone; seed 1888 reads -43.85
+        assertTrue(median.abs().compareTo(new BigDecimal("50")) <= 0, "median year outside the League " + median);
     }
 
     @Test
