@@ -1,0 +1,234 @@
+# R-355: births for recent placeholders part 3
+
+Model: Sonnet 5.5. Files: `proposed/staging_corrections.json` (born, confidence, country rows; `confidence` goes to `unverified`) and `proposed/dedupe.json`. Method as in RESEARCH_R_351.md / RESEARCH_R_349.md.
+
+## Method
+1. Club season page wikitext (`action=raw`, fetch tool): a small model printed `Name => link target` for the placeholder names; a title the page did not print was dropped. Only links whose target (parenthetical disambiguator ignored) equals the placeholder's name were kept; Wikipedia redirects/long titles that differ (e.g. Dani Vivian => Daniel Vivian, Peque Fernandez => Gerard Fernandez, Sota Kawasaki, Ganso, Martinelli, Matheuzinho, Neris, Fintelman...) were held back.
+2. Titles looked up on query.wikidata.org by English Wikipedia sitelink (`schema:name`), batches under 2000 characters; birth kept only at day precision (precision 11) and only when a single date exists; country = single P1532, else single P27; two values, "United Kingdom", Kingdom of the Netherlands/Denmark, or a country not in core `countries.json` (Northern Ireland) give no country row. Title year in a "(footballer, born YYYY)" disambiguator must equal the Wikidata birth year.
+3. Age check: no man gets a birth that puts him under 14 or over 45 in any of his 2025/2026/2025-26 squad rows.
+4. Era-split check (new rule): every modern `-1865` id was grepped against all pre-1950 squad rows in `seasons/*/squads.json` (staging and core). **0 era splits**: no modern placeholder id is shared with an old namesake (the PM's earlier -2004 splits cover the known ones).
+5. Two placeholders with the same linked title get the same birth (a man who moved between clubs); `placeholder_born_dupes.py` will pair them. Two different men that share one placeholder id (e.g. Eric Ramirez at Huracan and Tigre) would have conflicted and were dropped.
+
+## Clubs done (2025 / 2025-26 season pages on en.wikipedia)
+Fluminense, Fortaleza, Bahia, Vitoria, Ceara, Sport Recife, Mirassol, Red Bull Bragantino; Argentine: Platense, Independiente, Huracan, Tigre, Banfield, Belgrano, Lanus (rest), Estudiantes, Rosario Central, Argentinos Juniors, San Lorenzo, Newell's, Gimnasia LP, Independiente Rivadavia, Barracas Central, Defensa y Justicia, Central Cordoba SdE, Godoy Cruz, Union; Sunderland (2025-26 page; table cut at 100000 chars); La Liga: Rayo, Real Sociedad, Villarreal, Betis, Celta, Getafe, Espanyol, Athletic, Sevilla, Alaves, Elche, Levante, Girona, Oviedo; Bundesliga: Stuttgart, Leipzig, Leverkusen, Frankfurt, Augsburg, Gladbach, Bremen, Wolfsburg, Heidenheim, Koln, Mainz (few links), St. Pauli; Ligue 1: Marseille, Monaco, Lille, Paris FC, Strasbourg, Rennes; Primeira Liga: Benfica, Nacional, Alverca, Braga; Eredivisie: AZ, Ajax, Utrecht, Feyenoord, Go Ahead, Twente.
+
+## Not reached / source gaps
+- No en.wikipedia 2025-26 season page: Auxerre, Brest, Lorient, Metz, Nantes, Le Havre, Toulouse (prefixsearch shows only up to 2024-25); their men stay placeholders.
+- Season page has no player links (squad in a template): Freiburg, Union Berlin, Hamburg, Lyon, most of Mainz; they stay placeholders.
+- PSG 2025-26 page not retried (2 men); Lanus 2025 page: 5 of 21 linked; Cordoba/Godoy Cruz/Union tables partly unlinked.
+- Next batch idea: same method from each club's main-article squad table for the clubs above, then Serie A (Lazio, Roma, Como, Bologna, Udinese, Cagliari, Fiorentina, Lecce, Cremonese, Verona), Scotland, Turkey, MLS/Mexico/Chile/Colombia clubs and the men without a link (`Name (footballer)` search by club in Wikidata P54).
+
+## Held (nothing set)
+- 1-fc-koeln: `alessio-castro-montes-1-fc-koeln-1865` (Alessio Castro-Montes): dates ['1997-05-17', '1999-05-17']
+- sport-club-do-recife: `caique-franca-sport-club-do-recife-1865` (Caíque França): dates ['1995-06-03', '1998-06-14']
+- club-atletico-huracan: `cesar-ibanez-club-atletico-huracan-1865` (César Ibáñez (footballer, born 1999)): dates ['1999-06-17', '1999-08-19']
+- as-monaco-fc: `christian-mawissa-as-monaco-fc-1865` (Christian Mawissa): dates ['2005-04-18', '2005-05-18']
+- club-sportivo-independiente-rivadavia: `esteban-burgos-club-sportivo-independiente-rivadavia-1865` (Esteban Burgos): dates ['1992-01-08', '1992-01-09']
+- go-ahead-deventer: `evert-linthorst-go-ahead-deventer-1865` (Evert Linthorst): dates ['2000-03-03', '2000-04-03']
+- club-atletico-lanus: `franco-orozco-club-atletico-lanus-1865` (Franco Orozco): dates ['2002-01-09', '2002-01-10']
+- club-atletico-tigre: `guillermo-soto-club-atletico-tigre-1865` (Guillermo Soto): dates ['1994-01-10', '1994-01-19']
+- paris-fc: `hamari-traore-paris-fc-1865` (Hamari Traoré): dates ['1992-01-27', '1992-07-31']
+- sport-club-do-recife: `hyoran-sport-club-do-recife-1865` (Hyoran): dates ['1993-03-08', '1993-05-25']
+- estudiantes-la-plata: `javier-altamirano-estudiantes-la-plata-1865` (Javier Altamirano): dates ['1999-08-21', '1999-09-21']
+- girona-fc: `joel-roca-girona-fc-1865` (Joel Roca): dates ['2005-06-07', '2005-07-07']
+- cd-nacional-madeira: `jose-gomes-cd-nacional-madeira-1865` (José Gomes (footballer, born 1996)): dates ['1996-06-20', '1996-07-20']
+- fortaleza-esporte-clube: `juan-martin-lucero-1865` (Juan Martín Lucero): dates ['1991-11-10', '1991-11-30']
+- fluminense-football-club: `keno-1865` (Keno (footballer)): dates ['1989-09-10', '1991-09-10']
+- godoy-cruz-antonio-tomba: `kevin-parzajuk-godoy-cruz-antonio-tomba-1865` (Kevin Parzajuk): dates ['2002-08-09', '2002-09-09']
+- 1-fc-heidenheim: `leart-paqarada-1-fc-heidenheim-1865` (Leart Paqarada): dates ['1994-10-08', '1994-11-08']
+- platense: `leonel-picco-platense-1865` (Leonel Picco): dates ['1998-10-22', '1999-10-22']
+- fluminense-football-club: `matheus-martinelli-fluminense-football-club-1865` (Matheus Martinelli): dates ['2001-05-10', '2001-10-05']
+- real-oviedo: `nacho-vidal-real-oviedo-1865` (Nacho Vidal (footballer)): dates ['1973-05-05', '1995-01-24']
+- club-atletico-tigre: `nehuen-paz-club-atletico-tigre-1865` (Nehuén Paz): dates ['1993-01-28', '1993-04-28']
+- sport-club-do-recife: `pablo-sport-club-do-recife-1865` (Pablo (footballer, born 1992)): dates ['1992-06-23', '1993-06-23']
+- stade-rennais-fc: `quentin-merlin-stade-rennais-fc-1865` (Quentin Merlin): dates ['2002-05-16', '2002-05-19']
+- sport-club-do-recife: `rafael-thyere-sport-club-do-recife-1865` (Rafael Thyere): dates ['1993-03-27', '1993-05-17']
+- esporte-clube-vitoria: `ruben-rodrigues-esporte-clube-vitoria-1865` (Rúben Rodrigues (footballer, born 1996)): dates ['1996-02-08', '1996-08-02']
+- feyenoord: `sem-steijn-feyenoord-1865` (Sem Steijn): dates ['2001-11-12', '2001-11-17']
+- werder-bremen: `skelly-alvero-werder-bremen-1865` (Skelly Alvero): dates ['2002-05-02', '2002-05-04']
+- elche-cf: `tete-morente-elche-cf-1865` (Tete Morente): dates ['1996-12-02', '1996-12-04']
+- club-atletico-huracan: `victor-cantillo-club-atletico-huracan-1865` (Víctor Cantillo): dates ['1991-10-15', '1993-10-15']
+- rosario-central: `victor-malcorra-rosario-central-1865` (Víctor Malcorra): dates ['1987-06-24', '1987-07-24']
+- esporte-clube-bahia: `yago-felipe-esporte-clube-bahia-1865` (Yago Felipe): dates ['1995-02-03', '1995-02-13']
+
+## Linked title but no day-precision birth / no sitelink row (stay placeholders)
+- fc-alverca: `abderrahmane-soumare-fc-alverca-1865`
+- banfield-athletic-club: `agustin-alaniz-banfield-athletic-club-1865`
+- club-atletico-independiente: `alvaro-angulo-club-atletico-independiente-1865`, `rodrigo-fernandez-cedres-club-atletico-independiente-1865`
+- feyenoord: `arman-nahany-feyenoord-1865`, `hakeem-agboluaje-feyenoord-1865`, `ismail-ka-feyenoord-1865`, `jeremiah-st-juste-feyenoord-1865`, `lucas-gardenier-feyenoord-1865`, `luciano-valente-feyenoord-1865`, `manou-berger-feyenoord-1865`
+- eintracht-frankfurt: `ayoube-amaimouni-echghouyab-eintracht-frankfurt-1865`, `eba-bekir-is-eintracht-frankfurt-1865`
+- fc-utrecht: `bjorn-menzo-fc-utrecht-1865`, `jaygo-van-ommeren-fc-utrecht-1865`, `justin-eversen-fc-utrecht-1865`, `kevin-gadellaa-fc-utrecht-1865`, `mees-eppink-fc-utrecht-1865`, `per-kloosterboer-fc-utrecht-1865`, `rafik-el-arguioui-fc-utrecht-1865`, `viggo-plantinga-fc-utrecht-1865`
+- club-sportivo-independiente-rivadavia: `emiliano-saliadarre-club-sportivo-independiente-rivadavia-1865`, `imanol-segovia-club-sportivo-independiente-rivadavia-1865`, `ivan-valdez-club-sportivo-independiente-rivadavia-1865`, `jorge-sanguina-club-sportivo-independiente-rivadavia-1865`, `lautaro-rios-club-sportivo-independiente-rivadavia-1865`, `pedro-souto-club-sportivo-independiente-rivadavia-1865`, `tobias-ostchega-club-sportivo-independiente-rivadavia-1865`
+- esporte-clube-vitoria: `fabio-soares-esporte-clube-vitoria-1865`
+- twente: `guilherme-peixoto-twente-1865`, `sam-karssies-twente-1865`, `yannick-gerritsen-twente-1865`
+- defensa-y-justicia: `hernan-zuliani-defensa-y-justicia-1865`, `josue-reinatti-defensa-y-justicia-1865`
+- 1-fc-koeln: `isak-bergmann-johannesson-1-fc-koeln-1865`
+- fluminense-football-club: `isaque-fluminense-football-club-1865`, `victor-hugo-fluminense-football-club-1865`
+- elche-cf: `john-donald-elche-cf-1865`
+- newells-old-boys: `juan-ignacio-mendez-newells-old-boys-1865`
+- club-atletico-huracan: `leonel-perez-club-atletico-huracan-1865`
+- fc-augsburg: `mahmut-kucuksahin-fc-augsburg-1865`
+- fc-st-pauli: `marwin-schmitz-fc-st-pauli-1865`
+- vfl-wolfsburg: `mathys-angely-vfl-wolfsburg-1865`
+- san-lorenzo-de-almagro: `nahuel-arias-san-lorenzo-de-almagro-1865`
+- club-atletico-lanus: `nicolas-claa-club-atletico-lanus-1865`, `ronaldo-de-jesus-club-atletico-lanus-1865`
+- sport-lisboa-e-benfica: `rodrigo-rego-sport-lisboa-e-benfica-1865`
+- rc-strasbourg: `stefan-bajic-rc-strasbourg-1865`
+- go-ahead-deventer: `stefan-ingi-sigurdarson-go-ahead-deventer-1865`
+- levante-ud: `tay-abed-levante-ud-1865`
+- sunderland: `trey-samuel-ogunsuyi-sunderland-1865`
+
+## Placeholders left per club (2025/2026/2025-26 squad rows, all causes)
+- atletico-mineiro: 28
+- sao-paulo-futebol-clube: 28
+- us-lecce: 27
+- toulouse-fc: 27
+- universidad-catolica: 25
+- us-cremonese: 24
+- fc-metz: 24
+- colo-colo: 23
+- atletico-nacional: 22
+- deportivo-toluca: 22
+- hellas-verona-fbc: 22
+- cruzeiro-esporte-clube: 21
+- esporte-clube-juventude: 21
+- fc-nantes: 21
+- le-havre-ac: 21
+- fc-lorient: 20
+- stade-brestois-29: 20
+- hamburger-sv: 19
+- aj-auxerre: 19
+- tigres-uanl: 18
+- dunfermline-athletic: 18
+- far-rabat: 18
+- olympique-lyonnais: 18
+- al-ahli-saudi-fc: 17
+- vasco-da-gama: 17
+- usm-alger: 17
+- udinese-calcio: 17
+- club-atletico-lanus: 16
+- st-mirren: 16
+- lazio: 16
+- sydney-fc: 15
+- como-1907: 15
+- mamelodi-sundowns: 14
+- cagliari-calcio: 14
+- botafogo-football-club: 13
+- athletic-club-de-madrid: 13
+- acf-fiorentina: 13
+- 1-fc-union-berlin: 13
+- 1-fsv-mainz-05: 13
+- cruz-azul: 12
+- fluminense-football-club: 12
+- godoy-cruz-antonio-tomba: 12
+- celtic: 12
+- sport-club-internacional-porto-alegre: 11
+- sport-club-do-recife: 11
+- river-plate-buenos-aires: 11
+- club-atletico-central-cordoba-santiago-del-estero: 11
+- sport-clube-uniao-torreense: 11
+- fc-chernihiv: 11
+- kf-dukagjini: 11
+- zamalek-sc: 11
+- as-roma: 11
+- bologna-fc-1909: 11
+- sporting-clube-de-portugal: 10
+- fc-ferizaj: 10
+- auckland-fc: 10
+- gremio-porto-alegre: 9
+- sc-freiburg: 9
+- konyaspor: 9
+- fc-utrecht: 9
+- sarpsborg-08-ff: 8
+- santos-futebol-clube: 8
+- argentinos-juniors: 8
+- club-sportivo-independiente-rivadavia: 8
+- club-atletico-tigre: 8
+- rosario-central: 8
+- cd-nacional-madeira: 8
+- feyenoord: 8
+- go-ahead-deventer: 8
+- kawasaki-frontale: 7
+- lillestrom-sk: 7
+- sport-club-corinthians-paulista: 7
+- esporte-clube-vitoria: 7
+- boca-juniors: 7
+- club-atletico-huracan: 7
+- club-atletico-independiente: 7
+- san-lorenzo-de-almagro: 7
+- rayo-vallecano: 7
+- nec-nijmegen: 7
+- union-saint-gilloise: 7
+- rsc-anderlecht: 7
+- borussia-dortmund: 7
+- 1-fc-heidenheim: 7
+- ceara-sporting-club: 6
+- barracas-central: 6
+- club-atletico-union-santa-fe: 6
+- az-alkmaar: 6
+- rc-lens: 6
+- ogc-nice: 6
+- trabzonspor: 6
+- palestra-italia-sao-paulo: 5
+- clube-de-regatas-do-flamengo: 5
+- racing-club-avellaneda: 5
+- platense: 5
+- newells-old-boys: 5
+- machida-zelvia: 5
+- eintracht-frankfurt: 5
+- 1-fc-koeln: 5
+- vancouver-whitecaps-fc: 4
+- mirassol-futebol-clube: 4
+- esporte-clube-bahia: 4
+- fortaleza-esporte-clube: 4
+- estudiantes-la-plata: 4
+- chelsea: 3
+- dynamo-kyiv: 3
+- spartak-moscow: 3
+- brentford: 3
+- newcastle-united: 3
+- fc-augsburg: 3
+- werder-bremen: 3
+- fc-alverca: 3
+- twente: 3
+- defensa-y-justicia: 2
+- banfield-athletic-club: 2
+- gimnasia-y-esgrima-la-plata: 2
+- red-bull-bragantino: 2
+- aston-villa: 2
+- paris-saint-germain-fc: 2
+- vfb-stuttgart: 2
+- futebol-clube-do-porto: 2
+- sunderland: 2
+- athletic-club: 2
+- elche-cf: 2
+- real-oviedo: 2
+- borussia-monchengladbach: 2
+- vfl-wolfsburg: 2
+- as-monaco-fc: 2
+- fc-st-pauli: 2
+- paris-fc: 2
+- inter-miami-cf: 1
+- seattle-sounders-fc: 1
+- royal-arsenal: 1
+- real-sociedad: 1
+- internazionale-milano: 1
+- fc-bayern-muenchen: 1
+- paok-thessaloniki: 1
+- fc-krasnodar: 1
+- liverpool: 1
+- afc-bournemouth: 1
+- everton: 1
+- west-ham-united: 1
+- sport-lisboa-e-benfica: 1
+- villarreal-cf: 1
+- getafe-cf: 1
+- sevilla-fc: 1
+- deportivo-alaves: 1
+- levante-ud: 1
+- girona-fc: 1
+- rb-leipzig: 1
+- olympique-de-marseille: 1
+- rc-strasbourg: 1
+- sc-braga: 1
+- stade-rennais-fc: 1
