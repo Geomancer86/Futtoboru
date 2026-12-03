@@ -48,6 +48,7 @@ public final class TrainingMethods {
     public static final int WAGE_PENCE_PER_MAN_DAY = 24;
     /** placeholder (D30): an AI club spends at most this share of its balance a week on its regime */
     public static final double AI_PURSE_SHARE = 0.01;
+    private static final int PENCE_A_POUND = 240;
     /** placeholder (D30): a man who does not know a method gets this share of it */
     public static final double UNKNOWN_SHARE = 0.5;
     /** placeholder (D30): condition a man loses on the spree */
@@ -395,7 +396,8 @@ public final class TrainingMethods {
     /** @return the advice for the purse of the club's balance ({@link #AI_PURSE_SHARE} of it a week) */
     public static Map<String, String> adviceFor(SaveGame game, Club club, int year) {
         double balance = club.getClubBalance() != null ? club.getClubBalance().doubleValue() : 0;
-        return advise(game, club, year, Math.max(0, Math.round(balance * 100 * AI_PURSE_SHARE)));
+        // FIX-AIDEBT3: a pound is 240 pence (it was reckoned at 100, a purse of 0.42 % of the balance)
+        return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * AI_PURSE_SHARE)));
     }
 
     /** AI clubs: the regime is the trainer's advice within the purse (the player's own rules, D31). */
