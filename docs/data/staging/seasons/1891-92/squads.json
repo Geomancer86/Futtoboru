@@ -15,9 +15,10 @@
       "jimmy-millar-1871",
       "john-scott-1865",
       "james-logan-1865",
-      "david-hannah-1867"
+      "david-hannah-1867",
+      "john-oliver-1865"
     ],
-    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists)."
+    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists). Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234). Year span only, unverified."
   },
   {
     "club": "everton",
@@ -185,9 +186,12 @@
       "handel-bentley-1865",
       "david-mcfetteridge-1865",
       "john-somerville-1865",
-      "jim-cassidy-1865"
+      "jim-cassidy-1865",
+      "alex-paton-1865",
+      "james-brogan-1864",
+      "peter-bullough-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Alex Paton 1890-99; James Brogan 1884-92; Peter Bullough 1888-92. Year spans only, unverified."
   },
   {
     "club": "wolverhampton-wanderers",
@@ -261,9 +265,11 @@
       "moses-sanders-1873",
       "jimmy-ross-1866",
       "george-drummond-1865",
-      "fred-dewhurst-1863"
+      "fred-dewhurst-1863",
+      "thomas-towie-1865",
+      "hugh-gallacher-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-91, unverified: Wikipedia 'List of Preston North End F.C. players' gives career spans covering 1891-92 (Jimmy Ross 1883-94, top scorer 1891-92 with 18 goals; George Drummond 1883-99; Fred Dewhurst 1888-95). Ids reused from core/staging."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-91, unverified: Wikipedia 'List of Preston North End F.C. players' gives career spans covering 1891-92 (Jimmy Ross 1883-94, top scorer 1891-92 with 18 goals; George Drummond 1883-99; Fred Dewhurst 1888-95). Ids reused from core/staging. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Thomas Towie 1891-92 (Q16198137, birth 1868-11-21 matches staged thomas-towie-1865); Hugh Gallacher 1890-92 (Q10551136). Year spans only, unverified."
   },
   {
     "club": "derby-county",
@@ -277,9 +283,15 @@
       "walter-roulstone-1864",
       "johnny-mcmillan-1871",
       "jimmy-methven-1868",
-      "jonathan-staley-1868"
+      "jonathan-staley-1868",
+      "charles-bunyan-1869",
+      "ernest-hickinbottom-1864",
+      "arthur-latham-1863",
+      "jimmy-mclachlan-1865",
+      "arthur-hardy-1865",
+      "george-ekins-1871"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92; Ernest Hickinbottom 1888-93; Arthur Latham 1888-92; Jimmy McLachlan 1890-93; Arthur Hardy 1891-93 (Q4798973); George Ekins 1891-93 (Q5538929). Year spans only, unverified; Wikipedia gives Hardy and Ekins Derby 1891-1893."
   },
   {
     "club": "accrington",
