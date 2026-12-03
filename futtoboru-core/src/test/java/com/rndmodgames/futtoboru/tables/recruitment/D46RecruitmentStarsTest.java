@@ -249,7 +249,7 @@ class D46RecruitmentStarsTest extends ScreenHarness {
                     String where = where("committee " + m, size);
                     assertFits(stage, screen, where);
                     assertNotNull(text(screen), where);
-                    if (m != GameOptions.FiguresMode.WORDS) {
+                    if (m == GameOptions.FiguresMode.WORDS_STARS) {
                         assertTrue(visibleStars(screen) >= 1, where + ": the supporters' stars");
                     } else {
                         assertEquals(0, visibleStars(screen), where);
