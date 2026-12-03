@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1890-91,1,stoke,22,13,7,2,57,39,33,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,2,sunderland-albion,22,12,6,4,69,28,30,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,3,grimsby-town,22,11,5,6,43,27,27,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,4,birmingham-st-georges,22,12,2,8,64,62,26,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,5,nottingham-forest,22,9,7,6,66,39,23,points 23 vs 2W+D 25,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,6,darwen,22,10,3,9,64,59,23,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,7,walsall,22,9,3,10,34,61,21,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,8,crewe-alexandra,22,8,4,10,59,67,20,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,9,newton-heath,22,7,3,12,37,55,17,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,10,small-heath,22,7,2,13,58,66,16,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,11,bootle,22,3,7,12,40,61,13,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1890-91,12,sheffield-wednesday,22,4,5,13,39,66,13,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html

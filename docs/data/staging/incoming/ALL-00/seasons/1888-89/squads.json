@@ -1,0 +1,22 @@
+[
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "william-tait-1864",
+      "john-mitchell-1861",
+      "alf-farman-1869",
+      "george-owen-1865"
+    ],
+    "notes": "ALL-00: men added to the 1888-89 Combination squad. William Tait (Newton Heath 1886-88 and again 1888-89, scored 4 Combination goals): https://en.wikipedia.org/wiki/William_Tait_(footballer) and https://en.wikipedia.org/wiki/1888%E2%80%9389_Newton_Heath_LYR_F.C._season. John Mitchell (left for Bolton, returned Oct 1888; Newton Heath 1888-91): https://en.wikipedia.org/wiki/John_Mitchell_(footballer,_died_1938). Alf Farman (joined early 1889, three friendlies): https://en.wikipedia.org/wiki/Alf_Farman. George Owen (\"G. Owen\", scored in the Combination and the Manchester Cup; mufcinfo lists George Owen of Wales): https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18891890.htm - core id george-owen-1865 is the Wrexham man, identity with the Newton Heath man unverified. Also named by surname only (not staged): Gale (scored 3), Walton (scored 1)."
+  },
+  {
+    "club": "darwen",
+    "ground": "barley-bank",
+    "players": [
+      "william-holden-1860",
+      "jonty-entwistle-1868"
+    ],
+    "notes": "ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92."
+  }
+]

@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1889-90,1,sheffield-wednesday,22,15,2,5,70,39,32,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,2,bootle,22,13,2,7,66,39,28,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,3,sunderland-albion,21,12,2,7,64,39,28,points 28 vs 2W+D 26,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,4,grimsby-town,22,12,2,8,58,47,26,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,5,crewe-alexandra,22,11,2,9,68,59,24,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,6,darwen,22,10,2,10,70,75,22,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,7,birmingham-st-georges,21,9,3,9,62,49,21,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,8,newton-heath,22,9,2,11,40,44,20,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,9,walsall,22,8,3,11,44,59,19,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,10,small-heath,22,6,5,11,44,67,17,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,11,nottingham-forest,22,6,5,11,31,62,17,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1889-90,12,long-eaton-rangers,22,4,2,16,35,73,10,,SRC:https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
