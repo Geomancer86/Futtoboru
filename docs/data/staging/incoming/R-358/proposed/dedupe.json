@@ -48,5 +48,15 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-358: same name and same full birth date 2000-05-08 as the dated man."
+  },
+  {
+    "keep": "roger-ibanez-1998",
+    "drop": "roger-ibanez-al-ahli-saudi-fc-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Iba%C3%B1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: same name and same full birth date 1998-11-23 as the dated man."
   }
 ]

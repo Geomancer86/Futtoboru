@@ -8830,5 +8830,2993 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gonzalez-universidad-catolica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-02-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Gonz%C3%A1lez_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-02-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gonzalez-universidad-catolica-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Gonz%C3%A1lez_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "fernando-zampedri-universidad-catolica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1988-02-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Zampedri",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1988-02-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "fernando-zampedri-universidad-catolica-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Zampedri",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-perez-universidad-catolica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-06-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_P%C3%A9rez_(Chilean_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-06-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-perez-universidad-catolica-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_P%C3%A9rez_(Chilean_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "juan-francisco-rossel-universidad-catolica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-03-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Francisco_Rossel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-03-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "juan-francisco-rossel-universidad-catolica-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Francisco_Rossel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "leenhan-romero-universidad-catolica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-11-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leenhan_Romero",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-11-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "leenhan-romero-universidad-catolica-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leenhan_Romero",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "brayan-cortes-colo-colo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brayan_Cort%C3%A9s",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-03-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "brayan-cortes-colo-colo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brayan_Cort%C3%A9s",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-gutierrez-colo-colo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-07-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Guti%C3%A9rrez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-07-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bruno-gutierrez-colo-colo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Guti%C3%A9rrez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "cristian-riquelme-colo-colo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-10-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristian_Riquelme",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-10-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "cristian-riquelme-colo-colo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristian_Riquelme",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gutierrez-colo-colo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Guti%C3%A9rrez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-02-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gutierrez-colo-colo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Guti%C3%A9rrez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "salomon-rodriguez-colo-colo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salom%C3%B3n_Rodr%C3%ADguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-02-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "salomon-rodriguez-colo-colo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salom%C3%B3n_Rodr%C3%ADguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "andres-sarmiento-atletico-nacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-01-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Sarmiento",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-01-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "andres-sarmiento-atletico-nacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Sarmiento",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "luis-marquinez-atletico-nacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-04-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Marquinez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-04-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "luis-marquinez-atletico-nacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Marquinez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "william-tesillo-atletico-nacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Tesillo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1990-02-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "william-tesillo-atletico-nacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Tesillo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "abdulrahman-al-sanbi-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abdulrahman_Al-Sanbi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-02-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "abdulrahman-al-sanbi-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abdulrahman_Al-Sanbi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "eid-al-muwallad-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eid_Al-Muwallad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-02-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "eid-al-muwallad-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eid_Al-Muwallad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "mohammed-abdulrahman-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammed_Abdulrahman_(footballer,_born_2003)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-01-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mohammed-abdulrahman-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammed_Abdulrahman_(footballer,_born_2003)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "mohammed-sulaiman-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammed_Sulaiman_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-04-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mohammed-sulaiman-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammed_Sulaiman_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-mathias-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-07-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Mathias",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-07-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-mathias-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Mathias",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-mathias-al-ahli-saudi-fc-1865",
+    "field": "country",
+    "old": "saudi-arabia",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Mathias",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "roger-ibanez-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-11-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Iba%C3%B1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-11-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "roger-ibanez-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Iba%C3%B1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "roger-ibanez-al-ahli-saudi-fc-1865",
+    "field": "country",
+    "old": "saudi-arabia",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Iba%C3%B1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "saleh-abu-al-shamat-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-08-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saleh_Abu_Al-Shamat",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-08-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "saleh-abu-al-shamat-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saleh_Abu_Al-Shamat",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "valentin-atangana-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-08-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valentin_Atangana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-08-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "valentin-atangana-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valentin_Atangana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "valentin-atangana-al-ahli-saudi-fc-1865",
+    "field": "country",
+    "old": "saudi-arabia",
+    "new": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valentin_Atangana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-hawsawi-al-ahli-saudi-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-01-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Hawsawi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-01-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-hawsawi-al-ahli-saudi-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Hawsawi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "akol-akon-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2009-05-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akol_Akon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2009-05-21 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "akol-akon-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akol_Akon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ben-garuccio-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-06-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Garuccio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-06-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ben-garuccio-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Garuccio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "gus-hoefsloot-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-03-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gus_Hoefsloot",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-03-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "gus-hoefsloot-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gus_Hoefsloot",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "harrison-devenish-meares-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-10-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrison_Devenish-Meares",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1996-10-27 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "harrison-devenish-meares-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrison_Devenish-Meares",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "joe-lolley-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-08-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Lolley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1992-08-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-lolley-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Lolley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "joe-lolley-sydney-fc-1865",
+    "field": "country",
+    "old": "australia",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Lolley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "jordan-courtney-perkins-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-11-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jordan_Courtney-Perkins",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-11-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "jordan-courtney-perkins-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jordan_Courtney-Perkins",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "rhys-youlley-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-02-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhys_Youlley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-02-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "rhys-youlley-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhys_Youlley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "tiago-quintal-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-06-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Quintal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-06-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tiago-quintal-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Quintal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "victor-campuzano-sydney-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-05-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Campuzano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-05-31 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "victor-campuzano-sydney-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Campuzano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "victor-campuzano-sydney-fc-1865",
+    "field": "country",
+    "old": "australia",
+    "new": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Campuzano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "cameron-howieson-auckland-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-12-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cameron_Howieson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1994-12-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "cameron-howieson-auckland-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cameron_Howieson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "lachlan-brook-auckland-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lachlan_Brook",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-02-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lachlan-brook-auckland-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lachlan_Brook",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "lachlan-brook-auckland-fc-1865",
+    "field": "country",
+    "old": "new-zealand",
+    "new": "australia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lachlan_Brook",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "luka-vicelich-auckland-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-05-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luka_Vicelich",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2008-05-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "luka-vicelich-auckland-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luka_Vicelich",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "sam-cosgrove-auckland-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-12-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Cosgrove",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1996-12-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "sam-cosgrove-auckland-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Cosgrove",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "sam-cosgrove-auckland-fc-1865",
+    "field": "country",
+    "old": "new-zealand",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Cosgrove",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "van-fitzharris-auckland-fc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-01-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Van_Fitzharris",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2008-01-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "van-fitzharris-auckland-fc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Van_Fitzharris",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-sales-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-07-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Sales_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-07-03 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-sales-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Sales_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-sales-mamelodi-sundowns-1865",
+    "field": "country",
+    "old": "south-africa",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Sales_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "brayan-leon-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-10-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brayan_Le%C3%B3n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-10-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "brayan-leon-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brayan_Le%C3%B3n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "brayan-leon-mamelodi-sundowns-1865",
+    "field": "country",
+    "old": "south-africa",
+    "new": "colombia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brayan_Le%C3%B3n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "divine-lunga-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-05-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Divine_Lunga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-05-28 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "divine-lunga-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Divine_Lunga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "divine-lunga-mamelodi-sundowns-1865",
+    "field": "country",
+    "old": "south-africa",
+    "new": "zimbabwe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Divine_Lunga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "grant-kekana-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1992-10-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grant_Kekana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1992-10-31 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "grant-kekana-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grant_Kekana",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "keanu-cupido-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-01-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keanu_Cupido",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-01-15 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "keanu-cupido-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keanu_Cupido",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "kegan-johannes-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kegan_Johannes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-03-31 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kegan-johannes-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kegan_Johannes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "kutlwano-letlhaku-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-03-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kutlwano_Letlhaku",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-03-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kutlwano-letlhaku-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kutlwano_Letlhaku",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "lebo-mothiba-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lebo_Mothiba",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1996-01-28 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lebo-mothiba-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lebo_Mothiba",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-allende-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_Allende",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-04-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-allende-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_Allende",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-allende-mamelodi-sundowns-1865",
+    "field": "country",
+    "old": "south-africa",
+    "new": "chile",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_Allende",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "monnapule-saleng-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-03-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monnapule_Saleng",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-03-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "monnapule-saleng-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monnapule_Saleng",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "nuno-santos-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-03-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuno_Santos_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-03-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "nuno-santos-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuno_Santos_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "nuno-santos-mamelodi-sundowns-1865",
+    "field": "country",
+    "old": "south-africa",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuno_Santos_(footballer,_born_1999)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "tashreeq-matthews-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-09-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tashreeq_Matthews",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-09-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tashreeq-matthews-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tashreeq_Matthews",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "thato-sibiya-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-06-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thato_Sibiya",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-06-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "thato-sibiya-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thato_Sibiya",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "zuko-mdunyelwa-mamelodi-sundowns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-07-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zuko_Mdunyelwa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-07-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "zuko-mdunyelwa-mamelodi-sundowns-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zuko_Mdunyelwa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-khaldi-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-07-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Khaldi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-07-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-khaldi-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Khaldi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "che-malone-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-05-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Che_Malone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-05-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "che-malone-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Che_Malone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "che-malone-usm-alger-1865",
+    "field": "country",
+    "old": "algeria",
+    "new": "cameroon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Che_Malone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "haithem-loucif-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-07-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haithem_Loucif",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1996-07-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "haithem-loucif-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haithem_Loucif",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ilyes-chetti-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-01-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilyes_Chetti",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-01-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ilyes-chetti-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilyes_Chetti",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "rayane-mahrouz-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-11-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rayane_Mahrouz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-11-30 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "rayane-mahrouz-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rayane_Mahrouz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-draoui-usm-alger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-02-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Draoui",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1994-02-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "zakaria-draoui-usm-alger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakaria_Draoui",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-hammoudan-far-rabat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1991-07-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Hammoudan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1991-07-12 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-hammoudan-far-rabat-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Hammoudan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "anas-bach-far-rabat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anas_Bach",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-02-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "anas-bach-far-rabat-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anas_Bach",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "marouane-louadni-far-rabat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Louadni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-01-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "marouane-louadni-far-rabat-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Louadni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "to-carneiro-far-rabat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-11-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C3%B3_Carneiro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-11-05 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "to-carneiro-far-rabat-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C3%B3_Carneiro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "to-carneiro-far-rabat-1865",
+    "field": "country",
+    "old": "morocco",
+    "new": "angola",
+    "sources": [
+      "https://en.wikipedia.org/wiki/T%C3%B3_Carneiro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "youssef-el-fahli-far-rabat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-04-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Youssef_El_Fahli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-04-27 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "youssef-el-fahli-far-rabat-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Youssef_El_Fahli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "akihiro-ienaga-kawasaki-frontale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1986-06-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akihiro_Ienaga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1986-06-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "akihiro-ienaga-kawasaki-frontale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akihiro_Ienaga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "louis-yamaguchi-kawasaki-frontale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-05-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Yamaguchi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-05-28 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "louis-yamaguchi-kawasaki-frontale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Yamaguchi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "marcinho-kawasaki-frontale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1995-05-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcinho_(footballer,_born_May_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1995-05-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "marcinho-kawasaki-frontale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcinho_(footballer,_born_May_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "marcinho-kawasaki-frontale-1865",
+    "field": "country",
+    "old": "japan",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcinho_(footballer,_born_May_1995)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "yuki-yamamoto-kawasaki-frontale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-11-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuki_Yamamoto_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-11-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "yuki-yamamoto-kawasaki-frontale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuki_Yamamoto_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "asahi-masuyama-machida-zelvia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-01-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asahi_Masuyama",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-01-29 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "asahi-masuyama-machida-zelvia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asahi_Masuyama",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "erik-machida-zelvia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1994-07-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erik_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1994-07-18 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "erik-machida-zelvia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erik_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "erik-machida-zelvia-1865",
+    "field": "country",
+    "old": "japan",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erik_(footballer,_born_1994)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "kosei-tani-machida-zelvia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-11-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K%C5%8Dsei_Tani",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-11-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kosei-tani-machida-zelvia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K%C5%8Dsei_Tani",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "shota-fujio-machida-zelvia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sh%C5%8Dta_Fujio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-05-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "shota-fujio-machida-zelvia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sh%C5%8Dta_Fujio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-karlsbakk-sarpsborg-08-ff-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Karlsbakk",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-04-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-karlsbakk-sarpsborg-08-ff-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Karlsbakk",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "frederik-carstensen-sarpsborg-08-ff-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-04-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederik_Carstensen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-04-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "frederik-carstensen-sarpsborg-08-ff-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederik_Carstensen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "frederik-carstensen-sarpsborg-08-ff-1865",
+    "field": "country",
+    "old": "norway",
+    "new": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederik_Carstensen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "jo-inge-berget-sarpsborg-08-ff-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-09-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo_Inge_Berget",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1990-09-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "jo-inge-berget-sarpsborg-08-ff-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo_Inge_Berget",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "eric-kitolano-lillestrom-sk-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-09-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Kitolano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-09-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "eric-kitolano-lillestrom-sk-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Kitolano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-lehne-olsen-lillestrom-sk-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1991-06-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Lehne_Olsen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1991-06-29 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-lehne-olsen-lillestrom-sk-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Lehne_Olsen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "adem-zorgane-union-saint-gilloise-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-01-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adem_Zorgane",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-01-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "adem-zorgane-union-saint-gilloise-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adem_Zorgane",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "adem-zorgane-union-saint-gilloise-1865",
+    "field": "country",
+    "old": "belgium",
+    "new": "algeria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adem_Zorgane",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "christian-burgess-union-saint-gilloise-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1991-10-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Burgess",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1991-10-07 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "christian-burgess-union-saint-gilloise-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Burgess",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "guilherme-smith-union-saint-gilloise-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guilherme_Smith",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-06-11 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "guilherme-smith-union-saint-gilloise-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guilherme_Smith",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "guilherme-smith-union-saint-gilloise-1865",
+    "field": "country",
+    "old": "belgium",
+    "new": "brazil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guilherme_Smith",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "ali-maamar-rsc-anderlecht-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-03-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Maamar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-03-23 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ali-maamar-rsc-anderlecht-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Maamar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ali-maamar-rsc-anderlecht-1865",
+    "field": "country",
+    "old": "belgium",
+    "new": "morocco",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Maamar",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "ilay-camara-rsc-anderlecht-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-01-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilay_Camara",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-01-18 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ilay-camara-rsc-anderlecht-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilay_Camara",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-hey-rsc-anderlecht-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-04-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Hey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-04-13 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-hey-rsc-anderlecht-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Hey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "lucas-hey-rsc-anderlecht-1865",
+    "field": "country",
+    "old": "belgium",
+    "new": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Hey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "mihajlo-cvetkovic-rsc-anderlecht-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2007-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mihajlo_Cvetkovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2007-01-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mihajlo-cvetkovic-rsc-anderlecht-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mihajlo_Cvetkovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "mihajlo-cvetkovic-rsc-anderlecht-1865",
+    "field": "country",
+    "old": "belgium",
+    "new": "serbia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mihajlo_Cvetkovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "tristan-degreef-rsc-anderlecht-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-01-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tristan_Degreef",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-01-19 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tristan-degreef-rsc-anderlecht-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tristan_Degreef",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "adam-kaied-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-03-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Kaied",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-03-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "adam-kaied-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Kaied",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "adam-kaied-zamalek-sc-1865",
+    "field": "country",
+    "old": "egypt",
+    "new": "palestine",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Kaied",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-abdel-rahim-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Abdel_Rahim",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-01-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-abdel-rahim-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Abdel_Rahim",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-sherif-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2003-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Sherif",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2003-02-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ahmed-sherif-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Sherif",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "chico-banza-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-12-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chico_Banza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-12-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "chico-banza-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chico_Banza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "chico-banza-zamalek-sc-1865",
+    "field": "country",
+    "old": "egypt",
+    "new": "angola",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chico_Banza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "mohamed-ismail-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-08-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Ismail_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-08-01 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mohamed-ismail-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Ismail_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "mohamed-shehata-zamalek-sc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Shehata_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-02-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mohamed-shehata-zamalek-sc-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Shehata_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "fran-perez-rayo-vallecano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2002-09-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fran_P%C3%A9rez_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2002-09-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "fran-perez-rayo-vallecano-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fran_P%C3%A9rez_(footballer,_born_2002)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "luiz-felipe-rayo-vallecano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-03-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Felipe_(footballer,_born_March_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-03-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "luiz-felipe-rayo-vallecano-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Felipe_(footballer,_born_March_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "randy-nteka-rayo-vallecano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-12-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Randy_Nteka",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-12-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "randy-nteka-rayo-vallecano-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Randy_Nteka",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "randy-nteka-rayo-vallecano-1865",
+    "field": "country",
+    "old": "spain",
+    "new": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Randy_Nteka",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "bryan-linssen-nec-nijmegen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1990-10-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Linssen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1990-10-08 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "bryan-linssen-nec-nijmegen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Linssen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "darko-nejasmic-nec-nijmegen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1999-01-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darko_Neja%C5%A1mi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1999-01-25 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "darko-nejasmic-nec-nijmegen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darko_Neja%C5%A1mi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "darko-nejasmic-nec-nijmegen-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "croatia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darko_Neja%C5%A1mi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "noe-lebreton-nec-nijmegen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-04-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%A9_Lebreton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-04-22 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "noe-lebreton-nec-nijmegen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%A9_Lebreton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "noe-lebreton-nec-nijmegen-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No%C3%A9_Lebreton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "philippe-sandler-nec-nijmegen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1997-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philippe_Sandler",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1997-02-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "philippe-sandler-nec-nijmegen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philippe_Sandler",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "tjaronn-chery-nec-nijmegen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1988-06-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tjaronn_Chery",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1988-06-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "tjaronn-chery-nec-nijmegen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tjaronn_Chery",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "tjaronn-chery-nec-nijmegen-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "suriname",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tjaronn_Chery",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "alexandre-penetra-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2001-09-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandre_Penetra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2001-09-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "alexandre-penetra-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandre_Penetra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "alexandre-penetra-az-alkmaar-1865",
+    "field": "country",
+    "old": "netherlands",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandre_Penetra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "kees-smit-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2006-01-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kees_Smit",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2006-01-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kees-smit-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kees_Smit",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "mees-de-wit-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-04-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mees_de_Wit",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-04-17 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "mees-de-wit-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mees_de_Wit",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ro-zangelo-daal-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ro-Zangelo_Daal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-02-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ro-zangelo-daal-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ro-Zangelo_Daal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "rome-jayden-owusu-oduro-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-07-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rome-Jayden_Owusu-Oduro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-07-02 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "rome-jayden-owusu-oduro-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rome-Jayden_Owusu-Oduro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "wouter-goes-az-alkmaar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2004-06-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wouter_Goes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2004-06-10 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "wouter-goes-az-alkmaar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wouter_Goes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ismaelo-ganiou-rc-lens-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2005-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isma%C3%ABlo_Ganiou",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2005-03-14 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "ismaelo-ganiou-rc-lens-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isma%C3%ABlo_Ganiou",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "ismaelo-ganiou-rc-lens-1865",
+    "field": "country",
+    "old": "france",
+    "new": "burkina-faso",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isma%C3%ABlo_Ganiou",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+  },
+  {
+    "kind": "person",
+    "id": "kyllian-antonio-rc-lens-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyllian_Antonio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2008-01-04 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "kyllian-antonio-rc-lens-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyllian_Antonio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "matthieu-udol-rc-lens-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1996-03-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthieu_Udol",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1996-03-20 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "matthieu-udol-rc-lens-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthieu_Udol",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "odsonne-edouard-rc-lens-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1998-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odsonne_%C3%89douard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 1998-01-16 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "odsonne-edouard-rc-lens-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odsonne_%C3%89douard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "djibril-coulibaly-ogc-nice-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2008-11-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djibril_Coulibaly_(footballer,_born_2008)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2008-11-18 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "djibril-coulibaly-ogc-nice-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djibril_Coulibaly_(footballer,_born_2008)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "melvin-bard-ogc-nice-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-11-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melvin_Bard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-11-06 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "melvin-bard-ogc-nice-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Melvin_Bard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "sofiane-diop-ogc-nice-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "2000-06-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sofiane_Diop",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: the article is linked from the squad table of the club page on en.wikipedia; its Wikidata item prints the birth date 2000-06-09 (day precision)."
+  },
+  {
+    "kind": "person",
+    "id": "sofiane-diop-ogc-nice-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sofiane_Diop",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: birth date from the player's own Wikidata item, linked from the club page."
+  },
+  {
+    "kind": "person",
+    "id": "sofiane-diop-ogc-nice-1865",
+    "field": "country",
+    "old": "france",
+    "new": "morocco",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sofiane_Diop",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-358: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
   }
 ]

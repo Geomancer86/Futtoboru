@@ -12,7 +12,17 @@ Model: Sonnet 5.5. Files: `proposed/staging_corrections.json` (born, confidence,
 ## Clubs done
 Auxerre, Brest, Lorient, Metz, Nantes, Le Havre, Toulouse, Freiburg, Union Berlin, Hamburg, Lyon, Mainz, PSG; Lecce, Cremonese, Verona, Udinese, Lazio (page was a redirect, read via SS_Lazio), Como, Cagliari, Fiorentina, Roma, Bologna; Dunfermline, St Mirren, Celtic; Konyaspor, Trabzonspor; Toluca, Tigres, Cruz Azul.
 
-## Held (nothing set)
+Also (second sub-batch): Universidad Católica and Colo-Colo (squad templates `Template:... squad`), Atlético Nacional, Al-Ahli, Sydney FC, Auckland FC, Mamelodi Sundowns, USM Alger, FAR Rabat, Kawasaki Frontale, Machida Zelvia, Sarpsborg, Lillestrøm, Union SG, Anderlecht, Zamalek, Rayo, NEC, AZ, Lens, Nice.
+
+Era splits: 0. Dedupe rows: 6 (Fabbian, Nygren, Yang Hyun-jun, Carlos Rodríguez, Érik Lira, Roger Ibañez; each a dated man with the same name and birth date).
+
+## Held (nothing set), second sub-batch
+- Two Wikidata dates: Guillermo Soto (Católica), Javier Correa (Colo-Colo), Galeno and Rayan Hamed (Al-Ahli), Andrés Cubas (Vancouver), Rob Schoofs (Union SG), Nasser Mansi (Zamalek).
+- Link target differs from the name: Cristian Zavala (Cristián Zavala), Andrés Román (Andrés Felipe Román), Juan Manuel Zapata (Juan Zapata), Khalid Ait Ouarkhane, Mouhcine Bouriga (it: link), Adrián Molina, Dani Cárdenas, Mateo Biondić, Sondre Sorli, Espen Garnas, Frederik Elkaer, Tatsuya Ito, Felipe Gallegos.
+- Page truncated before the squad or squad not in wikitext (no men set): Vancouver, Inter Miami, Seattle, Dortmund, Sporting CP, Chelsea, Brentford, Dynamo Kyiv, Spartak, Chernihiv, Dukagjini, Ferizaj, Torreense.
+- Brazilian clubs (São Paulo, Atlético Mineiro, Cruzeiro, Juventude, Vasco): remaining men are mononyms or youths with no unambiguous link; not attempted.
+
+## Held (nothing set), first sub-batch
 - Two birth dates on Wikidata: Mama Baldé (Brest), Charlie Cresswell (Toulouse), Nicolás Capaldo (Hamburg), Andrias Edmundsson and Simone Perilli (Verona).
 - Link target differs from the placeholder name: Silas (Mainz; target Silas Katompa Mvumpa), Abner (Lyon; Abner Vinícius), Wesley (Roma; Wesley França), Filip Marchwinski (Lecce; Marchwiński), Marco Farfán (Tigres; Marco Farfan), Juan Vigón (Tigres; Juan Pablo Vigón), Rômulo (Tigres; Rômulo Zwarg), Jorge Díaz (Toluca; Jorge Díaz Price), Luan (Toluca; Luan Garcia), Vakoun Bayo (Udinese; Vakoun Issouf Bayo), Sandi Lovrič (Udinese; Sandi Lovrić), Mohamed Bamba (Lorient; disambiguated page), Panos Katseris (Lorient; accents differ).
 - Jan-1 dates at day precision (Adrian Przyborek, Tobias Slotsager, Nicolas Kühn) were taken as printed by Wikidata.
