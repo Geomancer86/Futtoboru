@@ -14,9 +14,10 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /**
  * REF-01: the three officials of a fixture in 1888-89 (one umpire named by each club, a referee off the pitch; no
- * cards), chosen at read time as a pure function of the fixture: no field is saved, no random stream is drawn, so
- * schedules, results and determinism are untouched and the same fixture always has the same men. The player's
- * matches and the AI clubs' get them from this one function (D31).
+ * cards), chosen as a pure function of the fixture: no random stream is drawn, so schedules, results and determinism
+ * are untouched and the same fixture always has the same men. The player's matches and the AI clubs' get them from
+ * this one function (D31). At the whistle their names are recorded on the match ({@link #encode}), so a played
+ * match keeps the men who stood that day; an older save without them works them out again.
  * <ul>
  * <li>the referee: from the pool ({@link OfficialsPool}), by a hash of the fixture (the two clubs and the day);</li>
  * <li>each club's umpire: one of its committee men (not the president or treasurer), the same man all season; a club
@@ -81,7 +82,62 @@ public final class MatchOfficials {
         int season = seasonOf(match);
         Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
         Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
-        return new Crew(referee, homeUmpire, awayUmpire);
+        return recorded(new Crew(referee, homeUmpire, awayUmpire), match.getOfficials());
+    }
+
+    /** the version tag of {@link #encode} */
+    static final String ENCODING = "O1";
+    private static final String SEP = "|";
+
+    /**
+     * The names to record on a played match ({@link Match#setOfficials}): "O1|referee|town|home umpire|away umpire",
+     * so the report keeps naming the men who stood that day after a club's committee has changed.
+     */
+    public static String encode(Crew crew) {
+        if (crew == null) {
+            return null;
+        }
+        return String.join(SEP, ENCODING, clean(crew.referee().name()), clean(crew.referee().town()),
+                clean(crew.homeUmpire().name()), clean(crew.awayUmpire().name()));
+    }
+
+    /** @return the four recorded names (referee, town, home umpire, away umpire), or null when none or unreadable */
+    public static String[] decode(String recorded) {
+        if (recorded == null || !recorded.startsWith(ENCODING + SEP)) {
+            return null;
+        }
+        String[] parts = recorded.split("\\|", -1);
+        if (parts.length != 5) {
+            return null;
+        }
+        return new String[] { parts[1], parts[2], parts[3], parts[4] };
+    }
+
+    /** the crew worked out from the fixture, its names replaced by the ones recorded at the whistle (if any) */
+    static Crew recorded(Crew crew, String recorded) {
+        String[] names = decode(recorded);
+        if (names == null) {
+            return crew;
+        }
+        Official r = crew.referee();
+        Official referee = names[0].isEmpty() ? r
+                : new Official(names[0].equals(r.name()) ? r.id() : "rec:" + names[0], names[0],
+                        names[1].isEmpty() ? r.town() : names[1], r.strictness(), r.eye(), r.clubId(), r.fromClub());
+        return new Crew(referee, renamed(crew.homeUmpire(), names[2]), renamed(crew.awayUmpire(), names[3]));
+    }
+
+    /** an umpire under his recorded name: the same man when it matches, else the recorded man for that club */
+    private static Official renamed(Official o, String name) {
+        if (name.isEmpty() || name.equals(o.name())) {
+            return o;
+        }
+        String key = "club:" + o.clubId() + ":" + name;
+        return new Official(key, name, null, trait("strictness:" + key), trait("eye:" + key), o.clubId(),
+                o.fromClub());
+    }
+
+    private static String clean(String s) {
+        return s == null ? "" : s.replace(SEP, " ").trim();
     }
 
     /**

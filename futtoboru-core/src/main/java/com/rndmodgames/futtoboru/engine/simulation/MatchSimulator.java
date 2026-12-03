@@ -486,6 +486,9 @@ public class MatchSimulator {
         // MATCH-05: the penalty kicks (from the 1891 laws), a scored one at its goal's minute; null when none
         match.setPenalties(PenaltyKicks.encode(PenaltyKicks.withGoalMinutes(kicks,
                 match.getHomeGoalMinutes(), match.getAwayGoalMinutes())));
+        // REF-01: the officials' names as they stood that day (every match, the AI clubs' too); no draw, no effect
+        match.setOfficials(com.rndmodgames.futtoboru.engine.officials.MatchOfficials.encode(
+                com.rndmodgames.futtoboru.engine.officials.MatchOfficials.of(match, homeClub, awayClub)));
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)

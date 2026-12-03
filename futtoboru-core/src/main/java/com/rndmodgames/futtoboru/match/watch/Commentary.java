@@ -35,12 +35,12 @@ public final class Commentary {
 
     /**
      * ECS-REF-NAMES: the tokens that have {@code watch_cm_<token>_named_<n>} variants naming the officials: {7} the
-     * referee, {8} the umpire who appealed (a foul: the fouled side's), {9} the other umpire. A kick-off is named only
-     * when it opens a half.
+     * referee, {8} the umpire who appealed (a foul: the fouled side's), {9} the other umpire, {10} the home umpire
+     * (REF-01: the one whose lean is told). A kick-off is named only when it opens a half.
      */
     static final java.util.Set<String> NAMED = java.util.Set.of("kickoff", "kickoff_second", "offside",
             "disputed_ump_stood", "disputed_ump_off", "disputed_ref_stood", "disputed_ref_off", "sent_off", "foul_3",
-            "foul_4");
+            "foul_4", "voice_lean");
 
     private final Map<MatchEvent, String> done = new HashMap<>();
     private final Map<String, Integer> lastVariant = new HashMap<>();
@@ -171,7 +171,7 @@ public final class Commentary {
         boolean appealingHome = e.type() == MatchEventType.FOUL ? e.side() == Team.AWAY : e.side() == Team.HOME;
         return LanguageModLoader.format(base + (v + 1), name(e.actor()), name(e.other()), clubOf(e.side()), homeName,
                 awayName, e.homeScore(), e.awayScore(), referee, appealingHome ? homeUmpire : awayUmpire,
-                appealingHome ? awayUmpire : homeUmpire);
+                appealingHome ? awayUmpire : homeUmpire, homeUmpire);
     }
 
     /** ECS-REF-NAMES: true when the officials are known and the token has named variants for this event */
