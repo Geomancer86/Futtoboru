@@ -1,0 +1,255 @@
+[
+  {
+    "id": "press-20261128-brazil-brasileirao-serie-b-2026-champions-novorizontino",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-28",
+    "effective": "2026-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261128-brazil-brasileirao-serie-b-2026-champions-novorizontino",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_B"
+    ],
+    "notes": "R-379: Campeonato Brasileiro Série B 2026: champions Novorizontino (first title; 20 clubs, 38 matches each), season 21 March to 28 November 2026 as printed. Promoted as printed: Novorizontino, Juventude and, as play-off winners, Vila Nova and Fortaleza. Relegated to Série C: Avaí, Londrina, América Mineiro, Ponte Preta. No points deduction printed. Top scorer: not printed in the text read. The date of the last league matchday is not printed; the event is dated by the last play-off match. Promotion play-offs as printed (two legs; the higher seed hosted the second): Atlético Goianiense v Vila Nova, first leg 22 November Atlético Goianiense 1-1 Vila Nova (Estádio Antônio Accioly, Goiânia; Peixoto 5', Tiago Pagnussat 72'), second leg 27 November Vila Nova 2-0 Atlético Goianiense (Estádio Onésio Brasileiro Alvarenga, Goiânia; Barreto o.g. 52', João Vieira 76'), 3-1 aggregate to Vila Nova; Criciúma v Fortaleza, first leg 22 November Criciúma 1-0 Fortaleza (Estádio Heriberto Hülse, Criciúma; Marcelo Hermes 53'), second leg 28 November Fortaleza 2-0 Criciúma (Castelão, Fortaleza; Maílton 26', Lucas Gazal 45+3'), 2-1 aggregate to Fortaleza. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Final table: 1 Novorizontino 21-10-7 67-32 73; 2 Juventude 20-11-7 51-26 71; 3 Vila Nova 19-9-10 53-39 66; 4 Fortaleza 17-14-7 45-33 65; 5 Criciúma 18-8-12 38-32 62; 6 Atlético Goianiense 16-13-9 46-35 61; 7 CRB 17-8-13 58-52 59; 8 Goiás 17-7-14 39-44 58; 9 Sport 15-13-10 53-42 58; 10 Operário Ferroviário 16-9-13 51-50 57; 11 São Bernardo 14-11-13 54-44 53; 12 Botafogo-SP 14-9-15 45-41 51; 13 Athletic 11-15-12 46-46 48; 14 Cuiabá 11-14-13 34-33 47; 15 Náutico 12-10-16 41-51 46; 16 Ceará 11-11-16 39-48 44; 17 Avaí 12-7-19 37-47 43; 18 Londrina 9-8-21 47-59 35; 19 América Mineiro 8-5-25 27-57 29; 20 Ponte Preta 3-6-29 21-81 15. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261024-brazil-brasileirao-serie-c-2026-final-champions-maringa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-24",
+    "effective": "2026-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261024-brazil-brasileirao-serie-c-2026-final-champions-maringa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Campeonato_Brasileiro_S%C3%A9rie_C"
+    ],
+    "notes": "R-379: Campeonato Brasileiro Série C 2026: champions Maringá (first title), season 4 April to 24 October 2026 as printed; the page speaks of the competition in the past tense. Final (two legs; seeded Ferroviária 1st with 41 points, second leg at home, and Maringá 2nd with 41 points): first leg 17 October 2026 Maringá 1-1 Ferroviária (Estádio Willie Davids, Maringá; attendance 12,482; referee Raimundo Rodrigues de Oliveira Júnior; Ronald Camarão 70', Fábio Soares 90+1'); second leg 24 October 2026 Ferroviária 1-2 Maringá (Fonte Luminosa, Araraquara; attendance 11,547; referee Fernando Antônio Mendes de Salles Nascimento Filho; Denilson Chaves 81' for Ferroviária, Lucas Bonifácio 3' and Ronald Camarão 11' for Maringá); Maringá won 3-2 on aggregate. Promoted as printed: Ferroviária, Inter de Limeira, Maringá, Santa Cruz. Relegated: Confiança, Itabaiana. Top scorer Miguel Bianconi, 10 goals (first read). Not read: the league table and the semi-finals (the finals section printed no semi-finals). No table staged. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20261202-argentina-primera-nacional-2026-godoy-cruz-champions-reducido-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-12-02",
+    "effective": "2026-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261202-argentina-primera-nacional-2026-godoy-cruz-champions-reducido-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Primera_Nacional"
+    ],
+    "notes": "R-379: Primera Nacional 2026 (Argentina, second tier), NOT FINISHED when read: season 13 February to 19 December 2026 as printed; the page states its statistics are correct as of 2 December 2026; the Torneo Reducido semi-final second legs (6 December) and its final are not printed. Champions Godoy Cruz (second title; Zone A winner, promoted): championship final 15 November 2026, 17:00, Estadio Julio César Villagra, Córdoba, Godoy Cruz 3-1 Tristán Suárez (Burgos 11' pen., Rodríguez 31', Pino 67'; Enrique 39' for Tristán Suárez; referee Nicolás Ramírez). Relegated as printed: Acassuso, San Miguel (Zone A), Nueva Chicago, Güemes (Zone B; Güemes to Torneo Federal A). Top scorer Martín Pino, 20 goals. Torneo Reducido (promotion place not decided on the page) first round 14-15 November: Atlanta 1-1 Estudiantes (BA) (Álvarez 51'; Correa 47'; Atlanta 'bsr' as printed), Temperley 1-2 Ciudad de Bolívar (Hauche 37', Peralta 76'; Martínez 42'), Colón 1-0 Ferrocarril Midland (Rasmussen 39'), Deportivo Madryn 3-1 Deportivo Maipú (Bersano 18', Solís 47', Silba 62' pen.; Orosco 74' pen.; abandoned in the 81st minute at 3-1 because of a noise bomb, and on 19 November the AFA Disciplinary Tribunal confirmed Madryn as winners), Gimnasia y Esgrima (J) 2-0 Almirante Brown (Cachi 54' pen., Bianchi 72'), Deportivo Morón 1-1 Colegiales (Iñíguez 33'; Monserrat 17'; Morón 'bsr'), Ferro Carril Oeste 0-1 Gimnasia y Tiro (Rojas 14'). Second round (aggregate; first leg 21-22 Nov, second leg 27-28 Nov): Gimnasia y Tiro 1-1 Tristán Suárez (0-0, 1-1: Rinaldi 48' for Tristán Suárez, Gallo 65'; Tristán Suárez 'bsr'); Ciudad de Bolívar 1-1 Atlanta (Atlanta 1-0 Ciudad de Bolívar with Romero 26', Atlanta 0-1 Ciudad de Bolívar with Díaz 34'; Atlanta 'bsr'); Colón 1-0 Deportivo Morón (0-0, 1-0: Toledo 47'); Gimnasia y Esgrima (J) 2-2 Deportivo Madryn (1-0 with Varela 70', then 1-2 with Silba 19', Cosi 68'; Varela 90'; Madryn 'bsr'). Semi-finals as printed: Colón 1-0 Tristán Suárez first leg on 2 December (Lago scored), second leg 6 December; Deportivo Madryn 2-1 Atlanta first leg, second leg 6 December (that leg's details not printed). The page does not say why 'bsr' marks the sides it does. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold (zone tables are part of a league: GF sums equal GA sums, but wins and losses differ by one because of interzonal matches). Zone A final table: 1 Godoy Cruz 19-9-8 53-33 66; 2 Ferro Carril Oeste 19-9-8 38-31 66; 3 Deportivo Morón 18-7-11 53-37 61; 4 Deportivo Madryn 16-12-8 52-31 60; 5 Colón 16-12-8 45-27 60; 6 Almirante Brown 13-12-11 30-26 51; 7 Ciudad de Bolívar 13-12-11 30-33 51; 8 Estudiantes (BA) 13-10-13 35-35 49; 9 Chaco For Ever 12-10-14 39-37 46; 10 Los Andes 9-16-11 27-26 43; 11 All Boys 8-17-11 22-30 41; 12 San Telmo 10-11-15 30-41 41; 13 Mitre (SdE) 8-16-12 31-42 40; 14 Racing (C) 10-10-16 32-45 40; 15 Defensores de Belgrano 8-15-13 25-34 39; 16 Central Norte 7-17-12 23-32 38; 17 Acassuso 8-11-17 25-35 35; 18 San Miguel 6-15-15 27-42 33. Zone B final table: 1 Tristán Suárez 16-16-4 34-16 64; 2 Atlanta 19-5-12 42-34 62; 3 Temperley 16-13-7 43-31 61; 4 Gimnasia y Esgrima (J) 16-10-10 53-49 58; 5 Ferrocarril Midland 15-10-11 43-29 55; 6 Deportivo Maipú 14-10-12 43-34 52; 7 Colegiales 14-10-12 36-32 52; 8 Gimnasia y Tiro 14-10-12 37-35 52; 9 San Martín (SJ) 13-12-11 42-36 51; 10 San Martín (T) 11-14-11 39-37 47; 11 Atlético de Rafaela 12-11-13 29-35 47; 12 Agropecuario Argentino 12-10-14 31-39 46; 13 Quilmes 12-9-15 33-30 45; 14 Chacarita Juniors 12-6-18 29-35 42; 15 Almagro 11-9-16 33-44 42; 16 Patronato 7-17-12 29-35 38; 17 Nueva Chicago 9-10-17 25-36 37; 18 Güemes 6-9-21 28-62 27. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261125-uruguay-segunda-division-2026-plaza-colonia-champions-playoff-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-25",
+    "effective": "2026-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261125-uruguay-segunda-division-2026-plaza-colonia-champions-playoff-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Uruguayan_Segunda_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-379: Uruguayan Segunda División 2026, NOT FINISHED when read: infobox 13 March to 5 December 2026 (the text says it started 14 March); the final second leg of the promotion play-offs, Atenas v Colón on 5 December at Estadio Ateniense, has no score; statistics dated 25 November 2026, page last edited 2 December 2026. Champions of the regular stage Plaza Colonia (second title); promoted as printed Plaza Colonia and Rentistas (automatic), the third place through the play-offs. Relegated: Uruguay Montevideo and Cerrito. Top scorer Sergio Cortelezzi (Huracán), 14 goals (the page's list is partly garbled, the rest not read). Printed adjustments: Plaza Colonia 3 points awarded after an Oriental ruling (13-11-8 = 50 plus 3 = 53); Oriental 3 points deducted (12-11-9 = 47 less 3 = 44). Torneo Competencia: Fénix won the final 2 May 2026, Fénix 1-0 Oriental (Paiva o.g. 85', Estadio Luis Franzini, referee Andrés Martínez); the group stage was two series of seven clubs, six matches each. Promotion play-offs as printed: semi-finals first legs 15 November Fénix 1-1 Atenas (Parque Capurro; Colmán 53', Suárez 50' pen.) and Oriental 1-2 Colón (Parque Palermo; Franco 20', Varela 28', Méndez 53'); second legs 18 November Atenas 3-1 Fénix (Medina 11', Suárez 25' pen. and 31', Ribas 85'; 4-2 aggregate to Atenas) and Colón 2-2 Oriental (Quintana 84', Espinosa 90'; Galván 21', Franco 71'; 4-3 aggregate to Colón); final first leg 25 November Colón 2-0 Atenas (Parque Palermo; Méndez 32', Quintana 84' pen.). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Regular-stage table: 1 Plaza Colonia 13-11-8 40-28 53; 2 Rentistas 14-10-8 41-32 52; 3 Atenas 15-6-11 41-34 51; 4 Colón 14-9-9 38-32 51; 5 Oriental 12-11-9 42-36 44; 6 Huracán 11-11-10 36-39 44; 7 La Luz 11-11-10 30-33 44; 8 Cerrito 10-13-9 40-38 43; 9 Fénix 10-12-10 41-38 42; 10 Paysandú 11-6-15 38-41 39; 11 River Plate 10-8-14 43-47 38; 12 Miramar Misiones 9-11-12 32-39 38; 13 Uruguay Montevideo 8-10-14 32-42 34; 14 Tacuarembó 6-11-15 25-40 29. Torneo Competencia Serie A: 1 Fénix 3-2-1 13-7 11; 2 Huracán 2-4-0 9-6 10; 3 Uruguay Montevideo 2-3-1 7-5 9; 4 Cerrito 2-3-1 8-8 9; 5 La Luz 1-4-1 5-6 7; 6 Atenas 1-1-4 5-11 4; 7 Tacuarembó 0-3-3 5-9 3. Serie B: 1 Oriental 4-1-1 8-5 13; 2 Plaza Colonia 3-3-0 9-2 12; 3 Colón 2-3-1 8-5 9; 4 Rentistas 2-3-1 6-5 9; 5 Miramar Misiones 1-2-3 3-7 5; 6 Paysandú 1-1-4 4-7 4; 7 River Plate 1-1-4 6-13 4. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261128-colombia-primera-b-2026-envigado-quindio-champions-playoff-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-28",
+    "effective": "2026-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261128-colombia-primera-b-2026-envigado-quindio-champions-playoff-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Torneo_DIMAYOR"
+    ],
+    "notes": "R-379: Torneo DIMAYOR 2026 (Colombia Primera B), NOT FINISHED when read: season 23 January to 8 December 2026 as printed; statistics correct as of 28 November 2026; the promotion play-off Envigado v Real Cartagena (4 December 16:00 at Estadio Polideportivo Sur, Envigado; 8 December 19:30 at Estadio Jaime Morón León, Cartagena) has no results. Champions Torneo I (23 January to 29 May): Envigado (third title); Torneo II (24 July to 28 November): Deportes Quindío (third title). Deportes Quindío promoted, confirmed 28 November 2026 (first in the aggregate table); the second place is decided by the play-off. 292 matches, 640 goals. Torneo I final: 25 May Real Cartagena 2-3 Envigado (Estadio Jaime Morón León; Marulanda 33', 61' pen., 68'; Montero 43', 48'), 29 May Envigado 1-1 Real Cartagena (Estadio Polideportivo Sur; Acuña 14'; Montero 90' pen.), 4-3 aggregate. Torneo I top scorer Fredy Montero (Real Cartagena), 16 goals; Andrés Carreño (Unión Magdalena) 15. Torneo II final: 23 November Boca Juniors de Cali 0-2 Deportes Quindío (Estadio Municipal Raúl Miranda, Yumbo; Lloreda 31', 35'), 28 November Deportes Quindío 1-1 Boca Juniors de Cali (Estadio Centenario, Armenia; Lloreda 58'; Cortés 39'), 3-1 aggregate. Torneo II top scorer Fredy Montero, 12 goals. Torneo I first stage: Orsomarso ahead of Patriotas on away goals for (8 against 5) as printed. Semi-final group match scores are printed on the page and not staged.  Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Torneo I first stage: 1 Inter Palmira 12-2-1 29-13 38; 2 Unión Magdalena 10-2-3 27-15 32; 3 Deportes Quindío 9-4-2 20-10 31; 4 Envigado 9-2-4 24-14 29; 5 Real Cartagena 7-5-3 23-15 26; 6 Bogotá 6-5-4 16-14 23; 7 Barranquilla 6-2-7 21-20 20; 8 Tigres 5-5-5 15-14 20; 9 Independiente Yumbo 4-7-4 13-14 19; 10 Orsomarso 4-5-6 13-17 17; 11 Patriotas 4-5-6 13-17 17; 12 Boca Juniors de Cali 2-7-6 15-20 13; 13 Real Cundinamarca 2-7-6 14-19 13; 14 Itagüí Leones 2-4-9 8-24 10; 15 Atlético 1-6-8 12-23 9; 16 Real Santander 1-4-10 9-23 7. Torneo I semi-final Group A: 1 Envigado 3-2-1 6-3 11; 2 Deportes Quindío 3-1-2 4-3 10; 3 Inter Palmira 1-4-1 3-3 7; 4 Tigres 1-1-4 4-8 4. Group B: 1 Real Cartagena 4-1-1 8-6 13; 2 Unión Magdalena 2-3-1 8-4 9; 3 Barranquilla 1-3-2 5-6 6; 4 Bogotá 0-3-3 3-8 3. Torneo II first stage: 1 Independiente Valle del Cauca 8-4-3 20-9 28; 2 Real Cundinamarca 8-4-3 20-11 28; 3 Tigres 6-6-3 16-9 24; 4 Deportes Quindío 6-5-4 14-13 23; 5 Real Cartagena 5-6-4 26-18 21; 6 Boca Juniors de Cali 6-3-6 20-20 21; 7 Envigado 4-8-3 17-13 20; 8 Unión Magdalena 5-5-5 15-15 20; 9 Real Santander 4-8-3 17-20 20; 10 Bogotá 4-6-5 11-14 18; 11 Atlético 5-3-7 16-21 18; 12 Patriotas 5-3-7 17-23 18; 13 Orsomarso 4-5-6 11-14 17; 14 Inter Palmira 4-4-7 11-17 16; 15 Barranquilla 3-5-7 18-22 14; 16 Itagüí Leones 3-5-7 12-22 14. Torneo II semi-final Group A: 1 Boca Juniors de Cali 3-1-2 9-8 10; 2 Envigado 2-2-2 8-6 8; 3 Unión Magdalena 1-4-1 7-7 7; 4 Independiente Valle del Cauca 1-3-2 6-9 6. Group B: 1 Deportes Quindío 4-0-2 8-5 12; 2 Real Cartagena 3-2-1 11-5 11; 3 Real Cundinamarca 1-2-3 4-7 5; 4 Tigres 1-2-3 2-8 5. Aggregate table (both tournaments, Pld differs per club as printed): 1 Deportes Quindío 23-11-10 49-32 80; 2 Real Cartagena 19-15-10 71-48 72; 3 Envigado 19-15-10 59-39 72; 4 Unión Magdalena 18-14-10 57-41 68; 5 Inter Palmira 17-10-9 43-33 61; 6 Independiente Valle del Cauca 13-14-9 39-32 53; 7 Tigres 13-14-15 37-39 53; 8 Real Cundinamarca 11-13-12 38-37 46; 9 Boca Juniors de Cali 11-12-15 45-51 45; 10 Bogotá 10-14-12 30-36 44; 11 Barranquilla 10-10-16 44-48 40; 12 Patriotas 9-8-13 30-40 35; 13 Orsomarso 8-10-12 24-31 34; 14 Atlético 6-9-15 28-44 27; 15 Real Santander 5-12-13 26-43 27; 16 Itagüí Leones 5-9-16 20-46 24. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261202-chile-primera-b-2026-cobreloa-champions-liguilla-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-12-02",
+    "effective": "2026-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261202-chile-primera-b-2026-cobreloa-champions-liguilla-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Primera_B_de_Chile"
+    ],
+    "notes": "R-379: Chilean second tier 2026 (the page title 2026 Primera B de Chile opens as 2026 Liga de Ascenso), NOT FINISHED when read: infobox 20 February to December 2026 with no end date; statistics correct as of 2 December 2026; the semi-final second legs (6 December, Quillota and Antofagasta) have no result and no liguilla final is listed. Champions Cobreloa (second title), promoted: Cobreloa and San Luis finished level on 57 points and played a decider, the promotion final, 21 November 2026, 18:30, Estadio Santa Laura, Santiago, Cobreloa 0-0 San Luis (referee Cristián Garay), Cobreloa won 5-4 on penalties. Relegated: Rangers, to the Segunda División Profesional. Top scorer Gustavo Gotti (Cobreloa), 21 goals (Soccerway list as printed, partly out of order). Curicó Unido deducted 3 points for failing the under-21 minutes quota in the first half of the season (8-10-12 = 34 less 3 = 31). Liguilla for the second promotion place as printed: quarter-finals Deportes Recoleta 3-1 Santiago Wanderers (20 November, La Pintana) and Santiago Wanderers 2-4 Deportes Recoleta (26 November, Valparaíso), 7-3 aggregate; Deportes Copiapó 1-1 Deportes Antofagasta (21 November, Copiapó) and Deportes Antofagasta 2-0 Deportes Copiapó (27 November), 3-1 aggregate; San Marcos de Arica 2-0 Magallanes (22 November, Arica) and Magallanes 1-1 San Marcos de Arica (28 November, San Bernardo), 3-1 aggregate. Semi-finals: Deportes Recoleta 2-3 San Luis (2 December, La Pintana) and San Marcos de Arica 1-2 Deportes Antofagasta (2 December, Arica); second legs 6 December, no result. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Final regular-season table: 1 Cobreloa 16-9-5 55-30 57; 2 San Luis 16-9-5 45-30 57; 3 Deportes Antofagasta 14-9-7 54-28 51; 4 Santiago Wanderers 14-9-7 49-33 51; 5 Magallanes 13-7-10 47-47 46; 6 San Marcos de Arica 11-10-9 35-29 43; 7 Deportes Recoleta 11-10-9 42-44 43; 8 Deportes Copiapó 11-9-10 44-43 42; 9 Unión Española 12-6-12 38-40 42; 10 Deportes Iquique 9-12-9 43-34 39; 11 Deportes Puerto Montt 11-5-14 29-39 38; 12 Deportes Temuco 9-9-12 46-45 36; 13 Curicó Unido 8-10-12 30-47 31; 14 Deportes Santa Cruz 4-13-13 29-43 25; 15 Unión San Felipe 5-8-17 22-57 23; 16 Rangers 5-7-18 28-47 22. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261026-paraguay-division-intermedia-2026-champions-deportivo-santani",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-26",
+    "effective": "2026-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261026-paraguay-division-intermedia-2026-champions-deportivo-santani",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Divisi%C3%B3n_Intermedia_2026"
+    ],
+    "notes": "R-379: División Intermedia 2026 (Paraguay, second tier; 29th edition under this name on the es page): champions Deportivo Santaní, season 4 April to 26 October 2026 as printed (a break from mid-June to early July for the World Cup); the page says all 30 rounds were played, 240 matches, 635 goals. Promoted to Primera División: Deportivo Santaní (clinched promotion in round 29, title the round after) and General Caballero JLM (second, promotion in round 30 with a 0-0 draw against 12 de Junio). No play-off printed. Top scorer Osvaldo Argüello, 20 goals (his club not stated). The table is credited to Flashscore with automatic updates. Relegation as printed: the lead and infobox name 3 de Noviembre, Tacuary and Fernando de la Mora as relegated in round 29; the page's relegation section names River Plate, Pastoreo and Guaraní (Fram), clubs not in the 2026 table, so it seems to refer to another season; the averages table was not found in the text read (read to character 300,000 of 326,418). No deduction printed. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Final table: 1 Deportivo Santaní 19-3-8 52-28 60; 2 General Caballero JLM 17-6-7 58-37 57; 3 12 de Junio 15-10-5 39-28 55; 4 Paraguarí 14-5-11 45-38 47; 5 Sol de América 10-15-5 37-30 45; 6 Independiente CG 11-10-9 46-41 43; 7 Sportivo Carapeguá 12-7-11 37-43 43; 8 Resistencia 11-9-10 39-36 42; 9 Benjamín Aceval 12-6-12 45-44 42; 10 Deportivo Capiatá 9-11-10 39-39 38; 11 Atlético Tembetary 10-7-13 41-48 37; 12 Fernando de la Mora 9-7-14 33-45 34; 13 3 de Noviembre 7-9-14 38-46 30; 14 Guaireña 7-8-15 23-38 29; 15 Tacuary 5-12-13 35-52 27; 16 Encarnación 7-5-18 30-44 26. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261129-peru-liga-2-2026-ada-usm-final-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-29",
+    "effective": "2026-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261129-peru-liga-2-2026-ada-usm-final-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Liga_2_(Peru)"
+    ],
+    "notes": "R-379: Liga 2 2026 (Peru), NOT FINISHED when read: infobox 27 March to 9 December 2026; the final second leg (6 December, Universidad San Martín v ADA), the repechaje second leg (8 December, Carlos A. Mannucci v Unión Comercio) and a 2nd place match (December, teams not listed) have no result; no champion. Relegated per the infobox: Binacional and San Marcos (to the 2027 Liga 3). San Marcos withdrew on 16 April 2026 for economic and financial reasons and is shown disqualified with 16 defeats (1-50 goals, 0 points). The page's table footers carry different 'updated to' dates (12 September to 1 November). Group stage points are 3W+D plus printed bonus points: Group A Unión Comercio +2 (1st in Group 1) and Unión Minas +1 (3rd in Group 2); Group B Deportivo Llacuabamba +1 and Comerciantes +2; Group C Carlos A. Mannucci +2 (best runner-up) and Bentín Tacna Heroica +1. Relegation group: San Marcos and Binacional -1 each (bottom of their regional groups). Play-offs as printed: semi-final first legs 14 November ADA 0-0 Carlos A. Mannucci (Jaén) and 15 November Universidad San Martín 1-1 Unión Comercio (Lima; Carlos López 45+3' pen., Breidy Goluz 68'); second legs 22 November Unión Comercio 0-1 Universidad San Martín (Tarapoto; Otavio Gut 10') and Carlos A. Mannucci 0-1 ADA (Trujillo; Emanuel Maciel 32'); the page prints no aggregates. Repechaje first leg 29 November Unión Comercio 4-4 Carlos A. Mannucci (Tarapoto; Emiliano Álvarez 12', Breidy Goluz 40' pen. and 42', Piero Serra 63'; Javier Núñez 3', Gilmar Rodríguez 45+1', José Carlos Muñoz 51' and 61' pen.). Final first leg 29 November ADA 1-0 Universidad San Martín (Jaén; Facundo Rodríguez 90+7'). Top scorer (Liga2.pe list, 27 November): Breidy Goluz (Unión Comercio) 15, Mathías López (Bentín Tacna Heroica) 12, Pablo Bueno (Estudiantil CNI) 10. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Regional Group 1: 1 Unión Comercio 9-5-2 19-5 32; 2 Carlos A. Mannucci 9-3-4 22-12 30; 3 Deportivo Llacuabamba 8-4-4 23-10 28; 4 Pirata 7-4-5 25-20 25; 5 Universidad San Martín 7-3-6 26-17 24; 6 ADA 6-6-4 17-12 24; 7 Universidad César Vallejo 6-4-6 17-13 22; 8 Academia Cantolao 3-5-8 19-30 14; 9 San Marcos 0-0-16 1-50 0. Regional Group 2: 1 Comerciantes 6-8-2 24-15 26; 2 Bentín Tacna Heroica 7-5-4 20-16 26; 3 Unión Minas 6-7-3 25-12 25; 4 Sport Huancayo II 7-3-6 21-15 24; 5 Alianza Universidad 6-5-5 20-17 23; 6 Ayacucho 6-4-6 22-19 22; 7 Santos 6-3-7 19-22 21; 8 Estudiantil CNI 4-5-7 25-21 17; 9 Binacional 2-4-10 10-49 10. Group stage A: 1 Unión Comercio 2-2-2 12-9 10; 2 Ayacucho 3-1-2 7-11 10; 3 Pirata 3-0-3 6-9 9; 4 Unión Minas 2-1-3 12-8 8. B: 1 ADA 3-2-1 9-3 11; 2 Deportivo Llacuabamba 2-3-1 8-4 10; 3 Sport Huancayo II 2-2-2 6-9 8; 4 Comerciantes 1-1-4 4-11 6. C: 1 Carlos A. Mannucci 3-3-0 15-5 14; 2 Universidad San Martín 4-0-2 8-11 12; 3 Bentín Tacna Heroica 1-3-2 6-8 7; 4 Alianza Universidad 0-2-4 5-10 2. Relegation group A: 1 Universidad César Vallejo 3-1-0 11-4 10; 2 Estudiantil CNI 2-1-1 10-5 7; 3 San Marcos 0-0-4 0-12 -1. Relegation group B: 1 Santos 3-1-0 10-2 10; 2 Academia Cantolao 1-2-1 11-6 5; 3 Binacional 0-1-3 3-16 0. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20261028-ecuador-serie-b-2026-champions-atletico-rojiblanco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-10-28",
+    "effective": "2026-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261028-ecuador-serie-b-2026-champions-atletico-rojiblanco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Serie_B_de_Ecuador_2026"
+    ],
+    "notes": "R-379: Serie B de Ecuador 2026 (LigaPro Serie B, 49th edition on the es page), season 18 March to 28 October 2026 as printed; 12 clubs, 192 matches, 405 goals. Champions Atlético Rojiblanco, promoted to Serie A 2027 with runners-up Vinotinto Ecuador. Relegated to Segunda Categoría: 22 de Julio and El Nacional. Top scorer Felipe Mejía, 14 goals (infobox). No play-off. Format as printed: 22 regular rounds, then the top six into the promotion group and the bottom six into the relegation group for ten rounds each, keeping their points and goals (the promotion and descent tables are carry-over tables: GF and GA sums are not equal and are not checked). Printed deductions: Santo Domingo 3 points and Gualaceo 6 points (2025 match-fixing), El Nacional 3 points (FEF, unpaid creditors), 22 de Julio 6 points (2025 match-fixing); they show in both phases (Santo Domingo 6-10-6 = 28 less 3 = 25 after 22 rounds). Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Regular phase: 1 Independiente Juniors 10-9-3 28-16 39; 2 Atlético Rojiblanco 9-11-2 25-14 38; 3 9 de Octubre 9-10-3 22-14 37; 4 Cuenca Juniors 9-7-6 20-23 34; 5 Vinotinto Ecuador 8-7-7 25-17 31; 6 San Antonio 7-10-5 24-21 31; 7 Liga de Portoviejo 7-6-9 17-22 27; 8 Cumbayá 5-11-6 22-22 26; 9 Santo Domingo 6-10-6 17-16 25; 10 Gualaceo 7-8-7 19-16 23; 11 El Nacional 2-6-14 15-32 9; 12 22 de Julio 4-3-15 10-31 9. Promotion group: 1 Atlético Rojiblanco 14-14-4 39-22 56; 2 Vinotinto Ecuador 15-9-8 40-23 54; 3 Independiente Juniors 14-11-7 38-27 53; 4 9 de Octubre 13-13-6 43-25 52; 5 Cuenca Juniors 10-10-12 26-44 40; 6 San Antonio 8-13-11 33-39 37. Relegation group (Liga de Portoviejo is in this group, 3rd with 43, not relegated): 1 Santo Domingo 12-12-8 34-23 45; 2 Gualaceo 12-13-7 34-21 43; 3 Liga de Portoviejo 10-13-9 28-29 43; 4 Cumbayá 9-14-9 43-32 41; 5 El Nacional 4-7-21 28-51 16; 6 22 de Julio 4-5-23 19-69 11. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  },
+  {
+    "id": "press-20260930-bolivia-copa-simon-bolivar-2026-groups-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-09-30",
+    "effective": "2026-09-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20260930-bolivia-copa-simon-bolivar-2026-groups-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_2026_(Bolivia)"
+    ],
+    "notes": "R-379: Copa Simón Bolívar 2026 (Bolivia, second tier), NOT FINISHED as read: the infobox gives 30 April to 29 November 2026 and the page was read to its end (108,005 characters), but the Fase Final bracket is garbled: no knockout dates or scores are printed and the champion is a placeholder ('TBA'); the latest dated matches seen are from late September (the event is dated at month level). Format as printed: nine regional associations (Beni, Chuquisaca, Cochabamba, La Paz, Oruro, Pando, Potosí, Santa Cruz, Tarija) each with a preliminary phase in two groups and a quadrangular final; then the Fase Grupal (six groups A to F; the first two of each group and the four best third-placed clubs go to the round of 16 as printed, the thirds being 10 de Noviembre W.C., Atlético Sucre, Unión Tarija and San Martín (Yacuiba)); then home-and-away knockouts to the final. The page does not print the rule that sends clubs from the quadrangulars to the Fase Grupal. The champion is promoted directly to the División Profesional 2027, the runner-up plays a promotion/relegation play-off against the penultimate club of the División Profesional. Fase Grupal (club W-D-L GF-GA Pts): [Grupo A] 1 Empresa Minera Huanuni 4-2-0 13-4 14; 2 Deportivo FATIC 3-1-2 13-7 10; 3 Atlético Sucre 3-0-3 15-8 9; 4 Libertad F.C. (Pando) 0-1-5 0-22 1; [Grupo B] 1 26 de Febrero 5-0-1 14-6 15; 2 Chaco F.C. Pando 3-0-3 19-15 9; 3 Hiska Nacional 2-1-3 10-15 7; 4 Ingenieros 1-1-4 10-17 4; [Grupo C] 1 Atl. Independiente (Cbba) 5-0-1 12-6 15; 2 Mineros Potosí 3-1-2 20-8 10; 3 10 de Noviembre W.C. 3-1-2 15-12 10; 4 Atlético Juniors (Yotala) 0-0-6 5-26 0; [Grupo D] 1 Virginia U.S.C. 4-2-0 10-3 14; 2 Tiquipaya F.C. 3-2-1 15-4 11; 3 San Martín (Yacuiba) 3-0-3 6-8 9; 4 Universitario del Beni 0-0-6 3-19 0; [Grupo E] 1 I.N. San Juan F.C. 4-1-1 12-4 13; 2 Deportivo Tigres F.C. 2-2-2 9-5 8; 3 Universitario SFXCH 2-2-2 8-8 8; 4 Universitario de Tarija 1-1-4 5-17 4; [Grupo F] 1 Primero de Mayo F.C. 4-0-2 11-10 12; 2 Ciudad N.S.C. Academia F.C. 3-2-1 10-7 11; 3 Unión Tarija 3-0-3 9-7 9; 4 C.D. Guadalajara 0-2-4 5-11 2. Quadrangular finals: [Beni] 1 Primero de Mayo F.C. 6-0-0 40-3 18; 2 Universitario del Beni 3-0-3 9-10 9; 3 Deportivo A y B 2-0-4 10-24 6; 4 Kivón 1-0-5 3-25 3; [Chuquisaca] 1 Universitario SFXCH 4-2-0 17-8 14; 2 Atlético Sucre 1-3-2 5-8 6; 3 Atlético Juniors (Yotala) 1-3-2 10-14 6; 4 Fancesa 1-2-3 7-9 5; [Cochabamba] 1 Atl. Independiente (Cbba) 3-3-0 7-4 12; 2 Deportivo Tigres F.C. 3-2-1 10-5 11; 3 Tiquipaya F.C. 3-0-3 14-13 9; 4 Libertad F.C. (Quillacollo) 0-1-5 8-17 1; [La Paz] 1 26 de Febrero 3-2-1 11-8 11; 2 Hiska Nacional 2-2-2 11-11 8; 3 Deportivo FATIC 2-1-3 7-7 7; 4 Chaco Petrolero 2-1-3 7-10 7; [Oruro] 1 Empresa Minera Huanuni 5-1-0 20-3 16; 2 C.D. Guadalajara 3-1-2 17-11 10; 3 Ingenieros 1-2-3 11-18 5; 4 Oruro Royal 1-0-5 4-20 3; [Pando] 1 Chaco F.C. Pando 4-0-2 16-6 12; 2 Libertad F.C. (Pando) 2-3-1 4-7 9; 3 Noroeste Santa Nelly 2-2-2 11-15 8; 4 Universitario de Pando 1-1-4 13-16 4; [Potosí] 1 Mineros Potosí 4-1-1 16-8 13; 2 10 de Noviembre W.C. 3-2-1 11-8 11; 3 Highland Players 2-2-2 9-11 8; 4 Río San Juan Humi 0-1-5 5-14 1; [Santa Cruz] 1 Virginia U.S.C. 4-0-2 11-8 12; 2 I.N. San Juan F.C. 4-0-2 7-6 12; 3 Ciudad N.S.C. Academia F.C. 3-0-3 17-11 9; 4 C.D. Nueva Santa Cruz 1-0-5 5-15 3; [Tarija] 1 Unión Tarija 4-1-1 14-7 13; 2 San Martín (Yacuiba) 3-2-1 12-6 11; 3 Universitario de Tarija 2-1-3 10-12 7; 4 Chapaquito Nacional Senac 0-2-4 5-16 2. Preliminary groups: [Beni A] 1 Universitario del Beni 4-2-0 16-3 14; 2 Deportivo A y B 3-0-3 14-12 9; 3 Germán Busch 2-2-2 8-12 8; 4 The Strongest Guayaramerín 0-2-4 6-17 2; [Beni B] 1 Primero de Mayo F.C. 4-0-0 20-4 12; 2 C.D. Kivón 2-0-2 17-11 6; 3 Atlético del Beni 0-0-4 2-24 0; [Chuquisaca A] 1 Universitario S.F.X.CH. 6-0-0 21-3 18; 2 Atlético Juniors (Yotala) 2-1-3 5-11 7; 3 C.A. Nacional Sucre 2-0-4 4-7 6; 4 F.C. Flamengo 1-1-4 4-13 4; [Chuquisaca B] 1 Atlético Sucre 3-2-1 15-11 11; 2 Fancesa 2-4-0 7-4 10; 3 Impacto Deportivo (CID) 2-3-1 9-7 9; 4 F.C. Tomina Lions 0-1-5 6-15 1; [Cochabamba A] 1 Tiquipaya F.C. 3-2-1 20-10 11; 2 Libertad FC (Quillacollo) 3-1-2 8-8 10; 3 Amanecer 3-0-3 15-13 9; 4 Olympic 1-1-4 8-20 4; [Cochabamba B] 1 Deportivo Tigres F.C. 4-1-1 8-1 13; 2 Atl. Independiente (Cbba) 3-2-1 5-4 11; 3 Israel University 3-1-2 5-3 10; 4 Mi Llajta F.C. 0-0-6 3-13 0; [La Paz A] 1 Chaco Petrolero 4-0-2 14-8 12; 2 Hiska Nacional 4-0-2 11-10 12; 3 C.D. Pucarani 3-0-3 18-14 9; 4 Torrez El Alto 1-0-5 10-21 3; [La Paz B] 1 Deportivo FATIC 4-0-2 16-11 12; 2 26 de Febrero 4-0-2 9-9 12; 3 Ingenio Fútbol 3-1-2 13-11 10; 4 Virgen de Chijipata 0-1-5 9-16 1; [Oruro A] 1 Ingenieros 4-2-0 13-6 14; 2 Oruro Royal 2-3-1 13-9 9; 3 F.C. 22 de Octubre Caracollo 1-2-3 11-18 5; 4 Deportivo Shalon 1-1-4 7-11 4; [Oruro B] 1 C.D. Guadalajara 2-4-0 10-6 10; 2 Empresa Minera Huanuni 2-3-1 4-4 9; 3 AFIZ 2-2-2 10-7 8; 4 Deportivo Escara 1-1-4 4-11 4; [Pando A] 1 Chaco F.C. Pando 5-0-1 35-3 15; 2 Universitario de Pando 4-1-1 18-9 13; 3 Astros de Pando 2-1-3 10-24 7; 4 El Sena 0-0-6 6-33 0; [Pando B] 1 Noroeste Santa Nelly 3-1-0 42-3 10; 2 Libertad F.C. (Pando) 2-1-1 22-4 7; 3 C.D. Filadelfia 0-0-4 4-61 0; [Potosí A] 1 Mineros Potosí 5-0-1 23-9 15; 2 Río San Juan Humi 3-1-2 12-9 10; 3 C.A. Independiente Unificada 2-1-3 10-13 7; 4 F.C. Juan Aurich 1-0-5 8-22 3; [Potosí B] 1 10 de Noviembre W.C. 3-0-1 15-6 9; 2 Highland Players 2-1-1 7-6 7; 3 Atlético Minero Amayapampa 0-1-3 2-12 1; [Santa Cruz A] 1 C.D. Nueva Santa Cruz 4-1-1 11-8 13; 2 I.N. San Juan F.C. 3-2-1 10-5 11; 3 Real Santa Cruz 2-0-4 6-12 6; 4 Royal Pari 1-1-4 11-13 4; [Santa Cruz B] 1 Virginia U.S.C. 4-2-0 13-7 14; 2 Ciudad N.S.C. Academia F.C. 3-1-2 13-12 10; 3 Los Ángeles F.C. (Cotoca) 2-2-2 13-11 8; 4 Esperanza 0-1-5 8-17 1; [Tarija A] 1 Unión Tarija 5-1-0 22-10 16; 2 Universitario de Tarija 3-0-3 11-11 9; 3 Bilbao Rioja 2-2-2 10-14 8; 4 Nacional La Pampa 0-1-5 3-11 1; [Tarija B] 1 San Martín (Yacuiba) 4-2-0 17-2 14; 2 Chapaquito Nacional Senac 3-1-2 7-10 10; 3 García Agreda 1-2-3 5-13 5; 4 Municipal (Tarija) 1-1-4 5-9 4. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20261128-venezuela-liga-futve-2-2026-final-first-leg-unfinished",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2026-11-28",
+    "effective": "2026-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20261128-venezuela-liga-futve-2-2026-final-first-leg-unfinished",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Liga_FUTVE_2"
+    ],
+    "notes": "R-379: Liga FUTVE 2 2026 (Venezuela, Segunda División), NOT FINISHED when read: 21 February to 6 December 2026 as printed; 17 clubs in two groups (Occidental 9, Oriental 8); the final second leg Barquisimeto v Deportivo Lara (6 December) has no result; statistics dated 28 November, page last edited 30 November 2026. No champion decided; the champion is to be promoted to Liga FUTVE. Format as printed: four matches against each rival (as printed; 32 and 28 matches per club), top four of Occidental and top three of Oriental to the final stages, the 5th of Occidental and the 4th of Oriental to a repechaje. Marítimo de La Guaira withdrew; remaining matches awarded as walkovers. Repechaje 28 October: Zamora B 2-1 Bolívar (Estadio Brígido Iriarte, Caracas). Quarter-finals (as printed): Yaracuyanos v Aragua 0-0 (1 Nov) and Aragua 1-1 Yaracuyanos (8 Nov), Aragua through (4-3 on penalties as printed; the bracket's aggregate does not match the legs); Ureña 1-1 Monagas B (1 Nov) and Monagas B 2-2 Ureña (8 Nov), Ureña through (the page prints penalties '3-4' in one box and 'Ureña won 4-3' in the bracket); Deportivo Miranda 0-2 Barquisimeto (1 Nov) and Barquisimeto 0-1 Deportivo Miranda (7 Nov), 2-1 aggregate to Barquisimeto; Zamora B 0-3 Deportivo Lara (11 Nov) and Deportivo Lara 2-1 Zamora B (13 Nov), 5-1 aggregate. Semi-finals: Ureña 2-2 Barquisimeto (15 Nov) and Barquisimeto 3-1 Ureña (21 Nov), 5-3 aggregate; Aragua 2-0 Deportivo Lara (16 Nov) and Deportivo Lara 4-1 Aragua (22 Nov), 4-3 aggregate to Deportivo Lara. Final first leg 28 November 2026 Deportivo Lara 1-0 Barquisimeto. Table(s) checked in code (P = W+D+L, 3W+D less printed deductions (or plus printed bonus points) = points, points in order; GF sum = GA sum and wins = losses on full leagues and self-contained groups; zone, carried-over and aggregate tables hold part of a league: the first three checks only). All checks hold. Grupo Occidental: 1 Deportivo Lara 21-7-4 56-24 70; 2 Barquisimeto 16-8-8 58-36 56; 3 Yaracuyanos 16-7-9 50-31 55; 4 Ureña 12-12-8 46-43 48; 5 Zamora B 13-7-12 55-49 46; 6 Atlético El Vigía 12-8-12 43-52 44; 7 Academia Puerto Cabello B 9-7-16 39-52 34; 8 Atlético Barinas 9-5-18 50-63 32; 9 Real Frontera 4-3-25 27-74 15. Grupo Oriental: 1 Monagas B 16-6-6 47-29 54; 2 Aragua 13-10-5 37-21 49; 3 Deportivo Miranda 14-6-8 39-24 48; 4 Bolívar 14-5-9 37-31 47; 5 Dynamo Puerto 10-9-9 37-32 39; 6 Mineros de Guayana 6-10-12 33-37 28; 7 Atlético Ávila 3-11-14 19-36 20; 8 Marítimo de La Guaira 5-5-18 16-55 20. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified. Table columns: club W-D-L GF-GA Pts."
+  }
+]
