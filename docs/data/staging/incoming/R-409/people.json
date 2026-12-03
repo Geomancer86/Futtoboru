@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "abraham-jones-1875",
+    "firstName": "Abraham",
+    "lastName": "Jones",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abraham_Jones_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1897-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Abraham_Jones_(footballer))."
+  },
+  {
+    "id": "adam-haywood-1875",
+    "firstName": "Adam",
+    "lastName": "Haywood",
+    "born": "1875-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Haywood",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Adam_Haywood)."
+  },
+  {
+    "id": "alec-smith-1873",
+    "firstName": "Alec",
+    "lastName": "Smith",
+    "born": "1873-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Smith_(footballer,_born_1873)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alec_Smith_(footballer,_born_1873))."
+  },
+  {
+    "id": "alec-stewart-1868",
+    "firstName": "Alec",
+    "lastName": "Stewart",
+    "born": "1868-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alec_Stewart_(footballer,_born_1868))."
+  },
+  {
+    "id": "alf-dean-1877",
+    "firstName": "Alf",
+    "lastName": "Dean",
+    "born": "1877-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Dean",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alf_Dean)."
+  },
+  {
+    "id": "alfred-porterfield-1869",
+    "firstName": "Alfred",
+    "lastName": "Porterfield",
+    "born": "1869-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Porterfield",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alfred_Porterfield)."
+  },
+  {
+    "id": "allan-maxwell-1870",
+    "firstName": "Allan",
+    "lastName": "Maxwell",
+    "born": "1870-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span darwen 1893-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Allan_Maxwell)."
+  },
+  {
+    "id": "angus-mcinnes-burnley-1865",
+    "firstName": "Angus",
+    "lastName": "McInnes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angus_McInnes",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "archibald-mcfarlane-lincoln-city-1865",
+    "firstName": "Archibald",
+    "lastName": "McFarlane",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_McFarlane",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1894-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "arthur-blackburn-1877",
+    "firstName": "Arthur",
+    "lastName": "Blackburn",
+    "born": "1877-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Blackburn_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1895-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Arthur_Blackburn_(footballer))."
+  },
+  {
+    "id": "arthur-hulme-1877",
+    "firstName": "Arthur",
+    "lastName": "Hulme",
+    "born": "1877-12-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Hulme",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Arthur_Hulme)."
+  },
+  {
+    "id": "arthur-watson-1870",
+    "firstName": "Arthur",
+    "lastName": "Watson",
+    "born": "1870-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Arthur_Watson_(footballer,_died_1931))."
+  },
+  {
+    "id": "bernard-pumfrey-1873",
+    "firstName": "Bernard",
+    "lastName": "Pumfrey",
+    "born": "1873-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Pumfrey",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span gainsborough-trinity 1894-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bernard_Pumfrey)."
+  },
+  {
+    "id": "bill-gooing-1874",
+    "firstName": "Bill",
+    "lastName": "Gooing",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Gooing",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-wednesday 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bill_Gooing)."
+  },
+  {
+    "id": "bill-henderson-1878",
+    "firstName": "Bill",
+    "lastName": "Henderson",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Henderson_(footballer,_born_1878)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bill_Henderson_(footballer,_born_1878))."
+  },
+  {
+    "id": "bill-keech-1872",
+    "firstName": "Bill",
+    "lastName": "Keech",
+    "born": "1872-04-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Keech",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span leicester-fosse 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bill_Keech)."
+  },
+  {
+    "id": "bill-raisbeck-1876",
+    "firstName": "Bill",
+    "lastName": "Raisbeck",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sunderland 1896-open with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bill_Raisbeck)."
+  },
+  {
+    "id": "bill-regan-1873",
+    "firstName": "Bill",
+    "lastName": "Regan",
+    "born": "1873-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Regan_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-wednesday 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bill_Regan_(footballer))."
+  },
+  {
+    "id": "billy-ball-1876",
+    "firstName": "Billy",
+    "lastName": "Ball",
+    "born": "1876-04-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Ball",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Billy_Ball)."
+  },
+  {
+    "id": "billy-balmer-1877",
+    "firstName": "Billy",
+    "lastName": "Balmer",
+    "born": "1877-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Balmer",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1897-1908 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Billy_Balmer)."
+  },
+  {
+    "id": "billy-langham-1876",
+    "firstName": "Billy",
+    "lastName": "Langham",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Langham",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Billy_Langham)."
+  },
+  {
+    "id": "billy-morgan-1878",
+    "firstName": "Billy",
+    "lastName": "Morgan",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Morgan_(footballer,_born_1878)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span newton-heath 1897-1903 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Billy_Morgan_(footballer,_born_1878))."
+  },
+  {
+    "id": "billy-tuft-1874",
+    "firstName": "Billy",
+    "lastName": "Tuft",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Tuft",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1896-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Billy_Tuft)."
+  },
+  {
+    "id": "bob-barr-1865",
+    "firstName": "Bob",
+    "lastName": "Barr",
+    "born": "1865-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bury 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Barr_(footballer,_born_1865))."
+  },
+  {
+    "id": "bob-chatt-1869",
+    "firstName": "Bob",
+    "lastName": "Chatt",
+    "born": "1869-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Chatt",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span aston-villa 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Chatt)."
+  },
+  {
+    "id": "bob-donaldson-1868",
+    "firstName": "Bob",
+    "lastName": "Donaldson",
+    "born": "1868-08-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Donaldson",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span newton-heath 1892-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Donaldson)."
+  },
+  {
+    "id": "bob-ferrier-1874",
+    "firstName": "Bob",
+    "lastName": "Ferrier",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-wednesday 1894-1906 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Ferrier_(Scottish_footballer))."
+  },
+  {
+    "id": "bob-holmes-1867",
+    "firstName": "Bob",
+    "lastName": "Holmes",
+    "born": "1867-06-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1888-1902 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Holmes_(footballer))."
+  },
+  {
+    "id": "bob-jack-1876",
+    "firstName": "Bob",
+    "lastName": "Jack",
+    "born": "1876-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Jack",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1895-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Bob_Jack)."
+  },
+  {
+    "id": "charlie-aston-1875",
+    "firstName": "Charlie",
+    "lastName": "Aston",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Aston",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span walsall 1895-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Charlie_Aston)."
+  },
+  {
+    "id": "charlie-bannister-1879",
+    "firstName": "Charlie",
+    "lastName": "Bannister",
+    "born": "1879-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Bannister",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1902 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Charlie_Bannister)."
+  },
+  {
+    "id": "charlie-howlett-1864",
+    "firstName": "Charlie",
+    "lastName": "Howlett",
+    "born": "1864-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Howlett",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span gainsborough-trinity 1894-1903 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Charlie_Howlett)."
+  },
+  {
+    "id": "charlie-mceleny-1873",
+    "firstName": "Charlie",
+    "lastName": "McEleny",
+    "born": "1873-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_McEleny",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Charlie_McEleny)."
+  },
+  {
+    "id": "cornelius-hogan-1878",
+    "firstName": "Cornelius",
+    "lastName": "Hogan",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cornelius_Hogan",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span aston-villa 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Cornelius_Hogan)."
+  },
+  {
+    "id": "daniel-bruce-1870",
+    "firstName": "Daniel",
+    "lastName": "Bruce",
+    "born": "1870-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1892-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Daniel_Bruce_(footballer,_born_1868))."
+  },
+  {
+    "id": "david-beveridge-1871",
+    "firstName": "David",
+    "lastName": "Beveridge",
+    "born": "1871-03-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Beveridge",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Beveridge)."
+  },
+  {
+    "id": "david-c-brown-burnley-1865",
+    "firstName": "David",
+    "lastName": "C. Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_C._Brown",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "david-russell-1862",
+    "firstName": "David",
+    "lastName": "Russell",
+    "born": "1862-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Russell_(Scottish_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Russell_(Scottish_footballer))."
+  },
+  {
+    "id": "david-skea-1871",
+    "firstName": "David",
+    "lastName": "Skea",
+    "born": "1871-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Skea",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bury 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Skea)."
+  },
+  {
+    "id": "david-steven-1878",
+    "firstName": "David",
+    "lastName": "Steven",
+    "born": "1878-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Steven",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bury 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Steven)."
+  },
+  {
+    "id": "davie-weir-1863",
+    "firstName": "Davie",
+    "lastName": "Weir",
+    "born": "1863-08-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Weir_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1892-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Davie_Weir_(footballer))."
+  },
+  {
+    "id": "ellis-hargreaves-burnley-1865",
+    "firstName": "Ellis",
+    "lastName": "Hargreaves",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ellis_Hargreaves",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "frank-barrett-1872",
+    "firstName": "Frank",
+    "lastName": "Barrett",
+    "born": "1872-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span newton-heath 1896-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Frank_Barrett_(footballer))."
+  },
+  {
+    "id": "frank-gamble-1871",
+    "firstName": "Frank",
+    "lastName": "Gamble",
+    "born": "1871-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Gamble_(footballer,_born_1871)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1892-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Frank_Gamble_(footballer,_born_1871))."
+  },
+  {
+    "id": "frank-mcavoy-1875",
+    "firstName": "Frank",
+    "lastName": "McAvoy",
+    "born": "1875-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_McAvoy",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1895-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Frank_McAvoy)."
+  },
+  {
+    "id": "frank-scott-1876",
+    "firstName": "Frank",
+    "lastName": "Scott",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Scott_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Frank_Scott_(footballer))."
+  },
+  {
+    "id": "fred-allen-1860",
+    "firstName": "Fred",
+    "lastName": "Allen",
+    "born": "1860-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Allen_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span luton-town 1892-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Fred_Allen_(footballer))."
+  },
+  {
+    "id": "fred-davis-1871",
+    "firstName": "Fred",
+    "lastName": "Davis",
+    "born": "1871-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Davis_(footballer,_born_1871)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1893-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Fred_Davis_(footballer,_born_1871))."
+  },
+  {
+    "id": "frederick-h-davies-1871",
+    "firstName": "Frederick",
+    "lastName": "H. Davies",
+    "born": "1871-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederick_H._Davies",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1891-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Frederick_H._Davies)."
+  },
+  {
+    "id": "gardner-hannah-1871",
+    "firstName": "Gardner",
+    "lastName": "Hannah",
+    "born": "1871-02-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gardner_Hannah",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Gardner_Hannah)."
+  },
+  {
+    "id": "gavin-crawford-1867",
+    "firstName": "Gavin",
+    "lastName": "Crawford",
+    "born": "1867-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1891-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Gavin_Crawford_(footballer))."
+  },
+  {
+    "id": "geordie-anderson-blackburn-rovers-1865",
+    "firstName": "Geordie",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1892-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "geordie-neave-lincoln-city-1865",
+    "firstName": "Geordie",
+    "lastName": "Neave",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Neave",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "george-harper-1877",
+    "firstName": "George",
+    "lastName": "Harper",
+    "born": "1877-05-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Harper_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1897-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article George_Harper_(footballer))."
+  },
+  {
+    "id": "george-johnson-1871",
+    "firstName": "George",
+    "lastName": "Johnson",
+    "born": "1871-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Johnson_(footballer,_born_1871)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span walsall 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article George_Johnson_(footballer,_born_1871))."
+  },
+  {
+    "id": "george-lockhart-1877",
+    "firstName": "George",
+    "lastName": "Lockhart",
+    "born": "1877-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Lockhart_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1897-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article George_Lockhart_(footballer))."
+  },
+  {
+    "id": "george-morris-1879",
+    "firstName": "George",
+    "lastName": "Morris",
+    "born": "1879-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Morris_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article George_Morris_(footballer))."
+  },
+  {
+    "id": "george-samuel-eccles-1874",
+    "firstName": "George",
+    "lastName": "Samuel Eccles",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article George_Samuel_Eccles)."
+  },
+  {
+    "id": "harry-crump-1873",
+    "firstName": "Harry",
+    "lastName": "Crump",
+    "born": "1873-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Crump_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Harry_Crump_(footballer))."
+  },
+  {
+    "id": "harry-davies-1876",
+    "firstName": "Harry",
+    "lastName": "Davies",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1897-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Harry_Davies_(footballer,_born_1876))."
+  },
+  {
+    "id": "harry-davy-1872",
+    "firstName": "Harry",
+    "lastName": "Davy",
+    "born": "1872-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Davy",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span leicester-fosse 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Harry_Davy)."
+  },
+  {
+    "id": "harry-edwards-1870",
+    "firstName": "Harry",
+    "lastName": "Edwards",
+    "born": "1870-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span derby-county 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Harry_Edwards_(English_footballer))."
+  },
+  {
+    "id": "harry-munro-gainsborough-trinity-1865",
+    "firstName": "Harry",
+    "lastName": "Munro",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Munro_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span gainsborough-trinity 1892-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "harry-thickitt-1873",
+    "firstName": "Harry",
+    "lastName": "Thickitt",
+    "born": "1873-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1893-1904 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Harry_Thickitt)."
+  },
+  {
+    "id": "herbert-banks-1873",
+    "firstName": "Herbert",
+    "lastName": "Banks",
+    "born": "1873-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Herbert_Banks)."
+  },
+  {
+    "id": "horace-fletcher-1876",
+    "firstName": "Horace",
+    "lastName": "Fletcher",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horace_Fletcher_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Horace_Fletcher_(footballer))."
+  },
+  {
+    "id": "hugh-morris-1872",
+    "firstName": "Hugh",
+    "lastName": "Morris",
+    "born": "1872-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span grimsby-town 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Hugh_Morris_(footballer,_born_1872))."
+  },
+  {
+    "id": "jack-bell-1869",
+    "firstName": "Jack",
+    "lastName": "Bell",
+    "born": "1869-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Bell_(footballer,_born_1868)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Bell_(footballer,_born_1868))."
+  },
+  {
+    "id": "jack-chadburn-1873",
+    "firstName": "Jack",
+    "lastName": "Chadburn",
+    "born": "1873-02-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Chadburn",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1894-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Chadburn)."
+  },
+  {
+    "id": "jack-fitchett-1879",
+    "firstName": "Jack",
+    "lastName": "Fitchett",
+    "born": "1879-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Fitchett",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1897-1902 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Fitchett)."
+  },
+  {
+    "id": "jack-gordon-1863",
+    "firstName": "Jack",
+    "lastName": "Gordon",
+    "born": "1863-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Gordon_(footballer,_born_1863)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1888-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Gordon_(footballer,_born_1863))."
+  },
+  {
+    "id": "jack-jones-1869",
+    "firstName": "Jack",
+    "lastName": "Jones",
+    "born": "1869-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span grimsby-town 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Jones_(footballer,_born_1869))."
+  },
+  {
+    "id": "jack-pray-1872",
+    "firstName": "Jack",
+    "lastName": "Pray",
+    "born": "1872-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bury 1895-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Pray)."
+  },
+  {
+    "id": "james-adams-1864",
+    "firstName": "James",
+    "lastName": "Adams",
+    "born": "1864-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Adams_(footballer,_born_1864)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article James_Adams_(footballer,_born_1864))."
+  },
+  {
+    "id": "james-almond-1874",
+    "firstName": "James",
+    "lastName": "Almond",
+    "born": "1874-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Almond",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article James_Almond)."
+  },
+  {
+    "id": "james-brae-burnley-1865",
+    "firstName": "James",
+    "lastName": "Brae",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Brae",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "james-burke-lincoln-city-1865",
+    "firstName": "James",
+    "lastName": "Burke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Burke_(19th-century_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "james-cairns-lincoln-city-1865",
+    "firstName": "James",
+    "lastName": "Cairns",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cairns_(forward)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "james-stevenson-1875",
+    "firstName": "James",
+    "lastName": "Stevenson",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Stevenson_(footballer,_born_1872)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article James_Stevenson_(footballer,_born_1872))."
+  },
+  {
+    "id": "jimmy-ashcroft-1878",
+    "firstName": "Jimmy",
+    "lastName": "Ashcroft",
+    "born": "1878-09-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Ashcroft",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Ashcroft)."
+  },
+  {
+    "id": "jimmy-dale-1869",
+    "firstName": "Jimmy",
+    "lastName": "Dale",
+    "born": "1869-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Dale_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sunderland 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Dale_(footballer))."
+  },
+  {
+    "id": "jimmy-davidson-1873",
+    "firstName": "Jimmy",
+    "lastName": "Davidson",
+    "born": "1873-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Davidson_(footballer,_born_1873)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Davidson_(footballer,_born_1873))."
+  },
+  {
+    "id": "jimmy-durrant-1878",
+    "firstName": "Jimmy",
+    "lastName": "Durrant",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span luton-town 1897-1904 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Durrant_(footballer))."
+  },
+  {
+    "id": "jimmy-hartley-1876",
+    "firstName": "Jimmy",
+    "lastName": "Hartley",
+    "born": "1876-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Hartley)."
+  },
+  {
+    "id": "jimmy-mcgeachan-1871",
+    "firstName": "Jimmy",
+    "lastName": "McGeachan",
+    "born": "1871-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McGeachan",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_McGeachan)."
+  },
+  {
+    "id": "jock-hamilton-1872",
+    "firstName": "Jock",
+    "lastName": "Hamilton",
+    "born": "1872-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Hamilton",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jock_Hamilton)."
+  },
+  {
+    "id": "jock-wilson-1870",
+    "firstName": "Jock",
+    "lastName": "Wilson",
+    "born": "1870-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Wilson_(Scottish_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jock_Wilson_(Scottish_footballer))."
+  },
+  {
+    "id": "joe-powell-1870",
+    "firstName": "Joe",
+    "lastName": "Powell",
+    "born": "1870-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Powell_(footballer,_born_1870)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1892-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Joe_Powell_(footballer,_born_1870))."
+  },
+  {
+    "id": "joe-rogers-1874",
+    "firstName": "Joe",
+    "lastName": "Rogers",
+    "born": "1874-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Rogers_(footballer,_born_1876)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span grimsby-town 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Joe_Rogers_(footballer,_born_1876))."
+  },
+  {
+    "id": "joe-simpson-lincoln-city-1865",
+    "firstName": "Joe",
+    "lastName": "Simpson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Simpson_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1894-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "john-anderson-1878",
+    "firstName": "John",
+    "lastName": "Anderson",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1878)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1896-1903 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Anderson_(footballer,_born_1878))."
+  },
+  {
+    "id": "john-banks-1875",
+    "firstName": "John",
+    "lastName": "Banks",
+    "born": "1875-06-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Banks_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1893-1901 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Banks_(footballer))."
+  },
+  {
+    "id": "john-brearley-1875",
+    "firstName": "John",
+    "lastName": "Brearley",
+    "born": "1875-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Brearley",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Brearley)."
+  },
+  {
+    "id": "john-brodie-nottingham-forest-1865",
+    "firstName": "John",
+    "lastName": "Brodie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Brodie_(footballer,_died_1901)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span nottingham-forest 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "john-brown-1876",
+    "firstName": "John",
+    "lastName": "Brown",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Brown_(footballer,_born_1876)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sunderland 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Brown_(footballer,_born_1876))."
+  },
+  {
+    "id": "john-murphy-1872",
+    "firstName": "John",
+    "lastName": "Murphy",
+    "born": "1872-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murphy_(footballer,_born_1872)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Murphy_(footballer,_born_1872))."
+  },
+  {
+    "id": "john-paul-1873",
+    "firstName": "John",
+    "lastName": "Paul",
+    "born": "1873-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Paul_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span derby-county 1894-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Paul_(footballer))."
+  },
+  {
+    "id": "john-tait-robertson-1877",
+    "firstName": "John",
+    "lastName": "Tait Robertson",
+    "born": "1877-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tait_Robertson",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1895-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article John_Tait_Robertson)."
+  },
+  {
+    "id": "kenny-mckay-1876",
+    "firstName": "Kenny",
+    "lastName": "McKay",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenny_McKay",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1896-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Kenny_McKay)."
+  },
+  {
+    "id": "lawrence-bell-1875",
+    "firstName": "Lawrence",
+    "lastName": "Bell",
+    "born": "1875-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Lawrence_Bell_(footballer))."
+  },
+  {
+    "id": "leon-boullemier-1874",
+    "firstName": "Leon",
+    "lastName": "Boullemier",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Boullemier",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Leon_Boullemier)."
+  },
+  {
+    "id": "malcolm-sutherland-burnley-1865",
+    "firstName": "Malcolm",
+    "lastName": "Sutherland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_Sutherland",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "malcolm-sutherland-darwen-1865",
+    "firstName": "Malcolm",
+    "lastName": "Sutherland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_Sutherland",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span darwen 1892-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "patrick-leonard-1877",
+    "firstName": "Patrick",
+    "lastName": "Leonard",
+    "born": "1877-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_Leonard_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span ardwick 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Patrick_Leonard_(footballer))."
+  },
+  {
+    "id": "peter-chambers-1878",
+    "firstName": "Peter",
+    "lastName": "Chambers",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Chambers_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Peter_Chambers_(footballer))."
+  },
+  {
+    "id": "phil-bach-1872",
+    "firstName": "Phil",
+    "lastName": "Bach",
+    "born": "1872-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Bach",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sunderland 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Phil_Bach)."
+  },
+  {
+    "id": "ralph-gaudie-1876",
+    "firstName": "Ralph",
+    "lastName": "Gaudie",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Gaudie",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Ralph_Gaudie)."
+  },
+  {
+    "id": "robert-cooper-grimsby-town-1865",
+    "firstName": "Robert",
+    "lastName": "Cooper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Cooper_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span grimsby-town 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "robert-davies-1876",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1876-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1876)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1895-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Robert_Davies_(footballer,_born_1876))."
+  },
+  {
+    "id": "robert-duckworth-1872",
+    "firstName": "Robert",
+    "lastName": "Duckworth",
+    "born": "1872-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Duckworth",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Robert_Duckworth)."
+  },
+  {
+    "id": "robert-haworth-1879",
+    "firstName": "Robert",
+    "lastName": "Haworth",
+    "born": "1879-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Haworth_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span darwen 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Robert_Haworth_(footballer))."
+  },
+  {
+    "id": "sam-wolstenholme-1878",
+    "firstName": "Sam",
+    "lastName": "Wolstenholme",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Wolstenholme_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1897-1904 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Sam_Wolstenholme_(footballer))."
+  },
+  {
+    "id": "sandy-brown-1879",
+    "firstName": "Sandy",
+    "lastName": "Brown",
+    "born": "1879-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Brown_(footballer,_born_1877)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Sandy_Brown_(footballer,_born_1877))."
+  },
+  {
+    "id": "sandy-macfarlane-1878",
+    "firstName": "Sandy",
+    "lastName": "MacFarlane",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_MacFarlane",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Sandy_MacFarlane)."
+  },
+  {
+    "id": "sandy-tait-1873",
+    "firstName": "Sandy",
+    "lastName": "Tait",
+    "born": "1873-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Tait",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1894-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Sandy_Tait)."
+  },
+  {
+    "id": "stockport-smith-1875",
+    "firstName": "Stockport",
+    "lastName": "Smith",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_Smith",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span ardwick 1897-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Stockport_Smith)."
+  },
+  {
+    "id": "ted-killean-1874",
+    "firstName": "Ted",
+    "lastName": "Killean",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Killean",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1894-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Ted_Killean)."
+  },
+  {
+    "id": "ted-pheasant-1877",
+    "firstName": "Ted",
+    "lastName": "Pheasant",
+    "born": "1877-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Pheasant",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1895-1904 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Ted_Pheasant)."
+  },
+  {
+    "id": "thomas-cleghorn-1871",
+    "firstName": "Thomas",
+    "lastName": "Cleghorn",
+    "born": "1871-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Thomas_Cleghorn)."
+  },
+  {
+    "id": "thomas-eyre-lincoln-city-1865",
+    "firstName": "Thomas",
+    "lastName": "Eyre",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Eyre_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1895-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "thomas-paterson-1874",
+    "firstName": "Thomas",
+    "lastName": "Paterson",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Paterson_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Thomas_Paterson_(footballer))."
+  },
+  {
+    "id": "thomas-wilmington-1875",
+    "firstName": "Thomas",
+    "lastName": "Wilmington",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Wilmington",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1896-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Thomas_Wilmington)."
+  },
+  {
+    "id": "thomas-wyllie-1872",
+    "firstName": "Thomas",
+    "lastName": "Wyllie",
+    "born": "1872-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Wyllie",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bury 1893-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Thomas_Wyllie)."
+  },
+  {
+    "id": "tom-boucher-1873",
+    "firstName": "Tom",
+    "lastName": "Boucher",
+    "born": "1873-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Boucher",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span notts-county 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Boucher)."
+  },
+  {
+    "id": "tom-brandon-1869",
+    "firstName": "Tom",
+    "lastName": "Brandon",
+    "born": "1869-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1893-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Brandon_(footballer,_born_1867))."
+  },
+  {
+    "id": "tom-cain-1874",
+    "firstName": "Tom",
+    "lastName": "Cain",
+    "born": "1874-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Cain_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span everton 1894-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Cain_(footballer))."
+  },
+  {
+    "id": "tom-hutchinson-1872",
+    "firstName": "Tom",
+    "lastName": "Hutchinson",
+    "born": "1872-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Hutchinson_(Scottish_footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Hutchinson_(Scottish_footballer))."
+  },
+  {
+    "id": "tom-mclintock-burnley-1865",
+    "firstName": "Tom",
+    "lastName": "McLintock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McLintock",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1893-1902 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "tom-pyle-1875",
+    "firstName": "Tom",
+    "lastName": "Pyle",
+    "born": "1875-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Pyle",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1894-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Pyle)."
+  },
+  {
+    "id": "tom-smith-1877",
+    "firstName": "Tom",
+    "lastName": "Smith",
+    "born": "1877-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1877)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Smith_(footballer,_born_1877))."
+  },
+  {
+    "id": "tommy-becton-1878",
+    "firstName": "Tommy",
+    "lastName": "Becton",
+    "born": "1878-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Becton",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_Becton)."
+  },
+  {
+    "id": "tommy-briercliffe-1874",
+    "firstName": "Tommy",
+    "lastName": "Briercliffe",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Briercliffe",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span blackburn-rovers 1897-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_Briercliffe)."
+  },
+  {
+    "id": "tommy-green-1873",
+    "firstName": "Tommy",
+    "lastName": "Green",
+    "born": "1873-07-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Green_(footballer,_born_1873)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span west-bromwich-albion 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_Green_(footballer,_born_1873))."
+  },
+  {
+    "id": "tommy-hyslop-1874",
+    "firstName": "Tommy",
+    "lastName": "Hyslop",
+    "born": "1874-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hyslop",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sunderland 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_Hyslop)."
+  },
+  {
+    "id": "tommy-mccairns-1873",
+    "firstName": "Tommy",
+    "lastName": "McCairns",
+    "born": "1873-12-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_McCairns",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span grimsby-town 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_McCairns)."
+  },
+  {
+    "id": "wilf-toman-1874",
+    "firstName": "Wilf",
+    "lastName": "Toman",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Toman",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Wilf_Toman)."
+  },
+  {
+    "id": "william-bryant-1874",
+    "firstName": "William",
+    "lastName": "Bryant",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Bryant_(footballer,_born_1874)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span newton-heath 1896-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article William_Bryant_(footballer,_born_1874))."
+  },
+  {
+    "id": "william-jeffrey-1868",
+    "firstName": "William",
+    "lastName": "Jeffrey",
+    "born": "1868-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Jeffrey_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span royal-arsenal 1893-1894 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article William_Jeffrey_(footballer))."
+  },
+  {
+    "id": "william-ross-1874",
+    "firstName": "William",
+    "lastName": "Ross",
+    "born": "1874-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Ross_(footballer,_born_1874)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span sheffield-united 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article William_Ross_(footballer,_born_1874))."
+  },
+  {
+    "id": "william-tattersall-burnley-1865",
+    "firstName": "William",
+    "lastName": "Tattersall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Tattersall",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1894-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "william-wilkinson-lincoln-city-1865",
+    "firstName": "William",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Wilkinson_(footballer)",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span lincoln-city 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "willie-orr-1873",
+    "firstName": "Willie",
+    "lastName": "Orr",
+    "born": "1873-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span preston-north-end 1894-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Willie_Orr)."
+  },
+  {
+    "id": "willie-tatham-bolton-wanderers-1865",
+    "firstName": "Willie",
+    "lastName": "Tatham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Tatham",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span bolton-wanderers 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  },
+  {
+    "id": "willie-tatham-burnley-1865",
+    "firstName": "Willie",
+    "lastName": "Tatham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Tatham",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-409: Wikidata P54 span burnley 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
+  }
+]

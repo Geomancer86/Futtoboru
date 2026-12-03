@@ -1,0 +1,825 @@
+{
+ "season": "1897-98",
+ "status": "R-409 newcomer list: men first placed in a squad of that club this season (staged squads + R-409 squads). `from` = the season first year.",
+ "men": [
+  {
+   "person": "jock-wilson-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "buxton-smith-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billie-gillespie-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jimmy-whitehead-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "patrick-leonard-1877",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Patrick_Leonard_(footballer)"
+   ]
+  },
+  {
+   "person": "tommy-clare-1865-2",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "stockport-smith-1875",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Stockport_Smith"
+   ]
+  },
+  {
+   "person": "billy-george-1865",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jack-sharp-1878",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "george-johnson-1865",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "cornelius-hogan-1878",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Cornelius_Hogan"
+   ]
+  },
+  {
+   "person": "bertram-sharp-1865",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tommy-bowman-1865-2",
+   "club": "aston-villa",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-glover-1865-2",
+   "club": "blackburn-rovers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "daniel-hurst-1865",
+   "club": "blackburn-rovers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-ball-1876",
+   "club": "blackburn-rovers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-04-11",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Billy_Ball"
+   ]
+  },
+  {
+   "person": "peter-chambers-1878",
+   "club": "blackburn-rovers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Peter_Chambers_(footballer)"
+   ]
+  },
+  {
+   "person": "tommy-briercliffe-1874",
+   "club": "blackburn-rovers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tommy_Briercliffe"
+   ]
+  },
+  {
+   "person": "george-lockhart-1877",
+   "club": "bolton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/George_Lockhart_(footballer)"
+   ]
+  },
+  {
+   "person": "jack-fitchett-1879",
+   "club": "bolton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1879-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jack_Fitchett"
+   ]
+  },
+  {
+   "person": "willie-tatham-bolton-wanderers-1865",
+   "club": "bolton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Willie_Tatham"
+   ]
+  },
+  {
+   "person": "angus-mcinnes-burnley-1865",
+   "club": "burnley",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Angus_McInnes"
+   ]
+  },
+  {
+   "person": "joe-leeming-1865",
+   "club": "bury",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "robert-haworth-1879",
+   "club": "darwen",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1879-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Robert_Haworth_(footballer)"
+   ]
+  },
+  {
+   "person": "george-spence-1865",
+   "club": "derby-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jack-fryer-1865",
+   "club": "derby-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-divers-1865",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jimmy-ashcroft-1878",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-09-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jimmy_Ashcroft"
+   ]
+  },
+  {
+   "person": "willie-muir-1865",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "sam-wolstenholme-1878",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Sam_Wolstenholme_(footballer)"
+   ]
+  },
+  {
+   "person": "lawrence-bell-1875",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-05-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+   ]
+  },
+  {
+   "person": "billy-balmer-1877",
+   "club": "everton",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-07-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Billy_Balmer"
+   ]
+  },
+  {
+   "person": "walter-whittaker-1878",
+   "club": "grimsby-town",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bill-keech-1872",
+   "club": "leicester-fosse",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872-04-30",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Bill_Keech"
+   ]
+  },
+  {
+   "person": "roddy-mcleod-1865",
+   "club": "leicester-fosse",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "william-ross-1874",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/William_Ross_(footballer,_born_1874)"
+   ]
+  },
+  {
+   "person": "james-cairns-lincoln-city-1865",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/James_Cairns_(forward)"
+   ]
+  },
+  {
+   "person": "george-morris-1879",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1879-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/George_Morris_(footballer)"
+   ]
+  },
+  {
+   "person": "arthur-hulme-1877",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-12-18",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Arthur_Hulme"
+   ]
+  },
+  {
+   "person": "fred-nidd-1869",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "frank-scott-1876",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Frank_Scott_(footballer)"
+   ]
+  },
+  {
+   "person": "charlie-bannister-1879",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1879-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Charlie_Bannister"
+   ]
+  },
+  {
+   "person": "horace-fletcher-1876",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Horace_Fletcher_(footballer)"
+   ]
+  },
+  {
+   "person": "william-wilkinson-lincoln-city-1865",
+   "club": "lincoln-city",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/William_Wilkinson_(footballer)"
+   ]
+  },
+  {
+   "person": "bob-donaldson-1868",
+   "club": "luton-town",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1868-08-27",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Bob_Donaldson"
+   ]
+  },
+  {
+   "person": "jimmy-durrant-1878",
+   "club": "luton-town",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer)"
+   ]
+  },
+  {
+   "person": "james-mcewen-1865",
+   "club": "luton-town",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tom-mcinnes-1869",
+   "club": "luton-town",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-morgan-1878",
+   "club": "newton-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Billy_Morgan_(footballer,_born_1878)"
+   ]
+  },
+  {
+   "person": "harry-erentz-1865",
+   "club": "newton-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "henry-boyd-1868",
+   "club": "newton-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tom-bradshaw-1865",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "alf-spouncer-1877",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bob-parkinson-1865",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "len-benbow-1865-2",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "alec-stewart-1868",
+   "club": "notts-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1868-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+   ]
+  },
+  {
+   "person": "harry-fletcher-1865",
+   "club": "notts-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-brearley-1875",
+   "club": "notts-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-10-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/John_Brearley"
+   ]
+  },
+  {
+   "person": "tom-smith-1877",
+   "club": "preston-north-end",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1877)"
+   ]
+  },
+  {
+   "person": "tommy-becton-1878",
+   "club": "preston-north-end",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tommy_Becton"
+   ]
+  },
+  {
+   "person": "peter-mcbride-1877",
+   "club": "preston-north-end",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "ralph-gaudie-1876",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Ralph_Gaudie"
+   ]
+  },
+  {
+   "person": "phil-bach-1872",
+   "club": "sunderland",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872-09-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Phil_Bach"
+   ]
+  },
+  {
+   "person": "john-brown-1876",
+   "club": "sunderland",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/John_Brown_(footballer,_born_1876)"
+   ]
+  },
+  {
+   "person": "charles-izon-1870",
+   "club": "walsall",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "caesar-jenkyns-1866",
+   "club": "walsall",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "abraham-jones-1875",
+   "club": "west-bromwich-albion",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Abraham_Jones_(footballer)"
+   ]
+  },
+  {
+   "person": "harry-hadley-1877",
+   "club": "west-bromwich-albion",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "george-harper-1877",
+   "club": "wolverhampton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-05-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/George_Harper_(footballer)"
+   ]
+  },
+  {
+   "person": "harry-davies-1876",
+   "club": "wolverhampton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1876)"
+   ]
+  },
+  {
+   "person": "jack-chadburn-1873",
+   "club": "wolverhampton-wanderers",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873-02-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jack_Chadburn"
+   ]
+  }
+ ]
+}

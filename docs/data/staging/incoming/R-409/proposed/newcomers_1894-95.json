@@ -1,0 +1,893 @@
+{
+ "season": "1894-95",
+ "status": "R-409 newcomer list: men first placed in a squad of that club this season (staged squads + R-409 squads). `from` = the season first year.",
+ "men": [
+  {
+   "person": "charlie-williams-1873",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "james-mcbride-1865",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "joseph-nash-1865",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "robert-jones-1865",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "wally-mcreddie-1871",
+   "club": "ardwick",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "howard-harvey-1865",
+   "club": "aston-villa",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tom-wilkes-1874",
+   "club": "aston-villa",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "kelly-houlker-1872",
+   "club": "blackburn-rovers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "ted-killean-1874",
+   "club": "blackburn-rovers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1874-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Ted_Killean"
+   ]
+  },
+  {
+   "person": "thomas-cleghorn-1871",
+   "club": "blackburn-rovers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1871-06-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+   ]
+  },
+  {
+   "person": "jimmy-settle-1875",
+   "club": "bolton-wanderers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jimmy-mcgeachan-1871",
+   "club": "bolton-wanderers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1871-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jimmy_McGeachan"
+   ]
+  },
+  {
+   "person": "alfred-porterfield-1869",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1869-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Alfred_Porterfield"
+   ]
+  },
+  {
+   "person": "malcolm-sutherland-burnley-1865",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Malcolm_Sutherland"
+   ]
+  },
+  {
+   "person": "joe-taylor-1865",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "stuart-munn-1865",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tommy-morrison-1865",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "william-egan-1872",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "william-tattersall-burnley-1865",
+   "club": "burnley",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/William_Tattersall"
+   ]
+  },
+  {
+   "person": "tommy-davidson-1873",
+   "club": "bury",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "alexander-barbour-1862",
+   "club": "bury",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "george-ross-1865",
+   "club": "bury",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "william-townley-1866",
+   "club": "darwen",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-paul-1873",
+   "club": "derby-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-08-03",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/John_Paul_(footballer)"
+   ]
+  },
+  {
+   "person": "charles-bunyan-1869",
+   "club": "derby-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "harry-edwards-1870",
+   "club": "derby-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1870-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"
+   ]
+  },
+  {
+   "person": "james-adams-1864",
+   "club": "everton",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1864-08-17",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/James_Adams_(footballer,_born_1864)"
+   ]
+  },
+  {
+   "person": "tom-cain-1874",
+   "club": "everton",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1874-10-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tom_Cain_(footballer)"
+   ]
+  },
+  {
+   "person": "tom-mcinnes-1869",
+   "club": "everton",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bernard-pumfrey-1873",
+   "club": "gainsborough-trinity",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-05-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
+   ]
+  },
+  {
+   "person": "charlie-howlett-1864",
+   "club": "gainsborough-trinity",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1864-09-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Charlie_Howlett"
+   ]
+  },
+  {
+   "person": "joe-raby-1873",
+   "club": "gainsborough-trinity",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jimmy-stott-1865",
+   "club": "grimsby-town",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-lindsay-1865",
+   "club": "grimsby-town",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "robert-cooper-grimsby-town-1865",
+   "club": "grimsby-town",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Robert_Cooper_(footballer)"
+   ]
+  },
+  {
+   "person": "hugh-gallacher-1865",
+   "club": "leicester-fosse",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "david-skea-1871",
+   "club": "leicester-fosse",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1871-02-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/David_Skea"
+   ]
+  },
+  {
+   "person": "james-thraves-1869",
+   "club": "leicester-fosse",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "archibald-mcfarlane-lincoln-city-1865",
+   "club": "lincoln-city",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Archibald_McFarlane"
+   ]
+  },
+  {
+   "person": "joe-simpson-lincoln-city-1865",
+   "club": "lincoln-city",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Joe_Simpson_(footballer)"
+   ]
+  },
+  {
+   "person": "tom-pyle-1875",
+   "club": "lincoln-city",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1875-11-29",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tom_Pyle"
+   ]
+  },
+  {
+   "person": "james-burke-lincoln-city-1865",
+   "club": "lincoln-city",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/James_Burke_(19th-century_footballer)"
+   ]
+  },
+  {
+   "person": "robert-duckworth-1872",
+   "club": "lincoln-city",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1872-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Robert_Duckworth"
+   ]
+  },
+  {
+   "person": "james-cairns-1872",
+   "club": "newton-heath",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-clarkin-1865-2",
+   "club": "newton-heath",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "frank-forman-1875",
+   "club": "nottingham-forest",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "albert-carnelly-1865",
+   "club": "nottingham-forest",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "fred-forman-1873",
+   "club": "nottingham-forest",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "charlie-richards-1865-2",
+   "club": "notts-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jack-chadburn-1873",
+   "club": "notts-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-02-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jack_Chadburn"
+   ]
+  },
+  {
+   "person": "james-stothert-1870",
+   "club": "notts-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "john-allan-1872",
+   "club": "notts-county",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bob-barr-1865",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1865-04-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865)"
+   ]
+  },
+  {
+   "person": "bob-blyth-1865",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bob-howarth-1865",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "fred-nidd-1869",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "willie-orr-1873",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-06-20",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Willie_Orr"
+   ]
+  },
+  {
+   "person": "sandy-tait-1873",
+   "club": "preston-north-end",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Sandy_Tait"
+   ]
+  },
+  {
+   "person": "henry-boyd-1868",
+   "club": "royal-arsenal",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "robert-buchanan-1867",
+   "club": "royal-arsenal",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "william-foulke-1874",
+   "club": "sheffield-united",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "arthur-wharton-1865",
+   "club": "sheffield-united",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jack-peden-1863",
+   "club": "sheffield-united",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "jack-jones-1865",
+   "club": "sheffield-united",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "joe-davies-1870",
+   "club": "sheffield-united",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "archie-brash-1873",
+   "club": "sheffield-wednesday",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "bob-ferrier-1874",
+   "club": "sheffield-wednesday",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1874-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
+   ]
+  },
+  {
+   "person": "bob-petrie-1865",
+   "club": "sheffield-wednesday",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tommy-crawshaw-1865",
+   "club": "sheffield-wednesday",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "alf-dean-1877",
+   "club": "walsall",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1877-01-02",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Alf_Dean"
+   ]
+  },
+  {
+   "person": "will-devey-1866",
+   "club": "walsall",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-richards-1874",
+   "club": "west-bromwich-albion",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "billy-williams-1876",
+   "club": "west-bromwich-albion",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": null,
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/"
+   ]
+  },
+  {
+   "person": "tom-hutchinson-1872",
+   "club": "west-bromwich-albion",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1872-06-20",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tom_Hutchinson_(Scottish_footballer)"
+   ]
+  },
+  {
+   "person": "tommy-green-1873",
+   "club": "west-bromwich-albion",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-07-14",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Tommy_Green_(footballer,_born_1873)"
+   ]
+  },
+  {
+   "person": "harry-crump-1873",
+   "club": "wolverhampton-wanderers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1873-02-10",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Harry_Crump_(footballer)"
+   ]
+  },
+  {
+   "person": "jock-hamilton-1872",
+   "club": "wolverhampton-wanderers",
+   "from": 1894,
+   "firstSeasonInStaging": "1894-95",
+   "born": "1872-01-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://query.wikidata.org/",
+    "https://en.wikipedia.org/wiki/Jock_Hamilton"
+   ]
+  }
+ ]
+}
