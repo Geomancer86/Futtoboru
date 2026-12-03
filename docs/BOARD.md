@@ -34,6 +34,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | E-21m delete MatchEngineScreen, the debug screen, Box2D and gdx-ai dependencies (standalone, WS route offer) | BOOK3PRO | `b3/E-21m` | 2026-12-02 |
+| GAP-1.0 analysis: VISION 1.0 (1888-89..1891-92) vs code today → prioritised gap list + lane cards (systems, design, research, polish) for B3 | BOOK3PRO | `b3/GAP-1.0` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
