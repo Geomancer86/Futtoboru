@@ -1,0 +1,64 @@
+{
+ "club": {
+  "recoleta-football-club": {
+   "hook": "Un club paraguayo del barrio Recoleta de Asunción, formado en 1931 por la fusión de 2 de Julio y Unión Pacífico.",
+   "history": [
+    "El Recoleta Football Club se fundó el 12 de febrero de 1931 en Asunción por la fusión de 2 de Julio y Unión Pacífico; Juan Gardel fue su primer presidente y el nombre viene del barrio Recoleta.",
+    "Ganó los títulos amateur de 1938, 1940, 1942 y 1943, la Intermedia en 2001 (primer ascenso a Primera) y 2024 (regreso), y juega en el estadio Roque Battilana (capacidad de 6000 espectadores)."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+   ]
+  },
+  "san-antonio-bulo-bulo": {
+   "hook": "Un club boliviano de Entre Ríos (Cochabamba), fundado en 1962, que llegó a Primera División en 2023 y ganó el Apertura 2024.",
+   "history": [
+    "El Club Deportivo San Antonio del Trópico, conocido como San Antonio Bulo Bulo, se fundó el 31 de octubre de 1962 y juega de celeste y blanco en el estadio Dr. Carlos Villegas de Entre Ríos (capacidad de 17 000 espectadores).",
+    "Ganó la Primera A de Cochabamba en 2021 y 2022, subió a Primera División en 2023 tras perder la final de la Copa Simón Bolívar por penales y ganó el Torneo Apertura 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/San_Antonio_Bulo_Bulo"
+   ]
+  },
+  "universitario-de-vinto": {
+   "hook": "Un club boliviano de Vinto (Cochabamba), fundado en 2005, que llegó a Primera en 2022 tras ganar la Copa Simón Bolívar 2021.",
+   "history": [
+    "El Fútbol Club Universitario de Vinto se afilió a la Asociación Municipal de Fútbol Vinto el 23 de marzo de 2005; lo fundaron dos amigos del colegio, Fernando Chávez y Ramiro Ayarde.",
+    "Ganó seis veces el torneo interprovincial de Cochabamba entre 2015 y 2021, la Copa Simón Bolívar en 2021 (con la que subió a la División Profesional) y fue subcampeón del Apertura 2024."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Universitario_de_Vinto"
+   ]
+  },
+  "real-tomayapo": {
+   "hook": "Un club boliviano de Tarija que ganó la Copa Simón Bolívar 2020 y llegó a la Primera División.",
+   "history": [
+    "El Club Deportivo y Cultural Real Tomayapo juega de verde oscuro en el estadio IV Centenario de Tarija; la sección de historia fecha la fundación el 7 de abril de 1965 (la ficha dice 1999) y nombra a Marino Valdez como dirigente.",
+    "Ganó el Apertura tarijeño de 2019 y la Copa Simón Bolívar 2020, con la que subió a Primera."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Tomayapo"
+   ]
+  },
+  "llaneros-fc-villavicencio": {
+   "hook": "Un club colombiano de Villavicencio, fundado en 2012, que ganó la segunda categoría en 2024-I.",
+   "history": [
+    "El Llaneros Fútbol Club se fundó el 20 de abril de 2012 en Villavicencio tras la venta de la ficha y los jugadores del Academia Fútbol Club, y juega en el estadio Bello Horizonte Rey Pelé.",
+    "Perdió la final de ascenso de 2017-II y la final del Apertura 2023, y ganó la Primera B 2024-I por penales ante el Orsomarso."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Llaneros"
+   ]
+  },
+  "alianza-valledupar": {
+   "hook": "Un club colombiano de Valledupar, fundado en 2024 como sucesor del Alianza Petrolera.",
+   "history": [
+    "El Alianza Fútbol Club se fundó el 16 de enero de 2024 en Valledupar, en lugar del Alianza Petrolera, y se llama Alianza Valledupar desde 2025; juega en el estadio Armando Maestre Pavajeau (11 500 espectadores).",
+    "Juega en la Categoría Primera A desde 2024 y no se imprimen títulos."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Alianza_Valledupar"
+   ]
+  }
+ }
+}
