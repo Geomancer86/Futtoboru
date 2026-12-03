@@ -39,3 +39,7 @@ Files: `docs/data/facup_1888-89.csv`, `facup_1890-91.csv`, `facup_1891-92.csv`, 
 1. A second source for the qualifying rounds (club histories, FA Cup archive pages) to confirm winner marks and the 1892-93 void/replay entries.
 2. Club records for slug clubs that played several ties (Chester St Oswalds, Buxton, Ecclesfield, Boston, Newark, Jardines, Owlerton, Hurworth, Loftus, Rendel, Clifton).
 3. Fix the 1889-90 ids `chatham` and `over-wanderers`.
+
+## Fold (R-428, 2026-12-03)
+- `incoming/R-428/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
