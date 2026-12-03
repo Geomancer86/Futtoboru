@@ -33,6 +33,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -63,6 +64,17 @@ public class ReElectionManager {
     public static final String MSG_CANVASS = "REELECTION_CANVASS";
     public static final String MSG_MEETING = "REELECTION_MEETING";
     public static final String MSG_RESULT = "REELECTION_RESULT";
+    /** ALL-01d: "Apply to the League?" to the player's club outside it (Apply / Not this year). */
+    public static final String MSG_APPLY = "REELECTION_APPLY";
+
+    /** ALL-01d: an Alliance club's case before the League: its Alliance table plus this (D30: placeholder). */
+    static final double ALLIANCE_BONUS = 0.10;
+    /** ALL-01d: no reply to "Apply?": the committee applies when the club's standing reaches this (D30: placeholder). */
+    static final double COMMITTEE_APPLY_STANDING = 0.45;
+    /** ALL-01d: the four cuts of the five words of a club's chances, on the standing (D30: placeholder). */
+    static final double[] CHANCE_CUTS = { 0.35, 0.45, 0.55, 0.70 };
+    /** ALL-01d: the secretary's doubt about his own club's case, in attribute points either side (D30: placeholder). */
+    static final double CHANCE_SPREAD = 1.0;
 
     /** Base chance that an eligible club outside the League applies, raised by its standing. */
     static final double APPLY_BASE = 0.10;
@@ -146,7 +158,12 @@ public class ReElectionManager {
         for (int i = standings.size() - retiring; i < standings.size(); i++) {
             vote.getRetiringIds().add(standings.get(i).getId());
         }
+        Club ownBefore = ownClub();
         for (Club club : eligibleApplicants(league)) {
+            if (ownBefore != null && ownBefore.getId().equals(club.getId())) {
+                vote.setOwnClubId(club.getId()); // ALL-01d: the secretary decides, by letter; no dice
+                continue;
+            }
             double chance = APPLY_BASE + APPLY_PER_STANDING * Math.min(1.0, standing(club, league, season, now, false));
             RandomSource dice = game.random().fork("reelection:apply:" + season.getId() + ":" + club.getId());
             if (dice.nextDouble() < chance) {
@@ -161,6 +178,9 @@ public class ReElectionManager {
         MessageManager messages = game.getGameEngine().getMessageManager();
         messages.deliverMessage(callMessage(league, season, vote));
         Club own = ownClub();
+        if (own != null && own.getId().equals(vote.getOwnClubId())) {
+            messages.deliverMessage(applyMessage(league, season, vote, own, now)); // ALL-01d
+        }
         if (own != null && vote.candidates().contains(own.getId())) {
             boolean member = vote.getRetiringIds().contains(own.getId());
             messages.deliverMessage(noticeMessage(league, season, vote, own, member));
@@ -304,6 +324,7 @@ public class ReElectionManager {
                 }
             }
         }
+        settleOwnApplication(league, vote, lower); // ALL-01d
         if (rule != null && rule.getChairs() != null) {
             int sitting = 0;
             for (Club c : league.getLeagueClubs()) {
@@ -313,6 +334,35 @@ public class ReElectionManager {
             }
             vote.setPlaces(Math.max(0, rule.getChairs() - sitting));
         }
+    }
+
+    /**
+     * ALL-01d: the player's club asked by letter: the secretary's answer stands, else the committee's default (said
+     * in the letter). Not this year takes the club out (also a League loser's automatic application to the Alliance).
+     */
+    private void settleOwnApplication(League league, ReElection vote, boolean lower) {
+        Long id = vote.getOwnClubId();
+        if (id == null || vote.getRetiringIds().contains(id)) {
+            return;
+        }
+        String decision = vote.ownDecision();
+        if (ReElection.DECLINE.equals(decision)) {
+            vote.getApplicantIds().remove(id);
+            return;
+        }
+        Club c = save().getClubById(id);
+        if (ReElection.APPLY.equals(decision) && c != null && !vote.getApplicantIds().contains(id)
+                && mayApply(league, c, lower)) {
+            vote.getApplicantIds().add(id);
+        }
+    }
+
+    /** ALL-01d: a club may stand as an applicant now: not in this league (nor in any for a lower one), an XI, a ground. */
+    private boolean mayApply(League league, Club c, boolean lower) {
+        if (Leagues.lists(league, c) || (lower && Leagues.of(save(), c) != null)) {
+            return false;
+        }
+        return c.getPlayers() != null && c.getPlayers().size() >= 11 && c.getStadium() != null;
     }
 
     /** Clubs outside the League, in its country, with a squad that can field an XI; by id. */
@@ -388,6 +438,9 @@ public class ReElectionManager {
         }
         for (League league : leagues) {
             CompetitionEdition season = pendingSeason(league);
+            if (season != null) {
+                sendOwnCanvass(league, season, now); // ALL-01d
+            }
             if (season != null && !now.isBefore(season.getReElection().getMeeting())) {
                 if (waitsForEarlierMeeting(league, season, now)) {
                     continue; // ALL-01c: the Alliance meets after the League
@@ -401,6 +454,26 @@ public class ReElectionManager {
             }
         }
         return held;
+    }
+
+    /**
+     * ALL-01d: once the secretary has applied by letter, the notice and the canvass (RE-01) follow on the next day
+     * before the meeting, as for a club whose committee applied.
+     */
+    private void sendOwnCanvass(League league, CompetitionEdition season, LocalDateTime now) {
+        ReElection vote = season.getReElection();
+        Club own = ownClub();
+        if (own == null || vote.isOwnCanvassSent() || !own.getId().equals(vote.getOwnClubId())
+                || !ReElection.APPLY.equals(vote.getOwnAnswer()) || !vote.getApplicantIds().contains(own.getId())
+                || vote.getMeeting() == null || !now.toLocalDate().isBefore(vote.getMeeting().toLocalDate())) {
+            return;
+        }
+        vote.setOwnCanvassSent(true);
+        MessageManager messages = game.getGameEngine().getMessageManager();
+        messages.deliverMessage(noticeMessage(league, season, vote, own, false));
+        Message canvass = canvassMessage(league, season, vote, own, now);
+        ReplyMarks.mark(canvass, vote.getMeeting().minusDays(1).toLocalDate());
+        messages.deliverMessage(canvass);
     }
 
     void hold(League league, CompetitionEdition season, LocalDateTime now) {
@@ -525,23 +598,79 @@ public class ReElectionManager {
      * attributes), money, and League membership.
      */
     double standing(Club club, League league, CompetitionEdition season, LocalDateTime now, boolean member) {
-        double record = member ? tableRecord(club, league, season) : matchRecord(club, season, now);
+        return parts(club, league, season, now, member).total();
+    }
+
+    /**
+     * ALL-01d: the parts of a candidate's case, each 0..1 (record, gates, strength, money), and its bonus: League
+     * membership, or a place in another league (the Alliance) when it applies to the Football League.
+     *
+     * @param otherLeague the league whose table gave the record (null: its own table, or its played matches)
+     */
+    record Parts(double record, double gates, double strength, double money, double bonus, League otherLeague) {
+        double total() {
+            return 0.05 + 0.35 * record + 0.25 * gates + 0.20 * strength + 0.10 * money + bonus;
+        }
+    }
+
+    Parts parts(Club club, League league, CompetitionEdition season, LocalDateTime now, boolean member) {
+        League other = member ? null : otherLeague(club, league);
+        double record = member ? tableRecord(club, league, season)
+                : other != null ? otherLeagueRecord(club, other, season, now) : matchRecord(club, season, now);
         double gates = gates(club, season);
         double strength = strength(club);
         double money = club.getClubBalance() == null ? 0.0
                 : Math.max(0.0, Math.min(1.0, club.getClubBalance().doubleValue() / 1000.0));
-        return 0.05 + 0.35 * record + 0.25 * gates + 0.20 * strength + 0.10 * money + (member ? MEMBER_BONUS : 0.0);
+        double bonus = member ? MEMBER_BONUS : other != null ? ALLIANCE_BONUS : 0.0;
+        return new Parts(record, gates, strength, money, bonus, other);
+    }
+
+    /** ALL-01d: the other league an applicant to the Football League plays in (the Alliance), or null. */
+    private League otherLeague(Club club, League league) {
+        SaveGame save = save();
+        if (save == null || league == null || !Leagues.isFootballLeague(save, league)) {
+            return null;
+        }
+        League other = Leagues.of(save, club);
+        return other != null && other != league ? other : null;
+    }
+
+    /**
+     * ALL-01d: an Alliance club's record: its final Alliance table of the same season, else its table as it stands,
+     * else its played matches.
+     */
+    private static double otherLeagueRecord(Club club, League other, CompetitionEdition season, LocalDateTime now) {
+        int year = season.getStartDate() != null ? season.getStartDate().getYear()
+                : now != null ? now.getYear() - 1 : -1;
+        CompetitionEdition same = editionStarting(other, year);
+        Double table = same != null ? tableRecordOrNull(club, other, same) : null;
+        if (table != null) {
+            return table;
+        }
+        if (club.getMatchesPlayed() != null && club.getMatchesPlayed() > 0 && club.getPoints() != null) {
+            return Math.min(1.0, club.getPoints() / (double) (perWin(other) * club.getMatchesPlayed()));
+        }
+        return matchRecord(club, season, now);
+    }
+
+    private static int perWin(League league) {
+        return league.getRulesOrDefault().getPointsForWin() != null
+                ? league.getRulesOrDefault().getPointsForWin() : 2;
     }
 
     private static double tableRecord(Club club, League league, CompetitionEdition season) {
-        int perWin = league.getRulesOrDefault().getPointsForWin() != null
-                ? league.getRulesOrDefault().getPointsForWin() : 2;
+        Double r = tableRecordOrNull(club, league, season);
+        return r != null ? r : 0.25;
+    }
+
+    private static Double tableRecordOrNull(Club club, League league, CompetitionEdition season) {
+        int perWin = perWin(league);
         for (LeagueStandingRow row : season.getFinalStandings()) {
             if (club.getId().equals(row.getClubId()) && row.getPlayed() != null && row.getPlayed() > 0) {
                 return Math.min(1.0, (row.getPoints() != null ? row.getPoints() : 0) / (double) (perWin * row.getPlayed()));
             }
         }
-        return 0.25;
+        return null;
     }
 
     /** Wins and half the draws of this season's played matches (friendlies and cup ties too). */
@@ -761,13 +890,143 @@ public class ReElectionManager {
         String text = LanguageModLoader.format(key, own.getName(), league.getName()) + "\n\n"
                 + LanguageModLoader.format("msg_reelection_result_votes", vote.getVotes().get(i));
         League lower = !elected ? laterLeague(league) : null;
+        ReElection offer = null;
         if (lower != null && Leagues.of(save(), own) == null) {
-            // ALL-01c: a club the League has voted out (or turned down) may still find a place in the Alliance
-            text += "\n\n" + LanguageModLoader.format(member ? "msg_reelection_result_out_lower"
-                    : "msg_reelection_result_rejected_lower", lower.getName());
+            CompetitionEdition lowerSeason = pendingSeason(lower);
+            ReElection lowerVote = lowerSeason != null ? lowerSeason.getReElection() : null;
+            if (member && lowerVote != null && lowerVote.getOwnClubId() == null && lowerVote.getMeeting() != null) {
+                // ALL-01d: a club voted out is offered the Alliance: Seek a place / Not this year (no reply: it seeks)
+                offer = lowerVote;
+                offer.setOwnClubId(own.getId());
+                offer.setOwnDefault(ReElection.APPLY);
+                text += "\n\n" + LanguageModLoader.format("msg_reelection_result_out_offer", lower.getName(),
+                        day(lowerVote.getMeeting()));
+            } else {
+                // ALL-01c: a club the League has voted out (or turned down) may still find a place in the Alliance
+                text += "\n\n" + LanguageModLoader.format(member ? "msg_reelection_result_out_lower"
+                        : "msg_reelection_result_rejected_lower", lower.getName());
+            }
         }
-        return message(MessageCategory.AUTHORITY, MSG_RESULT, MessagePriority.URGENT,
+        Message m = message(MessageCategory.AUTHORITY, MSG_RESULT, MessagePriority.URGENT,
                 LanguageModLoader.format("msg_reelection_result_title", own.getName(), seasonName(league, season)),
                 text);
+        if (offer != null) {
+            m.setId(save().getIdAllocator().nextId());
+            offer.setOwnLetterId(m.getId());
+            LocalDate today = save().getGameDate().toLocalDate();
+            LocalDate replyBy = offer.getMeeting().toLocalDate().minusDays(1);
+            ReplyMarks.mark(m, replyBy.isBefore(today) ? today : replyBy);
+        }
+        return m;
+    }
+
+    // ------------------------------------------------------------------------------------- ALL-01d: applying
+
+    /**
+     * ALL-01d: "Apply to the League?": the meeting, the places, the club's chances in words and stars as its
+     * secretary sees them (D46, {@link PerceptionStars#around}), why (its best and weakest part), and what the
+     * committee does if no answer comes (applies when the case reaches {@link #COMMITTEE_APPLY_STANDING}).
+     */
+    private Message applyMessage(League league, CompetitionEdition season, ReElection vote, Club own,
+            LocalDateTime now) {
+        Parts p = parts(own, league, season, now, false);
+        double standing = p.total();
+        vote.setOwnDefault(standing >= COMMITTEE_APPLY_STANDING ? ReElection.APPLY : ReElection.DECLINE);
+        String text = LanguageModLoader.format("msg_reelection_apply_text", own.getName(), league.getName(),
+                day(vote.getMeeting()), vote.getPlaces())
+                + "\n\n" + LanguageModLoader.format("msg_reelection_apply_chances", chancesText(standing))
+                + "\n" + whyLine(p)
+                + "\n\n" + LanguageModLoader.getValue(ReElection.APPLY.equals(vote.getOwnDefault())
+                        ? "msg_reelection_apply_default_apply" : "msg_reelection_apply_default_decline");
+        Message m = message(MessageCategory.AUTHORITY, MSG_APPLY, MessagePriority.URGENT,
+                LanguageModLoader.format("msg_reelection_apply_title", league.getName(), seasonName(league, season)),
+                text);
+        m.setId(save().getIdAllocator().nextId());
+        m.setActionData(own.getId());
+        vote.setOwnLetterId(m.getId());
+        LocalDate replyBy = vote.getMeeting().toLocalDate().minusDays(1);
+        ReplyMarks.mark(m, replyBy.isBefore(now.toLocalDate()) ? now.toLocalDate() : replyBy);
+        return m;
+    }
+
+    /** ALL-01d: the five words of a club's chances, weakest first. */
+    private static final String[] CHANCE_KEYS = { "reelection_chance_1", "reelection_chance_2", "reelection_chance_3",
+            "reelection_chance_4", "reelection_chance_5" };
+
+    /** ALL-01d: the word for a standing (bands cut by {@link #CHANCE_CUTS}) with its stars (D46). */
+    static String chancesText(double standing) {
+        int band = PerceptionStars.band(standing, CHANCE_CUTS);
+        return PerceptionStars.withText(LanguageModLoader.getValue(CHANCE_KEYS[band - 1]),
+                PerceptionStars.around(standing, CHANCE_CUTS, CHANCE_SPREAD));
+    }
+
+    /** ALL-01d: "Why: our place in the Football Alliance speaks for us; our gates against us." */
+    static String whyLine(Parts p) {
+        String[] keys = { p.otherLeague() != null ? "reelection_factor_alliance" : "reelection_factor_record",
+                "reelection_factor_gates", "reelection_factor_strength", "reelection_factor_money" };
+        double[] values = { p.record(), p.gates(), p.strength(), p.money() };
+        int best = 0;
+        int worst = 0;
+        for (int i = 1; i < values.length; i++) {
+            best = values[i] > values[best] ? i : best;
+            worst = values[i] < values[worst] ? i : worst;
+        }
+        String other = p.otherLeague() != null ? p.otherLeague().getName() : "";
+        return LanguageModLoader.format("msg_reelection_apply_why", LanguageModLoader.format(keys[best], other),
+                LanguageModLoader.format(keys[worst], other));
+    }
+
+    /** ALL-01d: the vote whose "Apply?" (or a loser's "Seek a place?") letter this is, or null. */
+    public static ReElection voteOfLetter(SaveGame game, Message letter) {
+        if (game == null || letter == null || letter.getId() == null) {
+            return null;
+        }
+        for (League league : Leagues.all(game)) {
+            if (league == null || league.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : league.getEditions()) {
+                ReElection vote = e != null ? e.getReElection() : null;
+                if (vote != null && letter.getId().equals(vote.getOwnLetterId())) {
+                    return vote;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** ALL-01d: true while the letter still waits for Apply / Not this year (the meeting not yet held). */
+    public static boolean canAnswer(SaveGame game, Message letter) {
+        ReElection vote = voteOfLetter(game, letter);
+        return vote != null && !vote.isHeld() && vote.getOwnAnswer() == null;
+    }
+
+    /** ALL-01d: true when the letter needs nothing more (answered, the meeting held, or not such a letter). */
+    public static boolean answered(SaveGame game, Message letter) {
+        return !canAnswer(game, letter);
+    }
+
+    /**
+     * ALL-01d: the secretary's answer ({@link ReElection#APPLY} or {@link ReElection#DECLINE}). Apply puts the club
+     * among the applicants at once (the notice and canvass follow); the answer is final.
+     *
+     * @return true when it was recorded
+     */
+    public static boolean answer(SaveGame game, Message letter, String answer) {
+        if (!canAnswer(game, letter) || !(ReElection.APPLY.equals(answer) || ReElection.DECLINE.equals(answer))) {
+            return false;
+        }
+        ReElection vote = voteOfLetter(game, letter);
+        vote.setOwnAnswer(answer);
+        Long id = vote.getOwnClubId();
+        if (ReElection.APPLY.equals(answer)) {
+            Club c = game.getClubById(id);
+            if (c != null && !vote.candidates().contains(id)) {
+                vote.getApplicantIds().add(id);
+            }
+        } else {
+            vote.getApplicantIds().remove(id);
+        }
+        return true;
     }
 }
