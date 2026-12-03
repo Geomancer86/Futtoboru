@@ -45,6 +45,8 @@ public class MatchScheduler {
         // CRAM-POLISH: the admission follows the price level (1.0 unless the world has inflation); the crowd does not
         java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
                 : game.getCurrentGame().getGameDate().toLocalDate();
+        price = price.multiply(BigDecimal.valueOf(
+                com.rndmodgames.futtoboru.engine.finances.ExhibitionGate.admissionFactorOf(match))); // E-05
         return com.rndmodgames.futtoboru.system.newgame.Inflation.apply(price,
                 com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game.getCurrentGame(), day));
     }
@@ -272,6 +274,9 @@ public class MatchScheduler {
                 // GATE-01: the crowd's answer to the club's price (1.0 at the data price)
                 attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.GatePrice.crowd(game.getCurrentGame(), club,
                         scheduled, economyOf(club, scheduled));
+                // E-05: the curiosity of a night under the lamps (1.0 on any other match)
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.ExhibitionGate
+                        .crowdFactorOf(game.getCurrentGame(), scheduled, false);
                 
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 

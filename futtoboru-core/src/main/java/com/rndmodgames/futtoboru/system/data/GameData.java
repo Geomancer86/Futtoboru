@@ -21,6 +21,7 @@ import java.util.regex.Pattern;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.badlogic.gdx.utils.SerializationException;
+import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
 
 /**
@@ -513,6 +514,10 @@ public class GameData {
     private final List<String> atmosphereFiles = new ArrayList<>();
     private final List<String> atmosphereWhere = new ArrayList<>();
     private AtmosphereEra atmosphere = AtmosphereEra.EMPTY;
+    /** E-05: era/exhibitions.json of every pack in load order, parsed after them. */
+    private final List<String> exhibitionFiles = new ArrayList<>();
+    private final List<String> exhibitionWhere = new ArrayList<>();
+    private ExhibitionKinds exhibitions = ExhibitionKinds.EMPTY;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -947,12 +952,23 @@ public class GameData {
         } else if (f.equals("era/atmosphere.json")) {
             atmosphereFiles.add(text);
             atmosphereWhere.add(where);
+        } else if (f.equals("era/exhibitions.json")) {
+            exhibitionFiles.add(text);
+            exhibitionWhere.add(where);
         } else {
-            report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json)");
+            report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
+                    + "era/exhibitions.json)");
         }
     }
 
     private void buildEra() {
+        if (!exhibitionFiles.isEmpty()) {
+            try {
+                exhibitions = ExhibitionKinds.parse(exhibitionFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", exhibitionWhere), "exhibitions: " + e.getMessage());
+            }
+        }
         if (!atmosphereFiles.isEmpty()) {
             try {
                 atmosphere = AtmosphereEra.parse(atmosphereFiles);
@@ -980,6 +996,11 @@ public class GameData {
      */
     public EraProfile era() {
         return era;
+    }
+
+    /** E-05: the exhibition lamp kinds and rules; empty (no exhibition is ever offered) when absent or failed to load. */
+    public ExhibitionKinds exhibitions() {
+        return exhibitions;
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */

@@ -187,6 +187,21 @@ SPECS = {
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
+    "exhibition_kind": {"id": ("str", True), "name": ("str", True), "from": ("any", True), "to": ("any", True),
+                        "lampCount": ("int", True), "hireShillings": ("int", True), "failChance": ("num", True),
+                        "ballColour": ("str", True), "colourRgb": ("str", True), "flicker": ("num", True),
+                        "smoke": ("bool", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True)},
+    "exhibition_rules": {"months": ("any", True), "weekdays": ("any", True), "kickOffHour": ("int", True),
+                         "kickOffMinute": ("int", True), "noticeDays": ("int", True),
+                         "perClubPerSeason": ("int", True), "leaguePerSeason": ("int", True),
+                         "smallGroundCapacity": ("int", True), "aiAcceptBonus": ("num", True),
+                         "gateMultiplier": ("num", True), "admissionMultiplier": ("num", True),
+                         "guaranteeMultiplier": ("num", True), "noveltyDecay": ("num", True),
+                         "noveltySeasons": ("int", True), "rainHalvesBonus": ("bool", True),
+                         "depositShare": ("num", True), "aiChance": ("num", True), "failureMix": ("any", True),
+                         "failureMinuteMin": ("int", True), "failureMinuteMax": ("int", True),
+                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True)},
     "era_scope": {"countries": ("refs:country", False), "competitions": ("refs:competition", False)},
     "era_effect": {"param": ("str", True), "op": ("enum:era_op", True), "value": ("any", True), "adoption": ("obj:era_adoption", False)},
     "era_adoption": {"seasons": ("int", True), "from": ("num", False)},
@@ -1286,6 +1301,60 @@ def atmo_bound(v, last: bool):
     return datetime.date(*p)
 
 
+def check_exhibitions(files: list, rep: Report, refs: list):
+    """E-05: era/exhibitions.json: lamp kinds (unique ids, a year range, a lamp count above 0, chances 0..1, a hex
+    colour, a source unless estimate/placeholder) and the rules (months 1..12, weekdays 1..7, a failure mix of
+    FLICKER/PARTIAL/TOTAL that adds to 1, a minute range inside 1..90)."""
+    seen: set = set()
+    for data, where in files:
+        if not isinstance(data, dict) or not isinstance(data.get("kinds"), list):
+            rep.error(where, "expected an object with a `kinds` list")
+            continue
+        for i, k in enumerate(data["kinds"]):
+            w = f"{where}.kinds[{i}]" + (f" `{k['id']}`" if isinstance(k, dict) and isinstance(k.get("id"), str) else "")
+            check_record(k, "exhibition_kind", w, rep, refs)
+            if not isinstance(k, dict):
+                continue
+            if isinstance(k.get("id"), str):
+                if k["id"] in seen:
+                    rep.error(w, f"duplicate kind id `{k['id']}`")
+                seen.add(k["id"])
+            frm, to = atmo_bound(k.get("from"), False), atmo_bound(k.get("to"), True)
+            if frm is None or to is None:
+                rep.error(w, "`from` and `to` must be years or dates")
+            elif to < frm:
+                rep.error(w, "`to` is before `from`")
+            if is_int(k.get("lampCount")) and k["lampCount"] < 1:
+                rep.error(f"{w}.lampCount", "must be at least 1")
+            for f in ("failChance", "flicker"):
+                if is_num(k.get(f)) and not 0 <= k[f] <= 1:
+                    rep.error(f"{w}.{f}", "must be between 0 and 1")
+            if isinstance(k.get("colourRgb"), str) and not re.fullmatch(r"[0-9A-Fa-f]{6}", k["colourRgb"]):
+                rep.error(f"{w}.colourRgb", "expected six hex digits RRGGBB")
+            check_sourced(k, w, rep)
+        r = data.get("rules")
+        rw = f"{where}.rules"
+        check_record(r, "exhibition_rules", rw, rep, refs)
+        if isinstance(r, dict):
+            if not (isinstance(r.get("months"), list) and r["months"]
+                    and all(is_int(m) and 1 <= m <= 12 for m in r["months"])):
+                rep.error(f"{rw}.months", "expected a list of months 1..12")
+            if not (isinstance(r.get("weekdays"), list) and r["weekdays"]
+                    and all(is_int(d) and 1 <= d <= 7 for d in r["weekdays"])):
+                rep.error(f"{rw}.weekdays", "expected a list of weekdays 1 (Monday) .. 7")
+            mix = r.get("failureMix")
+            if not (isinstance(mix, dict) and set(mix) == {"FLICKER", "PARTIAL", "TOTAL"}
+                    and all(is_num(v) and v >= 0 for v in mix.values()) and abs(sum(mix.values()) - 1) < 1e-6):
+                rep.error(f"{rw}.failureMix", "expected FLICKER, PARTIAL and TOTAL shares adding to 1")
+            if is_int(r.get("failureMinuteMin")) and is_int(r.get("failureMinuteMax")) and not (
+                    1 <= r["failureMinuteMin"] <= r["failureMinuteMax"] <= 90):
+                rep.error(f"{rw}.failureMinuteMin", "the failure minutes must satisfy 1 <= min <= max <= 90")
+            for f in ("aiAcceptBonus", "noveltyDecay", "depositShare", "aiChance"):
+                if is_num(r.get(f)) and not 0 <= r[f] <= 1:
+                    rep.error(f"{rw}.{f}", "must be between 0 and 1")
+            check_sourced(r, rw, rep)
+
+
 def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
     """E-02: era/atmosphere.json rows: a known effect and event kind, `to` not before `from`, resolvable regions, an
     ascending 0..1 `share` curve, a source unless estimate/placeholder, and no two active rows of one effect
@@ -1594,6 +1663,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
     era_baselines: list[tuple[object, str]] = []
     era_events: list[tuple[object, str]] = []
     era_atmo: list[tuple[object, str]] = []
+    era_exh: list[tuple[object, str]] = []
 
     index = root / "index.txt"
     if not index.exists():
@@ -1647,8 +1717,10 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                     era_events.append((data, where))
                 elif f == "era/atmosphere.json":
                     era_atmo.append((data, where))
+                elif f == "era/exhibitions.json":
+                    era_exh.append((data, where))
                 else:
-                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json)")
+                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -1730,6 +1802,7 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs)
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
+    check_exhibitions(era_exh, rep, refs)
 
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():
