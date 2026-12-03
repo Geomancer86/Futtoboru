@@ -257,6 +257,11 @@ public final class PhysicsParams {
         p.ai = shallow(ai, new AiParams());
         p.laws = shallow(laws, new LawsParams());
         p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
+        // CAL-D: the ball's surfaces too, so a tuned "wet.rollDrag" never writes into the parameters it was copied from
+        p.dry = shallow(dry, new SurfaceParams());
+        p.wet = shallow(wet, new SurfaceParams());
+        p.muddy = shallow(muddy, new SurfaceParams());
+        p.frozen = shallow(frozen, new SurfaceParams());
         for (java.util.Map.Entry<String, Double> e : tuning.entrySet()) {
             set(p, e.getKey(), e.getValue());
         }
