@@ -264,6 +264,15 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.ballX = ballView.x;
             p.ballY = ballView.y;
         }
+        ReplayBuffer clip = interpolation.replay();
+        if (clip != null && t.liveIndex < clip.entities()) {
+            // E-21j-FIX: a replay draws each man from what was recorded with the frame, not from his live body
+            clip.fillPose(interpolation.replayAt(), t.liveIndex, p, view.tickSeconds());
+            if (view.intro() != null) {
+                view.intro().override(id.index, p);
+            }
+            return p;
+        }
         BodyComponent body = bodies.get(t.entity);
         BallComponent ball = balls.get(t.entity);
         if (body != null) {

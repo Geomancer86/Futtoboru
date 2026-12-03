@@ -7,6 +7,11 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
+import com.badlogic.ashley.core.Entity;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 
 /** E-21j goal replay, headless: the view ring wraps, a replay never touches the simulation, live resumes on the same tick. */
@@ -100,5 +105,56 @@ class ReplayViewerTest {
             ref.tick();
         }
         assertEquals(ref.stateHash(), w.stateHash());
+    }
+
+    /** E-21j-FIX: a replay draws each man's recorded facing, not the live one; recording allocates nothing per frame. */
+    @Test
+    void replayDrawsTheRecordedFacingNotTheLiveOne() {
+        MatchWorld w = MatchViewerTest.kickedOff();
+        Entity e = w.engine().getEntities().get(0);
+        BodyComponent body = new BodyComponent(Team.HOME, 3, 0.4, 75, 10, 10, 0);
+        e.add(body);
+        MatchViewer viewer = new MatchViewer(w, MatchViewerTest.frame(), MatchViewerTest.clock(w));
+        run(viewer, w, 5);
+        ViewTransform man = viewer.interpolation().of(e);
+        int idx = man.liveIndex;
+        // the man turns between recorded ticks
+        body.face(0.4);
+        run(viewer, w, 1);
+        body.face(2.6);
+        run(viewer, w, 1);
+        body.face(-1.9);
+        run(viewer, w, 1);
+        ReplayBuffer ring = viewer.recorder();
+        int n = ring.size();
+        float r0 = ring.viewAt(n - 3, idx, ReplayBuffer.FACING);
+        float r1 = ring.viewAt(n - 2, idx, ReplayBuffer.FACING);
+        assertNotEquals(r0, r1, "the man turned between recorded frames");
+        ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+        clip.copyLast(ring, 3);
+        body.face(1.0); // live facing now differs from every recorded one
+        viewer.startReplay(clip);
+        ActorPass actors = w.engine().getSystem(ActorPass.class);
+        IdentityComponent id = e.getComponent(IdentityComponent.class);
+        viewer.frame(0); // replayAt 0
+        assertEquals(r0, (float) actors.pose(man, id, 1, 10).facing);
+        viewer.frame(1.0 / 30); // one tick later
+        assertTrue(viewer.replaying());
+        assertEquals(r1, (float) actors.pose(man, id, 1, 10).facing);
+        assertNotEquals((float) body.facing(), (float) actors.pose(man, id, 1, 10).facing);
+
+        // no allocation recording a frame once the buffers exist
+        com.sun.management.ThreadMXBean mx = (com.sun.management.ThreadMXBean) java.lang.management.ManagementFactory
+                .getThreadMXBean();
+        ReplayBuffer ring2 = new ReplayBuffer(64);
+        ViewFrame vf = MatchViewerTest.frame();
+        for (int i = 0; i < 70; i++) {
+            ring2.record(viewer.interpolation(), 100 + i, vf);
+        }
+        long before = mx.getThreadAllocatedBytes(Thread.currentThread().getId());
+        for (int i = 0; i < 200; i++) {
+            ring2.record(viewer.interpolation(), 200 + i, vf);
+        }
+        assertEquals(0, mx.getThreadAllocatedBytes(Thread.currentThread().getId()) - before, "record allocates nothing");
     }
 }
