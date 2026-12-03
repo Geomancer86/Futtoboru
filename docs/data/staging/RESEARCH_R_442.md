@@ -50,3 +50,8 @@ Walsall Town Swifts = `walsall`, Newton Heath LYR = `newton-heath`.
 1. Lancashire FA and Birmingham/Staffordshire cup dates from newspaper transcriptions or club histories (Burton Swifts, Wolves, Walsall, Stoke).
 2. Welsh regional cups (North Wales Challenge Cup, Shropshire), Lanarkshire/Renfrewshire/Fife cups, Irish Leinster/Munster.
 3. Crowd and date columns for Sheffield Challenge Cup via the Sheffield FA history.
+
+## Fold (R-442, 2026-12-03)
+- `incoming/R-442/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 75 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1036,3 +1036,4 @@
 - 2026-12-03 · CLAIM R-437 moves continued, R-438 1889-93 placeholder lifts, R-439 Pack A FA Cup clubs.
 - 2026-12-03 · MERGE (research) · R-438 @ e5943c5c (League placeholder lifts 1889-93), R-439 @ 72f43d52 (83 FA Cup clubs 1893-97 + 9 links); validate.py 0 errors, facup/results pytest 15 passed; branches deleted (D49). CLAIM R-440 Alliance squads, R-441 Pack A newcomer squads.
 - 2026-12-03 · MERGE (research) · R-437 @ 1f38236e · 34 moves 1889-94, Smillie/Smellie split; branch deleted (D49). CLAIM R-442 county cups 1888-93.
+- 2026-12-03 · MERGE (research) · R-440 @ 3002b4bd (Alliance squads, thin), R-441 @ 57f4965c (Pack A newcomers: Bury, Blackpool, Loughborough to ≥ 11), R-442 @ 15360c56 (75 county cup finals 1888-93); branches deleted (D49). CLAIM R-443 Scottish squads, R-444 Pack A short newcomers, R-445 identity audit.

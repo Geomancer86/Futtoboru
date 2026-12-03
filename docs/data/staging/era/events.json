@@ -614206,5 +614206,1735 @@
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_Northern_Football_League"
     ],
     "notes": "Northern League 1897-98, final tables as printed by the source (Wikipedia season page). checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustments below; wins = losses and goals for = goals against in each division. Champions: Stockton and Howden-le-Wear. Division One: 1 Stockton [stockton] P16 W11 D2 L3 37-20 24 pts 2 Middlesbrough [middlesbrough] P16 W9 D4 L3 42-22 22 pts 3 Darlington [darlington] P16 W8 D2 L6 41-31 18 pts 4 Bishop Auckland [bishop-auckland] P16 W6 D4 L6 33-35 16 pts 5 Darlington St Augustine's [darlington-st-augustines] P16 W7 D2 L7 29-32 16 pts 6 Leadgate Park [leadgate-park] P16 W5 D4 L7 23-34 14 pts 7 South Bank [south-bank] P16 W5 D3 L8 34-38 13 pts 8 Tow Law [tow-law] P16 W4 D4 L8 16-24 12 pts 9 Crook Town [crook-town] P16 W3 D3 L10 17-36 9 pts. Wins 58 losses 58, goals for 272 goals against 272. Division Two: 1 Howden-le-Wear [howden-le-wear] P10 W5 D2 L3 17-14 12 pts 2 Darlington Rise Carr Rangers [darlington-rise-carr-rangers] P10 W5 D1 L4 22-18 11 pts 3 Loftus [loftus] P10 W5 D1 L4 18-17 11 pts 4 Leadgate Exiles [leadgate-exiles] P10 W5 D0 L5 17-17 10 pts 5 Shildon United [shildon-united] P10 W4 D1 L5 15-17 9 pts 6 Brotton [brotton] P10 W3 D1 L6 14-20 7 pts - Britannia Rovers [britannia-rovers] P0 W0 D0 L0 0-0 0 pts. Wins 27 losses 27, goals for 103 goals against 103. First season of two divisions. Division One. No deductions printed. Division Two. Darlington Rise Carr Rangers and Leadgate Exiles marked 'Left the league'. Britannia Rovers expelled and their record expunged (the page prints it as P6 W0 D1 L5 6-25 1 pt; not counted in the checks). Howden-le-Wear (Division Two champions) 12 pts from 10 games. Sources are listed in the event."
+  },
+  {
+    "id": "press-1889-r442-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1888-89: Accrington beat Higher Walton, 1-1, replay 1-0 (Accrington). Venue as printed: Leamington Road, Blackburn (first game); Deepdale, Preston (replay). Crowd as printed: 3,000 (first game); 6,000 (replay). Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Accrington [accrington]; Higher Walton [higher-walton]."
+  },
+  {
+    "id": "press-1890-r442-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-26",
+    "effective": "1890-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Lancashire Senior Cup final 1889-90: Burnley beat Blackburn Rovers, 2-0 (Burnley). Venue as printed: Thorneyholme Road, Accrington. Crowd as printed: 15,000. Clubs: Burnley [burnley]; Blackburn Rovers [blackburn-rovers]. The date, 26 April 1890, is printed on the Wikipedia Burnley 1889-90 season page (no crowd there); the Lancashire Senior Cup page prints the 15,000."
+  },
+  {
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen]."
+  },
+  {
+    "id": "press-1892-r442-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1891-92: Bury beat Blackburn Rovers, 2-0 (Bury). Venue as printed: Deepdale, Preston. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bury [bury]; Blackburn Rovers [blackburn-rovers]."
+  },
+  {
+    "id": "press-1893-r442-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1892-93: Preston North End beat Bolton Wanderers, 2-0 (Preston North End). Venue as printed: Ewood Park, Blackburn. Crowd as printed: 4,000. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Preston North End [preston-north-end]; Bolton Wanderers [bolton-wanderers]."
+  },
+  {
+    "id": "press-1889-r442-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1888-89: Aston Villa beat Wolverhampton Wanderers, 2-0 (Aston Villa). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Aston Villa [aston-villa]; Wolverhampton Wanderers [wolverhampton-wanderers]."
+  },
+  {
+    "id": "press-1890-r442-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1889-90: Aston Villa beat West Bromwich Albion, 2-0 (Aston Villa). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Aston Villa [aston-villa]; West Bromwich Albion [west-bromwich-albion]."
+  },
+  {
+    "id": "press-1891-r442-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1890-91: Aston Villa beat Wednesbury Old Athletic, 3-0 (Aston Villa). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Aston Villa [aston-villa]; Wednesbury Old Athletic [wednesbury-old-athletic]."
+  },
+  {
+    "id": "press-1892-r442-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1891-92: Wolverhampton Wanderers beat West Bromwich Albion, 5-2 (Wolverhampton Wanderers). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; West Bromwich Albion [west-bromwich-albion]."
+  },
+  {
+    "id": "press-1893-r442-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1892-93: Wolverhampton Wanderers beat Aston Villa, 3-1 (Wolverhampton Wanderers). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; Aston Villa [aston-villa]."
+  },
+  {
+    "id": "press-1889-r442-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1888-89: West Bromwich Albion beat Leek, 2-0 (West Bromwich Albion). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: West Bromwich Albion [west-bromwich-albion]; Leek [leek]."
+  },
+  {
+    "id": "press-1890-r442-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1889-90: Birmingham St George's beat Walsall Town Swifts, 5-3 (Birmingham St George's). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Birmingham St George's [birmingham-st-georges]; Walsall Town Swifts [walsall]. The Wikipedia page notes that, owing to fixture congestion, this final doubled as a Football Alliance match. Runner-up printed Walsall Town Swifts (staged club `walsall`)."
+  },
+  {
+    "id": "press-1891-r442-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1890-91: Aston Villa beat Stoke, 4-2 (Aston Villa). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Aston Villa [aston-villa]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1892-r442-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1891-92: Burton Swifts beat Aston Villa, 2-1 (Burton Swifts). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Burton Swifts [burton-swifts]; Aston Villa [aston-villa]."
+  },
+  {
+    "id": "press-1893-r442-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1892-93: Aston Villa beat Walsall Town Swifts, 3-0 (Aston Villa). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Aston Villa [aston-villa]; Walsall Town Swifts [walsall]. Runner-up printed Walsall Town Swifts (staged club `walsall`)."
+  },
+  {
+    "id": "press-1889-r442-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1888-89: Rotherham Town beat Staveley, 2-1 (Rotherham Town). Venue as printed: Bramall Lane. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Rotherham Town [rotherham-town]; Staveley [staveley]."
+  },
+  {
+    "id": "press-1890-r442-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1889-90: Rotherham Town beat Sheffield United, 1-0 (Rotherham Town). Venue as printed: Rotherham (as printed). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Rotherham Town [rotherham-town]; Sheffield United [sheffield-united]."
+  },
+  {
+    "id": "press-1891-r442-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1890-91: Doncaster Rovers beat Sheffield United, 2-1 (Doncaster Rovers). Venue as printed: Bramall Lane. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Doncaster Rovers [doncaster-rovers]; Sheffield United [sheffield-united]."
+  },
+  {
+    "id": "press-1892-r442-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sheffield_United_F.C._season"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1891-92: Sheffield United beat The Wednesday reserves (Wednesday Wanderers), 2-1 (Sheffield United). Venue as printed: Bramall Lane. Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Sheffield United [sheffield-united]; The Wednesday reserves (Wednesday Wanderers) [sheffield-wednesday]. Runner-up printed \"The Wednesday reserves\" on the cup page; the Wikipedia Sheffield United 1891-92 season page prints the opponent as Wednesday Wanderers (venue Bramall Lane, score 2-1; its date and crowd lie past the part read). Both are Sheffield Wednesday sides; staged club `sheffield-wednesday`."
+  },
+  {
+    "id": "press-1893-r442-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1892-93: Sheffield United reserves beat The Wednesday reserves, 3-1 (Sheffield United reserves). Venue as printed: Bramall Lane. Crowd as printed: 4,500. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Sheffield United reserves [sheffield-united]; The Wednesday reserves [sheffield-wednesday]. Both sides printed as reserve teams; staged clubs `sheffield-united` and `sheffield-wednesday`."
+  },
+  {
+    "id": "press-1889-r442-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1888-89: Staveley beat Rotherham Town, 1-0 (Staveley). Venue as printed: Olive Grove (Sheffield). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Staveley [staveley]; Rotherham Town [rotherham-town]."
+  },
+  {
+    "id": "press-1890-r442-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1889-90: Staveley beat Rotherham Town, 3-0 (Staveley). Venue as printed: Olive Grove (Sheffield). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Staveley [staveley]; Rotherham Town [rotherham-town]."
+  },
+  {
+    "id": "press-1893-r442-wharncliffe-charity-cup-final-unwon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-wharncliffe-charity-cup-final-unwon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1892-93: no winner, 0-0 draw between The Wednesday and Sheffield United; the cup was declared \"unwon\" (printed \"Not won\"). Venue as printed: Olive Grove (Sheffield). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). No winner. Sides printed as The Wednesday and Sheffield United (staged `sheffield-wednesday`, `sheffield-united`)."
+  },
+  {
+    "id": "press-1889-r442-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup"
+    ],
+    "notes": "Liverpool Senior Cup final 1888-89: Bootle (1879) beat Earlestown, 5-3 (Bootle). Venue as printed: Walton Stiles. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Bootle (1879) [bootle]; Earlestown [no staged club]."
+  },
+  {
+    "id": "press-1890-r442-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-10",
+    "effective": "1890-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1889-90/april1890.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1889-90: Everton beat Bootle, 4-0 (Everton). Venue as printed: Hawthorne Road, Bootle (Wikipedia); Liverpool Mercury \"on the Hawthorn-road ground\", Liverpool Courier \"at Bootle\". Crowd as printed: Liverpool Mercury \"something approaching 10,000\"; Liverpool Courier \"about 8,000\". Clubs: Everton [everton]; Bootle [bootle]. Date: the Liverpool Mercury and Courier reports are dated 10 April 1890 and call it \"last night\" / \"yesterday evening\" (the Lancashire Evening Post: \"on Wednesday\"); the report date is staged, not a computed match day. Scorers named in the reports: Milward, Latta, Chadwick (two) - the Mercury names Latta for the second, Chadwick for the fourth."
+  },
+  {
+    "id": "press-1891-r442-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-28",
+    "effective": "1891-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1890-91/april1891.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1890-91: Everton beat Bootle, 4-1 (Everton). Venue as printed: at Bootle (Birmingham Daily Post); Hawthorne Road (Wikipedia). Crowd as printed: about 6,000 (Liverpool Mercury). Clubs: Everton [everton]; Bootle [bootle]. Date: the Liverpool Mercury report (\"Liverpool Senior Cup Final\", \"yesterday evening\") and the Birmingham Daily Post are dated 28 April 1891; the report date is staged, not a computed match day."
+  },
+  {
+    "id": "press-1893-r442-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-22",
+    "effective": "1893-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1892-93/april1893.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1892-93: Liverpool beat Everton, 1-0 (Liverpool; Wylie, \"Wyllie\" in some reports). Venue as printed: Bootle, Hawthorn Road. Crowd as printed: conflict: about 8,000 (Cricket and Football Field, 22 Apr); about 10,000 (Liverpool Mercury and Daily Post, 24 Apr); \"quite 9,000\" (Athletic News). Clubs: Liverpool [liverpool]; Everton [everton]. Liverpool's first trophy. Everton fielded their Combination side with Holt, Boyle and Williams. Date from the Blue Correspondent heading \"Saturday 22 April 1893\"; reports dated 24 April."
+  },
+  {
+    "id": "press-1889-r442-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-04-27",
+    "effective": "1889-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1888-89: Newton Heath LYR beat Hooley Hill, 7-0 (Newton Heath LYR). Venue as printed: Whalley Range (Manchester FC Rugby ground). Crowd as printed: around 4000. Date as printed or reported (see below). Clubs: Newton Heath LYR [newton-heath]; Hooley Hill [no staged club]."
+  },
+  {
+    "id": "press-1890-r442-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-05-03",
+    "effective": "1890-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1889-90: Newton Heath LYR beat Royton, 5-2 (Newton Heath LYR). Venue as printed: Hullard Hall (West Manchester FC). Crowd as printed: around 2000. Date as printed or reported (see below). Clubs: Newton Heath LYR [newton-heath]; Royton [royton]."
+  },
+  {
+    "id": "press-1891-r442-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-18",
+    "effective": "1891-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1890-91: Ardwick beat Newton Heath LYR, 1-0 (Ardwick). Venue as printed: Hullard Hall (West Manchester FC). Crowd as printed: around 10000. Date as printed or reported (see below). Clubs: Ardwick [ardwick]; Newton Heath LYR [newton-heath]."
+  },
+  {
+    "id": "press-1892-r442-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-04-23",
+    "effective": "1892-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1891-92: Ardwick beat Bolton Wanderers, 4-1 (Ardwick). Venue as printed: North Road (Newton Heath LYR). Crowd as printed: around 7000. Date as printed or reported (see below). Clubs: Ardwick [ardwick]; Bolton Wanderers [bolton-wanderers]. The Wikipedia page prints the date as \"Saturdaty 23 April 1892\"."
+  },
+  {
+    "id": "press-1893-r442-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-15",
+    "effective": "1893-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1892-93: Newton Heath beat Bolton Wanderers, 2-1 (Newton Heath). Venue as printed: Hyde Road (Ardwick AFC). Crowd as printed: around 8000. Date as printed or reported (see below). Clubs: Newton Heath [newton-heath]; Bolton Wanderers [bolton-wanderers]."
+  },
+  {
+    "id": "press-1889-r442-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1888-89: Sunderland Albion won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Sunderland Albion [sunderland-albion]."
+  },
+  {
+    "id": "press-1890-r442-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1889-90: Sunderland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Sunderland [sunderland]."
+  },
+  {
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington]."
+  },
+  {
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland]."
+  },
+  {
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington]."
+  },
+  {
+    "id": "press-1888-r442-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1888-01-01",
+    "effective": "1888-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-r442-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1888: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1888, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1890-r442-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1890: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1890, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1891-r442-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1891: Shankhouse Black Watch won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Shankhouse Black Watch [shankhouse]. The Wikipedia table lists the single year 1891, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1892-r442-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1892: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1892, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1889-r442-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1888-89: Notts Rangers beat Ruddington, 7-0 (Notts Rangers). Venue as printed: Gregory Ground. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Notts Rangers [notts-rangers]; Ruddington [no staged club]."
+  },
+  {
+    "id": "press-1890-r442-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1889-90: Beeston beat Newark, 3-1 (Beeston). Venue as printed: Castle Ground. Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Beeston [beeston-fc-nottinghamshire]; Newark [newark-fc]. Staged ids chosen by name: `beeston-fc-nottinghamshire` and `newark-fc` (unchecked pairing)."
+  },
+  {
+    "id": "press-1891-r442-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1890-91: Nottingham Forest beat Ruddington, 2-1 (Nottingham Forest). Venue as printed: Town Ground. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Nottingham Forest [nottingham-forest]; Ruddington [no staged club]."
+  },
+  {
+    "id": "press-1892-r442-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1891-92: Greenhalgh's beat Wilkinson's (Beeston), 3-1 (Greenhalgh's). Venue as printed: Town Ground. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Greenhalgh's [greenhalghs]; Wilkinson's (Beeston) [no staged club]. Winner staged as `greenhalghs` (FA Cup qualifying placeholder; the Midland League side is `mansfield-greenhalghs` - pairing not decided here)."
+  },
+  {
+    "id": "press-1893-r442-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1892-93: Greenhalgh's beat Notts Olympic, 2-1 (Greenhalgh's). Venue as printed: Hucknall. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Greenhalgh's [greenhalghs]; Notts Olympic [notts-olympic]. Winner staged as `greenhalghs` (see 1891-92)."
+  },
+  {
+    "id": "press-1889-r442-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1888-89: Staveley beat Derby Junction, 1-0 (Staveley). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Staveley [staveley]; Derby Junction [derby-junction]."
+  },
+  {
+    "id": "press-1890-r442-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1889-90: Derby Midland beat Long Eaton Rangers, 3-1 (Derby Midland). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Derby Midland [derby-midland]; Long Eaton Rangers [long-eaton-rangers]."
+  },
+  {
+    "id": "press-1891-r442-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1890-91: Long Eaton Rangers beat Derby Midland, 2-1 (Long Eaton Rangers). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Long Eaton Rangers [long-eaton-rangers]; Derby Midland [derby-midland]."
+  },
+  {
+    "id": "press-1892-r442-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1891-92: Derby County beat Long Eaton Rangers, 5-0 (Derby County). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Derby County [derby-county]; Long Eaton Rangers [long-eaton-rangers]."
+  },
+  {
+    "id": "press-1893-r442-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1892-93: Heanor Town beat Ilkeston Town (1880s), 7-2 (Heanor Town). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Heanor Town [heanor-town]; Ilkeston Town (1880s) [ilkeston-town-1882]."
+  },
+  {
+    "id": "press-1889-r442-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1888-89: Northwich Victoria beat Crewe Alexandra, 3-1 (Northwich Victoria). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Northwich Victoria [northwich-victoria]; Crewe Alexandra [crewe-alexandra]."
+  },
+  {
+    "id": "press-1890-r442-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1889-90: Macclesfield beat Nantwich, 4-1 (Macclesfield). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Macclesfield [macclesfield-town]; Nantwich [nantwich-town]. Macclesfield and Nantwich staged as `macclesfield-town` and `nantwich-town` (the 1890 sides; pairing not decided here)."
+  },
+  {
+    "id": "press-1891-r442-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1890-91: Macclesfield beat Crewe Hornets, 1-0 (Macclesfield). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Macclesfield [macclesfield-town]; Crewe Hornets [no staged club]."
+  },
+  {
+    "id": "press-1892-r442-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1891-92: Crewe Alexandra beat Northwich Victoria, 3-1 (Crewe Alexandra). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Crewe Alexandra [crewe-alexandra]; Northwich Victoria [northwich-victoria]."
+  },
+  {
+    "id": "press-1893-r442-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1892-93: Crewe Alexandra beat Chester, 3-1 (Crewe Alexandra) in a replay; the first match ended 0-0. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Crewe Alexandra [crewe-alexandra]; Chester [chester]. The Wikipedia page notes \"Replay. First match ended 0-0.\""
+  },
+  {
+    "id": "press-1889-r442-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1888-89: Queen's Park beat Partick Thistle, 8-0 (Queen's Park). Venue as printed: Ibrox Park. Crowd as printed: 6,000. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Queen's Park [queens-park]; Partick Thistle [partick-thistle]."
+  },
+  {
+    "id": "press-1890-r442-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1889-90: Queen's Park beat Celtic, 3-2 (Queen's Park). Venue as printed: Cathkin Park. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Queen's Park [queens-park]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1891-r442-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1890-91: Celtic beat Third Lanark, 4-0 (Celtic). Venue as printed: Hampden Park. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Celtic [celtic]; Third Lanark [third-lanark]."
+  },
+  {
+    "id": "press-1892-r442-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1891-92: Celtic beat Clyde, 7-1 (Celtic). Venue as printed: Cathkin Park. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Celtic [celtic]; Clyde [clyde]."
+  },
+  {
+    "id": "press-1893-r442-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1892-93: Rangers beat Celtic, 3-1 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 12,000. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Rangers [rangers]; Celtic [celtic]."
+  },
+  {
+    "id": "press-1890-r442-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup final 1889-90: Third Lanark beat Queen's Park, 2-1 (Third Lanark). Crowd as printed: 8,102. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Third Lanark [third-lanark]; Queen's Park [queens-park]."
+  },
+  {
+    "id": "press-1891-r442-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup final 1890-91: Queen's Park beat Northern, 1-1, replay 9-1 (Queen's Park). Crowd as printed: 2,204 (first game); 1,562 (replay). Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Queen's Park [queens-park]; Northern [northern-glasgow]."
+  },
+  {
+    "id": "press-1892-r442-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup final 1891-92: Celtic beat Rangers, 2-0 (Celtic). Venue as printed: 1st Celtic Park. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Celtic [celtic]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1893-r442-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup final 1892-93: Celtic beat Rangers, 5-0 (Celtic). Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Celtic [celtic]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1889-r442-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1888-89: Heart of Midlothian beat Leith Athletic, 5-2 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue."
+  },
+  {
+    "id": "press-1890-r442-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-01-01",
+    "effective": "1890-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-r442-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1889-90: Heart of Midlothian beat Leith Athletic, 2-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. The Wikipedia page prints no date or venue."
+  },
+  {
+    "id": "press-1891-r442-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1890-91: Heart of Midlothian beat Armadale, 3-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Heart of Midlothian [heart-of-midlothian]; Armadale [armadale]. The Wikipedia page prints no date or venue."
+  },
+  {
+    "id": "press-1892-r442-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1891-92: Heart of Midlothian beat St Bernard's, 2-0 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue."
+  },
+  {
+    "id": "press-1893-r442-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1892-93: Heart of Midlothian beat St Bernard's, 3-1 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue."
+  },
+  {
+    "id": "press-1889-r442-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-r442-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1888-89: Distillery beat YMCA, 8-4 (Distillery). Venue as printed: Ulster Cricket Ground, Belfast. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Distillery [distillery]; YMCA [belfast-ymca]."
+  },
+  {
+    "id": "press-1891-r442-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-r442-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1890-91: Black Watch beat Oldpark, 4-2 (Black Watch). Venue as printed: Solitude, Belfast. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Black Watch [black-watch-belfast]; Oldpark [oldpark]."
+  },
+  {
+    "id": "press-1892-r442-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-r442-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1891-92: Cliftonville beat Lancashire Fusiliers, 2-1 (Cliftonville). Venue as printed: Solitude, Belfast. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Cliftonville [cliftonville]; Lancashire Fusiliers [lancashire-fusiliers]."
+  },
+  {
+    "id": "press-1893-r442-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r442-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1892-93: Distillery beat Celtic, 2-1 (Distillery). Venue as printed: Grosvenor Park, Belfast. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Distillery [distillery]; Celtic [belfast-celtic]. Runner-up printed Celtic (Belfast); staged `belfast-celtic` (unchecked: the 1892 club or the 1891-founded one)."
   }
 ]
