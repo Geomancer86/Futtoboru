@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAL-E (D57 Q-V7, FUT-03 closed): 1889-93 ECS calibration bands | WORKSTATION | `ws/CAL-E` | 2026-12-03 |
 | CROWD-ROW (D57 Q-Gr3): one thinned near spectator row, never over play | WORKSTATION | `ws/CROWD-ROW` | 2026-12-03 |
 | LP-02 (FUT-04 Gameplay M2): bot pulls new levers; LoopProbe decisions/stops/reply letters per week per desk preset | WORKSTATION | `ws/LP-02` | 2026-12-03 |
-| WORD-PASS (FUT-04 History M7): period words (Secretary, Supporters) + PeriodWordsGuardTest | WORKSTATION | `ws/WORD-PASS` | 2026-12-03 |
+| DESK-ART (D57 Q-Gr4): code-drawn crests, portraits from the sprite look, ground vignette | WORKSTATION | `ws/DESK-ART` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes from `docs/data/staging/PLAN.md`, retargeted by D56 to pack A gaps (1893-98: R-405..R-407) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | GRD-03a (parity plan, grounds): the landlord and the patron — who owns the ground, the rent and lease (renewal, rent rises), a patron's loan with strings; choices: pay, negotiate, buy, move; why lines; AI clubs the same (D31); era placeholders (D30); also SAVE-93's 30 MB assertion → info line (producer: no save-size gate) | BOOK3PRO | `b3/GRD-03a` | 2026-12-03 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
