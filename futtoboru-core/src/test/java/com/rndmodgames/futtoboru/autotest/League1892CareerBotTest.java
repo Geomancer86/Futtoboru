@@ -85,6 +85,13 @@ class League1892CareerBotTest extends BaseTest {
         am.getTestMatches().setPairs((l, d) -> d != null && !d.isBefore(ERA_1892) ? 3 : 0);
     }
 
+    /** CAL-PROBE: the first career run's tally (the determinism rerun has none). */
+    private static CalibrationProbe calProbe;
+
+    private static String engine() {
+        return PlayerBot.onEcs() ? "ecs" : "instant";
+    }
+
     static GameplayRun career(long seed, LocalDate until, String[] probe) {
         GameplayRun.Plan p = GameplayRun.Plan.of(seed);
         p.strategy.clubDataId = "nottingham-forest";
@@ -94,7 +101,12 @@ class League1892CareerBotTest extends BaseTest {
         p.dismissalsPerSeason = 7;
         p.setup = League1892CareerBotTest::stub1892;
         long t0 = System.currentTimeMillis();
+        CalibrationProbe cal = probe != null ? new CalibrationProbe() : null;
+        calProbe = cal;
         p.afterDay = r -> {
+            if (cal != null && r.bot.today().getDayOfWeek() == java.time.DayOfWeek.MONDAY) {
+                cal.scan(r.bot.game()); // CAL-PROBE: each League match once, weekly
+            }
             if (probe != null && r.bot.today().equals(PROBE)) {
                 probe[0] = GameFingerprint.of(r.bot.game()).toString();
             }
@@ -115,6 +127,10 @@ class League1892CareerBotTest extends BaseTest {
             }
             System.out.println(sb);
             try {
+                if (cal != null) {
+                    cal.scan(r.bot.game());
+                    cal.write(engine());
+                }
                 write(sb.toString());
             } catch (IOException e) {
                 throw new java.io.UncheckedIOException(e);
@@ -130,6 +146,10 @@ class League1892CareerBotTest extends BaseTest {
         GameplayRun run = career(1888L, STOP, probe);
         long first = System.currentTimeMillis() - t0;
         SaveGame g = run.bot.game();
+        if (calProbe != null) {
+            calProbe.scan(g);
+            calProbe.write(engine());
+        }
         if (Leagues.footballLeague(g) != null) {
             write(elections(g, Leagues.footballLeague(g))); // FIX-APPLICANTS: the meetings, even when a check fails
         }
