@@ -83,4 +83,9 @@ def test_facup_csv_shape(season):
     # 1894-95: Barnsley St Peter's v Liverpool (2-1) was declared void and replayed; only the replay (R1R) is listed
     assert sum(r["round"] in ("R1", "R1R") for r in rows if r["round"] == "R1" or r["home_id"] == "liverpool") >= 16
     assert sum(r["round"] == "F" for r in rows) == 1 and sum(r["round"] == "SF" for r in rows) == 2
-    assert all(r["home_goals"].isdigit() and r["away_goals"].isdigit() for r in rows)
+    # qualifying rows (R-435) may be walkovers with blank goals (as in the 1888-93 files)
+    assert all(
+        (r["home_goals"].isdigit() and r["away_goals"].isdigit())
+        or (r["round"].startswith("Q") and r["home_goals"] == "" and r["away_goals"] == "")
+        for r in rows
+    )
