@@ -821,3 +821,4 @@
 - 2026-12-03 · MERGE · R-316 @ 3e46beeb (264 nationality corrections; Melano held) and R-318 @ 486a9949 (partial), folded · validate 0 errors; branches deleted (D49). CLAIM R-319 rest of the world 2022-25, R-320 South America 2023-25 follow-up.
 - 2026-12-03 · MERGE · R-317 @ ca38d89e, folded · continental Europe 2022-25; age check pulled quini-1949 (Olympiacos 2023-24) to review; validate 0 errors; branch deleted (D49). CLAIM R-321 Scotland/Wales/Ireland 2022-25.
 - 2026-12-03 · MERGE · R-320 @ b2f97020 (partial), folded · South America 2023-25 follow-up; validate 0 errors; branch deleted (D49). CLAIM R-322 South America 2023-25 remainder + 45-pair review.
+- 2026-12-03 · MERGE · R-319 @ e739bea0 (partial), folded · rest of the world 2022-25; the timeline now reaches 2025 in every region; validate 0 errors; branch deleted (D49). CLAIM R-323 Europe's other leagues + cups 2022-25.

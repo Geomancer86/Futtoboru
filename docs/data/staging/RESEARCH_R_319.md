@@ -25,3 +25,8 @@ Every fact comes from en.wikipedia.org pages read through the fetch tool (a smal
 1. Dedicated final articles for the AFC/CAF/CONCACAF finals 2022-25 (XIs), the Saudi 2023 foreign signings, Israeli relegation rounds, A-League 2023-24 grand final details.
 2. Wikidata births for MLS Cup, Messi-era Inter Miami XIs and Gold Cup finals' men; club pages (en + es) for Auckland FC, Pyramids, Al Ain, Wuhan Three Towns and other new champions.
 3. Cup finals of the Saudi, Chinese, Japanese, Korean and Israeli leagues; Leagues Cup 2023-25.
+
+## Fold (R-319, 2026-12-03)
+- `incoming/R-319/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 242 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
