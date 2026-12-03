@@ -8601,5 +8601,15 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1989-07-22 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "marcelo-1988",
+    "drop": "marcelo-real-madrid-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_(footballer,_born_1988)"
+    ],
+    "notes": "PM (R-296 flag): the single-name Real Madrid Marcelo of 2010-18 (R-287 placeholder) is Marcelo Vieira, b. 1988-05-12; one Marcelo in those Real Madrid squads.",
+    "applied": true
   }
 ]
