@@ -1,16 +1,5 @@
 {
   "club": {
-    "cork-celtic": {
-      "hook": "The Cork side that began as Evergreen United, took the name Cork Celtic in 1959 and won the League of Ireland in 1973-74.",
-      "history": [
-        "Evergreen United were playing in the FAI Cup by 1936-37 (no founding date is printed). They lost the all-Cork 1953 FAI Cup final to Cork Athletic after a replay, and were League of Ireland runners-up in 1954 and 1959.",
-        "The club became Cork Celtic in 1959 and played at Turners Cross. It won the League of Ireland in 1973-74 and the League Shield and Dublin City Cup in the early 1960s. Expelled from the league in 1979, it lost its Turners Cross lease in 1980 and disappeared."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Cork_Celtic_F.C.",
-        "https://en.wikipedia.org/wiki/FAI_Cup"
-      ]
-    },
     "winsford-united": {
       "hook": "A Cheshire salt-town club founded in 1883 as Over Wanderers, now the Blues of Barton Stadium.",
       "history": [
@@ -84,6 +73,138 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Gateshead_NER_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "whitby-town": {
+      "hook": "A North Yorkshire seaside club of 1880, born as Streaneshalch, that won the FA Vase in 1996-97.",
+      "history": [
+        "Whitby Town began in October 1880 as Streaneshalch F.C., became Whitby Church Temperance and then, in late 1882, Whitby Football Club. It won the Scarborough and East Riding County Cup in 1886-87 and 1889-90 and entered the FA Cup qualifying rounds of the same years.",
+        "The Whitby United of 1926 merged Whitby Whitehall Swifts and Whitby Town, and the Town name returned in 1949. The Blues play at the Turnbull Ground, lost the 1965 FA Amateur Cup final to Hendon and won the FA Vase in 1997."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whitby_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "tennis-borussia-berlin": {
+      "hook": "The purple club of Berlin-Westend, founded as a tennis and ping-pong society in 1902, which reached the quarter-finals of the 1928 German championship.",
+      "history": [
+        "Tennis Borussia was founded on 9 April 1902 as the Berliner Tennis- und Ping-Pong-Gesellschaft Borussia and became the Berliner Tennis-Club Borussia in 1913. The Violets won the Berlin-Brandenburg title in 1932 and the Gauliga Berlin-Brandenburg in 1941, beating Hertha 8-2 in the final.",
+        "After the war it was SG Charlottenburg for a season, took back its old name, and won the Oberliga Berlin five times between 1947 and 1958. It played two Bundesliga seasons in the 1970s, and the Mommsenstadion holds 15,005."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin",
+        "https://en.wikipedia.org/wiki/1928_German_football_championship"
+      ]
+    },
+    "sportivo-dock-sud": {
+      "hook": "The Dock Sud club of Avellaneda, nicknamed the Flooded, that finished third in the Argentine Primera in 1924.",
+      "history": [
+        "Sportivo Dock Sud was formed on 1 September 1916 by the men of an earlier Club Atlético Dock Sud, founded in 1914 and dissolved soon afterwards. The club from the Avellaneda port district won the Intermedia in 1921 and entered the Primera División in 1922.",
+        "It played in the top flight until 1926 and finished third in 1924. It later won the 1932 Segunda and the amateur league of 1933 and still plays at the Estadio de Los Inmigrantes, with 5,000 places."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "club-san-fernando": {
+      "hook": "A multi-sport club of San Fernando that played the Argentine Primera from 1922 to 1931 and later became a hockey power.",
+      "history": [
+        "Club San Fernando took its name on 3 March 1923 when Social Unión and Club Atlético San Fernando, founded in 1905, merged; its football side was already in the Primera División in 1922. It was relegated after finishing last in 1931 and left the Argentine association that year.",
+        "The green, blue and white club kept football as an internal sport and became better known for field hockey, with 17 men's Metropolitano titles from 1958, as well as basketball and rugby."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_San_Fernando",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "boca-alumni": {
+      "hook": "A La Boca club founded in 1907 that took its colours from Alumni and played the Argentine Primera from 1922 to 1926.",
+      "history": [
+        "Boca Alumni was founded on 1 September 1907 in a bar in La Boca and borrowed its colours from Alumni. It moved around Wilde and Villa Dominico before settling on a Mihanovich shipping-company ground at Isla Maciel, Dock Sud.",
+        "It played in the Primera División from 1922 to 1926, dropped to the second division in 1927, and left the Argentine association in 1931. Its last official match, a 2-1 loss to Progresista, was suspended."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boca_Alumni",
+        "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "old-wykehamists": {
+      "hook": "The old boys of Winchester College, who reached the fourth round of the FA Cup in 1884 and 1885.",
+      "history": [
+        "The Old Wykehamists played their first game in October 1876 at Westminster School and entered the FA Cup the same winter, withdrawing in 1876-77 and 1877-78. They reached the fourth round in 1883-84, losing to Blackburn Olympic, and again in 1884-85, losing 7-0 to Queen's Park at Hampden Park.",
+        "In 1885-86 they beat Luton Wanderers 10-0 at the Oval, their biggest Cup win. They entered the qualifying rounds until 1892-93 and later won the Arthur Dunn Cup eight times between 1920 and 1961."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Wykehamists_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "beeston-fc-nottinghamshire": {
+      "hook": "A Nottinghamshire village side of 1873 that won the county cup in 1889-90 and petered out by 1896.",
+      "history": [
+        "Beeston was founded in 1873, by its own account, and played mostly friendlies until 1889, when it entered the FA Cup and, with Nottingham Forest's Walter Luntley and George Lutin in the side, won the Nottinghamshire Senior Cup, beating Newark 3-1.",
+        "In 1890-91 it won a protest against Newark over an ineligible player and then lost 6-1 at Rotherham Town. The club never joined a league and its last noted fixture was in 1896."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beeston_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "psim-yogyakarta": {
+      "hook": "The Yogyakarta club of 1929 that won the Indonesian Perserikatan in 1932 and again in 1941-43.",
+      "history": [
+        "PSIM was founded on 5 September 1929 as Perserikatan Sepak Raga Mataram and took its present name, Perserikatan Sepakbola Indonesia Mataram, on 27 July 1930. It was runner-up in the first Perserikatan of 1931 and won the title in 1932.",
+        "It was champion again in the early 1940s (1941-1943 on the page) and later won the second tier in 2005 and 2024-25, returning to the top flight in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSIM_Yogyakarta",
+        "https://en.wikipedia.org/wiki/Perserikatan"
+      ]
+    },
+    "psm-makassar": {
+      "hook": "The red club of Makassar, founded in 1915 as a Dutch-era football union, five times Perserikatan champions.",
+      "history": [
+        "PSM Makassar began on 2 November 1915 as the Makassarsche Voetbalbond and became Persatuan Sepakbola Makassar when the Japanese occupation renamed Dutch-named bodies. The Red Fish won the Perserikatan championship five times between 1957 and 1992.",
+        "Its home was the Andi Mattalatta (Mattoangin) Stadium, opened on 6 July 1957 and pulled down in 2020; since 2022-23 it has played at the Gelora B.J. Habibie Stadium in Parepare."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSM_Makassar",
+        "https://en.wikipedia.org/wiki/Perserikatan"
+      ]
+    },
+    "belper-town": {
+      "hook": "A Derbyshire club of 1883, the Nailers of Belper, who took The Wednesday to 3-2 in the FA Cup of 1887-88.",
+      "history": [
+        "Belper Town was founded in 1883 and played in the Derbyshire Senior League from 1890. In 1887-88 it reached the first round of the FA Cup and lost 3-2 to The Wednesday.",
+        "The club folded in 1911-12, reformed in 1951 and has played at Christchurch Meadow since; it won the Midland League in 1979-80."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Belper_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "matlock-town": {
+      "hook": "The Derbyshire Gladiators of Matlock, formed in 1878, FA Trophy winners in 1975.",
+      "history": [
+        "Matlock began in 1878 as Matlock Football Club, entered the FA Cup in 1885 and won the Derbyshire Senior League in 1890-91 and 1891-92. Its short spell in the Midland League ended in 1895-96 with 28 defeats in 28 matches.",
+        "Renamed Matlock Town after the First World War, it plays at Causeway Lane and won the FA Trophy in 1974-75."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Matlock_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+      ]
+    },
+    "old-st-pauls": {
+      "hook": "A London old-boys side of 1885 that lost the 1888-89 London Senior Cup semi-final to Royal Arsenal.",
+      "history": [
+        "Old St Paul's was formed in 1885 by former pupils of St Paul's School in Hammersmith and played at Victoria Park and then Chobham Farm in Leyton. It reached the semi-final of the London Senior Cup in 1888-89, losing 3-1 to Royal Arsenal.",
+        "Its only FA Cup entry came in 1889-90, when it won three qualifying rounds before losing to Clapton. In 1890 it amalgamated with City Ramblers and took their name."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_St_Paul%27s_F.C.",
         "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
       ]
     }
