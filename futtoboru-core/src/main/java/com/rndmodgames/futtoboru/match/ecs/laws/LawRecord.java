@@ -50,11 +50,15 @@ public final class LawRecord {
     public double restartX, restartY;
     /** GOAL / DISPUTED_GOAL: the side credited with the goal, -1 no goal. */
     public int scoringTeam = -1;
+    /** B-19: an appeal no official heard (not decided, play went on). */
+    public boolean unheard;
+    /** B-19 (MATCH_VOICES 5.1): the lean changed the decision; and the crowd's part of it did. */
+    public boolean leanDecided, crowdSwayed;
 
     void clear() {
         tick = 0;
         type = foulKind = 0;
-        appealed = refereeCalled = given = false;
+        appealed = refereeCalled = given = unheard = leanDecided = crowdSwayed = false;
         appealingTeam = offender = victim = restartType = restartTeam = scoringTeam = -1;
         x = y = z = evidence = restartX = restartY = 0;
         homeUmpireVote = awayUmpireVote = refereeVote = NO_VOTE;

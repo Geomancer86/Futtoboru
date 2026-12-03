@@ -517,6 +517,27 @@ public final class ViewFrame implements FrameContext {
         return names;
     }
 
+    /** B-19 V5: the simulation's voices (what was said), null when none. */
+    private com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices;
+    /** B-19 V5: bundle lookup for the speech lines ({@code voice_<kind>_<n>}), null (the default) draws none. */
+    private java.util.function.UnaryOperator<String> voiceWords;
+
+    public com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices() {
+        return voices;
+    }
+
+    public void setVoices(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices) {
+        this.voices = voices;
+    }
+
+    public java.util.function.UnaryOperator<String> voiceWords() {
+        return voiceWords;
+    }
+
+    public void setVoiceWords(java.util.function.UnaryOperator<String> voiceWords) {
+        this.voiceWords = voiceWords;
+    }
+
     public void setNames(ActorLabels.Names names) {
         this.names = names;
     }

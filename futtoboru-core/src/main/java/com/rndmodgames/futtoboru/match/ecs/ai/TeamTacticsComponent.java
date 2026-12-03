@@ -104,6 +104,21 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** Puts the held orders in force (called at a dead ball). A new shape keeps who is off and who is a passenger. */
     public void applyPending() {
+        applyPending(true);
+    }
+
+    /**
+     * B-19 V9: puts the held instruction in force, and the held style and shape only when {@code shapeAndStyle} (the
+     * 1888 bench changes those only at the interval).
+     */
+    public void applyPending(boolean shapeAndStyle) {
+        if (!shapeAndStyle) {
+            if (pendingInstruction != null) {
+                instruction = pendingInstruction;
+                pendingInstruction = null;
+            }
+            return;
+        }
         if (pendingStyle != null) {
             style = pendingStyle;
             pendingStyle = null;

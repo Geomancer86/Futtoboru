@@ -10,6 +10,8 @@ public final class SystemPriority {
     // Simulation systems: one engine.update() = one tick.
     public static final int INPUT_COMMAND = 10;
     public static final int PERCEPTION = 20;
+    /** B-19: voices on the pitch (shouts, hearing, the captain's relay), between perception and decision. */
+    public static final int VOICE = 25;
     public static final int DECISION = 30;
     public static final int OFFICIALS = 40;
     public static final int LOCOMOTION = 50;

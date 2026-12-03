@@ -105,6 +105,8 @@ final class AiContext {
     BallComponent ball;
     PossessionComponent poss;
     PlayStateComponent play;
+    /** B-19: the voices' state on the ball entity, null with the layer off (every read then plays as before). */
+    com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent voice;
 
     // scratch results of one think (no allocation)
     /** Where player i meets the believed ball ({@link AiReading#intercept}). */
@@ -181,6 +183,20 @@ final class AiContext {
     /** The shape knobs of side {@code team}'s current phase (S1-03). */
     double[] knobs(int team) {
         return knobs[phases[team].phase];
+    }
+
+    /**
+     * B-19 V8: the phase player i acts on (TeamPhase ordinal): the side's phase as the captain's relay brought it to
+     * him; the side's own with the voice layer off.
+     */
+    int phaseOf(int i) {
+        int sidePhase = phases[side[i]].phase;
+        return voice == null ? sidePhase : voice.phaseOf(i, sidePhase);
+    }
+
+    /** B-19 V8: the shape knobs of the phase player i acts on. */
+    double[] knobsOf(int i) {
+        return knobs[phaseOf(i)];
     }
 
     /** Player j's resolved brain profile (S1-07): from {@link BrainComponent#profile}, set by {@link #profiles}. */

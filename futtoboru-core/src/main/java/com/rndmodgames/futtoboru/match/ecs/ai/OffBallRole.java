@@ -101,7 +101,7 @@ final class OffBallRole {
             if (!runTrigger(i, tick)) {
                 return false; // B-09: runs by the carrier's facing and time on the ball, not by a coin
             }
-        } else if (c.whims[i].nextDouble() >= c.runStartByPhase[c.phases[c.side[i]].phase]) {
+        } else if (c.whims[i].nextDouble() >= c.runStartByPhase[c.phaseOf(i)]) {
             return false;
         }
         c.runUntil[i] = tick + Math.round(p.runSeconds * c.world.params().tickHz);
@@ -118,7 +118,7 @@ final class OffBallRole {
         int side = c.side[i];
         com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[side];
         int carrier = ph.carrier;
-        if (carrier < 0 || carrier == i || c.runStartByPhase[ph.phase] <= 0) {
+        if (carrier < 0 || carrier == i || c.runStartByPhase[c.phaseOf(i)] <= 0) {
             return false;
         }
         int s = c.tactics[side].attackSign;
@@ -207,7 +207,7 @@ final class OffBallRole {
                     mark = j;
                 }
             }
-            double weight = Math.min(1, c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT]
+            double weight = Math.min(1, c.knobsOf(i)[BrainProfiles.K_MARK_WEIGHT]
                     + tc.instruction.markWeightBias()); // B-17: "every man to his man"
             int duty = i < c.duty.length ? c.duty[i] : -1;
             if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= p.dutyRadiusM) {
@@ -279,7 +279,7 @@ final class OffBallRole {
         double byT = s * ballY;
         double baseX = -hl + Math.min(sl.depth(), 1) * hl;
         Position.Line line = sl.position().getLine();
-        double[] k = c.knobs(c.side[i]);
+        double[] k = c.knobsOf(i);
         double x;
         double lo;
         double hi;

@@ -82,6 +82,10 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private String hoverLabel;
     private int carrier = -1;
     private int hover = -1;
+    /** B-19 V5: the speech lines of the last frame. */
+    private final int[] speechAges = new int[SpeechLines.MAX];
+    private final String[] speechText = new String[SpeechLines.MAX];
+    private int speechCount;
 
     public LabelPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_LABELS);
@@ -106,6 +110,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         if (ball != null) {
             carrier = ActorLabels.carrier(wx, wy, players, ball.x, ball.y, ball.z);
         }
+        speech(frame, ball); // B-19 V5
         hover = ActorLabels.hover(sx, sy, halfW, high, count, view.pointerX(), view.pointerY());
         if (carrier >= 0 && view.labelMode() != Mode.OFF) {
             carrierLabel = ActorLabels.text(names, teams[carrier], slots[carrier], false);
@@ -142,6 +147,79 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         }
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * B-19 V5: the speech lines: what was said in the last moment, beside the speaker in ink with a paper edge, no
+     * bubble; at most {@link SpeechLines#MAX}, nearest the ball (the camera follows it) first; broken when heard
+     * confused, faint when nobody heard. Words from {@link ViewFrame#voiceWords()}; none when it is not set.
+     */
+    private void speech(FrameContext frame, ViewTransform ball) {
+        speechCount = 0;
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem voices = view.voices();
+        java.util.function.UnaryOperator<String> words = view.voiceWords();
+        if (voices == null || words == null || ball == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.match.ecs.voice.MatchVoiceLog log = voices.log();
+        double hz = 1.0 / Math.max(1e-9, view.tickSeconds());
+        double now = frame.tick() + frame.alpha();
+        int n = SpeechLines.visible(log, now, hz, ball.x, ball.y, speechAges);
+        if (n == 0) {
+            return;
+        }
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        ViewCamera cam = view.viewCamera();
+        if (view.draws()) {
+            batch.begin();
+        }
+        for (int k = 0; k < n; k++) {
+            int age = speechAges[k];
+            String text = SpeechLines.words(words, log.kind(age), log.tick(age), log.team(age), log.slot(age),
+                    log.band(age));
+            if (text == null) {
+                continue;
+            }
+            speechText[speechCount++] = text;
+            if (!view.draws()) {
+                continue;
+            }
+            int who = speaker(log.team(age), log.slot(age));
+            double x = who >= 0 ? sx[who] + halfW[who] + GAP : cam.screenX(log.x(age), log.y(age));
+            double y = who >= 0 ? sy[who] + high[who] * 0.7 : cam.screenY(log.y(age), 1.5);
+            float a = SpeechLines.alpha(now - log.tick(age), hz, log.band(age));
+            float px = Math.round(x);
+            float py = Math.round(y);
+            ViewColors.set(batch, PAPER, 0.7f * a);
+            PixelFont.draw(batch, white, "\"" + text + "\"", px + 1, py - 1);
+            ViewColors.set(batch, INK, a);
+            PixelFont.draw(batch, white, "\"" + text + "\"", px, py);
+        }
+        if (view.draws()) {
+            ViewColors.white(batch);
+            batch.end();
+        }
+    }
+
+    /** The collected entry of side {@code team}'s man of original slot {@code slot}, -1 when not on screen. */
+    private int speaker(int team, int slot) {
+        for (int i = 0; i < players; i++) {
+            if (teams[i] == team && slots[i] == slot) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /** B-19 V5: the speech lines of the last frame (headless tests), newest-nearest first. */
+    public String speechLine(int k) {
+        return k < 0 || k >= speechCount ? null : speechText[k];
+    }
+
+    /** B-19 V5: how many speech lines the last frame showed. */
+    public int speechCount() {
+        return speechCount;
     }
 
     /**

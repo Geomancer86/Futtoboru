@@ -167,6 +167,15 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.decider = new RestartDecider(pitch, rules.restartLaws());
     }
 
+    /**
+     * B-19 (MATCH_VOICES section 5): appeals go through the voices: decided only if an official heard them, the home
+     * crowd's pressure in the leans ({@link Adjudicator#setVoice}).
+     */
+    public void setVoice(Adjudicator.Voice voice, double pressureGain, double refereePressureGain,
+            double maxLeanFactor) {
+        adjudicator.setVoice(voice, pressureGain, refereePressureGain, maxLeanFactor);
+    }
+
     // ---- tick -------------------------------------------------------------------------------------------------------
 
     @Override
@@ -715,7 +724,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             state.appeals++;
             state.disputedGoals++;
             Vec3 c = crossing.ballCentre();
-            if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, claimant.ordinal(),
+            if (adjudicator.judgeAtGoal(officials, cachedOfficials, rules.refereeOnField(), rec, claimant.ordinal(),
                     evidence, goalNoise, c.x(), c.y(), Double.NaN)) {
                 state.appealsGiven++;
                 fin = d.ifReversed();

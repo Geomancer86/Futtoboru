@@ -130,6 +130,15 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
             c.density[i] = full * (side ? 1.0 : 0.65);
             c.homeShare[i] = neutral ? (x > 0 ? 0.2 : 0.8) : (x >= hl ? 0.1 : 0.88);
         }
+        com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams vp = world.params().voice;
+        if (vp.enabled) {
+            // B-19: the noise field, and the cell each section shouts into
+            c.noise = new com.rndmodgames.futtoboru.match.ecs.voice.NoiseField(hl, hw, vp, world.tickSeconds());
+            c.noiseCell = new int[SECTIONS];
+            for (int i = 0; i < SECTIONS; i++) {
+                c.noiseCell[i] = c.noise.cellOf(c.x[i], c.y[i]);
+            }
+        }
         world.spawn(SpawnRole.CROWD_SECTION).add(c);
         return c;
     }
@@ -296,6 +305,33 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
             }
             c.encroach[i] = e > 1 ? 1 : e;
         }
+        if (c.noise != null) {
+            noise(c);
+        }
+    }
+
+    /**
+     * B-19 (MATCH_VOICES section 2): each section puts out {@code density x (0.3 + |mood|)} of noise per second into
+     * its cell; the field takes a diffusion and decay step every {@code noiseStepTicks}. Fixed order, no draws.
+     */
+    private void noise(CrowdComponent c) {
+        double per = world.params().voice.noiseDepositPerS * dt;
+        for (int i = 0; i < c.count; i++) {
+            c.noise.deposit(c.noiseCell[i], per * c.density[i] * (0.3 + Math.abs(c.mood[i])));
+        }
+        if (world.tickCount() % world.params().voice.noiseStepTicks == 0) {
+            c.noise.step();
+        }
+    }
+
+    /** B-19: a burst of noise from every section (a goal, a dispute), by its density. */
+    private void burst(CrowdComponent c, double amount) {
+        if (c.noise == null || amount <= 0) {
+            return;
+        }
+        for (int i = 0; i < c.count; i++) {
+            c.noise.deposit(c.noiseCell[i], amount * c.density[i]);
+        }
     }
 
     private void law(CrowdComponent c, LawRecord r) {
@@ -303,8 +339,10 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
         switch (r.type) {
             case LawRecord.GOAL:
                 react(c, r.x, r.y, r.scoringTeam == home ? GOAL : -GOAL);
+                burst(c, world.params().voice.noiseGoalBurst);
                 break;
             case LawRecord.DISPUTED_GOAL:
+                burst(c, world.params().voice.noiseDisputeBurst);
                 if (r.scoringTeam >= 0) {
                     react(c, r.x, r.y, r.scoringTeam == home ? GOAL : -GOAL);
                     // the appealing side's people are angry that it stood

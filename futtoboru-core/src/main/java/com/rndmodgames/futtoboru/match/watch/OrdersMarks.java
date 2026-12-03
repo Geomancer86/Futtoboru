@@ -38,6 +38,19 @@ final class OrdersMarks {
         return now == arg ? Mark.IN_FORCE : Mark.OFF;
     }
 
+    /**
+     * The order note's key: in force, noted for the next stoppage, or (B-19 V9, an era whose bench may change shape and
+     * style only at the interval) a shape or style waiting for the interval.
+     */
+    static String noteKey(OrderState s, boolean intervalOnly) {
+        if (!anyWaiting(s)) {
+            return "watch_order_in_force";
+        }
+        boolean shapeOrStyle = (s.pendingShape() >= 0 && s.pendingShape() != s.shape())
+                || (s.pendingStyle() >= 0 && s.pendingStyle() != s.style());
+        return intervalOnly && shapeOrStyle ? "watch_order_interval" : "watch_order_noted";
+    }
+
     static boolean anyWaiting(OrderState s) {
         return (s.pendingShape() >= 0 && s.pendingShape() != s.shape())
                 || (s.pendingStyle() >= 0 && s.pendingStyle() != s.style())

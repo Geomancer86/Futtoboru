@@ -165,6 +165,12 @@ public final class PhysicsParams {
     /** Officials' placement, perception and partisanship; appeal and restart tuning. */
     public LawsParams laws = new LawsParams();
 
+    // ---- voices on the pitch (B-19, MATCH_VOICES) --------------------------------------------------------------------
+
+    /** Shouts, hearing in the crowd's noise, the captain's relay, appeals heard and the crowd's pressure, bench orders. */
+    public com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams voice =
+            new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams();
+
     /** The parameters of a surface. */
     public SurfaceParams surface(Surface s) {
         switch (s) {
@@ -217,6 +223,8 @@ public final class PhysicsParams {
         p.action.laceStrikeShare = era.getDouble("ball.laceStrikeShare");
         p.body = shallow(body, new BodyParams());
         p.body.shinPadInjuryScale = era.getDouble("kit.shinPadInjuryScale");
+        p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
+        p.voice.benchOrders = era.getInt("rules.benchOrders"); // B-19 V9: what the bench may order in play
         return p.validate();
     }
 
@@ -248,6 +256,7 @@ public final class PhysicsParams {
         p.action = shallow(action, new ActionParams());
         p.ai = shallow(ai, new AiParams());
         p.laws = shallow(laws, new LawsParams());
+        p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
         for (java.util.Map.Entry<String, Double> e : tuning.entrySet()) {
             set(p, e.getKey(), e.getValue());
         }
@@ -349,6 +358,8 @@ public final class PhysicsParams {
         require(rules != null, "rules profile");
         require(laws != null, "laws params");
         laws.validate();
+        require(voice != null, "voice params");
+        voice.validate();
         return this;
     }
 

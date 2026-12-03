@@ -95,6 +95,11 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<PossessionComponent> possMap = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<PlayStateComponent> playMap = ComponentMapper.getFor(PlayStateComponent.class);
+    private final ComponentMapper<com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent> voiceMap =
+            ComponentMapper.getFor(com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
+    /** B-19 V9: the half whose break let shape and style orders through (1888: the interval only), per side. */
+    private final int[] benchHalf = {0, 0};
+    private final long[] benchTouches = {0, 0};
 
     private final AiContext c;
     private final AiReading reading;
@@ -153,6 +158,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         c.ball = ballMap.get(be);
         c.poss = possMap.get(be);
         c.play = playMap.get(be);
+        c.voice = voiceMap.get(be);
         PlayStateComponent play = c.play;
         if (c.poss == null || !play.started || play.restartType() == null) {
             return; // the laws set up the kick-off at the end of the first tick
@@ -167,8 +173,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         unit.duties(); // B-08: marking duties (rebuilt only when shapes or men change)
         for (int t = 0; t < 2; t++) {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
+            if (play.stopped() || c.voice != null && c.world.params().voice.benchOrders >= 2) {
+                bench(t, play); // the manager's orders (F-01) take effect at a dead ball (B-19 V9: as the era allows)
+            }
             if (play.stopped()) {
-                tactics[t].applyPending(); // the manager's orders (F-01) take effect at a dead ball
                 Team other = tactics[t].team == Team.HOME ? Team.AWAY : Team.HOME;
                 if (tick % think == 0) {
                     // B-17: the captain (the best leader on the field) shifts the side's stance at a dead ball, at
@@ -221,6 +229,25 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
+    }
+
+    /**
+     * B-19 V9 (MATCH_VOICES section 6): the manager's held orders by the era's bench rule. Without the voice layer, or
+     * from {@code benchOrders} 1, all of them at any dead ball (2 and up: in play too, the touchline voice). At 0 (1888:
+     * no touchline instructions) an instruction goes through the captain at a dead ball, while a new shape or style
+     * waits for the interval (or the kick-off): what a half-time talk can change.
+     */
+    private void bench(int t, PlayStateComponent play) {
+        TeamTacticsComponent tc = c.tactics[t];
+        if (c.voice == null || c.world.params().voice.benchOrders >= 1) {
+            tc.applyPending();
+            return;
+        }
+        if (play.half != benchHalf[t]) {
+            benchHalf[t] = play.half; // a new half: the break (or the wait for the kick-off) has begun
+            benchTouches[t] = c.poss.touches;
+        }
+        tc.applyPending(c.poss.touches == benchTouches[t]); // shape and style until the half's first touch
     }
 
     /**
@@ -355,13 +382,15 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
      * the match is the pre-B-06H one.
      */
     private int wantedRole(int i, int slot, TeamTacticsComponent tc, boolean ourBall, boolean passenger, long tick) {
-        if (c.rank == 0 && !passenger) {
+        int caller = c.voice == null ? -1 : c.voice.releasedTo(i, tick);
+        boolean leaves = caller >= 0 && caller != i && c.onField(caller); // B-19: a mate called "mine!" / "keeper's!"
+        if (c.rank == 0 && !passenger && !leaves) {
             return (ourBall ? Role.ON_BALL : Role.FIRST_DEFENDER).ordinal();
         }
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
-                + c.extraChasers[c.phases[c.side[i]].phase]; // S1-03: the phase's chasers (0 in stage 1)
+                + c.extraChasers[c.phaseOf(i)]; // S1-03: the phase's chasers; B-19 V8: as the relay told him
         if (!ourBall && c.rank < chasers && !passenger) {
             return Role.COVER.ordinal();
         }
@@ -374,10 +403,14 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         if (p.roleHolds) {
             TeamPhaseComponent ph = c.phases[c.side[i]];
             int s = tc.attackSign;
-            if (ph.phase() == TeamPhase.LOST_BALL && tick - ph.phaseSince < c.recoverTicks
+            if (c.phaseOf(i) == TeamPhase.LOST_BALL.ordinal() && tick - ph.phaseSince < c.recoverTicks
                     && s * c.body[i].x > s * c.perception[i].ballX + p.recoverAheadM) {
                 return Role.RECOVER.ordinal();
             }
+        }
+        if (c.voice != null && c.voice.calledBack(i, tick)
+                && tc.attackSign * (c.body[i].x - c.perception[i].ballX) > p.recoverAheadM) {
+            return Role.RECOVER.ordinal(); // B-19: a half-back called "back!" and he is ahead of the ball
         }
         Position.Line line = tc.shape.slot(slot).position().getLine();
         return (line == Position.Line.BACK || line == Position.Line.HALF ? Role.MARK : Role.SHAPE).ordinal();

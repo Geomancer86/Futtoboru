@@ -66,7 +66,8 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
      *
      * @param home   the side it belongs to: the hurt, cut or sent-off man's; for a disputed goal the attacking side
      * @param name   the man's surname, null when unknown or none
-     * @param detail INJURY: severity (2 passenger, 3 carried off); DISPUTED_GOAL: 1 when the goal stood; WOODWORK:
+     * @param detail INJURY: severity (2 passenger, 3 carried off); DISPUTED_GOAL: 1 when the goal stood; B-19
+     *               OFFSIDE_APPEAL / FOUL (a decision the lean decided): 1 the home umpire's lean, 2 the crowd; WOODWORK:
      *               the FrameMember ordinal (2 the bar); HEAVY_BALL:
      *               the ball's mass in grams
      */
@@ -199,6 +200,7 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         int[] opening = new int[2];
         int[][] keeperSaves = new int[2][16];
         List<Incident> incidents = new ArrayList<>();
+        boolean leanTold = false;
         for (MatchEvent e : events.events()) {
             int side = e.side() == null ? -1 : e.side().ordinal();
             switch (e.type()) {
@@ -246,6 +248,13 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
                     break;
                 case HEAVY_BALL:
                     incidents.add(new Incident(e.type(), e.minute(), true, null, e.data()));
+                    break;
+                case OFFSIDE_APPEAL:
+                case FOUL: // B-19 (MATCH_VOICES 5.1): the first decision the umpires' lean or the crowd decided
+                    if (e.leanDecided() && !leanTold) {
+                        leanTold = true;
+                        incidents.add(new Incident(e.type(), e.minute(), true, null, e.crowdSwayed() ? 2 : 1));
+                    }
                     break;
                 default:
                     break;

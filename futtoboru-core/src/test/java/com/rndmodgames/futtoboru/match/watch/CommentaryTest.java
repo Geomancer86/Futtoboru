@@ -35,6 +35,24 @@ class CommentaryTest {
         return new MatchEvent(minute * 30L, minute, type, side, actor, other, 0, 0, data);
     }
 
+    /** B-19 V10: a decision the umpires' lean (or the crowd) decided says so; a plain refused appeal stays quiet. */
+    @Test
+    void theLeanThatDecidedAnAppealIsTold() {
+        Commentary c = commentary();
+        int lean = MatchEvent.appeal(1, 0, true, 1, true, 1) | MatchEvent.LEAN_DECIDED;
+        String foul = c.line(ev(20, MatchEventType.FOUL, Team.AWAY, 2, 0, lean));
+        assertTrue(foul.contains("umpire") || foul.contains("partisan") || foul.contains("Preston"), foul);
+        String crowd = c.line(ev(21, MatchEventType.FOUL, Team.AWAY, 2, 0, lean | MatchEvent.CROWD_SWAYED));
+        assertTrue(crowd.contains("crowd") || crowd.contains("uproar"), crowd);
+        String refused = c.line(ev(22, MatchEventType.OFFSIDE_APPEAL, Team.AWAY, 3, -1,
+                MatchEvent.appeal(0, 1, true, 0, false, 0) | MatchEvent.LEAN_DECIDED));
+        assertTrue(refused != null && !refused.isBlank(), "a refused appeal the lean decided is told");
+        assertNull(c.line(ev(23, MatchEventType.OFFSIDE_APPEAL, Team.AWAY, 3, -1,
+                MatchEvent.appeal(0, 1, true, 0, false, 0))), "a plain refused appeal is not");
+        String plain = c.line(ev(24, MatchEventType.FOUL, Team.AWAY, 2, 0, MatchEvent.appeal(1, 1, false, -1, true, 1)));
+        assertFalse(plain.contains("roar") || plain.contains("partisan"), plain);
+    }
+
     @Test
     void everyEventTypeNamesTheMenAndTheClub() {
         Commentary c = commentary();
