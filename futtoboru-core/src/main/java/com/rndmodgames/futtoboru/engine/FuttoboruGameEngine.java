@@ -797,7 +797,11 @@ public class FuttoboruGameEngine {
 
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
-        
+
+        // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
+        step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
+                newDate));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(

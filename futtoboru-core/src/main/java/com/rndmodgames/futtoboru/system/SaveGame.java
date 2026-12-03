@@ -134,6 +134,18 @@ public class SaveGame implements Serializable {
         return preseason;
     }
 
+    /** ALL-01b: the Football Alliance's founding (invitations, answers, outcome). Optional: null in older saves. */
+    private com.rndmodgames.futtoboru.data.LeagueFounding allianceFounding;
+
+    /** @return the Alliance's founding, or null before it was first tried */
+    public com.rndmodgames.futtoboru.data.LeagueFounding getAllianceFounding() {
+        return allianceFounding;
+    }
+
+    public void setAllianceFounding(com.rndmodgames.futtoboru.data.LeagueFounding allianceFounding) {
+        this.allianceFounding = allianceFounding;
+    }
+
     /**
      * Scripts Support
      */

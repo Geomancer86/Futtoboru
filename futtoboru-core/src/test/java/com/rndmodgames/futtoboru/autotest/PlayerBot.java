@@ -306,6 +306,10 @@ public final class PlayerBot {
             } else if (type.equals(com.rndmodgames.futtoboru.engine.season.AnnualMeeting.MSG_MEETING)) {
                 decide("annual-meeting");
                 answerMeeting(g);
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION)) {
+                decide("alliance"); // ALL-01b: the bot joins (or stands for a place)
+                com.rndmodgames.futtoboru.engine.season.AllianceFounding.answer(g,
+                        com.rndmodgames.futtoboru.data.LeagueFounding.JOIN);
             } else if (type.equals(com.rndmodgames.futtoboru.engine.recruitment.Poaching.MSG_APPROACH)) {
                 actions.recruitmentLetters++;
                 decide("recruitment");

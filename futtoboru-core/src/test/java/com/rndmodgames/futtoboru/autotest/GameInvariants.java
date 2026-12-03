@@ -938,6 +938,11 @@ public final class GameInvariants {
         if (type.startsWith(Preseason.MSG_PREFIX)) {
             return m.getActionScreen() != null ? null : "the pre-season item opens no screen";
         }
+        if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) { // ALL-01b
+            return game.getAllianceFounding() != null && m.getId() != null
+                    && m.getId().equals(game.getAllianceFounding().getLetterId()) ? null
+                    : "the Alliance invitation is not on record (no Join / Decline)";
+        }
         return null;
     }
 
@@ -956,6 +961,18 @@ public final class GameInvariants {
             }
         }
         return false;
+    }
+
+    /** The man's registrations, in order, with consent and the club he came from (a failure's detail). */
+    private static String registrationsOf(SaveGame game, Long player) {
+        List<String> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            if (player.equals(r.getPlayer())) {
+                out.add(r + (r.isConsent() ? " consent from " + r.getFromClub() : "")
+                        + (r.isProfessional() ? " pro" : " amateur") + " signed " + r.getSigned());
+            }
+        }
+        return String.join("; ", out);
     }
 
     private static String letter(Message m) {

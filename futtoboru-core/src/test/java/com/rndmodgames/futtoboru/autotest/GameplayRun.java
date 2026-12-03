@@ -207,7 +207,10 @@ public final class GameplayRun {
 
     boolean nextSeasonReady() {
         for (League l : bot.game().getMainAuthority().getLeagues()) {
-            if (l.getEditions().size() < seasonsDone() + 1) {
+            // ALL-01b: a league founded during the run (the Alliance, 1889) has had fewer seasons
+            int first = l.getEditions().isEmpty() || l.getEditions().get(0).getStartDate() == null ? 1888
+                    : l.getEditions().get(0).getStartDate().getYear();
+            if (l.getEditions().size() < seasonsDone() + 1 - Math.max(0, first - 1888)) {
                 return false;
             }
         }
@@ -217,11 +220,11 @@ public final class GameplayRun {
     /** SQD-03b: counts the approaches between AI clubs (kept a while after they settle) and the men listed */
     private void countAiApproaches() {
         SaveGame g = bot.game();
+        Long mine = g.getCurrentClub() != null ? g.getCurrentClub().getId() : null; // null: between posts
         for (com.rndmodgames.futtoboru.data.recruitment.Approach a : g.getApproaches()) {
             Club own = g.getClubById(a.getOwnClub());
             Club rival = g.getClubById(a.getClub());
-            if (own == null || rival == null || own.getId().equals(g.getCurrentClub().getId())
-                    || rival.getId().equals(g.getCurrentClub().getId())) {
+            if (own == null || rival == null || own.getId().equals(mine) || rival.getId().equals(mine)) {
                 continue;
             }
             if (aiSeen.add(a.getId())) {
