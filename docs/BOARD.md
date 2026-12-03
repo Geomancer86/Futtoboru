@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
+| WS fix: FIX-RED7 develop red since #267/#279/#280: CommitteeFromDayOneTests (voted_down vs sent_band), RuntimeIdsTests (PlayerContract with a data-range id), ReplyLineTests + RetainedListScreenLayoutTest (24 vs 23) | WORKSTATION | `ws/FIX-RED7` | 2026-12-03 |
+| WS fix: FIX-RED8 develop red since #277: ActionDrillTest + LawsWorldTest ECS goldens not re-pinned after E-21-PUSH (ecs-0.17) | WORKSTATION | `ws/FIX-RED8` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
