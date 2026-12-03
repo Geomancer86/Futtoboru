@@ -402,8 +402,25 @@ public class Futtoboru extends Game {
             break;
             
         default:
-            // TODO: handle unknown screen
+            // a retired id (4, 5) or one an old save stored: the main menu, never a blank screen (log once per id)
+            if (unknownScreensLogged.add(screen)) {
+                Log.info(Log.UI_MENU, "SCREEN NOT SET UP: " + screen + ", showing the main menu");
+            }
+            changeScreen(MENU_SCREEN);
             break;
+        }
+    }
+
+    private final java.util.Set<Integer> unknownScreensLogged = new java.util.HashSet<>();
+
+    /** True for the ids {@link #changeScreen(int)} builds a screen for; every other id opens the main menu. */
+    public static boolean isLiveScreen(int screen) {
+        switch (screen) {
+        case SPLASH_SCREEN: case CREDITS_SCREEN: case MENU_SCREEN: case NEW_GAME_SCREEN:
+        case GAME_ADD_PLAYER_SCREEN: case GAME_SCREEN: case SETTINGS_SCREEN:
+            return true;
+        default:
+            return false;
         }
     }
     
