@@ -1,140 +1,170 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,burslem-port-vale,burton-swifts,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,burton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,darwen,3,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,liverpool,5,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,loughborough,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,notts-county,0,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burslem-port-vale,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-swifts,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-09-07,newton-heath,crewe-alexandra,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-09-07,rotherham-town,burslem-port-vale,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-09-14,burslem-port-vale,notts-county,0,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-09-14,liverpool,newcastle-united,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-09-14,loughborough,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-09-21,burton-wanderers,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-09-21,newton-heath,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-09-28,crewe-alexandra,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-09-28,liverpool,burslem-port-vale,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-09-30,liverpool,burton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-05,burslem-port-vale,darwen,3,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-10-05,newcastle-united,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-05,newton-heath,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-10-07,liverpool,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-12,liverpool,newton-heath,7,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-10-19,darwen,burslem-port-vale,8,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-10-19,grimsby-town,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-19,newton-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-10-21,burslem-port-vale,liverpool,5,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-26,burslem-port-vale,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-10-26,liverpool,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-10-26,newcastle-united,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-11-02,newton-heath,liverpool,5,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-11-09,liverpool,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-11-09,royal-arsenal,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-11-16,burslem-port-vale,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-11-16,newton-heath,lincoln-city,5,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-11-16,royal-arsenal,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-11-23,liverpool,darwen,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-11-23,notts-county,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-11-30,leicester-fosse,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-11-30,newton-heath,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-12-07,liverpool,loughborough,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-12-07,ardwick,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-12-07,notts-county,burslem-port-vale,7,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1895-12-14,darwen,liverpool,0,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-12-14,newton-heath,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-12-21,darwen,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1895-12-21,lincoln-city,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1895-12-25,royal-arsenal,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-01-01,liverpool,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-01-01,newton-heath,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-01-04,grimsby-town,burslem-port-vale,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-01-04,leicester-fosse,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-01-04,rotherham-town,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-01-11,burslem-port-vale,burton-swifts,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-01-11,liverpool,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-01-11,newton-heath,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-01-18,burslem-port-vale,burton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-01-25,burslem-port-vale,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-01-25,liverpool,lincoln-city,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-02-03,newton-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-02-08,burton-swifts,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-02-10,burslem-port-vale,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-02-15,burslem-port-vale,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-02-17,ardwick,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-02-18,liverpool,rotherham-town,10,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-02-22,burslem-port-vale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-02-22,liverpool,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-02-29,burton-swifts,liverpool,0,7,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-02-29,newton-heath,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-03-07,burslem-port-vale,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-03-07,burton-wanderers,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-03-07,rotherham-town,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-03-14,burton-swifts,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-03-14,grimsby-town,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-03-18,burton-wanderers,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-03-21,leicester-fosse,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-03-21,liverpool,burton-swifts,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-03-23,burslem-port-vale,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-03-25,crewe-alexandra,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-03-28,crewe-alexandra,liverpool,0,7,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-04-03,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season
+1896-04-03,newcastle-united,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-04-03,newton-heath,darwen,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-04-04,newton-heath,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-04-06,newton-heath,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-04-07,burslem-port-vale,loughborough,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-04-11,lincoln-city,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season
+1896-04-11,loughborough,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-04-18,lincoln-city,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
+1896-04-20,burslem-port-vale,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League ; date https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season
 ,burton-swifts,burton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,darwen,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-swifts,liverpool,0,7,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,loughborough,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-swifts,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-swifts,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-wanderers,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,darwen,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-wanderers,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,burton-wanderers,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,burton-wanderers,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,crewe-alexandra,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,burton-swifts,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,burton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,crewe-alexandra,liverpool,0,7,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,loughborough,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,crewe-alexandra,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,rotherham-town,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,crewe-alexandra,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,darwen,burslem-port-vale,8,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,burton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,grimsby-town,3,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,darwen,liverpool,0,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,loughborough,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,newcastle-united,4,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,darwen,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,rotherham-town,10,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,darwen,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,grimsby-town,burslem-port-vale,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,burton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,leicester-fosse,7,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,grimsby-town,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,grimsby-town,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,grimsby-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,leicester-fosse,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,burton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,crewe-alexandra,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,darwen,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,leicester-fosse,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,loughborough,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,leicester-fosse,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,rotherham-town,8,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,leicester-fosse,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,lincoln-city,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,crewe-alexandra,6,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,grimsby-town,2,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,lincoln-city,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,loughborough,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,lincoln-city,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,notts-county,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,rotherham-town,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,lincoln-city,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,burslem-port-vale,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,burton-swifts,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,burton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,darwen,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,lincoln-city,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,loughborough,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,newcastle-united,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,newton-heath,7,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,rotherham-town,10,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,liverpool,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,loughborough,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,burton-swifts,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,burton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,crewe-alexandra,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -145,11 +175,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,loughborough,liverpool,2,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,loughborough,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,loughborough,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,ardwick,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,burton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -157,14 +185,11 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,ardwick,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,ardwick,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,loughborough,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,newcastle-united,5,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,ardwick,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,burton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,crewe-alexandra,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -172,29 +197,11 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,newcastle-united,grimsby-town,1,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newcastle-united,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,newcastle-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,burton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,crewe-alexandra,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,darwen,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,lincoln-city,5,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,liverpool,5,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,newton-heath,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,notts-county,burslem-port-vale,7,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,burton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,crewe-alexandra,6,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -206,10 +213,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,loughborough,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,notts-county,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,rotherham-town,0,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,notts-county,royal-arsenal,3,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,rotherham-town,burslem-port-vale,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,burton-swifts,1,4,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,burton-wanderers,1,6,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -217,14 +222,11 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,rotherham-town,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,rotherham-town,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,rotherham-town,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,rotherham-town,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,royal-arsenal,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,burton-swifts,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,burton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,crewe-alexandra,7,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
@@ -232,10 +234,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,royal-arsenal,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,royal-arsenal,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,loughborough,5,0,,SRC:https://leicestershirefootballarchive.com/wp-content/uploads/2023/10/1895-6-Football-League-Second-Division.pdf (home/away goal columns: Arsenal home GF 42 and Loughborough away GA 41; league page grid printed 6-0)
 ,royal-arsenal,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
-,royal-arsenal,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
 ,royal-arsenal,rotherham-town,5,0,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
