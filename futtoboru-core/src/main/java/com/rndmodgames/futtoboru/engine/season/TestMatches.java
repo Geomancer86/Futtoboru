@@ -434,10 +434,25 @@ public final class TestMatches {
             Long matchId) {
         String a = ownGround(game, tie.getFirstClubId());
         String b = ownGround(game, tie.getSecondClubId());
+        // TM-NEUTRAL: fair grounds first (another town than both clubs, >= MIN_NEUTRAL_KM from each own ground), then the old rule
         List<String> pool = new ArrayList<>();
         for (String g : grounds) {
-            if (!taken.contains(g) && !g.equals(a) && !g.equals(b)) {
+            if (!taken.contains(g) && !g.equals(a) && !g.equals(b) && fair(g, a, b)) {
                 pool.add(g);
+            }
+        }
+        if (pool.isEmpty()) {
+            for (String g : grounds) {
+                if (!g.equals(a) && !g.equals(b) && fair(g, a, b)) {
+                    pool.add(g);
+                }
+            }
+        }
+        if (pool.isEmpty()) {
+            for (String g : grounds) {
+                if (!taken.contains(g) && !g.equals(a) && !g.equals(b)) {
+                    pool.add(g);
+                }
             }
         }
         if (pool.isEmpty()) {
@@ -463,6 +478,27 @@ public final class TestMatches {
         String next = nearest(game, others, a, b, rng);
         double bestCost = cost(best, a, b);
         return cost(next, a, b) <= bestCost * 1.5 + 40.0 ? next : notHere;
+    }
+
+    /** D30 placeholder: a neutral ground is at least this far (km) from each club's own ground. */
+    static final double MIN_NEUTRAL_KM = 15.0;
+
+    /**
+     * TM-NEUTRAL: the ground is in another town than both clubs' grounds and at least {@link #MIN_NEUTRAL_KM} from each.
+     * A ground without a listed place has no town to compare and counts as far (GroundPlaces.UNKNOWN_KM).
+     */
+    static boolean fair(String ground, String a, String b) {
+        GroundPlaces.Place p = GroundPlaces.of(ground);
+        for (String own : new String[] { a, b }) {
+            GroundPlaces.Place q = GroundPlaces.of(own);
+            if (p != null && q != null && p.town().equals(q.town())) {
+                return false;
+            }
+            if (GroundPlaces.km(ground, own) < MIN_NEUTRAL_KM) {
+                return false;
+            }
+        }
+        return true;
     }
 
     private static double cost(String ground, String a, String b) {
@@ -666,7 +702,9 @@ public final class TestMatches {
         String opponent = name(game, first ? tie.getSecondClubId() : tie.getFirstClubId());
         String text = LanguageModLoader.format("test_match_fixture_text", own.getName(), opponent,
                 groundName(game, tie), m != null ? day(m) : "")
-                + " " + LanguageModLoader.format("test_match_ground_why", groundName(game, tie),
+                + " " + LanguageModLoader.format(
+                        fair(tie.getVenue(), ownGround(game, tie.getFirstClubId()), ownGround(game, tie.getSecondClubId()))
+                                ? "test_match_ground_why" : "test_match_ground_why_near", groundName(game, tie),
                         town(game, tie.getFirstClubId()), town(game, tie.getSecondClubId()))
                 + "\n\n" + LanguageModLoader.format(first ? "test_match_why_first" : "test_match_why_second",
                         own.getName(), first ? tie.getFirstPlace() : tie.getSecondPlace(),

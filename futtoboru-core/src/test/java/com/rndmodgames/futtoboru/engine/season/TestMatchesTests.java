@@ -428,8 +428,7 @@ class TestMatchesTests extends BaseTest {
             assertNotEquals("pikes-lane", v);
             assertNotEquals("muntz-street", v, "not the first club's own ground");
             assertNotEquals("cape-hill", v, "not the second club's own ground");
-            assertTrue(GroundPlaces.km(v, "muntz-street") < 30 && GroundPlaces.km(v, "cape-hill") < 30,
-                    "near both: " + v);
+            assertTrue(TestMatches.fair(v, "muntz-street", "cape-hill"), "another town, 15 km or more from both: " + v);
             for (TestMatchTie other : fl92.getTestMatches().getTies()) {
                 for (Club c : world.clubs) {
                     if (other.involves(c.getId())) {
@@ -450,7 +449,7 @@ class TestMatchesTests extends BaseTest {
         TestMatchTie t = fl92.getTestMatches().getTies().get(0);
         double best = Double.MAX_VALUE;
         for (String g : REAL) {
-            if (!g.equals("muntz-street") && !g.equals("cape-hill")) {
+            if (TestMatches.fair(g, "muntz-street", "cape-hill")) { // TM-NEUTRAL: re-pinned, best fair ground (cost 25.83 km; was 7.18 at West Bromwich/Walsall)
                 best = Math.min(best, cost(g));
             }
         }
@@ -458,6 +457,66 @@ class TestMatchesTests extends BaseTest {
         String text = letters(TestMatches.MSG_FIXTURE).get(0).getPlainTextMessage();
         assertTrue(text.contains("neutral ground at") && text.contains("between the towns of Birmingham and Smethwick"),
                 text);
+    }
+
+    // ------------------------------------------------------------------------------------------------ TM-NEUTRAL
+
+    @Test
+    void bootleAtAnfieldIsRefusedAndAFarGroundIsFair() {
+        // Bootle v Halliwell (Bolton): Anfield is a ground of neither club but in Liverpool, 3 km from Bootle
+        assertFalse(TestMatches.fair("anfield", "hawthorne-road", "halliwell-road-ground"));
+        assertFalse(TestMatches.fair("hawthorne-road", "anfield", "halliwell-road-ground"), "own town");
+        assertFalse(TestMatches.fair("pikes-lane", "hawthorne-road", "halliwell-road-ground"), "the other club's town");
+        assertFalse(TestMatches.fair("stoney-lane", "muntz-street", "cape-hill"), "West Bromwich is near Birmingham");
+        assertTrue(TestMatches.fair("deepdale", "hawthorne-road", "halliwell-road-ground"), "Preston: another town, far");
+        assertTrue(TestMatches.fair("victoria-ground", "hawthorne-road", "halliwell-road-ground"));
+        assertTrue(TestMatches.fair("unlisted-ground", "hawthorne-road", "halliwell-road-ground"), "no place counts as far");
+    }
+
+    @Test
+    void neverAGroundWithin15kmOfEitherClubOverSeeds1To6() {
+        for (long seed = 1; seed <= 6; seed++) {
+            build(seed, 3);
+            realGrounds();
+            world.authorityManager.checkCompetitionsSchedule();
+            for (TestMatchTie t : fl92.getTestMatches().getTies()) {
+                String a = world.game.getClubById(t.getFirstClubId()).getStadium().getDataId();
+                String b = world.game.getClubById(t.getSecondClubId()).getStadium().getDataId();
+                assertTrue(TestMatches.fair(t.getVenue(), a, b), seed + ": " + a + " v " + b + " at " + t.getVenue());
+                assertTrue(GroundPlaces.km(t.getVenue(), a) >= 15 && GroundPlaces.km(t.getVenue(), b) >= 15);
+            }
+        }
+    }
+
+    @Test
+    void whenNoGroundIsFairTheOldRuleAppliesAndTheLetterSaysSo() {
+        build(7, 1);
+        String[] near = { "muntz-street", "cape-hill", "stoney-lane", "chuckery-ground" };
+        for (int i = 0; i < world.clubs.size(); i++) {
+            world.club(i).getStadium().setDataId(near[i % near.length]);
+        }
+        world.club(15).getStadium().setDataId("muntz-street");
+        world.club(16).getStadium().setDataId("cape-hill");
+        Club own = world.club(15);
+        owner(own);
+        world.authorityManager.checkCompetitionsSchedule();
+        TestMatchTie t = fl92.getTestMatches().getTies().get(0);
+        assertNotNull(t.getVenue(), "the match still has a ground");
+        assertNotEquals("muntz-street", t.getVenue());
+        assertNotEquals("cape-hill", t.getVenue());
+        assertFalse(TestMatches.fair(t.getVenue(), "muntz-street", "cape-hill"));
+        String text = letters(TestMatches.MSG_FIXTURE).get(0).getPlainTextMessage();
+        assertTrue(text.contains("No ground in another town 15 km or more"), text);
+    }
+
+    @Test
+    void theFixtureLetterNamesTheFairnessWhenAFairGroundIsPicked() {
+        build(7, 1);
+        realGrounds();
+        owner(world.club(15));
+        world.authorityManager.checkCompetitionsSchedule();
+        String text = letters(TestMatches.MSG_FIXTURE).get(0).getPlainTextMessage();
+        assertTrue(text.contains("in another town than both and at least 15 km"), text);
     }
 
     private static double cost(String g) {
