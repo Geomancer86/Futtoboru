@@ -28,7 +28,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@link Spirits#shift}); a promise is a line of the minute book ({@link SaveGame#getPromises}) and is settled by
  * {@link #daily}: kept when he is picked (or was unfit) in each of the N matches after it, broken the first time he is
  * fit and left out, which costs spirits and, for the player's club, a letter. AI secretaries speak to their lowest man
- * on Mondays through the same {@link #speak} (D31). No draws, so no random stream; nothing here reaches a result.
+ * on Mondays through the same {@link #speak}, and warn a man whose conduct or form is poor (D31, AIP-04). No draws, so no random stream; nothing here reaches a result.
  */
 public final class Words {
 
@@ -238,7 +238,8 @@ public final class Words {
 
     /**
      * Mondays: each AI secretary has a word with his lowest man when he is under {@link #AI_BELOW}: a promise of a
-     * place when the man is in the standing eleven now, else a word of praise (D31, the same {@link #speak}).
+     * place when the man is in the standing eleven now, else a word of praise (D31, the same {@link #speak}). Then
+     * (AIP-04) a warning to the man {@link #aiWarnTarget} names, through the same {@link #speak}.
      *
      * @return the words spoken
      */
@@ -260,7 +261,113 @@ public final class Words {
                 spoken++;
             }
         }
+        // AIP-04: then a warning to the man whose conduct or form calls for one (a later pass, so the words above
+        // and their order stay as they were)
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getPlayers() == null || TeamSheets.isManaged(club, game)) {
+                continue;
+            }
+            Player warn = aiWarnTarget(game, club, today);
+            if (warn != null && speak(game, club, warn, WARN, DEFAULT_MATCHES, today) == null) {
+                spoken++;
+            }
+        }
         return spoken;
+    }
+
+    /** AIP-04: an offence (absence, late at training, drink) this many days back still earns a warning (D30). */
+    static final int AI_WARN_CONDUCT_DAYS = 14;
+    /** AIP-04: his last rated matches read for form (D30). */
+    static final int AI_WARN_FORM_MATCHES = 3;
+    /** AIP-04: an average rating under this over those matches is poor form (D30). */
+    static final double AI_WARN_FORM_BELOW = 5.5;
+
+    /**
+     * AIP-04: the man an AI secretary warns this week, or null. First a man with an offence of this club in the last
+     * {@link #AI_WARN_CONDUCT_DAYS} days (discipline: drink; idleness: absence or late at training), the latest
+     * offence first; else the man in the poorest form, an average under {@link #AI_WARN_FORM_BELOW} over his last
+     * {@link #AI_WARN_FORM_MATCHES} rated matches, when his spirits are not already low ({@link #AI_BELOW}: a low man
+     * gets the kind word, not the warning). A man the week's word has already reached is passed over. No draws.
+     */
+    static Player aiWarnTarget(SaveGame game, Club club, LocalDateTime today) {
+        if (club == null || club.getId() == null || club.getPlayers() == null || today == null) {
+            return null;
+        }
+        Player conduct = null;
+        LocalDateTime latest = null;
+        for (com.rndmodgames.futtoboru.data.DisciplineCase c : game.getDisciplineCases()) {
+            if (c == null || c.getOffenceDate() == null || !club.getId().equals(c.getClubId())
+                    || c.getOffenceDate().isAfter(today)
+                    || c.getOffenceDate().plusDays(AI_WARN_CONDUCT_DAYS).isBefore(today)) {
+                continue;
+            }
+            Player man = memberOf(club, c.getPlayerId());
+            if (man == null || whyNot(game, club, man, today) != null) {
+                continue;
+            }
+            if (latest == null || c.getOffenceDate().isAfter(latest)) {
+                latest = c.getOffenceDate();
+                conduct = man;
+            }
+        }
+        if (conduct != null) {
+            return conduct;
+        }
+        Player worst = null;
+        double worstForm = AI_WARN_FORM_BELOW;
+        for (Player p : club.getPlayers()) {
+            if (p == null || p.getId() == null || Spirits.of(p) < AI_BELOW || whyNot(game, club, p, today) != null) {
+                continue;
+            }
+            double form = recentForm(club, p.getId(), today);
+            if (form > 0 && form < worstForm) {
+                worstForm = form;
+                worst = p;
+            }
+        }
+        return worst;
+    }
+
+    /**
+     * AIP-04: his average rating over his last {@link #AI_WARN_FORM_MATCHES} rated matches played before {@code today},
+     * or 0 when he has fewer than that.
+     */
+    static double recentForm(Club club, Long playerId, LocalDateTime today) {
+        if (club.getPlayedMatches() == null) {
+            return 0;
+        }
+        List<Match> played = new ArrayList<>();
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isAfter(today)) {
+                played.add(m);
+            }
+        }
+        played.sort((a, b) -> b.getMatchDateTime().compareTo(a.getMatchDateTime()));
+        double sum = 0;
+        int n = 0;
+        for (Match m : played) {
+            boolean home = club.getId().equals(m.getHomeClubId());
+            double r = com.rndmodgames.futtoboru.engine.report.MatchRatings.ratingOf(m, home, playerId);
+            if (r > 0) {
+                sum += r;
+                if (++n >= AI_WARN_FORM_MATCHES) {
+                    break;
+                }
+            }
+        }
+        return n < AI_WARN_FORM_MATCHES ? 0 : sum / n;
+    }
+
+    private static Player memberOf(Club club, Long playerId) {
+        if (playerId == null) {
+            return null;
+        }
+        for (Player q : club.getPlayers()) {
+            if (q != null && playerId.equals(q.getId())) {
+                return q;
+            }
+        }
+        return null;
     }
 
     /** @return days since his last word, or -1 when never (for tests and screens) */
