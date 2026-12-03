@@ -35,3 +35,11 @@ Humphrey Jones, Frank Watt, Hall, Hamilton, Alexander (infobox pairs unclear).
 1. Club season pages ("1890-91 Sunderland A.F.C. season" etc.) and Blue Correspondent signings reports: not reached (budget spent on player articles).
 2. Rest of the candidate list: men whose staged squads change club but whose page was not fetched (Sam Thomson, Bob Kelso, Alf Edge, Billy Hendry, Bob Milarvie, Will Devey, Bob Brand, John Devey, Billy Siddons).
 3. 1893-94 boundary moves (Wednesday signings of 1893, Bastock to Burton Swifts 1893).
+
+## Fold (R-434, 2026-12-03)
+- `incoming/R-434/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 0 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 0 differing, 1 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 0 differing, 3 squads unioned
+- No conflicts.

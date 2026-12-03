@@ -19,7 +19,16 @@
       "john-oliver-1865",
       "john-murray-1865"
     ],
-    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists). Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)."
+    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists). Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865).",
+    "moves": [
+      {
+        "person": "donald-gow-1868",
+        "from": "rangers",
+        "to": "sunderland",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Donald_Gow"
+      }
+    ]
   },
   {
     "club": "everton",
@@ -111,7 +120,16 @@
       "wilmot-turner-1865",
       "jack-eccles-1865"
     ],
-    "notes": "First League season back after the Alliance (re-elected with 6 votes). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season. Fourteen men are placeholders (name only). davy-brodie-1863 and davy-christie-1867 come from the top-level staging people.json (lane D). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1891/Stoke_Fc.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Jack Eccles (1890-1900). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Jack_Eccles_(footballer)."
+    "notes": "First League season back after the Alliance (re-elected with 6 votes). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season. Fourteen men are placeholders (name only). davy-brodie-1863 and davy-christie-1867 come from the top-level staging people.json (lane D). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1891/Stoke_Fc.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Jack Eccles (1890-1900). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Jack_Eccles_(footballer).",
+    "moves": [
+      {
+        "person": "jesse-stanley-1865",
+        "from": "northwich-victoria",
+        "to": "stoke",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Jesse_Stanley"
+      }
+    ]
   },
   {
     "club": "aston-villa",
@@ -132,7 +150,16 @@
       "dennis-hodgetts-1865",
       "w-harper-1872"
     ],
-    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
+    "moves": [
+      {
+        "person": "percy-hislop-1865",
+        "from": "rangers",
+        "to": "aston-villa",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Percy_Hislop"
+      }
+    ]
   },
   {
     "club": "west-bromwich-albion",
@@ -371,7 +398,16 @@
       "frank-burton-1865",
       "david-russel-1863"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): David Russell (1890-1892). Items: https://www.wikidata.org/wiki/Q5239310 | PREP-DEDUPE3: removed albert-smith-1869 (wrong listing for 1891-92: infobox: Notts County 1889-90, Nottingham Forest 1892-94). Source: https://en.wikipedia.org/wiki/Albert_Smith_(footballer,_born_1869)"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): David Russell (1890-1892). Items: https://www.wikidata.org/wiki/Q5239310 | PREP-DEDUPE3: removed albert-smith-1869 (wrong listing for 1891-92: infobox: Notts County 1889-90, Nottingham Forest 1892-94). Source: https://en.wikipedia.org/wiki/Albert_Smith_(footballer,_born_1869)",
+    "moves": [
+      {
+        "person": "john-mcpherson-1863",
+        "from": "heart-of-midlothian",
+        "to": "nottingham-forest",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
+      }
+    ]
   },
   {
     "club": "rangers",
@@ -397,7 +433,16 @@
       "peter-turnbull-1865",
       "robert-scott-1865-2"
     ],
-    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html"
+    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html",
+    "moves": [
+      {
+        "person": "tom-dunbar-1865",
+        "from": "celtic",
+        "to": "rangers",
+        "date": "1891-11",
+        "source": "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+      }
+    ]
   },
   {
     "club": "dumbarton",
@@ -570,7 +615,22 @@
       "alex-brady-1865",
       "paddy-gallacher-1865"
     ],
-    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
+    "moves": [
+      {
+        "person": "hughie-clifford-1873",
+        "from": "stoke",
+        "to": "celtic",
+        "source": "https://en.wikipedia.org/wiki/Hughie_Clifford"
+      },
+      {
+        "person": "dan-doyle-1864",
+        "from": "everton",
+        "to": "celtic",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Dan_Doyle_(footballer)"
+      }
+    ]
   },
   {
     "club": "third-lanark",
@@ -685,7 +745,16 @@
       "george-mathieson-1865",
       "joseph-lindsay-1865"
     ],
-    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html."
+    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html.",
+    "moves": [
+      {
+        "person": "andrew-hannah-1864",
+        "from": "everton",
+        "to": "renton",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      }
+    ]
   },
   {
     "club": "clyde",
@@ -705,7 +774,16 @@
       "john-cherrie-1865",
       "andrew-johnstone-1865"
     ],
-    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111281.html"
+    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111281.html",
+    "moves": [
+      {
+        "person": "claude-lambie-1868",
+        "from": "burnley",
+        "to": "clyde",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Claude_Lambie"
+      }
+    ]
   },
   {
     "club": "leith-athletic",
@@ -853,10 +931,34 @@
       "bob-cain-1866",
       "billy-hendry-1865",
       "harry-hammond-1865",
-      "charlie-howlett-1865"
+      "charlie-howlett-1865",
+      "john-drummond-1865"
     ],
     "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Hendry; Bob Cain; Charlie Howlett; Fred Davies; Harry Hammond; Harry Lilley; Ned Stringer; Samuel Dobson; Sandy Wallace; Will Lilley. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances)",
-    "ground": "bramall-lane"
+    "ground": "bramall-lane",
+    "moves": [
+      {
+        "person": "harry-hammond-1865",
+        "from": "everton",
+        "to": "sheffield-united",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)"
+      },
+      {
+        "person": "bob-cain-1866",
+        "from": "bootle",
+        "to": "sheffield-united",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+      },
+      {
+        "person": "john-drummond-1865",
+        "from": "preston-north-end",
+        "to": "sheffield-united",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/John_Drummond_(footballer)"
+      }
+    ]
   },
   {
     "club": "birmingham-st-georges",
@@ -955,7 +1057,16 @@
       "harry-bailey-1865",
       "arthur-bennett-1865"
     ],
-    "notes": "Midland League 11th. FA Cup 1st qualifying round v Small Heath 3 Oct 1891: scorers Nuttall and 'Herrod' (https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1891-92-FA-Cup.pdf); Herrod = Bob Herrod (signed Sept 1891, Wikipedia), identity by name only. Played at Aylestone Road (Grace Road) before Filbert Street (Oct 1891). R-33: Midland League 1891-92 narrative names (Fosse v Derby Junction 12 Sep, v Loughborough 14 and 28 Nov 1891, scorers). Not a full XI; surname-only men (Mouel, Webb, Lord, Hufton, Johnson, Rowson) not added here. https://leicestershirefootballarchive.com/wp-content/uploads/2023/10/Midland-League-1891-2pub.pdf"
+    "notes": "Midland League 11th. FA Cup 1st qualifying round v Small Heath 3 Oct 1891: scorers Nuttall and 'Herrod' (https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1891-92-FA-Cup.pdf); Herrod = Bob Herrod (signed Sept 1891, Wikipedia), identity by name only. Played at Aylestone Road (Grace Road) before Filbert Street (Oct 1891). R-33: Midland League 1891-92 narrative names (Fosse v Derby Junction 12 Sep, v Loughborough 14 and 28 Nov 1891, scorers). Not a full XI; surname-only men (Mouel, Webb, Lord, Hufton, Johnson, Rowson) not added here. https://leicestershirefootballarchive.com/wp-content/uploads/2023/10/Midland-League-1891-2pub.pdf",
+    "moves": [
+      {
+        "person": "bob-herrod-1866",
+        "from": "doncaster-rovers",
+        "to": "leicester-fosse",
+        "date": "1891-09",
+        "source": "https://en.wikipedia.org/wiki/Bob_Herrod"
+      }
+    ]
   },
   {
     "club": "corinthians",
@@ -1098,7 +1209,16 @@
       "jimmy-massey-1869",
       "billy-bridgewater-1865"
     ],
-    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater; Jim Massey. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater; Jim Massey. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)",
+    "moves": [
+      {
+        "person": "billy-bridgewater-1865",
+        "from": "sheffield-united",
+        "to": "doncaster-rovers",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bridgewater"
+      }
+    ]
   },
   {
     "club": "lincoln-city",
@@ -1123,6 +1243,15 @@
       "charles-ambler-1868"
     ],
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Edmund Bee; Jack McBean; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-julian-1865; charlie-williams-1873; gavin-crawford-1865; charles-ambler-1868. Sources: https://en.wikipedia.org/wiki/Bill_Julian ; https://www.wikidata.org/wiki/Q2461222 ; https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873) ; https://www.wikidata.org/wiki/Q2658342 ; https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer) ; https://www.wikidata.org/wiki/Q2081016 ; https://en.wikipedia.org/wiki/Charles_Ambler_(footballer) ; https://www.wikidata.org/wiki/Q5075104",
-    "ground": "manor-ground-plumstead"
+    "ground": "manor-ground-plumstead",
+    "moves": [
+      {
+        "person": "gavin-crawford-1865",
+        "from": "sheffield-united",
+        "to": "royal-arsenal",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer)"
+      }
+    ]
   }
 ]

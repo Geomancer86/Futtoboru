@@ -20,7 +20,16 @@
       "tom-wylie-1865",
       "james-mcmillan-1869"
     ],
-    "notes": "1890-91 champions. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season. Gaps (no sourced birth): Daniel Kirkwood, William Campbell, Jack Elliott, Duncan McLean, Tom Wylie, Patrick Gordon, Hope Robertson, Alex Lochhead. Core ids alec-brady-1865 (b. 1870, Burnley 1888-89) and david-jardine-1867 (Bootle GK) are matched by name and nationality only (unverified). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/665/1890/Everton_Fc.html (only the players that page lists)."
+    "notes": "1890-91 champions. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season. Gaps (no sourced birth): Daniel Kirkwood, William Campbell, Jack Elliott, Duncan McLean, Tom Wylie, Patrick Gordon, Hope Robertson, Alex Lochhead. Core ids alec-brady-1865 (b. 1870, Burnley 1888-89) and david-jardine-1867 (Bootle GK) are matched by name and nationality only (unverified). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/665/1890/Everton_Fc.html (only the players that page lists).",
+    "moves": [
+      {
+        "person": "duncan-mclean-1868",
+        "from": "renton",
+        "to": "everton",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+      }
+    ]
   },
   {
     "club": "sunderland",
@@ -42,7 +51,30 @@
       "william-kirkley-1865",
       "john-spence-1865"
     ],
-    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865). R-385b: the 1890-91 season page squad table (16 men, Wikipedia, read 2026-12-03: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season) also names Will Gibson (will-gibson-1865, same man as the 1891-92 entry by name and club), William Kirkley (goalkeeper, 2 apps; william-kirkley-1865) and John Spence (wing half, 8 apps; placeholder birth). John Smith (inside right, 15 apps) not added (ambiguous ids). | PREP-DEDUPE3: removed james-gillespie-1865 (wrong listing for 1890-91: Sunderland Albion 1890-92, joined Sunderland in 1892). Source: https://en.wikipedia.org/wiki/James_Gillespie_(footballer)"
+    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865). R-385b: the 1890-91 season page squad table (16 men, Wikipedia, read 2026-12-03: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season) also names Will Gibson (will-gibson-1865, same man as the 1891-92 entry by name and club), William Kirkley (goalkeeper, 2 apps; william-kirkley-1865) and John Spence (wing half, 8 apps; placeholder birth). John Smith (inside right, 15 apps) not added (ambiguous ids). | PREP-DEDUPE3: removed james-gillespie-1865 (wrong listing for 1890-91: Sunderland Albion 1890-92, joined Sunderland in 1892). Source: https://en.wikipedia.org/wiki/James_Gillespie_(footballer)",
+    "moves": [
+      {
+        "person": "john-winning-murray-1865",
+        "from": "vale-of-leven",
+        "to": "sunderland",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      },
+      {
+        "person": "hughie-wilson-1869",
+        "from": "newmilns",
+        "to": "sunderland",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Hughie_Wilson"
+      },
+      {
+        "person": "ned-doig-1866",
+        "from": "blackburn-rovers",
+        "to": "sunderland",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Ned_Doig"
+      }
+    ]
   },
   {
     "club": "burnley",
@@ -85,7 +117,16 @@
       "george-haynes-1865",
       "albert-millard-1868"
     ],
-    "notes": "Only the goalscorers named on https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season who match core ids; the season page has no squad table. Gaps: Frank Dyer (core frank-dyer-1867 is a Bolton man, unresolved), Burns, Willie Groves, Roddy McLeod, Sammy Nicholls, Riley, Harry Gardiner, T. Perry. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Ezra Horton (1885-1891); George Haynes (1888-1891); Albert Millard (1888-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Albert_Millard, https://en.wikipedia.org/wiki/Ezra_Horton, https://en.wikipedia.org/wiki/George_Haynes_(footballer)."
+    "notes": "Only the goalscorers named on https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season who match core ids; the season page has no squad table. Gaps: Frank Dyer (core frank-dyer-1867 is a Bolton man, unresolved), Burns, Willie Groves, Roddy McLeod, Sammy Nicholls, Riley, Harry Gardiner, T. Perry. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Ezra Horton (1885-1891); George Haynes (1888-1891); Albert Millard (1888-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Albert_Millard, https://en.wikipedia.org/wiki/Ezra_Horton, https://en.wikipedia.org/wiki/George_Haynes_(footballer).",
+    "moves": [
+      {
+        "person": "roddy-mcleod-1865",
+        "from": "partick-thistle",
+        "to": "west-bromwich-albion",
+        "date": "1891-01",
+        "source": "https://en.wikipedia.org/wiki/Roddy_McLeod"
+      }
+    ]
   },
   {
     "club": "aston-villa",
@@ -131,7 +172,16 @@
       "george-bateman-1865",
       "willie-naughton-1870"
     ],
-    "notes": "Football Alliance champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season. Gaps: Ike Brookes, George Bateman, Jack Eccles, Davy Brodie, Davy Christie, Hughie Clifford, Hughie Phillips, Lewis Ballham, Billy Dunn, Willie Naughton, Wilmot Turner. core peter-coupar-1866 (Sunderland Albion in core) matched by name, unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1890/Stoke_Fc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Dunn; Lewis Ballham; Wally McReddie; Wilmot Turner. Sources: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players_(25%E2%80%9399_appearances) R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Davy Brodie (1889-1897); Davy Christie (1889-1894); Hughie Clifford (1890-1892); Hughie Phillips (1890-1891); Jack Eccles (1890-1900); George Bateman (1890-1892); Willie Naughton (1890-1895). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Davy_Brodie, https://en.wikipedia.org/wiki/Davy_Christie, https://en.wikipedia.org/wiki/George_Bateman, https://en.wikipedia.org/wiki/Hughie_Clifford, https://en.wikipedia.org/wiki/Hughie_Phillips, https://en.wikipedia.org/wiki/Jack_Eccles_(footballer), https://en.wikipedia.org/wiki/Willie_Naughton."
+    "notes": "Football Alliance champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season. Gaps: Ike Brookes, George Bateman, Jack Eccles, Davy Brodie, Davy Christie, Hughie Clifford, Hughie Phillips, Lewis Ballham, Billy Dunn, Willie Naughton, Wilmot Turner. core peter-coupar-1866 (Sunderland Albion in core) matched by name, unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1890/Stoke_Fc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Dunn; Lewis Ballham; Wally McReddie; Wilmot Turner. Sources: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players_(25%E2%80%9399_appearances) R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Davy Brodie (1889-1897); Davy Christie (1889-1894); Hughie Clifford (1890-1892); Hughie Phillips (1890-1891); Jack Eccles (1890-1900); George Bateman (1890-1892); Willie Naughton (1890-1895). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Davy_Brodie, https://en.wikipedia.org/wiki/Davy_Christie, https://en.wikipedia.org/wiki/George_Bateman, https://en.wikipedia.org/wiki/Hughie_Clifford, https://en.wikipedia.org/wiki/Hughie_Phillips, https://en.wikipedia.org/wiki/Jack_Eccles_(footballer), https://en.wikipedia.org/wiki/Willie_Naughton.",
+    "moves": [
+      {
+        "person": "willie-naughton-1870",
+        "from": "wishaw-thistle",
+        "to": "stoke",
+        "date": "1890-07",
+        "source": "https://en.wikipedia.org/wiki/Willie_Naughton"
+      }
+    ]
   },
   {
     "club": "blackburn-rovers",
@@ -198,7 +248,16 @@
       "charles-booth-1865",
       "jim-burleigh-1869"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1890/Wolverhampton_Wanderers.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/Jim_Burleigh."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1890/Wolverhampton_Wanderers.html (only the players that page lists). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/Jim_Burleigh.",
+    "moves": [
+      {
+        "person": "joe-davies-1864",
+        "from": "newton-heath",
+        "to": "wolverhampton-wanderers",
+        "date": "1890-08",
+        "source": "https://en.wikipedia.org/wiki/Joe_Davies_(footballer_born_1864)"
+      }
+    ]
   },
   {
     "club": "notts-county",
@@ -224,7 +283,23 @@
       "george-bakewell-1865",
       "albert-williamson-1864"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1890/Notts_County.html (only the players that page lists). Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Tom McLean (1888-1891); Harry Walkerdine (1889-1893); George Bakewell (1890-1891); Albert Williamson (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Albert_Williamson, https://en.wikipedia.org/wiki/George_Bakewell, https://en.wikipedia.org/wiki/Harry_Walkerdine, https://en.wikipedia.org/wiki/Tom_McLean_(Scottish_footballer)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1890/Notts_County.html (only the players that page lists). Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: Tom McLean (1888-1891); Harry Walkerdine (1889-1893); George Bakewell (1890-1891); Albert Williamson (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Albert_Williamson, https://en.wikipedia.org/wiki/George_Bakewell, https://en.wikipedia.org/wiki/Harry_Walkerdine, https://en.wikipedia.org/wiki/Tom_McLean_(Scottish_footballer).",
+    "moves": [
+      {
+        "person": "william-locker-1865",
+        "from": "derby-county",
+        "to": "notts-county",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/William_Locker"
+      },
+      {
+        "person": "archie-osborne-1869",
+        "from": "vale-of-leven",
+        "to": "notts-county",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Archie_Osborne"
+      }
+    ]
   },
   {
     "club": "crewe-alexandra",
@@ -268,7 +343,23 @@
       "billy-hendry-1865",
       "william-campbell-1865-3"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Hugh Gallacher 1890-92 (Q10551136, birth 1870-05-11 matches staged hugh-gallacher-1865); William McKennie 1890-91 (Q10551137, the item the staged William McKennie record cites); John Drummond 1890-91 (Q6230188, birth 1869-03-15 matches staged john-drummond-1865). Year spans only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Hendry (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hendry. R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: William Campbell (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/William_Campbell_(footballer)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Hugh Gallacher 1890-92 (Q10551136, birth 1870-05-11 matches staged hugh-gallacher-1865); William McKennie 1890-91 (Q10551137, the item the staged William McKennie record cites); John Drummond 1890-91 (Q6230188, birth 1869-03-15 matches staged john-drummond-1865). Year spans only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Hendry (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hendry. R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: William Campbell (1890-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/William_Campbell_(footballer).",
+    "moves": [
+      {
+        "person": "john-drummond-1865",
+        "from": "partick-thistle",
+        "to": "preston-north-end",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/John_Drummond_(footballer)"
+      },
+      {
+        "person": "hugh-gallacher-1865",
+        "from": "celtic",
+        "to": "preston-north-end",
+        "date": "1890-09",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+      }
+    ]
   },
   {
     "club": "derby-county",
@@ -446,7 +537,16 @@
       "james-gillespie-1865",
       "bob-roberts-1859"
     ],
-    "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling. ALL-00: John Rae (https://en.wikipedia.org/wiki/John_Rae_(footballer,_born_1862)), Peter McCracken (https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)), James Gillespie (https://en.wikipedia.org/wiki/James_Gillespie_(footballer)), Albion 1890-92 each per Wikipedia infoboxes; Bob Roberts, West Bromwich goalkeeper on Albion books 1890-91 (https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)). Only men a source places there."
+    "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling. ALL-00: John Rae (https://en.wikipedia.org/wiki/John_Rae_(footballer,_born_1862)), Peter McCracken (https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)), James Gillespie (https://en.wikipedia.org/wiki/James_Gillespie_(footballer)), Albion 1890-92 each per Wikipedia infoboxes; Bob Roberts, West Bromwich goalkeeper on Albion books 1890-91 (https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)). Only men a source places there.",
+    "moves": [
+      {
+        "person": "peter-mccracken-1865",
+        "from": "third-lanark",
+        "to": "sunderland-albion",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+      }
+    ]
   },
   {
     "club": "bootle",
@@ -456,7 +556,16 @@
       "william-hughes-1865",
       "andrew-watson-1856"
     ],
-    "notes": "Cain joined Bootle summer 1890 for one season (Wikipedia). Thin: source ceiling. R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892). Items: https://www.wikidata.org/wiki/Q2846767"
+    "notes": "Cain joined Bootle summer 1890 for one season (Wikipedia). Thin: source ceiling. R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892). Items: https://www.wikidata.org/wiki/Q2846767",
+    "moves": [
+      {
+        "person": "bob-cain-1866",
+        "from": "everton",
+        "to": "bootle",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+      }
+    ]
   },
   {
     "club": "walsall",
@@ -1160,10 +1269,20 @@
       "rab-howell-1865",
       "gavin-crawford-1865",
       "george-groves-1868",
-      "jack-hudson-1860"
+      "jack-hudson-1860",
+      "billy-bridgewater-1865"
     ],
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Edward Cross; Harry Lilley; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): arthur-watson-1865; michael-whitham-1867; rab-howell-1865; gavin-crawford-1865; george-groves-1868; jack-hudson-1860. Sources: https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931) ; https://www.wikidata.org/wiki/Q4800622 ; https://en.wikipedia.org/wiki/Michael_Whitham ; https://www.wikidata.org/wiki/Q6835327 ; https://en.wikipedia.org/wiki/Rab_Howell ; https://www.wikidata.org/wiki/Q3415975 ; https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer) ; https://www.wikidata.org/wiki/Q2081016 ; https://en.wikipedia.org/wiki/George_Groves_(footballer) ; https://www.wikidata.org/wiki/Q5539949 ; https://en.wikipedia.org/wiki/Jack_Hudson_(English_footballer) ; https://www.wikidata.org/wiki/Q6240244",
-    "ground": "bramall-lane"
+    "ground": "bramall-lane",
+    "moves": [
+      {
+        "person": "billy-bridgewater-1865",
+        "from": "rotherham-town",
+        "to": "sheffield-united",
+        "date": "1890-09",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bridgewater"
+      }
+    ]
   },
   {
     "club": "sheffield-wednesday",

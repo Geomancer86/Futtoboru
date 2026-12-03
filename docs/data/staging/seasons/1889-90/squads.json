@@ -43,7 +43,23 @@
       "willie-orr-1865",
       "james-weir-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "alex-latta-1867",
+        "from": "dumbarton-athletic",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Alex_Latta"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      }
+    ]
   },
   {
     "club": "west-bromwich-albion",
@@ -122,7 +138,16 @@
       "arthur-locker-1865",
       "james-logan-1865"
     ],
-    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "david-calderhead-1864",
+        "from": "queen-of-the-south-wanderers",
+        "to": "notts-county",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/David_Calderhead"
+      }
+    ]
   },
   {
     "club": "stoke",
@@ -250,7 +275,16 @@
       "tom-brandon-1867",
       "jimmy-douglas-1859"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only.",
+    "moves": [
+      {
+        "person": "ned-doig-1866",
+        "from": "arbroath",
+        "to": "blackburn-rovers",
+        "date": "1889-11",
+        "source": "https://en.wikipedia.org/wiki/Ned_Doig"
+      }
+    ]
   },
   {
     "club": "bolton-wanderers",
@@ -779,7 +813,16 @@
       "arthur-wharton-1865",
       "billy-bridgewater-1865"
     ],
-    "notes": "Only the men a source places there. Wharton: Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Bridgewater: professional from 1889, to Sheffield United Sept 1890 (https://en.wikipedia.org/wiki/Billy_Bridgewater). Midland League 3rd."
+    "notes": "Only the men a source places there. Wharton: Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Bridgewater: professional from 1889, to Sheffield United Sept 1890 (https://en.wikipedia.org/wiki/Billy_Bridgewater). Midland League 3rd.",
+    "moves": [
+      {
+        "person": "billy-bridgewater-1865",
+        "from": "doncaster-rovers",
+        "to": "rotherham-town",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bridgewater"
+      }
+    ]
   },
   {
     "club": "leicester-fosse",
