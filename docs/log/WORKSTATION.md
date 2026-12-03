@@ -766,3 +766,4 @@
 - 2026-12-03 · MERGE · R-296 @ 5d0d0256, folded; Marcelo duplicate merged · continental Europe 2014-18; validate 0 errors; branch deleted (D49). CLAIM R-300 Europe's other leagues + cup finals 2014-18.
 - 2026-12-03 · CLAIM · VIEW-FIREWORKS · FUT-03 E-06 fireworks at occasions only: ground openings + gala evenings after play (event hook + view)
 - 2026-12-03 · CLAIM · IQ-FIX · D31: GameDataTests.badPositionOrDribblingIsAnErrorAndTheSquadIsSkipped red on develop (everton squad null at :329)
+- 2026-12-03 · MERGE · IQ-FIX @ 8fb8a009 · D31: GameDataTests bad-dribbling test replaced every '"value": 18,' in squads.json, which also hit Everton's new footballIq entry (out of range -> squad skipped -> null). Now targets only archie-hunter-1859's dribbling. Test-only, one line. Branch deleted (D49).
