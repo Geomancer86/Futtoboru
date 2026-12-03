@@ -19,3 +19,13 @@ Validated: `python tools/data/staging.py validate --incoming R-276` -> 0 errors.
 1. Club pages for the clubs above (Highlanders, Zesco, Zanaco, Kabwe Warriors, Diables Noirs, Inter Club, AS Dragons, Saint Eloi Lupopo, Jomo Cosmos, Highlands Park, Hellenic, Coton Sport, Racing Bafoussam, Interclube, ASA, Inter de Luanda, Sodigraf, Vital'O) and Spanish/English histories.
 2. Champions Cup match pages 1971-98 for the XIs (none are printed on the season pages; look for per-match pages or club sites), CECAFA Clubs Cup, African Cup of Nations 1957-2002 squads for these countries.
 3. South African cups, NFL and NPSL tables and the 1959 founding (SAFA opposition), Uganda/Tanzania/Malawi/Mozambique leagues (not in this row).
+
+## Fold (R-276, 2026-12-02)
+- `incoming/R-276/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 803 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

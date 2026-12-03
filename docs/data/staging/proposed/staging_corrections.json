@@ -90704,5 +90704,125 @@
       "https://en.wikipedia.org/wiki/ASEC_Mimosas"
     ],
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "canon-yaounde",
+    "field": "notes",
+    "old": "R-196: Founded 11 November 1930 in Yaounde (page). Stade Ahmadou Ahidjo, capacity 42,500 as printed. Honours as printed: Elite One 1970, 1974, 1977, 1979, 1980; African Cup of Champions Clubs 1971, 1978, 1980; Cup Winners' Cup 1979. The page's text and honours list disagree on totals. Colours not named in the text.",
+    "new": "R-196: Founded 11 November 1930 in Yaounde (page). Stade Ahmadou Ahidjo, capacity 42,500 as printed. Honours as printed: Elite One 1970, 1974, 1977, 1979, 1980; African Cup of Champions Clubs 1971, 1978, 1980; Cup Winners' Cup 1979. The page's text and honours list disagree on totals. Colours not named in the text. R-276: Canon Sportif de Yaounde, founded 11 November 1930 (infobox; 'formed in 1930'), founders not named; nicknames Kpa-Kum and Mekok Me Ngonda; Stade Ahmadou Ahidjo (42,500, undated). Club page honours: Elite One 1970, 1974, 1977, 1979, 1980, 1982, 1985, 1986, 1991, 2002 (the Cameroon championship page lists 1970, 1974, 1977, 1979, 1982, 1985, 1991, 2002 with blanks in 1980 and 1986); Cameroon Cup 1957, 1967, 1973, 1975-78, 1983, 1986, 1993, 1995, 1999; African Cup of Champions Clubs 1971, 1978, 1980; African Cup Winners' Cup 1979, runners-up 1977, 1984, 2000. Tonnerre Kalara Club was a breakaway of Canon. Captain Theophile Abega and Jean-Paul Akono named; an undated spell without top-flight football for administrative instability.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Canon_Yaound%C3%A9"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "tonnerre-yaounde",
+    "field": "notes",
+    "old": "R-203: Infobox founded 1934 (page categories say 1974: sources conflict); Stade Omnisports Ahmadou Ahidjo, Yaounde, 42,500 as printed; won the first African Cup Winners' Cup in 1975 (5-1 on aggregate v Stella Club d'Adjame), lost the 1976 final to Shooting Stars; five Cameroon titles in 1981, 1983, 1984, 1987 and 1988 per the page. Colours not named in the text.",
+    "new": "R-203: Infobox founded 1934 (page categories say 1974: sources conflict); Stade Omnisports Ahmadou Ahidjo, Yaounde, 42,500 as printed; won the first African Cup Winners' Cup in 1975 (5-1 on aggregate v Stella Club d'Adjame), lost the 1976 final to Shooting Stars; five Cameroon titles in 1981, 1983, 1984, 1987 and 1988 per the page. Colours not named in the text. R-276: Tonnerre Kalara Club of Yaounde ('Kalara Boys'), founded 1934 (infobox; a category line says 1974, unresolved); Stade Ahmadou Ahidjo (42,500, undated). Cameroon league 1981, 1983, 1984, 1987, 1988; Cameroon Cup 1958, 1974, 1987, 1989, 1991; African Cup Winners' Cup winners 1975, finalists 1976; Champions Cup semi-final 1989; CAF Cup finalist 2002. Most prominent in the 1980s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tonnerre_Yaound%C3%A9"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "union-douala",
+    "field": "notes",
+    "old": "R-208: founded in 1958 in Douala; Stade de la Reunification (39,000 as printed); colours not named in the text; African Cup of Champions Clubs 1979 (shoot-out 5-3 v Hearts of Oak after 1-1 on aggregate) and Cup Winners' Cup 1981 (2-1 on aggregate v Stationery Stores); African Super Cup runners-up 1982; Cameroon champions 1969, 1976, 1978; Cameroon Cup 1980 among others.",
+    "new": "R-208: founded in 1958 in Douala; Stade de la Reunification (39,000 as printed); colours not named in the text; African Cup of Champions Clubs 1979 (shoot-out 5-3 v Hearts of Oak after 1-1 on aggregate) and Cup Winners' Cup 1981 (2-1 on aggregate v Stationery Stores); African Super Cup runners-up 1982; Cameroon champions 1969, 1976, 1978; Cameroon Cup 1980 among others. R-276: Union Sportive de Douala, founded 1958 (founders not named); Stade de la Reunification (39,000, current figure). League 1969, 1976, 1978, 1990; Cameroon Cup 1954 (as Jeunesse Bamileke, pre-independence), 1961, 1969, 1980, 1985, 1997; African Cup of Champions Clubs winners 1979, African Cup Winners' Cup winners 1981, African Super Cup finalist 1982. In 1998 it received a bye into the second round after one preliminary opponent was disqualified and another withdrew.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Union_Douala"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "nkana-red-devils",
+    "field": "notes",
+    "old": "R-223: Kitwe club (Scriveners Stadium, Kitwe, 1989). African Cup of Champions Clubs finalist 1990: beat Iwuanyanwu Nationale 2-0 on aggregate in the semi-final and lost the final to JS Kabylie on penalties (0-1 in Algiers on 30 November 1990, 1-0 at Independence Stadium, Lusaka, on 22 December, Bwalya 80' pen.; 3-5). 1989 semi-finalist, losing 3-5 on aggregate to MC Oran; 1986 semi-final 1-1 with Africa Sports (out on away goals).",
+    "new": "R-223: Kitwe club (Scriveners Stadium, Kitwe, 1989). African Cup of Champions Clubs finalist 1990: beat Iwuanyanwu Nationale 2-0 on aggregate in the semi-final and lost the final to JS Kabylie on penalties (0-1 in Algiers on 30 November 1990, 1-0 at Independence Stadium, Lusaka, on 22 December, Bwalya 80' pen.; 3-5). 1989 semi-finalist, losing 3-5 on aggregate to MC Oran; 1986 semi-final 1-1 with Africa Sports (out on away goals). R-276: Kitwe club, founded 1932 (infobox) or 'formed in 1935' in Wusakile township (history), unreconciled; first Rhokana United, then Nkana Red Devils; Nkana Stadium (10,000, current). Zambian league 1982, 1983, 1985, 1986, 1988, 1989, 1990, 1992, 1993, 1999, 2001 (11); Zambian Cup 1986, 1989, 1991-93, 2000; Challenge Cup 1964 and 1966 (as Rhokana United), 1992, 1993, 1998-2000; Champions Cup runners-up 1990 ('the only Zambian team to reach the final'), semi-finals 1983, 1986, 1989, 1991, 1994; 1993 'sextuple' called unique in Africa; Moses Simwala coached 1980-93; rival Power Dynamos (Kitwe Derby, El Kopala).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nkana_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "power-dynamos-fc",
+    "field": "notes",
+    "old": "R-228: Zambian club; African Cup Winners' Cup winners 1991.",
+    "new": "R-228: Zambian club; African Cup Winners' Cup winners 1991. R-276: Kitwe club founded 1971 (founders not named); Arthur Davies Stadium (12,000); nicknames Power 90, Aba Yellow. League 1984, 1991, 1994, 1997, 2000; Zambian Cup 1979, 1980, 1982, 1990, 1997, 2001; Challenge Cup 1990, 2001; African Cup Winners' Cup winners 1991 (first southern African club to win a continental trophy, as the page says) and finalists 1982; Rothmans International Cup 1983; Champions Cup quarter-final 1985. The page is tagged for citations and is inconsistent on 1998 and 2001 rounds.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Power_Dynamos_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "kaizer-chiefs",
+    "field": "notes",
+    "old": "R-245: Founded 7 January 1970 after Kaizer Motaung returned from the United States, where he played for the Atlanta Chiefs; name combines his first name and that club. Naturena, Johannesburg South. 12 league titles listed; first Premiership 2003-04; four trophies in four months in 2001-02 incl. the African Cup Winners' Cup; 2001 Ellis Park disaster killed 43; 2021 CAF Champions League final lost to Al Ahly. FNB Stadium infobox 94,797, stadium section 94,736.",
+    "new": "R-245: Founded 7 January 1970 after Kaizer Motaung returned from the United States, where he played for the Atlanta Chiefs; name combines his first name and that club. Naturena, Johannesburg South. 12 league titles listed; first Premiership 2003-04; four trophies in four months in 2001-02 incl. the African Cup Winners' Cup; 2001 Ellis Park disaster killed 43; 2021 CAF Champions League final lost to Al Ahly. FNB Stadium infobox 94,797, stadium section 94,736. R-276: Founded 7 January 1970 by Kaizer Motaung on his return from the Atlanta Chiefs (NASL), whence the name; played in 'no less than nine stadiums' before 2002; black and gold; FNB Stadium 94,797 (infobox). Titles to 2002 as printed: league 1974, 1977, 1979, 1981, 1984, 1989, 1991, 1992; knockout cup 1971, 1972, 1976, 1977, 1979, 1981, 1982, 1984, 1987, 1992, 2000; Carling Knockout 1983, 1984, 1986, 1988, 1989, 1997, 1998, 2001; Top Eight 1974, 1976, 1977, 1981, 1982, 1985, 1987, 1989, 1991, 1992, 1994, 2001; African Cup Winners' Cup 2001; CAF Super Cup runners-up 2002; 11 April 2001 crush at Ellis Park (43 fans died) in the Soweto derby v Orlando Pirates; CAF Club of the Year April 2002.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaizer_Chiefs_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "orlando-pirates",
+    "field": "notes",
+    "old": "R-237: Soweto club; African Cup of Champions Clubs winners 1995 (R-237). Ground printed as Orlando Amstel Arena (37,313 in the infobox) while the text says Orlando Stadium.",
+    "new": "R-237: Soweto club; African Cup of Champions Clubs winners 1995 (R-237). Ground printed as Orlando Amstel Arena (37,313 in the infobox) while the text says Orlando Stadium. R-276: Soweto club; infobox founded 1937 as Orlando Boys Club, co-founded by James Mpanza, while the Early years section says the original club was formed in 1934 by teenagers at the Orlando Boys Club and credits Andries Mkhwanazi ('Pele Pele') with the football club's formation in 1937; Bethuel Mokgosinyane, first president, bought the first kit in 1940; Andrew Bassie suggested the name Orlando Pirates; first Soweto derby v Kaizer Chiefs 24 January 1971. Titles to 2002 as printed: NPSL 1971, 1973, 1975, 1976; NSL 1994; Premiership 2000-01; knockout cup 1973, 1974, 1975, 1980, 1988, 1996; Top Eight 1972, 1973, 1978, 1983, 1993, 1996, 2000; African Cup of Champions Clubs 1995 (v ASEC Mimosas; the page says fans claim the first southern African club to win it), CAF Super Cup 1996, Afro-Asian Club Championship runners-up 1996; Cup Winners' Cup semi-final 1999; record win 9-1 v Olympics FC (Bob Save Super Bowl, 7 March 1999). Orlando Amstel Arena 37,313 is the current figure. The page does not mention the 11 April 2001 Ellis Park disaster.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "mamelodi-sundowns",
+    "field": "notes",
+    "old": "R-245: Origins with young people of Marabastad, north-west of Pretoria's centre, in the early 1960s as Marabastad Sundowns (named after an amateur club of the 1940s); sold in 1969 by Ingle Singh to Dr Bonny Sebotsane and Dr Motsiri Itsweng and moved to Mamelodi; officially established and renamed Mamelodi Sundowns in 1970.",
+    "new": "R-245: Origins with young people of Marabastad, north-west of Pretoria's centre, in the early 1960s as Marabastad Sundowns (named after an amateur club of the 1940s); sold in 1969 by Ingle Singh to Dr Bonny Sebotsane and Dr Motsiri Itsweng and moved to Mamelodi; officially established and renamed Mamelodi Sundowns in 1970. R-276: Formed in the early 1960s in Marabastad (Pretoria) by local youngsters including Frank 'ABC' Motsepe, Roy Fischer, Ingle Singh and Bernard Hartze as Marabastad Sundowns, after a 1940s amateur club of that name; in 1969 Ingle 'Jinx' Singh sold it to Dr Bonny Sebotsane and Dr Motsiri Itsweng, it moved to Mamelodi and was officially established as Mamelodi Sundowns in 1970; mid-1980s kit like Brazil's, nickname 'the Brazilians'; Zola Mahobe took over in 1985; Standard Bank repossessed the club from Mahobe after his fraud conviction in 1988 and the Tsichlas family and Krok brothers bought it. League 1988, 1989-90, 1992-93, 1997-98, 1998-99, 1999-2000; Mainstay/Nedbank Cup 1986 (1-0 v Jomo Cosmos at Ellis Park) and 1998; Carling Knockout 1990 and 1999; MTN 8 1988, 1990; 1990 treble; first continental appearance 1994 (lost to AS Vita Club in the second round); 2001 CAF Champions League final lost 4-1 on aggregate to Al Ahly after beating Petro Atletico in the semi-final. Loftus Versfeld 51,762 (undated).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mamelodi_Sundowns_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "as-vita-club",
+    "field": "notes",
+    "old": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text. R-195: founded 1 January 1935 in Kinshasa by Honore Essabe (rue Usoke 73) as Renaissance; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; African Cup of Champions Clubs 1973; league titles 1970 to 1973 and Coupe du Congo 1971 to 1973; home Stade Tata Raphael (60,000 on the page). Supplied eight men to the Zaire squad of 1974.",
+    "new": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text. R-195: founded 1 January 1935 in Kinshasa by Honore Essabe (rue Usoke 73) as Renaissance; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; African Cup of Champions Clubs 1973; league titles 1970 to 1973 and Coupe du Congo 1971 to 1973; home Stade Tata Raphael (60,000 on the page). Supplied eight men to the Zaire squad of 1974. R-276: Kinshasa club founded 1935 by Honore Essabe as Renaissance at 73 rue Usoke; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; omnisports club from 17 December 1976; Stade Tata Raphael (60,000, undated). African Cup of Champions Clubs 1973; finalist 1981; semi-final 1978; Cup Winners' Cup semi-final 1976. Linafoot 1970-73, 1975, 1977, 1980, 1988, 1993, 1997; Coupe du Congo 1971-73, 1975, 1977, 1981-83, 2001 (the competition pages differ on some years).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Vita_Club"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "dc-motema-pembe",
+    "field": "notes",
+    "old": "R-228: Kinshasa club; African Cup Winners' Cup winners 1994 (first title in the competition as printed).",
+    "new": "R-228: Kinshasa club; African Cup Winners' Cup winners 1994 (first title in the competition as printed). R-276: Kinshasa club founded 22 February 1936 by Rev. Father Raphael de la Kethulle de Ryhove, a Scheutist missionary, with players from the Sainte-Anne college (the intro calls it Falcon Daring, the history Daring de Bruxelles); red and yellow from 1936; CS Imana from 1949 (green and white assigned in the mid-1950s), Daring Club Motema Pembe from 1985; Stade Tata Raphael (60,000, undated), formerly Roi Baudouin Stadium (Daring beat Dragons 9-1). Linafoot 1963, 1964, 1974, 1978, 1989, 1994, 1996, 1998, 1999; Coupe du Congo 1964, 1974, 1978, 1984, 1985, 1990, 1991, 1993, 1994 (the competition pages list 1987, 1989, 1991, 1996, 2003); African Cup Winners' Cup 1994 (v Kenya Breweries), then lost the CAF Super Cup to Esperance; 1957: nine CS Imana players in the national tour of Belgium; 1965 first Congolese club in continental football (0-1 in Douala, 1-1 at home v Oryx Douala). The page's 1955 and 1956 national championships conflict with the Linafoot list.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DC_Motema_Pembe"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "power-dynamos-fc",
+    "field": "founded",
+    "new": 1971,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Power_Dynamos_F.C."
+    ],
+    "applied": true
   }
 ]
