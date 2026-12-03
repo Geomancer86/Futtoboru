@@ -109,6 +109,16 @@ public final class MatchManCounts {
         return sum;
     }
 
+    /** True when some man has a count of a {@code type} event (as its actor or its other man). */
+    public boolean has(MatchEventType type) {
+        for (long k : counts.keySet()) {
+            if ((k / 4096 / 2) % 64 == type.code()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** True when no man has a count. */
     public boolean isEmpty() {
         return counts.isEmpty();

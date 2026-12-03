@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -15,14 +16,18 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.report.MatchFacts;
 import com.rndmodgames.futtoboru.engine.report.MatchManCounts;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.PlayerMatchStats;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.simulation.MatchSimulator;
@@ -30,6 +35,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.futtoboru.tables.player.PlayerDetailData;
 
 /**
  * ECS-SAVE: an ECS match's event log in the save. It stays whole through its season and while it can be watched
@@ -56,7 +62,7 @@ class EcsLogPruningTests extends BaseTest {
             Match m = world.leagueMatch(world.club(2 * i), world.club(2 * i + 1));
             assertTrue(new MatchSimulator(application, RandomSource.seeded(1888 + i)).simulateMatch(m));
             assertNotNull(m.getEventLog(), "played on the ECS engine");
-            for (com.rndmodgames.futtoboru.data.Club c : List.of(world.club(2 * i), world.club(2 * i + 1))) {
+            for (Club c : List.of(world.club(2 * i), world.club(2 * i + 1))) {
                 c.getScheduledMatches().remove(m); // filed as the day's play files it
                 c.getPlayedMatches().add(m);
             }
@@ -158,6 +164,66 @@ class EcsLogPruningTests extends BaseTest {
                 .filter(x -> m.getId().equals(x.getId())).findFirst().orElseThrow();
         assertTrue(again.getEventLog().length() < whole.length(), "saved compacted");
         assertEquals(before, read(loaded.getGame(), again));
+    }
+
+    @Test
+    void anOldMatchGivesEveryMansCountsAndSeasonTotalsAsBeforeAlsoAfterLoading() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        for (Club c : world.clubs) {
+            for (Player p : c.getPlayers()) {
+                p.setId(p.getPerson().getId()); // the sheets name the men by these ids
+            }
+        }
+        List<Match> played = playEcs(world, 2);
+        String before = men(world.game, played);
+        assertTrue(before.contains("kept true"), before);
+        assertTrue(before.contains("player_season_count_line"), "the season totals are read: " + before);
+
+        SavePruning.Result r = SavePruning.prune(world.game, TWO_SEASONS_ON);
+        assertEquals(2, r.eventLogs());
+        for (Match m : played) {
+            assertEquals(0, MatchEventLog.decode(m.getEventLog()).count(MatchEventType.PASS), "the log was cut");
+        }
+        assertEquals(before, men(world.game, played), "STAT-01's counts read the same from the stored counts");
+
+        world.game.setGameDate(TWO_SEASONS_ON);
+        LoadResult loaded = SaveCodec.decode(SaveCodec.encode(world.game, "ECS-SAVE", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        assertNotNull(loaded.getGame(), String.valueOf(loaded.getMessage()));
+        List<Match> again = new ArrayList<>();
+        for (Match m : played) {
+            again.add(loaded.getGame().getClubById(m.getHomeClubId()).getPlayedMatches().stream()
+                    .filter(x -> m.getId().equals(x.getId())).findFirst().orElseThrow());
+        }
+        assertEquals(before, men(loaded.getGame(), again), "and after a save and load");
+    }
+
+    /** Every man's {@link PlayerMatchStats} of each match, and each man's season totals and "On the count:" line. */
+    private static String men(SaveGame game, List<Match> matches) {
+        StringBuilder sb = new StringBuilder();
+        LocalDate today = LocalDate.of(1888, 12, 1); // the matches' football season
+        for (Match m : matches) {
+            PlayerMatchStats s = PlayerMatchStats.of(m);
+            assertNotNull(s);
+            sb.append(m.getId()).append(" kept ").append(s.passesKept()).append(' ').append(s.shown()).append('\n');
+            for (int i = 0; i < 2 * TeamShape.SLOTS; i++) {
+                for (PlayerMatchStats.Count c : PlayerMatchStats.Count.values()) {
+                    sb.append(s.count(i, c)).append(',');
+                }
+                sb.append('\n');
+            }
+            for (Long clubId : List.of(m.getHomeClubId(), m.getAwayClubId())) {
+                Club club = game.getClubById(clubId);
+                for (Player p : club.getPlayers()) {
+                    PlayerMatchStats.Season season = PlayerMatchStats.season(club, p.getId(), today);
+                    sb.append(p.getId()).append(": ").append(season.matches).append(' ').append(season.passesKept());
+                    for (PlayerMatchStats.Count c : PlayerMatchStats.Count.values()) {
+                        sb.append(' ').append(season.count(c));
+                    }
+                    sb.append(" | ").append(PlayerDetailData.seasonCountText(club, p, today, k -> k)).append('\n');
+                }
+            }
+        }
+        return sb.toString();
     }
 
     /** What every reader of an old match sees: facts, stats, ratings, injuries, penalties, scorers, minutes. */
