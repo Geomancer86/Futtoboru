@@ -170,4 +170,45 @@ class GroundPitchesTest {
         assertNotEquals(slope.style().slopeFallM(), 0.0);
         assertFalse(java.util.Arrays.equals(noSlope.rgb, withSlope.rgb), "slope bands change the picture");
     }
+
+    /** D31: a bounce at a sim corner is thrown up at the drawn corner on a non-default pitch (VfxEventPass maps it). */
+    @Test
+    void aContactAtASimCornerDrawsAtTheDrawnCorner() {
+        MatchWorld w = new MatchWorld(new PhysicsParams(), new UniformPitch(Surface.DRY, 0),
+                RandomSource.seeded(1888L).fork("match:pitchmap-vfx"));
+        com.rndmodgames.futtoboru.match.ecs.ball.BallComponent ball =
+                com.rndmodgames.futtoboru.match.ecs.ball.BallComponent.atRest(0, 0, w.params().ballDryMassKg);
+        w.spawn(SpawnRole.BALL).add(ball);
+        ViewFrame frame = new ViewFrame(GraphicsQuality.load());
+        PitchGeometry sim = new PitchGeometry(PitchParams.defaults1888());
+        PitchGeometry drawn = new PitchGeometry(PitchParams.laws1888(125, 60));
+        frame.setSimPitch(sim);
+        frame.setPitch(drawn, PitchArt.Style.of1888(), 1);
+        InterpolationPass pass = w.addDrawPass(new InterpolationPass(w, new BallPose()).mapInto(frame));
+        VfxEventPass events = w.addDrawPass(new VfxEventPass(frame, pass));
+        w.tick();
+        frame.begin(1.0 / 60, 1.0, w.tickCount());
+        pass.draw(frame);
+        events.draw(frame); // the first look sets the contact counter
+        ball.contactX = sim.halfLength();
+        ball.contactY = -sim.halfWidth();
+        ball.vx = 6;
+        ball.vz = 4;
+        ball.groundContacts++;
+        w.tick();
+        frame.begin(1.0 / 60, 1.0, w.tickCount());
+        pass.draw(frame);
+        events.draw(frame);
+        VfxEvents queue = frame.vfx();
+        boolean found = false;
+        for (int k = 0; k < queue.size(); k++) {
+            int slot = queue.slot(k);
+            if (queue.event(slot) == VfxCatalog.Event.BOUNCE) {
+                found = true;
+                assertEquals((float) drawn.halfLength(), queue.x(slot), 1e-3, "the drawn goal line");
+                assertEquals((float) -drawn.halfWidth(), queue.y(slot), 1e-3, "the drawn touchline");
+            }
+        }
+        assertTrue(found, "the landing threw up a bounce");
+    }
 }
