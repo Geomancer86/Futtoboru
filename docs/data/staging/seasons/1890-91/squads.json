@@ -522,14 +522,13 @@
       "james-mclaren-1865",
       "john-madden-1865",
       "peter-dowds-1871",
-      "willie-groves-1865",
       "michael-dunbar-1865",
       "bernard-crossan-1865",
       "patrick-gallacher-1865",
       "james-boyle-1865",
       "john-campbell-1872"
     ],
-    "notes": "3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html."
+    "notes": "3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html. | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1890-91: at West Bromwich Albion 1890-93 (Celtic to 1890)). Source: https://en.wikipedia.org/wiki/Willie_Groves"
   },
   {
     "club": "third-lanark",
@@ -720,17 +719,14 @@
     "club": "shrewsbury-town",
     "ground": "amblers-field-shrewsbury",
     "players": [
-      "albert-davies-1865",
-      "jack-bowdler-1869"
+      "albert-davies-1865"
     ],
-    "notes": "Partial: Shrewsbury Town men in the Wales line-ups of 7 February and 21 March 1891 (archive ids 37, 39). Welsh Cup winners 1890-91. Not a full squad."
+    "notes": "Partial: Shrewsbury Town men in the Wales line-ups of 7 February and 21 March 1891 (archive ids 37, 39). Welsh Cup winners 1890-91. Not a full squad. | PREP-DEDUPE2: removed jack-bowdler-1869 (wrong listing for 1890-91: at Wolverhampton Wanderers 1890-92). Source: https://en.wikipedia.org/wiki/Jack_Bowdler"
   },
   {
     "club": "oswestry",
-    "players": [
-      "seth-powell-1862"
-    ],
-    "notes": "Partial: Seth Powell listed at Oswestry for Wales v England 7 March 1891 and v Scotland 21 March 1891 (archive ids 38, 39)."
+    "players": [],
+    "notes": "Partial: Seth Powell listed at Oswestry for Wales v England 7 March 1891 and v Scotland 21 March 1891 (archive ids 38, 39). | PREP-DEDUPE2: removed seth-powell-1862 (wrong listing for 1890-91: at West Bromwich Albion from late 1889-90 for two years). Source: https://en.wikipedia.org/wiki/Seth_Powell"
   },
   {
     "club": "ruthin",
@@ -799,14 +795,16 @@
     "players": [
       "gh-cotterill-1868"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source).",
+    "amateurDual": true
   },
   {
     "club": "old-westminsters",
     "players": [
       "william-moon-1868"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source).",
+    "amateurDual": true
   },
   {
     "club": "rhos",
@@ -820,7 +818,8 @@
     "players": [
       "george-brann-1865"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source).",
+    "amateurDual": true
   },
   {
     "club": "birmingham-st-georges",

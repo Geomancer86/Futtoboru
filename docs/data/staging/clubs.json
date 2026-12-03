@@ -2792,7 +2792,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Corinthian_F.C."
     ],
-    "notes": "Founded in London on 28 September 1882 by Nicholas Lane Jackson, assistant secretary of the FA, to gather the best amateurs (first proposed name 'the Wednesday Club'). Strictly amateur: its constitution barred it from any challenge cup or prize, so it played NO league and NO cup (not the FA Cup until 1922-23), only friendlies and charity matches, and avoided Saturdays so men could turn out for their own clubs. Most England caps of the 1880s went to Corinthians (29 cap appearances in the 1888-92 Home Championship XIs read here). No fixed ground in 1888-92 (Queen's Club, the Oval and Crystal Palace are named later by the page). Origin 'old-boys' is an interpretation (public-school and university men)."
+    "notes": "Founded in London on 28 September 1882 by Nicholas Lane Jackson, assistant secretary of the FA, to gather the best amateurs (first proposed name 'the Wednesday Club'). Strictly amateur: its constitution barred it from any challenge cup or prize, so it played NO league and NO cup (not the FA Cup until 1922-23), only friendlies and charity matches, and avoided Saturdays so men could turn out for their own clubs. Most England caps of the 1880s went to Corinthians (29 cap appearances in the 1888-92 Home Championship XIs read here). No fixed ground in 1888-92 (Queen's Club, the Oval and Crystal Palace are named later by the page). Origin 'old-boys' is an interpretation (public-school and university men). | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources.",
+    "amateurDual": true
   },
   {
     "id": "old-etonians",
@@ -2804,7 +2805,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Etonians_F.C."
     ],
-    "notes": "Old boys of Eton College; founding date disputed (c. 1865; the club says officially 1871, active from 1863). FA Cup winners 1879 and 1882 (the last amateur 'true blue' winners), runners-up 1875, 1876, 1881, 1883. Last main-round Cup tie 1887-88 (0-6 at Forest); qualifying rounds to 1892-93; FA Amateur Cup from 1893-94. No permanent home in the 1860s (Battersea Park); Cup home games at the Kennington Oval. Supplied Arthur Dunn and R. C. Gosling to England in 1892."
+    "notes": "Old boys of Eton College; founding date disputed (c. 1865; the club says officially 1871, active from 1863). FA Cup winners 1879 and 1882 (the last amateur 'true blue' winners), runners-up 1875, 1876, 1881, 1883. Last main-round Cup tie 1887-88 (0-6 at Forest); qualifying rounds to 1892-93; FA Amateur Cup from 1893-94. No permanent home in the 1860s (Battersea Park); Cup home games at the Kennington Oval. Supplied Arthur Dunn and R. C. Gosling to England in 1892. | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources.",
+    "amateurDual": true
   },
   {
     "id": "oxford-university",
@@ -2816,7 +2818,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
     ],
-    "notes": "Formed 9 November 1871. FA Cup winners 1874 (2-0 v Royal Engineers), runners-up 1873, 1877, 1880 (last Cup year). Plays the annual Varsity match v Cambridge from 30 March 1874. Ground in 1888-92 not stated (Iffley Road only from 1921, shared with the rugby club). Amateur students; origin 'other' (university). Supplied England men (Currey, Jackson, Wilkinson, Hammond, Wreford-Brown) to the 1889-91 XIs."
+    "notes": "Formed 9 November 1871. FA Cup winners 1874 (2-0 v Royal Engineers), runners-up 1873, 1877, 1880 (last Cup year). Plays the annual Varsity match v Cambridge from 30 March 1874. Ground in 1888-92 not stated (Iffley Road only from 1921, shared with the rugby club). Amateur students; origin 'other' (university). Supplied England men (Currey, Jackson, Wilkinson, Hammond, Wreford-Brown) to the 1889-91 XIs. | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources.",
+    "amateurDual": true
   },
   {
     "id": "cambridge-university",
@@ -2828,7 +2831,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cambridge_University_A.F.C."
     ],
-    "notes": "Founding date uncertain between 1856 and 1866 (the 2006 FA plaque marks 1856). First Varsity match v Oxford 30 March 1874 (lost 0-1), then dominated Oxford to 1900. Grange Road bought with the rugby club in 1895 for 4,300 pounds; its 1888-92 ground is not stated. Amateur students. Supplied Henfrey and Cotterill to England in 1891."
+    "notes": "Founding date uncertain between 1856 and 1866 (the 2006 FA plaque marks 1856). First Varsity match v Oxford 30 March 1874 (lost 0-1), then dominated Oxford to 1900. Grange Road bought with the rugby club in 1895 for 4,300 pounds; its 1888-92 ground is not stated. Amateur students. Supplied Henfrey and Cotterill to England in 1891. | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources.",
+    "amateurDual": true
   },
   {
     "id": "kilmarnock",

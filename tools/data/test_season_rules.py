@@ -79,6 +79,20 @@ def test_double_squad_men_and_sourced_moves():
     assert rep.errors == []
 
 
+def test_amateur_dual_club_is_not_a_double_squad():
+    squads = [{"club": "league-fc", "players": ["x", "y", "w"]}, {"club": "corinthians", "players": ["x", "z"]},
+              {"club": "old-boys", "amateurDual": True, "players": ["x", "z"]},
+              {"club": "other-fc", "players": ["y"]}]
+    # only old-boys is marked (on its squad): z (corinthians + old-boys) is fine, x (league + corinthians) is not
+    assert set(sr.double_squad_men(squads)) == {"x", "y"}
+    # club-level mark (from clubs.json) too: x = league + two amateur clubs is era-true; y has two unmarked clubs
+    assert set(sr.double_squad_men(squads, {"corinthians"})) == {"y"}
+    rep = Rep()
+    sr.check_season_packs(rep, {}, [], {"1889-90": squads}, [], [], [], strict_dupes=True, dual_clubs={"corinthians"})
+    assert [e for e in rep.errors if "`x`" in e or "`z`" in e] == []
+    assert any("`y`" in e for e in rep.errors)
+
+
 # ------------------------------------------------------------------------------------------------ on a pack copy
 @pytest.fixture
 def pack(tmp_path):

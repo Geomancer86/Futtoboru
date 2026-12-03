@@ -236,7 +236,9 @@ SPECS = {
              "notes": ("str", False),
              # H-05: identity facts (the prose is in text/<lang>/history.json)
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
-             "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False)},
+             "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False),
+             # amateur touring / old-boys / university side whose men also hold a League or Alliance place (squad rule 9)
+             "amateurDual": ("bool", False)},
     # period: true = sourced as used at the time (the game shows only these in-season), false = a later name
     "nickname": {"name": ("str", True), "from": ("int", False), "to": ("int", False), "period": ("bool", False),
                  "sources": ("strs", True)},
@@ -307,6 +309,9 @@ SPECS = {
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
               "moves": ("list:squad_move", False),
+              # PREP-DEDUPE2: this club is an amateur touring/old-boys/university side whose men also hold a League or
+              # Alliance place (set on the club record where it is staged, here where the club is still core-only)
+              "amateurDual": ("bool", False),
               # E-01, keyed by a person id of `players`: this season's position, and a sourced dribbling value
               "positions": ("map:squad_position", False), "dribbling": ("map:squad_dribbling", False),
               # H-05: the club's fans' tier (0-5) of a player at the start of the season; missing = derived default

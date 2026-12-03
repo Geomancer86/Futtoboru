@@ -209,7 +209,8 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
 
     # open conflicts: a man in two squads without a sourced move; pending dedupe pairs on this season's men
     sqs = [s for s in squads if isinstance(s, dict)]
-    dup = {p: c for p, c in season_rules.double_squad_men(sqs).items() if p.lower() not in season_rules.covered_moves(sqs)}
+    dual = {c.get("id") for c in _json(staging / "clubs.json", []) + _json(core / "clubs.json", []) if isinstance(c, dict) and c.get("amateurDual")}
+    dup = {p: c for p, c in season_rules.double_squad_men(sqs, dual).items() if p.lower() not in season_rules.covered_moves(sqs)}
     rep["double_squad"] = len(dup)
     men_all = {m for s in sqs for m in s.get("players") or []}
     pend = [d for d in _json(staging / "proposed" / "dedupe.json", [])
