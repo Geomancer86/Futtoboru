@@ -69,6 +69,11 @@ public final class GameFormat {
         locale = bundleLocale == null ? Locale.US : localeOf(bundleLocale.toString());
     }
 
+    /** MOD-01: a language pack's own locale (its {@code language.json} "locale" tag), used as it is. */
+    static void setLocale(Locale exact) {
+        locale = exact == null ? Locale.US : exact;
+    }
+
     /**
      * The {@link Locale} of a game language id: {@code en_US}, {@code en_UK}, {@code sp_SP}, {@code sp_LA} (any case,
      * as the preferences and the bundle loader spell them); an unknown id is English (US).
