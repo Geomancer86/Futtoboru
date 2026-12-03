@@ -1,0 +1,374 @@
+{
+  "club": {
+    "dalian-yingbo": {
+      "hook": "A Dalian club founded in 2021 that won the 2026 Chinese Super League.",
+      "history": [
+        "Dalian Yingbo was founded on 24 December 2021 as Dalian Duxing by former Dalian Shide players; it was Dalian Zhixing from 2023 and took its present name on 29 January 2024 after new owners bought the club.",
+        "It rose from the Chinese Champions League play-offs in 2022 through League Two (runners-up 2023) and League One (runners-up 2024), and won the Chinese Super League in 2026; it plays at the Dalian Suoyuwan Football Stadium (63,677)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalian_Yingbo_F.C."
+      ]
+    },
+    "cavalry-fc": {
+      "hook": "A Calgary club of the Canadian Premier League, champions in 2024 and 2026.",
+      "history": [
+        "Cavalry FC was announced on 5 May 2018 as the second club to join the Canadian Premier League and plays at ATCO Field (6,000).",
+        "It won the CPL Shield in 2019, 2023 and 2026 and the league title in 2024 and 2026, the second after a 3-2 final against Atletico Ottawa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cavalry_FC"
+      ]
+    },
+    "forge-fc": {
+      "hook": "A Hamilton club of the Canadian Premier League, four times league champion and 2026 Canadian Championship winner.",
+      "history": [
+        "Forge FC joined the Canadian Premier League in 2017-18 and plays at Hamilton Stadium (23,218), opened in 2014 as Tim Hortons Field.",
+        "It won the league in 2019, 2020, 2022 and 2023, the CPL Shield in 2021, 2024 and 2025, and in 2026 became the first CPL side to win the Canadian Championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forge_FC"
+      ]
+    },
+    "sacramento-republic-fc": {
+      "hook": "A Sacramento club that won the USL Championship in 2014 and 2026.",
+      "history": [
+        "Sacramento Republic FC was founded in 2012 by Warren Smith and Joe Wagoner, began play in 2014 and won the USL title in its first season; it plays at Heart Health Park (11,569), first called Bonney Field.",
+        "It lost the 2022 U.S. Open Cup final to Orlando City and won the 2026 USL Championship, beating Louisville City on penalties after a 1-1 draw."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sacramento_Republic_FC"
+      ]
+    },
+    "st-louis-city-sc": {
+      "hook": "An MLS club of St. Louis that began play in 2023 and won the 2026 U.S. Open Cup.",
+      "history": [
+        "St. Louis City SC was approved as the 28th MLS franchise on 20 August 2019 and plays at Energizer Park (22,423).",
+        "It opened with a 3-2 win over Austin FC in 2023, finished first in the Western Conference that year and won the U.S. Open Cup in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Louis_City_SC"
+      ]
+    },
+    "buriram-united": {
+      "hook": "A Buriram club that has won Thai League 1 nine times, the latest in 2025-26.",
+      "history": [
+        "Buriram United began in 1970 as the club of the Provincial Electricity Authority, played in Ayutthaya from 2008, and moved to Buriram after Newin Chidchob took over in 2009; it has carried its present name since 2012.",
+        "It plays at the Chang Arena (32,600), opened in 2011, and won the ASEAN Club Championship in 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buriram_United_F.C."
+      ]
+    },
+    "incheon-united": {
+      "hook": "A South Korean club of Incheon founded in 2003, K League 2 winners in 2025.",
+      "history": [
+        "Incheon United was founded in 2003 as Incheon FC, partly because of the stadium built for the 2002 World Cup, and took its present name the same year; it plays at the Incheon Football Stadium (20,891).",
+        "It lost the 2005 championship final to Ulsan, was relegated for the first time in 2024 and won the K League 2 in 2025 to return to the top flight."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Incheon_United_FC"
+      ]
+    },
+    "fc-anyang": {
+      "hook": "A citizen club of Anyang founded in 2013 that won the K League 2 in 2024.",
+      "history": [
+        "After the LG Cheetahs left Anyang for Seoul in 2004, the city council passed an ordinance in October 2012 and FC Anyang was founded on 2 February 2013; it plays at the Anyang Sports Complex (17,143).",
+        "It won the K League 2 in 2024 and reached the K League 1 for the first time."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Anyang"
+      ]
+    },
+    "bucheon-fc-1995": {
+      "hook": "A Bucheon club founded by fans in 2007 that reached the K League 1 in 2025.",
+      "history": [
+        "Fans began the club after Bucheon SK moved to Jeju in 2006; it was named Bucheon FC 1995 in October 2007, founded on 1 December and went professional in December 2012.",
+        "It plays at Bucheon Stadium (34,456) and won its first promotion to the K League 1 in 2025 by beating Suwon FC in the play-offs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bucheon_FC_1995"
+      ]
+    },
+    "gwangju-fc": {
+      "hook": "A citizen club of Gwangju founded in 2010, second-division winners in 2019 and 2022.",
+      "history": [
+        "Gwangju FC was established in late 2010 as the K League's 16th club and plays at the Gwangju World Cup Stadium (40,245); it was relegated after 2012 and returned to the top flight in 2015.",
+        "It won the second division in 2019 and 2022, finished third in the K League 1 in 2023, reached the AFC Champions League quarter-finals in 2024-25 and lost the 2025 Korea Cup final to Jeonbuk Hyundai Motors."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gwangju_FC"
+      ]
+    },
+    "chengdu-rongcheng": {
+      "hook": "A Chengdu club founded in 2018 that finished third in the Chinese Super League in 2024.",
+      "history": [
+        "Chengdu Rongcheng was founded on 20 March 2018 as Chengdu Better City on the remains of Chengdu Qbao and took its present name on 15 January 2021.",
+        "It reached the Chinese Super League in 2022, moved to the Phoenix Hill Football Stadium (50,695) in December 2022 and played in the AFC Champions League Elite in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chengdu_Rongcheng_F.C."
+      ]
+    },
+    "yunnan-yukun": {
+      "hook": "A club of Yuxi in Yunnan founded in 2021 that won China League One in 2024.",
+      "history": [
+        "Yunnan Yukun was founded on 31 July 2021 as Yunnan Yukun Steel, was Yuxi Yukun Steel in 2022 when it won the CMCL, and took its present name in 2023.",
+        "It was admitted to China League One in 2024, won it that year and plays at the Yuxi Plateau Sports Center Stadium (30,300)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yunnan_Yukun_F.C."
+      ]
+    },
+    "qingdao-west-coast": {
+      "hook": "A Qingdao club founded in 2007 as a company team that reached the Chinese Super League in 2024.",
+      "history": [
+        "Qingdao West Coast was founded on 20 August 2007 by a concrete firm and carried several names (Kangtaiyuan, Kangtine, Zhongchuang Hengtai, Youth Island) before its present one in 2023.",
+        "It came up through China League Two in 2019, was runner-up in China League One in 2023 and has played in the Chinese Super League since 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qingdao_West_Coast_F.C."
+      ]
+    },
+    "chongqing-tonglianglong": {
+      "hook": "A Chongqing club founded in 2021 that came up to the Chinese Super League for 2026.",
+      "history": [
+        "Chongqing Tonglianglong was founded on 23 December 2021 with mostly youth players and won the Chongqing Amateur Super League as Chongqing Youth.",
+        "It won China League Two in 2023 and finished second in China League One in 2025, which took it into the Chinese Super League for the first time; it plays at the Longxing Football Stadium (60,000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chongqing_Tonglianglong_F.C."
+      ]
+    },
+    "shenzhen-peng-city": {
+      "hook": "A Shenzhen club founded in 2017 in Chengdu as Sichuan Jiuniu, China League One winners in 2023.",
+      "history": [
+        "Sichuan Jiuniu was founded on 5 January 2017, bought in 2019 by City Football Group, UBTECH and China Sports Capital, and moved to Shenzhen as Shenzhen Peng City in January 2024.",
+        "It won China League One in 2023, which brought its first Chinese Super League place, and plays at the Shenzhen Sports Center Stadium (45,000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shenzhen_Peng_City_F.C."
+      ]
+    },
+    "henan-fc": {
+      "hook": "A Zhengzhou club founded in 1958 as the Henan provincial team and professional since 1994.",
+      "history": [
+        "Henan became professional on 28 August 1994 as Henan Construction, was Henan Jianye from 2010 and Henan Songshan Longmen from 2021, and took the name Henan in 2023; it plays at the Hanghai Stadium (29,860).",
+        "It finished third in the league in 2009, played the AFC Champions League in 2010 and began the 2026 season with a six-point deduction."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henan_F.C."
+      ]
+    },
+    "qingdao-hainiu": {
+      "hook": "A Qingdao club founded in 1990, Chinese FA Cup winners in 2002 and back in the Super League after 2022.",
+      "history": [
+        "Qingdao Hainiu began in 1990 as the Shandong Economic and Trade Commission club, became Qingdao's first professional side in 1993 and carried many sponsor names, among them Qingdao Manatee and Qingdao Jonoon, before taking its present name in 2021.",
+        "It won the Chinese FA Cup in 2002 and returned to the Chinese Super League through promotions in 2021 and 2022; it plays at the Qingdao Youth Football Stadium (50,000), opened in 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qingdao_Hainiu_F.C."
+      ]
+    },
+    "cong-an-hanoi": {
+      "hook": "A Hanoi police club founded in 1956 that won the V.League 1 in 2025-26.",
+      "history": [
+        "Công An Hà Nội was founded in Hanoi on 10 October 1956 and dissolved in 2002; it was re-established in 2008 as Công An Nhân Dân and renamed Công An Hà Nội in 2022. It plays at the Hàng Đẫy Stadium (22,500).",
+        "It won the V.League 1 in 1984, 2023 and 2025-26, the 2024-25 Vietnamese Cup and the 2022 V.League 2, and was runner-up in the 2024-25 ASEAN Club Championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cong_An_Hanoi_FC"
+      ]
+    },
+    "vancouver-fc": {
+      "hook": "A Langley club of the Canadian Premier League launched in 2022.",
+      "history": [
+        "Vancouver FC was awarded a CPL expansion licence in November 2021, unveiled its name in November 2022 and plays at Willoughby Stadium (6,042) in Langley; Afshin Ghotbi was its first coach.",
+        "It joined the league in 2023, lost the 2025 Canadian Championship final to Vancouver Whitecaps FC and qualified for the 2026 CONCACAF Champions Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vancouver_FC"
+      ]
+    },
+    "inter-toronto-fc": {
+      "hook": "A Toronto club of the Canadian Premier League founded in 2018 as York9 FC.",
+      "history": [
+        "Founded on 5 May 2018 and named after the nine municipalities of York Region, it was York United FC from December 2020 and became Inter Toronto FC in November 2025.",
+        "It played the league's opening match in April 2019, a 1-1 draw with Forge FC, and plays at York Lions Stadium (4,000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Toronto_FC"
+      ]
+    },
+    "hfx-wanderers-fc": {
+      "hook": "A Halifax club of the Canadian Premier League, runners-up in 2020.",
+      "history": [
+        "Halifax Wanderers was accepted into the league in May 2018 under owner Derek Martin, with Stephen Hart as first manager, and plays at Wanderers Grounds (7,500).",
+        "It lost the 2020 final to Forge FC and finished third in 2023, its best regular season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HFX_Wanderers_FC"
+      ]
+    },
+    "pacific-fc": {
+      "hook": "A Vancouver Island club of the Canadian Premier League, champions in 2021.",
+      "history": [
+        "Pacific FC began as Port City FC in May 2018, was granted its club on 1 June 2018 and plays at Starlight Stadium (6,000).",
+        "It won its first CPL title in 2021 by beating Forge FC 1-0 and reached the CONCACAF League round of 16 in 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pacific_FC"
+      ]
+    },
+    "fc-supra-du-quebec": {
+      "hook": "A Laval club that joined the Canadian Premier League as its ninth team in 2026.",
+      "history": [
+        "FC Supra du Québec was announced on 24 September 2025, honours the former Montreal Supra in its name and colours, and aims to field only Quebec players; it plays at Stade Boréale (5,581).",
+        "Its first match, on 11 April 2026, was a 3-2 win over Pacific FC."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Supra_du_Qu%C3%A9bec"
+      ]
+    },
+    "bg-pathum-united": {
+      "hook": "A Pathum Thani club that grew from a 1979 glass-factory works team and won Thai League 1 in 2020-21.",
+      "history": [
+        "BG Pathum United began as the works team of the Bangkok Glass Factory, took over the place of the dissolved Krung Thai Bank in 2009 and was renamed in 2018; it plays at the True BG Stadium.",
+        "It won Thai League 2 in 2019, the league in 2020-21 and the Thai League Cup in 2024, and reached the knockout stages of the AFC Champions League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+      ]
+    },
+    "bangkok-united": {
+      "hook": "A Pathum Thani club that began in 1988 as a Bangkok University student team.",
+      "history": [
+        "Bangkok United started as the Rangsit-campus team of Bangkok University, won the Thai Division 1 League in 2003 and the Thailand Premier League in 2006, and has carried its present name since 2009; it shares the True BG Stadium (15,114).",
+        "It reached the 2017 Thai FA Cup final, won the Thailand Champions Cup in 2023 and the Thai FA Cup in 2023-24, and reached the semi-finals of the 2025-26 AFC Champions League Two."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bangkok_United_F.C."
+      ]
+    },
+    "chiangrai-united": {
+      "hook": "A Chiang Rai club founded in 2009 that won Thai League 1 in 2019.",
+      "history": [
+        "Chiangrai United won the Northern Region of the regional league in its first season, reached the top flight in 2011 and plays at the Singha Chiangrai Stadium (about 12,000).",
+        "It won the Thai FA Cup in 2017, 2018 and 2020-21, the Thai League Cup in 2018 and the league in 2019, and made its AFC Champions League debut in 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chiangrai_United_F.C."
+      ]
+    },
+    "chonburi-fc": {
+      "hook": "A Chonburi club that won the Thai league in 2007 and the Thai FA Cup in 2010 and 2016.",
+      "history": [
+        "Chonburi grew from the football team of Assumption College Sriracha, merged in 1996 into Chonburi-Sannibat Samut Prakan and became Chonburi FC in 2000; it plays at Chonburi Stadium (8,680).",
+        "It won the 2007 Thailand Premier League, was runner-up five more times, was relegated in 2023-24 and won the Thai League 2 in 2024-25 to return."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chonburi_F.C."
+      ]
+    },
+    "ratchaburi-fc": {
+      "hook": "A Ratchaburi club founded in 2004 that shared the 2016 Thai FA Cup and finished third in the 2025-26 Thai League 1.",
+      "history": [
+        "Ratchaburi rose through the regional divisions to the top flight by 2012, was called Ratchaburi Mitr Phol until 2021, and opened its own stadium (13,000) in 2016.",
+        "It reached the quarter-finals of the 2025-26 AFC Champions League Two."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ratchaburi_F.C."
+      ]
+    },
+    "muangthong-united": {
+      "hook": "A Nonthaburi club founded in 1989 as a school team that won the Thai league five times before its first relegation in 2025-26.",
+      "history": [
+        "Muangthong United was taken over in 2007 by Siam Sport Syndicate, renamed and moved to the Thunderdome Stadium (15,000); it won the Division 2 and Division 1 in 2007 and 2008.",
+        "It won the Thai Premier League in 2010 and 2012, the league and League Cup double in 2016 and a treble in 2017, and went down in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+      ]
+    },
+    "louisville-city-fc": {
+      "hook": "A Louisville club founded in 2014 that won the USL Championship in 2017 and 2018 and the Players' Shield in 2024 and 2025.",
+      "history": [
+        "Louisville City FC was founded on 4 June 2014 when Orlando City's USL franchise rights moved to the city, and began play in 2015; it plays at Lynn Family Stadium (15,304), opened in 2020.",
+        "It lost the 2019 final to Real Monarchs and reached the 2026 final, which Sacramento Republic won on penalties."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Louisville_City_FC"
+      ]
+    },
+    "charleston-battery": {
+      "hook": "A Charleston club formed in 1993 that won the USL title in 2003 and 2012.",
+      "history": [
+        "The Charleston Battery was formed in 1993 by local enthusiasts led by Tony Bakker, joined the A-League in 1997 and moved into its own stadium in 1999; it now plays at Patriots Point in Mount Pleasant.",
+        "It won the USISL Pro in 1996, the A-League in 2003, the USL Second Division in 2010 and the USL Championship in 2012, and lost the 2023 final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charleston_Battery"
+      ]
+    },
+    "detroit-city-fc": {
+      "hook": "A Detroit club started in 2012 by five residents that joined the USL Championship in 2022.",
+      "history": [
+        "Detroit City FC played in the NPSL until 2019 and in the NISA in 2020 and 2021, and plays at Keyworth Stadium (7,933) in Hamtramck.",
+        "A new stadium, AlumniFi Field, is planned for 2028."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Detroit_City_FC"
+      ]
+    },
+    "pittsburgh-riverhounds-sc": {
+      "hook": "A Pittsburgh club founded in 1998 that won the USL Championship in 2025.",
+      "history": [
+        "The Pittsburgh Riverhounds were awarded a USISL franchise in March 1998 and began play in 1999; since 2013 they have played at F.N.B. Stadium (5,000), opened as Highmark Stadium.",
+        "They won the Players' Shield in 2023 and their first USL title in November 2025, beating FC Tulsa on penalties."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittsburgh_Riverhounds_SC"
+      ]
+    },
+    "rhode-island-fc": {
+      "hook": "A Pawtucket club announced in 2019 that played its first season in 2024 and reached the USL Championship final.",
+      "history": [
+        "Rhode Island FC was announced on 2 December 2019; stadium delays meant its first season was played at Bryant University, and it moved into Centreville Bank Stadium (10,500) in 2025.",
+        "In 2024 it won the Eastern Conference playoffs and lost the final 3-0 to Colorado Springs Switchbacks."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rhode_Island_FC"
+      ]
+    },
+    "indy-eleven": {
+      "hook": "An Indianapolis club founded in 2013 that played in the NASL and then the USL.",
+      "history": [
+        "Indy Eleven was founded on 16 January 2013, debuted in the North American Soccer League in 2014 and moved to the USL in 2018; it plays at the IU Michael A. Carroll Track & Soccer Stadium (10,524).",
+        "It won the 2016 NASL Spring Championship; its bids for MLS expansion failed."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Indy_Eleven"
+      ]
+    },
+    "birmingham-legion-fc": {
+      "hook": "A Birmingham club that began play in 2019 in the USL Championship.",
+      "history": [
+        "Birmingham Legion FC was granted its franchise in August 2017, took its name from Legion Field and lost its first match 2-0 to Bethlehem Steel FC in 2019; it has played at Protective Stadium since 2022.",
+        "In the 2023 U.S. Open Cup it beat Charlotte FC 1-0, its first win over an MLS side, before losing to Inter Miami."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Birmingham_Legion_FC"
+      ]
+    },
+    "loudoun-united-fc": {
+      "hook": "A Leesburg club founded in 2018 as D.C. United's reserve side and independent since 2023.",
+      "history": [
+        "Loudoun United FC was founded on 18 July 2018, debuted in the USL Championship in 2019 and plays at Segra Field (5,000).",
+        "It was sold to Attain Sports and Entertainment in 2023, ending its role as D.C. United's reserve team, and merged with Virginia Revolution Soccer Club in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Loudoun_United_FC"
+      ]
+    }
+  }
+}
