@@ -13,5 +13,1864 @@
   ],
   "notes": "R-321: the Olympiacos substitute 'Quini' (91', for Francisco Ortega) of the staged 2024 Conference League final event; the staged quini-1949 (Sporting Gijón, 1978) was the wrong man. Birth date 1989-09-24 from a Wikidata SPARQL row (exact label Quini, full club statements p:P54/ps:P54: Q6206493 lists Olympiacos F.C., Granada CF, Rayo Vallecano, Real Madrid Castilla); full name Joaquín José Marín Ruiz, born Fernán Núñez (Cordoba), and Olympiacos 2023-24 as printed on his en.wikipedia article. Country from his single Wikidata citizenship (P27) Spain. Read through the fetch tool (a small model summarised the result), so unverified.",
   "knownAs": "Quini"
+ },
+ {
+  "id": "greg-taylor-1997",
+  "firstName": "Greg",
+  "lastName": "Taylor",
+  "born": "1997-11-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Greg_Taylor"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "reo-hatate-1997",
+  "firstName": "Reo",
+  "lastName": "Hatate",
+  "born": "1997-11-21",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Reo_Hatate"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Japan; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "kyogo-furuhashi-1995",
+  "firstName": "Kyogo",
+  "lastName": "Furuhashi",
+  "born": "1995-01-20",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Kyogo_Furuhashi"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Japan; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "liel-abada-2001",
+  "firstName": "Liel",
+  "lastName": "Abada",
+  "born": "2001-10-03",
+  "country": "israel",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Liel_Abada"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Israel; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "matt-o-riley-2000",
+  "firstName": "Matt",
+  "lastName": "O'Riley",
+  "born": "2000-11-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Matt_O'Riley"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "oh-hyeon-gyu-2001",
+  "firstName": "Oh",
+  "lastName": "Hyeon-gyu",
+  "born": "2001-04-12",
+  "country": "south-korea",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Oh_Hyeon-gyu"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): South Korea; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "tomoki-iwata-1997",
+  "firstName": "Tomoki",
+  "lastName": "Iwata",
+  "born": "1997-04-07",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Tomoki_Iwata"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Japan; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "yuki-kobayashi-2000",
+  "firstName": "Yuki",
+  "lastName": "Kobayashi",
+  "born": "2000-07-18",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Yuki_Kobayashi"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Japan; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "anthony-ralston-1998",
+  "firstName": "Anthony",
+  "lastName": "Ralston",
+  "born": "1998-11-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Anthony_Ralston"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "benjamin-siegrist-1992",
+  "firstName": "Benjamin",
+  "lastName": "Siegrist",
+  "born": "1992-01-31",
+  "country": "switzerland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Benjamin_Siegrist"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Switzerland; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "stephen-welsh-2000",
+  "firstName": "Stephen",
+  "lastName": "Welsh",
+  "born": "2000-01-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Stephen_Welsh"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "paulo-bernardo-2002",
+  "firstName": "Paulo",
+  "lastName": "Bernardo",
+  "born": "2002-01-24",
+  "country": "portugal",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Paulo_Bernardo"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Portugal; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "luis-palma-2000",
+  "firstName": "Luis",
+  "lastName": "Palma",
+  "born": "2000-01-17",
+  "country": "honduras",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Luis_Palma"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Honduras; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "auston-trusty-1998",
+  "firstName": "Auston",
+  "lastName": "Trusty",
+  "born": "1998-08-12",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Auston_Trusty"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United States; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "alex-valle-2004",
+  "firstName": "Álex",
+  "lastName": "Valle",
+  "born": "2004-04-25",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Álex_Valle"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Spain; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "jeffrey-schlupp-1992",
+  "firstName": "Jeffrey",
+  "lastName": "Schlupp",
+  "born": "1992-12-23",
+  "country": "ghana",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Jeffrey_Schlupp"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds celtic, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Ghana, Germany (the first listed; no senior team in the club list); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "james-tavernier-1991",
+  "firstName": "James",
+  "lastName": "Tavernier",
+  "born": "1991-10-31",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/James_Tavernier"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "connor-goldson-1992",
+  "firstName": "Connor",
+  "lastName": "Goldson",
+  "born": "1992-12-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Connor_Goldson"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ben-davies-1995",
+  "firstName": "Ben",
+  "lastName": "Davies",
+  "born": "1995-08-11",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ben_Davies"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "glen-kamara-1995",
+  "firstName": "Glen",
+  "lastName": "Kamara",
+  "born": "1995-10-28",
+  "country": "finland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Glen_Kamara"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Finland; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "alfredo-morelos-1996",
+  "firstName": "Alfredo",
+  "lastName": "Morelos",
+  "born": "1996-06-21",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Alfredo_Morelos"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Colombia; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "nicolas-raskin-2001",
+  "firstName": "Nicolas",
+  "lastName": "Raskin",
+  "born": "2001-02-23",
+  "country": "belgium",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Nicolas_Raskin"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Belgium; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "antonio-colak-1993",
+  "firstName": "Antonio",
+  "lastName": "Čolak",
+  "born": "1993-09-17",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Antonio_Čolak"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Germany; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ianis-hagi-1998",
+  "firstName": "Ianis",
+  "lastName": "Hagi",
+  "born": "1998-10-22",
+  "country": "romania",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ianis_Hagi"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Turkey, Romania (Romania's senior team is in his club list); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "cyriel-dessers-1994",
+  "firstName": "Cyriel",
+  "lastName": "Dessers",
+  "born": "1994-12-08",
+  "country": "belgium",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Cyriel_Dessers"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Belgium, Nigeria (the first listed); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "kemar-roofe-1993",
+  "firstName": "Kemar",
+  "lastName": "Roofe",
+  "born": "1993-01-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Kemar_Roofe"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom, Jamaica (the club's nation used); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "robby-mccrorie-1998",
+  "firstName": "Robby",
+  "lastName": "McCrorie",
+  "born": "1998-03-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Robby_McCrorie"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "fabio-silva-2002",
+  "firstName": "Fábio",
+  "lastName": "Silva",
+  "born": "2002-07-19",
+  "country": "portugal",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Fábio_Silva"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Portugal; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "hamza-igamane-2002",
+  "firstName": "Hamza",
+  "lastName": "Igamane",
+  "born": "2002-11-02",
+  "country": "morocco",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Hamza_Igamane"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Morocco; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "liam-kelly-1996",
+  "firstName": "Liam",
+  "lastName": "Kelly",
+  "born": "1996-01-23",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Liam_Kelly"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds rangers, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "slobodan-rubezic-2000",
+  "firstName": "Slobodan",
+  "lastName": "Rubežić",
+  "born": "2000-03-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Slobodan_Rubežić"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): none printed (the club's nation used); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "richard-jensen-1996",
+  "firstName": "Richard",
+  "lastName": "Jensen",
+  "born": "1996-03-17",
+  "country": "finland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Richard_Jensen"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Finland; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "leighton-clarkson-2001",
+  "firstName": "Leighton",
+  "lastName": "Clarkson",
+  "born": "2001-10-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Leighton_Clarkson"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "jamie-mcgrath-1996",
+  "firstName": "Jamie",
+  "lastName": "McGrath",
+  "born": "1996-09-30",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Jamie_McGrath"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Ireland; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "dante-polvara-2000",
+  "firstName": "Dante",
+  "lastName": "Polvara",
+  "born": "2000-06-21",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Dante_Polvara"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United States, Italy (the first listed); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "shayden-morris-2001",
+  "firstName": "Shayden",
+  "lastName": "Morris",
+  "born": "2001-11-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Shayden_Morris"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ryan-duncan-2004",
+  "firstName": "Ryan",
+  "lastName": "Duncan",
+  "born": "2004-01-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ryan_Duncan"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): none printed (the club's nation used); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "jack-milne-2003",
+  "firstName": "Jack",
+  "lastName": "Milne",
+  "born": "2003-02-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Jack_Milne"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "dimitar-mitov-1997",
+  "firstName": "Dimitar",
+  "lastName": "Mitov",
+  "born": "1997-01-22",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Dimitar_Mitov"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Bulgaria; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "alexander-jensen-2001",
+  "firstName": "Alexander",
+  "lastName": "Jensen",
+  "born": "2001-08-24",
+  "country": "denmark",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Alexander_Jensen"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Kingdom of Denmark; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "mats-knoester-1998",
+  "firstName": "Mats",
+  "lastName": "Knoester",
+  "born": "1998-11-19",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Mats_Knoester"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Kingdom of the Netherlands; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "alfie-dorrington-2005",
+  "firstName": "Alfie",
+  "lastName": "Dorrington",
+  "born": "2005-04-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Alfie_Dorrington"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ante-palaversa-2000",
+  "firstName": "Ante",
+  "lastName": "Palaversa",
+  "born": "2000-04-06",
+  "country": "croatia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ante_Palaversa"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Croatia; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "topi-keskinen-2003",
+  "firstName": "Topi",
+  "lastName": "Keskinen",
+  "born": "2003-03-07",
+  "country": "finland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Topi_Keskinen"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Finland; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "oday-dabbagh-1998",
+  "firstName": "Oday",
+  "lastName": "Dabbagh",
+  "born": "1998-12-03",
+  "country": "palestine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Oday_Dabbagh"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Palestine; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "jack-mackenzie-2000",
+  "firstName": "Jack",
+  "lastName": "MacKenzie",
+  "born": "2000-07-04",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Jack_MacKenzie"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "kristers-tobers-2000",
+  "firstName": "Kristers",
+  "lastName": "Tobers",
+  "born": "2000-12-13",
+  "country": "latvia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Kristers_Tobers"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): Latvia; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "fletcher-boyd-2008",
+  "firstName": "Fletcher",
+  "lastName": "Boyd",
+  "born": "2008-01-26",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Fletcher_Boyd"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "nicky-devlin-1993",
+  "firstName": "Nicky",
+  "lastName": "Devlin",
+  "born": "1993-10-17",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Nicky_Devlin"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "kevin-nisbet-1997",
+  "firstName": "Kevin",
+  "lastName": "Nisbet",
+  "born": "1997-03-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Kevin_Nisbet"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ross-doohan-1998",
+  "firstName": "Ross",
+  "lastName": "Doohan",
+  "born": "1998-03-29",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ross_Doohan"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds aberdeen, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "cameron-harper-2001",
+  "firstName": "Cameron",
+  "lastName": "Harper",
+  "born": "2001-11-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Cameron_Harper"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds inverness-caledonian-thistle, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): none printed (the club's nation used); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "daniel-mackay-2001",
+  "firstName": "Daniel",
+  "lastName": "MacKay",
+  "born": "2001-04-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Daniel_MacKay"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds inverness-caledonian-thistle, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "roddy-macgregor-2001",
+  "firstName": "Roddy",
+  "lastName": "MacGregor",
+  "born": "2001-12-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Roddy_MacGregor"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds inverness-caledonian-thistle, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): none printed (the club's nation used); where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "cameron-mackay-1996",
+  "firstName": "Cameron",
+  "lastName": "Mackay",
+  "born": "1996-12-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Cameron_Mackay"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the club's list holds inverness-caledonian-thistle, the club the staged R-321 cup-final event places him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "angus-gunn-1996",
+  "firstName": "Angus",
+  "lastName": "Gunn",
+  "born": "1996-01-22",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Angus_Gunn"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "dominic-hyam-1995",
+  "firstName": "Dominic",
+  "lastName": "Hyam",
+  "born": "1995-12-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Dominic_Hyam"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "lyndon-dykes-1995",
+  "firstName": "Lyndon",
+  "lastName": "Dykes",
+  "born": "1995-10-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Lyndon_Dykes"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom, Australia; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "george-hirst-1999",
+  "firstName": "George",
+  "lastName": "Hirst",
+  "born": "1999-02-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/George_Hirst"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "tommy-conway-2002",
+  "firstName": "Tommy",
+  "lastName": "Conway",
+  "born": "2002-08-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Tommy_Conway"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ben-gannon-doak-2005",
+  "firstName": "Ben",
+  "lastName": "Gannon-Doak",
+  "born": "2005-11-11",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ben_Gannon-Doak"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Scotland's senior men's national team, the side the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "ryan-porteous-1999",
+  "firstName": "Ryan",
+  "lastName": "Porteous",
+  "born": "1999-03-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Ryan_Porteous"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Hibernian, a club the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "liam-cooper-1991",
+  "firstName": "Liam",
+  "lastName": "Cooper",
+  "born": "1991-08-30",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/Liam_Cooper"
+  ],
+  "notes": "R-321: birth date from a Wikidata SPARQL row (exact English label, footballer, full club statements p:P54/ps:P54; the man's list holds Leeds United, a club the staged R-321 Scotland match events place him at). Country from his Wikidata citizenship (P27): United Kingdom; where the list gave only the United Kingdom or none the nation of his club or side is used. Wikipedia article title assumed from the name. Read through the fetch tool (a small model summarised the result), so unverified."
+ },
+ {
+  "id": "carl-starfelt-1865",
+  "firstName": "Carl",
+  "lastName": "Starfelt",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "jota-1865",
+  "firstName": "",
+  "lastName": "Jota",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "sead-haksabanovic-1865",
+  "firstName": "Sead",
+  "lastName": "Hakšabanović",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "david-turnbull-1865",
+  "firstName": "David",
+  "lastName": "Turnbull",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "scott-bain-1865",
+  "firstName": "Scott",
+  "lastName": "Bain",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "alexandro-bernabei-1865",
+  "firstName": "Alexandro",
+  "lastName": "Bernabei",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "liam-scales-1865",
+  "firstName": "Liam",
+  "lastName": "Scales",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "nicolas-kuhn-1865",
+  "firstName": "Nicolas",
+  "lastName": "Kühn",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "adam-idah-1865",
+  "firstName": "Adam",
+  "lastName": "Idah",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "maik-nawrocki-1865",
+  "firstName": "Maik",
+  "lastName": "Nawrocki",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "arne-engels-1865",
+  "firstName": "Arne",
+  "lastName": "Engels",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "viljami-sinisalo-1865",
+  "firstName": "Viljami",
+  "lastName": "Sinisalo",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "yang-hyun-jun-1865",
+  "firstName": "Yang",
+  "lastName": "Hyun-jun",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "johnny-kenny-1865",
+  "firstName": "Johnny",
+  "lastName": "Kenny",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "luke-mccowan-1865",
+  "firstName": "Luke",
+  "lastName": "McCowan",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (celtic). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "john-lundstram-1865",
+  "firstName": "John",
+  "lastName": "Lundstram",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "fashion-sakala-1865",
+  "firstName": "Fashion",
+  "lastName": "Sakala",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ryan-kent-1865",
+  "firstName": "Ryan",
+  "lastName": "Kent",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "todd-cantwell-1865",
+  "firstName": "Todd",
+  "lastName": "Cantwell",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "scott-wright-1865",
+  "firstName": "Scott",
+  "lastName": "Wright",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "adam-devine-1865",
+  "firstName": "Adam",
+  "lastName": "Devine",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "dujon-sterling-1865",
+  "firstName": "Dujon",
+  "lastName": "Sterling",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ross-mccausland-1865",
+  "firstName": "Ross",
+  "lastName": "McCausland",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "abdallah-sima-1865",
+  "firstName": "Abdallah",
+  "lastName": "Sima",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "sam-lammers-1865",
+  "firstName": "Sam",
+  "lastName": "Lammers",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "rdvan-ylmaz-1865",
+  "firstName": "Rıdvan",
+  "lastName": "Yılmaz",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "rabbi-matondo-1865",
+  "firstName": "Rabbi",
+  "lastName": "Matondo",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "kieran-dowell-1865",
+  "firstName": "Kieran",
+  "lastName": "Dowell",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "leon-king-1865",
+  "firstName": "Leon",
+  "lastName": "King",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "mohamed-diomande-1865",
+  "firstName": "Mohamed",
+  "lastName": "Diomande",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "cole-mckinnon-1865",
+  "firstName": "Cole",
+  "lastName": "McKinnon",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "robin-propper-1865",
+  "firstName": "Robin",
+  "lastName": "Pröpper",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "jefte-1865",
+  "firstName": "",
+  "lastName": "Jefté",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "nedim-bajrami-1865",
+  "firstName": "Nedim",
+  "lastName": "Bajrami",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "vaclav-cerny-1865",
+  "firstName": "Václav",
+  "lastName": "Černý",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "danilo-1865",
+  "firstName": "",
+  "lastName": "Danilo",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "connor-barron-1865",
+  "firstName": "Connor",
+  "lastName": "Barron",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (rangers). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "kelle-roos-1865",
+  "firstName": "Kelle",
+  "lastName": "Roos",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "stefan-gartenmann-1865",
+  "firstName": "Stefan",
+  "lastName": "Gartenmann",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "bojan-miovski-1865",
+  "firstName": "Bojan",
+  "lastName": "Miovski",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ester-sokler-1865",
+  "firstName": "Ester",
+  "lastName": "Sokler",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "duk-1865",
+  "firstName": "",
+  "lastName": "Duk",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "james-mcgarry-1865",
+  "firstName": "James",
+  "lastName": "McGarry",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "angus-macdonald-1865",
+  "firstName": "Angus",
+  "lastName": "MacDonald",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "pape-habib-gueye-1865",
+  "firstName": "Pape",
+  "lastName": "Habib Gueye",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (aberdeen). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "wallace-duffy-1865",
+  "firstName": "Wallace",
+  "lastName": "Duffy",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "danny-devine-1865",
+  "firstName": "Danny",
+  "lastName": "Devine",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "robbie-deas-1865",
+  "firstName": "Robbie",
+  "lastName": "Deas",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "scott-allardice-1865",
+  "firstName": "Scott",
+  "lastName": "Allardice",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "david-carson-1865",
+  "firstName": "David",
+  "lastName": "Carson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "sean-welsh-1865",
+  "firstName": "Sean",
+  "lastName": "Welsh",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "jay-henderson-1865",
+  "firstName": "Jay",
+  "lastName": "Henderson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "billy-mckay-inverness-caledonian-thistle-1865",
+  "firstName": "Billy",
+  "lastName": "Mckay",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "nathan-shaw-1865",
+  "firstName": "Nathan",
+  "lastName": "Shaw",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "zak-delaney-1865",
+  "firstName": "Zak",
+  "lastName": "Delaney",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "austin-samuels-1865",
+  "firstName": "Austin",
+  "lastName": "Samuels",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "lewis-hyde-1865",
+  "firstName": "Lewis",
+  "lastName": "Hyde",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ben-woods-1865",
+  "firstName": "Ben",
+  "lastName": "Woods",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "steven-boyd-1865",
+  "firstName": "Steven",
+  "lastName": "Boyd",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://en.wikipedia.org/wiki/2023_Scottish_Cup_final"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (inverness-caledonian-thistle). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "nathan-patterson-1865",
+  "firstName": "Nathan",
+  "lastName": "Patterson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "jack-hendry-scotland-national-1865",
+  "firstName": "Jack",
+  "lastName": "Hendry",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "scott-mckenna-scotland-national-1865",
+  "firstName": "Scott",
+  "lastName": "McKenna",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ryan-christie-1865",
+  "firstName": "Ryan",
+  "lastName": "Christie",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "aaron-hickey-1865",
+  "firstName": "Aaron",
+  "lastName": "Hickey",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "stephen-kingsley-1865",
+  "firstName": "Stephen",
+  "lastName": "Kingsley",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "calvin-ramsay-1865",
+  "firstName": "Calvin",
+  "lastName": "Ramsay",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "jacob-brown-1865",
+  "firstName": "Jacob",
+  "lastName": "Brown",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "lewis-ferguson-1865",
+  "firstName": "Lewis",
+  "lastName": "Ferguson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "lawrence-shankland-1865",
+  "firstName": "Lawrence",
+  "lastName": "Shankland",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "zander-clark-1865",
+  "firstName": "Zander",
+  "lastName": "Clark",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "ross-mccrorie-1865",
+  "firstName": "Ross",
+  "lastName": "McCrorie",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "lewis-morgan-1865",
+  "firstName": "Lewis",
+  "lastName": "Morgan",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "max-johnston-1865",
+  "firstName": "Max",
+  "lastName": "Johnston",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "cieran-slicker-1865",
+  "firstName": "Cieran",
+  "lastName": "Slicker",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "lennon-miller-1865",
+  "firstName": "Lennon",
+  "lastName": "Miller",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "josh-doig-1865",
+  "firstName": "Josh",
+  "lastName": "Doig",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "andrew-irving-1865",
+  "firstName": "Andrew",
+  "lastName": "Irving",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "kieron-bowie-1865",
+  "firstName": "Kieron",
+  "lastName": "Bowie",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "james-wilson-scotland-national-1865",
+  "firstName": "James",
+  "lastName": "Wilson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
+ },
+ {
+  "id": "che-adams-1865",
+  "firstName": "Che",
+  "lastName": "Adams",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/",
+   "https://www.londonhearts.com/scotland/games/20220921.html"
+  ],
+  "notes": "R-321: named in a staged R-321 line-up (the Scotland national side). No birth date: the Wikidata row for the exact label returned no man whose club list holds the side or club the page places him at (or none at all, or two men of the name), so the 1865 placeholder is used. Country = the nation of the staged club or side (nationality not read)."
  }
 ]
