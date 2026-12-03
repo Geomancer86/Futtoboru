@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -148,6 +149,43 @@ public final class ExhibitionArranger {
     /** The stream root of a game: its own seed, so a late settle (no app at hand) still draws the same night. */
     static RandomSource rootOf(SaveGame g) {
         return RandomSource.seeded(g.getSeed() != null ? g.getSeed() : 0L);
+    }
+
+    /** S9: an AI club's exhibition: the evening and the lamp kind it hires. */
+    public record AiNight(LocalDate date, Kind kind) {
+    }
+
+    /**
+     * S9 (D31): does {@code host}, about to fix a home friendly near {@code day}, hold it under lamps instead? The roll
+     * is {@code rules.aiChance()} on {@code fork("exhibition:<club>:<day>")}, so no other stream moves and a friendly
+     * that never rolls a night is the same as before. A success needs the same gates as the player's ({@link #check}:
+     * era, kinds in range, month and weekday, notice, one a season, the league cap, the purse): the evening is the first
+     * Monday to Thursday after {@code day} on which both clubs are free and the gates pass.
+     *
+     * @return the evening and kind, or null for an ordinary friendly
+     */
+    public static AiNight aiRoll(SaveGame g, GameData data, RandomSource root, Club host, Club visitor,
+            LocalDate day) {
+        Rules rules = data.exhibitions().rules();
+        if (rules == null || host == null || host.getId() == null || visitor == null || day == null
+                || data.exhibitions().availableOn(day).isEmpty()) {
+            return null;
+        }
+        RandomSource r = root.fork("exhibition:" + host.getId() + ":" + day);
+        if (r.nextDouble() >= rules.aiChance()) {
+            return null;
+        }
+        List<Kind> kinds = data.exhibitions().availableOn(day);
+        Kind kind = kinds.get(r.nextInt(kinds.size()));
+        for (int i = 1; i <= 7; i++) {
+            LocalDate evening = day.plusDays(i);
+            if (check(g, data, host, visitor, evening, kind, true) == Refusal.NONE
+                    && !FriendlyArranger.hasMatchOn(host, evening, null)
+                    && !FriendlyArranger.hasMatchOn(visitor, evening, null)) {
+                return new AiNight(evening, kind);
+            }
+        }
+        return null;
     }
 
     /**
