@@ -815,6 +815,12 @@ public class InboxScreenTable extends VisTable {
         if (unrest != null) {
             messageDetailTable.add(unrest).left().pad(UiTheme.space("xs")).row();
         }
+        // DEL-01a: a supporters' petition (Receive their deputation / Promise new men / Stand by the men)
+        VisTable petition = PetitionLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (petition != null) {
+            messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
+        }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
             VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));
@@ -831,7 +837,7 @@ public class InboxScreenTable extends VisTable {
 
         // DELEG-01: "Hand to…" picker + "handle all from now on", and the answered-thread stamp line
         VisTable delegation = InboxDelegationActions.of(currentGame, message, ((Futtoboru) game).random(),
-                () -> displayMessageDetail(message));
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (delegation != null) {
             messageDetailTable.add(delegation).left().pad(UiTheme.space("xs")).row();
         }

@@ -225,6 +225,12 @@ public final class ResponsibilitiesCard {
         if ("FRIENDLY_INVITATION".equals(key)) {
             return LanguageModLoader.getValue("inbox_category_match");
         }
+        if (com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.MSG_CASE.equals(key)) {
+            return LanguageModLoader.getValue("inbox_deleg_category_discipline"); // DEL-01a
+        }
+        if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(key)) {
+            return LanguageModLoader.getValue("inbox_deleg_category_petition"); // DEL-01a
+        }
         return key;
     }
 }
