@@ -1,0 +1,78 @@
+{
+ "status": "R-411 (D57): League money facts 1888-93 as proposed era-parameter rows. Not in core; the economy.* params are proposed in docs/design/ERA_ECONOMY_MONEY.md. All sources are free pages fetched in this lane. Money in pence (GBP 1 = 240d, 1 guinea = 252d).",
+ "proposedEvents": [
+  {
+   "id": "league-1888-subscription-two-guineas",
+   "param": "economy.leagueSubscriptionPence",
+   "op": "set",
+   "value": 504,
+   "announced": "1888-04-17",
+   "effective": "1888-09-08",
+   "dateCertainty": "month",
+   "confidence": "unverified",
+   "sources": [
+    "https://www.footballsite.co.uk/History/Formation%20of%20Football%20League.htm",
+    "https://euroweeklynews.com/2013/04/07/the-football-league-125-years-old-and-still-going-strong/"
+   ],
+   "notes": "Two guineas (42s = 504d) a member club a year. footballsite.co.uk: 'The annual subscription for each member club was set at 2 guineas (GBP 2.10).' euroweeklynews.com: 'All agreed to an annual subscription of GBP 2.2s'. Both write the sum in the modern decimal slip '2.10'; 2 guineas = GBP 2 2s. Neither page says which meeting fixed it; announced uses the 17 Apr 1888 Royal Hotel meeting only as the earliest date the pages tie to the founding, so the day is NOT sourced (dateCertainty month). No source found for any change of the subscription 1889-93 (assume unchanged: not stated)."
+  },
+  {
+   "id": "league-1888-visitor-guarantee-twelve-pounds",
+   "param": "economy.visitorGuaranteePence",
+   "op": "set",
+   "value": 2880,
+   "announced": "1888-04-17",
+   "effective": "1888-09-08",
+   "dateCertainty": "month",
+   "confidence": "unverified",
+   "sources": [
+    "https://the1888letter.com/the-football-league-1888-89-review/",
+    "https://the1888letter.com/the-football-league-1888-preview/"
+   ],
+   "notes": "REPIN-16 SOURCE TEXT. the1888letter.com review prints the regulation: 'Each club shall take its own gate receipts, but shall pay its opponents a sum of GBP 12' with the note 'reduced from an initial proposal of GBP 15'. The same site's preview page prints: 'McGregor's suggestion of a straight split was rejected in favour of a guaranteed sum, set at GBP 15, for visiting clubs' (the site thus carries both figures; the review's wording is the rule text, the preview page does not mention the cut to 12). The pages do not say who moved the 12, on what date, or cite the League minutes: it is a free secondary source with a quoted rule line, NOT a primary text. Northumbria dissertation (O. White) p. 23 confirms the sharing of gate money 'was resisted by the majority of the organisation's members'. The preview page dates only the 17 April 1888 Manchester meeting at which the membership was finalised; whether the guarantee was fixed there or at the autumn 1888 meeting is not stated (dateCertainty month)."
+  },
+  {
+   "id": "league-1890-minimum-admission-sixpence",
+   "param": "economy.minAdmissionPence",
+   "op": "set",
+   "value": 6,
+   "announced": "1890-06-01",
+   "effective": "1890-09-01",
+   "dateCertainty": "year",
+   "confidence": "unverified",
+   "sources": [
+    "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx",
+    "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/"
+   ],
+   "notes": "Northumbria University honours dissertation (Oliver White, The Football League and the Game It Made), p. 39: 'the League imposed a minimum admission fee, set at six pence, for the first time at its 1890 Annual Meeting' (footnote 322: Inglis, The Official Centenary History of the Football League, p. 21). So the year is 1890 on a secondary source citing Inglis; the day of the 1890 Annual Meeting and the rule's wording are not printed, so announced/effective are placeholders (dateCertainty year; annual meetings were held in the summer, effective 1890-91 season start assumed, NOT sourced). Scambler (undated): 'The minimum price of admission for a League match was sixpence'. Russell (via historyandpolicy.org / spartacus, R-12): the League 'raised the minimum adult male admission price to 6d' without a year. Conflict: R-12 notes put the 6d rule in the 1880s; nothing found places it before 1890, so before 1890-91 the parameter is 0 (no rule printed). Boys and women 3d is a 1890s statement from a search summary only: NOT staged."
+  },
+  {
+   "id": "league-1890-fines-fifty-pounds",
+   "param": "economy.leagueFinePoachingPence",
+   "op": "set",
+   "value": 12000,
+   "announced": "1890-06-01",
+   "effective": "1890-06-01",
+   "dateCertainty": "year",
+   "confidence": "unverified",
+   "sources": [
+    "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx"
+   ],
+   "notes": "Side finding. Northumbria dissertation p. 23 (footnotes 159-160: Inglis, Centenary History, p. 21): 'By the summer of 1890, poaching, disregarding the fixture list, and fielding ineligible players, were all punishable by a fine of GBP 50. Clubs who failed to play their strongest teams in League matches were also to be levied GBP 25 and deducted two points.' And 'during the competition's second season, of its total earnings of GBP 141 11s, GBP 71 1s came from the payment of penalties' (fn 158, Inglis p. 7). So League income from fines was GBP 71 1s of GBP 141 11s in 1889-90. 50 pounds = 12000d. Not a gate rule but money the secretary pays."
+  },
+  {
+   "id": "football-cup-ties-gate-divided-equally-1893",
+   "param": "economy.cupGateShare",
+   "op": "set",
+   "value": 0.5,
+   "announced": "1893-11-25",
+   "effective": "1893-11-25",
+   "dateCertainty": "day",
+   "confidence": "unverified",
+   "sources": [
+    "https://thestrawplaiters.com/chapter-39-england-0-luton-town-1/"
+   ],
+   "notes": "ONE club's practice, dated 1893-94 (just after the window), NOT the FA rule. Luton Town committee minutes (Straw Plaiters chapter 39): 'After the cup-tie against Norwich CEYMS, the proceeds were divided between the two clubs.' and, for 25 Nov 1893: 'Therefore leaving GBP 24 3s 4d for division' / 'Norwich portion GBP 12 1s 8d travelling GBP 6 11s 1d total GBP 18 12s 9d' (half of 24 3s 4d is 12 1s 8d: an equal split of the net after expenses, the visitors' travelling added to their payment). Also 'clubs did send checkers to away games where the gate receipts were to be divided between the clubs.' The FA's own percentage for cup ties (and who held semi-final gates) is NOT printed in any free source found: see RESEARCH.md. An 1882 semi-final (Blackburn Rovers v Sheffield Wednesday) shows the FA itself held that gate (Stirling 'Beyond Altruism' p. 4: the Association 'allocated GBP 70 to the charities of the two towns')."
+  }
+ ]
+}
