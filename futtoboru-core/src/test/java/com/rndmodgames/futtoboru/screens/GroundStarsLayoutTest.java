@@ -154,4 +154,25 @@ class GroundStarsLayoutTest extends BaseTest {
         assertFalse(GroundRating.capacityText(s, null).matches(".*\\d.*"));
         assertEquals("not known", GroundRating.capacityText(s, null));
     }
+
+    /** GRD-VIS: the ground card names each built work with its side, season and places, at both window sizes. */
+    @Test
+    void theGroundCardListsTheBuiltWorksWithTheirSide() throws Exception {
+        Club mine = club(11500);
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = new com.rndmodgames.futtoboru.data.ClubCommittee();
+        java.time.LocalDateTime on = java.time.LocalDateTime.of(1889, 8, 1, 4, 0);
+        committee.getGroundBuilt().add(new com.rndmodgames.futtoboru.data.GroundWork(
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND, on.minusWeeks(10), on, 1000, 1500));
+        mine.setCommittee(committee);
+        mine.getStadium().getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND, "LEFT", 1889, 1500));
+        for (float[] size : new float[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            graphics.set((int) size[0], (int) size[1]);
+            GameOptions.setFiguresMode(FiguresMode.FIGURES);
+            Set<String> words = new HashSet<>();
+            texts(card(mine, mine), words, new int[1]);
+            assertTrue(words.stream().anyMatch(t -> t.contains("left end") && t.contains("1,500")),
+                    "the built stand with its side and places: " + words);
+        }
+    }
 }
