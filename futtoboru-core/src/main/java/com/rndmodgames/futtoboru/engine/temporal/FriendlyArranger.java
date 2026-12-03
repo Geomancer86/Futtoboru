@@ -19,6 +19,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -134,6 +136,26 @@ public class FriendlyArranger {
             }
         }
         return Reason.NONE;
+    }
+
+    /**
+     * E-05: the same invitation as a lamp-lit exhibition night: the host's friendly at 19:30 under {@code kind}, with
+     * the visitors' guarantee raised. Refused (null) unless {@link ExhibitionArranger#check} lets the night through
+     * as well as {@link #check}; the failure is drawn and the deposit booked when the offer is accepted.
+     */
+    public Match propose(Club own, Club opponent, LocalDate date, boolean atHome, ExhibitionKinds.Kind kind) {
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        ExhibitionArranger.Refusal no = ExhibitionArranger.check(game(), data, own, opponent, date, kind, atHome);
+        if (no != ExhibitionArranger.Refusal.NONE) {
+            Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Exhibition not proposed: " + no);
+            return null;
+        }
+        Match match = propose(own, opponent, date, atHome);
+        if (match != null) {
+            ExhibitionArranger.attach(match, kind, data.exhibitions().rules());
+            com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match); // FC-01c: with the exhibition's gate
+        }
+        return match;
     }
 
     /**
@@ -288,6 +310,7 @@ public class FriendlyArranger {
         }
         match.setIsAccepted(true);
         com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c: kept if the offer fixed it
+        ExhibitionArranger.onAccepted(g, DatabaseLoader.getInstance().getGameData(), match); // E-05
         proposer.getScheduledMatches().add(match);
         manager.getScheduledMatches().add(match);
         FixtureOffers.close(g, match.getId(), FixtureOffer.ACCEPTED);
@@ -385,6 +408,7 @@ public class FriendlyArranger {
             if (reason == Reason.NONE) {
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
+                ExhibitionArranger.onAccepted(game(), DatabaseLoader.getInstance().getGameData(), match); // E-05
                 club.getScheduledMatches().add(match);
                 opponent.getScheduledMatches().add(match);
                 Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", opponent.getName() + " accept the friendly on "
@@ -646,7 +670,8 @@ public class FriendlyArranger {
                 other.getScheduledMatches().remove(friendly);
             }
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Friendly " + friendly.getId() + " on " + day
-                    + " called off: a competition match that day");
+                    + " called off: a competition match that day"
+                    + (friendly.getExhibition() != null ? " (the lamp firm keeps the deposit)" : ""));
             Club current = game().getCurrentClub();
             if (current != null && other != null) {
                 if (current.getId().equals(club.getId())) {
