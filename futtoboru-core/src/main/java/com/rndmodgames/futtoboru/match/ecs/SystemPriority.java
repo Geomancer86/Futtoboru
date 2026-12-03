@@ -50,6 +50,7 @@ public final class SystemPriority {
     public static final int DRAW_OVERHEAD = 1250;
     /** Name labels over the players (F-02). */
     public static final int DRAW_LABELS = 1260;
+    /** Lamp light map (later, E-21i optional; no lamps in the 1888 era). The daylight grade is {@link #DRAW_GRADE}. */
     public static final int DRAW_LIGHT = 1300;
     public static final int DRAW_PARTICLES = 1350;
     /** Crowd along the near touchline (in front of the players). */
@@ -58,6 +59,8 @@ public final class SystemPriority {
     public static final int DRAW_ATMOSPHERE = 1500;
     /** Shake, grade, flashes. */
     public static final int DRAW_CAMERA_FX = 1800;
+    /** Daylight grade by the match clock and date (E-21i), over everything including weather and fog. */
+    public static final int DRAW_GRADE = 1801;
     public static final int DRAW_DEBUG = 1850;
     public static final int DRAW_POST = 1900;
 
