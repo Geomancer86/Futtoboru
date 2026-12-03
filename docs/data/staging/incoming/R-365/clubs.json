@@ -1,0 +1,194 @@
+[
+ {
+  "id": "recoleta-football-club",
+  "name": "Recoleta",
+  "fullName": "Recoleta Football Club",
+  "founded": 1931,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+  ],
+  "nicknames": [
+   {
+    "name": "Los Funebreros",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+    ]
+   },
+   {
+    "name": "El Canario",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+    ]
+   },
+   {
+    "name": "El Cazafantasmas",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Recoleta_Football_Club"
+    ]
+   }
+  ],
+  "notes": "R-365: Asunción (barrio Recoleta, behind the cemetery of the same name); founded 12 February 1931 by the merger of the clubs 2 de Julio and Unión Pacífico; first president Juan Gardel; named after the Recoleta district. Also called Club Deportivo Recoleta or Deportivo Recoleta. Colours not printed in the text (kit image names suggest black and yellow, unconfirmed). Promoted to the Primera División in 2001 as División Intermedia champions, official titles: Segunda División (Intermedia) 2001 and 2024, Tercera División 1971 and 2022, Cuarta División (Primera C) 2015 (promoted to the Tercera on penalties after a semi-final); returned to the Primera División in 2024; amateur titles 1938, 1940, 1942, 1943; no Copa Paraguay. Played the Copa Sudamericana 2026 round of 16 against Boca Juniors (lost 1-3 and 0-4). Stadium Roque Battilana, capacity 6,000 (opening year not printed; the club bought the site in 1941, rebuilt 2002); a planned new stadium in Luque (8,000, coordinates 25°12′46″S 57°25′05″O) is not the current ground. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ },
+ {
+  "id": "san-antonio-bulo-bulo",
+  "name": "San Antonio Bulo Bulo",
+  "fullName": "Club Deportivo San Antonio del Trópico",
+  "founded": 1962,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/San_Antonio_Bulo_Bulo"
+  ],
+  "nicknames": [
+   {
+    "name": "El Santo",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/San_Antonio_Bulo_Bulo"
+    ]
+   },
+   {
+    "name": "El Matagigantes",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/San_Antonio_Bulo_Bulo"
+    ]
+   }
+  ],
+  "notes": "R-365: founded 31 October 1962 (founders not printed); the page title is San Antonio Bulo Bulo and the full name Club Deportivo San Antonio del Trópico; light blue and white. Home Estadio Dr. Carlos Villegas, Entre Ríos, Cochabamba department (capacity 17,000; opening year and coordinates not printed). Primera A (AFC, Cochabamba) 2021 and 2022; promoted to the Primera División in 2023 through the indirect promotion play-off against Libertad Gran Mamoré, six days after losing the Copa Simón Bolívar 2023 final to GV San José on penalties; Torneo Apertura 2024 champions and 2024 runners-up. In the 2026 table to 2 December it is 13th (27 played, 27 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ },
+ {
+  "id": "universitario-de-vinto",
+  "name": "Universitario de Vinto",
+  "fullName": "Fútbol Club Universitario (Vinto)",
+  "founded": 2005,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Universitario_de_Vinto"
+  ],
+  "nicknames": [
+   {
+    "name": "La U de Vinto",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Universitario_de_Vinto"
+    ]
+   },
+   {
+    "name": "Manzanero",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Universitario_de_Vinto"
+    ]
+   }
+  ],
+  "notes": "R-365: Vinto, Cochabamba department; affiliated to the Asociación Municipal de Fútbol Vinto on 23 March 2005; founded by the school friends Fernando Chávez and Ramiro Ayarde (students of the Universidad Adventista de Bolivia, today president and first vice-president). Colours not printed. Cochabamba interprovincial titles 2015-2019 and 2021; national interprovincial runner-up 2016 and 2017; won the Copa Simón Bolívar 2021 (final v Universitario de Sucre) and so reached the División Profesional, in the Primera División since 2022; Apertura 2024 runner-up. Stadium Hipólito Lazarte (about 2,000; opening not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ },
+ {
+  "id": "real-tomayapo",
+  "name": "Real Tomayapo",
+  "fullName": "Club Deportivo y Cultural Real Tomayapo",
+  "founded": 1965,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Tomayapo"
+  ],
+  "nicknames": [
+   {
+    "name": "Verde",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Tomayapo"
+    ]
+   },
+   {
+    "name": "Verdolaga",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Tomayapo"
+    ]
+   }
+  ],
+  "notes": "R-365: Tarija; the page contradicts itself on the foundation: the history section says 7 April 1965 (staged), the infobox 2 February 1999; the founder named is Marino Valdez (carpentry shop in the barrio 4 de Julio). Dark green shirt, white shorts and socks (away: white shirt, green shorts and socks); no official colours stated. Promoted to the Primera B of the Tarija association in 2012, to the top Tarija level in 2014-15 (4-3 over Independiente de Tarija), Tarija Apertura champions 2019 (Clausura runner-up), won the Copa Simón Bolívar 2020 and reached the Primera División of Bolivia. Stadium IV Centenario, Tarija (barrio La Pampa, Av. Potosí). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ },
+ {
+  "id": "llaneros-fc-villavicencio",
+  "name": "Llaneros (Villavicencio)",
+  "fullName": "Llaneros Fútbol Club",
+  "founded": 2012,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Llaneros"
+  ],
+  "nicknames": [
+   {
+    "name": "Los Nuevos Centauros",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Llaneros"
+    ]
+   },
+   {
+    "name": "Los Indomables",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Llaneros"
+    ]
+   },
+   {
+    "name": "Los Metenses",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Llaneros"
+    ]
+   },
+   {
+    "name": "Los Baquianos",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Llaneros"
+    ]
+   }
+  ],
+  "notes": "R-365: Villavicencio (Meta); founded 20 April 2012 by public deed after the sale of the licence and players of Academia Fútbol Club (not a renaming); present at the act: Jorge Leyva, Enrique Braidy (president), the mayor Juan Guillermo Zuluaga and the governor Alan Jara (founders not named as such). Colours white, black and gold (infobox; the crest section says yellow, black and white). Lost the 2017-II Primera B promotion final to Itagüí Leones; Apertura 2023 runner-up to Patriotas; first professional title Primera B 2024-I (beat Orsomarso 4-3 on penalties). In the Primera A in 2026. Ground Estadio Bello Horizonte Rey Pelé (19,000 per the infobox, about 15,000 elsewhere on the page). Only the first 100,000 characters of the page were read. Different club from `llaneros-de-guanare` (Venezuela). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ },
+ {
+  "id": "alianza-valledupar",
+  "name": "Alianza Valledupar",
+  "fullName": "Alianza Fútbol Club",
+  "founded": 2024,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Alianza_Valledupar"
+  ],
+  "nicknames": [
+   {
+    "name": "Los Vallenatos",
+    "period": false,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Alianza_Valledupar"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Alianza F. C.",
+    "from": 2024,
+    "to": 2025,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Alianza_Valledupar"
+    ]
+   }
+  ],
+  "notes": "R-365: Valledupar (Cesar); founded 16 January 2024 as Alianza F. C. and called Alianza Valledupar from 2025; successor of the 'disappeared' Alianza Petrolera (staged as `alianza-petrolera`), whose licence the owner and president Carlos Ferreira moved to Valledupar; the club's creation is credited to the local politician Ape Cuello (founders not named). Blue, white and red. First Primera A season 2024. Honours: none printed. Whether this is a continuation of `alianza-petrolera` or a separate club is a PM question; staged separately because the page gives a new foundation date. Stadium Armando Maestre Pavajeau (11,500, opened 1974). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+ }
+]
