@@ -103,6 +103,9 @@ public class ClubInfoScreenTable extends VisTable {
             this.add(card).colspan(2).left().growX().pad(gap);
             this.row();
         }
+        // AN-02: the club's record book, from the matches played
+        this.add(ClubRecordsPanel.records(currentGame, club)).colspan(2).left().growX().pad(gap);
+        this.row();
     }
 
     private static String fullName(com.rndmodgames.futtoboru.data.Person p) {

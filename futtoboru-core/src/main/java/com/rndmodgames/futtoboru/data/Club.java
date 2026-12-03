@@ -83,6 +83,7 @@ public class Club implements Serializable {
 
     /** FAN-01: the supporters' mood and its last causes ({@code engine.fans.Supporters}); optional in saves. */
     private SupportersMood supporters;
+    private ClubRecords records;
 
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
@@ -360,6 +361,15 @@ public class Club implements Serializable {
 
     public void setSupporters(SupportersMood supporters) {
         this.supporters = supporters;
+    }
+
+    /** AN-02: the club's record book, or null before its first competitive match (optional in saves). */
+    public ClubRecords getRecords() {
+        return records;
+    }
+
+    public void setRecords(ClubRecords records) {
+        this.records = records;
     }
 
     /** G-09: the training (week plan, intensity, special weeks, reports), or null before the first game day. */

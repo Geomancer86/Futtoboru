@@ -656,6 +656,9 @@ public final class CommitteeManager {
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());
         }
+        if (ours) {
+            com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
+        }
         Log.info(Log.ENGINE_JOBS, "CommitteeManager", "The committee of " + club.getName() + " dismissed "
                 + (secretary != null ? fullName(secretary) : c.getSecretaryId()) + " (confidence "
                 + c.getConfidence() + ")");

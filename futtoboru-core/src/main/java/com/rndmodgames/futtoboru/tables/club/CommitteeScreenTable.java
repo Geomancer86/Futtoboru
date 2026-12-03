@@ -127,6 +127,9 @@ public class CommitteeScreenTable extends VisTable {
                 3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
         add(supporters).colspan(2).top().left().growX().pad(gap).row();
 
+        // AN-02: the secretary's career record
+        add(ClubRecordsPanel.career(currentGame)).colspan(2).top().left().growX().pad(gap).row();
+
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
         add(motionsCard(currentGame, club, c)).colspan(2).top().left().growX().pad(gap).row();
 

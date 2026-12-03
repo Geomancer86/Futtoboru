@@ -244,6 +244,7 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
     /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
     private com.rndmodgames.futtoboru.data.SigningProposal proposedSignings;
+    private com.rndmodgames.futtoboru.data.CareerRecord careerRecord;
     /** RET-02e: how the player's club's retained list was settled at the last rollover (optional, saveVersion 3). */
     private com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement;
     /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
@@ -534,6 +535,22 @@ public class SaveGame implements Serializable {
     /** @return BUG-12: the signings waiting for the player's answer, or null */
     public com.rndmodgames.futtoboru.data.SigningProposal getProposedSignings() {
         return proposedSignings;
+    }
+
+    /** AN-02: the secretary's career record (created on first use; null in an old save until then). */
+    public com.rndmodgames.futtoboru.data.CareerRecord getCareerRecord() {
+        return careerRecord;
+    }
+
+    public com.rndmodgames.futtoboru.data.CareerRecord careerRecord() {
+        if (careerRecord == null) {
+            careerRecord = new com.rndmodgames.futtoboru.data.CareerRecord();
+        }
+        return careerRecord;
+    }
+
+    public void setCareerRecord(com.rndmodgames.futtoboru.data.CareerRecord careerRecord) {
+        this.careerRecord = careerRecord;
     }
 
     public void setProposedSignings(com.rndmodgames.futtoboru.data.SigningProposal proposedSignings) {
