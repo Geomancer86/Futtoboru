@@ -66,3 +66,28 @@ tool rule: top-level record kept, sources and notes merged): ALL-00 darwen x4 se
 sunderland-albion 1889-91, birmingham-st-georges 1889-92; RS-90 preston 1890-91; RS-90b derby 1889-91; RS-91 preston and derby
 1891-92; RS-92 burton-swifts, walsall, grimsby-town, crewe-alexandra 1892-93. Validator warnings net +51 (0 errors; new kinds): 46
 "no position" (men now in more squads), 17 thin squads, 7 men listed in two squads (Alliance/League moves, not merged).
+
+## PACK-89 dry run (PREP-DRY, 2026-12-03)
+`python tools/data/staging.py promote --season 1889-90 --dry-run --out target/dryrun/1889-90 [--strict]` (same:
+`python tools/data/promote_season.py ...`) copies `gamedata/` to `--out` (core is never written), adds the staged
+`seasons/1889-90/{season,history,squads}.json` and every club, ground, person and competition they name that core lacks
+(from staging, with their `text/en/history.json` entries), runs `assign_ids` on the copy (never the real `ids.json`) and the
+full `validate.py` on it. Exit 1 on a validator error or a record missing in staging too. `--strict` turns
+`STRICT_SQUAD_DUPLICATES` on for that run only. `StagedPackDryRunTests` (slow) runs the command and loads the copy with
+`GameData`: the 1889-90 League edition (12 members), the FA Cup edition, Preston's squad and the history load with no errors.
+Result today: 49 clubs, 21 grounds, 345 people added, 418 numbers assigned on the copy, 0 blockers, 0 errors, 634 warnings.
+Under `--strict` there are **18 errors**, the only blockers found:
+- Missing clubs, grounds, competitions, ids or fields Java rejects: none (all 73 squads' clubs and both editions resolve; Java loads the copy with 0 errors).
+- 18 men in two or three squads with no sourced `moves` entry (STRICT_SQUAD_DUPLICATES; same 18 as `--pack-ready 1889-90`):
+  `alec-brady-1865` (everton, sunderland-albion), `alexander-barbour-1862` (bolton-wanderers, accrington),
+  `arthur-walters-1864` and `percy-walters-1863` (old-carthusians, corinthians), `dick-wilcock-1865` and `jack-hallam-1865`
+  (small-heath, oswestry), `edmund-currey-1868` (old-carthusians, corinthians, oxford-university), `george-gillespie-1858`
+  (rangers, queens-park), `harry-daft-1866` (notts-county, corinthians), `haydn-morley-1864` (derby-county, sheffield-wednesday),
+  `jack-bell-1868` and `john-mcleod-1866` (dumbarton, heart-of-midlothian), `robert-stewart-1868` (cliftonville,
+  st-columbs-court), `samuel-cooke-1865` (belfast-ymca, cliftonville), `tinsley-lindley-1865` (nottingham-forest, corinthians),
+  `william-moon-1868` (old-westminsters, corinthians), `william-p-jones-1865` (druids, wynnstay), `willie-groves-1865`
+  (celtic, hibernian). Each needs a sourced `moves` entry or one squad slot removed before the STRICT flip.
+- Scope: the dry run promotes all 73 staged 1889-90 squads (England, Scotland, Wales, Ireland, amateurs); PACK-89 may keep
+  fewer. 50 of them are thin (under 11 men) and 553 men have no position (warnings; the generator fills them).
+- Not covered (outside the staged season folder): `results.json` (reference CSV only), `era/events.json`, `es` text, the
+  `proposed/` officials and institutions.

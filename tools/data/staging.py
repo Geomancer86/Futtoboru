@@ -8,6 +8,9 @@ Subcommands (each takes --staging DIR; validate also --root DIR, the gamedata fo
   split-club <old> --season-map S=NEW[,S=NEW...] [--retire-note TEXT] [--dry-run]
                                    move <old>'s squads (per season) and official rows (by their `from` year) to the
                                    clubs that really played then; the old club record stays (retire it by a note)
+  promote --season S --dry-run --out DIR [--strict]
+                                   PREP-DRY: one staged season + the records it needs into a temp copy of gamedata at
+                                   DIR (ids assigned on the copy, full validate; --strict = STRICT_SQUAD_DUPLICATES)
   status                           print the README status table
   validate --pack-ready <season|all>
                                    VAL-03: what each 1889-90..1892-93 pack still lacks (no full validation; exit 0)
@@ -938,6 +941,11 @@ def cmd_validate(args) -> int:
 
 
 # ---------------------------------------------------------------------------------------------------------- main
+def cmd_promote(args) -> int:
+    import promote_season
+    return promote_season.run(args.season, args.staging, args.root, args.out, args.strict)
+
+
 def parser() -> argparse.ArgumentParser:
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
@@ -966,6 +974,12 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--retire-note", help="text appended to the old club's notes")
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(func=cmd_split_club)
+    p = sub.add_parser("promote", parents=[common], help="dry-run promote one staged season into a temp gamedata copy")
+    p.add_argument("--season", required=True)
+    p.add_argument("--dry-run", action="store_true", required=True)
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--strict", action="store_true")
+    p.set_defaults(func=cmd_promote)
     p = sub.add_parser("status", parents=[common], help="print the README status table")
     p.set_defaults(func=cmd_status)
     p = sub.add_parser("validate", parents=[common], help="validate staging against a temp copy of core")
