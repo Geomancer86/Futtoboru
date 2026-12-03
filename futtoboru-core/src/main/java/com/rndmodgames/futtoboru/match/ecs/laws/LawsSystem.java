@@ -93,6 +93,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private final RulesProfile rules;
     private final RandomSource appealRandom;
     private final RandomSource discipline;
+    /** CAL-E: whether a zone foul is punished with a penalty kick ({@link LawsParams#penaltyAwardShare}). */
+    private final RandomSource penaltyAward;
     private final Adjudicator adjudicator;
     private final Adjudicator.Noise offsideNoise;
     private final Adjudicator.Noise foulNoise;
@@ -138,6 +140,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.rules = pp.rules;
         this.appealRandom = world.random().fork("laws:appeal");
         this.discipline = world.random().fork("laws:discipline");
+        this.penaltyAward = world.random().fork("laws:penalty-award");
         this.adjudicator = new Adjudicator(world.random().fork("officials:noise"));
         adjudicator.setLinesmen(lp.linesmanLeanFactor, lp.flagTrust); // ENG-LINESMEN: 1891+ flags
         this.offsideNoise = new Adjudicator.Noise(lp.offsideSigmaBaseM, lp.offsideSigmaPerM, lp.offsideSigmaPerLineM,
@@ -674,7 +677,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
     }
 
-    /** Free kick to {@code team} at (x, y), a penalty instead from 1891 for a foul in the defenders' penalty zone. */
+    /**
+     * Free kick to {@code team} at (x, y), a penalty instead from 1891 for a foul in the defenders' penalty zone that
+     * the referee judges intentional (CAL-E: {@link LawsParams#penaltyAwardShare} of them).
+     */
     private Restart freeKick(Team team, double x, double y, boolean penaltyPossible) {
         double hl = pitch.halfLength();
         double hw = pitch.halfWidth();
@@ -682,7 +688,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         y = Math.max(-hw, Math.min(hw, y));
         if (penaltyPossible && rules.penalties()) {
             PitchEnd end = ends.endDefendedBy(team.other());
-            if (pitch.inPenaltyZone(end, x, y)) {
+            if (pitch.inPenaltyZone(end, x, y) && penaltyAward.nextDouble() < lp.penaltyAwardShare) {
                 double px = end.sign() * (hl - 12 * PitchParams.YARD);
                 return new Restart(RestartType.PENALTY_KICK, team, new Vec3(px, 0, 0),
                         rules.offsideFrom(RestartType.PENALTY_KICK), true, false);

@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.39"; // ENG-LINESMEN: 1891+ linesmen flag, the referee rules (1888-91 unchanged)
+    public static final String ENGINE_VERSION = "ecs-0.40"; // CAL-E: 1891+ penalty only for intentional fouls, cover tightens from 1890 (1888-90 unchanged)
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
