@@ -29,8 +29,8 @@ class DiveViewTest {
     @Test
     void parryIsAppendedAndASideSaveThatWasParriedIsAParry() {
         Cue[] all = Cue.values();
-        assertEquals(Cue.PARRY, all[all.length - 1]);
-        assertEquals(Cue.PASS, all[all.length - 2], "replays store ordinals: nothing moved");
+        assertEquals(Cue.PARRY, all[Cue.PARRY.ordinal()]);
+        assertEquals(Cue.PASS, all[Cue.PARRY.ordinal() - 1], "replays store ordinals: nothing moved");
         ActionRecord r = new ActionRecord();
         r.outcome = ActionRecord.PARRIED;
         r.intent = ActionIntent.KEEPER_CATCH;

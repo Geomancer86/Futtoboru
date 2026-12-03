@@ -362,6 +362,29 @@ class WeeklyPaperTests {
         assertFalse(body.contains("The Committee Room") || body.contains("The Gates"), body);
     }
 
+    @Test
+    void anAiSecretarysMoveIsPrintedFromTheStoredMove() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club bolton = club("Bolton Wanderers", "Roberts");
+        Club everton = club("Everton", "Dick");
+        Person smith = new Person();
+        smith.setId(game.getIdAllocator().nextId());
+        smith.setName("J.");
+        smith.setLastname("Smith");
+        game.getAllPersons().add(smith);
+        game.getSecretaryMoves().add(new com.rndmodgames.futtoboru.data.jobs.SecretaryMove(
+                LocalDateTime.of(1888, 10, 3, 0, 0), smith.getId(), bolton.getId(), everton.getId()));
+        // a move of the week before is old news
+        game.getSecretaryMoves().add(new com.rndmodgames.futtoboru.data.jobs.SecretaryMove(
+                LocalDateTime.of(1888, 9, 26, 0, 0), smith.getId(), everton.getId(), bolton.getId()));
+
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+
+        assertTrue(body.contains("Mr Smith leaves Bolton Wanderers for Everton; the Bolton Wanderers committee seeks a "
+                + "secretary."), body);
+        assertFalse(body.contains("leaves Everton"), body);
+    }
+
     // ------------------------------------------------------------------------------------- NP-04 regional papers
 
     private static Press.Paper paper(String id, String tone, List<String> favours, List<String> needles, int appetite) {

@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | MED-01: treatment choices for a hurt man (trainer's sponge / bone-setter / rest: cost, weeks, risk in words + stars), AI clubs same; no committee vote (B3 committee) | WORKSTATION | `ws/MED-01` | 2026-12-03 |
 | FIN-OD: overdraft with Bank Rate (club in debt pays interest following Bank Rate, Baring crisis 1890; letters + why line; AI clubs same), ERA_ECONOMY_MONEY §7 (a) | WORKSTATION | `ws/FIN-OD` | 2026-12-03 |
-| JOB-02 (crossing in engine/jobs, logged): AI secretaries apply for and move to better posts, leaving vacancies clubs fill | WORKSTATION | `ws/JOB-02` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -44,6 +43,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-VOICES: FUT-03 B-19 Voices on the pitch (result-changing, serial): shouts, captain relay, appeals, crowd-noise field, home-umpire bias to 1891-92, bench orders era-gated | WORKSTATION | `ws/ENG-VOICES` | 2026-12-03 |
 | VIEW-PATCHES: FUT-03 A-10 view: draw PatchPitch mud/firm cells, viewer mud seeded from the ground (view-only) | WORKSTATION | `ws/VIEW-PATCHES` | 2026-12-03 |
 | CAL-C: FUT-03 CAL pass for wave 'Team and era' (ecs-0.35): AI-S2 BTs, AI-S3 GOAP+IQ, ENG-TEAM1/2, VOICES - contract green, shout volume to design | WORKSTATION | `ws/CAL-C` | 2026-12-03 |
+| PIN-FIX: D31: RetainedAdviceTests.theSplitChangesNoOutcome hash red on develop (suspect IQ-ATTR-2 ContractTerms.ability) | WORKSTATION | `ws/PIN-FIX` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
