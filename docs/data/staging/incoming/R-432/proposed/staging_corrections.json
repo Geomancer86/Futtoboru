@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1891-england-v-scotland",
+    "field": "announced",
+    "old": "1891-04-06",
+    "new": "1891-04-04",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://englandstats.com/matches.php?mid=43",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "R-432: London Hearts, englandstats (mid 43, 'Saturday, 4th April 1891') and the Wikipedia 1890-91 Home Championship page all print 4 April 1891; RSSSF England results prints 06/04/1891, which R-128 followed (reversing an earlier 1891-04-04). PM decides: three sources against one, and 4 April is a Saturday like every other Home Championship day of the season. R-11 person notes already say 4 Apr 1891. announced and effective move together.",
+    "applied": false
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-england-v-scotland",
+    "field": "effective",
+    "old": "1891-04-06",
+    "new": "1891-04-04",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://englandstats.com/matches.php?mid=43",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "R-432: London Hearts, englandstats (mid 43, 'Saturday, 4th April 1891') and the Wikipedia 1890-91 Home Championship page all print 4 April 1891; RSSSF England results prints 06/04/1891, which R-128 followed (reversing an earlier 1891-04-04). PM decides: three sources against one, and 4 April is a Saturday like every other Home Championship day of the season. R-11 person notes already say 4 Apr 1891. announced and effective move together.",
+    "applied": false
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "j-william-thompson-1865",
+    "firstName": "J. William",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18890309.html"
+    ],
+    "notes": "R-432: printed as J. William Thompson (Belfast Athletic) in the Ireland XI v Scotland, 9 Mar 1889 (London Hearts); event note prints Thompson only. One cap. No birth found, 1865 is a placeholder. Not merged with the staged Thompsons (james-thompson-1865, alexander-h-thompson-1865, willie-thompson-1865): no name+club match."
+  },
+  {
+    "id": "john-lemon-1865",
+    "firstName": "John",
+    "lastName": "Lemon",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "R-432: Ireland scorer v Wales, 27 Apr 1889 (Wikipedia 1888-89 British Home Championship: John Lemon, no minute); not named in any XI found. No birth found, 1865 is a placeholder. Club unknown."
+  },
+  {
+    "id": "billy-galbraith-1865",
+    "firstName": "Billy",
+    "lastName": "Galbraith",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://nifootball.blogspot.com/2010/11/023-8-february-1890.html"
+    ],
+    "notes": "R-432: Ireland goalkeeper v Wales at Shrewsbury, 8 Feb 1890 (Northern Ireland Statistics blog, no club printed). No birth found, 1865 is a placeholder. A surname-only staged galbraith-1865 exists: not merged (no name+club match)."
+  },
+  {
+    "id": "john-murray-vale-of-leven-1865",
+    "firstName": "John",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18900322.html"
+    ],
+    "notes": "R-432: John Murray (Vale of Leven), left-back, Scotland v Wales 22 Mar 1890 (London Hearts, event notes). No birth found, 1865 is a placeholder. Not merged with john-murray-1865 (Sunderland) or john-murray-1865-2 (Renton): no name+club match."
+  }
+]
