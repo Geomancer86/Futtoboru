@@ -1,0 +1,384 @@
+{
+  "club": {
+    "ik-sirius": {
+      "hook": "An Uppsala club of 1907 whose men's side is printed as Swedish champions in 2026.",
+      "history": [
+        "IK Sirius was founded in Uppsala on 9 August 1907 and took the name IK Sirius on 5 April 1908, after Svartbäckens IK and IK Spurt had been discussed. Its men's football side plays at Studenternas IP.",
+        "The page records that the men's team became Swedish champions in 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IK_Sirius"
+      ]
+    },
+    "if-brommapojkarna": {
+      "hook": "A Bromma club of 1942 that has gone up to the Swedish top flight again and again.",
+      "history": [
+        "IF Brommapojkarna was founded on 13 April 1942 in the Bromma borough of Stockholm and plays at Grimsta IP, capacity 6,820.",
+        "The club won the Superettan in 2017 and 2022 and was runner-up in 2012; it won Division 1 Norra in 2016 and Division 2 Östra Svealand in 1998, 2000 and 2001. It reached Allsvenskan through the play-offs in 2006 and 2008 and by finishing second in 2012, and the page lists further promotions in 2016, 2017, 2021 and 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IF_Brommapojkarna"
+      ]
+    },
+    "ostersunds-fk": {
+      "hook": "A club of 1996 from Östersund that won the Swedish Cup in 2016-17 and played Arsenal in Europe.",
+      "history": [
+        "Östersunds FK was founded on 31 October 1996 and plays at the Jämtkraft Arena, opened in 2007, capacity 8,545.",
+        "After winning Division 1 Norra in 2012 it went up through the divisions and played in Allsvenskan from 2016 until its relegation in 2021. It won the Svenska Cupen in 2016-17, which took it into the UEFA Europa League in 2017-18: second in its group, it lost 4-2 on aggregate to Arsenal in the round of 32."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%96stersunds_FK"
+      ]
+    },
+    "falkenbergs-ff": {
+      "hook": "A Halland club of 1928 that won the Superettan in 2013.",
+      "history": [
+        "Falkenbergs FF was founded on 3 January 1928 in Falkenberg. It moved into the newly built Falcon Alkoholfri Arena in 2017, capacity 5,500.",
+        "The club rose to Division 2 in 1986 and Division 1 in 1987, won the Superettan in 2013 to reach Allsvenskan, and was promoted again in 2018 as Superettan runner-up. It returned to the Superettan in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falkenbergs_FF"
+      ]
+    },
+    "atvidabergs-ff": {
+      "hook": "A small Östergötland club of 1907 that won the Swedish league in 1972 and 1973.",
+      "history": [
+        "Åtvidabergs FF dates from 1 July 1907, when it began as Åtvidabergs IF; the football section later became a separate club. It plays at Kopparvallen, capacity 8,100.",
+        "The club reached Allsvenskan in 1967, was runner-up in 1970 and 1971 and champion in 1972 and 1973, and won the Svenska Cupen in 1969-70 and 1970-71. It returned to the top flight in 2009, its first season there since 1982, and won the Superettan in 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+      ]
+    },
+    "varbergs-bois": {
+      "hook": "A Halland club of 1925 that made its top-flight debut in 2020.",
+      "history": [
+        "Varbergs BoIS was founded on 25 March 1925 in Varberg by men who had earlier started Haga Bollklubb. It plays at Påskbergsvallen, capacity 4,500.",
+        "The club was promoted in 1997, 2002, 2004, 2005, 2010, 2011 and 2019; the last promotion took it to Allsvenskan, where it made its top-flight debut in 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Varbergs_BoIS"
+      ]
+    },
+    "ifk-varnamo": {
+      "hook": "A Småland club of 1912 that won the Superettan in 2021.",
+      "history": [
+        "IFK Värnamo was founded in 1912 and plays at Finnvedsvallen in Värnamo, capacity 5,000.",
+        "The club climbed from Division 3 in 1996 through promotions in 2000, 2005 and 2010, won Division 1 Södra in 2010 and 2020, and won the Superettan in 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IFK_V%C3%A4rnamo"
+      ]
+    },
+    "syrianska-fc": {
+      "hook": "A Södertälje club of 1977 founded by the Syriac community that reached Allsvenskan in 2010.",
+      "history": [
+        "Syrianska FC was founded on 1 July 1977 in Södertälje as Suryoyo SK, and has been Syrianska SK since 1986 before taking its present name. It plays at the Södertälje Fotbollsarena, opened in 2005; the page prints a capacity of 6,100 in the infobox and 6,700 in the text.",
+        "The club won Division 1 Norra in 2008 and the Superettan in 2010, earning its first promotion to Allsvenskan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Syrianska_FC"
+      ]
+    },
+    "jonkopings-sodra-if": {
+      "hook": "A Jönköping club of 1922, Allsvenskan runner-up in 1949-50 and Superettan winner in 2015.",
+      "history": [
+        "Jönköpings Södra IF was founded on 9 December 1922 and plays at Stadsparksvallen, capacity 7,300; the page prints 1902 as the year the ground was built, with renovations in 1927 and 2020.",
+        "The club first reached Allsvenskan in 1944-45 after winning all 18 league games and the promotion play-offs. It finished second in Allsvenskan in 1949-50 and won the Superettan in 2015 to return to the top flight."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF"
+      ]
+    },
+    "dalkurd-ff": {
+      "hook": "A Kurdish-founded club of 2004 that rose from Division 6 to Allsvenskan by 2017.",
+      "history": [
+        "Dalkurd FF was founded on 26 September 2004 in Borlänge, Dalarna, and is now based in Uppsala, where it plays at Lötens IP, capacity 10,000.",
+        "The club won its division in 2005 (Division 6) and again in 2007, 2008, 2009 and 2015, then won promotion from the Superettan to Allsvenskan in 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalkurd_FF"
+      ]
+    },
+    "vasteras-sk": {
+      "hook": "A Västerås club of 1904 that won the Superettan in 2023 and 2025.",
+      "history": [
+        "Västerås SK was founded on 29 January 1904 and plays at the Hitachi Energy Arena, opened in 2008, capacity 8,750.",
+        "The club played its first Allsvenskan season in 1955-56. It won Division 1 Norra in 1996, 2010 and 2018 and the Superettan in 2023 and 2025, the latter bringing promotion to Allsvenskan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s_SK_FK"
+      ]
+    },
+    "cardiff-metropolitan-university-fc": {
+      "hook": "A university side from Cyncoed, Cardiff, that went into Europe in 2019.",
+      "history": [
+        "Cardiff Met began as Cardiff College of Education and, after several name changes (South Glamorgan Institute, Cardiff Institute of Higher Education, UWIC Inter Cardiff after a 2000-01 merger with Inter Cardiff, then UWIC), became Cardiff Metropolitan University in 2012. The page gives 1957 as its founding year and says it existed sometime before 1964. It plays at Cyncoed Stadium, capacity 1,620.",
+        "The club won the Welsh Football League Division One in 1975-76 and 2015-16, the Welsh Amateur Cup in 1968, 1969 and 1976, and the Welsh League Cup in 2019. On 19 May 2019 it beat Bala Town on penalties to reach the 2019-20 Europa League preliminary round, where it lost to Progrès Niederkorn on away goals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cardiff_Metropolitan_University_F.C."
+      ]
+    },
+    "carmarthen-town-afc": {
+      "hook": "A west Wales club of 1950 that won the Welsh Cup in 2006-07 and played in the UEFA Cup.",
+      "history": [
+        "Carmarthen Town was founded in 1950, entered the Carmarthenshire League that year and the Welsh Football League in 1953. It has played at Richmond Park since 1952, capacity 3,000.",
+        "The club won the Welsh Cup in 2006-07 after losing the finals of 1998-99 and 2004-05, and won the League Cup in 2004-05, 2012-13 and 2013-14. A third-place finish in 2000-01 took it into Europe for the first time; it played in the UEFA Intertoto Cup and the UEFA Cup, with a record European win of 5-1 over Longford Town in 2005 and a 0-8 defeat to SK Brann in 2007. It was relegated from the top flight in 2019-20, after about 24 years there."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carmarthen_Town_A.F.C."
+      ]
+    },
+    "caernarfon-town-fc": {
+      "hook": "A Gwynedd club of 1937 that won the Welsh Cup in 2025-26.",
+      "history": [
+        "Caernarfon Town Football Club was founded in 1937; the page names earlier town sides Carnarvon Athletic (1876), Caernarvon Ironopolis (1895) and Caernarvon United (1906) as predecessors. It plays at The Oval, capacity 3,000, where Carnarvon Athletic had settled in 1888.",
+        "The club won the Cymru Alliance in 2000-01, 2015-16 and 2017-18, and in 1986-87 reached the third round of the FA Cup, losing to Barnsley after a replay. It won the Cymru Premier play-off final against Penybont on 18 May 2024 to reach European football for the first time, and won the Welsh Cup in 2025-26, beating Flint Town United 3-0."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Caernarfon_Town_F.C."
+      ]
+    },
+    "haverfordwest-county-afc": {
+      "hook": "A Pembrokeshire club of 1899 that reached European qualifying rounds in 2004-05 and 2023-24.",
+      "history": [
+        "Haverfordwest County began in 1899 as Haverfordwest F.C., became Haverfordwest Town in 1901 and Haverfordwest Athletic in 1936, and took its present name after promotion in 1956. It plays at Bridge Meadow Stadium, capacity 2,100.",
+        "The club won the Welsh League top flight in 1956-57, 1980-81 and 1989-90. It was a founder member of the League of Wales in 1992-93, resigned in 1994 and returned in 1997. It played in the 2004-05 UEFA Cup, and after winning the 2022-23 play-off final on penalties against Newtown it entered the Conference League qualifiers in 2023-24, losing to B36 Tórshavn."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C."
+      ]
+    },
+    "port-talbot-town-fc": {
+      "hook": "A Neath Port Talbot club of 1901 that played in Europe in 2010-11.",
+      "history": [
+        "Port Talbot Town began in 1901 as Port Talbot Athletic, was called Seaside Athletic from the 1928-29 season, and took the name Port Talbot Town in 2001. It plays at Victoria Road, capacity 6,000.",
+        "The club won Division 2 West in 1961-62 and was promoted to the League of Wales in 2000. It lost the 2010 Welsh Cup final 3-2 to Bangor City and played in the 2010-11 Europa League, going out 7-1 on aggregate to TPS Turku. It was relegated from the top flight in 2016 after the FAW refused it a domestic licence."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Talbot_Town_F.C."
+      ]
+    },
+    "flint-town-united-fc": {
+      "hook": "A Flintshire club of 1886, Welsh Cup winners in 1953-54.",
+      "history": [
+        "Flint Town United began in 1886 as Flint F.C., became Flint Town in 1905 and took the name Flint Town United in 1946, after Flint Town merged with Flint Athletic. It plays at Cae-y-Castell, capacity 1,000.",
+        "The club lost the 1890-91 Welsh Amateur Cup final 4-1 to Wrexham Victoria. In August 1891 its goalkeeper Arthur Bartley died of injuries from a match, described on the page as the first known fatality in modern Welsh football. Flint lost the 1925 Welsh Cup final to Wrexham, won it in 1953-54 by beating Chester City 2-0, became the first Cymru Alliance champions in 1990-91 and were founder members of the League of Wales in 1993."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+      ]
+    },
+    "llandudno-fc": {
+      "hook": "A north Wales seaside club of 1878 that once hosted a Wales international.",
+      "history": [
+        "Llandudno F.C. dates to about 1878 as Gloddaeth Rovers; the page also gives 1966 as the formation of Llandudno Amateurs, and says the club took its present name in 1987. In 1898 it hosted a full international, Wales v Ireland, on the council field. It plays at Maesdu Park, opened in 1991, capacity 3,000.",
+        "The club were founder members of the Welsh National League (North) in 1921, won the Welsh League North in 1935-36 and 1936-37, and won the Cymru Alliance in 2014-15 for a first promotion to the Welsh Premier League. In 2016-17 it made its European debut and lost 7-1 on aggregate to IFK Göteborg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Llandudno_F.C."
+      ]
+    },
+    "afan-lido-fc": {
+      "hook": "A Port Talbot club of 1967 and a founder member of the League of Wales.",
+      "history": [
+        "Afan Lido was founded in 1967 in Port Talbot and joined the Welsh Football League in 1971-72. It plays at Marston Stadium, also called the Lido Ground, in Aberavon, capacity 4,200.",
+        "The club were founder members of the League of Wales in 1992, finished second in 1994-95 and won the Welsh League Cup in 1992-93, 1993-94 and 2011-12. It went down in 2004-05 after a points deduction for fielding an ineligible player and returned to the top flight in 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Afan_Lido_F.C."
+      ]
+    },
+    "briton-ferry-llansawel-afc": {
+      "hook": "A Neath Port Talbot club of 2009 that won Cymru South in 2023-24.",
+      "history": [
+        "Briton Ferry Llansawel was formed in 2009 by the merger of Briton Ferry Athletic and Llansawel and began in the Welsh Football League Third Division. It plays at Old Road, capacity 2,000.",
+        "The club rose to the First Division in 2014, was a founder member of Cymru South in 2019 and won that league in 2023-24, earning promotion to the Cymru Premier. In 2024-25 it finished tenth in its first Premier season and drew a record 1,384 to a 0-0 match with Barry Town United on 31 December 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C."
+      ]
+    },
+    "colwyn-bay-fc": {
+      "hook": "A north Wales club of 1881 that fought the FA of Wales in court in the 1990s.",
+      "history": [
+        "Colwyn Bay played its first match in January 1881 and joined the North Wales Coast League in 1898; the page gives the name Colwyn Bay United from 1907. It has played at Llanelian Road, Old Colwyn, since 1984, capacity 3,000; the record gate of 5,000 against Borough United in 1964 was at Eirias Park.",
+        "In 1992 a dispute with the Football Association of Wales over joining the League of Wales left the club playing outside Wales until a court injunction allowed a return in 1994; the High Court case was won in April 1995. The club won Northern Premier League Division One in 1991-92 and went up to the Conference North in 2011, came back to the Welsh system in 2019-20 and won Cymru North in 2022-23 and 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colwyn_Bay_F.C."
+      ]
+    },
+    "neath-fc": {
+      "hook": "A club of 2005 that reached Europe in 2011 and was wound up in 2012.",
+      "history": [
+        "Neath F.C. was formed in 2005 as Neath Athletic, from the merger of Neath and Skewen Athletic, and was renamed Neath F.C. in 2008 when it moved to The Gnoll, shared with Neath RFC; capacity 6,000. It won the Welsh Football League Division One in 2006-07 and finished seventh in its first Welsh Premier League season.",
+        "On 21 May 2011 it beat Prestatyn Town 3-2 in the Europa League play-off, and in 2011-12 lost 1-6 on aggregate to Aalesunds FK. It was refused FAW and UEFA licences for 2012-13 and was wound up at the High Court on 28 May 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neath_F.C."
+      ]
+    },
+    "pontypridd-united-afc": {
+      "hook": "A Pontypridd club of 1992 renamed United in 2022.",
+      "history": [
+        "Pontypridd United was founded in 1992 as Pontypridd Town AFC, when Pontypridd Sports & Social Club merged with Ynysybwl, and took its present name in June 2022. It plays at the USW Sports Park, Treforest, capacity 1,000, since 2017-18.",
+        "The club won the Welsh Football League Division Three in 2015-16 and, as runners-up in Cymru South in 2021-22, was promoted to the Cymru Premier."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pontypridd_United_A.F.C."
+      ]
+    },
+    "cambrian-united-fc": {
+      "hook": "A Rhondda club of 1965 promoted to the Cymru Premier in 2026.",
+      "history": [
+        "Cambrian United was founded in 1965 in Clydach Vale. After a 2002 merger with Clydach Vale Boys and Girls Club it played as Cambrian & Clydach Vale B.G.C., and it has been Cambrian United again since 2024-25. It plays at The M&P 3G Stadium, capacity 1,000.",
+        "The club won the Welsh Football League Division Three in 2005-06 and Division One in 2011-12, reached the 2018-19 Welsh League Cup final (lost 2-0 to Cardiff Metropolitan University) and in April 2026 confirmed promotion to the Cymru Premier as a top-two side in Cymru South."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+      ]
+    },
+    "carrick-rangers-fc": {
+      "hook": "A Carrickfergus club of 1939 that won the Irish Cup in 1976 from the B Division.",
+      "history": [
+        "Carrick Rangers was formed in 1939 when Barn Mills and Bubbles merged. It plays at Taylors Avenue, formerly the Barn Field, in Carrickfergus, capacity 1,500.",
+        "In 1976 the club won the Irish Cup as a B Division side, beating Linfield in the final, and in 1976-77 beat Aris Bonnevoie 4-3 on aggregate in the Cup Winners' Cup before losing 9-3 on aggregate to Southampton. It also won the County Antrim Shield in 1992-93 and 2025-26 and returned to the top flight in 2011, 2015 and 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carrick_Rangers_F.C."
+      ]
+    },
+    "bray-wanderers-fc": {
+      "hook": "A Wicklow seaside club that won the FAI Cup in 1990 and 1999.",
+      "history": [
+        "Bray Wanderers is described as founded in 1942 in its present form, though a Bray Wanderers side was formed in 1922. It plays at the Carlisle Grounds, capacity 3,200, and was Bray Wanderers A.F.C. until 2010.",
+        "The club was elected to the League of Ireland in 1985 and won the First Division that season. In 1990 it won the FAI Cup, described as the first First Division side to do so, and won it again in 1999. It was relegated from the Premier Division in October 2018 and merged with Cabinteely in November 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bray_Wanderers_F.C."
+      ]
+    },
+    "ucd-afc": {
+      "hook": "A Dublin university club of 1895 that won the FAI Cup in 1984.",
+      "history": [
+        "The club began in 1895 as the Catholic University Medical School Football Club and became University College Dublin AFC in 1908, when the university annexed the Medical School. It plays at the UCD Bowl, capacity 3,000, where it has been since 2008.",
+        "UCD was elected to the League of Ireland in 1979, won the FAI Cup in 1983-84 and lost 0-1 on aggregate to Everton in the 1984-85 Cup Winners' Cup. It won the First Division in 1994-95, 2009 and 2018, was relegated in 2023 and won the 2026 promotion/relegation play-off final 2-1 against Drogheda United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UCD_A.F.C."
+      ]
+    },
+    "warrenpoint-town-fc": {
+      "hook": "A County Down club of 1987 that reached the Irish top flight in 2012-13.",
+      "history": [
+        "Warrenpoint Town was founded in 1987 and plays at Milltown, Warrenpoint, capacity 1,450.",
+        "The club won IFA Championship 2 in 2010-11 and in 2012-13 reached the top flight for the first time through a play-off against Donegal Celtic won on away goals. It was relegated in 2015-16, won the NIFL Championship in 2016-17 and returned to the Premiership. In 2022-23 its licence applications were refused over an unpaid tax bill and it dropped to the NIFL Premier Intermediate League by agreement with the Irish FA."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Warrenpoint_Town_F.C."
+      ]
+    },
+    "galway-united-fc": {
+      "hook": "A Galway club of 1937 that won the FAI Cup in 1991.",
+      "history": [
+        "Galway United's club website gives 1937 as its founding year, although a newspaper report places the club in action in 1933. It was Galway Rovers until 1981-82 and plays at Eamonn Deacy Park, formerly Terryland Park, capacity 4,323.",
+        "The club made its League of Ireland debut in 1977-78, lost the 1985 FAI Cup final 1-0 to Shamrock Rovers and won the cup in 1991. In 2011 it dropped out of the league after debts, returned to football in 2014 and won the First Division in 2023 with a record 94 points."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galway_United_F.C."
+      ]
+    },
+    "finn-harps-fc": {
+      "hook": "A Donegal club of 1954 that won the FAI Cup in 1973-74.",
+      "history": [
+        "Finn Harps was founded in 1954 in Ballybofey, County Donegal, and plays at Finn Park; the page prints a capacity of 4,458 in the infobox and about 6,000 in the text.",
+        "The club joined the League of Ireland in May 1969 and lost 10-2 to Shamrock Rovers in its first senior game on 17 August 1969. It was league runner-up in 1972-73, 1975-76 and 1977-78 and won the FAI Cup in 1973-74, then played in the UEFA Cup and the Cup Winners' Cup. It won the First Division in 2004 and lost the 1999 FAI Cup final to Bray Wanderers after replays."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Finn_Harps_F.C."
+      ]
+    },
+    "waterford-fc": {
+      "hook": "A Munster club of 1930 that won six League of Ireland titles between 1966 and 1973.",
+      "history": [
+        "Waterford was founded in 1930. It played as Waterford United from May 1982 and announced a return to Waterford FC on 20 January 2017. It plays at the Waterford Regional Sports Centre, capacity 5,154.",
+        "The club won the League of Ireland six times between 1965-66 and 1972-73 and the FAI Cup in 1936-37 and 1979-80; in 1966-67 it lost 12-1 on aggregate to Vorwärts Berlin in the European Cup. It was relegated in 2006, won the First Division in 2017 and became fully professional in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waterford_F.C."
+      ]
+    },
+    "limerick-fc": {
+      "hook": "A Limerick club of 1937 that won two League of Ireland titles and met Real Madrid in 1980.",
+      "history": [
+        "Limerick F.C. was founded in 1937 and played its first match, a 1-0 win over Shamrock Rovers in the Dublin City Cup. It was known as Limerick United (from 1977 or 1979 to 1983, as sources differ), Limerick City (1983-1992) and, for the 2007 season, Limerick 37. It played at the Markets Field, capacity 2,000.",
+        "The club won the League of Ireland in 1959-60 and 1979-80 and the FAI Cup in 1970-71 and 1981-82. In 1980 it lost 2-1 to Real Madrid at Lansdowne Road in the European Cup. It received no licence in 2020 and was dissolved; a new entity, Limerick United, was licensed and later renamed Treaty United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Limerick_F.C."
+      ]
+    },
+    "newry-city-afc": {
+      "hook": "A Newry phoenix club of 2013 that won the NIFL Championship in 2021-22.",
+      "history": [
+        "Newry City AFC was launched on 7 March 2013 by former Newry Town player Ollie Ralph, after the earlier Newry City F.C. (founded in 1918 as Newry Town) was dissolved in September 2012 following a winding-up petition. The page says the new club has no legal connection to the old one and did not inherit its history. It plays at The Showgrounds, capacity 2,275.",
+        "The club won the NIFL Championship in 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+      ]
+    },
+    "donegal-celtic-fc": {
+      "hook": "A west Belfast club of 1970 that reached the Irish Premier League in 2006.",
+      "history": [
+        "Donegal Celtic Football & Social Club was founded in 1970 in the Lenadoon district of west Belfast and plays at Donegal Celtic Park, capacity 1,200. For years it was denied entry to the Irish League and played amateur football.",
+        "The club won the Northern Ireland Intermediate League eight times between 1989-90 and 2001-02 and entered the Irish League 2nd Division in 2002-03. In 2005-06 it finished runner-up, beat Institute 3-1 on aggregate to reach the Premier League and won the Irish Intermediate Cup. It was relegated to the third tier in March 2016 and the fourth in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donegal_Celtic_F.C."
+      ]
+    },
+    "longford-town-fc": {
+      "hook": "A Longford club of 1924 that won the FAI Cup in 2003 and 2004.",
+      "history": [
+        "Longford Town was founded in October 1924 and joined the League of Ireland in 1984. It plays at Strokestown Road, also known as Bishopsgate, capacity 5,097, having moved there in the 1990s.",
+        "The club lost the 2001 FAI Cup final 1-0 to Bohemians and won the cup in 2003 and 2004, as well as the League of Ireland Cup in 2004. It lost 3-1 on aggregate to Litex Lovech in the 2001-02 UEFA Cup qualifying round, was relegated in 2007 after a six-point deduction, won the First Division in 2014 and beat Shelbourne 1-0 in the 2020 play-off final to return to the Premier Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Longford_Town_F.C."
+      ]
+    },
+    "loughgall-fc": {
+      "hook": "An Armagh club of 1967 that returned to the Irish top flight in 2023.",
+      "history": [
+        "Loughgall F.C. was founded in 1967 and plays at Lakeview Park, capacity 1,650. It entered the old Irish League B Division in 1991 after playing mainly at junior level.",
+        "The club reached the Irish Premier League in 2004 and was relegated in 2007, a year in which it won the first division, the Intermediate Cup and the Mid-Ulster Cup. On 3 March 2018 it beat Glenavon 2-1 to reach the Irish Cup semi-final for the first time since 1997, and it returned to the top flight in April 2023 after winning the NIFL Championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Loughgall_F.C."
+      ]
+    },
+    "sporting-fingal-fc": {
+      "hook": "A Fingal club of 2007 that won the FAI Cup in 2009 and folded in 2011.",
+      "history": [
+        "Sporting Fingal was set up as a limited company on 19 November 2007 and launched in February 2008, making its League of Ireland debut on 8 March 2008 with a 5-1 loss to Longford Town. Its first-team home games were played at the Morton Stadium.",
+        "The club won promotion to the Premier Division for 2010 through a play-off against Bray Wanderers and won the 2009 FAI Cup, beating Sligo Rovers 2-1 in the final. It lost 6-4 on aggregate to Marítimo in the 2010-11 Europa League. In February 2011, unable to pay player wages, it cancelled all playing contracts and withdrew from competition, and it was dissolved that year."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sporting_Fingal_F.C."
+      ]
+    },
+    "wexford-fc": {
+      "hook": "A Crossabeg club of 2007 that won the First Division in 2015, formerly Wexford Youths.",
+      "history": [
+        "Wexford F.C. was founded on 6 February 2007 as Wexford Youths and dropped the 'Youths' for the 2017 season. It plays at Ferrycarrig Park, capacity 2,500 per the infobox.",
+        "The club played its first league game on 9 March 2007, a 2-2 draw at Monaghan United, and reached the 2008 League Cup final, losing 6-1 to Derry City. It won the First Division in 2015 and was promoted, but was relegated in 2016 after losing the play-off to Drogheda United."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wexford_F.C."
+      ]
+    }
+  }
+}

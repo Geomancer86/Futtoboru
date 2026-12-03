@@ -1,0 +1,380 @@
+[
+  {
+    "id": "studenternas-ip",
+    "name": "Studenternas IP",
+    "description": "Studenternas IP, IK Sirius ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IK_Sirius"
+    ],
+    "notes": "R-348: Uppsala; used by IK Sirius for men's football (and bandy); capacity and opening year not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "grimsta-ip",
+    "name": "Grimsta IP",
+    "description": "Grimsta IP, Brommapojkarna ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IF_Brommapojkarna"
+    ],
+    "notes": "R-348: Stockholm; capacity 6,820 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6820
+  },
+  {
+    "id": "jamtkraft-arena",
+    "name": "Jämtkraft Arena",
+    "description": "Jämtkraft Arena, Östersunds FK ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%96stersunds_FK"
+    ],
+    "notes": "R-348: Östersund; capacity 8,545, opened 2007 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8545
+  },
+  {
+    "id": "falcon-alkoholfri-arena",
+    "name": "Falcon Alkoholfri Arena",
+    "description": "Falcon Alkoholfri Arena, Falkenbergs FF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkenbergs_FF"
+    ],
+    "notes": "R-348: Falkenberg; capacity 5,500; the club moved in in 2017 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5500
+  },
+  {
+    "id": "kopparvallen",
+    "name": "Kopparvallen",
+    "description": "Kopparvallen, Åtvidabergs FF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%85tvidabergs_FF"
+    ],
+    "notes": "R-348: Åtvidaberg; capacity 8,100 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8100
+  },
+  {
+    "id": "paskbergsvallen",
+    "name": "Påskbergsvallen",
+    "description": "Påskbergsvallen, Varbergs BoIS ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Varbergs_BoIS"
+    ],
+    "notes": "R-348: Varberg; capacity 4,500 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "finnvedsvallen",
+    "name": "Finnvedsvallen",
+    "description": "Finnvedsvallen, IFK Värnamo ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFK_V%C3%A4rnamo"
+    ],
+    "notes": "R-348: Värnamo; capacity 5,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "sodertalje-fotbollsarena",
+    "name": "Södertälje Fotbollsarena",
+    "description": "Södertälje Fotbollsarena, Syrianska FC ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Syrianska_FC"
+    ],
+    "notes": "R-348: Södertälje; capacity 6,100 in the infobox and 6,700 in the text (infobox kept); opened 2005 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6100
+  },
+  {
+    "id": "stadsparksvallen",
+    "name": "Stadsparksvallen",
+    "description": "Stadsparksvallen, Jönköpings Södra IF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6pings_S%C3%B6dra_IF"
+    ],
+    "notes": "R-348: Jönköping; capacity 7,300; opening printed as 1902 (originally built), renovated 1927 and 2020. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7300
+  },
+  {
+    "id": "lotens-ip",
+    "name": "Lötens IP",
+    "description": "Lötens IP, Dalkurd FF ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalkurd_FF"
+    ],
+    "notes": "R-348: Uppsala; capacity 10,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 10000
+  },
+  {
+    "id": "hitachi-energy-arena",
+    "name": "Hitachi Energy Arena",
+    "description": "Hitachi Energy Arena, Västerås SK ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s_SK_FK"
+    ],
+    "notes": "R-348: Västerås; capacity 8,750, opened 2008 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8750
+  },
+  {
+    "id": "cyncoed-stadium",
+    "name": "Cyncoed Stadium",
+    "description": "Cyncoed Stadium, Cardiff Met ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff_Metropolitan_University_F.C."
+    ],
+    "notes": "R-348: Cyncoed, Cardiff; capacity 1,620 (510 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1620
+  },
+  {
+    "id": "richmond-park-carmarthen",
+    "name": "Richmond Park",
+    "description": "Richmond Park, Carmarthen Town ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carmarthen_Town_A.F.C."
+    ],
+    "notes": "R-348: Carmarthen; capacity 3,000 (1,000 seated); played there since 1952, opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "the-oval-caernarfon",
+    "name": "The Oval, Caernarfon",
+    "description": "The Oval, Caernarfon, Caernarfon Town ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caernarfon_Town_F.C."
+    ],
+    "notes": "R-348: Caernarfon; capacity 3,000 (600 seated); opening not printed (Carnarvon Athletic settled there in 1888 per the page). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "bridge-meadow-stadium",
+    "name": "Bridge Meadow Stadium",
+    "description": "Bridge Meadow Stadium, Haverfordwest County ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C."
+    ],
+    "notes": "R-348: Haverfordwest; capacity 2,100; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2100
+  },
+  {
+    "id": "victoria-road-port-talbot",
+    "name": "Victoria Road, Port Talbot",
+    "description": "Victoria Road, Port Talbot, Port Talbot Town ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Talbot_Town_F.C."
+    ],
+    "notes": "R-348: Port Talbot; capacity 6,000 (1,000 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "cae-y-castell",
+    "name": "Cae-y-Castell",
+    "description": "Cae-y-Castell, Flint Town United ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+    ],
+    "notes": "R-348: Flint; known as the Essity Stadium by sponsorship; capacity 1,000 (250 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "maesdu-park",
+    "name": "Maesdu Park",
+    "description": "Maesdu Park, Llandudno ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llandudno_F.C."
+    ],
+    "notes": "R-348: Llandudno; opened 1991, capacity 3,000 (1,100 seated); renamed Park MBi Maesdu in 2015 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "marston-stadium",
+    "name": "Marston Stadium",
+    "description": "Marston Stadium, Afan Lido ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Afan_Lido_F.C."
+    ],
+    "notes": "R-348: Aberavon, Port Talbot (also called the Lido Ground); capacity 4,200 as printed (701 or 601 seated on different lines); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4200
+  },
+  {
+    "id": "old-road-briton-ferry",
+    "name": "Old Road, Briton Ferry",
+    "description": "Old Road, Briton Ferry, Briton Ferry Llansawel ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Briton_Ferry_Llansawel_A.F.C."
+    ],
+    "notes": "R-348: Briton Ferry; capacity 2,000; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "llanelian-road",
+    "name": "Llanelian Road",
+    "description": "Llanelian Road, Colwyn Bay ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colwyn_Bay_F.C."
+    ],
+    "notes": "R-348: Old Colwyn; capacity 3,000; the club moved there in 1984; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "the-gnoll",
+    "name": "The Gnoll",
+    "description": "The Gnoll, Neath ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neath_F.C."
+    ],
+    "notes": "R-348: Neath; capacity 6,000, shared with Neath RFC from 2008; opening not printed (groundbreaking listed as 1848). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "usw-sports-park",
+    "name": "USW Sports Park",
+    "description": "USW Sports Park, Pontypridd United ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontypridd_United_A.F.C."
+    ],
+    "notes": "R-348: Treforest Industrial Estate, Pontypridd; capacity 1,000; used since 2017-18; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "cambrian-mp-3g-stadium",
+    "name": "The M&P 3G Stadium",
+    "description": "The M&P 3G Stadium, Cambrian United ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+    ],
+    "notes": "R-348: Clydach Vale; capacity 1,000; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "taylors-avenue",
+    "name": "Taylors Avenue",
+    "description": "Taylors Avenue, Carrick Rangers ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrick_Rangers_F.C."
+    ],
+    "notes": "R-348: Carrickfergus (formerly the Barn Field); capacity 1,500; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1500
+  },
+  {
+    "id": "carlisle-grounds",
+    "name": "Carlisle Grounds",
+    "description": "Carlisle Grounds, Bray Wanderers ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bray_Wanderers_F.C."
+    ],
+    "notes": "R-348: Bray; capacity 3,200; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3200
+  },
+  {
+    "id": "ucd-bowl",
+    "name": "UCD Bowl",
+    "description": "UCD Bowl, UCD ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UCD_A.F.C."
+    ],
+    "notes": "R-348: Dublin (UCD); capacity 3,000 (1,500 seated); played there since 2008; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "milltown-warrenpoint",
+    "name": "Milltown, Warrenpoint",
+    "description": "Milltown, Warrenpoint, Warrenpoint Town ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warrenpoint_Town_F.C."
+    ],
+    "notes": "R-348: Warrenpoint, County Down; capacity 1,450 (150 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1450
+  },
+  {
+    "id": "eamonn-deacy-park",
+    "name": "Eamonn Deacy Park",
+    "description": "Eamonn Deacy Park, Galway United ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galway_United_F.C."
+    ],
+    "notes": "R-348: Galway (formerly Terryland Park); capacity 4,323 (3,300 seats); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4323
+  },
+  {
+    "id": "finn-park",
+    "name": "Finn Park",
+    "description": "Finn Park, Finn Harps ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finn_Harps_F.C."
+    ],
+    "notes": "R-348: Ballybofey; capacity 4,458 (351 seated) in the infobox, about 6,000 in the text (infobox kept); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4458
+  },
+  {
+    "id": "waterford-regional-sports-centre",
+    "name": "Waterford Regional Sports Centre",
+    "description": "Waterford Regional Sports Centre, Waterford ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waterford_F.C."
+    ],
+    "notes": "R-348: Waterford; capacity 5,154 (3,052 seated); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5154
+  },
+  {
+    "id": "markets-field",
+    "name": "Markets Field",
+    "description": "Markets Field, Limerick ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limerick_F.C."
+    ],
+    "notes": "R-348: Limerick; capacity 2,000; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "the-showgrounds-newry",
+    "name": "The Showgrounds, Newry",
+    "description": "The Showgrounds, Newry, Newry City ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+    ],
+    "notes": "R-348: Newry; capacity 2,275; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2275
+  },
+  {
+    "id": "donegal-celtic-park",
+    "name": "Donegal Celtic Park",
+    "description": "Donegal Celtic Park, Donegal Celtic ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donegal_Celtic_F.C."
+    ],
+    "notes": "R-348: Belfast; capacity 1,200; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1200
+  },
+  {
+    "id": "strokestown-road",
+    "name": "Strokestown Road",
+    "description": "Strokestown Road, Longford Town ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Longford_Town_F.C."
+    ],
+    "notes": "R-348: Longford (also Bishopsgate by sponsorship); capacity 5,097; the club moved there in the 1990s; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5097
+  },
+  {
+    "id": "lakeview-park",
+    "name": "Lakeview Park",
+    "description": "Lakeview Park, Loughgall ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughgall_F.C."
+    ],
+    "notes": "R-348: Loughgall; capacity 1,650; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1650
+  },
+  {
+    "id": "morton-stadium",
+    "name": "Morton Stadium",
+    "description": "Morton Stadium, Sporting Fingal ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sporting_Fingal_F.C."
+    ],
+    "notes": "R-348: Fingal (Dublin area); first-team home ground of Sporting Fingal; capacity and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ferrycarrig-park",
+    "name": "Ferrycarrig Park",
+    "description": "Ferrycarrig Park, Wexford ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wexford_F.C."
+    ],
+    "notes": "R-348: Wexford (Crossabeg); capacity 2,500 (609 temporary seats) in the infobox; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  }
+]
