@@ -23,6 +23,11 @@ public class MatchInjury implements Serializable {
     private String call;
     /** MATCH-03: the minute in the second half his injury got worse and he left the field, null when it did not. */
     private Integer worsenedMinute;
+    /**
+     * ECS-INJ: true when the ECS engine hurt him in play (an INJURY event of its own); null for a man of the injury
+     * list rolled before kick-off (the instant result's, which the ECS engine plays as a weakened man).
+     */
+    private Boolean inPlay;
 
     public MatchInjury() {
     }
@@ -45,6 +50,7 @@ public class MatchInjury implements Serializable {
         c.daysOut = daysOut;
         c.call = call;
         c.worsenedMinute = worsenedMinute;
+        c.inPlay = inPlay;
         return c;
     }
 
@@ -56,6 +62,19 @@ public class MatchInjury implements Serializable {
     /** MATCH-03: the kind the man is out with after the match: an injury that got worse lasts as a carried-off one. */
     public InjuryKind lastingKind() {
         return worsenedMinute != null ? InjuryKind.CARRIED_OFF : getKindEnum();
+    }
+
+    /** ECS-INJ: true when the ECS engine hurt him in play (not the roll before kick-off). */
+    public boolean isInPlay() {
+        return Boolean.TRUE.equals(inPlay);
+    }
+
+    public Boolean getInPlay() {
+        return inPlay;
+    }
+
+    public void setInPlay(Boolean inPlay) {
+        this.inPlay = inPlay;
     }
 
     public InjuryKind getKindEnum() {
