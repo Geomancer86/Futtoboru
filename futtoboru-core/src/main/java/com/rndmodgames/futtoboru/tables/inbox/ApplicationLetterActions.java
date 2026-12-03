@@ -14,7 +14,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * ALL-01d: the two buttons under "Apply to the League?" (Apply / Not this year) and under a League loser's result
- * letter that offers the Alliance (Seek a place / Not this year), or the answer once given.
+ * letter that offers the Alliance (Seek a place / Not this year), or the answer once given. LG-1892b: at a meeting
+ * that forms a Second Division, three: First, else Second (recommended) / First only / Not this year.
  */
 public final class ApplicationLetterActions {
 
@@ -40,7 +41,10 @@ public final class ApplicationLetterActions {
         t.setName(TABLE_NAME);
         if (!ReElectionManager.canAnswer(game, letter)) {
             String a = vote.getOwnAnswer();
-            String key = ReElection.APPLY.equals(a) ? (seek ? "reelection_answer_seek" : "reelection_answer_apply")
+            boolean two = vote.hasSecondBallot() && !seek;
+            String key = ReElection.APPLY.equals(a)
+                    ? (seek ? "reelection_answer_seek" : two ? "reelection_answer_first_else_second" : "reelection_answer_apply")
+                    : ReElection.FIRST_ONLY.equals(a) ? "reelection_answer_first_only"
                     : ReElection.DECLINE.equals(a) ? "reelection_answer_decline" : "reelection_answer_closed";
             VisLabel done = new VisLabel(LanguageModLoader.getValue(key));
             done.setName(DONE_NAME);
@@ -48,7 +52,12 @@ public final class ApplicationLetterActions {
             t.add(done).left();
             return t;
         }
-        t.add(button(game, ReElection.APPLY, seek ? "reelection_seek_place" : "reelection_apply", letter, refresh));
+        if (vote.hasSecondBallot() && !seek) { // LG-1892b: the form's Second Division clause, three answers
+            t.add(button(game, ReElection.APPLY, "reelection_apply_first_else_second", letter, refresh));
+            t.add(button(game, ReElection.FIRST_ONLY, "reelection_apply_first_only", letter, refresh));
+        } else {
+            t.add(button(game, ReElection.APPLY, seek ? "reelection_seek_place" : "reelection_apply", letter, refresh));
+        }
         t.add(button(game, ReElection.DECLINE, "reelection_not_this_year", letter, refresh));
         return t;
     }

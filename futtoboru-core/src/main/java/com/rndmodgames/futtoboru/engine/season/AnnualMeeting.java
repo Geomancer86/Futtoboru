@@ -113,6 +113,19 @@ public final class AnnualMeeting {
                 : AnnualMeetingRecord.VOTE_ELECTED;
     }
 
+    /** LG-1892b: what ballot two made of a club the First turned down: elected, out, or out for striking the clause. */
+    public static String secondOutcome(ReElection vote, Long clubId) {
+        if (vote == null || clubId == null || !vote.hasSecondBallot()) {
+            return null;
+        }
+        if (vote.getSecondCandidateIds().contains(clubId)) {
+            return vote.getSecondElectedIds().contains(clubId) ? AnnualMeetingRecord.VOTE_ELECTED
+                    : AnnualMeetingRecord.VOTE_OUT;
+        }
+        return vote.getFirstOnlyIds().contains(clubId) && vote.getApplicantIds().contains(clubId)
+                && !vote.getElectedIds().contains(clubId) ? AnnualMeetingRecord.VOTE_FIRST_ONLY : null;
+    }
+
     // ------------------------------------------------------------------------------------------------ accounts
 
     /**
@@ -214,6 +227,11 @@ public final class AnnualMeeting {
             int at = vote.candidates().indexOf(club.getId());
             if (at >= 0 && at < vote.getVotes().size()) {
                 r.setVotesFor(vote.getVotes().get(at));
+            }
+            if (vote.hasSecondBallot()) { // LG-1892b: the meeting also filled a Second Division
+                r.setSecondDivisionClubs(vote.getSecondPlaces());
+                r.setSecondBallot(secondOutcome(vote, club.getId()));
+                r.setSecondVotesFor(vote.secondVotesOf(club.getId()));
             }
             if (vote.getExtraPlaces() > 0) { // LG-14: the meeting grew the League
                 r.setLeagueGrowsTo(vote.getGrowsTo());
