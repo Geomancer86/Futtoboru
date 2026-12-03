@@ -506,10 +506,9 @@
       "david-ellis-1865",
       "bob-brand-1865-2",
       "john-stirling-1865",
-      "john-mcpherson-1863",
       "james-fraser-1868"
     ],
-    "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html"
+    "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html | PREP-DEDUPE2: removed john-mcpherson-1863 (wrong listing for 1891-92: at Nottingham Forest 1891-1901). Source: https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)"
   },
   {
     "club": "celtic",
@@ -751,17 +750,14 @@
     "club": "shrewsbury-town",
     "ground": "amblers-field-shrewsbury",
     "players": [
-      "archie-bastock-1869",
-      "jack-bowdler-1869"
+      "archie-bastock-1869"
     ],
-    "notes": "Partial: Shrewsbury Town men in the Wales line-up v Ireland, 27 February 1892 (archive id 40). Welsh Cup semi-finalists 1891-92."
+    "notes": "Partial: Shrewsbury Town men in the Wales line-up v Ireland, 27 February 1892 (archive id 40). Welsh Cup semi-finalists 1891-92. | PREP-DEDUPE2: removed jack-bowdler-1869 (wrong listing for 1891-92: at Wolverhampton Wanderers 1890-92). Source: https://en.wikipedia.org/wiki/Jack_Bowdler"
   },
   {
     "club": "oswestry",
-    "players": [
-      "seth-powell-1862"
-    ],
-    "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892."
+    "players": [],
+    "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892. | PREP-DEDUPE2: removed seth-powell-1862 (wrong listing for 1891-92: at West Bromwich Albion, \"remained with Albion for two years\"). Source: https://en.wikipedia.org/wiki/Seth_Powell"
   },
   {
     "club": "belfast-ymca",
@@ -794,7 +790,8 @@
     "players": [
       "gh-cotterill-1868"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
+    "amateurDual": true
   },
   {
     "club": "old-westminsters",
@@ -802,7 +799,8 @@
       "rupert-sandilands-1868",
       "w-winckworth-1870"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
+    "amateurDual": true
   },
   {
     "club": "sheffield-united",

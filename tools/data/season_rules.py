@@ -113,13 +113,17 @@ def covered_moves(squads: list) -> set:
     return out
 
 
-def double_squad_men(squads: list) -> dict[str, list[str]]:
+def double_squad_men(squads: list, dual_clubs=frozenset()) -> dict[str, list[str]]:
+    """Men in 2+ squads of the season. A club marked `amateurDual` (an amateur touring/old-boys/university side such
+    as Corinthians: men hold a League or Alliance place AND play for it, era-true) never makes a double on its own:
+    a man is listed only if two or more of his clubs are NOT marked. The mark is on the club record or the squad."""
+    dual_clubs = set(dual_clubs) | {sq.get("club") for sq in squads if isinstance(sq, dict) and sq.get("amateurDual")}
     seen: dict[str, list[str]] = defaultdict(list)
     for sq in squads:
         if isinstance(sq, dict):
             for pid in sq.get("players") or []:
                 seen[pid].append(sq.get("club"))
-    return {p: c for p, c in seen.items() if len(c) > 1}
+    return {p: c for p, c in seen.items() if len(c) > 1 and sum(1 for x in c if x not in dual_clubs) > 1}
 
 
 def check_calendar(sid: str, cal: dict, rep, where: str):
@@ -147,7 +151,7 @@ def check_calendar(sid: str, cal: dict, rep, where: str):
 
 
 def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: dict, results: list,
-                       baselines: list, events: list, strict_dupes: bool | None = None):
+                       baselines: list, events: list, strict_dupes: bool | None = None, dual_clubs=frozenset()):
     """`seasons`: id -> season.json; `manifests`: (pack id, pack.json); `results`: (records, where, season);
     `baselines`/`events`: (data, where) as read by `check_era`."""
     strict = STRICT_SQUAD_DUPLICATES if strict_dupes is None else strict_dupes
@@ -254,7 +258,7 @@ def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: di
                         by_club.get(mv.get("to"), set()):
                     rep.error(f"season {sid} `{sq.get('club')}`.moves", f"`{mv.get('person')}` is in neither squad of the move")
         if strict and y_in_range(sid):
-            for pid, clubs in sorted(double_squad_men(squads).items()):
+            for pid, clubs in sorted(double_squad_men(squads, dual_clubs).items()):
                 if pid.lower() not in ok:
                     rep.error(f"season {sid} `{pid}`", f"in {len(clubs)} squads ({', '.join(map(str, clubs))}) "
                               "with no sourced `moves` entry")
