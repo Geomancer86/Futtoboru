@@ -71,6 +71,8 @@ public final class SystemPriority {
     public static final int DRAW_FLASH = 1802;
     /** Name labels over the players (F-02) and the ball's outline: after the dusk grade (C-14), so they stay legible. */
     public static final int DRAW_LABELS = 1803;
+    /** C-06: emissive particles (sparks, flames), after the dusk grade so it never dims them. */
+    public static final int DRAW_EMISSIVE = 1810;
     public static final int DRAW_DEBUG = 1850;
     public static final int DRAW_POST = 1900;
 
