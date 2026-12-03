@@ -82,3 +82,30 @@ After this batch (in `incoming/R-279`, not yet folded): 49 squad rows in 20 seas
 1. Spain regional champions (es.wikipedia Campeonato Regional pages) and the Copa 1915-29 squads beyond the final XI; Italy Prima Categoria finals and the Pro Vercelli/Novese 1920-22 pages.
 2. londonhearts mining 1914-19 (every Hearts match) for Hearts and all opponents' wartime squads; England wartime regional leagues need a source (englandfootballonline, club heritage sites).
 3. Netherlands/Belgium/Switzerland/Austria/Hungary/Czechoslovakia: try nl/de/hu/cs Wikipedia club-season or champion pages and RSSSF national championship pages with squads.
+
+## Fold (R-279, 2026-12-02)
+- `incoming/R-279/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 362 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915-16/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916-17/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917-18/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918-19/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922-23/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

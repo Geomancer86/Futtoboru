@@ -175,5 +175,39 @@
       "karl-wondrak-1895"
     ],
     "notes": "R-132: the champions of the Austrian championship 1919/20 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). No coach named (Dionys Schönecker section leader). Table top 3: 1 Rapid 22 games 33 pts 71:29; 2 Wiener Amateur-SV 33 pts 55:24; 3 Wiener Sport-Club 30 pts. Top scorer Ernst Winkler (SpC Rudolfshügel, 23). One man (Sittler) has no first name on the page and is not staged. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1919/20"
+  },
+  {
+    "club": "cercle-athletique-de-paris",
+    "players": [
+      "ivan-dreyfus-1884",
+      "louis-mesnier-1884",
+      "marcel-vanco-1895",
+      "jim-mac-dewitt-1865",
+      "maurice-bigue-1886",
+      "andre-allegre-1895",
+      "raoul-dupe-1865",
+      "robert-pache-1897",
+      "andre-poullain-1893",
+      "henri-bard-1892",
+      "ernest-gravier-1892"
+    ],
+    "notes": "R-279: Coupe de France final 9 May 1920 v Le Havre AC 2-1 (substitutes not assigned to a team on the page, left out) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1919-1920"
+  },
+  {
+    "club": "le-havre-ac",
+    "players": [
+      "claude-drancourt-1865",
+      "andre-grivel-1865",
+      "henri-gibbon-1865",
+      "maurice-avenel-1865",
+      "fernand-merieult-1865",
+      "victor-dial-1865",
+      "raymond-cantais-1865",
+      "robert-accard-1897",
+      "louis-blouin-1865",
+      "alfred-thorel-1865",
+      "bernard-lenoble-1902"
+    ],
+    "notes": "R-279: Coupe de France final 9 May 1920 lost 2-1 to CA Paris Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1919-1920"
   }
 ]

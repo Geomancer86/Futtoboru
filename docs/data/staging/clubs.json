@@ -27025,5 +27025,38 @@
     "notes": "R-277: Predecessor the Shandong Provincial team founded 10 April 1956; professional club established 2 December 1993 as Shandong Taishan, Shandong Jinan Taishan in January 1994, Jinan Taishan General April 1995, Shandong Luneng January 1998 (Shandong Electric Power Group). Relegated 1989 and 1990, third-tier title 1991, top flight from 1994; Chinese FA Cup 1995; first foreign coach Kim Jung-nam 1998; first league title 1999 under Slobodan Santrac with the cup double (the cup win later tainted by a match-fixing controversy, fined one million yuan); fourth in 2002. Jinan Olympic Sports Center Stadium 56,808 (current).",
     "fullName": "Shandong Taishan Football Club",
     "founded": 1956
+  },
+  {
+    "id": "fc-lyon",
+    "name": "FC Lyon",
+    "fullName": "Football Club de Lyon",
+    "origin": "other",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1917-1918"
+    ],
+    "notes": "R-279: Lyon club, runner-up of the 1917-18 Coupe de France (lost 3-0 to Olympique at the Stade de la rue Olivier-de-Serres, 5 May 1918). Not the Olympique Lyonnais of 1950. Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "as-valentigney",
+    "name": "AS Valentigney",
+    "fullName": "Association sportive de Valentigney",
+    "origin": "other",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1925-1926"
+    ],
+    "notes": "R-279: Doubs club (Peugeot works town), runner-up of the 1925-26 Coupe de France (lost 4-1 to Olympique de Marseille, Colombes, 9 May 1926). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "us-quevilly",
+    "name": "US Quevilly",
+    "fullName": "Union sportive de Quevilly",
+    "origin": "other",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1926-1927"
+    ],
+    "notes": "R-279: Rouen-area club, runner-up of the 1926-27 Coupe de France (lost 3-0 to Olympique de Marseille, Colombes, 8 May 1927). Minimal record: no founding date or ground read."
   }
 ]

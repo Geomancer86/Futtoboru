@@ -265,5 +265,39 @@
       "kalman-konrad-1896"
     ],
     "notes": "R-132: the champions of the Austrian championship 1923/24 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Club printed as Wiener Amateur-SV. Coach Gustav Lanzer. Table top 3: 1 Wiener Amateur-SV 22 games 16-4-2 53:19 36 pts; 2 First Vienna 32 pts; 3 Wiener Sport-Club 30 pts. Top scorers Leopold Danis, Rudolf Hanel and Gustav Wieser, 16 goals each. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1923/24"
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "paul-de-ruymbecke-1865",
+      "joseph-jacquier-1897",
+      "paul-seitz-1897",
+      "raoul-blanc-1905",
+      "jean-cabassu-1902",
+      "apollon-torta-1896",
+      "adolphe-michel-1865",
+      "jean-boyer-1901",
+      "louis-subrini-1901",
+      "edouard-crut-1901",
+      "douglas-de-ruymbecke-1865"
+    ],
+    "notes": "R-279: Coupe de France final 13 Apr 1924 v FC de Cette 3-2 a.e.t. (first of two unlabelled lists; coach André Gascard) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1923-1924"
+  },
+  {
+    "club": "fc-sete",
+    "players": [
+      "laurent-henric-1905",
+      "ernest-gravier-1892",
+      "william-hewitt-1865",
+      "antoine-parachini-1897",
+      "marcel-domergue-1901",
+      "albert-jourda-1892",
+      "william-cornelius-1865",
+      "louis-cazal-1906",
+      "jean-caballero-1865",
+      "marcel-dangles-1899",
+      "victor-gibson-1888"
+    ],
+    "notes": "R-279: Coupe de France final 13 Apr 1924 lost 3-2 a.e.t. to Olympique de Marseille (printed 'FC de Cette'; coach Victor Gibson, captain Victor Gibson) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1923-1924"
   }
 ]

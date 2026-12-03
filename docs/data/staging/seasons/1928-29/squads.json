@@ -249,5 +249,63 @@
       "gabor-urbancsik-1907"
     ],
     "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1928-29 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Béla Révész. Table top 3 as printed: 1 Hungaria 22-16-5-1 76-24 37 pts; 2 Ferencvaros 36 pts; 3 Ujpest 30 pts; 4 Bocskai 25 pts. Top scorer: József Takács II (Ferencvaros, 41 goals). Source: https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "montpellier-hsc",
+    "players": [
+      "guillard-montpellier-hsc-1928-1865",
+      "olivet-montpellier-hsc-1928-1865",
+      "rolhion-montpellier-hsc-1928-1865",
+      "bousquet-montpellier-hsc-1928-1865",
+      "dedieu-montpellier-hsc-1928-1865",
+      "mistral-montpellier-hsc-1928-1865",
+      "ed-kramer-montpellier-hsc-1928-1865",
+      "temple-montpellier-hsc-1928-1865",
+      "a-titi-kramer-montpellier-hsc-1928-1865",
+      "g-kramer-montpellier-hsc-1928-1865",
+      "sekulic-montpellier-hsc-1928-1865"
+    ],
+    "notes": "R-279: Coupe de France final 5 May 1929 v FC Sete 2-0 (page prints surnames and initials) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1928-1929"
+  },
+  {
+    "club": "fc-sete",
+    "players": [
+      "henric-fc-sete-1928-1865",
+      "chardar-fc-sete-1928-1865",
+      "skiller-fc-sete-1928-1865",
+      "fejean-fc-sete-1928-1865",
+      "barrett-fc-sete-1928-1865",
+      "harrison-fc-sete-1928-1865",
+      "galey-fc-sete-1928-1865",
+      "dormoy-fc-sete-1928-1865",
+      "cazal-fc-sete-1928-1865",
+      "beck-fc-sete-1928-1865",
+      "boutet-fc-sete-1928-1865"
+    ],
+    "notes": "R-279: Coupe de France final 5 May 1929 lost 2-0 to SO montpellierain (page prints surnames only) Source https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1928-1929"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "mario-gianni-1902",
+      "paride-pedretti-1905",
+      "gastone-baldi-1901",
+      "felice-gasperi-1903",
+      "pietro-genovesi-1902",
+      "romildo-mercatelli-1901",
+      "eraldo-monzeglio-1906",
+      "alfredo-pitto-1906",
+      "antonio-busini-1904",
+      "federico-busini-1901",
+      "giuseppe-della-valle-1899",
+      "nino-lolli-1905",
+      "alberto-pozzi-1902",
+      "nino-cogolli-1906",
+      "giuseppe-martelli-1901",
+      "giuseppe-muzzioli-1904",
+      "bernardo-perin-1897",
+      "angelo-schiavio-1905"
+    ],
+    "notes": "R-279: Serie A champions; Rosa of the club season page (coach Hermann Felsner) Source https://it.wikipedia.org/wiki/Bologna_Football_Club_1928-1929"
   }
 ]
