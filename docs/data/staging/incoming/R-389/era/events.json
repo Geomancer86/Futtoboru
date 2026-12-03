@@ -256,9 +256,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Europa_League_qualifying"
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_UEFA_Europa_League_qualifying",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_football_clubs_in_European_competitions"
     ],
-    "notes": "R-389: Coleraine 2020-21 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa League preliminary round (single leg), Coleraine v La Fiorita: single leg, 20 August 2020: Coleraine 1-0 La Fiorita (venue The Showgrounds, Coleraine; attendance 0). Scorers: McLaughlin 89' (Coleraine). Result: Coleraine 1-0 La Fiorita, advancing Coleraine. UEFA Europa League first qualifying round (single leg, after extra time), Coleraine v Maribor: single leg, 27 August 2020: Maribor 1-1 Coleraine (a.e.t.) (venue Ljudski vrt, Maribor; attendance 0). Scorers: Vancaš 65' (Maribor); McLaughlin 62' (Coleraine). Result: Coleraine 1-1 Maribor, penalties Coleraine 5-4 Maribor, advancing Coleraine.  Later rounds of this season (second qualifying round onwards) were not reached: the competition page read stops before them. Penalty takers as printed for Coleraine: Parkhill, Kane, McConaghie, Bradley, Doherty scored; Vancaš missed for Maribor. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+    "notes": "R-389: Coleraine 2020-21 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa League preliminary round (single leg), Coleraine v La Fiorita: single leg, 20 August 2020: Coleraine 1-0 La Fiorita (venue The Showgrounds, Coleraine; attendance 0). Scorers: McLaughlin 89' (Coleraine). Result: Coleraine 1-0 La Fiorita, advancing Coleraine. UEFA Europa League first qualifying round (single leg, after extra time), Coleraine v Maribor: single leg, 27 August 2020: Maribor 1-1 Coleraine (a.e.t.) (venue Ljudski vrt, Maribor; attendance 0). Scorers: Vancaš 65' (Maribor); McLaughlin 62' (Coleraine). Result: Coleraine 1-1 Maribor, penalties Coleraine 5-4 Maribor, advancing Coleraine. UEFA Europa League second qualifying round (single leg; summary list only), Coleraine v Motherwell: single leg, date not printed: Coleraine 2-2 Motherwell (venue not printed). Scorers not printed. Result: Coleraine 2-2 Motherwell, penalties Coleraine 0-3 Motherwell, advancing Motherwell. Home order not printed; the list page prints the tie as 2-2 with penalties 0-3 against Coleraine.  Second qualifying round from the list page Northern Ireland football clubs in European competitions (round, opponent and score only; date, venue, home order and scorers not printed; Coleraine named first). Penalty takers as printed for Coleraine: Parkhill, Kane, McConaghie, Bradley, Doherty scored; Vancaš missed for Maribor. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   },
   {
     "id": "press-20200820-barry-town-united-europe-2020-21",
@@ -1546,5 +1547,28 @@
       "https://en.wikipedia.org/wiki/2023_Dundalk_F.C._season"
     ],
     "notes": "R-389: Dundalk 2023-24 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa Conference League first qualifying round, Dundalk v Bruno's Magpies: leg 1, 13 July 2023: Bruno's Magpies 0-0 Dundalk (venue Victoria Stadium, Gibraltar; attendance 847). Scorers not printed; leg 2, 20 July 2023: Dundalk 3-1 Bruno's Magpies (venue Oriel Park, Dundalk; attendance 2900). Scorers: Hoban 3', Martin 48', dos Santos o.g. 83' (Dundalk); Joe 33' (Bruno's Magpies). Aggregate checked in code: Dundalk 3-1 Bruno's Magpies, advancing Dundalk (equals the printed aggregate). UEFA Europa Conference League second qualifying round, Dundalk v KA: leg 1, 27 July 2023: KA 3-1 Dundalk (venue Framvöllur, Reykjavík; attendance 915). Scorers: Aðalsteinsson 28', Hauksson 37', 45' (KA); Kelly 32' (Dundalk); leg 2, 3 August 2023: Dundalk 2-2 KA (venue Oriel Park, Dundalk; attendance 2900). Scorers: Martin 33', Sloggett 89' (Dundalk); Edmundsson 14', Steingrimsson 81' pen. (KA). Aggregate checked in code: Dundalk 3-5 KA, advancing KA (equals the printed aggregate). Referees as printed: first round Mohammad Usman Aslam (Norway) and Patrik Kolarić (Croatia); second round Georgi Davidov (Bulgaria) and Walter Altmann (Austria). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
+  },
+  {
+    "id": "press-20220407-rangers-europe-2021-22",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-07",
+    "effective": "2022-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220407-rangers-europe-2021-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Europa_League_knockout_phase"
+    ],
+    "notes": "R-389: Rangers 2021-22 European ties (not already staged), as printed by the pages in sources; the event date is the first leg date printed (an event with no printed date takes the window start). UEFA Europa League quarter-final, Rangers v Braga: leg 1, 7 April 2022: Braga 1-0 Rangers (venue Estádio Municipal, Braga; attendance 20331). Scorers: Ruiz 40' (Braga); leg 2, 14 April 2022: Rangers 3-1 Braga (venue Ibrox Stadium, Glasgow; attendance 48894). Scorers: Tavernier 2', 44' pen., Roofe 101' (Rangers); Carmo 83' (Braga); after extra time. Aggregate checked in code: Rangers 3-2 Braga, advancing Rangers (equals the printed aggregate). UEFA Europa League semi-final, Rangers v RB Leipzig: leg 1, 28 April 2022: RB Leipzig 1-0 Rangers (venue Red Bull Arena, Leipzig; attendance 40303). Scorers: Angeliño 85' (RB Leipzig); leg 2, 5 May 2022: Rangers 3-1 RB Leipzig (venue Ibrox Stadium, Glasgow; attendance 49397). Scorers: Tavernier 19', Kamara 24', Lundstram 81' (Rangers); Nkunku 71' (RB Leipzig). Aggregate checked in code: Rangers 3-2 RB Leipzig, advancing Rangers (equals the printed aggregate). This adds the quarter-final first leg and the semi-final; the quarter-final second leg is the match R-382 dated 14 April 2022. Referees as printed: Davide Massa (Italy) and François Letexier (France) for the quarter-final, Benoît Bastien (France) and Artur Soares Dias (Portugal) for the semi-final. The final was staged by R-309. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified. Opposition clubs are named in text only; scope lists the club's own game country (Northern Irish clubs use ireland as in core)."
   }
 ]
