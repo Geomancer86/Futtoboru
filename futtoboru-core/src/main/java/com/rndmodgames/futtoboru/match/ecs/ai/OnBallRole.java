@@ -75,7 +75,7 @@ final class OnBallRole {
             if (c.side[j] == c.side[i] || !c.onField(j)) {
                 continue;
             }
-            double d = AiGeometry.dist(pc.x[j], pc.y[j], pc.ballX, pc.ballY);
+            double d = AiGeometry.dist(pc.x(j), pc.y(j), pc.ballX, pc.ballY);
             if (d < best) {
                 best = d;
                 carrier = j;
@@ -84,21 +84,21 @@ final class OnBallRole {
         if (carrier < 0) {
             return;
         }
-        double d = AiGeometry.dist(b.x, b.y, pc.x[carrier], pc.y[carrier]);
+        double d = AiGeometry.dist(b.x, b.y, pc.x(carrier), pc.y(carrier));
         // his facing as believed: his run, or toward the ball when he stands
-        double fx = pc.vx[carrier];
-        double fy = pc.vy[carrier];
+        double fx = pc.vx(carrier);
+        double fy = pc.vy(carrier);
         double fv = Math.sqrt(fx * fx + fy * fy);
         if (fv < 1) {
-            fx = pc.ballX - pc.x[carrier];
-            fy = pc.ballY - pc.y[carrier];
+            fx = pc.ballX - pc.x(carrier);
+            fy = pc.ballY - pc.y(carrier);
             fv = Math.sqrt(fx * fx + fy * fy);
         }
         boolean behind = fv > 1e-6 && d > 1e-6
-                && ((b.x - pc.x[carrier]) * fx + (b.y - pc.y[carrier]) * fy) / (fv * d) < p.chargeBehindCos;
+                && ((b.x - pc.x(carrier)) * fx + (b.y - pc.y(carrier)) * fy) / (fv * d) < p.chargeBehindCos;
         if (d < p.chargeRangeM * c.tactics[c.side[i]].talkEffect.chargeRange() && !behind) { // charging from behind is a foul (1869)
             c.move[i].charge = true;
-            c.move[i].toward(b.x, b.y, pc.x[carrier], pc.y[carrier], c.sprint(i));
+            c.move[i].toward(b.x, b.y, pc.x(carrier), pc.y(carrier), c.sprint(i));
         }
     }
 
@@ -116,7 +116,7 @@ final class OnBallRole {
         } else {
             int mate = nearestMateAhead(i);
             if (mate >= 0) {
-                c.act[i].set(ActionIntent.HEADER, pc.x[mate], pc.y[mate], 0, 0.6, c.armTicks);
+                c.act[i].set(ActionIntent.HEADER, pc.x(mate), pc.y(mate), 0, 0.6, c.armTicks);
             } else {
                 c.act[i].set(ActionIntent.HEADER, c.clampX(b.x + s * 15), b.y, 0, 0.6, c.armTicks);
             }
@@ -181,8 +181,8 @@ final class OnBallRole {
             if (sj == 0 && pressure < 0.7) {
                 continue; // back to the keeper only in trouble
             }
-            double mx = pc.x[j] + pc.vx[j] * 0.6;
-            double my = pc.y[j] + pc.vy[j] * 0.6;
+            double mx = pc.x(j) + pc.vx(j) * 0.6;
+            double my = pc.y(j) + pc.vy(j) * 0.6;
             double dp = AiGeometry.dist(bx, by, mx, my);
             if (dp < 6 || dp > 50 || Math.abs(mx) > hl - 1 || Math.abs(my) > hw - 1) {
                 continue;
@@ -194,7 +194,7 @@ final class OnBallRole {
             double tech = 0.6 + 0.4 * sk.technique;
             double len = dp <= shortM ? 1 : shortM / dp;
             double lane = AiGeometry.clamp01(r.laneGathered(bx, by, mx, my) / 3);
-            boolean believedOnside = s * pc.x[j] <= c.onside + p.passOffsideToleranceM;
+            boolean believedOnside = s * pc.x(j) <= c.onside + p.passOffsideToleranceM;
             double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
             double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
@@ -205,9 +205,9 @@ final class OnBallRole {
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
             // through ball: into the path of a man running in behind who is onside as the passer sees him
-            if (believedOnside && s * pc.vx[j] > p.throughMinSpeedMps && s * (pc.x[j] - bx) > 0) {
-                double lx = pc.x[j] + pc.vx[j] * p.throughLeadS;
-                double ly = pc.y[j] + pc.vy[j] * p.throughLeadS;
+            if (believedOnside && s * pc.vx(j) > p.throughMinSpeedMps && s * (pc.x(j) - bx) > 0) {
+                double lx = pc.x(j) + pc.vx(j) * p.throughLeadS;
+                double ly = pc.y(j) + pc.vy(j) * p.throughLeadS;
                 double dl = AiGeometry.dist(bx, by, lx, ly);
                 if (dl >= 8 && dl <= 45 && Math.abs(lx) < hl - 3 && Math.abs(ly) < hw - 1) {
                     double gainT = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - AiGeometry.dist(lx, ly, gx, 0) : s * (lx - bx);
@@ -257,8 +257,8 @@ final class OnBallRole {
             if (c.side[j] == c.side[i] || !c.onField(j)) {
                 continue;
             }
-            double ox = pc.x[j] - b.x;
-            double oy = pc.y[j] - b.y;
+            double ox = pc.x(j) - b.x;
+            double oy = pc.y(j) - b.y;
             double ahead = ox * dx + oy * dy;
             if (ahead <= 0) {
                 continue;
@@ -333,10 +333,10 @@ final class OnBallRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j)) {
                 continue;
             }
-            if (s * (pc.x[j] - c.body[i].x) < 0) {
+            if (s * (pc.x(j) - c.body[i].x) < 0) {
                 continue;
             }
-            double d = AiGeometry.dist(c.body[i].x, c.body[i].y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(c.body[i].x, c.body[i].y, pc.x(j), pc.y(j));
             if (d < bd) {
                 bd = d;
                 best = j;
@@ -349,7 +349,7 @@ final class OnBallRole {
         PerceptionComponent pc = c.perception[i];
         int n = 0;
         for (int j = 0; j < c.cached; j++) {
-            if (j != i && c.side[j] == c.side[i] && c.onField(j) && AiGeometry.dist(pc.x[j], pc.y[j], x, y) < radius) {
+            if (j != i && c.side[j] == c.side[i] && c.onField(j) && AiGeometry.dist(pc.x(j), pc.y(j), x, y) < radius) {
                 n++;
             }
         }

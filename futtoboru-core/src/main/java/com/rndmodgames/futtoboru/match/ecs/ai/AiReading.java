@@ -35,7 +35,7 @@ final class AiReading {
             if (c.side[j] == c.side[i] || !c.onField(j)) {
                 continue;
             }
-            double x = s * pc.x[j];
+            double x = s * pc.x(j);
             if (x > a) {
                 cc = b;
                 b = a;
@@ -65,7 +65,7 @@ final class AiReading {
         double bvx = pc.ballVx * scale;
         double bvy = pc.ballVy * scale;
         double bvv = bvx * bvx + bvy * bvy;
-        double tMe = quickTime(pc, pc.x[i], pc.y[i], c.sprint(i), bvx, bvy, bvv);
+        double tMe = quickTime(pc, pc.x(i), pc.y(i), c.sprint(i), bvx, bvy, bvv);
         intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
         double tMeR = tMe - c.incumbentLead(i);
         int rank = 0;
@@ -89,7 +89,7 @@ final class AiReading {
                     continue;
                 }
             }
-            double t = quickTime(pc, pc.x[j], pc.y[j], c.sprint(j), bvx, bvy, bvv);
+            double t = quickTime(pc, pc.x(j), pc.y(j), c.sprint(j), bvx, bvy, bvv);
             if (c.side[j] == c.side[i]) {
                 // B-06H exit hysteresis: a man already going for the ball ranks with his head start
                 double tr = t - c.incumbentLead(j);
@@ -126,7 +126,7 @@ final class AiReading {
         c.judgedSnapshot[i] = play.snapshotTick;
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
-        double toLine = Math.abs(c.onside - s * pc.x[i]);
+        double toLine = Math.abs(c.onside - s * pc.x(i));
         double sigma = p.offsideJudgeSigmaM + p.playerSigmaPerM * toLine;
         double believed = play.margin[q] + sigma * c.whims[i].nextGaussian() - p.offsideJudgeLeanM;
         c.believesOffside[i] = believed > 0;
@@ -143,7 +143,7 @@ final class AiReading {
         TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
         int k = opp.playerIn(0);
         int j = k < 0 ? -1 : c.member[1 - c.side[i]][k];
-        double ky = j < 0 ? 0 : pc.y[j];
+        double ky = j < 0 ? 0 : pc.y(j);
         double inside = c.postY - 0.7;
         return ky > 0 ? -inside : inside;
     }
@@ -197,8 +197,8 @@ final class AiReading {
             if (c.side[j] == team || !c.onField(j)) {
                 continue;
             }
-            double dx = x - pc.x[j];
-            double dy = y - pc.y[j];
+            double dx = x - pc.x(j);
+            double dy = y - pc.y(j);
             double d2 = dx * dx + dy * dy;
             if (d2 < best) {
                 best = d2;
@@ -218,8 +218,8 @@ final class AiReading {
             if (c.side[j] == team || !c.onField(j)) {
                 continue;
             }
-            oppX[n] = pc.x[j];
-            oppY[n] = pc.y[j];
+            oppX[n] = pc.x(j);
+            oppY[n] = pc.y(j);
             n++;
         }
         oppN = n;

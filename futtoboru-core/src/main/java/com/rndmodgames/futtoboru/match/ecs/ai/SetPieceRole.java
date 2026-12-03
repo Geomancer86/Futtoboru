@@ -194,16 +194,16 @@ final class SetPieceRole {
             case KICK_OFF: {
                 intent = ActionIntent.PASS;
                 int mate = nearestMate(i, sx, sy, 4, 25);
-                tx = mate >= 0 ? pc.x[mate] + s * 3 : sx + s * 8;
-                ty = mate >= 0 ? pc.y[mate] : 6;
+                tx = mate >= 0 ? pc.x(mate) + s * 3 : sx + s * 8;
+                ty = mate >= 0 ? pc.y(mate) : 6;
                 break;
             }
             case THROW_IN: {
                 intent = ActionIntent.THROW_IN;
                 int mate = throwMate(i, sx, sy, 25);
                 // no open man: up the line, out of his own corner
-                tx = mate >= 0 ? pc.x[mate] : c.clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
-                ty = mate >= 0 ? pc.y[mate] : sy * 0.7;
+                tx = mate >= 0 ? pc.x(mate) : c.clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
+                ty = mate >= 0 ? pc.y(mate) : sy * 0.7;
                 power = 0.6;
                 break;
             }
@@ -236,8 +236,8 @@ final class SetPieceRole {
                 } else {
                     intent = ActionIntent.PASS;
                     int mate = openMate(i, sx, sy, 30);
-                    tx = mate >= 0 ? pc.x[mate] : c.clampX(sx + s * 15);
-                    ty = mate >= 0 ? pc.y[mate] : sy;
+                    tx = mate >= 0 ? pc.x(mate) : c.clampX(sx + s * 15);
+                    ty = mate >= 0 ? pc.y(mate) : sy;
                 }
                 break;
             }
@@ -274,7 +274,7 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d >= min && d < bd) {
                 bd = d;
                 best = j;
@@ -296,15 +296,15 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double fwdJ = s * pc.x[j];
+            double fwdJ = s * pc.x(j);
             if (fwdJ < -c.hl + p.throwOwnLineMarginM || s * x < 0 && fwdJ < s * x - p.throwBackM) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d < 4 || d > max) {
                 continue;
             }
-            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x(j), pc.y(j)) / 6) * (1 - d / (max + 10));
             if (score > bs) {
                 bs = score;
                 best = j;
@@ -321,11 +321,11 @@ final class SetPieceRole {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
                 continue;
             }
-            double d = AiGeometry.dist(x, y, pc.x[j], pc.y[j]);
+            double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
             if (d < 4 || d > max) {
                 continue;
             }
-            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            double score = AiGeometry.clamp01(r.nearestOpponent(pc, c.side[i], pc.x(j), pc.y(j)) / 6) * (1 - d / (max + 10));
             if (score > bs) {
                 bs = score;
                 best = j;
