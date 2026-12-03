@@ -30,3 +30,13 @@ es: Club_Atlético_Crucero_del_Norte, Club_Real_Tomayapo, Club_Real_Oruro, Club_
 1. The ~57 above with other titles (search the club by city: Cerrito/La Luz/Sud América of Montevideo, Llaneros of Villavicencio, Peruvian Copa Perú clubs).
 2. General Caballero JLM page; Universitario de Vinto.
 3. Grounds of the R-325/R-328 clubs: coordinates (none read).
+
+## Fold (R-328, 2026-12-03)
+- `incoming/R-328/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

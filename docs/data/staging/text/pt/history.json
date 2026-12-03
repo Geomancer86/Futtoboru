@@ -1079,6 +1079,56 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes"
       ]
+    },
+    "agua-santa": {
+      "hook": "O Netuno azul e branco de Diadema, fundado em 1981 e vice-campeão paulista em 2023.",
+      "history": [
+        "O Água Santa foi fundado em 27 de outubro de 1981 no Jardim Eldorado, em Diadema, por migrantes do Norte, do Nordeste e de Minas Gerais, e profissionalizou-se em dezembro de 2011. Joga de azul e branco na Arena Inamar e é conhecido como Netuno.",
+        "Subiu da Segunda Divisão paulista em 2013 para a Série A3 em 2014 e a A2 em 2015, chegou à elite em 2016 e foi vice-campeão do Paulistão de 2023."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_%C3%81gua_Santa"
+      ]
+    },
+    "associacao-atletica-portuguesa-rio-de-janeiro": {
+      "hook": "A Lusa da Ilha do Governador, no Rio, fundada em 1924 por comerciantes portugueses de aniagem.",
+      "history": [
+        "A Associação Atlética Portuguesa do Rio de Janeiro (Portuguesa Carioca) foi fundada em 17 de dezembro de 1924 na casa comercial de Luís Gomes Teixeira, seu primeiro presidente, por patrões e empregados do comércio de aniagem da Ilha do Governador. É dona do Estádio Luso-Brasileiro e é chamada de Lusa e Portuguesa da Ilha.",
+        "Foi campeã da Série A2 carioca em 1939, 1940, 1996, 2000 e 2003 e da Copa Rio em 2000, 2016, 2023 e 2025; sua melhor colocação na elite do Carioca é o terceiro lugar, em 2021."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_(Rio_de_Janeiro)"
+      ]
+    },
+    "red-bull-brasil": {
+      "hook": "O clube paulista da Red Bull, fundado em 2007 e time B do Red Bull Bragantino até 2024.",
+      "history": [
+        "O Red Bull Brasil foi fundado em 19 de novembro de 2007, jogou primeiro em Campinas e mudou-se para Bragança Paulista em 2021. Foi campeão da Série A3 paulista em 2010 e jogou a elite estadual de 2015 a 2019.",
+        "Depois que a Red Bull assumiu o Bragantino em 2019, serviu de time B (Red Bull Bragantino II a partir de 2023) até ser encerrado em 22 de novembro de 2024."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Red_Bull_Brasil"
+      ]
+    },
+    "capivariano-futebol-clube": {
+      "hook": "O Leão da Sorocabana de Capivari, fundado em 1918 e campeão da Série A2 paulista em 2014 e 2025.",
+      "history": [
+        "O Capivariano Futebol Clube foi fundado em 12 de outubro de 1918 em Capivari, no interior de São Paulo, e joga no Estádio Municipal Carlos Colnaghi. Seu mascote é um leão, o Leão da Sorocabana.",
+        "Foi campeão da Série A3 em 1984 e 2023 e da Série A2 em 2014 e 2025; o título de 2014 o levou pela primeira vez à elite paulista (2015) e ele foi rebaixado em 2016."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Capivariano_Futebol_Clube"
+      ]
+    },
+    "marica-futebol-clube": {
+      "hook": "O Tsunami de Maricá, clube de 2017 que ganhou a Série A2 carioca em 2024.",
+      "history": [
+        "O Maricá Futebol Clube foi criado em 2017 (8 de março, segundo a página) em Maricá, no Rio de Janeiro, idealizado por Douglas Almeida; jogou como Rio de Janeiro/Maricá em 2017-18 e adotou o nome atual em julho de 2018. Seu estádio é o João Saldanha, cuja primeira partida foi em 18 de maio de 2024.",
+        "Foi vice-campeão da terceira divisão em 2019, ganhou a Taça Corcovado em 2020 e, em 2024, a Série A2 carioca e a Copa Rio, estreando na elite carioca em 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Maric%C3%A1_Futebol_Clube"
+      ]
     }
   },
   "person": {
