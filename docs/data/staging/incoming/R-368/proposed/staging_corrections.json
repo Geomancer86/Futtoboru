@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "club",
+  "id": "sk-dinamo-tirana",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {"name": "KS Olimpik Tirana", "from": 1995, "to": 1997, "sources": ["https://en.wikipedia.org/wiki/FC_Dinamo_City"]},
+   {"name": "Dinamo City", "from": 2023, "sources": ["https://en.wikipedia.org/wiki/FC_Dinamo_City"]}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/FC_Dinamo_City"],
+  "notes": "R-368: the club that played the 2026-27 UEFA qualifying rounds as Dinamo City is the staged sk-dinamo-tirana (founded 3 March 1950); the FC Dinamo City page prints that it was renamed KS Olimpik Tirana in 1995 and reverted two years later, and rebranded as Dinamo City (announced 25 August 2023). Nicknames printed: Dinamovitët, Blutë, Nëndetësja Blu. No new club record staged."
+ }
+]
