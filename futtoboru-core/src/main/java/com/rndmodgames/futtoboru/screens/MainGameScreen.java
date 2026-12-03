@@ -117,6 +117,7 @@ public class MainGameScreen implements Screen {
 
         // E-21f: the preview's Watch match opens the match screen over this one
         menuManager.setWatchLauncher(this::startWatch);
+        menuManager.setSceneLauncher(this::startScenes);
         
         // Set the reference to allow MainMenuManager to refresh button state
         menuManager.setTopMenuTable(mainGameMenu);
@@ -297,6 +298,15 @@ public class MainGameScreen implements Screen {
     @Override
     public void render(float delta) {
 
+        // R-06c: a watched trial day takes the whole window until it is done
+        if (scenes != null) {
+            scenes.render(delta);
+            if (!scenes.active()) {
+                endScenes();
+            }
+            return;
+        }
+
         // E-21f: a watched match takes the whole window until it ends
         if (watch != null) {
             watch.render(delta);
@@ -339,6 +349,30 @@ public class MainGameScreen implements Screen {
         Gdx.input.setInputProcessor(watch.input());
     }
 
+    /** R-06c: the trial day in the scene viewer, null while the game screen itself shows. */
+    private com.rndmodgames.futtoboru.match.watch.SceneWatchView scenes;
+
+    /** R-06c: true while a trial day takes the window (tests). */
+    boolean watchingScenes() {
+        return scenes != null;
+    }
+
+    private void startScenes(com.rndmodgames.futtoboru.engine.recruitment.TrialDays.Session session) {
+        com.rndmodgames.futtoboru.data.Club club = ((Futtoboru) game).getCurrentGame() == null ? null
+                : ((Futtoboru) game).getCurrentGame().getClubById(session.day().getClub());
+        scenes = new com.rndmodgames.futtoboru.match.watch.SceneWatchView(session, Futtoboru.randomOf((Futtoboru) game),
+                club != null && club.getDataId() != null ? club.getDataId() : "preston-north-end");
+        Gdx.input.setInputProcessor(scenes.input());
+    }
+
+    private void endScenes() {
+        com.rndmodgames.futtoboru.match.watch.SceneWatchView ended = scenes;
+        scenes = null;
+        ended.dispose();
+        show(); // the game screen's input again
+        menuManager.updateDynamicComponents();
+    }
+
     /** The watched match is over: record it, show its result and give the game screen its input back. */
     private void endWatch() {
         MatchWatchView ended = watch;
@@ -357,6 +391,9 @@ public class MainGameScreen implements Screen {
         UiScale.updateStageViewport(stage, width, height);
         if (watch != null) {
             watch.resize(width, height);
+        }
+        if (scenes != null) {
+            scenes.resize(width, height);
         }
         // U-20h: a new UI scale (Auto follows the window) needs fonts and drawables made for it: the screen is built
         // again from the game session (the screen shown, its Back history and the game stay; a day being processed
@@ -398,7 +435,7 @@ public class MainGameScreen implements Screen {
 
     /** U-20h: builds a new game screen when the skin is no longer the current theme's or UI scale's */
     private void rebuildIfStale() {
-        if (rebuildPosted || disposed || watch != null || ShellSkin.isCurrent(skin) || mainGameMenu.isBusy()) {
+        if (rebuildPosted || disposed || watch != null || scenes != null || ShellSkin.isCurrent(skin) || mainGameMenu.isBusy()) {
             return;
         }
         rebuildPosted = true;
@@ -437,6 +474,10 @@ public class MainGameScreen implements Screen {
         if (watch != null) {
             watch.dispose();
             watch = null;
+        }
+        if (scenes != null) {
+            scenes.dispose();
+            scenes = null;
         }
         stage.dispose();
         ShellSkin.release(skin);

@@ -52,6 +52,7 @@ public final class TrialDays {
     /** days between two trial days for the same man at the same club (placeholder, D30) */
     public static final int GAP_DAYS = 7;
     private static final int TICK_HZ = 30;
+    private static final String[] PLACES = { "trialday_place_1", "trialday_place_2", "trialday_place_3" };
 
     /** A trial day held now: its record, its scenes and what they gave. */
     public record Session(TrialDay day, Player man, List<SceneInput> scenes, List<SceneResult> results) {
@@ -203,7 +204,8 @@ public final class TrialDays {
         return person == null || person.getLastname() == null ? "" : person.getLastname();
     }
 
-    static String fullName(Player p) {
+    /** The man's name and surname, "?" without a person. */
+    public static String fullName(Player p) {
         Person person = p != null ? p.getPerson() : null;
         if (person == null) {
             return "?";
@@ -307,7 +309,7 @@ public final class TrialDays {
         return r.measures(id, kind).size();
     }
 
-    /** His place in the race, as the bundle's ordinal word key's text ("first", "second"...). */
+    /** His place in the race in words ("first", "second", "behind our men"). */
     private static String place(SceneResult r, long id) {
         List<Double> mine = r.measures(id, DrillMeasure.SPRINT_SECONDS);
         int place = 1;
@@ -316,7 +318,7 @@ public final class TrialDays {
                 place++;
             }
         }
-        return LanguageModLoader.getValue("trialday_place_" + Math.min(place, 3));
+        return LanguageModLoader.getValue(PLACES[Math.min(place, PLACES.length) - 1]);
     }
 
     private static void letter(SaveGame game, Club club, Player man, TrialDay day, LocalDateTime today) {
