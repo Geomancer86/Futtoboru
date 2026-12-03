@@ -103,6 +103,20 @@ public final class PerceptionStars {
                 toAttributeScale(r.centre(), cuts)));
     }
 
+    /**
+     * HIST-01 (D46): a known value on a scale cut by four rising {@code cuts} (a season's average mark) as seen by an
+     * observer whose doubt is {@code spread} attribute points either side: exact at no spread, else the stars he is
+     * sure of and the doubtful ones, read like a perceived attribute. No draw.
+     */
+    public static Rating around(double value, double[] cuts, double spread) {
+        float t = toAttributeScale(value, cuts);
+        if (spread <= 0) {
+            int h = halves(t);
+            return new Rating(true, h, h);
+        }
+        return of(Perception.seen((float) (t - spread), (float) (t + spread), t));
+    }
+
     /** STARS-02 (D46): whole stars (1..5) everyone sees alike (a tier the crowd gives a man); 0 or less = no opinion */
     public static Rating whole(int stars) {
         if (stars <= 0) {
