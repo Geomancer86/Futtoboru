@@ -13,6 +13,8 @@
         "clouds": { "on": [0, 1, 1, 1], "count": [0, 4, 6, 8] },
         "skyline": { "on": 1 },
         "smoke": { "on": 1, "ticks": [2, 1, 1, 1], "chimneys": [6, 12, 24, 48], "density": [0.6, 0.8, 1, 1] },
+        "ball_aids": { "on": [0, 1, 1, 1] },
+        "carrier_ring": { "on": [0, 1, 1, 1] },
         "camera_fx": { "on": 1, "shake": 1 }
     }
 }

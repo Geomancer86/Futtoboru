@@ -91,7 +91,7 @@ public final class Scoreboard extends VisTable {
     /**
      * MD-01f: both chips told apart. When the two colours are still too close after the kit-clash rule (two clubs in
      * like shirts, or two with no kit sheet and so both the neutral grey), the visitors' chip takes the neutral change
-     * colour farther from the home chip ({@link KitColours#neutral}; the threshold {@link KitColours#CLASH_DISTANCE}
+     * colour farther from the home chip ({@link KitColours#neutral}; the rule {@link KitColours#clash}
      * is a placeholder). Copies, never the cached colours.
      *
      * @return {home, away}
@@ -100,7 +100,7 @@ public final class Scoreboard extends VisTable {
         Color h = chipColour(home);
         Color a = chipColour(away);
         int homeRgb = Color.rgb888(h);
-        if (KitColours.distance(homeRgb, Color.rgb888(a)) < KitColours.CLASH_DISTANCE) {
+        if (KitColours.clash(homeRgb, Color.rgb888(a))) {
             a = chipColour(KitColours.neutral(homeRgb));
         }
         return new Color[] { h, a };

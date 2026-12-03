@@ -57,6 +57,7 @@ public class PreferencesManager {
 	public static final String UI_TEXT_SIZE_PREF = "ui.text_size";
 	public static final String UI_HIGH_CONTRAST_PREF = "ui.high_contrast";
 	public static final String UI_COLOUR_BLIND_PREF = "ui.colour_blind_safe";
+	public static final String UI_LARGE_BALL_PREF = "ui.large_ball";
 
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
@@ -333,6 +334,18 @@ public class PreferencesManager {
 
 		AccessOptions.setColourBlindSafe(on);
 		updateUserPreference(UI_COLOUR_BLIND_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** FUT-03 D-06: the match ball drawn larger; off by default */
+	public boolean getLargeBall() {
+
+		return ENABLED.equals(prefs.getString(UI_LARGE_BALL_PREF, null));
+	}
+
+	public void updateLargeBall(boolean on) {
+
+		AccessOptions.setLargeBall(on);
+		updateUserPreference(UI_LARGE_BALL_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/**
