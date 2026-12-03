@@ -24,3 +24,9 @@ Every page read through the fetch tool (en.wikipedia.org only; a small model sum
 1. CAF CL finals 2015-18 from the separate final articles; CONCACAF CL 2014-15 to 2017-18; Liga MX Apertura/Clausura 2014-15 to 2017-18 with finals.
 2. J.League, K League, CSL 2014-18 tables; A-League 2014-15 to 2017-18 with grand finals; Israel 2010-14.
 3. Wikidata births for the AFC CL / MLS Cup men; club pages en + es (Jeonbuk, Al-Ain, Urawa, Kashima, Guangzhou Evergrande, Atlanta United, Hapoel Be'er Sheva).
+
+## Fold (R-302, 2026-12-03)
+- `incoming/R-302/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 205 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

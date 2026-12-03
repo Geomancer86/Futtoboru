@@ -789,3 +789,4 @@
 - 2026-12-03 · PLAN · mid-horizon sweep: WS left with CALL-UP (D44 call-ups before 1.0; nothing built) and CAL-01 economy slice (ExpenseCalculator constants to rules data); MED-01, overdraft/Bank Rate, JOB-02, DEL item 8, DIV-05 are after 1.0 or cross into B3 packages → not taken.
 - 2026-12-03 · MERGE · R-301 @ 6a5e4df2 (partial), folded · Scotland/Wales/Ireland 2014-18 + Euro 2016; validate 0 errors; branch deleted (D49). CLAIM R-304 England 2018-22.
 - 2026-12-03 · MERGE · R-303 @ 08bd8544, folded · Europe cup finals remainder + 9 clubs; validate 0 errors; branch deleted (D49). CLAIM R-305 continental Europe 2018-22.
+- 2026-12-03 · MERGE · R-302 @ 4cd3aedc (partial), folded · rest of the world 2014-18; validate 0 errors; branch deleted (D49). CLAIM R-306 rest-of-world follow-up 2010-18.
