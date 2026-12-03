@@ -50,7 +50,11 @@ Central site, which refused the fetch) · [SFS] https://www.stevesfootballstats.
 - **What a test-match win gave:** election "considered" ([TM]) vs "invited" ([L88b]); in 1893-95 every winner went up.
 
 ## Gaps
-Proposer and seconder of the two-division motion and of the test matches; the May meeting's day and place (newspapers:
-Sheffield Independent 14 May 1892, Athletic News 16 May 1892); Second Division vote figures and full applicant list;
-who voted on the Second Division (First Division members only, or all 16); how many Second Division clubs sought
-re-election in 1893 (Lincoln "re-elected" [FL92]); whether the Cup-holder exemption was a standing rule.
+RS-92 (2026-12-03) re-searched and **did not find**: the May meeting's day and place (the Sheffield Independent of 14 May and Athletic
+News of 16 May 1892 are not online; playupliverpool's transcription gives neither; englandfootballonline blocked); proposer and
+seconder of the two-division motion (23 Mar 1892, Birmingham) and of the test matches (Wikipedia only says it "was decided");
+Second Division ballot figures and the full applicant list; who voted on the Second Division; how many Second Division clubs
+sought re-election in 1893; whether the Cup-holder exemption was a standing rule. **New:** Small Heath applied for the First
+Division and failed (not on the printed ballot), Sheffield United's page dates their election "April 1892", the 1893 meeting
+rejected 18 and 20 club motions seconded by Small Heath, and the Accrington test match was at Trent Bridge (5,000, Drummond 55')
+per its article. Season data, test matches and conflicts: `SEASON_1892-93.md`; Stoke's 6 votes (three tables) vs 7 (one forum) unchanged.
