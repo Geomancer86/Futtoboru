@@ -1,0 +1,20 @@
+[
+  {
+    "club": "fixture.athletic",
+    "ground": "fixture.athletic-ground",
+    "players": [
+      "fixture.adam-ashby-1862",
+      "fixture.ben-barlow-1863",
+      "fixture.carl-crook-1864",
+      "fixture.dan-dixon-1865",
+      "fixture.ed-eccles-1866",
+      "fixture.fred-fenton-1862",
+      "fixture.george-gill-1863",
+      "fixture.harry-hulme-1864",
+      "fixture.isaac-ingham-1865",
+      "fixture.jack-jolly-1866",
+      "fixture.ken-kay-1864"
+    ],
+    "notes": "MOD-01b test fixture: a mod club's squad in the core start season, so it is in a new 1888-89 world."
+  }
+]

@@ -89,6 +89,8 @@ public final class SaveCodec {
     public static final String OLDER_VERSION_MESSAGE = "This save was made with an older version of Futtoboru and can't be loaded.";
     public static final String NEWER_VERSION_MESSAGE = "This save was made with a newer version of Futtoboru and can't be loaded.";
     public static final String UNREADABLE_MESSAGE = "This file is not a Futtoboru save or it is damaged.";
+    /** MOD-01b: followed by the missing pack ids (the screen shows its own bundle text) */
+    public static final String MISSING_PACK_MESSAGE = "This save needs data packs that are not installed: ";
 
     private SaveCodec() {
     }
@@ -362,7 +364,38 @@ public final class SaveCodec {
                 return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
             }
         }
+        // MOD-01b: a save made with a data pack that is not installed now cannot be built (its clubs, men and
+        // seasons would be missing): a clear message instead
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        List<String> missing = missingPacks(root, data != null ? data.getPacks() : java.util.Collections.emptyList());
+        if (!missing.isEmpty()) {
+            return new Parsed(null, LoadResult.missingPacks(missing, MISSING_PACK_MESSAGE + String.join(", ", missing)),
+                    version);
+        }
         return new Parsed(root, null, version);
+    }
+
+    /**
+     * MOD-01b: the pack ids of the save's header ({@code packs[].id}) that are not in {@code installed} (compared
+     * ignoring case), in the header's order. A save without a pack list (or with an unreadable one) misses nothing.
+     */
+    public static List<String> missingPacks(JsonValue root, java.util.Collection<String> installed) {
+        List<String> out = new ArrayList<>();
+        JsonValue packs = root == null ? null : root.get("packs");
+        if (packs == null || !packs.isArray()) {
+            return out;
+        }
+        java.util.Set<String> have = new java.util.HashSet<>();
+        for (String p : installed) {
+            have.add(p.toLowerCase(java.util.Locale.ROOT));
+        }
+        for (JsonValue p = packs.child; p != null; p = p.next) {
+            String id = p.isObject() ? p.getString("id", null) : null;
+            if (id != null && !have.contains(id.toLowerCase(java.util.Locale.ROOT)) && !out.contains(id)) {
+                out.add(id);
+            }
+        }
+        return out;
     }
 
     /**

@@ -493,6 +493,9 @@ public class Futtoboru extends Game {
             return;
         }
         LanguageModLoader.loadMods(LanguageModLoader.modsFolder(com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder()));
+        // MOD-01b: the data packs in <game folder>/mods/data load after core when the database is first built
+        com.rndmodgames.futtoboru.system.data.GameData.setModsFolder(com.rndmodgames.futtoboru.system.data.GameData
+                .modsFolder(com.rndmodgames.futtoboru.system.SaveLoadSystem.getGameFolder()));
     }
 
     /**

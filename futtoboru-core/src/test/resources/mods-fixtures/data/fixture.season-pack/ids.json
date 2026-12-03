@@ -1,0 +1,64 @@
+{
+  "range": [
+    100000,
+    199999
+  ],
+  "next": 100014,
+  "ids": {
+    "continent": {},
+    "country": {},
+    "profession": {},
+    "occupation": {},
+    "competition": {},
+    "club": {
+      "fixture.athletic": 100000
+    },
+    "ground": {
+      "fixture.athletic-ground": 100001
+    },
+    "person": {
+      "fixture.adam-ashby-1862": 100002,
+      "fixture.ben-barlow-1863": 100003,
+      "fixture.carl-crook-1864": 100004,
+      "fixture.dan-dixon-1865": 100005,
+      "fixture.ed-eccles-1866": 100006,
+      "fixture.fred-fenton-1862": 100007,
+      "fixture.george-gill-1863": 100008,
+      "fixture.harry-hulme-1864": 100009,
+      "fixture.isaac-ingham-1865": 100010,
+      "fixture.jack-jolly-1866": 100011,
+      "fixture.ken-kay-1864": 100012
+    },
+    "region": {},
+    "season": {
+      "1893-94": 100013
+    },
+    "edition": {},
+    "rule": {},
+    "wage": {},
+    "origin": {},
+    "origin-club": {},
+    "area": {},
+    "language": {},
+    "injury": {},
+    "fan-rule": {},
+    "committee-rule": {},
+    "spirits-rule": {},
+    "discipline-rule": {},
+    "finance-rule": {},
+    "advice-rule": {},
+    "pool-region": {},
+    "newspaper": {},
+    "agent": {},
+    "press-paper": {},
+    "training-activity": {},
+    "training-intensity": {},
+    "training-plan": {},
+    "training-week": {},
+    "training-rule": {},
+    "training-template": {},
+    "institution": {},
+    "club-link": {}
+  },
+  "retired": {}
+}

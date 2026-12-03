@@ -20,13 +20,17 @@ public class LoadResult {
         /** Made with a newer version of Futtoboru. */
         NEWER_VERSION,
         /** Not a Futtoboru save, or damaged. */
-        UNREADABLE
+        UNREADABLE,
+        /** MOD-01b: made with a data pack that is not installed now ({@link #getMissingPacks()}). */
+        MISSING_PACK
     }
 
     private final Status status;
     private final SaveGame game;
     private final String message;
     private final List<String> problems;
+    /** MOD-01b: the data packs the save lists that are not installed (empty unless {@link Status#MISSING_PACK}) */
+    private List<String> missingPacks = Collections.emptyList();
 
     LoadResult(Status status, SaveGame game, String message, List<String> problems) {
         this.status = status;
@@ -37,6 +41,18 @@ public class LoadResult {
 
     static LoadResult failed(Status status, String message) {
         return new LoadResult(status, null, message, null);
+    }
+
+    /** MOD-01b: the save needs data packs that are not installed */
+    static LoadResult missingPacks(List<String> packs, String message) {
+        LoadResult r = new LoadResult(Status.MISSING_PACK, null, message, null);
+        r.missingPacks = Collections.unmodifiableList(new ArrayList<>(packs));
+        return r;
+    }
+
+    /** MOD-01b: the data packs the save was made with that are not installed (empty unless MISSING_PACK) */
+    public List<String> getMissingPacks() {
+        return missingPacks;
     }
 
     public Status getStatus() {

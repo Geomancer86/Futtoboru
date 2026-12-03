@@ -95,12 +95,22 @@ final class SaveSlotRow {
         return sb.toString();
     }
 
+    /** MOD-01b: why a save could not be loaded, naming the missing data packs when that is why */
+    static String reason(LoadResult result) {
+        if (result.getStatus() == LoadResult.Status.MISSING_PACK && !result.getMissingPacks().isEmpty()) {
+            return LanguageModLoader.format("save_missing_pack", String.join(", ", result.getMissingPacks()));
+        }
+        return reason(result.getStatus());
+    }
+
     static String reason(LoadResult.Status status) {
         switch (status) {
         case OLDER_VERSION:
             return LanguageModLoader.getValue("save_older_version");
         case NEWER_VERSION:
             return LanguageModLoader.getValue("save_newer_version");
+        case MISSING_PACK:
+            return LanguageModLoader.format("save_missing_pack", "?");
         default:
             return LanguageModLoader.getValue("save_unreadable");
         }
