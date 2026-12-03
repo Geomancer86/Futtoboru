@@ -1,0 +1,27 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "bill-julian-1865",
+      "charlie-williams-1873",
+      "gavin-crawford-1865",
+      "charles-ambler-1868"
+    ],
+    "notes": "R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bill-julian-1865; charlie-williams-1873; gavin-crawford-1865; charles-ambler-1868. Sources: https://en.wikipedia.org/wiki/Bill_Julian ; https://www.wikidata.org/wiki/Q2461222 ; https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873) ; https://www.wikidata.org/wiki/Q2658342 ; https://en.wikipedia.org/wiki/Gavin_Crawford_(footballer) ; https://www.wikidata.org/wiki/Q2081016 ; https://en.wikipedia.org/wiki/Charles_Ambler_(footballer) ; https://www.wikidata.org/wiki/Q5075104"
+  },
+  {
+    "club": "linfield",
+    "players": [
+      "bob-hill-1865"
+    ],
+    "notes": "R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795"
+  },
+  {
+    "club": "wrexham",
+    "players": [
+      "bob-roberts-1859-2",
+      "robert-davies-1861"
+    ],
+    "notes": "R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-roberts-1859-2; robert-davies-1861. Sources: https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1863) ; https://www.wikidata.org/wiki/Q4933800 ; https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861) ; https://www.wikidata.org/wiki/Q7343424"
+  }
+]
