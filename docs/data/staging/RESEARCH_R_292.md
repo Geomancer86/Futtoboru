@@ -31,3 +31,16 @@ Model: Sonnet. Sources through the fetch tool only: en.wikipedia.org (league sea
 1. Wales, Northern Ireland and Republic of Ireland internationals 2010-14 (results lists; Euro 2012 finals Croatia/Spain/Italy for RoI) and Welsh/Irish clubs in Europe.
 2. Scottish clubs' European ties 2010-14 (Rangers 2010-11 Europa League, Hearts/Motherwell/Dundee United/St Johnstone qualifying), League of Ireland and IFA squads.
 3. Scottish Second/Third Division and Welsh/Irish cup finals with scorers; the 2010-11 Celtic and Rangers European pages.
+
+## Fold (R-292, 2026-12-02)
+- `incoming/R-292/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 168 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/2010-11/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2011-12/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2012-13/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2013-14/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jorge-claros-1986` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nikica-jelavic-1985` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ryan-mcgowan-1989` differs from the top-level record (top-level kept, sources/notes merged)

@@ -8554,5 +8554,19 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1983-04-03 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "ben-williams-1982",
+    "drop": "ben-williams-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-292: probably the same man (placeholder has no birth); common name — probable only."
+  },
+  {
+    "keep": "daniel-devine-1992",
+    "drop": "daniel-devine-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-292: probably the same man (placeholder has no birth); common name — probable only."
   }
 ]
