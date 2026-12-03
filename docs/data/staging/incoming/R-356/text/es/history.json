@@ -389,6 +389,556 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Utsiktens_BK"
       ]
+    },
+    "umea-fc": {
+      "hook": "El club de Umeå, campeón de la División 1 Norra en 2024.",
+      "history": [
+        "El Umeå FC se fundó el 20 de noviembre de 1987 en Umeå. Ganó la División 1 Norra en 1995, 2011 y 2024.",
+        "El club juega en el Umeå Energi Arena (capacidad 10.000) y fue último de 16 en la Superettan en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ume%C3%A5_FC"
+      ]
+    },
+    "fc-lahti": {
+      "hook": "Los Zánganos Negros de Lahti, ascendidos a la Veikkausliiga en 2025.",
+      "history": [
+        "El FC Lahti se fundó en 1996 en Lahti y se le apoda Mustat kuhnurit, los zánganos negros. Ganó la Copa de la Liga finlandesa en 2007, 2013 y 2016 y llegó a la final de la Copa de Finlandia en 2002.",
+        "El club juega en el Toolpoint Arena (capacidad 14.500) y ascendió desde la Ykkösliiga tras la temporada 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lahti"
+      ]
+    },
+    "jippo-joensuu": {
+      "hook": "El club de Joensuu, formado en 2001 por una fusión.",
+      "history": [
+        "El Jippo Joensuu se formó en 2001 por la fusión de JiiPee y Ratanat en Joensuu. Ganó la Kakkonen en 2005, 2020 y 2023.",
+        "El club juega en Mehtimäki (capacidad 1.000) y fue 4.º de 10 en la Ykkösliiga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JIPPO"
+      ]
+    },
+    "ekenas-if": {
+      "hook": "El EIF de Ekenäs, fundado en 1905.",
+      "history": [
+        "El Ekenäs IF se fundó en 1905 en Ekenäs, en Raseborg, y es conocido como EIF.",
+        "El club juega en el Ekenäs Sparbank Arena (capacidad 1.900) y figura en la Ykkösliiga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eken%C3%A4s_IF"
+      ]
+    },
+    "jarvenpaan-palloseura": {
+      "hook": "El JäPS de Järvenpää, fundado en 1947.",
+      "history": [
+        "El Järvenpään Palloseura, conocido como JäPS, se fundó en 1947 en Järvenpää, Finlandia.",
+        "El club juega en el Järvenpään keskuskenttä y figura en la Ykkösliiga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/J%C3%A4PS"
+      ]
+    },
+    "kapylan-pallo": {
+      "hook": "El KäPa del barrio de Käpylä, en Helsinki.",
+      "history": [
+        "El Käpylän Pallo, conocido como KäPa, se fundó en 1956 en el barrio de Käpylä, en Helsinki.",
+        "El club juega en el Brahenkenttä (capacidad 1.000) y fue 9.º de 10 en la Ykkösliiga en 2025-26, descendiendo por los play-offs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K%C3%A4Pa"
+      ]
+    },
+    "salon-palloilijat": {
+      "hook": "Los Cisnes de Salo.",
+      "history": [
+        "El Salon Palloilijat, conocido como SalPa y como Los Cisnes, se fundó en 1956 en Salo, Finlandia.",
+        "El club juega en el Salon Urheilupuisto. Fue 10.º en la Ykkösliiga en 2025 y descendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SalPa"
+      ]
+    },
+    "anagennisi-karditsa-fc": {
+      "hook": "Los Canarios de Karditsa, campeones de la Gamma Ethniki en 2025.",
+      "history": [
+        "El Anagennisi Karditsa se fundó el 16 de octubre de 1904 en Karditsa, Tesalia, y se le apoda Kanaria, los canarios. Su equipo de fútbol nació en el club polideportivo ASA, que tuvo sección de fútbol desde 1924.",
+        "El club ganó la Gamma Ethniki en 1992-93, 1996-97 y 2024-25. Juega en el Estadio Municipal de Karditsa, su casa desde 1949, y fue 3.º en el Grupo Norte de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anagennisi_Karditsa_F.C."
+      ]
+    },
+    "kavala-fc": {
+      "hook": "Los Argonautas Azules de Kavala, nacidos de una fusión en 1965.",
+      "history": [
+        "El Kavala se fundó el 24 de septiembre de 1965 en Kavala por la fusión del Phillipoi Kavala, el Iraklis Kavala y el A.E. Kavala. Sus apodos son los Argonautas Azules y la Brigada Ligera del Norte.",
+        "El club ganó cuatro veces la Segunda División, la última en 1995-96, y la Tercera en 2023-24. Juega en el Estadio Anthi Karagianni (inaugurado en 1970, capacidad de unos 10.500) y descendió en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kavala_F.C."
+      ]
+    },
+    "egaleo-city-fc": {
+      "hook": "Los Azules y Blancos de Aigaleo, cinco veces campeones de la Beta Ethniki.",
+      "history": [
+        "El Egaleo se fundó en 1931 en Aigaleo, Atenas, como Athletic Union of Ierapolis y pasó a ser Athletic Club Egaleo en 1946. Se le apoda The City y Los Azules y Blancos.",
+        "El club ganó cinco veces la Beta Ethniki entre 1960-61 y 2000-01. Juega en el Estadio Stavros Mavrothalassitis (capacidad 8.217) y descendió en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egaleo_F.C."
+      ]
+    },
+    "chania-fc": {
+      "hook": "Los Azules y Blancos del Chania, en Creta.",
+      "history": [
+        "El Chania FC se fundó el 23 de agosto de 2017 en La Canea, Creta, como AO Chania-Kissamikos y pasó a ser P.A.E. Chania en 2019. Su apodo es Los Azules y Blancos.",
+        "El club juega en el Estadio Municipal de Perivolia (capacidad 4.527). Ganó la Gamma Ethniki en 2014-15 y descendió del Grupo Sur de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chania_F.C."
+      ]
+    },
+    "panargiakos-apo": {
+      "hook": "Los Lobos de Argos.",
+      "history": [
+        "El Panargiakos se fundó en 1926 en Argos y se reactivó en 1945. Se le apoda Los Lobos.",
+        "El club ganó la Gamma Ethniki en 1980-81, 1989-90 y 2023-24. Juega en el Estadio Municipal de Argos (capacidad 5.000) y descendió del Grupo Sur de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panargiakos_F.C."
+      ]
+    },
+    "athens-kallithea-fc": {
+      "hook": "Las Cinco Estrellas de Kallithea, campeón de la Segunda División en 2024.",
+      "history": [
+        "El Athens Kallithea se fundó el 18 de agosto de 1966 en Kallithea, Atenas, y adoptó su nombre actual en septiembre de 2022. Viste de azul y blanco y se le apoda Pentasteri (cinco estrellas).",
+        "El club ganó la Segunda División en 2023-24 y juega en el Estadio Grigoris Lamprakis (inaugurado en 1970, capacidad 6.300). Fue 6.º en el Grupo Sur de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kallithea_F.C."
+      ]
+    },
+    "gs-ilioupoli": {
+      "hook": "Rojiazul de Ilioupoli, campeón de la Gamma Ethniki en 2022.",
+      "history": [
+        "El Ilioupoli se fundó en 1953 en Ilioupoli, Atenas, y viste de rojo y azul. Ganó la Gamma Ethniki en 2021-22.",
+        "El club juega en el Estadio Municipal de Ilioupoli (capacidad 3.055) y descendió del Grupo Sur de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ilioupoli_F.C."
+      ]
+    },
+    "hellas-syros-fc": {
+      "hook": "Azul y blanco de Siros, campeón de la Gamma Ethniki en 2025.",
+      "history": [
+        "El Hellas Syros se fundó en 1929 en Ermoupolis, en la isla de Siros, y viste de azul y blanco. Ganó la Gamma Ethniki en 2024-25.",
+        "El club juega en el Estadio Municipal de Ermoupolis (capacidad 2.500) y fue 5.º en el Grupo Sur de la Super League 2 en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hellas_Syros_F.C."
+      ]
+    },
+    "kozarmisleny-fc": {
+      "hook": "El Misleny, tres veces campeón de la NB III.",
+      "history": [
+        "El Kozármisleny es un club de Kozármisleny, Hungría, con 1989 como año de fundación indicado, y se le apoda Misleny. Ha usado los nombres Kozármisleny SE, Gold-Sport-Kozármisleny SE y Kozármisleny FC.",
+        "El club ganó la Nemzeti Bajnokság III en 2006-07, 2015-16 y 2021-22, juega en el estadio Alkotmány tér (capacidad 1.700) y fue 4.º de 16 en la NB II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kozármisleny_SE"
+      ]
+    },
+    "csakvar-fc": {
+      "hook": "Amarillo y azul de Csákvár, en el condado de Fejér.",
+      "history": [
+        "El Aqvital FC Csákvár se fundó en 1947 en Csákvár, condado de Fejér, y viste de amarillo y azul. Ha llevado muchos nombres, el último Aqvital FC Csákvár desde 2014-15.",
+        "El club ganó la Nemzeti Bajnokság III en 2011-12 y 2013-14, juega en el Tersztyánszky Ödön Sportközpont (capacidad 2.500) y fue 6.º de 16 en la NB II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Csákvári_TK"
+      ]
+    },
+    "szeged-csanad-grosics-akademia": {
+      "hook": "El club-academia de Szeged, formado en 2011.",
+      "history": [
+        "El Szeged-Csanád Grosics Akadémia se fundó en 2011 en Szeged como Szeged 2011 y viste de negro y azul. Ganó la Nemzeti Bajnokság III en 2018-19.",
+        "El club juega en el Szent Gellért Fórum (capacidad 8.256) y fue 9.º de 16 en la NB II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Szeged-Csan%C3%A1d_Grosics_Akad%C3%A9mia"
+      ]
+    },
+    "tiszakecske-lc": {
+      "hook": "El Tiszakécske, campeón de tercera en 2025.",
+      "history": [
+        "El Tiszakécskei LC es un club de Tiszakécske, Hungría, con 1950 como año de fundación indicado y una larga serie de nombres desde 1945.",
+        "El club ganó la Nemzeti Bajnokság III en 2024-25, juega en el Városi Stadion (capacidad 4.500) y estuvo en la NB II en 2025-26, donde fue 10.º."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tiszakécske_FC"
+      ]
+    },
+    "soroksar-sc": {
+      "hook": "El Sori de Soroksár, Budapest, fundado en 1905.",
+      "history": [
+        "El Soroksár SC se fundó en 1905 en el distrito de Soroksár, en Budapest, y viste de amarillo y negro. Su apodo es Sori.",
+        "El club juega en el Sporttelep Mihály Szamosi (capacidad 5.000) y estuvo en la NB II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Soroks%C3%A1r_SC"
+      ]
+    },
+    "karcagi-se": {
+      "hook": "El Karcag, ascendido a la NB II tras ganar la tercera en 2025.",
+      "history": [
+        "El Karcagi SE se fundó en 1945 en Karcag, condado de Jász-Nagykun-Szolnok, como Karcagi MTE y ha cambiado de nombre muchas veces desde entonces.",
+        "El club fue primero de 16 en la NB III en 2024-25 y jugó en la NB II en 2025-26, donde fue 11.º de 16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karcagi_SE"
+      ]
+    },
+    "fc-viktoriya-sumy": {
+      "hook": "Campeón amateur de Ucrania en 2018 y 2020, de Sumy.",
+      "history": [
+        "El Viktoriya Sumy se fundó en 2015 como Viktoriya Mykolaivka y se trasladó a Sumy. Ganó la Liga Amateur de Ucrania en 2017-18 y 2019-20.",
+        "La sede del club es el Estadio Yuvileiny de Sumy (capacidad 25.830), aunque ahora juega en el Estadio Kuts de Trostyanets. Fue 10.º de 16 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Viktoriya_Sumy"
+      ]
+    },
+    "fc-podillya-khmelnytskyi": {
+      "hook": "El Podillya de Khmelnytskyi, subcampeón de la Segunda Liga soviética en 1966.",
+      "history": [
+        "El Podillya Khmelnytskyi data su fundación en 1960 (extraoficialmente 1926) en Khmelnytskyi. Ha jugado con muchos nombres, entre ellos Dynamo, Khvylya y Podoliya, y es simplemente Podillya desde 2014.",
+        "El club fue subcampeón de la Segunda Liga soviética en 1966 y ganó la Segunda Liga ucraniana en 1997-98 y 2020-21. Juega en el Estadio Podillya y fue 15.º de 16 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Podillya_Khmelnytskyi"
+      ]
+    },
+    "fc-probiy-horodenka": {
+      "hook": "Campeón de la Segunda Liga en 2025, de Horodenka.",
+      "history": [
+        "El Probiy Horodenka se fundó en 1924 en Horodenka, Prykarpattia, y empezó como Tsukrovyk antes de llamarse Kolos y Dnister. Ganó la Segunda Liga ucraniana en 2024-25.",
+        "El club juega en el Probiy Arena (capacidad 2.500) y fue 8.º de 16 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Probiy_Horodenka"
+      ]
+    },
+    "fc-ucsa-tarasivka": {
+      "hook": "Un club de 2017 de Tarasivka, cerca de Boyarka.",
+      "history": [
+        "El UCSA Tarasivka se estableció en octubre de 2017 en Tarasivka, cerca de Boyarka; su academia data de 2015.",
+        "El club disputa sus partidos en el Estadio Bannikov de Kiev y en el Yuvileinyi de Bucha, y fue 11.º de 16 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UCSA_Tarasivka"
+      ]
+    },
+    "maccabi-herzliya-fc": {
+      "hook": "El club de Herzliya, campeón de segunda en 1993 y 2006.",
+      "history": [
+        "El Maccabi Herzliya se fundó en 1932 en Herzliya, con una sección de fútbol desde 1929. Ganó la segunda división en 1992-93 y 2005-06 y la Copa Toto en 2007.",
+        "El club juega en el Estadio Municipal de Herzliya (capacidad 8.300) desde 1983 y fue 3.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maccabi_Herzliya_F.C."
+      ]
+    },
+    "hapoel-rishon-lezion-fc": {
+      "hook": "Rishonia, campeón de segunda en 1994.",
+      "history": [
+        "El Hapoel Rishon LeZion se fundó en 1940 en Rishon LeZion y se le apoda Rishonia. Fue Hapoel Ironi Rishon LeZion de 1991 a 2008.",
+        "El club ganó la Liga Leumit en 1993-94, juega en el Estadio Haberfeld (capacidad 6.000) y fue 8.º de 16 en 2025-26, perdiendo un play-off de ascenso ante el Maccabi Petah Tikva."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Rishon_LeZion_F.C."
+      ]
+    },
+    "hapoel-kfar-shalem-fc": {
+      "hook": "El club del barrio Kfar Shalem de Tel Aviv, dos veces campeón de tercera.",
+      "history": [
+        "El Hapoel Kfar Shalem se fundó en 1957 en el barrio de Kfar Shalem, en Tel Aviv. Ganó la Liga Alef en 1964-65 y 1994-95.",
+        "El club juega en el Estadio del Barrio Hatikva (capacidad 2.700) y fue 5.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Kfar_Shalem_F.C."
+      ]
+    },
+    "hapoel-kiryat-yam-fc": {
+      "hook": "Refundado en 2021, ascendió tres categorías en tres años.",
+      "history": [
+        "El Hapoel Kiryat Yam se fundó en 2008 en Kiryat Yam y se refundó en 2021. Ganó la quinta categoría en 2021-22 y la cuarta en 2022-23.",
+        "El club juega en el Estadio de Kiryat Yam y fue 6.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Kiryat_Yam"
+      ]
+    },
+    "hapoel-raanana-afc": {
+      "hook": "El grupo del Sharon, fundado en 1938.",
+      "history": [
+        "El Hapoel Ra'anana se fundó en 1938 en Ra'anana y su forma actual data de 1972. Se le apoda Hakbutza Mehisron, el grupo del Sharon.",
+        "El club juega en el Karnei Oren Memorial Field (capacidad 2.500) y fue 10.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Ra%27anana_A.F.C."
+      ]
+    },
+    "maccabi-jaffa-fc": {
+      "hook": "Los Búlgaros de Jaffa, refundados en 2008.",
+      "history": [
+        "El Maccabi Jaffa se fundó en 1949 en Jaffa, Tel Aviv, se disolvió en 2000 y se refundó en 2008 como Maccabi Kabilio Jaffa. Se le apoda Los Búlgaros.",
+        "El club ganó cuatro veces la segunda categoría, la última en 1997-98, y la tercera en 2021-22. Juega en el Estadio Bloomfield (capacidad 29.400) y fue 9.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maccabi_Jaffa_F.C."
+      ]
+    },
+    "hapoel-afula-fc": {
+      "hook": "El club de Afula, fundado en 1924 y reformado en 2001.",
+      "history": [
+        "El Hapoel Afula remonta a un club original de 1924 en Afula, reformado en 1951, fusionado con el Hapoel Balfouria en 1954 y reformado de nuevo en 2001.",
+        "El club ganó la Liga Alef en 2012-13 y la Copa Toto Leumit en 2017-18. Juega en el Estadio Afula Illit (capacidad 3.000) y fue 11.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Afula_F.C."
+      ]
+    },
+    "hapoel-nof-hagalil-fc": {
+      "hook": "Antes Nazareth Illit, ganador de la Copa Toto Leumit en 2021.",
+      "history": [
+        "El Hapoel Nof HaGalil nació como Hapoel Kiryat Nazareth, se llamó Nazareth Illit desde 1973 y adoptó el nombre Nof HaGalil el 4 de julio de 2019.",
+        "El club ganó la Liga Alef en 1975-76 y 1978-79 y la Copa Toto Leumit en 2020-21. Juega en el Estadio Verde (capacidad 5.200) y descendió en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Nof_HaGalil_F.C."
+      ]
+    },
+    "ironi-modiin-fc": {
+      "hook": "El club de Modi'in, fundado en 2009.",
+      "history": [
+        "El Ironi Modi'in se fundó en 2009 en Modi'in-Maccabim-Re'ut y ganó la Liga Gimel Central en 2011-12.",
+        "La página indica el Estadio Municipal de Bat Yam (capacidad 3.100) como su campo. El club fue 13.º de 16 en la Liga Leumit en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ironi_Modi%27in_F.C."
+      ]
+    },
+    "hapoel-hadera-fc": {
+      "hook": "El club de Hadera, de vuelta en segunda tras 2025.",
+      "history": [
+        "El Hapoel Hadera se fundó en 1936 en Hadera y fue Hapoel Ironi Eran Hadera en la fusión de 2006. Ha ganado seis veces la segunda categoría, la última en 1976-77.",
+        "El club descendió de la Liga Premier israelí en 2024-25 y jugó en la Liga Leumit en 2025-26 en el Estadio de Netanya (capacidad 13.610)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Hadera_F.C."
+      ]
+    },
+    "fk-loznica": {
+      "hook": "Los Solunci de Loznica, de verde y blanco.",
+      "history": [
+        "El FK Loznica se formó a finales de 1919 como Gučevo en Loznica, Serbia, y viste de verde y blanco. Se le apoda Solunci.",
+        "El club juega en el Estadio Lagator (capacidad 8.030) y fue 4.º en la Primera Liga serbia en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Loznica"
+      ]
+    },
+    "ofk-vrsac": {
+      "hook": "Un club de Voivodina de 2007, hoy en la Primera Liga serbia.",
+      "history": [
+        "El OFK Vršac se fundó el 2 de abril de 2007 en Vršac, Voivodina, como OFK Vršac United y adoptó su nombre actual en diciembre de 2017.",
+        "El club ganó la Liga de Voivodina en 2021-22, juega en el Estadio Municipal (capacidad 5.000) y fue 5.º de 16 en la Primera Liga serbia en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OFK_Vr%C5%A1ac"
+      ]
+    },
+    "csm-resita": {
+      "hook": "Campeón de Rumanía en 1931, el Milan del Banato.",
+      "history": [
+        "El CSM Reșița se remonta al UD Reșița, fundado el 16 de mayo de 1926 en Reșița, Banato. Ganó el campeonato de Rumanía en 1930-31 y la Copa de Rumanía en 1954, y se le apoda Milan din Banat por sus rayas rojas y negras.",
+        "El club juega en el Estadio Mircea Chivu (capacidad 12.500), ganó la Liga III en 2022-23 y estuvo en la Liga II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CSM_Re%C8%99i%C8%9Ba"
+      ]
+    },
+    "fc-olimpia-satu-mare": {
+      "hook": "Los Amarillo-Azules de Satu Mare, finalistas de Copa en 1978.",
+      "history": [
+        "El Olimpia Satu Mare se fundó el 5 de mayo de 1921 en Satu Mare, se refundó en 2010 y 2018 y viste de amarillo y azul. Llegó a la final de la Copa de Rumanía en 1977-78 y ganó la Liga II en 1973-74, 1976-77 y 1997-98.",
+        "El club juega en el Estadio Someșul (capacidad 6.000) y fue 11.º en la Liga III Serie VIII en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Olimpia_Satu_Mare"
+      ]
+    },
+    "cs-afumati": {
+      "hook": "Cinco veces campeón de la Liga III, del condado de Ilfov.",
+      "history": [
+        "El CS Afumați se fundó en 1996 en Afumați, condado de Ilfov, como Juventus Afumați, y adoptó su nombre actual en 2003. Se le apoda Los Amarillo-Azules.",
+        "El club ganó cinco veces la Liga III, en 2015-16 y de 2020-21 a 2023-24. Juega en el Stadionul Comunal (capacidad 3.000) y fue 14.º de 22 en la Liga II en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Afuma%C8%9Bi"
+      ]
+    },
+    "cobh-ramblers-fc": {
+      "hook": "Los Granates y Azules de Cobh, campeones de la Primera División en 2007.",
+      "history": [
+        "El Cobh Ramblers se fundó en 1922 en Cobh, condado de Cork, y viste de granate y azul. Ganó la Primera División de la Liga de Irlanda en 2007.",
+        "El club juega en St Colman's Park (capacidad de unos 4.000) y figura en la Primera División, 6.º de 10, para 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cobh_Ramblers_F.C."
+      ]
+    },
+    "treaty-united-fc": {
+      "hook": "Los Super Blues de Limerick, fundados en 2020.",
+      "history": [
+        "El Treaty United se fundó en 2020 en Limerick tras proponerse el nombre Limerick United y confirmarse Treaty United en su lugar. Viste de azul y blanco y se le apoda Super Blues.",
+        "El club juega en el Markets Field (capacidad 4.500, reabierto en 2013) y figura en la Primera División, 9.º de 10, para 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Treaty_United_F.C."
+      ]
+    },
+    "egersunds-ik": {
+      "hook": "Los Tigres de Egersund.",
+      "history": [
+        "El Egersunds IK se fundó el 16 de septiembre de 1919 en Egersund, Noruega, y se le apoda Tigrene, los tigres.",
+        "El club juega en el Idrettsparken y fue 5.º de 16 en la 1. divisjon en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egersunds_IK"
+      ]
+    },
+    "asane-fotball": {
+      "hook": "El Åsane de Bergen, fundado en 1971.",
+      "history": [
+        "El Åsane Fotball se fundó el 4 de noviembre de 1971 en Åsane, Bergen.",
+        "El club juega en el Åsane Arena (capacidad 3.700) y fue 12.º en la 1. divisjon en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%85sane_Fotball"
+      ]
+    },
+    "raufoss-il": {
+      "hook": "El Raufoss, fundado en 1918.",
+      "history": [
+        "El Raufoss IL Fotball se fundó el 10 de febrero de 1918 en Raufoss, Noruega.",
+        "El club juega en el Nammo Stadion (capacidad 2.500) y fue 13.º de 16 en la 1. divisjon en 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raufoss_IL"
+      ]
+    },
+    "fc-fakel-voronezh": {
+      "hook": "Los Azules y Blancos de Vorónezh, ascendido en 2026.",
+      "history": [
+        "El Fakel Vorónezh se fundó en 1947 en Vorónezh y se ha llamado Trud, Fakel, Fakel-Profsoyuz y Voronezh. Se le apoda Sine-Belie, los azules y blancos.",
+        "El club ha jugado en la Premier League rusa (mejor puesto, 11.º en 2023-24) y se mudó al Estadio Fakel (capacidad 10.052) en 2024. Fue 2.º de 18 en la Primera Liga en 2025-26 y ascendió."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Fakel_Voronezh"
+      ]
+    },
+    "fc-kamaz-naberezhnye-chelny": {
+      "hook": "Los Camiones de Naberezhnye Chelny, de blanco.",
+      "history": [
+        "El KAMAZ se fundó el 11 de noviembre de 1981 en Naberezhnye Chelny como Trud-PRZ. Se le apoda Gruzoviki, los camiones, y viste de blanco.",
+        "El club ha ganado cuatro títulos de Segunda División y uno de Primera. Juega en el estadio KAMAZ (capacidad 6.248) y fue 5.º de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_KAMAZ_Naberezhnye_Chelny"
+      ]
+    },
+    "fc-chelyabinsk": {
+      "hook": "El Strela de los Urales, de vuelta en la Primera Liga.",
+      "history": [
+        "El FC Cheliábinsk se fundó en 1977 como Strela Cheliábinsk y se llamó Zenit desde 1990. Subió a la Primera Liga rusa tras los play-offs de la Segunda Liga 2024-25.",
+        "El club juega en el Estadio Central (capacidad 15.000) y fue 10.º de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chelyabinsk"
+      ]
+    },
+    "fc-neftekhimik-nizhnekamsk": {
+      "hook": "El club de Nizhnekamsk, cinco veces campeón de Segunda.",
+      "history": [
+        "El Neftekhimik Nizhnekamsk se fundó en 1991 en Nizhnekamsk, Rusia, y ha ganado cinco títulos de Segunda División.",
+        "El club juega en el Estadio Neftekhimik (capacidad 3.100) y fue 11.º de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Neftekhimik_Nizhnekamsk"
+      ]
+    },
+    "fc-volga-ulyanovsk": {
+      "hook": "El Volga de Uliánovsk, ascendido en 2025.",
+      "history": [
+        "El FC Volga Uliánovsk se fundó en 1947 como Torpedo Uliánovsk y también se ha llamado Dynamo, Spartak, Start y Tekstilshchik Isheyevka. Ascendió a la Primera Liga en junio de 2025.",
+        "El club juega en el Estadio Trud (capacidad 15.000) y fue 14.º de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Volga_Ulyanovsk"
+      ]
+    },
+    "fc-sokol-saratov": {
+      "hook": "El Sokol de Sarátov, descendido en 2026.",
+      "history": [
+        "El Sokol Sarátov se fundó en 1930 en Sarátov y se ha llamado Dynamo, Energiya, Lokomotiv y Sokol-PZD en distintas épocas.",
+        "El club juega en el Estadio Lokomotiv (capacidad 15.000) y fue 17.º de 18 en la Primera Liga en 2025-26, puesto de descenso."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Sokol_Saratov"
+      ]
+    },
+    "fc-chayka-peschanokopskoye": {
+      "hook": "El Chayka de Peschanokopskoye, último de la Primera Liga en 2026.",
+      "history": [
+        "El Chayka Peschanokopskoye se fundó en 1997 en Peschanokopskoye, Rusia.",
+        "El club juega en el Estadio Central Chayka (capacidad 3.394) y fue último de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chayka_Peschanokopskoye"
+      ]
+    },
+    "fc-spartak-kostroma": {
+      "hook": "El Spartak de Kostromá, ascendido en 2025.",
+      "history": [
+        "El Spartak Kostromá se fundó en 1959 en Kostromá. Jugó en la Primera Liga soviética en 1981 y 1982 y ascendió a la Primera Liga rusa el 28 de mayo de 2025.",
+        "El club juega en el Estadio Urozhay (capacidad 3.000) y fue 7.º de 18 en la Primera Liga en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Spartak_Kostroma"
+      ]
+    },
+    "asil-lysi": {
+      "hook": "Amarillo y negro de Lysi, dos veces campeón de Segunda.",
+      "history": [
+        "El ASIL Lysi se fundó el 26 de junio de 1932 en Lysi, distrito de Famagusta, y viste de amarillo y negro. Ganó la Segunda División chipriota en 1967 y 1974.",
+        "El club usa el Estadio GSZ desde 2020-21 y fue 7.º de 16 en la Segunda División en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASIL_Lysi"
+      ]
+    },
+    "digenis-akritas-morphou": {
+      "hook": "Matador de Gigantes, un club de Morfú.",
+      "history": [
+        "El Digenis Akritas Morphou se fundó el 23 de abril de 1931 en Morfú; ha usado el Estadio Makario de Nicosia en el exilio. Su apodo es Matador de Gigantes.",
+        "El club fue segundo en la Primera División chipriota en 1970-71 y llegó a la final de Copa en 2004-05. Fue 12.º de 16 en la Segunda División en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Digenis_Akritas_Morphou"
+      ]
     }
   }
 }
