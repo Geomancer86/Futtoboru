@@ -327,3 +327,4 @@
 - 2026-12-03 · CLAIM · ALL-01f (ALL-01e waits for FIX-AIMONEY: both touch money/committee).
 - 2026-12-03 · MERGE · ALL-01f @ 2ac2ade7 · with more than one league: Competitions lists both and names the player's, the league page switches between leagues (table/results/fixtures apart), club pages name the club's league, the weekly paper gives each other league its own top-3 table; History already per league (HistoryProvider, save's own history). WeeklyPaperTests.anotherLeaguesTableStaysItsOwn, AllianceScreensLayoutTest (3, headless). New Game Combination tag folded into ALL-01g (needs its data). 56 tests green on the merged tree.
 - 2026-12-03 · CLAIM · RS-90b.
+- 2026-12-03 · FIX · develop test code didn't compile at 1217f098: AIP-04 (681f0ff8, WORKSTATION) tagged AiWarnWordsTests @Tag(slow) without importing org.junit.jupiter.api.Tag → import added; AiWarnWordsTests + guards green (D31).
