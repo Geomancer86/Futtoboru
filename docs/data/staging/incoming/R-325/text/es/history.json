@@ -1,0 +1,314 @@
+{
+  "club": {
+    "all-boys": {
+      "hook": "El club blanquinegro de Floresta y Monte Castro, en Buenos Aires.",
+      "history": [
+        "All Boys se fundó en Floresta, Buenos Aires, el 15 de marzo de 1913 como All Boys Athletic Club, por Vicente Cincotta, Jerónimo Siffredi y otros; los fundadores habían querido el nombre Todos Muchachos. Sus colores son el blanco y el negro y juega en el Estadio Islas Malvinas, en Monte Castro (capacidad 21.500, inaugurado el 28 de septiembre de 1963).",
+        "El club pasó 19 temporadas en Primera División (1923-26, 1932-34, 1973-80 y de 2010/11 a 2013/14), con un mejor puesto, el cuarto, en 1924, y ganó la Segunda División en 1972."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys"
+      ]
+    },
+    "club-atletico-belgrano": {
+      "hook": "El club celeste de Alberdi, en Córdoba, fundado por niños en 1905.",
+      "history": [
+        "Belgrano de Córdoba se fundó oficialmente el 19 de marzo de 1905 en un descampado del entonces Pueblo de La Toma, hoy barrio Alberdi, por un grupo de niños (entre ellos los cinco hermanos Lascano) y una mujer adulta, Rosario Soria de Lascano. Viste de celeste con detalles blancos y juega en el Julio César Villagra, el Gigante de Alberdi (capacidad 38.500, inaugurado el 17 de marzo de 1929).",
+        "Fue el primer campeón de la Liga Cordobesa en 1933, entró al campeonato nacional en 1968 y llegó por primera vez a Primera División en 1991. Su gran rival es Talleres."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ]
+    },
+    "club-atletico-san-martin-san-juan": {
+      "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
+      "history": [
+        "San Martín de San Juan se fundó el 27 de septiembre de 1907, en la peluquería de don Octavio Alcota, en la esquina de 25 de Mayo y General Acha, por jóvenes socios del Atlético de la Juventud. Sus colores son el verde y el negro y juega en el Estadio Ingeniero Hilario Sánchez (capacidad 25.000, inaugurado el 9 de septiembre de 1951).",
+        "Ganó su primer título de la Liga Sanjuanina en 1910 y su primer título de la AFA, el Torneo del Interior, en 1995. Llegó a Primera División en 2007, 2011, 2014 y 2024, y goleó 6-1 a Boca Juniors en 2013."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+      ]
+    },
+    "real-mamore": {
+      "hook": "El club de Trinidad, en el Beni, nacido de una fusión en 2006.",
+      "history": [
+        "Real Mamoré se fundó el 1 de enero de 2006 en Trinidad, Beni, tras la fusión de Municipal Trinidad y Real Mamoré. Juega en el Estadio Gran Mamoré (capacidad 15.000) y se le llama El Turbión Beniano.",
+        "Ganó la Copa Simón Bolívar y el campeonato beniano en 2006, jugó en Primera División de 2007 a 2012 con un mejor puesto, el sexto, y descendió en 2012 tras perder 1-0 con San José."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Real_Mamor%C3%A9"
+      ]
+    },
+    "nacional-potosi": {
+      "hook": "El club rojiblanquinegro de Potosí, fundado en 1942.",
+      "history": [
+        "Nacional Potosí se fundó el 8 de abril de 1942 en la calle Chuquisaca, cerca de la iglesia de San Juan, en el este de la ciudad de Potosí, con Aurelio Moreno como primer presidente. Sus colores son el rojo, el blanco y el negro y juega en el Estadio Víctor Agustín Ugarte (capacidad 32.105). Su rival es Real Potosí, el Clásico Potosino.",
+        "Ganó la Segunda División en 2008, fue tercero en el Apertura 2019 (su mejor puesto en Primera) y se clasificó a la Copa Libertadores 2023 tras terminar cuarto en la tabla acumulada de 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Nacional_Potos%C3%AD"
+      ]
+    },
+    "union-la-calera": {
+      "hook": "El club rojo de La Calera, los Cementeros, subcampeón de Chile en 2020.",
+      "history": [
+        "Unión La Calera se fundó el 26 de enero de 1954 como Club de Deportes La Calera, a partir de los clubes locales Cóndor, Calera Comercio y Tifón, y más tarde se fusionó con Deportes Melón. Viste de rojo y juega en el Estadio Municipal Nicolás Chahuán Nazar (capacidad 9.200). Su principal rival es San Luis de Quillota.",
+        "Llegó a Primera División en 1961, 1984 y 2018. En 2020 fue segundo, su mejor resultado en el campeonato, lo que le dio acceso a la Copa Libertadores 2021."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uni%C3%B3n_La_Calera"
+      ]
+    },
+    "itagui-leones": {
+      "hook": "El club verdeamarillo de Itagüí, Antioquia, los Felinos.",
+      "history": [
+        "Itagüí Leones se fundó el 15 de febrero de 1944, originalmente como Deportivo Rionegro, y se refundó el 1 de enero de 2015 con su nombre actual. Juega de verde y amarillo en el Metropolitano Ciudad de Itagüí (capacidad 12.000, inaugurado en 1994).",
+        "Como Deportivo Rionegro ganó el primer torneo de la Primera B de 2008. Ganó el Finalización de la Primera B en 2017, ascendió y jugó la Primera A en 2018, cuando descendió."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Itag%C3%BC%C3%AD_Leones_F%C3%BAtbol_Club"
+      ]
+    },
+    "patriotas-boyaca": {
+      "hook": "El club boyacense fundado en 2003 por el gobernador y un empresario ferretero.",
+      "history": [
+        "Patriotas se fundó el 18 de febrero de 2003 como Patriotas G&J por el gobernador de Boyacá, Miguel Ángel Bermúdez, el director de Coldeportes, Jorge Armando García Vargas, y el empresario ferretero Óscar Ramírez. Viste de rojo, verde y blanco y juega en el Estadio La Independencia de Tunja (capacidad 20.000, inaugurado en 1993). Su rival es Boyacá Chicó.",
+        "Subió a la Primera A en 2011, cortó en 2013 la racha de 29 partidos sin perder del Atlético Nacional, descendió en 2022, volvió en 2023 y bajó de nuevo en 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Patriotas_F%C3%BAtbol_Club"
+      ]
+    },
+    "alianza-petrolera": {
+      "hook": "El club aurinegro de Barrancabermeja, el puerto petrolero de Santander.",
+      "history": [
+        "Alianza Petrolera se fundó en 1990 (el 24 de octubre es la fecha de la ficha) en Barrancabermeja, Santander, y juega en el Estadio Daniel Villa Zapata (capacidad 10.400, inaugurado en 1960). Sus colores son el negro y el amarillo y entre sus apodos están La Máquina Amarilla y Refineros.",
+        "Ganó la Primera B en 2012 y ascendió. Su mejor puesto en la Primera A es el sexto, logrado en 2015-II y 2023-I, y en 2023 se clasificó a la Copa Sudamericana 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alianza_Petrolera"
+      ]
+    },
+    "mushuc-runa-sc": {
+      "hook": "El club de Ambato nacido de una cooperativa indígena de ahorro.",
+      "history": [
+        "Mushuc Runa se fundó el 2 de enero de 2003 en Ambato, Tungurahua, a partir de una cooperativa comunitaria de ahorro del pueblo indígena Chibuleo. Sus colores son el blanco, el verde y el rojo y juega en el Estadio Mushuc Runa COAC (capacidad 8.200, inaugurado el 17 de noviembre de 2018).",
+        "Fue subcampeón de la Serie B en 2012 y campeón en 2018, y luego jugó su primer torneo internacional, la Copa Sudamericana 2019. Su mejor puesto en la liga es el sexto, en 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mushuc_Runa_Sporting_Club"
+      ]
+    },
+    "imbabura-sc": {
+      "hook": "El club de la provincia de Imbabura, fundado en una fábrica de medias en 1993.",
+      "history": [
+        "Imbabura Sporting Club se fundó el 3 de enero de 1993 en la Fábrica de Medias Gardenia de San Roque, en Antonio Ante, propiedad del presidente del club, Luis Heriberto Aguirre, y de su esposa Gardenia Recalde, de ahí el apodo de Los Textileros. Juega en el Estadio Olímpico de Ibarra (capacidad 17.300, inaugurado el 4 de agosto de 1988).",
+        "Ganó la Segunda Categoría en 1995 y la Serie B en 2006, lo que le dio el ascenso a la Serie A, y fue subcampeón de la Serie B en 2010."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imbabura_Sporting_Club"
+      ]
+    },
+    "deportivo-capiata": {
+      "hook": "El club de Capiatá, fundado en 2008 y en Primera un año después.",
+      "history": [
+        "Deportivo Capiatá se fundó el 4 de septiembre de 2008 sobre la base de los clubes de la Liga Deportiva Capiateña. Juega con camiseta a bastones azules y amarillos en el Estadio Lic. Erico Galeano Segovia (capacidad 15.000, inaugurado en 2009).",
+        "Ascendió en 2013, fue tercero en su primer Clausura en Primera y jugó la Copa Sudamericana 2014, donde ganó 1-0 a Boca Juniors de visitante antes de caer por penales. Jugó la Copa Libertadores 2017, descendió en 2019 y ganó la Tercera División en 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_Capiat%C3%A1"
+      ]
+    },
+    "general-diaz-fbc": {
+      "hook": "Las águilas blancas de Luque, en Primera de 2013 a 2020.",
+      "history": [
+        "General Díaz se fundó el 22 de septiembre de 1917 en Luque y se le conoce como las Águilas de Luque. Juega en el Estadio General Adrián Jara (capacidad 4.000, inaugurado en 1971 y ampliado en 2013).",
+        "Ganó la División Intermedia en 2012 con 60 puntos y, en su primera temporada en Primera, la de 2013, se clasificó a la Copa Sudamericana 2014, donde el Atlético Nacional lo eliminó por el gol de visitante. Pasó ocho temporadas en la máxima categoría hasta 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_General_D%C3%ADaz"
+      ]
+    },
+    "sportivo-carapegua": {
+      "hook": "El club rojiblanco de Carapeguá, nacido en 2010 de la unión de clubes locales.",
+      "history": [
+        "Sportivo Carapeguá se fundó el 3 de septiembre de 2010 como unión de los clubes de la Liga Carapegueña, en el departamento de Paraguarí. Juega de rojo y blanco en el estadio Municipal de Carapeguá (capacidad 10.000) y se le llama El Potro.",
+        "Fue subcampeón de la División Intermedia en 2011 y jugó la Primera División en 2012, con un noveno puesto en el Clausura. Ganó la Tercera División de la UFI en 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_Carapegu%C3%A1"
+      ]
+    },
+    "ayacucho-fc": {
+      "hook": "El Ayacucho FC, fundado como Inti Gas Deportes por un empresario del gas en 2008.",
+      "history": [
+        "El club se fundó el 9 de agosto de 2008 como Inti Gas Deportes, cuando el empresario Rofilio Neyra, dueño de Inti Gas, adquirió una plaza de Segunda División a Olímpico Somos Perú. Con sede en Huamanga, jugó primero en Lima y luego en Ica, y pasó a llamarse Ayacucho FC en su refundación del 5 de enero de 2015. Sus colores son el blanco y el naranja.",
+        "Subió a Primera en 2008 y fue tercero en la Liga 1 de 2020, su mejor resultado, que le dio la Copa Libertadores 2021. Descendió en 2022 y de nuevo en 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Inti_Gas_Deportes"
+      ]
+    },
+    "union-comercio": {
+      "hook": "El club de Nueva Cajamarca, en el Alto Mayo, creado por comerciantes de un mercado.",
+      "history": [
+        "Unión Comercio se fundó el 31 de enero de 2002 en Nueva Cajamarca, San Martín, por comerciantes del Mercado Central que organizaban torneos aficionados. Juega de rojo, blanco y azul en el Estadio Carlos Vidaurre García de Tarapoto (capacidad 8.000).",
+        "Ganó la Copa Perú en 2010 y ascendió, fue sexto en 2011 y cuarto, su mejor puesto, en 2014, y descendió de la Liga 1 en septiembre de 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uni%C3%B3n_Comercio"
+      ]
+    },
+    "el-tanque-sisley": {
+      "hook": "El club verdinegro de Carrasco Norte, fusión de El Tanque y Sisley en 1981.",
+      "history": [
+        "El Tanque Sisley nació el 15 de diciembre de 1981 por la fusión del Club Atlético El Tanque (fundado el 17 de marzo de 1955 en Montevideo) y del Centro Cultural y Deportivo Sisley (fundado el 16 de abril de 1941). Viste de verde y negro y juega en el Estadio Víctor Della Valle (capacidad 2.500, inaugurado el 1 de junio de 1983).",
+        "Llegó a Primera División en 1991 y fue quinto en 2012-13, su mejor puesto, lo que le dio la Copa Sudamericana 2013. Descendió en 2016 y no compitió en 2018 por deudas impagas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/El_Tanque_Sisley"
+      ]
+    },
+    "zulia-fc": {
+      "hook": "El club azul y negro de Maracaibo, fundado en 2005 y equipo de Copa Libertadores en 2017.",
+      "history": [
+        "El Zulia FC se fundó el 30 de junio de 2005 como Sport Zulia Fútbol Club y juega en Maracaibo, en el Estadio José Encarnación Romero. Sus colores, el azul y el negro, siguen la bandera del estado Zulia, y sus apodos son Negriazules y Petroleros.",
+        "Ganó la Segunda División en 2007-08, el Torneo Clausura y la Copa Venezuela en 2016 y de nuevo la Copa Venezuela en 2018, jugó la fase de grupos de la Copa Libertadores 2017 y llegó a cuartos de final de la Copa Sudamericana 2019."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Zulia_F%C3%BAtbol_Club"
+      ]
+    },
+    "yaracuyanos-fc": {
+      "hook": "El club de San Felipe, Yaracuy, fundado en 2006 por dirigentes locales.",
+      "history": [
+        "Yaracuyanos Fútbol Club se fundó el 20 de febrero de 2006 en San Felipe, capital del estado Yaracuy, por dirigentes locales amantes del fútbol. Juega en el Estadio Florentino Oropeza (inaugurado en 1997) y se le llama Los colosos de Sorte.",
+        "Su mejor temporada en Primera fue la 2010-11, con el noveno puesto general y 50 puntos, lo que le dio la Copa Sudamericana 2011. Descendió en 2013-14 y ganó la Segunda División en 2019 y 2024."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Yaracuyanos_F%C3%BAtbol_Club"
+      ]
+    },
+    "atletico-venezuela-cf": {
+      "hook": "El club de respaldo militar de Caracas, fundado en 2009 por un almirante.",
+      "history": [
+        "El Atlético Venezuela se fundó el 23 de julio de 2009 en Caracas por el almirante Franklin Zeltzer, quien fue su primer presidente. Sus primeros colores fueron el naranja y el negro, luego el azul y el rojo, los del Ejército Bolivariano, y juega en el Estadio Brígido Iriarte, en El Paraíso (capacidad 9.800).",
+        "Ganó la Segunda División en 2009/10 y 2011/12, con un récord nacional de 30 partidos sin derrota en esta última, y debutó en la Copa Sudamericana en 2017 con una victoria 0-1 en casa de Palestino."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Venezuela_Club_de_F%C3%BAtbol"
+      ]
+    },
+    "botafogo-futebol-clube-ribeirao-preto": {
+      "hook": "La Pantera de Ribeirão Preto, formada en 1918 por tres clubes del barrio.",
+      "history": [
+        "El Botafogo Futebol Clube de Ribeirão Preto se fundó el 12 de octubre de 1918 por la fusión de tres clubes del barrio de Vila Tibério: União Paulistano, Tiberense e Ideal. Sus colores son el rojo, el blanco y el negro y juega en el Estádio Santa Cruz. Su gran rival es el Comercial, en el clásico Come-Fogo.",
+        "Ganó la Série A2 paulista en 1927 y 1956 y la Série A3 en 2006, fue subcampeón paulista en 2001 y ganó la Série D nacional en 2015."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Botafogo_Futebol_Clube_(Ribeir%C3%A3o_Preto)"
+      ]
+    },
+    "boavista-sport-club": {
+      "hook": "El club verdiblanco de Saquarema, que se llamó Barreira.",
+      "history": [
+        "El Boavista Sport Club se fundó el 14 de octubre de 1961 por Ademário Costa de Oliveira y Zilah Jósimo da Silva como Esporte Clube Barreira, y adoptó su nombre actual el 10 de marzo de 2004. Juega de verde y blanco en el Estádio Elcyr Resende de Mendonça, en Bacaxá, Saquarema, y se le llama Verdão de Saquarema.",
+        "Ganó la Série A2 carioca en 2006 y la Taça Rio en 2014, y fue subcampeón de la Taça Guanabara en 2011, 2018 y 2020."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Boavista_Sport_Club"
+      ]
+    },
+    "duque-de-caxias-futebol-clube": {
+      "hook": "El Tricolor de la Baixada Fluminense, creado en 2005 sobre el club Tamoio.",
+      "history": [
+        "El Duque de Caxias Futebol Clube se fundó el 8 de marzo de 2005 a partir de las instalaciones del Tamoio Futebol Clube, fundado en 1957 en Xerém. Juega en el Estádio Romário de Souza Faria, el Marrentão (capacidad 3.334), y se le llama Gigante Tricolor da Baixada.",
+        "Llegó a la Série B nacional en 2008 y fue octavo en 2009, su mejor puesto, pero hizo la peor campaña de la historia de la competición en 2011, con dos victorias en 38 partidos. Ganó la Copa Rio en 2013 y la Série B1 en 2023."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Duque_de_Caxias_Futebol_Clube"
+      ]
+    },
+    "macae-esporte-futebol-clube": {
+      "hook": "El León de Macaé, un club de la ciudad petrolera que ganó la Série C en 2014.",
+      "history": [
+        "El Macaé Esporte Futebol Clube se fundó el 17 de julio de 1990 con el nombre de Botafogo Futebol Clube, tomó el apodo de Macaé Sports en 1999 y su nombre actual en 2000. Juega en el Estádio Cláudio Moacyr de Azevedo, el Moacyrzão (capacidad 15.000).",
+        "Ganó la Série B1 carioca en 1998, fue subcampeón de la Série D nacional en 2009 y campeón de la Série C en 2014, su primer título nacional. Fue 17.º en la Série B de 2015 y descendió en 2023."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Maca%C3%A9_Esporte_Futebol_Clube"
+      ]
+    },
+    "resende-futebol-clube": {
+      "hook": "El Alvinegro do Vale de Resende, quince años en la primera de Río.",
+      "history": [
+        "El Resende Futebol Clube se fundó el 6 de junio de 1909 en Resende, en el valle del Paraíba, estado de Río de Janeiro, y juega en el Estádio do Trabalhador (capacidad 7.500). Se le llama Gigante do Vale y su mascota es el lobo de crin. Su rival es el Volta Redonda.",
+        "Ganó la Série A2 en 2007, llegó a la final de la Taça Guanabara en 2009, ganó la Copa Rio en 2014 y 2015 y la Taça Rio en 2022, y descendió en 2023 tras quince años en la primera división."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Resende_Futebol_Clube"
+      ]
+    },
+    "sao-bernardo-futebol-clube": {
+      "hook": "El Tigre do ABC aurinegro, fundado en 2004 por dos diputados.",
+      "history": [
+        "El São Bernardo Futebol Clube se fundó el 20 de diciembre de 2004 por el diputado federal Edinho Montemor y el diputado estatal Orlando Morando, junto con otros cinco socios. Juega de amarillo y negro en el Estádio Primeiro de Maio, el Primeirão (capacidad 15.159), y sus principales rivales son Santo André, Água Santa y São Caetano.",
+        "Llegó a la primera paulista en 2011, ganó la Série A2 en 2012 y 2021 y la Copa Paulista en 2013 y 2021, y ascendió a la Série C nacional en 2022 y a la Série B en 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_Futebol_Clube"
+      ]
+    },
+    "clube-atletico-linense": {
+      "hook": "El Elefante da Noroeste, el club de Lins, en la primera paulista en 1953 y otra vez desde 2010.",
+      "history": [
+        "El Clube Atlético Linense se fundó el 12 de junio de 1927 en Lins, São Paulo, como Associação Esportiva e Recreativa Linense, y adoptó su nombre actual en 1930. Juega de rojo y blanco en el Estádio Municipal Gilberto Siqueira Lopes, el Gilbertão, inaugurado en 1962 con un partido contra el Botafogo de Ribeirão Preto.",
+        "Jugó su primera temporada en la máxima categoría en 1953 y volvió a la élite estatal en 2010, tras 53 años, ganando ese año la Série A2 y en 2015 la Copa Paulista. Descendió en 2018."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Linense"
+      ]
+    },
+    "esporte-clube-noroeste": {
+      "hook": "El club ferroviario de Bauru, fundado por obreros de la línea Noroeste en 1910.",
+      "history": [
+        "El Esporte Clube Noroeste se fundó el 1 de septiembre de 1910 en Bauru, São Paulo, como Sport Club Noroeste, por empleados de la Estrada de Ferro Noroeste do Brasil. Juega de rojo y blanco en el Estádio Alfredo de Castilho (capacidad 18.866) y sus rivales tradicionales son el Marília y el XV de Novembro de Jaú.",
+        "Ganó cuatro veces la Série A2 paulista (1943, 1953, 1970, 1984) y la Série A3 en 1995 y 2022. Su mejor puesto en el Paulista fue el cuarto, en 2006."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Noroeste"
+      ]
+    },
+    "rio-claro-futebol-clube": {
+      "hook": "El Galo Azul de Rio Claro, rival del Velo Clube en el Derby Rio-clarense.",
+      "history": [
+        "El Rio Claro Futebol Clube se fundó el 9 de mayo de 1909 por Bento Estevam de Siqueira, Constantino Carrocine, João Lambach y el profesor Joaquim Arnold. Juega de azul y blanco en el Schmidtão (capacidad 8.284). Su rival en el clásico es el Velo Clube, con 146 partidos: 53 victorias del Velo, 49 del Rio Claro y 44 empates.",
+        "Ganó la Série A2 paulista en 1928 y 1929, llegó por primera vez a la máxima categoría en 2006 y fue subcampeón de la Série A2 en 2013."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Rio_Claro_Futebol_Clube"
+      ]
+    },
+    "comercial-futebol-clube-ribeirao-preto": {
+      "hook": "El Leão do Norte blanquinegro de Ribeirão Preto, fundado por comerciantes en 1911.",
+      "history": [
+        "El Comercial Futebol Clube se fundó el 10 de octubre de 1911 en Ribeirão Preto por comerciantes de la ciudad como Commercial Football Club y cambió de nombre en 1954. Juega de blanco y negro en el Estádio Palma Travassos (capacidad 18.277). Su mayor rival es el Botafogo, en el clásico Come-Fogo.",
+        "Ganó la Série A2 paulista en 1958, se llevó el título del interior del Paulista de 1966 y jugó la primera división nacional en 1978 y 1979."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Comercial_Futebol_Clube_(Ribeir%C3%A3o_Preto)"
+      ]
+    },
+    "audax-rio-de-janeiro-esporte-clube": {
+      "hook": "El Audax naranja de São João de Meriti, fundado como Sendas en 2005.",
+      "history": [
+        "El Audax Rio de Janeiro Esporte Clube se fundó el 8 de mayo de 2005 como Sendas Esporte Clube, por la cadena de supermercados, y adoptó su nombre actual a comienzos de 2011. Sus primeros colores fueron el naranja, el negro y el blanco. Tiene su sede en São João de Meriti y juega en el Estádio Elcyr Resende (capacidad 8.000).",
+        "Ganó la Copa Rio en 2010, la Taça Corcovado en 2018 y la Série A2 en 2021, y terminó último del Carioca de 2024 sin sumar un punto."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Audax_Rio_de_Janeiro_Esporte_Clube"
+      ]
+    }
+  }
+}
