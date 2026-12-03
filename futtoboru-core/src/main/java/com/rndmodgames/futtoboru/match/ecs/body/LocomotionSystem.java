@@ -2,12 +2,10 @@ package com.rndmodgames.futtoboru.match.ecs.body;
 
 import com.rndmodgames.futtoboru.match.ecs.Families;
 
-import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
-import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.ashley.core.Family;
-import com.badlogic.ashley.utils.ImmutableArray;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
@@ -39,11 +37,6 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     private static final double TWO_PI = 2 * StrictMath.PI;
 
-    private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athletes = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<KitComponent> kits = ComponentMapper.getFor(KitComponent.class);
-    private final ComponentMapper<InjuryComponent> injuries = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> commands = ComponentMapper.getFor(MoveCommand.class);
 
     private final MatchWorld world;
     private final BodyParams p;
@@ -51,7 +44,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     private final double dt;
     private final int carryOffTicks;
     private PitchGeometry pitch;
-    private ImmutableArray<Entity> entities;
+    /** A-09: the movers' shared roster slice (Contact and Laws read the same one); no mapper lookups per tick. */
+    private MatchRoster.Slice entities;
     /** ENG-PERF1 (A-08): grip x g per sole on a uniform pitch, filled once per tick (no per-body lookup). */
     private final double[] uniformGrip = new double[Studs.values().length];
 
@@ -80,7 +74,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        entities = engine.getEntitiesFor(family());
+        entities = world.roster().slice(family());
     }
 
     @Override
@@ -95,10 +89,14 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
                 uniformGrip[s.ordinal()] = uniform.grip(s) * g;
             }
         }
-        for (int i = 0; i < entities.size(); i++) {
-            Entity e = entities.get(i);
-            step(bodies.get(e), athletes.get(e), kits.get(e), injuries.get(e), commands.get(e), pitch, wetness,
-                    uniform);
+        int n = entities.refresh();
+        BodyComponent[] body = entities.body;
+        AthleteComponent[] athlete = entities.athlete;
+        KitComponent[] kit = entities.kit;
+        InjuryComponent[] injury = entities.injury;
+        MoveCommand[] move = entities.move;
+        for (int i = 0; i < n; i++) {
+            step(body[i], athlete[i], kit[i], injury[i], move[i], pitch, wetness, uniform);
         }
     }
 

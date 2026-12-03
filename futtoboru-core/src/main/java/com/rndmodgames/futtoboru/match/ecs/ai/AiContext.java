@@ -9,7 +9,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.Role;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams;
@@ -33,16 +33,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
  */
 final class AiContext {
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> moveMap = ComponentMapper.getFor(MoveCommand.class);
-    private final ComponentMapper<ActionCommand> actMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<SkillComponent> skillMap = ComponentMapper.getFor(SkillComponent.class);
-    private final ComponentMapper<PerceptionComponent> perceptionMap = ComponentMapper.getFor(PerceptionComponent.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<TeamTacticsComponent> tacticsMap = ComponentMapper.getFor(TeamTacticsComponent.class);
-    private final ComponentMapper<BrainComponent> brainMap = ComponentMapper.getFor(BrainComponent.class);
     private final ComponentMapper<TeamPhaseComponent> phaseMap = ComponentMapper.getFor(TeamPhaseComponent.class);
 
     final MatchWorld world;
@@ -362,15 +353,16 @@ final class AiContext {
 
     // ---- cache -------------------------------------------------------------------------------------------------------
 
-    void cache(ImmutableArray<Entity> players, ImmutableArray<Entity> teams) {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        injury = new InjuryComponent[n];
-        move = new MoveCommand[n];
-        act = new ActionCommand[n];
-        skill = new SkillComponent[n];
-        perception = new PerceptionComponent[n];
+    /** A-09: the components come from the perceivers' shared roster slice; only the AI's own state is built here. */
+    void cache(MatchRoster.Slice players, ImmutableArray<Entity> teams) {
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        injury = players.injury;
+        move = players.move;
+        act = players.action;
+        skill = players.skill;
+        perception = players.perception;
         brain = new BrainComponent[n];
         whims = new RandomSource[n];
         judgedSnapshot = new long[n];
@@ -393,19 +385,9 @@ final class AiContext {
             phases[tc.team.ordinal()] = ph != null ? ph : new TeamPhaseComponent(tc.team.ordinal());
         }
         for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            injury[i] = injuryMap.get(e);
-            move[i] = moveMap.get(e);
-            act[i] = actMap.get(e);
-            SkillComponent s = skillMap.get(e);
-            skill[i] = s != null ? s : SkillComponent.AVERAGE;
-            perception[i] = perceptionMap.get(e);
-            BrainComponent br = brainMap.get(e);
+            BrainComponent br = players.brain[i];
             brain[i] = br != null ? br : new BrainComponent();
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
+            index[i] = players.index[i];
             side[i] = body[i].team.ordinal();
             whims[i] = world.random().fork("ai:decision:" + index[i]);
             if (athlete[i] == null || move[i] == null || act[i] == null) {

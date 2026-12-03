@@ -10,7 +10,7 @@ import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams.SurfaceParams;
@@ -72,13 +72,6 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private static final int NOT_IN_REACH = -1;
     private static final int ILLEGAL = -2;
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<KitComponent> kitMap = ComponentMapper.getFor(KitComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<ActionCommand> commandMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<SkillComponent> skillMap = ComponentMapper.getFor(SkillComponent.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<PossessionComponent> possessionMap = ComponentMapper.getFor(PossessionComponent.class);
 
@@ -106,7 +99,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private long laceStrikes;
     private long laceCuts;
 
-    private ImmutableArray<Entity> players;
+    /** A-09: the actors' shared roster slice. */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private int cached = -1;
     private BodyComponent[] body = new BodyComponent[0];
@@ -147,7 +141,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        players = engine.getEntitiesFor(family());
+        players = world.roster().slice(family());
         balls = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
@@ -183,7 +177,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     @Override
     public void update(float ignoredFrameDelta) {
         recordCount = 0;
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         if (balls.size() == 0) {
@@ -343,7 +337,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     private void expireAll() {
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         for (int i = 0; i < cached; i++) {
@@ -355,29 +349,17 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     }
 
     private void cache() {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        kit = new KitComponent[n];
-        injury = new InjuryComponent[n];
-        command = new ActionCommand[n];
-        skill = new SkillComponent[n];
-        index = new int[n];
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        kit = players.kit;
+        injury = players.injury;
+        command = players.action;
+        skill = players.skill;
+        index = players.index;
         cand = new int[n];
         candDist = new double[n];
         executed = new boolean[n];
-        for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            kit[i] = kitMap.get(e);
-            injury[i] = injuryMap.get(e);
-            command[i] = commandMap.get(e);
-            SkillComponent s = skillMap.get(e);
-            skill[i] = s != null ? s : SkillComponent.AVERAGE;
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
-        }
         cached = n;
     }
 
