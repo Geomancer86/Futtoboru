@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.25"; // ENG-SHOT (FUT-03 shot and save): B-01 keeper dive, B-02 shot aims, A-11 contact iterations
+    public static final String ENGINE_VERSION = "ecs-0.26"; // CAL-SHOT (FUT-03 CAL pass, AI stage 1 + shot and save): keeper dive tuning in engine/ticks.json
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
