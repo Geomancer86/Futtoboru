@@ -226,7 +226,7 @@ abstract class Drill {
     }
 
     final double dist(int i) {
-        return Math.hypot(ball.x - body[i].x, ball.y - body[i].y);
+        return StrictMath.hypot(ball.x - body[i].x, ball.y - body[i].y);
     }
 
     final double seconds(long ticks) {
@@ -270,7 +270,7 @@ abstract class Drill {
 
     /** Walks man {@code i} back to his start spot; true when he is there. */
     final boolean walkBack(int i) {
-        double d = Math.hypot(spotX[i] - body[i].x, spotY[i] - body[i].y);
+        double d = StrictMath.hypot(spotX[i] - body[i].x, spotY[i] - body[i].y);
         if (d < 0.6) {
             move[i].stop();
             return true;

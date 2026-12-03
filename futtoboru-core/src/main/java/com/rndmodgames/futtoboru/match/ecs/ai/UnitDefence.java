@@ -59,8 +59,8 @@ final class UnitDefence {
         double share = table.lateralShare;
         for (int e = 0; e < table.size(); e++) {
             int pos = table.position(e);
-            for (int slot = 1; slot < 11; slot++) {
-                Shape.Slot ms = mine.shape.slot(slot);
+            for (int slot = mine.hasKeeper() ? 1 : 0; slot < mine.size; slot++) {
+                Shape.Slot ms = mine.slot(slot);
                 if (ms.position().ordinal() != pos) {
                     continue;
                 }
@@ -72,8 +72,8 @@ final class UnitDefence {
                     int want = table.takes(e, q);
                     int best = -1;
                     double bestGap = share;
-                    for (int os = 1; os < 11; os++) {
-                        Shape.Slot ts = theirs.shape.slot(os);
+                    for (int os = theirs.hasKeeper() ? 1 : 0; os < theirs.size; os++) {
+                        Shape.Slot ts = theirs.slot(os);
                         if (ts.position().ordinal() != want) {
                             continue;
                         }
@@ -117,7 +117,7 @@ final class UnitDefence {
             k = k * 31 + tc.shape.ordinal();
             k = k * 31 + tc.offMask;
             k = k * 31 + tc.passengerMask;
-            for (int s = 0; s < 11; s++) {
+            for (int s = 0; s < tc.size; s++) {
                 k = k * 31 + tc.slotOf[s];
             }
         }

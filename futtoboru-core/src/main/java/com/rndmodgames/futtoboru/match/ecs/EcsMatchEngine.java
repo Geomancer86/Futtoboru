@@ -562,6 +562,6 @@ public final class EcsMatchEngine {
         for (int k = 0; k < order.length; k++) {
             order[k] = s.penaltyOrder().get(k);
         }
-        return new AiSetup.Side(s.sheet().shape(), s.style(), order);
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order, s.sheet().lineup());
     }
 }

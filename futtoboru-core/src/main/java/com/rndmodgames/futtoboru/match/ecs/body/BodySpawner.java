@@ -12,7 +12,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
- * Creates the 22 player bodies at their kick-off spots (E-13): home 1..11 then away 1..11 ({@link SpawnRole} order),
+ * Creates the player bodies (22 at eleven a side; ENG-NVN: n v m) at their kick-off spots (E-13): home slots then away slots ({@link SpawnRole} order),
  * each with body, athlete, kit, injury, an idle {@link MoveCommand}, ball skills and an idle {@link ActionCommand}
  * (E-14).
  *
@@ -34,17 +34,18 @@ public final class BodySpawner {
     /**
      * Spawns both teams. Call before spawning the ball and officials.
      *
-     * @return the 22 entities, home slots 0..10 then away slots 0..10
+     * @return the entities, home slots 0..n-1 then away slots 0..m-1 (22 at eleven a side)
      */
     public static Entity[] spawnTeams(MatchWorld world, PitchGeometry pitch, TeamSheet home, TeamSheet away,
             KitParams kit, MatchEnds ends, Team kickingOff) {
         kit.validate();
-        Entity[] out = new Entity[22];
-        for (int k = 0; k < 11; k++) {
+        int nh = home.size();
+        Entity[] out = new Entity[nh + away.size()];
+        for (int k = 0; k < nh; k++) {
             out[k] = spawnOne(world, pitch, home, k, Team.HOME, kit, ends, kickingOff);
         }
-        for (int k = 0; k < 11; k++) {
-            out[11 + k] = spawnOne(world, pitch, away, k, Team.AWAY, kit, ends, kickingOff);
+        for (int k = 0; k < away.size(); k++) {
+            out[nh + k] = spawnOne(world, pitch, away, k, Team.AWAY, kit, ends, kickingOff);
         }
         return out;
     }
@@ -61,7 +62,13 @@ public final class BodySpawner {
      */
     public static void kickOffSpot(PitchGeometry pitch, Shape shape, int slotIndex, double radius, double ballRadius,
             int ownSign, boolean kicking, double[] out) {
-        Shape.Slot slot = shape.slot(slotIndex);
+        kickOffSpot(pitch, Lineup.of(shape), slotIndex, radius, ballRadius, ownSign, kicking, out);
+    }
+
+    /** ENG-NVN: {@link #kickOffSpot(PitchGeometry, Shape, int, double, double, int, boolean, double[])} for a lineup. */
+    public static void kickOffSpot(PitchGeometry pitch, Lineup lineup, int slotIndex, double radius, double ballRadius,
+            int ownSign, boolean kicking, double[] out) {
+        Shape.Slot slot = lineup.slot(slotIndex);
         int s = ownSign;
         double attack = -s;
         double x;
@@ -69,7 +76,7 @@ public final class BodySpawner {
         if (slot.depth() < 1) {
             x = s * (pitch.halfLength() - slot.depth() * pitch.halfLength());
         } else if (kicking) {
-            if (slotIndex == shape.kickerSlot()) {
+            if (slotIndex == lineup.kickerSlot()) {
                 x = s * (radius + ballRadius + 0.05);
                 y = 0;
             } else {
@@ -88,7 +95,6 @@ public final class BodySpawner {
     private static Entity spawnOne(MatchWorld world, PitchGeometry pitch, TeamSheet sheet, int slotIndex, Team team,
             KitParams kit, MatchEnds ends, Team kickingOff) {
         BodyParams p = world.params().body;
-        Shape.Slot slot = sheet.shape().slot(slotIndex);
         AthleteInputs in = sheet.players().get(slotIndex);
         int pos = in.position().ordinal();
         double radius = p.radiusByPosition[pos];
@@ -98,7 +104,7 @@ public final class BodySpawner {
         int s = own.sign(); // -1: own goal at west, attacks +x
         double attack = -s;
         double[] spot = new double[2];
-        kickOffSpot(pitch, sheet.shape(), slotIndex, radius, world.params().ballRadiusM, s, team == kickingOff, spot);
+        kickOffSpot(pitch, sheet.lineup(), slotIndex, radius, world.params().ballRadiusM, s, team == kickingOff, spot);
         double x = spot[0];
         double y = spot[1];
         double facing = attack > 0 ? 0 : StrictMath.PI;

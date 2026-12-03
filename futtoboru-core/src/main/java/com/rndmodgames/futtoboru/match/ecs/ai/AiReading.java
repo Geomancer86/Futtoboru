@@ -221,7 +221,7 @@ final class AiReading {
     double keeperSideAim(int i) {
         PerceptionComponent pc = c.perception[i];
         TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
-        int k = opp.playerIn(0);
+        int k = opp.keeperPlayer();
         int j = k < 0 ? -1 : c.member[1 - c.side[i]][k];
         double ky = j < 0 ? 0 : pc.y(j);
         double inside = c.postY - 0.7;
@@ -231,7 +231,7 @@ final class AiReading {
     /** B-02: the opposing keeper (AI player order) as {@code i} counts him, -1 when the slot is empty. */
     int opponentKeeper(int i) {
         TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
-        int k = opp.playerIn(0);
+        int k = opp.keeperPlayer();
         return k < 0 ? -1 : c.member[1 - c.side[i]][k];
     }
 
