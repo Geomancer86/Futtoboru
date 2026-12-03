@@ -34,3 +34,8 @@ Ids used by judgement: `3rd LRV` = `third-lanark` (the staged note says it was l
 1. 1888-89 Combination: a period newspaper (Birmingham Mail 8 April 1889 and similar are cited by Wikipedia; no free full text found) could give Newton Heath's record; not a table.
 2. Northern League 1889-93 from a second source (RSSSF has no such page at the URL tried: 404); Lancashire League 1889-93 from Wikipedia (no season pages exist).
 3. Staging records for the ~10 table-only clubs above, if the pack needs them.
+
+## Fold (R-425, 2026-12-03)
+- `incoming/R-425/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
