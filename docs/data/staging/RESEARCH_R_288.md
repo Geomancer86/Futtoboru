@@ -30,3 +30,17 @@ The fetch tool returns a model summary of each page, not raw text; every group t
 - R-288b: league champions and tables 2011-14 for the 10 countries (as R-269).
 - R-288c: club pages for Jaguares de Chiapas, Xolos de Tijuana, Real Garcilaso, Independiente del Valle, Deportivo Anzoátegui, Deportivo Lara, San Luis, Deportivo Petare with en + es histories.
 - R-288d: Libertadores 2011-14 quarter-final to final scorer lists and XIs of the semi-finals, Club World Cup XIs of the semi-finals.
+
+## Fold (R-288, 2026-12-02)
+- `incoming/R-288/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 238 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/2011/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2012/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2013/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2014/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `bolivar-internacional-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leo-santos-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `indio-internacional-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `maxi-pereira-1984` differs from the top-level record (top-level kept, sources/notes merged)
