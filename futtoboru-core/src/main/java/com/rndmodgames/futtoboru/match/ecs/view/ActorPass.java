@@ -81,6 +81,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
+    private final AerialDuel duel = new AerialDuel();
     private ViewTransform overheadBall;
     private final TrainerFigures trainers = new TrainerFigures();
     private final PostMatchScene.Placement trainerPlace = new PostMatchScene.Placement();
@@ -257,8 +258,34 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 officials(cues, law, now);
             }
         }
+        feedDuel(cues, now);
         int taker = throwTaker(RestartType.THROW_IN);
         cues.setThrowReady(view.runUp().holdsReady(taker) ? -1 : taker);
+    }
+
+    /**
+     * ANIM-08: a high ball about to meet heads with men of both sides under it makes them all jump (read only, once per
+     * tick, live play only: a replay shows the cues it recorded).
+     */
+    private void feedDuel(PoseCues cues, double now) {
+        if (ballView == null || interpolation.replay() != null || !duel.newTick(view.tick())) {
+            return;
+        }
+        BallComponent flight = balls.get(ballView.entity);
+        PossessionComponent own = possessions.get(ballView.entity);
+        if (flight == null || !duel.begin(ballView.x, ballView.y, ballView.z, flight.vx, flight.vy, flight.vz,
+                own != null && own.held)) {
+            return;
+        }
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            BodyComponent b = bodies.get(t.entity);
+            IdentityComponent id = ids.get(t.entity);
+            if (b != null && id != null && b.slot > 0 && !b.isDown()) {
+                duel.offer(id.index, b.team.ordinal(), t.x, t.y);
+            }
+        }
+        duel.resolve(cues, now);
     }
 
     /** ANIM-01: the {@link PoseCues#APPEALERS} outfield men of the claiming side nearest the spot raise an arm. */
@@ -500,6 +527,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         double sx = cam.screenX(t.x, t.y);
         double sy = cam.screenY(t.y, Math.max(0, t.z));
         if (hasFrame[e]) {
+            if (frames[e].lift != 0) {
+                sy = cam.screenY(t.y, Math.max(0, t.z) + frames[e].lift); // ANIM-08: the hop; the shadow stays
+            }
             drawFrame(batch, frames[e], sx, sy, cam.magnification());
             return;
         }

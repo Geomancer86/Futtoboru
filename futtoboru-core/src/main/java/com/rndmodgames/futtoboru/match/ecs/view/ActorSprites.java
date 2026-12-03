@@ -194,6 +194,8 @@ public interface ActorSprites {
         public String animation;
         public int direction;
         public int frame;
+        /** ANIM-08: view-only lift of the drawn man above his feet spot (a jump's hop), m; the shadow stays down. */
+        public float lift;
 
         /** Copies every field of {@code o} into this frame (FUT-03 C-01: the chooser reuses its one frame). */
         public Frame copyFrom(Frame o) {
@@ -211,6 +213,7 @@ public interface ActorSprites {
             animation = o.animation;
             direction = o.direction;
             frame = o.frame;
+            lift = o.lift;
             return this;
         }
     }
