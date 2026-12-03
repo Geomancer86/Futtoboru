@@ -8611,5 +8611,28 @@
     ],
     "notes": "PM (R-296 flag): the single-name Real Madrid Marcelo of 2010-18 (R-287 placeholder) is Marcelo Vieira, b. 1988-05-12; one Marcelo in those Real Madrid squads.",
     "applied": true
+  },
+  {
+    "keep": "alfonso-pedraza-1996",
+    "drop": "alfonso-pedraza-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-304 flag: probably the same Alfonso Pedraza (placeholder has no birth) — probable only."
+  },
+  {
+    "keep": "kelechi-iheanacho-1996",
+    "drop": "kelechi-iheanacho-nigeria-1996",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-304 flag): same man (distinctive name, same club/national side); the two records disagree on day/month (1996-10-03 v 1996-03-10) — kept record keeps its date, flagged for a page check.",
+    "applied": true
+  },
+  {
+    "keep": "simon-mignolet-1988",
+    "drop": "simon-mignolet-belgium-1988",
+    "confidence": "certain",
+    "sources": [],
+    "notes": "PM (R-304 flag): same man (distinctive name, same club/national side); the two records disagree on day/month (1988-08-06 v 1988-03-06) — kept record keeps its date, flagged for a page check.",
+    "applied": true
   }
 ]
