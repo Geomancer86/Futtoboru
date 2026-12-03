@@ -135,6 +135,13 @@ public class Match implements Serializable {
     private String stats;
 
     /**
+     * ECS-SAVE: every man's event counts of an ECS match, compact ({@code engine.report.MatchManCounts}), stored when
+     * the save cuts an old match's event log down to its report; null while the whole log is kept, for the instant
+     * engine and in older saves.
+     */
+    private String manCounts;
+
+    /**
      * F-07: the {@code EcsMatchEngine.ENGINE_VERSION} that played the match (null: the instant engine, an unplayed match
      * or a save made before F-07; such a match cannot be watched again).
      */
@@ -648,6 +655,14 @@ public class Match implements Serializable {
 
     public void setStats(String stats) {
         this.stats = stats;
+    }
+
+    public String getManCounts() {
+        return manCounts;
+    }
+
+    public void setManCounts(String manCounts) {
+        this.manCounts = manCounts;
     }
 
     /** F-07: engine version that played the match, null when unknown. */

@@ -16,12 +16,16 @@ import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.messages.InboxBudget;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
-import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
+import com.rndmodgames.futtoboru.engine.report.MatchManCounts;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
@@ -38,8 +42,15 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * discipline, unrest, the Alliance founding, a supporters' petition).</li>
  * <li><b>Replays of past matches</b>: a match played more than {@link #REPLAY_KEEP_DAYS} ago keeps its result, scorers,
  * goal minutes, line-ups (HIST-01 reads them), ratings and stats; its "watch again" inputs (engine snapshot, orders,
- * clock, engine version) go, and its ECS event log too once the stored stats, ratings, scorers and minutes tell the
- * same match.</li>
+ * clock, engine version) go.</li>
+ * <li><b>Event logs of old matches</b> (ECS-SAVE): an ECS match keeps its whole event log through the season it was
+ * played in ({@link #FULL_LOG_SEASONS}) and while it can be watched again. After that, once its team stats and ratings
+ * are stored, every man's event counts are stored on it in compact form ({@code MatchManCounts}: the per-man stats of
+ * STAT-01 read them from there, any season) and its log keeps only the events its report and ticker tell
+ * ({@link #compactLog}): goals, shots, saves, penalties, the men hurt or sent off, the disputed goals, the woodwork
+ * and the decisions the umpires' lean swayed; the passes, charges, corners, free kicks and touches go. Its facts
+ * ({@code MatchFacts}), team stats, ratings, injuries, penalties, scorers and per-man counts read the same before and
+ * after.</li>
  * <li><b>Attribute snapshots</b> (most of a save's bytes): the weekly ones of the last {@link #SNAPSHOT_FULL_DAYS}
  * stay; older ones are thinned to one every {@link #SNAPSHOT_THIN_WEEKS} weeks. Each man's oldest snapshot (the one
  * the squad's change arrows compare with) always stays.</li>
@@ -59,8 +70,13 @@ public final class SavePruning {
 
     /** {@code placeholder} (D30): a read report letter older than this goes (one season and more). */
     public static final int LETTER_KEEP_DAYS = 365;
-    /** {@code placeholder} (D30): a match played longer ago than this can no longer be watched again. */
-    public static final int REPLAY_KEEP_DAYS = 365;
+    /**
+     * {@code placeholder} (D30): a match played longer ago than this can no longer be watched again (ECS-SAVE: half a
+     * season; it keeps its whole event log as long).
+     */
+    public static final int REPLAY_KEEP_DAYS = 180;
+    /** {@code placeholder} (D30), ECS-SAVE: the seasons whose matches keep their whole event log (the running one). */
+    public static final int FULL_LOG_SEASONS = 1;
     /** {@code placeholder} (D30): every weekly attribute snapshot this recent stays. */
     public static final int SNAPSHOT_FULL_DAYS = 35;
     /** {@code placeholder} (D30): older weekly snapshots keep one week in this many. */
@@ -200,7 +216,7 @@ public final class SavePruning {
 
     // ------------------------------------------------------------------------------------------------ matches
 
-    /** @return {matches whose replay inputs went, of which event logs went} */
+    /** @return {matches whose replay inputs went, event logs compacted} */
     static int[] pruneReplays(SaveGame game, LocalDateTime today) {
         LocalDateTime cut = today.minusDays(REPLAY_KEEP_DAYS);
         Map<Match, Boolean> seen = new IdentityHashMap<>();
@@ -223,22 +239,77 @@ public final class SavePruning {
                     m.setEngineVersion(null);
                     replays++;
                 }
-                if (m.getEventLog() != null && factsKeptWithoutEvents(m)) {
-                    m.setEventLog(null);
-                    logs++;
+            }
+        }
+        int fullFrom = ContractCalendar.seasonOf(today.toLocalDate()) - (FULL_LOG_SEASONS - 1);
+        seen.clear();
+        for (Club c : game.getAllClubs()) {
+            if (c == null || c.getPlayedMatches() == null) {
+                continue;
+            }
+            for (Match m : c.getPlayedMatches()) {
+                if (m == null || seen.put(m, Boolean.TRUE) != null || !Boolean.TRUE.equals(m.getIsPlayed())
+                        || m.getMatchDateTime() == null || m.getEventLog() == null
+                        || ContractCalendar.seasonOf(m.getMatchDateTime().toLocalDate()) >= fullFrom
+                        || !factsKeptWithoutEvents(m)) {
+                    continue;
                 }
+                MatchEventLog whole = MatchEventLog.decode(m.getEventLog());
+                String compact = compactLog(m.getEventLog());
+                if (whole == null || compact == null || compact.length() >= m.getEventLog().length()) {
+                    continue;
+                }
+                if (m.getManCounts() == null) {
+                    m.setManCounts(MatchManCounts.fromLog(whole).encode());
+                }
+                m.setEventLog(compact);
+                logs++;
             }
         }
         return new int[] { replays, logs };
     }
 
-    /** True when the stored stats, ratings, scorers and goal minutes tell the match without its event log. */
+    /**
+     * ECS-SAVE: true when the match's own fields tell what its whole log was kept for: its team stats and ratings are
+     * stored (so the stats page and the marks no longer count the events), and it can no longer be watched again.
+     */
     static boolean factsKeptWithoutEvents(Match m) {
-        int hg = m.getHomeGoals() == null ? 0 : m.getHomeGoals();
-        int ag = m.getAwayGoals() == null ? 0 : m.getAwayGoals();
-        return m.getStats() != null && m.getRatings() != null && GoalMinutes.hasMinutes(m)
-                && m.getHomeScorerIds() != null && m.getHomeScorerIds().size() == hg
-                && m.getAwayScorerIds() != null && m.getAwayScorerIds().size() == ag;
+        return m.getStats() != null && m.getRatings() != null && m.getEngineVersion() == null
+                && m.getEngineSnapshot() == null;
+    }
+
+    /**
+     * ECS-SAVE: the event types an old match's log keeps: what its report ({@code MatchFacts}: goals, shots, saves,
+     * incidents) and its ticker tell. The rest (passes, charges, corners, free kicks, touches) is counted in the stored
+     * team stats.
+     */
+    static final Set<MatchEventType> KEPT_EVENTS = java.util.Collections.unmodifiableSet(java.util.EnumSet.of(
+            MatchEventType.KICK_OFF, MatchEventType.SHOT, MatchEventType.SAVE, MatchEventType.GOAL,
+            MatchEventType.DISPUTED_GOAL, MatchEventType.INJURY, MatchEventType.LACE_CUT, MatchEventType.HEAVY_BALL,
+            MatchEventType.HALF_TIME, MatchEventType.FULL_TIME, MatchEventType.SENDING_OFF, MatchEventType.TOSS,
+            MatchEventType.WOODWORK, MatchEventType.NEAR_MISS, MatchEventType.PENALTY));
+
+    /**
+     * ECS-SAVE: {@code saved} with only the {@link #KEPT_EVENTS} (and the appeals the umpires' lean or the crowd
+     * decided, which the report tells), in the same saved form; null when it cannot be read (left as it is).
+     */
+    static String compactLog(String saved) {
+        MatchEventLog log = MatchEventLog.decode(saved);
+        if (log == null) {
+            return null;
+        }
+        MatchEventLog out = new MatchEventLog(log.tickHz(), log.halfMinutes(), log.surface(),
+                (int) Math.round(log.wetness() * 1000));
+        for (int i = 0; i < log.size(); i++) {
+            MatchEvent e = log.get(i);
+            boolean appeal = (e.type() == MatchEventType.FOUL || e.type() == MatchEventType.OFFSIDE_APPEAL)
+                    && e.leanDecided();
+            if (e.type() != null && (KEPT_EVENTS.contains(e.type()) || appeal)) {
+                out.add(e.tick(), e.type(), e.side() == null ? -1 : e.side().ordinal(), e.actor(), e.other(), e.x(),
+                        e.y(), e.data());
+            }
+        }
+        return out.encode();
     }
 
     // ------------------------------------------------------------------------------------------------ snapshots

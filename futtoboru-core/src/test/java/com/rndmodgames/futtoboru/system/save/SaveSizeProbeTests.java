@@ -18,8 +18,10 @@ import com.badlogic.gdx.utils.JsonValue;
 import com.badlogic.gdx.utils.JsonWriter.OutputType;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
  * SAVE-02: the save stays small across the seasons of 1.0. A seeded game (seed 1888) is played headless, the way the
@@ -39,22 +41,58 @@ class SaveSizeProbeTests extends BaseTest {
     /** {@code placeholder} (D30): the most a save may weigh after four seasons, pretty-printed JSON bytes. */
     static final long CEILING_BYTES = 30L * 1024 * 1024;
 
+    /**
+     * ECS-SAVE: the ECS world's probe plays this many seasons ({@code -Dsave.probe.ecs.seasons}); 0 (the default) skips
+     * it, as an ECS season takes minutes. The instant probe's numbers stand for every season it does not play.
+     */
+    static final int ECS_SEASONS = Integer.getInteger("save.probe.ecs.seasons", 0);
+
     @Test
     void saveStaysUnderTheCeilingAcrossSeasons() {
-        List<Long> pruned = play(true);
+        List<Long> pruned = play(true, false, SEASONS);
         if (Boolean.getBoolean("save.probe.unpruned")) {
-            play(false); // the same seed never pruned, for the before/after numbers
+            play(false, false, SEASONS); // the same seed never pruned, for the before/after numbers
         }
         long last = pruned.get(pruned.size() - 1);
         assertTrue(last < CEILING_BYTES, "the save after " + SEASONS + " seasons weighs " + mb(last) + " MB");
     }
 
-    /** @return the save's size at each rollover; {@code pruning}: saved as the player's save is, else never pruned */
-    static List<Long> play(boolean pruning) {
+    /**
+     * ECS-SAVE: the same seed in a world that plays every match on the ECS engine (every match stores its event log);
+     * the save, pruned as the player's is, stays under the ceiling, extrapolated to {@link #SEASONS} seasons from the
+     * growth of the last season played. With {@code -Dsave.probe.unpruned=true} the unpruned save is printed too.
+     */
+    @Test
+    void anEcsWorldSaveStaysUnderTheCeiling() {
+        org.junit.jupiter.api.Assumptions.assumeTrue(ECS_SEASONS > 0, "-Dsave.probe.ecs.seasons=N plays it");
+        List<Long> pruned = play(true, true, ECS_SEASONS);
+        long last = pruned.get(pruned.size() - 1);
+        long growth = last - pruned.get(pruned.size() - 2);
+        long projected = last + Math.max(0, SEASONS - ECS_SEASONS) * growth; // the last season's growth: an upper bound
+        System.out.println("SAVE-SIZE ecs projected after " + SEASONS + " seasons: " + mb(projected) + " MB");
+        assertTrue(projected < CEILING_BYTES, "the ECS save after " + SEASONS + " seasons would weigh " + mb(projected)
+                + " MB");
+    }
+
+    /**
+     * @param pruning saved as the player's save is, else never pruned
+     * @param ecs     the world plays every match on the ECS engine
+     * @return the save's size at each rollover (for an ECS world, the new game's first)
+     */
+    static List<Long> play(boolean pruning, boolean ecs, int seasons) {
         Futtoboru app = new Futtoboru(SeasonMemo.SEED);
         SaveGame game = NewGameFixture.newGameInSession(app);
+        if (ecs) {
+            game.getWorld().put(WorldOptions.MATCH_ENGINE, MatchEngine.ECS);
+        }
+        String label = (ecs ? "ecs " : "") + (pruning ? "pruned" : "unpruned");
         List<Long> sizes = new ArrayList<>();
-        for (int season = 1; season <= SEASONS; season++) {
+        long started = System.nanoTime();
+        if (ecs) { // the new game's save, so a single season gives a growth
+            sizes.add(bytes(SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0))));
+            System.out.println("SAVE-SIZE " + label + " new game: " + mb(sizes.get(0)) + " MB");
+        }
+        for (int season = 1; season <= seasons; season++) {
             int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
             int day = 0;
             while (app.getGameEngine().getAuthorityManager().getSeasonRollovers() == before) {
@@ -64,11 +102,48 @@ class SaveSizeProbeTests extends BaseTest {
             Supplier<String> encode = () -> SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0));
             String text = pruning ? encode.get() : SavePruning.withoutPruning(encode);
             sizes.add(bytes(text));
-            System.out.println("SAVE-SIZE " + (pruning ? "pruned" : "unpruned") + " season " + season + " rollover "
-                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; biggest " + biggest(text)
-                    + "; in clubs " + clubParts(text));
+            System.out.println("SAVE-SIZE " + label + " season " + season + " rollover "
+                    + game.getGameDate().toLocalDate() + ": " + mb(bytes(text)) + " MB; match logs " + matchLogs(text)
+                    + "; biggest " + biggest(text) + "; in clubs " + clubParts(text) + "; "
+                    + (System.nanoTime() - started) / 1_000_000_000L + " s");
+            if (ecs && Boolean.getBoolean("save.probe.unpruned")) {
+                String raw = SavePruning.withoutPruning(encode);
+                System.out.println("SAVE-SIZE ecs unpruned season " + season + ": " + mb(bytes(raw)) + " MB; match logs "
+                        + matchLogs(raw));
+            }
         }
         return sizes;
+    }
+
+    /** ECS-SAVE: the match fields only the ECS engine writes, summed over the save (compact JSON bytes) and their share. */
+    static String matchLogs(String text) {
+        JsonValue root = new JsonReader().parse(text);
+        long[] sums = new long[4];
+        int[] counts = new int[1];
+        sumFields(root, sums, counts);
+        long all = text.getBytes(StandardCharsets.UTF_8).length;
+        return counts[0] + " event logs " + mb(sums[0]) + " MB (" + (all == 0 ? 0 : sums[0] * 100 / all)
+                + " %), engine snapshots " + mb(sums[1]) + " MB, team stats + ratings "
+                + mb(sums[3]) + " MB";
+    }
+
+    private static void sumFields(JsonValue v, long[] sums, int[] counts) {
+        for (JsonValue c = v.child; c != null; c = c.next) {
+            if (c.isString() && c.name != null) {
+                switch (c.name) {
+                    case "eventLog" -> {
+                        sums[0] += c.asString().length();
+                        counts[0]++;
+                    }
+                    case "engineSnapshot" -> sums[1] += c.asString().length();
+                    case "stats", "ratings" -> sums[3] += c.asString().length();
+                    default -> {
+                    }
+                }
+            } else if (c.child != null) {
+                sumFields(c, sums, counts);
+            }
+        }
     }
 
     static long bytes(String text) {
