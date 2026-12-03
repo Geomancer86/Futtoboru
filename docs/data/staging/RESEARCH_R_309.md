@@ -25,3 +25,8 @@ Model: Sonnet. Sources through the fetch tool only: en.wikipedia.org (league sea
 1. Wales, Northern Ireland and Republic of Ireland results lists 2018-22 and the Euro 2020 matches of Wales (match pages with XIs), Northern Ireland and Republic of Ireland Euro 2020 qualifying play-offs.
 2. Scottish, Welsh and Irish clubs in Europe 2018-22 from the UEFA qualifying pages read at offsets, or from each club's season page.
 3. Wikidata births and squads for the Scottish cup and League Cup finalists and the Scotland XIs of this batch (the men are named in the event notes).
+
+## Fold (R-309, 2026-12-03)
+- `incoming/R-309/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
