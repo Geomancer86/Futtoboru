@@ -34,3 +34,8 @@ Incheon United, FC Anyang, Bucheon FC 1995, Gwangju FC, Dalian Yingbo, Chengdu R
 1. K League 1 final round, split tables and relegation play-off; MLS conference semi-finals to MLS Cup (Dec 5-18); Liga MX final (after the semi-finals of 3-6 Dec); AFC ACL Elite matchdays 6-8 and CAF CL groups, after the dates.
 2. Central America and Caribbean leagues 2026 (Costa Rica, Honduras, Guatemala, Jamaica, Panama), Kenya/Ghana/Zambia/Tanzania, and the remaining Asian leagues (Malaysia, Singapore, Hong Kong, Gulf).
 3. The CONCACAF Nations League page from character 100,000 (League B Groups B-D, League C, play-in) and the Indonesian and Thai tables from other pages.
+
+## Fold (R-369, 2026-12-03)
+- `incoming/R-369/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
