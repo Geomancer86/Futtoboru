@@ -1,6 +1,7 @@
 {
     "schemaVersion": 2,
     "note": "VFX-01 (E-21d): match events and state to particles, view only. Every number is placeholder (D30). count = particles at full strength and density; speed and up in m/s; life in s; size in m; gravity in m/s2 (negative rises); drag per s (horizontal); grow in m/s; rgb hex. Schema 2 adds optional look (square, dot, flake, scrap, spark), additive, emissive, rgb0/rgb1, alpha0/alpha1, size0/size1 (multipliers over life), spin (rad/s), ghosts + ghostDt (trail), light. C-08 haze_puff, ember_glow and match_flare are the era-gated smoke family (AtmosphereEmitters); haze alpha is capped 0.25 by design.",
+    "moths": { "note": "FUT-03 C-07: lamp moths of an exhibition night, closed form per (lamp, moth, view time), drawn in the emissive pass. Placeholder (D30).", "perLamp": 4, "flapHz": 7, "orbitRadius": 0.8, "orbitRate": 2.2, "wobble": 1.4, "wobbleHz": 3.5, "size": 0.06, "alpha": 0.9, "rgb": "FFF2D0", "minLamp": 0.4, "max": 64 },
     "emitters": {
         "mud":            { "look": "flake", "spin": 9.0, "count": 14, "speed": [0.8, 2.6], "up": [1.0, 3.2], "life": [0.5, 0.9],  "size": [0.07, 0.14], "gravity": 9.8,  "drag": 0.6, "grow": 0.0,  "alpha": 0.95, "rgb": "4A3520", "owner": "gameplay" },
         "dust":           { "look": "dot", "count": 9,  "speed": [0.3, 1.0], "up": [0.2, 0.7], "life": [0.6, 1.2],  "size": [0.12, 0.24], "gravity": -0.2, "drag": 1.8, "grow": 0.25, "alpha": 0.40, "rgb": "C9B48A", "owner": "gameplay" },

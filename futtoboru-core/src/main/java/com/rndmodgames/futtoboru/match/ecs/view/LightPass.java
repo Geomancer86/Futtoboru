@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 
 import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.gdx.graphics.g2d.Batch;
+import com.rndmodgames.futtoboru.data.ExhibitionPlan;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
@@ -21,6 +22,8 @@ public final class LightPass extends EntitySystem implements DrawPass {
     public static final String MAP_KNOB = "map";
     public static final String CAP_KNOB = "cap";
     public static final String RESOLUTION_KNOB = "resolution";
+    /** C-07: lamp moths per lamp at most (0 = none). */
+    public static final String MOTHS_KNOB = "moths";
     /** Lamps along the streets of a ground (placeholder, D30), before the {@code cap} of the quality level. */
     static final int LAMPS = 8;
     /** A map is worth building only when the dusk wash is at least this strong (a day match builds none). */
@@ -29,6 +32,7 @@ public final class LightPass extends EntitySystem implements DrawPass {
     private final ViewFrame view;
     private final ParticlePass particles;
     private final ViewLights lights = new ViewLights();
+    private final ExhibitionLamps lamps = new ExhibitionLamps();
     private LightMap map;
     private boolean mapDrawn;
     private float alpha;
@@ -87,7 +91,19 @@ public final class LightPass extends EntitySystem implements DrawPass {
         double darkness = washAlpha / LightGrade.MAX_ALPHA;
         PitchGeometry pitch = view.pitch();
         if (pitch != null && view.exhibition()) { // E-04: an ordinary dusk has no pitch lamps
-            lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, ViewLights.lampFade(darkness));
+            double fade = ViewLights.lampFade(darkness);
+            ExhibitionPlan plan = view.exhibitionPlan();
+            if (plan == null) {
+                lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, fade);
+            } else if (fade > 0) { // C-05: the lamps of the hired kind, dimmed by the plan's failure
+                lamps.set(plan, pitch.halfLength(), pitch.halfWidth());
+                ExhibitionLamps.Spec spec = lamps.spec();
+                double seconds = view.tick() * view.tickSeconds();
+                for (int i = 0; i < lamps.size(); i++) {
+                    lights.add(lamps.x(i), lamps.y(i), spec.reach(), spec.rgb(),
+                            spec.intensity() * fade * ExhibitionLamps.level(plan, i, seconds), spec.flicker());
+                }
+            }
         }
         if (particles != null) {
             particles.addLights(lights);

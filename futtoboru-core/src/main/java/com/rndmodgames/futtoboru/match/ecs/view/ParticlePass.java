@@ -5,6 +5,7 @@ import com.badlogic.ashley.core.EntitySystem;
 import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
+import com.rndmodgames.futtoboru.data.ExhibitionPlan;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
@@ -311,6 +312,13 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
     public static final class Emissive extends EntitySystem implements DrawPass {
         private final ViewFrame view;
         private final ParticlePass pool;
+        private final ExhibitionLamps lamps = new ExhibitionLamps();
+        private final double[] mothOut = new double[4];
+        private final float[] mothX = new float[MOTH_MAX];
+        private final float[] mothY = new float[MOTH_MAX];
+        private final float[] mothZ = new float[MOTH_MAX];
+        private final float[] mothA = new float[MOTH_MAX];
+        private int moths;
 
         public Emissive(ViewFrame view, ParticlePass pool) {
             super(SystemPriority.DRAW_EMISSIVE);
@@ -320,11 +328,99 @@ public final class ParticlePass extends EntitySystem implements DrawPass {
 
         @Override
         public void draw(FrameContext frame) {
-            if (view.draws() && pool.aliveEmissive > 0) {
+            collectMoths();
+            if (!view.draws()) {
+                return;
+            }
+            if (pool.aliveEmissive > 0) {
                 pool.renderEmissive();
             }
+            if (moths > 0) {
+                drawMoths();
+            }
+        }
+
+        /**
+         * C-07: this frame's lamp moths (also headless). Only on an exhibition night with a plan, around the lamps
+         * that burn (the plan's failure puts them out and the moths leave), on a mild clear evening
+         * ({@link VfxEventPass#coldness} 0, no rain or fog) and where the quality level's {@code moths} knob allows.
+         */
+        void collectMoths() {
+            moths = 0;
+            VfxCatalog.Moths m = pool.catalog.moths();
+            ExhibitionPlan plan = view.exhibitionPlan();
+            GraphicsQuality q = view.quality();
+            if (m == null || plan == null || !view.exhibition() || view.pitch() == null || view.kickOff() == null
+                    || !q.on(LightPass.MODULE) || !q.knobs(LightPass.MODULE).contains(LightPass.MOTHS_KNOB)) {
+                return;
+            }
+            int per = Math.min(m.perLamp(), Math.round(q.knob(LightPass.MODULE, LightPass.MOTHS_KNOB)));
+            if (per <= 0 || VfxEventPass.coldness(view.kickOff(), view.surface(), view.wetness()) > 0
+                    || ViewWeather.of(view.wetness(), view.surface()) != ViewWeather.Kind.CLEAR
+                    || ViewWeather.fog(view.wetness(), view.surface()) > CastShadow.OVERCAST_FOG) {
+                return;
+            }
+            double seconds = view.tick() * view.tickSeconds();
+            double darkness = LightGrade.darkness(LightGrade.elevationAt(view.kickOff(), seconds, view.latitude(),
+                    view.longitude()));
+            double fade = ViewLights.lampFade(darkness);
+            if (fade <= 0) {
+                return;
+            }
+            lamps.set(plan, view.pitch().halfLength(), view.pitch().halfWidth());
+            double height = lamps.spec().height();
+            double t = view.viewSeconds();
+            int limit = Math.min(MOTH_MAX, m.max());
+            for (int i = 0; i < lamps.size(); i++) {
+                double lit = fade * ExhibitionLamps.level(plan, i, seconds);
+                if (lit < m.minLamp()) {
+                    continue;
+                }
+                for (int k = 0; k < per && moths < limit; k++) {
+                    ExhibitionLamps.moth(m, i, k, lamps.x(i), lamps.y(i), height, t, mothOut);
+                    mothX[moths] = (float) mothOut[0];
+                    mothY[moths] = (float) mothOut[1];
+                    mothZ[moths] = (float) mothOut[2];
+                    mothA[moths++] = (float) (mothOut[3] * lit * m.alpha());
+                }
+            }
+        }
+
+        private void drawMoths() {
+            VfxCatalog.Moths m = pool.catalog.moths();
+            ViewCamera cam = view.viewCamera();
+            Batch batch = view.batch();
+            TextureRegion region = view.art().look(VfxCatalog.Look.SPARK);
+            batch.begin();
+            batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
+            for (int i = 0; i < moths; i++) {
+                float px = (float) Math.max(2, Math.round(m.size() * cam.scale(mothY[i])));
+                float sx = (float) Math.round(cam.screenX(mothX[i], mothY[i]) - px / 2);
+                float sy = (float) Math.round(cam.screenY(mothY[i], mothZ[i]));
+                if (sx + px < 0 || sx > cam.orthoWidth() || sy + px < 0 || sy > cam.orthoHeight()) {
+                    continue;
+                }
+                ViewColors.set(batch, m.rgb(), mothA[i]);
+                batch.draw(region, sx, sy, px, px);
+            }
+            batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
+            ViewColors.white(batch);
+            batch.end();
+        }
+
+        /** Moths of the last collected frame. */
+        public int mothCount() {
+            return moths;
+        }
+
+        /** Field {@code f} (0 x, 1 y, 2 z, 3 brightness) of moth {@code i} of the last collected frame. */
+        public float moth(int i, int f) {
+            return f == 0 ? mothX[i] : f == 1 ? mothY[i] : f == 2 ? mothZ[i] : mothA[i];
         }
     }
+
+    /** Most lamp moths drawn at once (the hard size of the buffers). */
+    static final int MOTH_MAX = 128;
 
     // ---- headless reading (tests) ----------------------------------------------------------------------------------
 
