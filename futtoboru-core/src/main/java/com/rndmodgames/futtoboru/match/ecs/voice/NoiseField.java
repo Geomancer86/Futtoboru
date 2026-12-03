@@ -62,53 +62,36 @@ public final class NoiseField {
 
     /** One diffusion (toward the mean of the four neighbours) and decay step, cells in row order. */
     public void step() {
-        float[] v = this.v;
-        float[] out = scratch;
-        float d = diffusion;
-        float kp = keep;
         float sum = 0;
         for (int r = 0; r < rows; r++) {
-            boolean edgeRow = r == 0 || r == rows - 1;
             for (int c = 0; c < cols; c++) {
                 int k = r * cols + c;
                 float here = v[k];
-                float next;
-                if (!edgeRow && c > 0 && c < cols - 1) {
-                    // PERF-1: an inner cell has all four neighbours, summed in the edge path's order (from 0)
-                    float n = 0;
+                float n = 0;
+                int m = 0;
+                if (c > 0) {
                     n += v[k - 1];
-                    n += v[k + 1];
-                    n += v[k - cols];
-                    n += v[k + cols];
-                    next = here + d * (n - 4 * here);
-                } else {
-                    float n = 0;
-                    int m = 0;
-                    if (c > 0) {
-                        n += v[k - 1];
-                        m++;
-                    }
-                    if (c < cols - 1) {
-                        n += v[k + 1];
-                        m++;
-                    }
-                    if (r > 0) {
-                        n += v[k - cols];
-                        m++;
-                    }
-                    if (r < rows - 1) {
-                        n += v[k + cols];
-                        m++;
-                    }
-                    next = m == 0 ? here : here + d * (n - m * here);
+                    m++;
                 }
-                next *= kp;
-                float s = next < 0 ? 0 : next;
-                out[k] = s;
-                sum += s;
+                if (c < cols - 1) {
+                    n += v[k + 1];
+                    m++;
+                }
+                if (r > 0) {
+                    n += v[k - cols];
+                    m++;
+                }
+                if (r < rows - 1) {
+                    n += v[k + cols];
+                    m++;
+                }
+                float next = m == 0 ? here : here + diffusion * (n - m * here);
+                next *= keep;
+                scratch[k] = next < 0 ? 0 : next;
+                sum += scratch[k];
             }
         }
-        System.arraycopy(out, 0, v, 0, v.length);
+        System.arraycopy(scratch, 0, v, 0, v.length);
         mean = sum / v.length;
     }
 

@@ -358,14 +358,8 @@ final class SupportSpots {
             double along = AiGeometry.clamp(rx * ux + ry * uy, 0, d);
             double qx = x0 + ux * along - ox[q];
             double qy = y0 + uy * along - oy[q];
-            double ball = along / p.spotPassMps;
-            double q2 = qx * qx + qy * qy;
-            if (AiGeometry.raceCannotBeat(q2, p.startDelayS - ball, margin, p.passRaceReachM,
-                    p.passRaceOppSpeedMps)) {
-                continue; // PERF-1: his margin is surely not below the best so far (no root, same answer)
-            }
-            double reach = Math.max(0, Math.sqrt(q2) - p.passRaceReachM);
-            double m = p.startDelayS + reach / p.passRaceOppSpeedMps - ball;
+            double reach = Math.max(0, Math.sqrt(qx * qx + qy * qy) - p.passRaceReachM);
+            double m = p.startDelayS + reach / p.passRaceOppSpeedMps - along / p.spotPassMps;
             if (m < margin) {
                 margin = m;
             }

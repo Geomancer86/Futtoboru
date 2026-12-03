@@ -151,18 +151,15 @@ final class AiReading {
         int rank = 0;
         double tMateBest = AiGeometry.INF;
         double tOppBest = AiGeometry.INF;
-        int[] side = c.side;
-        int si = side[i];
-        TeamTacticsComponent tc = c.tactics[si];
-        for (int j = 0, n = c.cached; j < n; j++) {
-            boolean mate = side[j] == si;
-            if (j == i || !keeper && !mate) {
-                continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
-            }
-            if (!c.onField(j)) {
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        for (int j = 0; j < c.cached; j++) {
+            if (j == i || !c.onField(j)) {
                 continue;
             }
-            if (mate) {
+            if (!keeper && c.side[j] != c.side[i]) {
+                continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
+            }
+            if (c.side[j] == c.side[i]) {
                 // skipped mates never use their time: test before solving (the tests do not read it)
                 int sj = tc.slotOf[c.body[j].slot];
                 if (!keeper && sj == 0) {
@@ -173,7 +170,7 @@ final class AiReading {
                 }
             }
             double t = c.brain[j].rankTime;
-            if (mate) {
+            if (c.side[j] == c.side[i]) {
                 // B-06H exit hysteresis: a man already going for the ball ranks with his head start
                 double tr = t - c.incumbentLead(j);
                 if (tr < tMeR - p.rankMarginS || tr <= tMeR + p.rankMarginS && j < i) {
@@ -393,13 +390,8 @@ final class AiReading {
             }
             double qx = x0 + sx * t - ox;
             double qy = y0 + sy * t - oy;
+            double q = Math.sqrt(qx * qx + qy * qy);
             double tBall = (v0 - Math.sqrt(Math.max(0, v0sq - 2 * a * t * len))) / a;
-            double q2 = qx * qx + qy * qy;
-            if (AiGeometry.raceCannotBeat(q2, p.startDelayS - tBall, best, p.passRaceReachM,
-                    p.passRaceOppSpeedMps)) {
-                continue; // PERF-1: his margin is surely not below the best so far (same answer, no root)
-            }
-            double q = Math.sqrt(q2);
             double tOpp = p.startDelayS + Math.max(0, q - p.passRaceReachM) / p.passRaceOppSpeedMps;
             double m = tOpp - tBall;
             if (m < best) {
