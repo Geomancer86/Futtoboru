@@ -44,8 +44,15 @@ public final class BrainProfiles {
     private final List<BrainProfile> profiles;
     /** [line][style] -> profile index, -1 none. */
     private final int[][] byLineStyle = new int[LINES.length][STYLES.length];
+    /** B-08: the marking duties ({@code marking} block), {@link MarkingDuties#NONE} without one. */
+    private final MarkingDuties marking;
 
     BrainProfiles(double[][] phases, List<BrainProfile> profiles) {
+        this(phases, profiles, MarkingDuties.NONE);
+    }
+
+    BrainProfiles(double[][] phases, List<BrainProfile> profiles, MarkingDuties marking) {
+        this.marking = marking;
         this.phases = new double[phases.length][];
         for (int k = 0; k < phases.length; k++) {
             this.phases[k] = phases[k].clone();
@@ -89,6 +96,11 @@ public final class BrainProfiles {
         return profiles;
     }
 
+    /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
+    public MarkingDuties marking() {
+        return marking;
+    }
+
     /** The profile index for a slot line and club style (ordinals), -1 when no profile serves them. */
     public int indexOf(int line, int style) {
         return byLineStyle[line][style];
@@ -124,7 +136,7 @@ public final class BrainProfiles {
         for (JsonValue v = pr == null ? null : pr.child; v != null; v = v.next) {
             list.add(profile(v));
         }
-        BrainProfiles b = new BrainProfiles(phases, list);
+        BrainProfiles b = new BrainProfiles(phases, list, MarkingDuties.parse(root.get("marking")));
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < STYLES.length; s++) {

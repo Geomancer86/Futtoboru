@@ -38,7 +38,23 @@ final class OffBallRole {
         double ty = c.ay;
         double dBall = AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY);
         int rank = c.rank;
-        if (tc.style == TeamStyle.DRIBBLING && rank <= p.backersUp && line != Position.Line.BACK && dBall < 30) {
+        boolean backer = tc.style == TeamStyle.DRIBBLING && rank <= p.backersUp && line != Position.Line.BACK
+                && dBall < 30;
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[c.side[i]];
+        int spot = backer ? -1 : ph.spotOf(i);
+        if (spot >= 0) {
+            if (ph.spotKind[spot] == com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.SPOT_RUSH) {
+                rush(i, now);
+                return;
+            }
+            // B-09 / B-10: his support spot, or his post in the goalmouth
+            tx = ph.spotX[spot];
+            ty = ph.spotY[spot];
+            double far = AiGeometry.dist(b.x, b.y, tx, ty);
+            c.go(i, tx, ty, far > 8 && c.athlete[i].stamina > 0.5 ? 0.9 * c.athlete[i].topSpeed : c.cruise(i));
+            return;
+        }
+        if (backer) {
             // backing up: a pack behind and beside the dribbler
             double sideY = rank == 1 ? -1 : (rank == 2 ? 1 : 0);
             double behind = rank == 3 ? 2 * p.backUpBehindM : p.backUpBehindM;
@@ -74,15 +90,97 @@ final class OffBallRole {
         }
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
-        double draw = c.whims[i].nextDouble();
         double me = s * pc.x(i);
         double ballT = s * pc.ballX;
         double onside = c.onside;
         if (dBall > p.runCarrierRangeM || ballT > me || me < onside - p.runFromBehindM || me > onside
-                || onside > c.hl - 12 || draw >= c.runStartByPhase[c.phases[c.side[i]].phase]) {
+                || onside > c.hl - 12) {
+            return false;
+        }
+        if (p.supportSpots) {
+            if (!runTrigger(i, tick)) {
+                return false; // B-09: runs by the carrier's facing and time on the ball, not by a coin
+            }
+        } else if (c.whims[i].nextDouble() >= c.runStartByPhase[c.phases[c.side[i]].phase]) {
             return false;
         }
         c.runUntil[i] = tick + Math.round(p.runSeconds * c.world.params().tickHz);
+        return true;
+    }
+
+    /**
+     * B-09: a forward sets off when his side's carrier faces upfield ({@link AiParams#runFacingCos}) and has had the
+     * ball {@link AiParams#runTriggerS} x (1.5 - Football sense) (a clever man reads it sooner), the phase allows runs,
+     * and fewer than {@link AiParams#maxRunners} of his side are running. The carrier's facing is what the runner sees
+     * of his body shape. No draws.
+     */
+    private boolean runTrigger(int i, long tick) {
+        int side = c.side[i];
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[side];
+        int carrier = ph.carrier;
+        if (carrier < 0 || carrier == i || c.runStartByPhase[ph.phase] <= 0) {
+            return false;
+        }
+        int s = c.tactics[side].attackSign;
+        if (s * c.body[carrier].fx < p.runFacingCos
+                || tick - ph.carrierSince < c.secondsToTicks(p.runTriggerS * (1.5 - c.senseEff))) {
+            return false;
+        }
+        int running = 0;
+        for (int j = 0; j < c.cached; j++) {
+            if (j != i && c.side[j] == side && tick < c.runUntil[j]) {
+                running++;
+            }
+        }
+        return running < p.maxRunners;
+    }
+
+    /**
+     * B-10 rushing the keeper: the forward sent to rush him goes at him and charges as he gathers (the ball coming to
+     * within {@link AiParams#rushChargeM} of him in the air, or in his hands); from 1892 ({@code keeperChargeProtected})
+     * only while he plays it (in his hands or within his reach). Otherwise he stands a step goal-side of him.
+     */
+    private void rush(int i, long tick) {
+        int t = c.side[i];
+        int k = c.tactics[1 - t].playerIn(0);
+        int keeper = k < 0 ? -1 : c.member[1 - t][k];
+        if (keeper < 0 || !c.onField(keeper)) {
+            return;
+        }
+        PerceptionComponent pc = c.perception[i];
+        double kx = pc.x(keeper);
+        double ky = pc.y(keeper);
+        double dBallKeeper = AiGeometry.dist(pc.ballX, pc.ballY, kx, ky);
+        boolean protectedKeeper = c.world.params().rules.keeperChargeProtected();
+        boolean gathering = protectedKeeper ? dBallKeeper < 1.5 : dBallKeeper < p.rushChargeM && pc.ballZ > 0.3;
+        BodyComponent b = c.body[i];
+        if (gathering && AiGeometry.dist(b.x, b.y, kx, ky) < p.chargeRangeM * 2) {
+            c.move[i].charge = true;
+            c.move[i].toward(b.x, b.y, kx, ky, c.sprint(i));
+            return;
+        }
+        int s = c.tactics[t].attackSign;
+        c.go(i, c.clampX(kx - s * 1.0), ky, c.sprint(i));
+    }
+
+    /**
+     * B-10: while the opposing keeper holds the ball, the forward sent to rush him (still within his rush time)
+     * charges him: fair in 1888-89; from 1892 too, as he is playing it. True if player i did.
+     */
+    boolean rushKeeper(int i, int holder, long tick) {
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[c.side[i]];
+        if (!p.goalmouth || ph.rusher != i || tick >= ph.rushUntil || !c.athlete[holder].isKeeper()) {
+            return false;
+        }
+        BodyComponent b = c.body[i];
+        PerceptionComponent pc = c.perception[i];
+        double kx = pc.x(holder);
+        double ky = pc.y(holder);
+        if (AiGeometry.dist(b.x, b.y, kx, ky) > p.rushChargeM) {
+            return false;
+        }
+        c.move[i].charge = true;
+        c.move[i].toward(b.x, b.y, kx, ky, c.sprint(i));
         return true;
     }
 
@@ -109,7 +207,13 @@ final class OffBallRole {
                     mark = j;
                 }
             }
-            if (p.roleHolds) {
+            double weight = c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT];
+            int duty = i < c.duty.length ? c.duty[i] : -1;
+            if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= p.dutyRadiusM) {
+                mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
+                weight = p.dutyWeight;
+                c.brain[i].roleTarget = duty;
+            } else if (p.roleHolds) {
                 mark = keepMark(i, mark, md, ax, ay);
             }
             if (mark >= 0) {
@@ -119,7 +223,7 @@ final class OffBallRole {
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
                 double mx = pc.x(mark) + ux / n * p.markGoalSideM;
                 double my = pc.y(mark) + uy / n * p.markGoalSideM;
-                double w = AiGeometry.clamp01(c.knobs(c.side[i])[BrainProfiles.K_MARK_WEIGHT]
+                double w = AiGeometry.clamp01(weight
                         * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
                 tx = ax + (mx - ax) * w;
                 ty = ay + (my - ay) * w;

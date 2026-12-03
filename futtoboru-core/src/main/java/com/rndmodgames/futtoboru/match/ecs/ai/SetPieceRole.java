@@ -459,7 +459,7 @@ final class SetPieceRole implements BtLeaves.Host {
                     intent = ActionIntent.CROSS;
                     tx = s * (hl - 7);
                     ty = 0;
-                    tz = 1.7;
+                    tz = c.crossZ(c.side[i], tx, ty); // B-11: lower when the side heads little
                 } else {
                     intent = ActionIntent.PASS;
                     int mate = openMate(i, sx, sy, 30);
@@ -472,7 +472,7 @@ final class SetPieceRole implements BtLeaves.Host {
                 intent = ActionIntent.CROSS;
                 tx = s * (hl - 6);
                 ty = sy > 0 ? -1.5 : 1.5;
-                tz = 1.7;
+                tz = c.crossZ(c.side[i], tx, ty); // B-11
                 break;
         }
         aim(intent, tx, ty, tz, power);
@@ -561,7 +561,7 @@ final class SetPieceRole implements BtLeaves.Host {
             case BtLeaves.A_CORNER_TO:
             case BtLeaves.A_CROSS_TO:
                 spot(arg, true, curSign);
-                aim(ActionIntent.CROSS, spotX, spotY, 1.7, 0.5);
+                aim(ActionIntent.CROSS, spotX, spotY, c.crossZ(c.side[i], spotX, spotY), 0.5); // B-11
                 return strike(i, curTick);
             case BtLeaves.A_HOLD_POSITION:
                 holdPosition(i);
@@ -672,7 +672,7 @@ final class SetPieceRole implements BtLeaves.Host {
                 aim(ActionIntent.SHOT, s * c.hl, r.keeperSideAim(i), 0.6, 0.9);
                 break;
             case BtLeaves.AIM_CROSS:
-                aim(ActionIntent.CROSS, s * (c.hl - 7), 0, 1.7, 0.5);
+                aim(ActionIntent.CROSS, s * (c.hl - 7), 0, c.crossZ(c.side[i], s * (c.hl - 7), 0), 0.5); // B-11
                 break;
             case BtLeaves.AIM_PASS: {
                 PerceptionComponent pc = c.perception[i];

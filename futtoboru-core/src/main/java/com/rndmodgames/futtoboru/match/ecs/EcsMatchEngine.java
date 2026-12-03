@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.32"; // AI-S3 (FUT-03 B-06H stage 3): GOAP short plans (B-09) and Football sense in the engine
+    public static final String ENGINE_VERSION = "ecs-0.33"; // ENG-TEAM1 (FUT-03 "team and era" part 1): B-08 unit defending, B-09 support spots (S3-07), B-11 heading, B-10 goalmouth
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;

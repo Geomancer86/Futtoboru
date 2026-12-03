@@ -1110,6 +1110,21 @@ def test_brains_two_profiles_for_one_line_is_an_error(pack):
     assert "a second profile for HALF" in errors(pack)
 
 
+def test_brains_marking_duties_need_known_positions(pack):
+    """B-08 (ENG-TEAM1): the marking block of engine/brains.json names known positions and a share in range."""
+    path = pack / "core" / "engine" / "brains.json"
+
+    def bad(d):
+        d["marking"]["duties"]["HALF_BACK"].append("WINGER")
+        d["marking"]["duties"]["LIBERO"] = ["CENTRE_FORWARD"]
+        d["marking"]["lateralShare"] = 5
+    edit(path, bad)
+    out = errors(pack)
+    assert "duties.HALF_BACK must be a list of" in out
+    assert "unknown position `LIBERO`" in out
+    assert "`lateralShare` must be a number" in out
+
+
 def test_tree_unknown_leaf_position_and_kind_are_errors(pack):
     """B-06H stage 2: engine/trees/*.json: an unknown leaf, position, rating or a condition used as an action fails."""
     path = pack / "core" / "engine" / "trees" / "corner_for.json"

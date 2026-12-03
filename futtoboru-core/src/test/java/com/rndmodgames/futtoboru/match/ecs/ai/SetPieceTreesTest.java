@@ -220,7 +220,7 @@ class SetPieceTreesTest {
 
     private static int bounces(BtLibrary trees) {
         int n = 0;
-        for (long seed : new long[] {8}) {
+        for (long seed : new long[] {4}) { // ENG-TEAM1 (ecs-0.33): re-found, seed 8 no longer bounces
             AiSystemsTest.Match m = new AiSystemsTest.Match(seed, TeamStyle.DRIBBLING, TeamStyle.COMBINATION, 10,
                     params(trees, 1888));
             ActionSystem actions = m.w.engine().getSystem(ActionSystem.class);

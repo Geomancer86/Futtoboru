@@ -56,11 +56,14 @@ public final class BrainComponent implements Component, HashedComponent {
     public long planRunUntil;
     /** B-06H IQ-10: the tick of his next duty-role review (ball-watching: a low-sense man reviews late). */
     public long nextReview;
+    /** B-08: the first defender jockeys (holds goal-side of the carrier) until this tick, 0 none. */
+    public long jockeyUntil;
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
         role = Role.NONE;
         roleTarget = -1;
+        jockeyUntil = 0;
         clearChoice();
     }
 
@@ -163,5 +166,6 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.planTy", planTy);
         h.mix("brain.planRunUntil", planRunUntil);
         h.mix("brain.nextReview", nextReview);
+        h.mix("brain.jockeyUntil", jockeyUntil);
     }
 }

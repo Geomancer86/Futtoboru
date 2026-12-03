@@ -1,0 +1,126 @@
+package com.rndmodgames.futtoboru.match.ecs.ai;
+
+import com.rndmodgames.futtoboru.match.ecs.ai.brain.MarkingDuties;
+import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.Shape;
+
+/**
+ * B-08 "defending as a unit" (FUT-03 "team and era", producer option A, the full version): the team-level part.
+ *
+ * <p><b>Marking duties.</b> Each side's markers get the opposing man they take when the other side has the ball, from
+ * the {@link MarkingDuties} table of {@code brains.json} ({@link #duties}): positions in the table's order, slots of a
+ * position in slot order, each taking the first opposing position of its list that plays on his own side of the field
+ * (kick-off spots, the opponent's mirrored) and is still free. Men off the field, passengers and keepers are never
+ * assigned. The table only changes with the shapes and who is on the field, so it is rebuilt when that key changes,
+ * not every tick. A man without a duty marks the nearest man as before.
+ *
+ * <p>The first defender's jockey or commit and the cover man's ball-goal line are per man ({@link OnBallRole}); the
+ * duty mark is {@link OffBallRole#defend}. No draws; fixed orders; no allocation after the first build.
+ */
+final class UnitDefence {
+
+    private final AiContext c;
+    private final MarkingDuties table;
+    private long key = Long.MIN_VALUE;
+    private boolean[] taken = new boolean[0];
+
+    UnitDefence(AiContext c) {
+        this.c = c;
+        this.table = c.p.brains.marking();
+    }
+
+    /** Once a tick: rebuilds {@link AiContext#duty} when a shape, a slot or a man's state changed. */
+    void duties() {
+        if (c.duty.length != c.cached) {
+            c.duty = new int[c.cached];
+            key = Long.MIN_VALUE;
+        }
+        long k = key();
+        if (k == key) {
+            return;
+        }
+        key = k;
+        java.util.Arrays.fill(c.duty, -1);
+        if (!c.p.unitDefending || table.size() == 0) {
+            return;
+        }
+        if (taken.length < c.cached) {
+            taken = new boolean[c.cached];
+        }
+        for (int t = 0; t < 2; t++) {
+            assign(t);
+        }
+    }
+
+    private void assign(int t) {
+        TeamTacticsComponent mine = c.tactics[t];
+        TeamTacticsComponent theirs = c.tactics[1 - t];
+        java.util.Arrays.fill(taken, false);
+        double share = table.lateralShare;
+        for (int e = 0; e < table.size(); e++) {
+            int pos = table.position(e);
+            for (int slot = 1; slot < 11; slot++) {
+                Shape.Slot ms = mine.shape.slot(slot);
+                if (ms.position().ordinal() != pos) {
+                    continue;
+                }
+                int i = man(t, mine, slot);
+                if (i < 0) {
+                    continue;
+                }
+                for (int q = 0; q < table.prefs(e) && c.duty[i] < 0; q++) {
+                    int want = table.takes(e, q);
+                    int best = -1;
+                    double bestGap = share;
+                    for (int os = 1; os < 11; os++) {
+                        Shape.Slot ts = theirs.shape.slot(os);
+                        if (ts.position().ordinal() != want) {
+                            continue;
+                        }
+                        int j = man(1 - t, theirs, os);
+                        if (j < 0 || taken[j]) {
+                            continue;
+                        }
+                        double gap = Math.abs(ms.lateral() + ts.lateral()); // his spot mirrored: -lateral
+                        if (gap <= bestGap) {
+                            bestGap = gap;
+                            best = j;
+                        }
+                    }
+                    if (best >= 0) {
+                        c.duty[i] = best;
+                        taken[best] = true;
+                    }
+                }
+            }
+        }
+    }
+
+    /** The AI player order of the man playing shape slot {@code slot} of side {@code t}, -1 when none can mark. */
+    private int man(int t, TeamTacticsComponent tc, int slot) {
+        int k = tc.playerIn(slot);
+        if (k < 0) {
+            return -1;
+        }
+        int i = c.member[t][k];
+        if (i < 0 || !c.onField(i) || c.injury[i] != null && c.injury[i].state == InjuryComponent.PASSENGER) {
+            return -1;
+        }
+        return i;
+    }
+
+    /** What the duties depend on: both shapes, who plays which slot, who is off or a passenger. */
+    private long key() {
+        long k = 17;
+        for (int t = 0; t < 2; t++) {
+            TeamTacticsComponent tc = c.tactics[t];
+            k = k * 31 + tc.shape.ordinal();
+            k = k * 31 + tc.offMask;
+            k = k * 31 + tc.passengerMask;
+            for (int s = 0; s < 11; s++) {
+                k = k * 31 + tc.slotOf[s];
+            }
+        }
+        return k;
+    }
+}
