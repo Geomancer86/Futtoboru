@@ -191,6 +191,11 @@ data; all of it is UI and respects the 15 Dec freeze.
 
 ## 8. Decisions to answer (recommended default first)
 
+> **Resolved (producer, 2026-12-03, ROADMAP D54).** UX-D1=A, UX-D2=A, UX-D3=A, UX-D4=B, UX-D5=A, UX-D6=B,
+> **UX-D7=A (against the rec: the squad-depth view is in before 1.0)**, UX-D8=A,
+> **UX-D9=both the watch screen and the legacy instant-result screen (against the rec)**, UX-D10=A.
+> Order: Lane A (LINK-01..05) first, then B (substrate), C (incl. the pre-1.0 squad-depth view), D (POLISH).
+
 - **UX-D1 — How far do entity links go before 1.0?** Recommended **A**: ship the full `EntityLink` (player/person/club/
   competition/country) and wire every known mention now — it is the producer's explicit ask and all targets are cheap.
   B: links only to pages that already exist (player/club/competition), defer person+country pages to post-1.0.
