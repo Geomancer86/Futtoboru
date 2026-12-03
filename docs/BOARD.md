@@ -9,8 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| VIEW-PERF (FUT-03 handed): headless viewer perf budget test (frame build cost per tick for the watch screen + scene view at each GfxBudget tier), advisory budget, fix hot spots in viewer code | WORKSTATION | `ws/VIEW-PERF` | 2026-12-03 |
-| CMP-02 (PARITY mid, WS): reporter's period lines in the instant-result ticker from stored goals, injuries and why codes | WORKSTATION | `ws/CMP-02` | 2026-12-03 |
 | ECS-CMD (FUT-03 handed): interval + dead-ball orders on ECS via Live.orderState / logged order commands (UI + adapter, replays identical) | WORKSTATION | `ws/ECS-CMD` | 2026-12-03 |
 | ERA-1891-VIEW (FUT-03 handed): referee on the pitch, linesmen, nets from 1891-92 in viewer + report (RulesProfile era gate) | WORKSTATION | `ws/ERA-1891-VIEW` | 2026-12-03 |
 | ECS-SOAK2 (FUT-03 handed): second E19 seed set + 4-season ECS soak 1888-92 with save size and outcome drift per season (nightly only) | WORKSTATION | `ws/ECS-SOAK2` | 2026-12-03 |
