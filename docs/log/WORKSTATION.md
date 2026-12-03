@@ -744,3 +744,4 @@
 - 2026-12-03 · CLAIM · VIEW-NETS · FUT-03 D-15 goal nets from 1891-92 + bulge, D-13 match timeline under the scoreboard
 - 2026-12-03 · MERGE · ERA-ATMO-3 @ 0489e0b4 · FUT-03 E-05 S9-S11: AI exhibition roll (same ExhibitionArranger.check), abandonAtMinute via MatchFixture/EcsMatchInput (ECS stops at tick, instant result strikes later goals, Match.abandonedAtMinute) = new minimal abandonment rule (none existed); ExhibitionLetters, press line, Under lamps form row; 19 keys x4. Conflicts: bundles union (0 dup keys, CRLF), PLACEHOLDERS regenerated (LF kept); exhibition/golden/contract/paper tests + guards green. Branch deleted (D49).
 - 2026-12-03 · CLAIM · VIEW-FOG · FUT-03 C-11 fog/smog v2 (depth haze by row, breathing banks, readability floor) + E-07 fog and smog by town and month
+- 2026-12-03 · CLAIM · VIEW-SKY · FUT-03 C-12 cloud shadows on bright days (high only) + E-04 dusk and the town's lamps on the skyline (no pitch lamps)
