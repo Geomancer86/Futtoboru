@@ -36,6 +36,8 @@ public final class GroundWorks {
     public static final String BANKING = "ground_banking";
     public static final String FENCING = "ground_fencing";
     public static final String PRESS = "ground_press";
+    /** GRD-02: turnstiles at the gate; they add no room but less of the gate goes missing ({@link GateLeakage}) */
+    public static final String TURNSTILES = "ground_turnstiles";
 
     /**
      * One line of the price list.
@@ -53,8 +55,11 @@ public final class GroundWorks {
             new Work(STAND, 600 * 240, 1500, 10),
             new Work(BANKING, 400 * 240, 4000, 8),
             new Work(FENCING, 150 * 240, 500, 3),
-            new Work(PRESS, 80 * 240, 200, 2));
-    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS);
+            new Work(PRESS, 80 * 240, 200, 2),
+            // GRD-02: turnstiles (sourced purchase: Gregory Ground's fencing and turnstiles came to nearly 400 pounds,
+            // Everton fitted them 1889-90; the turnstiles' own price is a placeholder)
+            new Work(TURNSTILES, 60 * 240, 0, 3));
+    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES);
 
     /** the close season, in months of the year (May to August; placeholder) */
     public static final int CLOSE_SEASON_FROM = 5;
@@ -73,7 +78,8 @@ public final class GroundWorks {
     /** @return the bundle key naming a work */
     public static String nameKey(String kind) {
         return STAND.equals(kind) ? "motion_kind_ground_stand" : BANKING.equals(kind) ? "motion_kind_ground_banking"
-                : FENCING.equals(kind) ? "motion_kind_ground_fencing" : "motion_kind_ground_press";
+                : FENCING.equals(kind) ? "motion_kind_ground_fencing"
+                : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles" : "motion_kind_ground_press";
     }
 
     public static boolean isKind(String kind) {
@@ -112,6 +118,9 @@ public final class GroundWorks {
         }
         if (underWay(club) != null) {
             return "motion_ground_building";
+        }
+        if (w.places() == 0 && built(club, kind)) {
+            return "motion_ground_have"; // GRD-02: turnstiles are fitted once
         }
         if (ground.getCapacity() + w.places() > MAX_CAPACITY) {
             return "motion_ground_full";
@@ -326,9 +335,13 @@ public final class GroundWorks {
         m.setSender(SENDER);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("ground_work_ready_title", what));
-        m.setPlainTextMessage(LanguageModLoader.format("ground_work_ready_body", what,
-                ground != null && ground.getName() != null ? ground.getName() : club.getName(),
-                GameFormat.integer(w.getPlaces()), word));
+        String where = ground != null && ground.getName() != null ? ground.getName() : club.getName();
+        if (w.getPlaces() == 0) { // GRD-02: fitted, no room added
+            m.setPlainTextMessage(LanguageModLoader.format("ground_work_ready_body_fitted", what, where));
+        } else {
+            m.setPlainTextMessage(LanguageModLoader.format("ground_work_ready_body", what, where,
+                    GameFormat.integer(w.getPlaces()), word));
+        }
         m.setMessageTime(today);
         m.setIsRead(false);
         m.setIsDeleted(false);

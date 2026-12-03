@@ -20,8 +20,20 @@ public final class WorldOptions {
 
     /** the season the career started in, as its start year ("1888") */
     public static final String START_SEASON = "startSeason";
-    /** the match engine id the career began with ({@code instant} or {@code ecs}) */
+    /** the match engine id the career plays on ({@code instant} or {@code ecs}) */
     public static final String MATCH_ENGINE = "matchEngine";
+
+    /**
+     * E06-FLIP (D53 C-6): how {@link #MATCH_ENGINE} was set: {@link #ENGINE_PICKED} (the player's pick at New Career,
+     * from 3 Dec 2026 on) or {@link #ENGINE_SWITCHED} (an older career moved to the ECS engine on load). Absent in
+     * saves made before E06-FLIP: their engine was the old default, not a choice, so they switch on load
+     * ({@link #switchToEcs}).
+     */
+    public static final String MATCH_ENGINE_CHOICE = "matchEngineChoice";
+    /** {@link #MATCH_ENGINE_CHOICE}: picked by the player at New Career (kept as it is, legacy modes included) */
+    public static final String ENGINE_PICKED = "picked";
+    /** {@link #MATCH_ENGINE_CHOICE}: an older career switched to the ECS engine on load (D53 C-6) */
+    public static final String ENGINE_SWITCHED = "switched";
 
     /** the money and inflation mode ({@link Inflation}: off, reduced or historical) */
     public static final String INFLATION = "inflation";
@@ -37,9 +49,10 @@ public final class WorldOptions {
 
     /**
      * E06-PLUMB: the producer's switch (E-06): whether a new career plays on the ECS engine unless the player says
-     * otherwise. False until the producer flips it; the instant result then stays the default and the fallback.
+     * otherwise. E06-FLIP (D53 C-4, 3 Dec 2026): on; the instant result stays a mode the player can pick at New
+     * Career and the fallback when the ECS engine cannot play a match.
      */
-    public static final boolean ECS_BY_DEFAULT = false;
+    public static final boolean ECS_BY_DEFAULT = true;
 
     /** the default start season (1888-89, the first season of the game) */
     public static final int DEFAULT_START_YEAR = 1888;
@@ -56,7 +69,30 @@ public final class WorldOptions {
             game.getWorld().put(START_SEASON, Integer.toString(season.getStartDate().getYear()));
         }
         game.getWorld().put(MATCH_ENGINE, MatchEngine.ECS.equals(engineId) ? MatchEngine.ECS : MatchEngine.INSTANT);
+        game.getWorld().put(MATCH_ENGINE_CHOICE, ENGINE_PICKED);
         game.getWorld().put(INFLATION, Inflation.selectedId());
+    }
+
+    /**
+     * E06-FLIP (D53 C-6): an older career (no engine, or the instant result as the old default, and no
+     * {@link #MATCH_ENGINE_CHOICE}) plays on the ECS engine from its next match; matches already played keep their
+     * stored results, logs and engine version. A career whose engine the player picked keeps it.
+     *
+     * @return true when the game moved from the instant result to the ECS engine now (once: the mark stays in the save)
+     */
+    public static boolean switchToEcs(SaveGame game) {
+        if (game == null || game.getWorld().get(MATCH_ENGINE_CHOICE) != null) {
+            return false;
+        }
+        boolean wasEcs = MatchEngine.ECS.equals(game.getWorld().get(MATCH_ENGINE));
+        game.getWorld().put(MATCH_ENGINE, MatchEngine.ECS);
+        game.getWorld().put(MATCH_ENGINE_CHOICE, wasEcs ? ENGINE_PICKED : ENGINE_SWITCHED);
+        return !wasEcs;
+    }
+
+    /** E06-FLIP: true when the player picked the game's engine at New Career (not the old default switched on load). */
+    public static boolean enginePicked(SaveGame game) {
+        return game != null && ENGINE_PICKED.equals(game.getWorld().get(MATCH_ENGINE_CHOICE));
     }
 
     /** NG-WORLD: marks a hand-typed world seed (a drawn or rolled seed is the default and leaves no mark). */
@@ -95,7 +131,7 @@ public final class WorldOptions {
         return season != null && season.getStartDate() != null && season.getStartDate().getYear() != DEFAULT_START_YEAR;
     }
 
-    /** True when the engine id is not the default ({@link #ECS_BY_DEFAULT}: the instant result until E-06). */
+    /** True when the engine id is not the default ({@link #ECS_BY_DEFAULT}: the ECS engine since E-06, D53). */
     public static boolean nonDefaultEngine(String engineId) {
         return MatchEngine.ECS.equals(engineId) != ECS_BY_DEFAULT;
     }

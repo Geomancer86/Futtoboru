@@ -321,6 +321,8 @@ public final class AnnualMeeting {
             boolean ours = club == own;
             r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
             r.setLeagueName(league.getName()); // ALL-01c: whose meeting it was
+            // GATE-02: next season's season-ticket price, the same rule for every club (the player may move it)
+            com.rndmodgames.futtoboru.engine.finances.SeasonTickets.propose(game, club, r, now.toLocalDate());
             if (!ours) {
                 r.setDecided(true);
                 if (!r.isReengaged() && committee.getSecretaryId() != null) {

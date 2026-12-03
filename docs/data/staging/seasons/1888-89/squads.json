@@ -523,5 +523,16 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     }
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "billy-mcowen-1871",
+      "william-holden-1860",
+      "jonty-entwistle-1868",
+      "joe-marsden-1868"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187 ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92. R-385b: Everton 2-0 Darwen, 18 May 1889, Anfield Road (friendly), Darwen team as printed in the Liverpool Mercury 20 May 1889, transcribed on the Blue Correspondent: Holden goal; Marsden (j) and Leach backs; Thornber, Owen and Marsden (t) half-backs; Hayes, Marsden (w), Haddow, Smith and Slater forwards. Source: https://bluecorrespondent.co.uk/1888-89/may1889.html. Added the men whose full name another page gives (William Holden and Jonty Entwistle were already staged; Joe Marsden also on https://www.national-football-teams.com/club/10802/1888/Darwen_Fc.html; John Leach, Richard Thornber, David Owen, Tim Marsden by the surname/initial matched to the full names of the Darwen XI of 7 Jan 1888 at https://playupliverpool.com/1888/01/07/darwen-v-blackburn-rovers-0-3-fa-cup-january-7-1888/, unverified). Not added (surname only, no full name printed): Hayes, W. Marsden, Haddow, Smith, Slater. Darwen lost 4-3 at Rossendale in the second qualifying round of the FA Cup on 27 Oct 1888 (https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds, no players named). PM: removed Tim Marsden, Leach, Thornber and Owen from 1888-89 — the 18 May 1889 report prints only surnames/initials (\"Marsden (t)\", Leach, Thornber, Owen); their full names came from a different match (Jan 1888), which is an inferred identity. Restore only with a source that prints the full name for 1888-89.",
+    "ground": "barley-bank"
   }
 ]

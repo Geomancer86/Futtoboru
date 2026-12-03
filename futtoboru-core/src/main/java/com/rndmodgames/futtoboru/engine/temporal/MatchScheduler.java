@@ -318,11 +318,23 @@ public class MatchScheduler {
                  * TODO: we can make the attendance go slightly over stadium capacity depending on the stadium type, original stadiums
                  *          were open and the limits aren set in stone (standing people)
                  */
+                // GATE-02: the season-ticket holders would have bought on these days; they come free on the day
+                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled);
+                if (holders > 0) {
+                    randomTickets = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.payingToday(randomTickets,
+                            holders, daysUntilMatch);
+                    if (daysUntilMatch == 0) {
+                        scheduled.setAttendance(Math.min(ground.getCapacity(), scheduled.getAttendance() + holders));
+                        randomTickets = Math.max(0, Math.min(randomTickets, ground.getCapacity() - scheduled.getAttendance()));
+                    }
+                }
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);
                 
                 // Get ticket price based on match type (v1.0)
                 BigDecimal ticketPrice = ticketPrice(club, scheduled);
                 BigDecimal dayCash = new BigDecimal(randomTickets).multiply(ticketPrice);
+                // GRD-02: after the price, the share lost at the gate (gatemen, climbers) is never counted
+                dayCash = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.count(club, scheduled, dayCash, Futtoboru.randomOf(game));
                 scheduled.setAdmissionCharged(ticketPrice); // GATE-01: the gate book shows the price charged
                 
                 Log.info(Log.ENGINE_SCHEDULING, "SOLD TICKETS: " + randomTickets);

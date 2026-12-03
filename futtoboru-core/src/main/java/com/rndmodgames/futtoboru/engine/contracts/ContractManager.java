@@ -592,6 +592,8 @@ public class ContractManager {
             }
         }
         g.setContractsSeason(next);
+        // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
+        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bookAll(g, season, now != null ? now : start);
         Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover to " + ContractCalendar.seasonName(next) + ": " + stayed
                 + " re-engaged, " + left + " left their clubs, " + signed + " signed, " + g.getFreeAgents().size()
                 + " free agents");

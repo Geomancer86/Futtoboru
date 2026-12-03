@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.temporal.FixtureOffers;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
@@ -168,7 +169,10 @@ public final class PlayerBot {
         List<Country> selected = new ArrayList<>();
         selected.add(england);
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
-                .countries(selected).startingCountry(england).profession(secretary).club(start));
+                .countries(selected).startingCountry(england).profession(secretary).club(start)
+                // E06-FLIP: the bot's seasons test the club's systems, pinned to the instant result (D53 made ECS the
+                // default; -Dbot.engine=ecs plays the bot's career on it)
+                .ecsEngine(MatchEngine.ECS.equals(System.getProperty("bot.engine"))));
         if (game.getCurrentClub() == null) {
             throw new IllegalArgumentException("no club " + strategy.clubDataId + " in the new game");
         }

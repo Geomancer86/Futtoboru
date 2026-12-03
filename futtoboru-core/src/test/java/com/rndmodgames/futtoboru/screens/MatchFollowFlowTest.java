@@ -81,6 +81,9 @@ class MatchFollowFlowTest {
         LoadResult result = SaveCodec.decode(text);
         assertTrue(result.isLoaded(), result.toString());
         game = result.getGame();
+        // E06-FLIP: the old fixture switched to ECS on load (D53 C-6); pinned back to the instant result, whose
+        // disabled Watch step 1 checks (step 4 selects the ECS engine itself)
+        NewGameFixture.pinInstant(game);
         NewGameFixture.bind(application, game);
         application.getSession().navigation().reset();
 

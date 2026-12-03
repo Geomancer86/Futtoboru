@@ -46,6 +46,9 @@ public final class NewGameFixture {
         Season season = DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
 
         SaveGame game = new SaveGame();
+        // E06-FLIP: pinned to the instant result, picked (the systems these games test keep their seeded numbers,
+        // and a load does not switch them to the ECS engine as an older career)
+        pinInstant(game);
         bind(application, game);
 
         game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
@@ -81,6 +84,14 @@ public final class NewGameFixture {
         // it the first load seats them (startLoadedGame) and a save -> load -> save differs (FIX-RED5)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(game, Futtoboru.randomOf(application));
         return game;
+    }
+
+    /** E06-FLIP: the game plays on the instant result, as a player's pick of the legacy mode (not switched on load). */
+    public static void pinInstant(SaveGame game) {
+        game.getWorld().put(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngine.INSTANT);
+        game.getWorld().put(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE_CHOICE,
+                com.rndmodgames.futtoboru.system.newgame.WorldOptions.ENGINE_PICKED);
     }
 
     /** Makes {@code game} the application's current game with fresh engine managers bound to it. */

@@ -949,9 +949,10 @@
       "ted-hadley-1865",
       "seth-powell-1861",
       "edward-may-1865",
-      "teddy-may-1865"
+      "teddy-may-1865",
+      "walter-perry-1865"
     ],
-    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Teddy May (1892-1895). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Teddy_May.",
+    "notes": "R-37. Worrall in the Swifts XIs v Everton 7 Sep 1892 and 1 Jan 1893 (Blue Correspondent site); staged record cites footballfacts.co.uk (top scorer 1892-93). Other names in the XIs (Hadley, Furniss, Berry, Sutherland, Perry, Emery, Marriott, May, Sissons, Dewey, Spencer, West, Lawrence) are surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php RS-92, low confidence: Archie Bastock (b. 19 Mar 1869, Wikipedia infobox shows Burton Swifts from 1892; one Wales cap in Feb 1892 as a West Bromwich man). Ted Hadley (goalkeeper, birth placeholder 1865) left Birmingham St George's for Burton Swifts 'before 1891-92' per the St George's club page; still there in 1892-93 not confirmed. RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Teddy May (1892-1895). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Teddy_May. R-386: Walter Perry (b. 11 Oct 1868, Wikidata/Wikipedia): Wikipedia infobox 'Burton Swifts 1891-1894' (Wikidata P54 1892-1893), covers 1892-93; the article gives no season detail. Surname Perry also appears in the Swifts XIs of the Blue Correspondent pages (R-37). Sources: https://en.wikipedia.org/wiki/Walter_Perry_(footballer) https://www.wikidata.org/wiki/Q2453321",
     "ground": "peel-croft"
   },
   {
@@ -984,9 +985,10 @@
       "a-montgomery-1865",
       "john-clarkin-1865",
       "jim-brandon-1865",
-      "james-mcewen-1865"
+      "james-mcewen-1865",
+      "john-whitehead-1865"
     ],
-    "notes": "R-37. footballfacts.co.uk Bootle page lists these eight for 1892-93 (Montgomery 22 apps, Gallacher 24, McLafferty 24, Hughes 24, Arridge 23, Hutcheson 22, Clarkin 10, Brandon 8). Six are also in the Bootle XI v Everton 26 Dec 1892 (Blue Correspondent: Hutchinson/Hutcheson, Arridge, Hughes, Clarkin, Gallagher, McLafferty, Montgomery, plus Robertson, McEwan, Grierson, McLoughlin by surname only). Hutchinson = Hutcheson is a spelling match. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://footballfacts.co.uk/clubs/england/bootle/bootle.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James McEwen (1892-1893). Items: https://www.wikidata.org/wiki/Q2309179",
+    "notes": "R-37. footballfacts.co.uk Bootle page lists these eight for 1892-93 (Montgomery 22 apps, Gallacher 24, McLafferty 24, Hughes 24, Arridge 23, Hutcheson 22, Clarkin 10, Brandon 8). Six are also in the Bootle XI v Everton 26 Dec 1892 (Blue Correspondent: Hutchinson/Hutcheson, Arridge, Hughes, Clarkin, Gallagher, McLafferty, Montgomery, plus Robertson, McEwan, Grierson, McLoughlin by surname only). Hutchinson = Hutcheson is a spelling match. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://footballfacts.co.uk/clubs/england/bootle/bootle.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James McEwen (1892-1893). Items: https://www.wikidata.org/wiki/Q2309179 R-386: John Whitehead, goalkeeper: Wikipedia infobox 'Bootle 1892, 7 apps' then Everton 1893, Liverpool 1894-95 (Bootle's only League season was 1892-93); birth and first name not printed, id is the staged Liverpool 1895-96 placeholder. Source: https://en.wikipedia.org/wiki/John_Whitehead_(footballer)",
     "ground": "hawthorne-road"
   },
   {
@@ -1005,7 +1007,7 @@
   {
     "club": "walsall",
     "players": [
-      "william-siddons-1864",
+      "billy-siddons-1864",
       "harry-withington-1868",
       "harry-haynes-1865",
       "tom-pangborn-1865"
@@ -1023,8 +1025,11 @@
       "bob-ramsay-1863",
       "billy-meredith-1874",
       "josh-hargreaves-1870",
-      "bob-ramsay-1865"
+      "bob-ramsay-1865",
+      "harry-fecitt-1864",
+      "robert-macbeth-1866",
+      "rowland-pennington-1870"
     ],
-    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/4216/1892_1/Northwich_Victoria.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Ramsay (bob-ramsay-1865, lifted from placeholder; infobox Northwich Victoria 1892-93) (1892-1893). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)."
+    "notes": "RS-92, unverified: Wikipedia pages of Ike Brookes (b. 7 Jan 1861 Bilston, goalkeeper, Stoke 1891-92 then Northwich) and Jesse Stanley (b. 1869 Stoke; Northwich 1890-91, Stoke 1891-92, Northwich 1892-93). Both played in the Football League for Northwich. Ids reused; their year in the id is a placeholder. No other 1892-93 Northwich names found (no season page, no club player list). RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/4216/1892_1/Northwich_Victoria.html RS-SQ93b: men whose Wikipedia infobox shows the club for 1892-93 (secondary, to be checked). RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Ramsay (bob-ramsay-1865, lifted from placeholder; infobox Northwich Victoria 1892-93) (1892-1893). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer). R-386: Wikipedia infoboxes, unverified, year spans only. Harry Fecitt: 'Northwich Victoria 1892-1893'. Robert Macbeth: 'Northwich Victoria 1892', stats table 16 apps / 5 goals for Northwich in 1892-93 (13 League); the article's infobox also lists Burton Swifts 1892, not staged here (no season given); the article's birth year (1862 on Wikidata) differs from the core id's 1866, same man by name and Accrington/Grimsby career, check. Rowland Pennington: 'Northwich Victoria 1892', 4 League apps (Northwich's League seasons were 1892-93 and 1893-94, year taken as 1892-93). Sources: https://en.wikipedia.org/wiki/Harry_Fecitt https://en.wikipedia.org/wiki/Robert_Macbeth https://en.wikipedia.org/wiki/Rowland_Pennington"
   }
 ]
