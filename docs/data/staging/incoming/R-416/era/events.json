@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "press-1888-penalty-word-everton-accrington-howarth",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-09-10",
+    "effective": "1888-09-10",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-penalty-word-everton-accrington-howarth",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+    ],
+    "notes": "Liverpool Mercury, 10 Sep 1888, Everton v Accrington at Anfield Road (the extract numbers it game 1; competition not stated): 'from the penalty Howarth sent the ball spinning over' after Holt's handball. The penalty kick law did not exist until 1891: the word here is the press's own for a free kick given for a foul. Date is the report date."
+  },
+  {
+    "id": "press-1888-gate-everton-notts-county-0915",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-09-15",
+    "effective": "1888-09-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-everton-notts-county-0915",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+    ],
+    "notes": "League, Everton v Notts County, 1888-09-15: attendance as printed: 'before 9000 spectators' (Liverpool Mercury); 'some eight thousand spectators' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-aston-villa-everton-0922",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-09-22",
+    "effective": "1888-09-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-aston-villa-everton-0922",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+    ],
+    "notes": "League, Aston Villa v Everton, 1888-09-22: attendance as printed: 'about 4,000 people assembled' (Cricket and Football Field); '5000 spectators present' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The extracts label this crowd under Everton v Aston Villa; the caution item names the match Aston Villa v Everton."
+  },
+  {
+    "id": "press-1888-gate-bolton-wanderers-everton-0929",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-09-29",
+    "effective": "1888-09-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-bolton-wanderers-everton-0929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/october1888.html"
+    ],
+    "notes": "League, Bolton Wanderers v Everton, 1888-09-29: attendance as printed: 'about 5,000 persons present' (Cricket and Football Field); 'nearly 5000 spectators' (Liverpool Mercury); 'somewhere approaching 6,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-everton-aston-villa-1006",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-10-06",
+    "effective": "1888-10-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-everton-aston-villa-1006",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/october1888.html"
+    ],
+    "notes": "League, Everton v Aston Villa, 1888-10-06: attendance as printed: 'some 10,000 spectators' (Cricket and Football Field); '12,000 spectators' (Liverpool Mercury); '10,000 persons' (Birmingham Daily Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-notts-county-everton-1013",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-10-13",
+    "effective": "1888-10-13",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-notts-county-everton-1013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/october1888.html"
+    ],
+    "notes": "League, Notts County v Everton, 1888-10-13: attendance as printed: 'before 3,000 people' (Lancashire Evening Post); 'before 3,000 spectators' (Cricket and Football Field); 'the 4000 spectators' (Liverpool Mercury); 'about 4,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-derby-county-everton-1020",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-10-20",
+    "effective": "1888-10-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-derby-county-everton-1020",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/october1888.html"
+    ],
+    "notes": "League, Derby County v Everton, 1888-10-20: attendance as printed: 'over 3000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date: the Mercury report is dated 22 Oct 1888 (Derby 2, Everton 4); the Saturday is not printed in the extract."
+  },
+  {
+    "id": "press-1888-gate-everton-derby-county-1027",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-10-27",
+    "effective": "1888-10-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-everton-derby-county-1027",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/october1888.html"
+    ],
+    "notes": "League, Everton v Derby County, 1888-10-27: attendance as printed: '5,000 spectators' (Cricket and Football Field); 'Nearly 8000 Everton supporters' (Liverpool Mercury); 'Quite this number paid toll' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-everton-bolton-wanderers-1103",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-11-03",
+    "effective": "1888-11-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-everton-bolton-wanderers-1103",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/november1888.html"
+    ],
+    "notes": "League, Everton v Bolton Wanderers, 1888-11-03: attendance as printed: 'not have been less than eight thousand spectators' (Cricket and Football Field); '6000 spectators' (Liverpool Mercury); 'not short of 6,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-league-committee-dick-notts-complaint",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-11-06",
+    "effective": "1888-11-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-league-committee-dick-notts-complaint",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/november1888.html"
+    ],
+    "notes": "League committee, Athletic News 6 Nov 1888: Secretary Mr. Lockett's report says the Notts County charges against Everton's Dick 'were not substantiated in any particular'; 'The League committee also advised Notts to withdraw the charges forwarded to the Football Association.' Background: Notts County v Everton, 13 Oct 1888, where Cricket and Football Field (20 Oct) says the referee 'declined to order Dick off the field'. Date is the newspaper date."
+  },
+  {
+    "id": "press-1888-gate-blackburn-rovers-everton-1110",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-11-10",
+    "effective": "1888-11-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-blackburn-rovers-everton-1110",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/november1888.html"
+    ],
+    "notes": "League, Blackburn Rovers v Everton, 1888-11-10: attendance as printed: 'about 6,000 spectators' (Cricket and Football Field); 'six thousand' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-everton-burnley-1124",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-11-24",
+    "effective": "1888-11-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-everton-burnley-1124",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/november1888.html"
+    ],
+    "notes": "League, Everton v Burnley, 1888-11-24: attendance as printed: 'before seven thousand spectators' (Cricket and Football Field); '8,000 spectators (Mercury, 26 Nov)' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The Mercury 8,000 may belong to the Burnley v Everton match of 17 Nov; the extract is not clear."
+  },
+  {
+    "id": "press-1888-gate-west-bromwich-albion-everton-1201",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-12-01",
+    "effective": "1888-12-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-west-bromwich-albion-everton-1201",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/december1888.html"
+    ],
+    "notes": "League, West Bromwich Albion v Everton, 1888-12-01: attendance as printed: 'about 7,000 spectators' (Liverpool Courier); 'did not exceed 1.500 all told' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The two figures conflict as printed."
+  },
+  {
+    "id": "press-1888-gate-stoke-everton-1215",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-12-15",
+    "effective": "1888-12-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-stoke-everton-1215",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/december1888.html"
+    ],
+    "notes": "League, Stoke v Everton, 1888-12-15: attendance as printed: 'Only two thousand spectators attended' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-stoke-everton-darkness-curtailed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-12-15",
+    "effective": "1888-12-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-stoke-everton-darkness-curtailed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/december1888.html"
+    ],
+    "notes": "League, Stoke v Everton, 15 Dec 1888 (curtailed by darkness and mist): Cricket and Football Field: 'the whistle sounded 15 minutes before time'; Liverpool Courier: 'the light now became so bad as to render play impossible'; Athletic News (18 Dec): 'the game had to be abandoned a quarter of an hour before the appointed time'; Cricket and Football Field (22 Dec): 'came to a premature end owing to mist'."
+  },
+  {
+    "id": "press-1888-gate-preston-north-end-everton-1222",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-12-22",
+    "effective": "1888-12-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-preston-north-end-everton-1222",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/december1888.html"
+    ],
+    "notes": "League, Preston North End v Everton, 1888-12-22: attendance as printed: '8,000 spectators' (Cricket and Football Field); '8,000 spectators' (Birmingham Daily Post); 'about 7,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1888-gate-accrington-everton-1229",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1888-12-29",
+    "effective": "1888-12-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-gate-accrington-everton-1229",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/december1888.html"
+    ],
+    "notes": "League, Accrington v Everton, 1888-12-29: attendance as printed: '3,000 spectators' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-everton-blackburn-fog-frost-35-minutes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-01-05",
+    "effective": "1889-01-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-everton-blackburn-fog-frost-35-minutes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/january1889.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 5 Jan 1889: fog and hard ground; Athletic News: 'the captains agreed to consider the match a draw'; the Grumbler column: 'hostilities will be confined to thirty-five minutes each way'. The League committee later ordered a replay (see the April 1889 ruling)."
+  },
+  {
+    "id": "press-1889-gate-everton-blackburn-rovers-0105",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-01-05",
+    "effective": "1889-01-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-blackburn-rovers-0105",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/january1889.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 1889-01-05: attendance as printed: '6,000 spectators' (Cricket and Football Field); 'fully 6,000 spectators' (Liverpool Courier); 'between 5,000 and 6,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-stoke-0112",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-01-12",
+    "effective": "1889-01-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-stoke-0112",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/january1889.html"
+    ],
+    "notes": "League, Everton v Stoke, 1889-01-12: attendance as printed: '6,000 spectators' (Cricket and Football Field); 'fully 7,000 spectators present' (Liverpool Courier); 'about 6,000 spectators' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-preston-north-end-0119",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-01-19",
+    "effective": "1889-01-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-preston-north-end-0119",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/january1889.html"
+    ],
+    "notes": "League, Everton v Preston North End, 1889-01-19: attendance as printed: 'at least 15,000 spectators' (Cricket and Football Field); 'fully 15,000 spectators' (Liverpool Courier); 'before 14,000 spectators' (Lancaster Gazette). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-wolverhampton-wanderers-everton-0126",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-01-26",
+    "effective": "1889-01-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-wolverhampton-wanderers-everton-0126",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/january1889.html"
+    ],
+    "notes": "League, Wolverhampton Wanderers v Everton, 1889-01-26: attendance as printed: 'between 200 and 3000' (Liverpool Courier); 'three and four thousand spectators' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Courier figure printed as shown."
+  },
+  {
+    "id": "press-1889-gate-everton-wolverhampton-wanderers-0209",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-02-09",
+    "effective": "1889-02-09",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-wolverhampton-wanderers-0209",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/february1889.html"
+    ],
+    "notes": "League, Everton v Wolverhampton Wanderers, 1889-02-09: attendance as printed: 'before 6,000 spectators' (Cricket and Football Field); 'some 8,000 spectators would be present' (Athletic News); 'about 10,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-west-bromwich-albion-0223",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-02-23",
+    "effective": "1889-02-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-west-bromwich-albion-0223",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/february1889.html"
+    ],
+    "notes": "League, Everton v West Bromwich Albion, 1889-02-23: attendance as printed: 'before 8,000 spectators' (Cricket and Football Field); 'fully 10,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-blackburn-rovers-0330",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-03-30",
+    "effective": "1889-03-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-blackburn-rovers-0330",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/march1889.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 1889-03-30: attendance as printed: 'There were 7,000 spectators' (Cricket and Football Field); 'about 6,000' (Athletic News); 'about 6,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The replay ordered by the League committee of the 5 Jan 1889 match; the Athletic News and Courier figures are dated 1 Apr and early April."
+  },
+  {
+    "id": "press-1889-league-committee-orders-blackburn-everton-replay",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-04-01",
+    "effective": "1889-04-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-league-committee-orders-blackburn-everton-replay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/april1889.html"
+    ],
+    "notes": "League committee ruling: the Everton v Blackburn Rovers League match of 5 Jan 1889 (fog and frost, played 35 minutes each way, captains agreed to call it a draw) was not upheld; Liverpool Courier (April 1889): 'the league committee refused to uphold the decision and ordered the match to be replayed'; Athletic News (1 Apr 1889): 'the League Committee ordered the match to be replayed'. Date is the printing date of the Athletic News."
+  },
+  {
+    "id": "press-1889-gate-everton-blackburn-rovers-0907",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-07",
+    "effective": "1889-09-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-blackburn-rovers-0907",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 1889-09-07: attendance as printed: '12,000' (Cricket and Football Field); 'some 14,000' (Athletic News); 'upwards of 14,000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-burnley-0914",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-14",
+    "effective": "1889-09-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-burnley-0914",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html"
+    ],
+    "notes": "League, Everton v Burnley, 1889-09-14: attendance as printed: '11,000 spectators' (Cricket and Football Field); 'between 12,000 and 13,000 spectators' (Liverpool Mercury); 'about 12,000 spectators' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-wolverhampton-wanderers-everton-0916",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-16",
+    "effective": "1889-09-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-wolverhampton-wanderers-everton-0916",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html"
+    ],
+    "notes": "League, Wolverhampton Wanderers v Everton, 1889-09-16: attendance as printed: '4,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-bolton-wanderers-everton-0921",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-21",
+    "effective": "1889-09-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-bolton-wanderers-everton-0921",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html"
+    ],
+    "notes": "League, Bolton Wanderers v Everton, 1889-09-21: attendance as printed: 'not more than 4,000 or 5,000 spectators' (Cricket and Football Field); 'above 4,000 spectators' (Liverpool Mercury); 'over 6,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-bolton-wanderers-0928",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-28",
+    "effective": "1889-09-28",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-bolton-wanderers-0928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/september1889.html"
+    ],
+    "notes": "League, Everton v Bolton Wanderers, 1889-09-28: attendance as printed: 'ten thousand animated faces' (Cricket and Football Field); 'something approaching 12,000' (Liverpool Mercury); 'some 8,000 or 9,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-wolverhampton-wanderers-0930",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-09-30",
+    "effective": "1889-09-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-wolverhampton-wanderers-0930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/october1889.html"
+    ],
+    "notes": "League, Everton v Wolverhampton Wanderers, 1889-09-30: attendance as printed: 'before 8,000 spectators' (Liverpool Mercury); 'quite 8,000 people' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Played on a Monday evening; the extract does not label the competition, League assumed from the fixture list around it."
+  },
+  {
+    "id": "press-1889-gate-derby-county-everton-1005",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-10-05",
+    "effective": "1889-10-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-derby-county-everton-1005",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/october1889.html"
+    ],
+    "notes": "League, Derby County v Everton, 1889-10-05: attendance as printed: '5,000' (Liverpool Mercury); '3,000' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-burnley-everton-abandoned-weather",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-10-08",
+    "effective": "1889-10-08",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-burnley-everton-abandoned-weather",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/october1889.html"
+    ],
+    "notes": "Burnley v Everton, Liverpool Mercury 8 Oct 1889: 'was abandoned. Owing to the inclemency of the weather.' The extract does not name the competition; the Mercury of 5 Nov 1889 says 'The postponed match between these clubs was played at Burnley yesterday' (4 Nov, League gate 2,000). Date is the report date."
+  },
+  {
+    "id": "press-1889-gate-notts-county-everton-1019",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-10-19",
+    "effective": "1889-10-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-notts-county-everton-1019",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/october1889.html"
+    ],
+    "notes": "League, Notts County v Everton, 1889-10-19: attendance as printed: 'nearly six thousand' (Liverpool Courier); '6,000 enthusiasts' (Athletic News); 'fully 6,000 spectators' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-accrington-1026",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-10-26",
+    "effective": "1889-10-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-accrington-1026",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/october1889.html"
+    ],
+    "notes": "League, Everton v Accrington, 1889-10-26: attendance as printed: 'at least 9,000' (Cricket and Football Field); 'fully 10,000 persons' (Athletic News); '10,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-stoke-1102",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-11-02",
+    "effective": "1889-11-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-stoke-1102",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/november1889.html"
+    ],
+    "notes": "League, Everton v Stoke, 1889-11-02: attendance as printed: 'about 12,000 spectators' (Cricket and Football Field); '10,000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-burnley-everton-1104",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-11-04",
+    "effective": "1889-11-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-burnley-everton-1104",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/november1889.html"
+    ],
+    "notes": "League, Burnley v Everton, 1889-11-04: attendance as printed: '2,000 spectators' (Lancashire Evening Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The postponed match; Liverpool Mercury (5 Nov): \"The postponed match between these clubs was played at Burnley yesterday.\""
+  },
+  {
+    "id": "press-1889-gate-stoke-everton-1111",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-11-11",
+    "effective": "1889-11-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-stoke-everton-1111",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/november1889.html"
+    ],
+    "notes": "League, Stoke v Everton, 1889-11-11: attendance as printed: 'about 3,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-preston-north-end-1116",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-11-16",
+    "effective": "1889-11-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-preston-north-end-1116",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/november1889.html"
+    ],
+    "notes": "League, Everton v Preston North End, 1889-11-16: attendance as printed: 'nearer 18,000' (Cricket and Football Field); 'About 18,000' (Athletic News); 'very near 20,000' (Liverpool Mercury); 'Some estimates gave 20,000, the writer judged 15,000 a liberal estimate; receipts with stand revenue near 450 pounds (CFF, 23 Nov)' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-aston-villa-everton-1123",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-11-23",
+    "effective": "1889-11-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-aston-villa-everton-1123",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/november1889.html"
+    ],
+    "notes": "League, Aston Villa v Everton, 1889-11-23: attendance as printed: '5,000 spectators present at kick-off' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-everton-notts-county-1207",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-07",
+    "effective": "1889-12-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-everton-notts-county-1207",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "League, Everton v Notts County, 1889-12-07: attendance as printed: 'numbered 5,000' (Cricket and Football Field); 'some 6,000 spectators' (Liverpool Mercury); 'About 6,000' (Sheffield Independent); 'A paltry four thousand' (Cricket and Football Field). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-sheffield-united-everton-1209",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-09",
+    "effective": "1889-12-09",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-sheffield-united-everton-1209",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "League, Sheffield United v Everton, 1889-12-09: attendance as printed: 'About 1,000' (Sheffield Independent); '1,000' (Liverpool Courier); 'quite 1,000 present (at kick-off)' (Sheffield Evening Telegraph). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-burnley-everton-abandoned-mist",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-14",
+    "effective": "1889-12-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-burnley-everton-abandoned-mist",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "Burnley v Everton, 14 Dec 1889: Lancashire Evening Post: abandoned because of 'thick and heavy mist'; Liverpool Courier (16 Dec) heading PP: 'abandoned owing to bad weather'. League match as the extract places it in the League run; competition not printed."
+  },
+  {
+    "id": "press-1889-penalty-word-notts-county-everton-two",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-14",
+    "effective": "1889-12-14",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-penalty-word-notts-county-everton-two",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "Everton v Notts County (League), Cricket and Football Field 14 Dec 1889: Notts 'two successful penalties against the Everton backs' (second-hand, another writer's account; takers not named). Before the 1891 penalty-kick law, so the word means free kicks or the press's own usage; recorded as printed."
+  },
+  {
+    "id": "press-1889-gate-preston-north-end-everton-1221",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-21",
+    "effective": "1889-12-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-preston-north-end-everton-1221",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "League, Preston North End v Everton, 1889-12-21: attendance as printed: 'About 7,000' (Cricket and Football Field); 'About 6,000' (Preston Herald); '7,000' (Lancaster Gazette). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1889-gate-blackburn-rovers-everton-1228",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1889-12-28",
+    "effective": "1889-12-28",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-gate-blackburn-rovers-everton-1228",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/december1889.html"
+    ],
+    "notes": "League, Blackburn Rovers v Everton, 1889-12-28: attendance as printed: 'no less than 10,000 persons' (Cricket and Football Field); 'about 12,000 spectators' (Liverpool Courier); 'no fewer than 13,000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-everton-villa-35-minutes-each-way",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-06",
+    "effective": "1890-01-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-everton-villa-35-minutes-each-way",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "League, Everton 7 Aston Villa 0, 6 Jan 1890: waterlogged ground after heavy rain; Liverpool Courier: 'thity five minutes each way' (sic); Liverpool Mercury (Everton Review): two 35-minute halves agreed."
+  },
+  {
+    "id": "press-1890-gate-everton-aston-villa-0106",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-06",
+    "effective": "1890-01-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-aston-villa-0106",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "League, Everton v Aston Villa, 1890-01-06: attendance as printed: 'about 4,000' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-everton-sheffield-united-0109",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-09",
+    "effective": "1890-01-09",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-sheffield-united-0109",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "League, Everton v Sheffield United, 1890-01-09: attendance as printed: 'Five thousand persons' (Sheffield Independent); 'not less than 8,000' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-sunderland-cancel-everton-cup-tie",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-11",
+    "effective": "1890-01-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-sunderland-cancel-everton-cup-tie",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "Everton v Sunderland, due Saturday 11 Jan 1890: Sunderland cancelled the fixture because they had a Cup tie against Blackburn Rovers the following week; Notts Rangers took the date (Liverpool Courier, Athletic News). Reason is the Cup tie, not the weather."
+  },
+  {
+    "id": "press-1890-league-members-resolve-player-moves",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-13",
+    "effective": "1890-01-13",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-league-members-resolve-player-moves",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "Athletic News, 13 Jan 1890: Football League members resolved that a player cannot move between League clubs without the written consent of his current club; violators could face action under Rule 11."
+  },
+  {
+    "id": "press-1890-gate-everton-derby-county-0118",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-18",
+    "effective": "1890-01-18",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-derby-county-0118",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/january1890.html"
+    ],
+    "notes": "FA Cup, Everton v Derby County, 1890-01-18: attendance as printed: 'about 9,000' (Liverpool Courier); 'about 10,000' (Derby Daily Telegraph); 'eight or ten thousand people' (Derbyshire Times). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup first round, Everton 11 Derby County 2."
+  },
+  {
+    "id": "press-1890-everton-wba-league-postponed-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-01-25",
+    "effective": "1890-01-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-everton-wba-league-postponed-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/march1890.html"
+    ],
+    "notes": "Everton v West Bromwich Albion (League), due 25 Jan 1890, postponed: the Liverpool Mercury (10 Mar 1890) says Everton 'should have met West Bromwich at the Anfield-road enclosure as far back as January 25'; West Bromwich chose an English Cup tie instead. Played in March (see the 10 Mar 1890 gate). Date is the original fixture date."
+  },
+  {
+    "id": "press-1890-gate-stoke-everton-0201",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-02-01",
+    "effective": "1890-02-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-stoke-everton-0201",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/february1890.html"
+    ],
+    "notes": "FA Cup, Stoke v Everton, 1890-02-01: attendance as printed: 'before 5,000 spectators' (Lancashire Evening Post); 'about 5,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-everton-burnley-postponed-fog",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-02-08",
+    "effective": "1890-02-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-everton-burnley-postponed-fog",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/february1890.html"
+    ],
+    "notes": "Everton v Burnley (League), played 8 Feb 1890: Liverpool Mercury (10 Feb) says it was delayed by 'a heavy fog preventing the match taking place on the original date'; the original date is not printed. Caution only for Haresnape and Chadwick (no sending-off)."
+  },
+  {
+    "id": "press-1890-gate-burnley-everton-0208",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-02-08",
+    "effective": "1890-02-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-burnley-everton-0208",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/february1890.html"
+    ],
+    "notes": "League, Burnley v Everton, 1890-02-08: attendance as printed: 'before 7,000 spectators' (Lancashire Evening Post); 'about 6,000 spectators' (Liverpool Courier); 'between 7000 and 8000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-accrington-everton-0222",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-02-22",
+    "effective": "1890-02-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-accrington-everton-0222",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/february1890.html"
+    ],
+    "notes": "League, Accrington v Everton, 1890-02-22: attendance as printed: '6,000' (Lancashire Evening Post); 'about 6,000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Result Accrington 5 Everton 3."
+  },
+  {
+    "id": "press-1890-gate-everton-west-bromwich-albion-0310",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-03-10",
+    "effective": "1890-03-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-west-bromwich-albion-0310",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/march1890.html"
+    ],
+    "notes": "League, Everton v West Bromwich Albion, 1890-03-10: attendance as printed: 'over 10,000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the Mercury report date of the match that was due 25 Jan 1890 and postponed."
+  },
+  {
+    "id": "press-1890-gate-everton-derby-county-0315",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-03-15",
+    "effective": "1890-03-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-derby-county-0315",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/march1890.html"
+    ],
+    "notes": "League, Everton v Derby County, 1890-03-15: attendance as printed: 'before 10,000 spectators' (Lancashire Evening Post); '11,000 or 12,000 spectators' (Liverpool Mercury); 'about 9.000 present' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. The Courier figure is dated 17 Mar and printed as shown."
+  },
+  {
+    "id": "press-1890-gate-west-bromwich-albion-everton-0324",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-03-24",
+    "effective": "1890-03-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-west-bromwich-albion-everton-0324",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1889-90/march1890.html"
+    ],
+    "notes": "League, West Bromwich Albion v Everton, 1890-03-24: attendance as printed: 'an attendance of about 4,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-west-bromwich-albion-everton-0908",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-09-08",
+    "effective": "1890-09-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-west-bromwich-albion-everton-0908",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/september1890.html"
+    ],
+    "notes": "League, West Bromwich Albion v Everton, 1890-09-08: attendance as printed: 'over 3,000 people' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-everton-wolverhampton-wanderers-0915",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-09-15",
+    "effective": "1890-09-15",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-wolverhampton-wanderers-0915",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/september1890.html"
+    ],
+    "notes": "League, Everton v Wolverhampton Wanderers, 1890-09-15: attendance as printed: 'About 14000 spectators' (Liverpool Mercury); 'probably about 12,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-bolton-wanderers-everton-0920",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-09-20",
+    "effective": "1890-09-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-bolton-wanderers-everton-0920",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/september1890.html"
+    ],
+    "notes": "League, Bolton Wanderers v Everton, 1890-09-20: attendance as printed: '14,000 spectators' (Lancashire Evening Post); 'fully 12,000 persons' (Liverpool Daily Post); 'gate of 15,000 people' (Birmingham Daily Post); 'at least 13, 000 spectators' (Liverpool Mercury); 'There must have bene 12,000' (Athletic News); 'over 12,000' (Bolton Evening News); 'not less than 12,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-accrington-everton-0927",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-09-27",
+    "effective": "1890-09-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-accrington-everton-0927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/september1890.html"
+    ],
+    "notes": "League, Accrington v Everton, 1890-09-27: attendance as printed: 'some 5,000 spectators' (Lancashire Evening Post); 'surrounded by 5,000 people' (Liverpool Courier); 'about 5000 spectators' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-everton-derby-county-1004",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-10-04",
+    "effective": "1890-10-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-derby-county-1004",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/october1890.html"
+    ],
+    "notes": "League, Everton v Derby County, 1890-10-04: attendance as printed: 'There were 10,000 spectators' (Lancashire Evening Post); 'Between eight and nine thousand spectators' (Athletic News); 'about 12,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-aston-villa-everton-1011",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-10-11",
+    "effective": "1890-10-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-aston-villa-everton-1011",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/october1890.html"
+    ],
+    "notes": "League, Aston Villa v Everton, 1890-10-11: attendance as printed: 'over 12,000 spectators' (Liverpool Mercury); 'something like twelve thousand folk' (Athletic News); 'over 10,000 spectators' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Result Aston Villa 2 Everton 2."
+  },
+  {
+    "id": "press-1890-gate-everton-bolton-wanderers-1018",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-10-18",
+    "effective": "1890-10-18",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-bolton-wanderers-1018",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/october1890.html"
+    ],
+    "notes": "League, Everton v Bolton Wanderers, 1890-10-18: attendance as printed: 'the 12,000 spectators' (Liverpool Mercury); 'upward of 10,000 spectators' (Liverpool Courier); 'over 10,000 persons' (Athletic News); 'about 12,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-everton-west-bromwich-albion-1025",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-10-25",
+    "effective": "1890-10-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-west-bromwich-albion-1025",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/october1890.html"
+    ],
+    "notes": "League, Everton v West Bromwich Albion, 1890-10-25: attendance as printed: '8,000 persons' (Lancashire Evening Post); 'scarcely be more than 9,000' (Liverpool Courier); 'some 7,000 spectators' (Athletic News); 'about 8000' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-notts-county-everton-1101",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-01",
+    "effective": "1890-11-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-notts-county-everton-1101",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "League, Notts County v Everton, 1890-11-01: attendance as printed: '10,000 spectators' (Liverpool Courier); 'estimated at from 13,000 to 14,000' (Liverpool Mercury); 'not less than 13,000 people' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Result Notts County 3 Everton 1."
+  },
+  {
+    "id": "press-1890-gate-blackburn-rovers-everton-1108",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-08",
+    "effective": "1890-11-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-blackburn-rovers-everton-1108",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "League, Blackburn Rovers v Everton, 1890-11-08: attendance as printed: '10,000 spectators' (Birmingham Daily Post); '13,000 or 14000 spectators' (Liverpool Courier); 'fully 15,000 spectators' (Sporting Life); 'upwards of 10,000 spectators' (Athletic News); 'some ten or twelve thousand persons' (Blackburn Standard). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-council-groves-month-rest",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-17",
+    "effective": "1890-11-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-council-groves-month-rest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "Athletic News, 17 Nov 1890: 'the Council decided that Groves should have a month's rest' (W. Groves of West Bromwich Albion, for conduct a year earlier); Everton's protest over Groves was 'to be considered at the next League meeting a fortnight hence'. The body 'the Council' is as printed, not identified as the League or the FA."
+  },
+  {
+    "id": "press-1890-gate-sunderland-everton-1117",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-17",
+    "effective": "1890-11-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-sunderland-everton-1117",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "League, Sunderland v Everton, 1890-11-17: attendance as printed: 'There were 12,000 spectators' (Sunderland Daily Echo); 'about 12,000 people' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the 17 Nov 1890 report date; home side as the extract labels it (a second Sunderland v Everton crowd is printed for 20 Dec)."
+  },
+  {
+    "id": "press-1890-gate-preston-north-end-everton-1124",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-24",
+    "effective": "1890-11-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-preston-north-end-everton-1124",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "League, Preston North End v Everton, 1890-11-24: attendance as printed: 'over 15,000 spectators' (Liverpool Mercury); 'twelve thousand spectators' (Liverpool Courier); 'fully 12,000 people' (Birmingham Daily Post); 'some 12,000 spectators' (Sporting Life); '12,000 spectators' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date is the report date."
+  },
+  {
+    "id": "press-1890-penalty-kick-word-preston-everton",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-24",
+    "effective": "1890-11-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-penalty-kick-word-preston-everton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "Preston North End v Everton, Liverpool Courier 24 Nov 1890: 'North End were awarded a penalty kick in front of goal, but a miskick soon relieved Everton.' Taker not named; no goal. Before the 1891 law, so the phrase is the press's own usage; recorded as printed. Date is the report date."
+  },
+  {
+    "id": "press-1890-gate-everton-blackburn-rovers-1129",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-11-29",
+    "effective": "1890-11-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-blackburn-rovers-1129",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Everton v Blackburn Rovers, 1890-11-29: attendance as printed: '10,000' (Liverpool Courier); '12,000' (Birmingham Daily Post); 'about 14,000' (Liverpool Mercury); 'about 11,000' (Lancashire Evening Post); 'fully 12,000 people present' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Played under protest from Blackburn Rovers (frost and fog)."
+  },
+  {
+    "id": "press-1890-gate-wolverhampton-wanderers-everton-1206",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-06",
+    "effective": "1890-12-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-wolverhampton-wanderers-everton-1206",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Wolverhampton Wanderers v Everton, 1890-12-06: attendance as printed: 'before 10,000 spectators (also 8,000 to 10,000)' (Lancashire Evening Post); '12,000 spectators' (Liverpool Courier); 'nearly 12,000 spectators' (Birmingham Daily Post); '10,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-derby-county-everton-1213",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-13",
+    "effective": "1890-12-13",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-derby-county-everton-1213",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Derby County v Everton, 1890-12-13: attendance as printed: '5,000' (Lancashire Evening Post); 'About 4,000' (Derby Daily Telegraph); '3,000' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-sunderland-everton-1220",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-20",
+    "effective": "1890-12-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-sunderland-everton-1220",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Sunderland v Everton, 1890-12-20: attendance as printed: 'About 7,000' (Liverpool Courier); 'Over 12,000' (Liverpool Mercury); 'Did not exceed 8,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Date inferred by the extract from report dates (22 Dec); home side as labelled."
+  },
+  {
+    "id": "press-1890-gate-everton-accrington-1226",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-26",
+    "effective": "1890-12-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-accrington-1226",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Everton v Accrington, 1890-12-26: attendance as printed: 'Fully 14,000 spectators were present' (Liverpool Mercury); 'Quite 14,000 spectators were round the enclosure' (Lancashire Evening Post); 'the gate was 408 pounds' (Athletic News); '14,000' (Birmingham Daily Post); 'Thirteen or fourteen thousand' (Liverpool Courier). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-gate-everton-burnley-1227",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-27",
+    "effective": "1890-12-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-gate-everton-burnley-1227",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "League, Everton v Burnley, 1890-12-27: attendance as printed: 'in the presence of about 12,000 spectators' (Liverpool Courier); 'attracted a company estimated at 12,000' (Birmingham Daily Post); 'Quite 12,000' (Lancashire Evening Post). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1890-penalty-kick-word-everton-burnley",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1890-12-27",
+    "effective": "1890-12-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-penalty-kick-word-everton-burnley",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/december1890.html"
+    ],
+    "notes": "Everton v Burnley (League), 27 Dec 1890: 'shortly following the penalty kick the whole Everton line advanced' (newspaper not labelled in the extract; taker and result not printed). Before the 1891 law, so the press's own usage; recorded as printed."
+  },
+  {
+    "id": "press-1891-gate-everton-aston-villa-0102",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-01-02",
+    "effective": "1891-01-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-aston-villa-0102",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "League, Everton v Aston Villa, 1891-01-02: attendance as printed: 'to the number of 10,000' (Liverpool Mercury); 'ten thousand or more' (Liverpool Courier); 'about 9,000' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-notts-county-0103",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-01-03",
+    "effective": "1891-01-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-notts-county-0103",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "League, Everton v Notts County, 1891-01-03: attendance as printed: 'about 11,000 spectators' (Lancashire Evening Post); 'fully 11,000 spectators' (Sporting Life). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  },
+  {
+    "id": "press-1891-gate-everton-preston-north-end-0110",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-01-10",
+    "effective": "1891-01-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-everton-preston-north-end-0110",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "League, Everton v Preston North End, 1891-01-10: attendance as printed: '489 pounds 15s gate' (Athletic News); '489 pounds 15s gate' (Preston Herald); 'Fully 14,000 people (12 Jan)' (Birmingham Daily Post); 'towards of 15,000 (12 Jan)' (Liverpool Mercury); 'fully 16,000 spectators (12 Jan)' (Sporting Life). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. Money (the extract prints the sum as shown) and the crowd estimates of the 12 Jan reports; whether the match was 10 or 12 Jan is not clear from the extracts."
+  },
+  {
+    "id": "press-1891-gate-sunderland-everton-0117",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-01-17",
+    "effective": "1891-01-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-sunderland-everton-0117",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "FA Cup, Sunderland v Everton, 1891-01-17: attendance as printed: '420 pounds' (Athletic News); '420 pounds' (Sunderland Daily Echo); '416 pounds' (Liverpool Mercury). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified. FA Cup; gate receipts, not head counts."
+  },
+  {
+    "id": "press-1891-gate-burnley-everton-0314",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-03-14",
+    "effective": "1891-03-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-gate-burnley-everton-0314",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/march1891.html"
+    ],
+    "notes": "League, Burnley v Everton, 1891-03-14: attendance as printed: 'over 10,000' (Lancashire Evening Post); 'gross receipts 221 pounds 10s' (Burnley Gazette); 'About 10,000' (Liverpool Mercury); 'About 10,000' (Burnley Express); '8,000 to 9,000 at kick-off, about 10,000 expected' (Athletic News). Reported in the Everton match pages of the Blue Correspondent (Liverpool-paper transcriptions); figures differ by newspaper; none verified."
+  }
+]
