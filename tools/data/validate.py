@@ -440,6 +440,9 @@ SPECS = {
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
     "finance_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
+    # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
+    "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -480,6 +483,7 @@ PACK_FILES = {
     "inbox/delegation.json": ("delegation_rule", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
+    "finances/bank_rate.json": ("bank_rate", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "internationals/home_championship.json": ("international_match", None),
@@ -995,6 +999,23 @@ def check_internationals(data, where: str, rep: Report):
             rep.error(w, f"`{r.get('home')}` cannot play itself")
 
 
+def check_bank_rate(data, where: str, rep: Report):
+    """FIN-OD: ids once; days in order, each once; a rate from 0 to 20 per cent; a source or `placeholder`."""
+    seen, last = set(), None
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"bank rate `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        day = r.get("date")
+        if isinstance(day, str):
+            if last is not None and day <= last:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({last})")
+            last = day
+        if is_num(r.get("rate")) and not 0 <= r["rate"] <= 20:
+            rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -1216,6 +1237,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "injuries.json": check_injuries, "fans.json": check_fans,
                "health/influenza.json": check_influenza,
                "internationals/home_championship.json": check_internationals,
+               "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,

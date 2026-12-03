@@ -21,5 +21,10 @@
   {"id": "training-min", "value": 0.3, "confidence": "placeholder", "sources": [], "notes": "CAL-01e: pounds a week, lowest training cost."},
   {"id": "training-max", "value": 0.8, "confidence": "placeholder", "sources": [], "notes": "CAL-01e: pounds a week, highest training cost."},
   {"id": "entertainment-min", "value": 0.1, "confidence": "placeholder", "sources": [], "notes": "CAL-01e: pounds a week, lowest entertaining of visiting sides."},
-  {"id": "entertainment-max", "value": 0.3, "confidence": "placeholder", "sources": [], "notes": "CAL-01e: pounds a week, highest entertaining."}
+  {"id": "entertainment-max", "value": 0.3, "confidence": "placeholder", "sources": [], "notes": "CAL-01e: pounds a week, highest entertaining."},
+  {"id": "overdraft-margin", "value": 1, "confidence": "placeholder", "sources": [], "notes": "FIN-OD: points a year the bank charges an overdraft over Bank Rate (finances/bank_rate.json), charged weekly on the debt. ERA_ECONOMY_MONEY 2.4: an overdraft cost about 5 per cent, Bank Rate + 1-2 points."},
+  {"id": "overdraft-ground-share", "value": 0.1, "confidence": "placeholder", "sources": [], "notes": "FIN-OD: share of the value of a ground the club owns that the bank lends against (a tenant pledges no ground)."},
+  {"id": "overdraft-guarantee-league", "value": 100, "confidence": "placeholder", "sources": [], "notes": "FIN-OD: pounds of overdraft a fully generous guarantor of a League club's committee puts his name to."},
+  {"id": "overdraft-guarantee-other", "value": 50, "confidence": "placeholder", "sources": [], "notes": "FIN-OD: pounds of overdraft a fully generous guarantor of any other club's committee puts his name to."},
+  {"id": "overdraft-near-share", "value": 0.8, "confidence": "placeholder", "sources": [], "notes": "FIN-OD: share of the overdraft limit at which the bank writes that the limit is near."}
 ]

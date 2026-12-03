@@ -62,9 +62,18 @@ class BudgetTests extends BaseTest {
     }
 
     private static List<Message> finance(SaveGame game) {
+        return letters(game, "FINANCE_");
+    }
+
+    /** FIN-OD: the debt-level letters only (the bank's rate and limit letters, the guarantors' come beside them) */
+    private static List<Message> debtLetters(SaveGame game) {
+        return letters(game, BudgetManager.MESSAGE_DEBT);
+    }
+
+    private static List<Message> letters(SaveGame game, String prefix) {
         List<Message> out = new ArrayList<>();
         for (Message m : game.getAllMessages()) {
-            if (m.getMessageType() != null && m.getMessageType().startsWith("FINANCE_")) {
+            if (m.getMessageType() != null && m.getMessageType().startsWith(prefix)) {
                 out.add(m);
             }
         }
@@ -128,24 +137,24 @@ class BudgetTests extends BaseTest {
         club.setClubBalance(new BigDecimal("-20.00"));
         ClubExpenses w2 = week("5.00", "1.00", "1.00");
         count(budgets, club, w2, WEEK1.plusWeeks(1));
-        // interest: 5% a year on the 20.00 the week opened with, a week's worth
+        // FIN-OD re-pin: Bank Rate 3% + 1 point on 15 Sep 1888 = 4% a year on the 20.00, a week's worth (0.0154)
         assertEquals(0, new BigDecimal("0.02").compareTo(w2.getInterestExpenses()));
         assertEquals(0, new BigDecimal("7.02").compareTo(w2.getTotalExpenses()));
         assertEquals(0, new BigDecimal("0.02").compareTo(club.getBudget().getActualInterest()));
         assertEquals(1, BudgetManager.debtLevel(club));
-        assertEquals(1, finance(game).size());
-        assertEquals("FINANCE_DEBT_1", finance(game).get(0).getMessageType());
+        assertEquals(1, debtLetters(game).size());
+        assertEquals("FINANCE_DEBT_1", debtLetters(game).get(0).getMessageType());
         assertFalse(club.getBudget().isCommitteeConcern());
 
         // still level 1 next week: no second letter
         count(budgets, club, week("5.00", "1.00", "1.00"), WEEK1.plusWeeks(2));
-        assertEquals(1, finance(game).size());
+        assertEquals(1, debtLetters(game).size());
 
         // past half the facility
         club.setClubBalance(limit.multiply(new BigDecimal("0.6")).negate());
         count(budgets, club, week("1.00", "0.00", "0.00"), WEEK1.plusWeeks(3));
         assertEquals(2, BudgetManager.debtLevel(club));
-        assertEquals("FINANCE_DEBT_2", finance(game).get(finance(game).size() - 1).getMessageType());
+        assertEquals("FINANCE_DEBT_2", debtLetters(game).get(debtLetters(game).size() - 1).getMessageType());
 
         // past the facility: the patrons lend, the committee is concerned
         club.setClubBalance(limit.multiply(new BigDecimal("1.5")).negate());
@@ -154,9 +163,13 @@ class BudgetTests extends BaseTest {
         assertTrue(club.getBudget().isCommitteeConcern());
         assertEquals(0, limit.compareTo(BudgetManager.bankDebt(club)));
         assertTrue(BudgetManager.patronDebt(club).signum() > 0);
-        assertEquals("FINANCE_DEBT_3", finance(game).get(finance(game).size() - 1).getMessageType());
-        assertEquals(3, finance(game).size());
+        assertEquals("FINANCE_DEBT_3", debtLetters(game).get(debtLetters(game).size() - 1).getMessageType());
+        assertEquals(3, debtLetters(game).size());
         assertTrue(changes.contains(club.getId() + ":2>3"), changes.toString());
+        // FIN-OD: past the limit the guarantors were called at once; the Bank's rise of 4 October 1888 was written
+        assertTrue(club.getBudget().isGuarantorsCalled());
+        assertEquals(1, letters(game, BudgetManager.MESSAGE_GUARANTORS).size());
+        assertEquals(1, letters(game, BudgetManager.MESSAGE_BANK_RATE).size());
 
         // back in credit: out of debt, concern gone, a later overdraft warns again
         club.setClubBalance(new BigDecimal("50.00"));
@@ -166,7 +179,7 @@ class BudgetTests extends BaseTest {
         assertEquals(0, club.getBudget().getWarnedLevel());
         club.setClubBalance(new BigDecimal("-1.00"));
         count(budgets, club, week("1.00", "0.00", "0.00"), WEEK1.plusWeeks(6));
-        assertEquals(4, finance(game).size());
+        assertEquals(4, debtLetters(game).size());
     }
 
     @Test
