@@ -569,9 +569,11 @@ public final class GameInvariants {
 
     /**
      * G-09: every man's condition is within 0..100; every special week away was paid once (one one-off training
-     * expense per booked week, at its cost) and a tie has at most one week booked.
+     * expense per booked week, at its cost) and a tie has at most one week booked. MED-01: the other one-off "other"
+     * payments are bone-setter's fees, each matched by its treatment (no payment for a week never booked).
      */
     public static void training(String where, SaveGame game) {
+        java.time.LocalDateTime today = game.getGameDate();
         for (Club c : game.getAllClubs()) {
             String w = where + " " + c.getName();
             for (Player p : c.getPlayers()) {
@@ -587,20 +589,72 @@ public final class GameInvariants {
                 check(ties.add(wk.getMatchId()), w, "two weeks away booked for match " + wk.getMatchId());
                 booked = booked.add(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence()));
             }
-            BigDecimal paid = BigDecimal.ZERO;
-            int records = 0;
+            List<com.rndmodgames.futtoboru.data.ClubExpenses> oneOffs = new ArrayList<>();
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
                 if (e != null && com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())
                         && e.getOtherExpenses() != null && e.getOtherExpenses().signum() > 0) {
-                    paid = paid.add(e.getOtherExpenses());
-                    records++;
+                    oneOffs.add(e);
                 }
             }
-            // SAVE-03: a save rolls old one-offs into months, so one record may hold several payments
-            check(records <= weeks.size() && (records > 0) == !weeks.isEmpty() && paid.compareTo(booked) == 0, w,
-                    weeks.size() + " weeks away cost "
-                    + booked + ", " + records + " training payments of " + paid);
+            // each week away is paid by its own record (booked on the day, at its cost) ...
+            java.util.Set<com.rndmodgames.futtoboru.data.ClubExpenses> used =
+                    java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+            Map<java.time.YearMonth, BigDecimal> unpaid = new HashMap<>();
+            for (com.rndmodgames.futtoboru.data.SpecialTrainingWeek wk : weeks) {
+                BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence());
+                com.rndmodgames.futtoboru.data.ClubExpenses hit = null;
+                for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
+                    if (!used.contains(e) && single(e) && e.getPeriodStart().equals(wk.getBookedOn())
+                            && e.getOtherExpenses().compareTo(cost) == 0) {
+                        hit = e;
+                        break;
+                    }
+                }
+                if (hit != null) {
+                    used.add(hit);
+                } else if (wk.getBookedOn() != null) {
+                    unpaid.merge(java.time.YearMonth.from(wk.getBookedOn()), cost, BigDecimal::add);
+                }
+            }
+            // ... or, SAVE-03, inside the month's rolled-up one-off record once a save has folded old one-offs
+            for (Map.Entry<java.time.YearMonth, BigDecimal> m : unpaid.entrySet()) {
+                BigDecimal folded = BigDecimal.ZERO;
+                for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
+                    if (!used.contains(e) && !single(e) && java.time.YearMonth.from(e.getPeriodStart()).equals(m.getKey())) {
+                        folded = folded.add(e.getOtherExpenses());
+                        used.add(e);
+                    }
+                }
+                check(folded.compareTo(m.getValue()) >= 0, w, "weeks away booked in " + m.getKey() + " cost "
+                        + m.getValue() + " but the books hold " + folded + " of rolled-up one-off payments");
+            }
+            // MED-01: every other one-off "other" payment is a bone-setter's fee, matched by its treatment while the
+            // treatment is still kept (Treatments.KEEP_DAYS); no week away paid with no week booked
+            for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
+                if (used.contains(e) || !single(e) || today == null
+                        || e.getPeriodStart().isBefore(today.minusDays(TREATMENT_KEEP_DAYS))) {
+                    continue;
+                }
+                boolean fee = false;
+                for (com.rndmodgames.futtoboru.data.Treatment cure : game.getTreatments()) {
+                    if (c.getId().equals(cure.getClubId()) && e.getPeriodStart().equals(cure.getChosenOn())
+                            && cure.getCost() != null && cure.getCost().compareTo(e.getOtherExpenses()) == 0) {
+                        fee = true;
+                        break;
+                    }
+                }
+                check(fee, w, weeks.size() + " weeks away cost " + booked + ", an unexplained one-off payment of "
+                        + e.getOtherExpenses() + " on " + e.getPeriodStart());
+            }
         }
+    }
+
+    /** Treatments.KEEP_DAYS: a settled treatment is kept this long, so its fee can be matched to the books. */
+    private static final int TREATMENT_KEEP_DAYS = 120;
+
+    /** True for a one-off record as booked (not rolled into a month by a save). */
+    private static boolean single(com.rndmodgames.futtoboru.data.ClubExpenses e) {
+        return e.getPeriodStart() != null && e.getPeriodStart().equals(e.getPeriodEnd());
     }
 
     /** CON-01: the league-average condition must sit in this band once the first month has passed. */
