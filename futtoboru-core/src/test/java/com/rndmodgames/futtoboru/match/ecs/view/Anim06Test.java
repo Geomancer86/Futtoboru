@@ -78,6 +78,7 @@ class Anim06Test {
             }
         } finally {
             atlas.dispose();
+            NoGl.uninstall();
         }
     }
 
