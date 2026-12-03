@@ -9,5 +9,49 @@
       "https://en.wikipedia.org/wiki/Football_League_Second_Division"
     ],
     "notes": "SJ-91: the Second Division of 12 clubs from 1892-93 (docs/design/LEAGUE_1892.md, LG-1892a); the First Division stays `football-league`. Staged so the 1892-93 season.json edition resolves; core from 16 Dec (D42). Re-election, test-match and level fields follow in LG-1892a."
+  },
+  {
+    "id": "lancashire-combination",
+    "name": "Lancashire Combination",
+    "longName": "The Lancashire Combination",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Combination",
+      "https://rsssf.org/tablese/englancacombhist.html",
+      "https://fchd.info/lghist/lancom.htm"
+    ],
+    "notes": "RES-03a. Founded 1891-92 in north-west England; first-team and reserve sides mixed. One round home and away (RSSSF: 14 matches a club 1891-92, 20 in 1892-93). Reserve sides of League clubs from the first season: Blackburn Rovers, Bolton Wanderers, Preston North End (1891-92), plus Darwen, Newton Heath, Ardwick in 1892-93. Blackburn Rovers II champions both seasons."
+  },
+  {
+    "id": "the-combination",
+    "name": "The Combination",
+    "longName": "The Combination (north-west England and north Wales)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Combination",
+      "https://rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "RES-03a. Not the 1888-89 Combination of excluded clubs (wound up 5 Apr 1889, no champion). Second incarnation founded 1890 by 12 clubs. From 1891-92 it holds the second elevens of Everton (champions 1891-92 and 1892-93) and Stoke (Stoke Swifts)."
+  },
+  {
+    "id": "north-east-lancashire-league",
+    "name": "North-east Lancashire League",
+    "longName": "The North-east Lancashire League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+    ],
+    "notes": "RES-03a. Founded 2 May 1889 at the Bridge Inn, Accrington with 12 clubs; no League reserve sides in 1889-90. Reserve sides of League clubs allowed from 1890-91 (Accrington, Blackburn Rovers, Burnley Swifts, Darwen); reserve sides won 1890-91 to 1893-94. Wikipedia membership by season is reconstructed from a change table (unverified); full tables are on fchd.info (not read)."
+  },
+  {
+    "id": "birmingham-district-league",
+    "name": "Birmingham & District League",
+    "longName": "The Birmingham & District League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://fchd.info/lghist/wmid.htm",
+      "https://en.wikipedia.org/wiki/West_Midlands_(Regional)_League"
+    ],
+    "notes": "RES-03a. Formed 1889 with 12 clubs; the first three seasons were not completed. 1892-93 champions Wolverhampton Wanderers reserves (fchd.info only). Which other League clubs entered a second eleven is not found (placeholder)."
   }
 ]
