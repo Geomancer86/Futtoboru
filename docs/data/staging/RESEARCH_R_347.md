@@ -40,3 +40,10 @@ Sassuolo, Torino, Parma, Genoa, Pisa, Freiburg (no title found for Mallorca/Sass
 1. Wikidata births for Braga, Alverca, Nacional, Feyenoord, Utrecht, Go Ahead Eagles (the same query shape, club tokens "braga", "alverca", "nacional", "feyenoord", "utrecht", "go ahead").
 2. Foreign-language wikis (pt/nl/it/es/de) by season-page title for the clubs left; en has no pages for most of them.
 3. `staging.py dedupe` after the fold: several new placeholders may equal an older `<name>-1865` placeholder of another club.
+
+## Fold (R-347, 2026-12-03)
+- `incoming/R-347/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 563 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025-26/squads.json`: 23 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2025-26/squads.json: `az-alkmaar` differs from the top-level record (top-level kept, sources/notes merged)
