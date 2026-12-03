@@ -24,21 +24,30 @@ public final class PoseCues {
     /** A short pose; {@link #anim} is the baked animation (player or keeper set), frames and fps as baked. */
     public enum Cue {
         NONE("", 0, 0), KICK("kick", 4, 10), HEADER("header", 3, 8), THROW("throwin", 2, 4),
-        THROW_READY("throwin", 1, 4), CATCH("catch", 3, 8), PUNCH("punch", 3, 10), DIVE("dive", 3, 7);
+        THROW_READY("throwin", 1, 4), CATCH("catch", 3, 8), PUNCH("punch", 3, 10), DIVE("dive", 3, 7),
+        /** ANIM-01 (appended: the replay buffer stores the ordinal): first touch, standing tackle, appeal, keeper's bounce. */
+        TRAP("trap", 3, 8), TACKLE("tackle", 4, 10), APPEAL("appeal", 3, 4, 1.0), BOUNCE("bounce", 4, 6);
 
         public final String anim;
         public final int frames;
         public final int fps;
+        /** Seconds the last frame is held after the animation ended. */
+        public final double hold;
 
         Cue(String anim, int frames, int fps) {
+            this(anim, frames, fps, 0);
+        }
+
+        Cue(String anim, int frames, int fps, double hold) {
             this.anim = anim;
             this.frames = frames;
             this.fps = fps;
+            this.hold = hold;
         }
 
         /** How long the cue plays. */
         public double seconds() {
-            return fps == 0 ? 0 : (double) frames / fps;
+            return fps == 0 ? 0 : (double) frames / fps + hold;
         }
     }
 
@@ -50,6 +59,12 @@ public final class PoseCues {
     public static final double WINDUP_REACH_M = 1.4;
     /** A man getting up plays the fall backwards for this long (s). */
     public static final double GET_UP_S = 0.5;
+    /** A ball met at least this fast (m/s) and played on with a touch is a first touch (trap). */
+    public static final double TRAP_SPEED_MPS = 5.0;
+    /** A ball taken off a man within this many ticks of his dribbling touch is a tackle (as {@code StatsDetector}). */
+    public static final long TACKLE_WINDOW_TICKS = 30;
+    /** The men of the claiming side nearest a claim who raise an arm. */
+    public static final int APPEALERS = 3;
     /** Kick cues start on the contact frame (the wind-up was shown before). */
     private static final int KICK_CONTACT_FRAME = 1;
 
@@ -59,6 +74,9 @@ public final class PoseCues {
     private long lastActionTick = -1;
     private long lastLawTick = -1;
     private int throwReady = -1;
+    private int dribbleTeam = -1;
+    private int dribbleActor = -1;
+    private long dribbleTick = Long.MIN_VALUE;
 
     public PoseCues() {
         Arrays.fill(cue, Cue.NONE);
@@ -94,6 +112,14 @@ public final class PoseCues {
      */
     public void onAction(ActionRecord r, boolean keeper, double lateral, double facing, double now) {
         Cue c = forAction(r, keeper, lateral);
+        if (!keeper && (c == Cue.NONE || c == Cue.TRAP) && tackleWon(r)) {
+            c = Cue.TACKLE;
+        }
+        if (r.outcome == ActionRecord.TOUCHED && r.intent == ActionIntent.DRIBBLE_TOUCH) {
+            dribbleTeam = r.team;
+            dribbleActor = r.actor;
+            dribbleTick = r.tick;
+        }
         if (c == Cue.NONE) {
             return;
         }
@@ -102,6 +128,14 @@ public final class PoseCues {
             h = facing + (lateral >= 0 ? Math.PI / 2 : -Math.PI / 2);
         }
         start(r.actor, c, h, now);
+    }
+
+    /** The ball was taken: an opponent played it within {@link #TACKLE_WINDOW_TICKS} of another man's dribbling touch. */
+    private boolean tackleWon(ActionRecord r) {
+        boolean played = r.outcome == ActionRecord.TOUCHED || r.outcome == ActionRecord.KICKED
+                || r.outcome == ActionRecord.BLOCKED;
+        return played && dribbleTeam >= 0 && r.team != dribbleTeam && r.actor != dribbleActor
+                && r.tick - dribbleTick >= 0 && r.tick - dribbleTick <= TACKLE_WINDOW_TICKS;
     }
 
     /** The cue of an action (pure; see {@link #onAction}). */
@@ -114,6 +148,8 @@ public final class PoseCues {
             case ActionRecord.PARRIED -> keeper ? (wide ? Cue.DIVE : Cue.PUNCH) : Cue.NONE;
             case ActionRecord.PUNCHED -> keeper ? Cue.PUNCH : Cue.NONE;
             case ActionRecord.KICKED -> longKick(r) ? Cue.KICK : Cue.NONE;
+            case ActionRecord.BOUNCED -> keeper ? Cue.BOUNCE : Cue.NONE;
+            case ActionRecord.TOUCHED -> !keeper && r.incomingSpeed >= TRAP_SPEED_MPS ? Cue.TRAP : Cue.NONE;
             default -> Cue.NONE;
         };
     }
@@ -131,8 +167,21 @@ public final class PoseCues {
         return false;
     }
 
-    /** Reads one law decision: a throw-in taken is thrown. */
+    /** The law records whose claim makes the claiming side's nearest men raise an arm to the umpire. */
+    public static boolean claim(LawRecord r) {
+        if (!r.appealed || r.appealingTeam < 0) {
+            return false;
+        }
+        return r.type == LawRecord.DISPUTED_GOAL || r.type == LawRecord.FOUL || r.type == LawRecord.OFFSIDE
+                || r.type == LawRecord.HANDBALL || r.type == LawRecord.CARRYING;
+    }
+
+    /** Reads one law decision: a throw-in taken is thrown; a rough or from-behind foul is a hack by the offender. */
     public void onLaw(LawRecord r, double now) {
+        if (r.type == LawRecord.FOUL && r.offender >= 0
+                && (r.foulKind == LawRecord.FOUL_FROM_BEHIND || r.foulKind == LawRecord.FOUL_ROUGH)) {
+            start(r.offender, Cue.TACKLE, Double.NaN, now);
+        }
         if (r.type == LawRecord.RESTART_TAKEN && r.restartType == RestartType.THROW_IN.ordinal() && r.offender >= 0) {
             start(r.offender, Cue.THROW, Double.NaN, now);
             if (throwReady == r.offender) {

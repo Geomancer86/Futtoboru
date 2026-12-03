@@ -44,8 +44,8 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 | `touchline_1x.png` | `prop/<name>/<frame>`; `rope` and `railings` are tiles (pivot at the left post) |
 | `index.json` | everything the viewer needs (below) |
 
-Player animations: idle 4, run 8, kick 4, header 3, charge 8, fall 4, injured 4, celebrate 4, throwin 2 (two
-hands from behind the head). Keeper: idle, run, kick, fall, catch 3, punch 3, throwin, celebrate. The ball is
+Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, fall 4, injured 4, celebrate 4, throwin 2 (two
+hands from behind the head). Keeper: idle, run, walk, bounce 4, kick, fall, catch 3, punch 3, throwin, celebrate. The ball is
 **not** drawn into player frames (the viewer draws the sim's ball).
 
 ## Index format (`index.json`, `format: 1`) - agreed contract for the viewer (E-21b)

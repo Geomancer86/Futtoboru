@@ -93,7 +93,8 @@ BODY = {"thigh": .43, "shin": .43, "ankle": .07, "torso": .5, "neck": .06, "head
 
 # frames per animation
 FRAMES = {"idle": 4, "run": 8, "kick": 4, "header": 3, "charge": 8, "fall": 4, "injured": 4, "celebrate": 4,
-          "throwin": 2, "catch": 3, "punch": 3, "dive": 3, "walk": 8}
+          "throwin": 2, "catch": 3, "punch": 3, "dive": 3, "walk": 8, "dribble": 8, "tackle": 4, "trap": 3,
+          "appeal": 3, "dejected": 4, "bounce": 4}
 
 
 def pose(state: str, t: float) -> dict:
@@ -201,6 +202,50 @@ def pose(state: str, t: float) -> dict:
                      legL=(0.1, 0.2), legR=(-0.1, 0.3))
         else:
             P.update(pitch=1.52, armL=(2.85, 0.1, 0.18), armR=(2.85, 0.1, 0.18), legL=(0.1, 0.1), legR=(-0.05, 0.15))
+    elif state == "dribble":  # run with the ball at the feet: shorter stride, head down, arms out for balance
+        ph = t * TAU
+
+        def leg(p):
+            return (0.55 * S(p), 0.3 + 0.95 * max(0.0, C(p)))
+        P["legL"], P["legR"] = leg(ph), leg(ph + PI)
+        P["armL"] = (-0.45 * S(ph), 0.9, 0.38)
+        P["armR"] = (0.45 * S(ph), 0.9, 0.38)
+        P["lean"] = 0.3
+    elif state == "tackle":  # 1888 standing tackle / hack: plant, stab the leg at the ball, no slide
+        k = f(4)
+        if k == 0:
+            P.update(legR=(0.5, 0.6), legL=(-0.05, 0.3), armL=(0.3, 0.4, 0.8), armR=(0.3, 0.4, 0.8), lean=0.15)
+        elif k == 1:
+            P.update(legR=(1.1, 0.2), legL=(-0.25, 0.75), armL=(0.2, 0.4, 0.9), armR=(0.4, 0.4, 0.85), lean=0.22)
+        elif k == 2:
+            P.update(legR=(1.25, 0.12), legL=(-0.3, 0.85), armL=(0.1, 0.4, 0.95), armR=(0.5, 0.4, 0.9), lean=0.28)
+        else:
+            P.update(legR=(0.5, 0.5), legL=(0.05, 0.3), armL=(0.3, 0.4, 0.7), armR=(0.3, 0.4, 0.7), lean=0.12)
+    elif state == "trap":  # first touch: the foot meets the ball and gives with it
+        k = f(3)
+        if k == 0:
+            P.update(legR=(0.95, 0.55), legL=(0.0, 0.15), armL=(0.3, 0.4, 0.65), armR=(0.3, 0.4, 0.55), lean=-0.1)
+        elif k == 1:
+            P.update(legR=(0.6, 0.95), legL=(0.0, 0.2), armL=(0.3, 0.4, 0.6), armR=(0.25, 0.4, 0.5), lean=-0.02)
+        else:
+            P.update(legR=(0.15, 0.3), legL=(0.05, 0.15), armL=(0.2, 0.3, 0.4), armR=(0.2, 0.3, 0.35), lean=0.1)
+    elif state == "appeal":  # an arm raised to the umpire (no whistle, no cards: the captains appealed)
+        k = f(3)
+        if k == 0:
+            P.update(armR=(1.9, 0.3, 0.25), lean=-0.03)
+        elif k == 1:
+            P.update(armR=(2.9, 0.12, 0.2), armL=(0.1, 0.3, 0.3), lean=-0.06)
+        else:
+            P.update(armR=(2.95, 0.05, 0.18), armL=(0.0, 1.4, 0.5), lean=-0.08)
+        P.update(legL=(0.08, 0.1), legR=(-0.08, 0.1))
+    elif state == "dejected":  # after conceding: head down, shoulders sagging, hands on the hips
+        b = S(t * TAU)
+        P.update(armL=(0.1 + 0.03 * b, 0.2, 0.14), armR=(0.1 - 0.03 * b, 0.2, 0.14), lean=0.3 + 0.02 * b,
+                 legL=(0.03, 0.06), legR=(-0.03, 0.06))
+    elif state == "bounce":  # keeper bouncing the ball before the kick-out: one hand pumps, the other holds
+        k = f(4)
+        pump = ((0.5, 0.1), (0.3, 0.1), (0.05, 0.25), (0.3, 0.1))[k]
+        P.update(armR=(pump[0], pump[1], 0.2), armL=(0.9, 1.3, 0.2), lean=0.15, legL=(0.1, 0.12), legR=(-0.1, 0.12))
     return P
 
 
