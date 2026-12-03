@@ -1,0 +1,554 @@
+{
+  "club": {
+    "cork-hibernians": {
+      "hook": "Un club de Cork nacido de la Ancient Order of Hibernians, campeón de la Liga de Irlanda en 1970-71 y desaparecido en 1977.",
+      "history": [
+        "El Cork Hibernians surgió de un equipo de la sociedad Hibernians, que jugaba como AOH en la Cork Athletic Union League, y entró en la Liga de Irlanda en 1957 en lugar del Cork Athletic. Jugó en el Mardyke y, desde 1962, en Flower Lodge, de verde y blanco.",
+        "Ganó la Liga de Irlanda en 1970-71 y la Copa de la FAI en 1971-72 y 1972-73. Se disolvió por problemas económicos justo antes de la temporada 1976-77, y el Albert Rovers ocupó su plaza en la Liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cork_Hibernians_F.C."
+      ]
+    },
+    "cork-celtic": {
+      "hook": "Un club de Cork llamado antes Evergreen United, campeón de la Liga de Irlanda en 1973-74 y desaparecido en 1980.",
+      "history": [
+        "El Cork Celtic jugó como Evergreen United hasta que cambió de nombre en 1959; su fecha de fundación se desconoce. Jugó en Turners Cross y ganó el Shield de la Liga de Irlanda en 1960-61.",
+        "Ganó la Liga de Irlanda en 1973-74. Fue expulsado de la Liga en 1979 por sus malas relaciones con la Liga y la FAI, y la pérdida del contrato de Turners Cross en 1980 puso fin al club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cork_Celtic_F.C."
+      ]
+    },
+    "omagh-town": {
+      "hook": "Un club del condado de Tyrone fundado en 1962 como Omagh Celtic, campeón de la Primera División en 1999-2000 y disuelto en 2005.",
+      "history": [
+        "El Omagh Town se fundó en agosto de 1962 como Omagh Celtic y adoptó en 1969 el nombre Omagh Town Football and Athletic Club. En 1990 se mudó a St Julian's Road y ganó la Floodlit Cup en 1991-92.",
+        "Ganó la Primera División de la Irish League en 1999-2000. Tras el descenso de 2004-05 se disolvió el 7 de junio de 2005 por problemas económicos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Omagh_Town_F.C."
+      ]
+    },
+    "deportivo-galicia": {
+      "hook": "Un club de Caracas de 1960 que ganó cuatro ligas venezolanas antes de mudarse a Maracay y convertirse en Aragua en 2002.",
+      "history": [
+        "El Deportivo Galicia se fundó en Caracas, con el 19 de septiembre de 1960 como fecha, y jugó en el Estadio Brígido Iriarte. Ganó la Primera División venezolana en 1964, 1969, 1970 y 1974 y la Copa de Venezuela cinco veces.",
+        "Tras descender al final de 2001-02, el club se trasladó a Maracay, jugó como Galicia de Aragua y se convirtió en el Aragua F.C. en enero de 2002."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Galicia"
+      ]
+    },
+    "bfc-dynamo": {
+      "hook": "El club Dynamo del Berlín Oriental, creado en 1966 y diez veces seguidas campeón de la Oberliga de la RDA entre 1979 y 1988.",
+      "history": [
+        "El BFC Dynamo se fundó el 15 de enero de 1966, cuando la sección de fútbol del SC Dynamo Berlin pasó a ser un club propio. Ganó diez títulos seguidos de la Oberliga de la RDA de 1979 a 1988 y la copa FDGB en 1988 y 1989.",
+        "En 1990 pasó a llamarse FC Berlin y recuperó el nombre antiguo el 8 de mayo de 1999. Los trámites de insolvencia duraron del 1 de noviembre de 2001 al 8 de junio de 2004, y después jugó en la Verbandsliga de Berlín; ganó la Regionalliga en 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BFC_Dynamo"
+      ]
+    },
+    "fc-erzgebirge-aue": {
+      "hook": "Un club minero de Sajonia, tres veces campeón de la Oberliga de la RDA en los años cincuenta con el nombre de Wismut.",
+      "history": [
+        "El club nació como SG Aue en 1945 y jugó como BSG Wismut Aue desde 1951; su sección de fútbol fue el SC Wismut Karl-Marx-Stadt en 1954. Ganó la Oberliga de la RDA en 1956, 1957 y 1959 y la copa FDGB en 1954-55.",
+        "Se llama FC Erzgebirge Aue desde 1993, juega en el eins Erzgebirgsstadion (15.500 espectadores) y fue subcampeón de la 3. Liga en 2010 y 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Erzgebirge_Aue"
+      ]
+    },
+    "1-fc-lokomotive-leipzig": {
+      "hook": "Un club de Leipzig que remonta sus raíces a 1893, subcampeón de la RDA en 1966-67 y finalista de la Recopa en 1987.",
+      "history": [
+        "La página sitúa el origen del club en el SC Sportbrüder Leipzig de 1893 y en el VfB Leipzig, campeón de Alemania en 1903, 1906 y 1913. Pasó a ser SC Leipzig en 1963 y 1. FC Lokomotive Leipzig el 20 de enero de 1966.",
+        "El Lok fue tres veces subcampeón de la Oberliga de la RDA, ganó cuatro veces la copa FDGB entre 1975-76 y 1986-87 y perdió la final de la Recopa de 1986-87. Rebautizado VfB Leipzig en 1991, se refundó como Lokomotive el 10 de diciembre de 2003 y juega en el Bruno-Plache-Stadion."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Lokomotive_Leipzig"
+      ]
+    },
+    "hallescher-fc": {
+      "hook": "Un club de Halle formado en 1966 como Hallescher FC Chemie, con títulos de la RDA en 1949 y 1952 en sus formas anteriores.",
+      "history": [
+        "El club se fundó el 26 de enero de 1966 como Hallescher FC Chemie, a partir del club deportivo SC Chemie Halle, y recoge los títulos anteriores de los equipos de Halle de los que desciende: la Oberliga de la RDA en 1949 y 1952 y la copa de la RDA en 1956 y 1962.",
+        "Se llama Hallescher FC desde 1990, ganó la NOFV-Oberliga Süd en 2008 y la Regionalliga Nord en 2012, y juega en el Leuna-Chemie-Stadion, con 15.057 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hallescher_FC"
+      ]
+    },
+    "fsv-zwickau": {
+      "hook": "Un club de Zwickau formado en 1912 como FC Planitz, conocido como BSG Sachsenring Zwickau en los años de la RDA.",
+      "history": [
+        "El FSV Zwickau empezó como Fußball-Club Planitz el 27 de abril de 1912 y pasó por una larga serie de nombres de equipo de empresa, entre ellos BSG Horch Zwickau y, desde 1968, BSG Sachsenring Zwickau. Ganó la Oberliga de la RDA en 1949-50 y la copa FDGB en 1962-63, 1966-67 y 1974-75.",
+        "Se llama FSV Zwickau desde 1990, ganó la Regionalliga Nordost en 2015-16 y juega en el GGZ-Arena desde 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FSV_Zwickau"
+      ]
+    },
+    "fc-rot-weiss-erfurt": {
+      "hook": "Un club de Erfurt formado en 1966, campeón de la RDA en 1954 y 1955 y liquidado en 2020.",
+      "history": [
+        "El FC Rot-Weiß Erfurt se fundó el 26 de enero de 1966 a partir del BSG Turbine Erfurt y del BSG Optima Erfurt, con raíces en un club de cricket de 1895. Con nombres anteriores, los equipos ganaron la Oberliga de la RDA en 1953-54 y 1954-55.",
+        "Jugó en el Steigerwaldstadion y ganó la copa de Turingia en varias ocasiones desde 1993-94. Cesó su actividad el 4 de febrero de 2020 por dificultades económicas, y una nueva organización empezó en la Oberliga en 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Rot-Weiss_Erfurt"
+      ]
+    },
+    "chemnitzer-fc": {
+      "hook": "El club de Chemnitz que jugó como FC Karl-Marx-Stadt, campeón de la RDA en 1967.",
+      "history": [
+        "El Chemnitzer FC hace remontar su línea al Chemnitzer SC Britannia de 1899 y se fundó como FC Karl-Marx-Stadt el 15 de enero de 1966, tras el cambio de nombre de la ciudad en 1953. Ganó la Oberliga de la RDA en 1967 y fue segundo en 1990.",
+        "Adoptó el nombre de Chemnitzer FC en 1991, jugó en la 2. Bundesliga, ganó la Regionalliga Nordost en 1999 y 2019 y juega en el eins-Stadion an der Gellertstraße."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chemnitzer_FC"
+      ]
+    },
+    "ethnikos-piraeus": {
+      "hook": "Un club del Pireo de 1923 que ganó la Copa de Grecia en 1933 y estuvo en la máxima categoría en los años sesenta.",
+      "history": [
+        "El Ethnikos Pireo se fundó el 21 de noviembre de 1923 como Keravnos Pireo y adoptó el nombre de Ethnikos en diciembre de 1924. Ganó la Copa de Grecia en 1933 y fue subcampeón del campeonato panhelénico en 1928 y 1956.",
+        "El club azul y blanco ganó la Beta Ethniki en 1991, jugó en Elliniko de 2007 a 2014 y hoy juega en el estadio Spyros Gialampidis de Tavros, con capacidad para 4.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ethnikos_Piraeus_F.C."
+      ]
+    },
+    "panachaiki": {
+      "hook": "Un club de Patras fundado en 1891, uno de los más antiguos de Grecia, de rojo y negro.",
+      "history": [
+        "El Panachaiki se fundó el 14 de junio de 1891 como Panachaikos Gymnastikos Syllogos en Patras, se llamó Morphy en 1902 y pasó a ser Panachaiki Gymnastiki Enosi en 1923. Viste de rojo y negro.",
+        "El club ganó seis veces la segunda categoría entre 1963-64 y 1986-87 y llegó a las semifinales de la Copa de Grecia en 1979 y 1997. En 2004 fue absorbido por el Patraikos; sus estadios son el Kostas Davourlis y el Pampeloponnisiako."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panachaiki_F.C."
+      ]
+    },
+    "spartak-pleven": {
+      "hook": "Un club de Pleven de 1919, tercero de la liga búlgara en 1958 y subcampeón de Copa en 1957.",
+      "history": [
+        "El Spartak Pleven se fundó el 10 de septiembre de 1919 como Skobelov, pasó a llamarse Belite Orli en 1931 y Republikanec en 1946 antes de adoptar el nombre de Spartak. Fue subcampeón de la Copa de Bulgaria en 1957 y tercero de la liga en 1958.",
+        "Su última temporada en primera fue la de 2001-02. El club se declaró en quiebra en 2009 y se refundó, y juega en el Stadion Pleven, con capacidad para 25.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OFC_Spartak_Pleven"
+      ]
+    },
+    "csm-jiul-petrosani": {
+      "hook": "Un club minero del Valle del Jiu de 1919, ganador de la Copa de Rumanía en 1973-74.",
+      "history": [
+        "El Jiul Petroșani se fundó en 1919 como CAM Petroșani y jugó con muchos nombres, entre ellos UCAS, Jiul Lupeni y Minerul, hasta quedarse en Jiul Petroșani en 1966. Fue subcampeón de la Liga I en 1924-25 y 1927-28.",
+        "Ganó la Copa de Rumanía en 1973-74 y fue subcampeón de la Copa de los Balcanes en 1977-78. El estadio original ardió en 1975; hoy el club juega en el Stadionul Petre Libardi."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CSM_Jiul_Petroșani"
+      ]
+    },
+    "cwmbran-town": {
+      "hook": "Un club del sur de Gales formado en 1951, primer campeón de la Liga de Gales en 1992-93.",
+      "history": [
+        "El Cwmbran Town se formó en 1951 al disolverse el Whiteheads AFC y se trasladó al Cwmbran Stadium en 1975. Ganó la Segunda División de la Liga galesa en 1967-68.",
+        "En 1992-93 los Crows fueron los primeros campeones de la Liga de Gales, por delante de sus vecinos del Inter Cardiff, y fueron subcampeones de la Copa de Gales en 1997, 2000 y 2003."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cwmbran_Town_F.C."
+      ]
+    },
+    "caersws": {
+      "hook": "Un club de Montgomeryshire de finales del siglo XIX, campeón de la Cymru Alliance en 1991-92 y equipo de la Liga de Gales en los noventa.",
+      "history": [
+        "El Caersws empezó como Caersws Amateurs y se llamó Caersws Football Club desde 1974, cuando dejó el estatus amateur. Ganó nueve veces la Mid Wales League y la Cymru Alliance en 1991-92.",
+        "Los Bluebirds juegan en el Recreation Ground, con capacidad para 4.000 espectadores, tienen el récord de la Montgomeryshire Cup con 31 victorias entre 1952-53 y 2024-25 y jugaron en la Cymru North en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Caersws_F.C."
+      ]
+    },
+    "porthmadog": {
+      "hook": "Un club de Gwynedd fundado en octubre de 1872, equipo de la Liga de Gales en los noventa.",
+      "history": [
+        "El Porthmadog se fundó en octubre de 1872, aunque antes se creía que fue en 1884. Ganó la Welsh Alliance en 1989-90 y entró en la Liga de Gales en 1992.",
+        "El club juega en Y Traeth, con capacidad para 3.000 espectadores, y ganó la Cymru Alliance en 2002-03 y la Copa Amateur de Gales en 1955-56 y 1956-57."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Porthmadog_F.C."
+      ]
+    },
+    "workington": {
+      "hook": "Un club de Cumbria, equipo de la Football League de 1951 a 1977, conocido como los Reds.",
+      "history": [
+        "El Workington A.F.C. actual data de 1921 y entró en la Football League en 1951 en lugar del New Brighton. Los Reds juegan en Borough Park desde 1937 y llegaron a la cuarta ronda de la FA Cup en 1933-34.",
+        "El club dejó la Liga en 1977 tras acabar último, sustituido por el Wimbledon, y más tarde ganó la North West Counties Division One en 1998-99 y los play-offs de la Northern Premier League en 2004-05."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Workington_A.F.C."
+      ]
+    },
+    "scarborough": {
+      "hook": "Un club de la costa de Yorkshire de 1879, campeón de la Conference en 1986-87 y liquidado en 2007.",
+      "history": [
+        "El Scarborough F.C. se fundó en 1879 y jugó en el Athletic Ground de Seamer Road, llamado McCain Stadium desde 1988. Ganó la FA Trophy en 1972-73, 1975-76 y 1976-77.",
+        "Los Seadogs ganaron la Football Conference en 1986-87. El club fue liquidado por el Tribunal Superior el 20 de junio de 2007, y cinco días después se creó el Scarborough Athletic, propiedad de los aficionados."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scarborough_F.C."
+      ]
+    },
+    "fc-la-chaux-de-fonds": {
+      "hook": "Un club suizo de 1894, tres veces campeón nacional entre los años cincuenta y sesenta y seis veces ganador de la Copa.",
+      "history": [
+        "El FC La Chaux-de-Fonds se fundó el 4 de julio de 1894 y juega en el Stade de la Charrière, con capacidad para 12.700 espectadores. Fue campeón de Suiza en 1953-54, 1954-55 y 1963-64.",
+        "El club ganó seis veces la Copa de Suiza entre 1947-48 y 1960-61 y jugó competiciones europeas en 1961-62 y 1964-65. Juega en la 1. Liga Classic."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_La_Chaux-de-Fonds"
+      ]
+    },
+    "kokkolan-palloveikot": {
+      "hook": "Un club de Kokkola de 1930, campeón de Finlandia en 1969 y participante en la Copa de Europa de 1970-71.",
+      "history": [
+        "El KPV, Kokkolan Palloveikot, se fundó en 1930 en Kokkola. Ganó la primera división finlandesa en 1969, lo que le llevó a la Copa de Europa de 1970-71 frente al Celtic, y se enfrentó al 1. FC Köln en la Copa de la UEFA de 1974-75.",
+        "El club fue subcampeón de la Copa de Finlandia en 1982 y 2006 y juega en el Kokkola Areena, con capacidad para 3.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kokkolan_Palloveikot"
+      ]
+    },
+    "athletic-club-bilbao": {
+      "hook": "El club de Bilbao de 1898, de rayas rojas y blancas, ganador de 24 Copas del Rey y ocho veces campeón de Liga.",
+      "history": [
+        "El Athletic Club de Bilbao fecha su fundación el 18 de julio de 1898, adoptó el nombre de Athletic Club en 1901 y absorbió al Bilbao FC en 1903. Jugó como Atlético Bilbao desde 1941 por un decreto de Franco y más tarde recuperó el nombre de Athletic.",
+        "La página cita ocho títulos de Liga, entre ellos 1930-31, 1935-36, 1942-43, 1955-56, 1982-83 y 1983-84, y 24 Copas del Rey de 1903 a 2024. Su campo es San Mamés, reconstruido en 2013 con capacidad para 53.289 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+      ]
+    },
+    "defensor-lima": {
+      "hook": "Un club del distrito limeño de Breña fundado en 1931, campeón de Perú en 1973.",
+      "history": [
+        "El Defensor Lima se fundó el 31 de julio de 1931 en el distrito limeño de Breña y tomó su nombre del Club Atlético Defensor de Uruguay. Juega de granate en la Gran Unidad Escolar Mariano Melgar.",
+        "El club ganó la Primera División de Perú en 1973 y la Segunda División en 1960 y 1988, y figura con la Copa Simón Bolívar (1974 en la ficha, 1975 en la sección de la CONMEBOL)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Defensor_Lima"
+      ]
+    },
+    "fc-villa-clara": {
+      "hook": "El equipo de la provincia de Villa Clara, creado en 1978 y catorce veces campeón de Cuba.",
+      "history": [
+        "El FC Villa Clara se fundó en 1978 y tiene su sede en Santa Clara y Zulueta, en el centro de Cuba, donde se le conoce como El Expreso del Centro. Ganó el campeonato nacional cubano en 1980, 1981, 1982, 1983 y 1986.",
+        "La página recoge catorce títulos nacionales en total, el último en 2016, y da como campo el Estadio Camilo Cienfuegos, con capacidad para 5.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Villa_Clara"
+      ]
+    },
+    "fc-pinar-del-rio": {
+      "hook": "El equipo de la provincia de Pinar del Río, creado en 1978 y subcampeón de la Copa de Campeones de la CONCACAF en 1989 y 1990.",
+      "history": [
+        "El FC Pinar del Río se fundó en 1978 y se le conoce como Los verdes. Juega en el Estadio La Bombonera, con capacidad para 5.000 espectadores.",
+        "La página recoge títulos de Clausura en 1987, 1989, 1990, 1992, 1995, 2000 y 2006, y los subcampeonatos de la Copa de Campeones de la CONCACAF de 1989 y 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Pinar_del_Río"
+      ]
+    },
+    "fc-ciudad-de-la-habana": {
+      "hook": "El equipo de la ciudad de La Habana en el campeonato nacional cubano, que juega en el Estadio Pedro Marrero.",
+      "history": [
+        "El FC Ciudad de La Habana es el equipo de la capital en el campeonato nacional cubano. La página no recoge fecha de fundación ni palmarés y cita como equipos anteriores a Ciudad La Habana e Industriales.",
+        "Juega en el Estadio Pedro Marrero, con capacidad para 20.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ciudad_de_La_Habana"
+      ]
+    },
+    "america-de-quito": {
+      "hook": "Un club de Quito de 1939 de verde y blanco, subcampeón de la Serie A en 1969 y 1971.",
+      "history": [
+        "El Club Deportivo América se fundó en Quito el 25 de noviembre de 1939 y juega de verde y blanco en el Estadio Olímpico Atahualpa, inaugurado el 25 de noviembre de 1951.",
+        "Fue subcampeón de la Serie A de Ecuador en 1969 y 1971, ganó la Copa Ganadores de Copa en 1971 y la Serie B en 1978-II, y descendió en 2019 y de nuevo el 26 de octubre de 2023."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Am%C3%A9rica"
+      ]
+    },
+    "deportes-naval": {
+      "hook": "Un club naval de Talcahuano de 1944, campeón de la Segunda División chilena en 1971 y disuelto en 1991.",
+      "history": [
+        "Deportes Naval se fundó en Talcahuano el 21 de mayo de 1944 como Asociación Naval de Foot-Ball y jugó en el Estadio El Morro, construido en 1949. Ganó ocho veces el campeonato regional de Concepción entre 1949 y 1967.",
+        "El club ganó la Segunda División en 1971 y fue subcampeón de la Copa de la República en 1983. La Armada de Chile lo desafilió del fútbol profesional el 15 de febrero de 1991 por problemas de presupuesto."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Naval_de_Talcahuano"
+      ]
+    },
+    "miami-fusion": {
+      "hook": "Un club de la MLS de 1998 a 2001 en el Lockhart Stadium, ganador del Supporters' Shield en 2001 y desaparecido en 2002.",
+      "history": [
+        "El Miami Fusion se fundó el 9 de abril de 1997 y jugó en la Major League Soccer desde 1998 en el Lockhart Stadium de Fort Lauderdale, con capacidad para 20.000 espectadores.",
+        "El Fusion ganó el Supporters' Shield en 2001 y se disolvió el 8 de enero de 2002."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Fusion"
+      ]
+    },
+    "boldklubben-frem": {
+      "hook": "Un club de cricket de Copenhague convertido en club de fútbol, seis veces campeón de Dinamarca entre 1922 y 1944.",
+      "history": [
+        "El Boldklubben Frem se fundó el 17 de julio de 1886 como Fremskridtsklubbens Cricketklub y adoptó el fútbol en 1887 como Boldklubben Frem. Juega en el Valby Idrætspark, con capacidad para 12.000 espectadores, desde 1942.",
+        "El Frem fue campeón de Dinamarca seis veces entre 1922-23 y 1943-44 y ganó la Copa danesa en 1955-56 y 1977-78. El club quebró en 1993 y 2010 y fue descendido en ambas ocasiones."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boldklubben_Frem"
+      ]
+    },
+    "mikkelin-palloilijat": {
+      "hook": "Un club de Mikkeli de 1929 conocido como los Azules, en la primera finlandesa a finales de los sesenta.",
+      "history": [
+        "El Mikkelin Palloilijat, MP, se fundó en 1929 en Mikkeli y juega en el Mikkelin Urheilupuisto, con capacidad para 7.000 espectadores. Su apodo es Siniset, los Azules.",
+        "En 1998 el MP se fusionó con el Mikkelin Kissat para formar el FC Mikkeli, y la fusión se deshizo en 2001, cuando ambos clubes volvieron a ser independientes."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mikkelin_Palloilijat"
+      ]
+    },
+    "bsg-stahl-riesa": {
+      "hook": "Un club de la acería de Riesa, en Sajonia, de la primera categoría de la RDA a finales de los sesenta.",
+      "history": [
+        "El BSG Stahl Riesa remonta su historia al SC Riesa de 1903, y el equipo de fútbol jugó como BSG Stahl en tiempos de la RDA y como FC Stahl Riesa desde 1990. Juega en la Nudelarena, con capacidad para 4.000 espectadores.",
+        "El club se declaró en quiebra en 2002 y se disolvió el 30 de junio de 2003, tras lo cual continuó el TSV Stahl Riesa; el nombre BSG Stahl Riesa volvió en marzo de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BSG_Stahl_Riesa"
+      ]
+    },
+    "fc-sachsen-leipzig": {
+      "hook": "El club de Leutzsch que jugó como BSG Chemie Leipzig en tiempos de la RDA, desaparecido en 2011.",
+      "history": [
+        "El FC Sachsen Leipzig se fundó el 1 de agosto de 1990 a partir del linaje del BSG Chemie Leipzig y, antes de él, del Britannia Leipzig de 1899. Ganó la NOFV-Oberliga en 1992-93 y 2002-03 y la copa de Sajonia cuatro veces.",
+        "Quebró por segunda vez en marzo de 2009 y desapareció el 30 de junio de 2011. De sus clubes sucesores solo sobrevive el BSG Chemie Leipzig, refundado en 1997."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Sachsen_Leipzig"
+      ]
+    },
+    "sfk-pierikos": {
+      "hook": "Un club de Katerini formado en 1961 por una fusión, subcampeón de la Copa de Grecia en 1962-63.",
+      "history": [
+        "El Pierikos se fundó el 11 de abril de 1961 en Katerini por la fusión del Megas Alexandros Katerini y el Olympos Katerinis. Ganó la Segunda División en 1961-62 y fue subcampeón de la Copa de Grecia en 1962-63.",
+        "Juega en el Estadio Municipal de Katerini, inaugurado en 1964, y volvió a ganar la Segunda División en 1974-75."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.F.K._Pierikos_(football)"
+      ]
+    },
+    "proodeftiki": {
+      "hook": "Un club de la zona del Pireo de 1927, de carmesí y blanco, campeón de la Segunda División en 1963-64.",
+      "history": [
+        "El Proodeftiki se fundó en 1927 y tiene su sede en Nikaia y Korydallos, cerca del Pireo. Viste de carmesí y blanco y usó el Gimnasio Municipal de Nikaia, terminado en 1937.",
+        "El club ganó la Segunda División en 1963-64. Descendió a la Delta Ethniki en 2007, y después continuó un equipo aficionado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Proodeftiki_F.C."
+      ]
+    },
+    "fc-kuusysi": {
+      "hook": "Un club de Lahti de 1934, cinco veces campeón de Finlandia entre 1982 y 1991 como Kuusysi.",
+      "history": [
+        "El Kuusysi empezó en 1934 como Lahden Pallo-Miehet, jugó como Upon Pallo desde 1963 y tuvo Kuusysi como nombre oficial desde 1974. Ganó el campeonato de Finlandia en 1982, 1984, 1986, 1989 y 1991 y la Copa de Finlandia en 1983 y 1987.",
+        "El primer equipo masculino se fusionó con el FC Lahti, fundado oficialmente en noviembre de 1996. El 9 de septiembre de 2024 un acuerdo con el Reipas Lahti y el FC Lahti creó un club que se llamará FC Lahti/69."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kuusysi"
+      ]
+    },
+    "naestved-if": {
+      "hook": "Un club de Selandia de 1939, de verde y blanco, subcampeón de Dinamarca en 1980 y 1988.",
+      "history": [
+        "El Næstved IF se fundó el 5 de marzo de 1939 como Næstved Idræts Forening, por fusión con el Næstved Idræts Klub. El equipo profesional pasó a ser Næstved Boldklub en 1996, y al club se le conoce como De Grønne, los Verdes.",
+        "Fue subcampeón de Dinamarca en 1980 y 1988 y subcampeón de la Copa en 1993-94. Su récord de asistencia fue de 20.315 espectadores en 1980, y juega en el TintShop Park, con capacidad para 10.000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Næstved_IF"
+      ]
+    },
+    "nk-celik-zenica": {
+      "hook": "Un club de Zenica de 1945, tres veces campeón de Bosnia a mediados de los noventa.",
+      "history": [
+        "El Čelik Zenica se fundó el 16 de junio de 1945 y juega en el Bilino Polje, inaugurado el 4 de octubre de 1972 con capacidad para 13.694 espectadores. Su apodo es Crno-crveni, los Negrirrojos.",
+        "El club ganó cuatro veces la Segunda Liga yugoslava entre 1965-66 y 1984-85 y la Primera Liga de Bosnia y Herzegovina en 1994-95, 1995-96 y 1996-97."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Čelik_Zenica"
+      ]
+    },
+    "fc-ska-rostov-on-don": {
+      "hook": "El club del ejército de Rostov del Don, fundado en 1937, subcampeón de la Liga soviética en 1966 y ganador de la Copa en 1981.",
+      "history": [
+        "El SKA Rostov del Don se fundó el 27 de agosto de 1937 como RODKA y jugó como ODO desde 1954 y como SKVO desde 1957. Ganó la Primera Liga soviética en 1958.",
+        "El equipo del ejército fue subcampeón de la Liga soviética en 1966 y ganó la Copa soviética en 1981 tras perder las finales de 1969 y 1971. Juega en el SKA SKVO Stadium, con capacidad para 27.300 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_SKA_Rostov-on-Don"
+      ]
+    },
+    "deportivo-portugues": {
+      "hook": "Un club de Caracas de 1958 que ganó cuatro ligas venezolanas y se disolvió en 1985.",
+      "history": [
+        "El Deportivo Portugués se fundó en Caracas en 1958 y jugó en el Estadio Olímpico de la UCV, con capacidad para 30.000 espectadores. Ganó la Primera División venezolana en 1958, 1960, 1962 y 1967.",
+        "El club ganó la Copa de Venezuela en 1959 y 1972 y fue subcampeón de la Copa Simón Bolívar en 1972. Se disolvió en 1985."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Portugués"
+      ]
+    },
+    "sud-america-montevideo": {
+      "hook": "Un club de Montevideo de 1914 apodado los Buzones, siete veces campeón de la Segunda División.",
+      "history": [
+        "El Sud América se fundó en Montevideo el 15 de febrero de 1914 a partir del equipo antes llamado Montevideo Helios, y juega en el Parque Carlos Ángel Fossa, con capacidad para 6.000 espectadores. Sus apodos son Buzones y Naranjitas.",
+        "El club ganó la Segunda División en 1951, 1954, 1957, 1963, 1975, 1994 y 2013, y la Divisional Intermedia en 1926."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sud_América"
+      ]
+    },
+    "deportivo-irapuato": {
+      "hook": "Un club de Guanajuato de 1911 llamado Los Azulgranas, equipo de la primera mexicana en los años sesenta.",
+      "history": [
+        "El Irapuato fecha su fundación el 15 de febrero de 1911 y pasó a ser Club Deportivo Irapuato en 1948. Juega en el Estadio Sergio León Chávez, inaugurado en 1969 como Estadio Irapuato, con capacidad para 25.000 espectadores.",
+        "La franquicia se ha vendido y trasladado varias veces desde 2001 y se refundó el 27 de marzo de 2022. Fue subcampeón de la Liga de Expansión en el Apertura 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irapuato_F.C."
+      ]
+    },
+    "sk-voest-linz": {
+      "hook": "Un club de la siderurgia de Linz de 1946, campeón de Austria en 1974 y fusionado con el LASK en 1997.",
+      "history": [
+        "El SK VÖEST Linz nació del SV Eisen und Stahl 1946 Linz y se llamó SK VÖEST desde 1949. Ganó la Bundesliga austriaca en 1974 y fue subcampeón en 1975 y 1980.",
+        "El club pasó a llamarse FC Stahl Linz en 1991 y FC Linz en 1993. Sus dificultades económicas llevaron a la fusión con el LASK en 1997, y un club refundado en 2013 figura como su sucesor oficial."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/VÖEST_Linz"
+      ]
+    },
+    "sc-eisenstadt": {
+      "hook": "Un club de Burgenland de 1907, ganador de la Copa Mitropa en 1984 y desaparecido en 2008.",
+      "history": [
+        "El SC Eisenstadt se fundó en 1907 y jugó en el Lindenstadion, con capacidad para 14.000 espectadores. Ganó la Primera Liga austriaca en 1980 y la Copa Mitropa en 1984.",
+        "El club desapareció en 2008 y se refundó en 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Eisenstadt"
+      ]
+    },
+    "szombierki-bytom": {
+      "hook": "Un club de Bytom de 1919 apodado los Verdes, campeón de Polonia en 1979-80.",
+      "history": [
+        "El Szombierki Bytom es del barrio de Szombierki, en Bytom, y data de noviembre de 1919. Juega en el Stadion Szombierek, con capacidad para 20.000 espectadores.",
+        "El club fue subcampeón de la Ekstraklasa en 1964-65 y campeón en 1979-80, lo que le llevó a la segunda ronda de la Copa de Europa 1980-81, y fue tercero en 1980-81."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Szombierki_Bytom"
+      ]
+    },
+    "kastoria": {
+      "hook": "Un club de Kastoria formado en 1963 por una fusión, ganador de la Copa de Grecia en 1979-80 y disuelto en 2021.",
+      "history": [
+        "El Kastoria se formó el 6 de agosto de 1963 cuando el Aris, el Atromitos y el Orestias se fusionaron como AGS Kastoria. Viste de rojo, amarillo y blanco y juega en el Estadio Municipal, con capacidad para 8.000 espectadores.",
+        "El club ganó la Copa de Grecia en 1979-80. Se disolvió en 2021 por problemas económicos, y el AS Kastoria 1980 aparece con ese nombre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kastoria_F.C."
+      ]
+    },
+    "fc-lokomotiva-kosice": {
+      "hook": "El club de los ferroviarios de Košice, de 1946, ganador de la Copa de Checoslovaquia en 1977 y 1979.",
+      "history": [
+        "El Lokomotíva Košice empezó en 1946 como ŠK Železničiari Košice y pasó por muchos nombres, entre ellos ZSJ Dynamo ČSD y TJ Lokomotíva VSŽ. Fue tercero en la Primera Liga checoslovaca en 1951 y 1977-78.",
+        "El club ganó la Copa de Checoslovaquia en 1977 y 1979 y la Copa de Eslovaquia en 1977, 1979 y 1985. Juega en el Estadio Lokomotíva de Čermeľ, con capacidad para 9.200 espectadores, y se retiró de la segunda liga tras 2018-19."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lokomotíva_Košice"
+      ]
+    },
+    "diyarbakirspor": {
+      "hook": "Un club de Diyarbakır formado en 1968 por una fusión, de rojo y verde.",
+      "history": [
+        "El Diyarbakırspor se formó el 24 de junio de 1968 por la fusión del Diclespor y el Yıldızspor y viste de rojo y verde. Se le apoda Diyar.",
+        "El club ganó la Primera Liga turca en 1976-77, 1980-81 y 1985-86 y llegó a las semifinales de la Copa de Turquía en 1981-82."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diyarbakırspor"
+      ]
+    },
+    "fc-chiasso": {
+      "hook": "Un club del Tesino de 1905 en la frontera italiana, segundo en la liga suiza en 1950-51.",
+      "history": [
+        "El FC Chiasso se fundó en 1905 en la localidad italófona de Chiasso y juega en el Stadio Comunale, con capacidad para 11.160 espectadores.",
+        "La página recoge el segundo puesto de 1950-51 y el tercero de la temporada siguiente. La sociedad del club se declaró en quiebra en enero de 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Chiasso"
+      ]
+    },
+    "otp-oulu": {
+      "hook": "Un club deportivo obrero de Oulu fundado en 1946, uno de los clubes que se fusionaron en el AC Oulu.",
+      "history": [
+        "El OTP, Oulun Työväen Palloilijat, se fundó en Oulu en 1946 y jugó en el Heinäpää Sports Centre. Ganó la Copa TUL en 1980, 1986, 1989 y 1991.",
+        "Se fusionó con el OLS a principios de los noventa para formar el FC Oulu y en 2002 se unió al Tervarit, el OLS y el OPS en la creación del AC Oulu."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OTP_Oulu"
+      ]
+    },
+    "fc-avenir-beggen": {
+      "hook": "Un club de la ciudad de Luxemburgo de 1915, seis veces campeón nacional entre 1969 y 1994.",
+      "history": [
+        "El Avenir Beggen se fundó el 1 de julio de 1915 como FC Daring Beggen, pasó a ser SV 1915 Beggen en 1940 y FC Avenir Beggen en 1944. Juega en el Stade rue Henri Dunant, con capacidad para 4.900 espectadores.",
+        "Los Wichtelcher ganaron seis veces la División Nacional de Luxemburgo, de 1968-69 a 1993-94, y siete veces la Copa de Luxemburgo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Avenir_Beggen"
+      ]
+    },
+    "izmirspor": {
+      "hook": "Un club de Esmirna de 1923 fundado como Altın Ay, subcampeón de Turquía en 1933.",
+      "history": [
+        "El İzmirspor se fundó en 1923 como Altın Ay, con el 9 de septiembre en la ficha y el 25 de julio en la historia, y adoptó su nombre actual el 28 de noviembre de 1930 tras una fusión con el Sakarya.",
+        "El club fue subcampeón del campeonato de Turquía en 1933 y ganó cinco veces la liga de Esmirna entre 1929-30 y 1955-56. Juega en el campo de Karabağlar Yeşilyurt, con capacidad para 1.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/İzmirspor"
+      ]
+    },
+    "conwy-united": {
+      "hook": "Un club de Conwy de 1977 conocido como los Tangerines, rebautizado Conwy Borough en 2012.",
+      "history": [
+        "El Conwy United se fundó en 1977 y jugó con ese nombre hasta junio de 2012, cuando pasó a ser Conwy Borough. Viste de naranja y juega en el Y Morfa Stadium, con capacidad para 2.500 espectadores.",
+        "El club ganó la Welsh Alliance en 1984-85, 1985-86 y 2017-18. En 2025 se anunció como Conwy Borough Swifts, y en mayo de 2026 se anunció que había vuelto a ser Conwy Borough."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conwy_United_F.C."
+      ]
+    },
+    "welshpool-town": {
+      "hook": "Un club de Montgomeryshire fundado el 28 de agosto de 1877, campeón de la Cymru Alliance en 2001-02.",
+      "history": [
+        "El Welshpool se fundó el 28 de agosto de 1877, fue Welshpool Powysland desde septiembre de 1889 y ha llevado otros nombres, entre ellos Welshpool United y Welshpool Town. Juega en el Maes y Dre Recreation Ground, con capacidad para 3.000 espectadores.",
+        "El club ganó siete veces la Mid Wales League entre 1967-68 y 1979-80 y la Cymru Alliance en 2001-02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Welshpool_Town_F.C."
+      ]
+    }
+  }
+}
