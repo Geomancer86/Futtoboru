@@ -14,6 +14,16 @@ public class AdmissionChoice implements Serializable {
     private Integer league;
     private Integer cup;
     private Integer friendly;
+    /** GATE-02: a Cup tie or holiday charges a step dearer (null: the default, yes; false: the same price). */
+    private Boolean occasionStep;
+    /** GATE-02: why an AI club last moved each price (a bundle key, {@code gate_why_*}); null before any move. */
+    private String leagueWhy;
+    private String cupWhy;
+    private String friendlyWhy;
+    /** GATE-02: the season tickets sold at the annual meeting's price: the season they hold for, how many, at what pence. */
+    private Integer ticketSeason;
+    private Integer ticketHolders;
+    private Integer ticketPence;
 
     public AdmissionChoice() {
     }
@@ -37,5 +47,54 @@ public class AdmissionChoice implements Serializable {
         } else {
             friendly = pence;
         }
+    }
+
+    /** GATE-02: does a Cup tie or holiday charge a step dearer? Yes unless the club said no. */
+    public boolean isOccasionStep() {
+        return !Boolean.FALSE.equals(occasionStep);
+    }
+
+    public void setOccasionStep(boolean on) {
+        occasionStep = on ? null : Boolean.FALSE;
+    }
+
+    /** GATE-02: the bundle key of why an AI club last moved its price for {@code matchType}, or null. */
+    public String getWhy(Integer matchType) {
+        if (matchType != null && matchType == Match.LEAGUE_MATCH) {
+            return leagueWhy;
+        }
+        if (matchType != null && matchType == Match.CUP_MATCH) {
+            return cupWhy;
+        }
+        return friendlyWhy;
+    }
+
+    public void setWhy(Integer matchType, String why) {
+        if (matchType != null && matchType == Match.LEAGUE_MATCH) {
+            leagueWhy = why;
+        } else if (matchType != null && matchType == Match.CUP_MATCH) {
+            cupWhy = why;
+        } else {
+            friendlyWhy = why;
+        }
+    }
+
+    public Integer getTicketSeason() {
+        return ticketSeason;
+    }
+
+    public int getTicketHolders() {
+        return ticketHolders != null ? ticketHolders : 0;
+    }
+
+    public Integer getTicketPence() {
+        return ticketPence;
+    }
+
+    /** GATE-02: the season tickets booked for {@code season} (the season's start year). */
+    public void setTickets(Integer season, int holders, Integer pence) {
+        this.ticketSeason = season;
+        this.ticketHolders = holders;
+        this.ticketPence = pence;
     }
 }

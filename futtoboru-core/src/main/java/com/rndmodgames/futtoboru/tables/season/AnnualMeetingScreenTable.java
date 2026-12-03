@@ -88,6 +88,7 @@ public class AnnualMeetingScreenTable extends VisTable {
         addResult(body, page);
         addQuestions(body, page);
         addNext(body, page);
+        addTickets(body, page);
         VisScrollPane scroll = UiScroll.vertical(body);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
@@ -217,6 +218,49 @@ public class AnnualMeetingScreenTable extends VisTable {
         terms.setWrap(true);
         terms.setColor(UiTheme.color(page.termsOffered ? "state.positive" : "state.negative"));
         body.add(terms).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+    }
+
+    /** GATE-02: the season-ticket line (tests find it by name). */
+    public static final String TICKETS_NAME = "agm-tickets";
+
+    /**
+     * GATE-02: next season's season tickets: the committee's price and why, how many would buy and the money booked on
+     * 1 May. Before the player answers he may move the price a step; the line is redrawn in place (the answers stay).
+     */
+    private void addTickets(VisTable body, AnnualMeetingPage page) {
+        String line = page.ticketLine();
+        if (line == null) {
+            return;
+        }
+        heading(body, "agm_tickets_heading");
+        VisTable row = new VisTable(true);
+        VisLabel text = new VisLabel(line);
+        text.setName(TICKETS_NAME);
+        text.setWrap(true);
+        if (!page.settled) {
+            row.add(ticketButton("gate_price_less", -1, text)).left();
+            row.add(ticketButton("gate_price_more", 1, text)).left();
+        }
+        row.add(text).left().growX().minWidth(UiTheme.space("none"));
+        body.add(row).left().width(UiTheme.size("text.wrap")).row();
+    }
+
+    private VisTextButton ticketButton(String key, int direction, VisLabel line) {
+        VisTextButton b = new VisTextButton(text(key));
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                SaveGame save = game.getSession().getGame();
+                if (com.rndmodgames.futtoboru.engine.finances.SeasonTickets.step(AnnualMeeting.latestOf(save, club),
+                        direction)) {
+                    AnnualMeetingPage now = AnnualMeetingPage.of(save, club);
+                    if (now != null && now.ticketLine() != null) {
+                        line.setText(now.ticketLine());
+                    }
+                }
+            }
+        });
+        return b;
     }
 
     private VisTextButton accept;

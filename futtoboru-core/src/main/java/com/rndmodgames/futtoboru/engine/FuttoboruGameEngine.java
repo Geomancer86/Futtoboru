@@ -973,6 +973,9 @@ public class FuttoboruGameEngine {
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // GRD-02: a watch on the gate is paid on the 1st; AI clubs change or watch their gatemen on the 8th
+        step("gatemen", () -> com.rndmodgames.futtoboru.engine.grounds.GateLeakage.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
         step("discipline", () -> com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));

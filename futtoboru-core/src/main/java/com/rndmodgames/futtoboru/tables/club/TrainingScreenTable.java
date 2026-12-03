@@ -107,6 +107,7 @@ public class TrainingScreenTable extends VisTable {
         row(body, text("training_squad_condition"), text(Training.conditionKey(condition)),
                 PerceptionStars.onScale(condition, Training.CONDITION_STAR_CUTS));
         trainerPost(body, current, club);
+        market(body, current);
 
         plan(body, club, training, rules, year);
         weekAway(body, current, club, rules);
@@ -298,6 +299,10 @@ public class TrainingScreenTable extends VisTable {
             }
             VisTable line = new VisTable(true);
             String words = TrainerHiring.describe(current, man, search.getAsks().get(i));
+            String poach = TrainerHiring.poachNote(current, search, id);
+            if (poach != null) {
+                words = words + " " + poach; // TRN-02: another club's trainer, who would leave it
+            }
             if (search.getVoted().contains(id)) {
                 words = words + " " + text("training_trainer_voted_down_mark");
             }
@@ -327,6 +332,26 @@ public class TrainingScreenTable extends VisTable {
                     man != null ? (man.getName() + " " + man.getLastname()).trim() : "?",
                     GameFormat.mediumDate(search.getStartsOn().toLocalDate()),
                     Money.format(Shortlists.pounds(search.getEngagedPence()))));
+        }
+    }
+
+    /** TRN-02: the trainers out of work whom a club let go, each with the club, the day and the reason. */
+    private void market(VisTable body, SaveGame current) {
+        section(body, text("training_trainer_market"));
+        java.util.List<TrainerHiring.MarketMan> men = TrainerHiring.market(current, TrainerHiring.MARKET_LINES);
+        if (men.isEmpty()) {
+            wrap(body, text("training_trainer_market_none"));
+            return;
+        }
+        for (TrainerHiring.MarketMan m : men) {
+            VisTable line = new VisTable(true);
+            VisLabel label = new VisLabel(TrainerHiring.marketLine(m));
+            label.setWrap(true);
+            line.add(label).left().width(UiTheme.size("text.wrap"));
+            // STARS-02 (D46): known by hearsay, as an applicant is
+            line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(m.man())))).left();
+            body.add(line).colspan(4).left();
+            body.row();
         }
     }
 

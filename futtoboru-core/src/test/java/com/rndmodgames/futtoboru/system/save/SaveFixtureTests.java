@@ -93,7 +93,10 @@ class SaveFixtureTests {
         Club club = game.getCurrentClub();
         assertSame(club, DatabaseLoader.getInstance().getClubByDataId("preston-north-end"));
         assertEquals(0, new BigDecimal("-87.23666660454").compareTo(club.getClubBalance()), "balance " + club.getClubBalance());
-        assertEquals(96, game.getAllMessages().size(), "inbox");
+        // E06-FLIP (D53 C-6): the 96 letters of the file, plus the one saying the club's matches now use the ECS engine
+        assertEquals(97, game.getAllMessages().size(), "inbox");
+        assertEquals(com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.idFor(game), "an older career plays on ECS");
 
         TeamSheet sheet = club.getTeamSheet();
         assertNotNull(sheet, "the standing team sheet");

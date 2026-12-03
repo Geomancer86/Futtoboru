@@ -26,16 +26,16 @@ class WorldOptionsTests {
     @Test
     void defaultsAreNotBadgedAndOthersAre() {
         SaveGame game = new SaveGame();
-        WorldOptions.record(game, season(1888), "instant");
+        WorldOptions.record(game, season(1888), "ecs"); // E06-FLIP: the ECS engine is the default (D53)
         assertEquals("1888", game.getWorld().get(WorldOptions.START_SEASON));
-        assertEquals("instant", game.getWorld().get(WorldOptions.MATCH_ENGINE));
+        assertEquals("ecs", game.getWorld().get(WorldOptions.MATCH_ENGINE));
         assertTrue(WorldOptions.nonDefault(game).isEmpty());
         assertFalse(WorldOptions.nonDefaultSeason(season(1888)));
 
         SaveGame other = new SaveGame();
-        WorldOptions.record(other, season(1890), "ecs");
+        WorldOptions.record(other, season(1890), "instant");
         assertEquals("1890", WorldOptions.nonDefault(other).get(WorldOptions.START_SEASON));
-        assertEquals("ecs", WorldOptions.nonDefault(other).get(WorldOptions.MATCH_ENGINE));
+        assertEquals("instant", WorldOptions.nonDefault(other).get(WorldOptions.MATCH_ENGINE), "the legacy mode");
         assertTrue(WorldOptions.nonDefaultSeason(season(1890)));
     }
 

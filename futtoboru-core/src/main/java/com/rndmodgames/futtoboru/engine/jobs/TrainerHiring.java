@@ -2,6 +2,8 @@ package com.rndmodgames.futtoboru.engine.jobs;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.time.Month;
+import java.time.MonthDay;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
@@ -22,11 +24,15 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -41,7 +47,12 @@ import com.rndmodgames.localization.LanguageModLoader;
  * club's committee takes the best man it will pay for, the day they arrive.</li>
  * </ol>
  * An AI club changes its trainer by the same calls ({@link #daily}); a dismissed man is on the market for any club's
- * advert. A club that does not fill the post by the deadline has a man appointed for it ({@code StaffRoles.ensure}),
+ * advert. TRN-02: an AI club's committee reviews its trainer once a year, the day after the season ends
+ * ({@link #REVIEW_DAY}): a poor season (the bottom third of its table) or a man it judges weak (one or two stars,
+ * {@link #WEAK_STARS}) may cost him the post. Any club's advert may also draw a capable man from a smaller club
+ * (a lower wage band): engaged, he gives his own club a week's notice and leaves it for the bigger one, which then
+ * changes its trainer by the same path. The player reads a line in the inbox when a rival changes its trainer, and
+ * the Training page lists the men out of work with the reason they lost their post. A club that does not fill the post by the deadline has a man appointed for it ({@code StaffRoles.ensure}),
  * so the post is never empty for long and nobody waits on this.
  *
  * <p>Wage (D30): the bands are placeholders, {@value #ASK_MIN_PENCE} to {@code ASK_MIN + ASK_SPAN} pence a week by
@@ -71,8 +82,24 @@ public final class TrainerHiring {
     /** Everton's trainer: 79 pounds a year, 365 pence a week (sourced, see the class comment). */
     public static final int EVERTON_PENCE = 365;
     static final String EVERTON = "everton";
-    /** The chance an AI club's committee dismisses its trainer on a day: about once in three and a half years. */
-    static final double AI_TURNOVER_PER_DAY = 0.0008;
+    public static final String MSG_RIVAL = "TRAINER_RIVAL_NEWS";
+    public static final String MSG_LEFT = "TRAINER_LEFT";
+    /** TRN-02: the day an AI club's committee reviews its trainer: the day after the season ends (30 April). */
+    static final MonthDay REVIEW_DAY = MonthDay.of(Month.MAY, 1);
+    /** TRN-02: the chance of notice after a poor season, for a weak man, for both (placeholders, D30). */
+    static final double POOR_SEASON_CHANCE = 0.4;
+    static final double WEAK_CHANCE = 0.3;
+    static final double POOR_AND_WEAK_CHANCE = 0.8;
+    /** TRN-02: a man of this many stars or fewer is weak in his committee's eyes (one or two, "a raw hand"). */
+    static final int WEAK_STARS = 2;
+    /** TRN-02: the chance an advert draws a capable man from a smaller club (placeholder, D30). */
+    static final double POACH_CHANCE = 0.35;
+    /** TRN-02: the least skill of a man worth drawing from another club (a capable trainer, four stars). */
+    static final int POACH_MIN_SKILL = 14;
+    /** TRN-02: what he asks over his usual wage to leave his club (placeholder, D30). */
+    static final double POACH_PREMIUM = 1.2;
+    /** TRN-02: the men out of work the Training page lists. */
+    public static final int MARKET_LINES = 6;
     /** Wages are asked in sixpences. */
     private static final int SIXPENCE = 6;
 
@@ -118,6 +145,11 @@ public final class TrainerHiring {
      * @return the search, or null when there is no trainer to dismiss or a search is already open
      */
     public static TrainerSearch dismiss(SaveGame game, Club club, LocalDateTime today) {
+        return dismiss(game, club, today, TrainerSearch.REASON_COMMITTEE);
+    }
+
+    /** TRN-02: {@link #dismiss} with the reason the market will give for it. */
+    public static TrainerSearch dismiss(SaveGame game, Club club, LocalDateTime today, String reason) {
         if (!canDismiss(game, club) || today == null) {
             return null;
         }
@@ -126,8 +158,12 @@ public final class TrainerHiring {
         s.setNoticeEnds(today.plusDays(NOTICE_DAYS));
         s.setOutgoing(trainer.getId());
         s.setDismissedId(trainer.getId());
+        s.setReason(reason);
         game.getTrainerSearches().add(s);
-        Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its trainer notice");
+        Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its trainer notice (" + reason + ")");
+        if (club != game.getCurrentClub()) {
+            news(game, today, "trainer_rival_dismissed", club.getName(), fullName(trainer), reasonText(game, s));
+        }
         return s;
     }
 
@@ -176,7 +212,8 @@ public final class TrainerHiring {
             return new Outcome(Result.NO_SEARCH, null);
         }
         Person man = personById(game, personId);
-        if (man == null || man.getCurrentClubId() != null || s.getVoted().contains(personId)) {
+        boolean poach = personId.equals(s.getPoached()) && poachable(game, s, man);
+        if (man == null || (man.getCurrentClubId() != null && !poach) || s.getVoted().contains(personId)) {
             return new Outcome(Result.NOT_AVAILABLE, null);
         }
         int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
@@ -187,7 +224,12 @@ public final class TrainerHiring {
             s.getVoted().add(personId);
             return new Outcome(Result.VOTED_DOWN, vote);
         }
-        s.engage(personId, ask, s.getOutgoing() != null ? s.getNoticeEnds() : today);
+        LocalDateTime starts = s.getOutgoing() != null ? s.getNoticeEnds() : today;
+        if (poach) { // TRN-02: he gives his own club a week's notice and comes when it ends
+            LocalDateTime free = leaves(game, game.getClubById(s.getPoachedFrom()), man, club, today);
+            starts = free.isAfter(starts) ? free : starts;
+        }
+        s.engage(personId, ask, starts);
         man.setCurrentClubId(club.getId()); // he is taken: no other advert has him
         step(game, club, s, today, null);
         return new Outcome(Result.ENGAGED, vote);
@@ -208,14 +250,56 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && StaffRoles.trainerOf(game, club) != null
-                    && root.fork("trn:turnover:" + keyOf(club) + ":" + today.toLocalDate())
-                            .nextDouble() < AI_TURNOVER_PER_DAY
-                    && CandidateSources.canAfford(club, ADVERT_PENCE)) {
-                dismiss(game, club, today);
-                advertise(game, club, today);
+            } else if (club != mine && REVIEW_DAY.equals(MonthDay.from(today))
+                    && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, ADVERT_PENCE)) {
+                String reason = review(game, club, today, root);
+                if (reason != null) {
+                    dismiss(game, club, today, reason);
+                    advertise(game, club, today);
+                }
             }
         }
+    }
+
+    /**
+     * TRN-02: an AI club's committee reviews its trainer after the season: a poor season, a man it judges weak, or
+     * both, give it a chance to give him notice ({@code fork("trn:review:<club>:<year>")}).
+     *
+     * @return the reason for notice, or null when the committee keeps him
+     */
+    static String review(SaveGame game, Club club, LocalDateTime today, RandomSource root) {
+        Person trainer = StaffRoles.trainerOf(game, club);
+        if (trainer == null) {
+            return null;
+        }
+        boolean poor = poorSeason(game, club);
+        boolean weak = judgedWeak(trainer);
+        double chance = poor && weak ? POOR_AND_WEAK_CHANCE : poor ? POOR_SEASON_CHANCE : weak ? WEAK_CHANCE : 0;
+        if (chance <= 0 || root.fork("trn:review:" + keyOf(club) + ":" + today.getYear()).nextDouble() >= chance) {
+            return null;
+        }
+        return poor ? TrainerSearch.REASON_POOR_SEASON : TrainerSearch.REASON_WEAK;
+    }
+
+    /** @return true when the club played in a league this season and stands in the bottom third of its table */
+    static boolean poorSeason(SaveGame game, Club club) {
+        com.rndmodgames.futtoboru.data.League league = Leagues.of(game, club);
+        if (league == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() <= 0) {
+            return false;
+        }
+        List<Club> table = new LeagueStandingsManager().calculateStandings(league);
+        int size = table.size();
+        for (int i = 0; i < size; i++) {
+            if (club.getId().equals(table.get(i).getId())) {
+                return i + 1 > size - size / 3;
+            }
+        }
+        return false;
+    }
+
+    /** @return true when the committee, who see him at work every week, give the man {@link #WEAK_STARS} or fewer */
+    static boolean judgedWeak(Person trainer) {
+        return PerceptionStars.band(skillOf(trainer), Training.TRAINER_STAR_CUTS) <= WEAK_STARS;
     }
 
     private static void step(SaveGame game, Club club, TrainerSearch s, LocalDateTime today, RandomSource root) {
@@ -230,9 +314,11 @@ public final class TrainerHiring {
         Long trainerId = trainerPost().getId();
         if (s.getOutgoing() != null && s.getNoticeEnds() != null && !today.isBefore(s.getNoticeEnds())) {
             Person out = personById(game, s.getOutgoing());
-            club.setStaffId(trainerId, null);
-            if (out != null) {
-                out.setCurrentClubId(null);
+            if (s.getOutgoing().equals(club.getStaffId(trainerId))) {
+                club.setStaffId(trainerId, null);
+            }
+            if (out != null && club.getId().equals(out.getCurrentClubId())) {
+                out.setCurrentClubId(null); // a man who left for another club is that club's now
             }
             game.getTrainerWages().remove(String.valueOf(club.getId()));
             s.setOutgoing(null);
@@ -247,6 +333,10 @@ public final class TrainerHiring {
                 s.setStatus(TrainerSearch.FILLED);
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
                         + man.getLastname() + " as trainer");
+                if (club != game.getCurrentClub()) {
+                    news(game, today, "trainer_rival_engaged", club.getName(), fullName(man),
+                            LanguageModLoader.getValue(skillKey(man)));
+                }
                 return;
             }
             s.setStatus(TrainerSearch.CLOSED);
@@ -285,7 +375,73 @@ public final class TrainerHiring {
             s.getApplicants().add(man.getId());
             s.getAsks().add(askOf(club, man));
         }
+        Club from = poachTarget(game, club, s);
+        if (from != null && root.fork("trn:poach:" + keyOf(club) + ":" + today.toLocalDate()).nextDouble() < POACH_CHANCE) {
+            Person man = StaffRoles.trainerOf(game, from);
+            s.getApplicants().add(man.getId());
+            s.getAsks().add(Math.max(SIXPENCE, (int) Math.round(askOf(club, man) * POACH_PREMIUM / SIXPENCE) * SIXPENCE));
+            s.setPoached(man.getId(), from.getId());
+        }
         s.setApplicantsIn(true);
+    }
+
+    /**
+     * TRN-02: the smaller club (a lower wage band, no search of its own) whose capable trainer would answer this
+     * club's advert: the best such man (ties by id), or null.
+     */
+    static Club poachTarget(SaveGame game, Club club, TrainerSearch s) {
+        BigDecimal band = Committee.bandWeekly(club);
+        Club best = null;
+        int bestSkill = -1;
+        long bestId = Long.MAX_VALUE;
+        for (Club other : ContractManager.uniqueClubs(game)) {
+            if (other == club || other.getId() == null || Committee.bandWeekly(other).compareTo(band) >= 0
+                    || searchOf(game, other) != null) {
+                continue;
+            }
+            Person man = StaffRoles.trainerOf(game, other);
+            if (man == null || man.getId() == null || s.getApplicants().contains(man.getId())
+                    || hasDismissed(game, club, man.getId())) {
+                continue;
+            }
+            int skill = skillOf(man);
+            if (skill >= POACH_MIN_SKILL && (skill > bestSkill || (skill == bestSkill && man.getId() < bestId))) {
+                best = other;
+                bestSkill = skill;
+                bestId = man.getId();
+            }
+        }
+        return best;
+    }
+
+    /** @return true while the drawn man is still his club's trainer and that club has not opened a search itself */
+    private static boolean poachable(SaveGame game, TrainerSearch s, Person man) {
+        Club from = s.getPoachedFrom() != null ? game.getClubById(s.getPoachedFrom()) : null;
+        return man != null && from != null && StaffRoles.trainerOf(game, from) == man && searchOf(game, from) == null;
+    }
+
+    /**
+     * TRN-02: the man gives his club a week's notice and leaves it for a bigger one; his old club changes its trainer
+     * by the same path (an AI club advertises at once, the player reads a letter).
+     *
+     * @return the day he is free
+     */
+    private static LocalDateTime leaves(SaveGame game, Club from, Person man, Club to, LocalDateTime today) {
+        LocalDateTime free = today.plusDays(NOTICE_DAYS);
+        TrainerSearch s = new TrainerSearch(from.getId(), today, today.plusDays(NOTICE_DAYS + SEARCH_DAYS));
+        s.setNoticeEnds(free);
+        s.setOutgoing(man.getId());
+        s.setReason(TrainerSearch.REASON_LEFT);
+        s.setLeftFor(to.getId());
+        game.getTrainerSearches().add(s);
+        Log.info(Log.ENGINE_JOBS, "TrainerHiring", fullName(man) + " leaves " + from.getName() + " for " + to.getName());
+        if (from == game.getCurrentClub()) {
+            leftLetter(game, from, man, to, today, free);
+        } else {
+            advertise(game, from, today);
+            news(game, today, "trainer_rival_left", from.getName(), fullName(man), to.getName());
+        }
+        return free;
     }
 
     /** A man's skill as a share (0 to 1): his physical skill mostly, his technical a little. */
@@ -349,6 +505,76 @@ public final class TrainerHiring {
                 LanguageModLoader.getValue(skillKey(man)), bias, Money.format(wage(askPence)));
     }
 
+    /** TRN-02: the reason the search opened, in words ("after a poor season"). */
+    public static String reasonText(SaveGame game, TrainerSearch s) {
+        if (TrainerSearch.REASON_LEFT.equals(s.getReason())) {
+            Club to = s.getLeftFor() != null ? game.getClubById(s.getLeftFor()) : null;
+            return LanguageModLoader.format("trainer_reason_left", to != null ? to.getName() : "?");
+        }
+        switch (s.getReason()) {
+        case TrainerSearch.REASON_POOR_SEASON:
+            return LanguageModLoader.getValue("trainer_reason_poor_season");
+        case TrainerSearch.REASON_WEAK:
+            return LanguageModLoader.getValue("trainer_reason_weak");
+        default:
+            return LanguageModLoader.getValue("trainer_reason_committee");
+        }
+    }
+
+    /** TRN-02: a man on the market, the club that let him go, when, and why. */
+    public record MarketMan(Person man, Club club, LocalDateTime when, String why) {
+    }
+
+    /**
+     * TRN-02: the trainers out of work whom a club dismissed, the latest first (at most {@code max}), each with the
+     * club, the day and the reason: the market any club's advert draws on.
+     */
+    public static List<MarketMan> market(SaveGame game, int max) {
+        List<MarketMan> out = new ArrayList<>();
+        if (game == null) {
+            return out;
+        }
+        List<TrainerSearch> all = new ArrayList<>(game.getTrainerSearches());
+        java.util.Collections.reverse(all);
+        java.util.Set<Long> seen = new java.util.HashSet<>();
+        for (TrainerSearch s : all) {
+            if (out.size() >= max) {
+                break;
+            }
+            Long id = s != null ? s.getDismissedId() : null;
+            if (id == null || !seen.add(id) || id.equals(s.getOutgoing())) {
+                continue; // none, listed already, or still serving his notice
+            }
+            Person man = personById(game, id);
+            if (man == null || man.getCurrentClubId() != null) {
+                continue;
+            }
+            out.add(new MarketMan(man, game.getClubById(s.getClub()), s.getOpened(), reasonText(game, s)));
+        }
+        return out;
+    }
+
+    /** TRN-02: the market line: "Name: a capable trainer; let go by Stoke on 1 May 1889, after a poor season." */
+    public static String marketLine(MarketMan m) {
+        return LanguageModLoader.format("trainer_market_line", fullName(m.man()),
+                LanguageModLoader.getValue(skillKey(m.man())), m.club() != null ? m.club().getName() : "?",
+                m.when() != null ? GameFormat.mediumDate(m.when().toLocalDate()) : "?", m.why());
+    }
+
+    /** TRN-02: the applicant who is another club's trainer, in words, or null for any other man. */
+    public static String poachNote(SaveGame game, TrainerSearch s, Long personId) {
+        if (personId == null || !personId.equals(s.getPoached())) {
+            return null;
+        }
+        Club from = s.getPoachedFrom() != null ? game.getClubById(s.getPoachedFrom()) : null;
+        return LanguageModLoader.format("trainer_poach_note", from != null ? from.getName() : "?");
+    }
+
+    static String fullName(Person man) {
+        return ((man.getName() != null ? man.getName() : "") + " " + (man.getLastname() != null ? man.getLastname() : ""))
+                .trim();
+    }
+
     private static String biasKey(String bias) {
         if (bias == null) {
             return "trainer_bias_none";
@@ -382,6 +608,10 @@ public final class TrainerHiring {
             Person p = personById(game, s.getApplicants().get(i));
             if (p != null) {
                 lines.append("\n").append(describe(game, p, s.getAsks().get(i)));
+                String note = poachNote(game, s, p.getId());
+                if (note != null) {
+                    lines.append(" ").append(note);
+                }
             }
         }
         Message m = new Message();
@@ -399,6 +629,41 @@ public final class TrainerHiring {
         ReplyMarks.mark(m, s.getCloses() != null ? s.getCloses().toLocalDate() : now.toLocalDate().plusDays(SEARCH_DAYS));
         game.getAllMessages().add(m);
         s.setLetter(m.getId());
+    }
+
+    /** TRN-02: the player's trainer leaves for a bigger club: a letter, the post to fill from the Training page. */
+    private static void leftLetter(SaveGame game, Club club, Person man, Club to, LocalDateTime now, LocalDateTime free) {
+        Message m = message(game, MSG_LEFT, MessagePriority.NORMAL, now);
+        m.setTitle(LanguageModLoader.getValue("trainer_left_title"));
+        m.setPlainTextMessage(LanguageModLoader.format("trainer_left_body", club.getName(), fullName(man), to.getName(),
+                GameFormat.mediumDate(free.toLocalDate())));
+        m.setActionData(club.getId());
+        m.setActionScreen(GameScreenId.TRAINING);
+        game.getAllMessages().add(m);
+    }
+
+    /** TRN-02: a line in the player's inbox when a rival changes its trainer (no reply wanted). */
+    private static void news(SaveGame game, LocalDateTime now, String key, Object... args) {
+        if (game.getCurrentClub() == null) {
+            return;
+        }
+        Message m = message(game, MSG_RIVAL, MessagePriority.LOW, now);
+        m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
+        m.setPlainTextMessage(LanguageModLoader.format(key, args));
+        m.setActionScreen(GameScreenId.TRAINING);
+        game.getAllMessages().add(m);
+    }
+
+    private static Message message(SaveGame game, String type, MessagePriority priority, LocalDateTime now) {
+        Message m = new Message();
+        m.setId(game.getIdAllocator().nextId());
+        m.setCategory(MessageCategory.JOB);
+        m.setMessageType(type);
+        m.setPriority(priority);
+        m.setMessageTime(now);
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
     }
 
     /** BUG-01: the applicants' letter is answered once the post is filled or the search is over (or he reads none). */

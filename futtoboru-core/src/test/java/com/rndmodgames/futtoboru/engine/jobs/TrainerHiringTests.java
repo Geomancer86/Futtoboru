@@ -144,6 +144,14 @@ class TrainerHiringTests extends BaseTest {
     @Test
     void anAiClubChangesItsTrainerByTheSamePathAndThePostIsNeverLeftEmpty() {
         int changes = 0;
+        // TRN-02: the committees review their men after the season; weak men are the ones at risk
+        for (Club c : ContractManager.uniqueClubs(game)) {
+            Person man = StaffRoles.trainerOf(game, c);
+            if (c != mine && man != null) {
+                man.setJudgement(new com.rndmodgames.futtoboru.data.StaffJudgement(4, 4, 4, 4, null,
+                        new java.util.ArrayList<>()));
+            }
+        }
         passDays(400);
         for (TrainerSearch s : game.getTrainerSearches()) {
             if (!mine.getId().equals(s.getClub())) {
