@@ -65,8 +65,15 @@ public final class IndexActorSprites implements ActorSprites {
 
     /** What an actor is doing, as far as the pictures go. */
     public enum Motion {
-        IDLE, RUN, CHARGE, WALK, FALL, INJURED, CELEBRATE
+        IDLE, RUN, CHARGE, WALK, DRIBBLE, FALL, INJURED, CELEBRATE
     }
+
+    /** ANIM-01: a man walks below this speed ({@link #WALK_MAX_MPS}), and keeps walking until {@link #WALK_LEAVE_MPS}. */
+    public static final double WALK_MAX_MPS = 1.8;
+    public static final double WALK_LEAVE_MPS = 2.4;
+    /** ANIM-01: a runner with the ball this close (m) and no higher than {@link #DRIBBLE_MAX_Z_M} is dribbling. */
+    public static final double DRIBBLE_REACH_M = 1.0;
+    public static final double DRIBBLE_MAX_Z_M = 0.6;
 
     static final String[] OFFICIALS = { "referee", "umpire-a", "umpire-b" };
     static final String[] BALL_WETNESS = { "dry", "damp", "soaked", "muddy" };
@@ -95,6 +102,13 @@ public final class IndexActorSprites implements ActorSprites {
     private boolean[] wasDown = new boolean[64];
     private int[] lastDir = filled(64, -1);
     private boolean[] facingMove = new boolean[64];
+    private boolean[] walking = new boolean[64];
+    /** ANIM-01 (E-21j-FIX leftover): the facing state kept apart while a replay plays, restored when it ends. */
+    private boolean inReplay;
+    private int[] savedDir;
+    private boolean[] savedFacing;
+    private boolean[] savedWalking;
+    private double[] savedPhase;
     private double[] upSince = negativeInfinity(64); // never stood up yet: no get-up pose at kick-off
     private double ballPhase;
 
@@ -216,6 +230,32 @@ public final class IndexActorSprites implements ActorSprites {
         frameSeconds = view.paused() ? 0 : view.frameSeconds();
         paused = view.paused();
         wetness = view.wetness();
+        replay(view.replaying());
+    }
+
+    /**
+     * A replay draws recorded poses through the same chooser: its hysteresis state (last direction, facing run, phase)
+     * is saved on entering and put back on leaving, so a man keeps his live facing after the replay.
+     */
+    void replay(boolean on) {
+        if (on && !inReplay) {
+            savedDir = lastDir.clone();
+            savedFacing = facingMove.clone();
+            savedWalking = walking.clone();
+            savedPhase = phase.clone();
+        } else if (!on && inReplay && savedDir != null) {
+            ensure(savedDir.length - 1);
+            Arrays.fill(lastDir, -1);
+            Arrays.fill(facingMove, false);
+            Arrays.fill(walking, false);
+            Arrays.fill(phase, 0);
+            System.arraycopy(savedDir, 0, lastDir, 0, savedDir.length);
+            System.arraycopy(savedFacing, 0, facingMove, 0, savedFacing.length);
+            System.arraycopy(savedWalking, 0, walking, 0, savedWalking.length);
+            System.arraycopy(savedPhase, 0, phase, 0, savedPhase.length);
+            savedDir = null;
+        }
+        inReplay = on;
     }
 
     @Override
@@ -245,7 +285,8 @@ public final class IndexActorSprites implements ActorSprites {
         boolean keeper = !official && p.index == 0;
         Motion m = p.celebrate && !official && !down ? Motion.CELEBRATE
                 : motion(official, speed, down, p.injury, p.charge, viewSeconds - downSince[p.key],
-                        fallSeconds(sheet, keeper));
+                        fallSeconds(sheet, keeper), !keeper && dribbling(p), walking[p.key]);
+        walking[p.key] = !official && walking(speed, walking[p.key]);
         String name = animationName(m, official, keeper, p.index);
         Anim anim = sheet.animations.get(name);
         if (anim == null) {
@@ -254,7 +295,7 @@ public final class IndexActorSprites implements ActorSprites {
         int frames = anim.info.frames();
         int f;
         switch (m) {
-            case RUN, CHARGE, WALK -> {
+            case RUN, CHARGE, WALK, DRIBBLE -> {
                 double ref = m == Motion.WALK ? WALK_REFERENCE_MPS : RUN_REFERENCE_MPS;
                 phase[p.key] += frameSeconds * anim.info.fps() * rate(speed, ref);
                 f = (int) Math.floor(phase[p.key]) % frames;
@@ -281,12 +322,24 @@ public final class IndexActorSprites implements ActorSprites {
                         dir = direction(p.cueHeading); // the pose's own facing; the walking direction is kept
                     }
                 }
+            } else if (p.dejected && !keeper && (m == Motion.IDLE || m == Motion.WALK)) {
+                overName = who + "dejected";
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = loopFrame(viewSeconds, over.info.fps(), over.info.frames(), offset(p.key));
+                }
             } else if (p.windup) {
                 overName = who + "kick";
                 over = sheet.animations.get(overName);
             } else if (p.stumble) {
                 overName = who + "fall";
                 over = sheet.animations.get(overName);
+            } else if (p.holding && keeper && (m == Motion.IDLE || m == Motion.WALK)) {
+                overName = "keeper/bounce";
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = loopFrame(viewSeconds, over.info.fps(), over.info.frames(), offset(p.key));
+                }
             } else if (viewSeconds - upSince[p.key] < PoseCues.GET_UP_S) {
                 overName = who + "fall";
                 over = sheet.animations.get(overName);
@@ -361,6 +414,24 @@ public final class IndexActorSprites implements ActorSprites {
     /** What an actor is doing. */
     public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
             double downSeconds, double fallSeconds) {
+        return motion(official, speed, down, injury, charge, downSeconds, fallSeconds, false, false);
+    }
+
+    /** Whether a man at {@code speed} walks: slow enough, with hysteresis ({@code was} = he walked last frame). */
+    public static boolean walking(double speed, boolean was) {
+        return speed > IDLE_SPEED_MPS && speed < (was ? WALK_LEAVE_MPS : WALK_MAX_MPS);
+    }
+
+    /** Whether an outfield man has the ball at his feet (the ball close to him and on the ground). */
+    public static boolean dribbling(ActorSprites.Pose p) {
+        double dx = p.ballX - p.x;
+        double dy = p.ballY - p.y;
+        return p.ballKnown && dx * dx + dy * dy <= DRIBBLE_REACH_M * DRIBBLE_REACH_M && p.ballZ <= DRIBBLE_MAX_Z_M;
+    }
+
+    /** As above with ANIM-01's walking pace and the man in possession ({@code dribbling}, running with the ball). */
+    public static Motion motion(boolean official, double speed, boolean down, int injury, boolean charge,
+            double downSeconds, double fallSeconds, boolean dribbling, boolean wasWalking) {
         if (official) {
             return speed > IDLE_SPEED_MPS ? Motion.WALK : Motion.IDLE;
         }
@@ -368,7 +439,10 @@ public final class IndexActorSprites implements ActorSprites {
             return downSeconds < fallSeconds || injury == 0 ? Motion.FALL : Motion.INJURED;
         }
         if (speed > IDLE_SPEED_MPS) {
-            return charge ? Motion.CHARGE : Motion.RUN;
+            if (charge) {
+                return Motion.CHARGE;
+            }
+            return walking(speed, wasWalking) ? Motion.WALK : dribbling ? Motion.DRIBBLE : Motion.RUN;
         }
         return Motion.IDLE;
     }
@@ -381,14 +455,17 @@ public final class IndexActorSprites implements ActorSprites {
         }
         if (keeper) {
             return switch (m) {
-                case RUN, CHARGE, WALK -> "keeper/run";
+                case RUN, CHARGE, DRIBBLE -> "keeper/run";
+                case WALK -> "keeper/walk";
                 case FALL, INJURED -> "keeper/fall";
                 case CELEBRATE -> "keeper/celebrate";
                 default -> "keeper/idle";
             };
         }
         return switch (m) {
-            case RUN, WALK -> "player/run";
+            case RUN -> "player/run";
+            case WALK -> "player/walk";
+            case DRIBBLE -> "player/dribble";
             case CHARGE -> "player/charge";
             case FALL -> "player/fall";
             case INJURED -> "player/injured";
@@ -516,6 +593,7 @@ public final class IndexActorSprites implements ActorSprites {
             lastDir = Arrays.copyOf(lastDir, n);
             Arrays.fill(lastDir, oldDirs, n, -1);
             facingMove = Arrays.copyOf(facingMove, n);
+            walking = Arrays.copyOf(walking, n);
             int old = upSince.length;
             upSince = Arrays.copyOf(upSince, n);
             Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);

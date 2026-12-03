@@ -45,6 +45,16 @@ pipeline {
             defaultValue: true,
             description: 'Run pytest tools/data and tools/data/validate.py (needs python3 + pytest on the agent)'
         )
+        booleanParam(
+            name: 'VIEWER_SHOTS',
+            defaultValue: false,
+            description: 'E-21l: run ViewerShotRegressionTest under xvfb against the llvmpipe baselines in ~/.futtoboru/viewer-shots on the agent (docs/BUILD.md)'
+        )
+        booleanParam(
+            name: 'VIEWER_SHOTS_UPDATE',
+            defaultValue: false,
+            description: 'With VIEWER_SHOTS: (re)write those baselines instead of comparing (only after an intended look change)'
+        )
     }
 
     tools {
@@ -148,6 +158,25 @@ pipeline {
                 }
                 success {
                     archiveArtifacts artifacts: 'futtoboru-desktop/target/*-jar-with-dependencies.jar', fingerprint: true
+                }
+            }
+        }
+
+        stage('Viewer shots') {
+            when { expression { params.VIEWER_SHOTS && isUnix() } }
+            steps {
+                timeout(time: 15, unit: 'MINUTES') {
+                    // E-21l: baselines are game art, never committed: they stay on the agent, outside the workspace
+                    sh '''
+                        mkdir -p "$HOME/.futtoboru/viewer-shots"
+                        UPD=false; [ "$VIEWER_SHOTS_UPDATE" = "true" ] && UPD=true
+                        xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp -pl futtoboru-core -Dtest=ViewerShotRegressionTest                             -Dtest.excludedGroups=smoke,soak -Dsurefire.failIfNoSpecifiedTests=false                             -DargLine="-Dfuttoboru.shots.baseline=$HOME/.futtoboru/viewer-shots -Dfuttoboru.shots.update=$UPD" test
+                    '''
+                }
+            }
+            post {
+                always {
+                    junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*ViewerShotRegressionTest.xml', allowEmptyResults: true
                 }
             }
         }

@@ -1,10 +1,24 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
+import java.util.Arrays;
+
+import com.badlogic.ashley.core.ComponentMapper;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
+import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
+import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
+
 /**
  * View-side ring buffer of drawn poses for the goal replay (E-21j, D24): the position of every drawn entity (ball,
  * bodies, officials, in {@link InterpolationPass} order) at each of the last {@code capacity} simulation ticks.
  * Pre-allocated on the first record and never grown, so memory is bounded; it only copies {@link ViewTransform}s, it
  * never reads or writes simulation state.
+ *
+ * <p>E-21j-FIX: each frame also keeps what the sprite chooser reads per man (velocity, facing, down / injury / charge /
+ * stumble / wind-up / celebrate, action cue), so a replay draws the men as they were, not as they are now.
  */
 public final class ReplayBuffer {
 
@@ -14,8 +28,25 @@ public final class ReplayBuffer {
     private final int capacity;
     private final long[] ticks;
     private float[] data;
+    /** {@link #VIEW} floats per entity per frame: the pose state of the man (see the constants). */
+    private float[] view;
+    private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
+    private final ComponentMapper<BallComponent> balls = ComponentMapper.getFor(BallComponent.class);
+    private final ComponentMapper<InjuryComponent> injuries = ComponentMapper.getFor(InjuryComponent.class);
+    private final ComponentMapper<MoveCommand> commands = ComponentMapper.getFor(MoveCommand.class);
+    private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
+    private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
+    private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
+    private static final PoseCues.Cue[] CUES = PoseCues.Cue.values();
     private int entities;
     private long written;
+
+    /** Floats of pose state per entity per frame. */
+    public static final int VIEW = 11;
+    public static final int VX = 0, VY = 1, VZ = 2, FACING = 3, SPIN = 4, SATURATION = 5, FLAGS = 6, INJURY = 7,
+            CUE = 8, CUE_AGE = 9, CUE_HEADING = 10;
+    public static final int F_BODY = 1, F_DOWN = 2, F_CHARGE = 4, F_STUMBLE = 8, F_WINDUP = 16, F_CELEBRATE = 32,
+            F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256;
 
     public ReplayBuffer(int capacity) {
         if (capacity < 2) {
@@ -27,12 +58,18 @@ public final class ReplayBuffer {
 
     /** Stores the current (last captured) position of every entity as one more frame. */
     public void record(InterpolationPass interpolation, long tick) {
+        record(interpolation, tick, null);
+    }
+
+    /** As {@link #record(InterpolationPass, long)}, and with {@code frame} also the pose state of every man. */
+    public void record(InterpolationPass interpolation, long tick, ViewFrame frame) {
         if (data == null) {
             if (interpolation.size() == 0) {
                 return;
             }
             entities = interpolation.size();
             data = new float[capacity * entities * 3];
+            view = new float[capacity * entities * VIEW];
         }
         int slot = (int) (written % capacity);
         int base = slot * entities * 3;
@@ -43,8 +80,124 @@ public final class ReplayBuffer {
             data[base + i * 3 + 1] = (float) t.currY();
             data[base + i * 3 + 2] = (float) t.currZ();
         }
+        recordView(interpolation, frame, slot, n);
         ticks[slot] = tick;
         written++;
+    }
+
+    private void recordView(InterpolationPass interpolation, ViewFrame frame, int slot, int n) {
+        int base = slot * entities * VIEW;
+        double ballX = 0;
+        double ballY = 0;
+        PossessionComponent possession = null;
+        for (int i = 0; i < n; i++) {
+            ViewTransform b = interpolation.get(i);
+            if (balls.get(b.entity) != null) {
+                possession = possessions.get(b.entity);
+                ballX = b.currX();
+                ballY = b.currY();
+                break;
+            }
+        }
+        double dt = frame == null ? 1.0 / 30 : frame.tickSeconds();
+        for (int i = 0; i < n; i++) {
+            ViewTransform t = interpolation.get(i);
+            int o = base + i * VIEW;
+            Arrays.fill(view, o, o + VIEW, 0f);
+            view[o + CUE_HEADING] = Float.NaN;
+            BodyComponent body = bodies.get(t.entity);
+            BallComponent ball = balls.get(t.entity);
+            if (body != null) {
+                int flags = F_BODY;
+                view[o + VX] = (float) body.vx;
+                view[o + VY] = (float) body.vy;
+                view[o + FACING] = (float) body.facing();
+                if (body.isDown()) {
+                    flags |= F_DOWN;
+                }
+                InjuryComponent injury = injuries.get(t.entity);
+                view[o + INJURY] = injury == null ? 0 : injury.state;
+                MoveCommand cmd = commands.get(t.entity);
+                if (cmd != null && cmd.charge) {
+                    flags |= F_CHARGE;
+                }
+                if (!body.isDown() && body.stumbleTicks > 0) {
+                    flags |= F_STUMBLE;
+                }
+                ActionCommand armed = actionCommands.get(t.entity);
+                if (armed != null) {
+                    double dx = ballX - t.currX();
+                    double dy = ballY - t.currY();
+                    if (PoseCues.windup(armed.intent, armed.result == ActionCommand.RESULT_PENDING,
+                            Math.sqrt(dx * dx + dy * dy))) {
+                        flags |= F_WINDUP;
+                    }
+                }
+                if (frame != null) {
+                    int key = ids.get(t.entity).index;
+                    double now = frame.viewSeconds();
+                    view[o + CUE] = frame.cues().cue(key, now).ordinal();
+                    view[o + CUE_AGE] = (float) frame.cues().age(key, now);
+                    view[o + CUE_HEADING] = (float) frame.cues().heading(key);
+                    if (frame.moment().celebrating(body.team, body.slot, now)) {
+                        flags |= F_CELEBRATE;
+                    }
+                    if (frame.moment().dejected(body.team, body.slot, now)) {
+                        flags |= F_DEJECTED;
+                    }
+                    if (possession != null && possession.held && possession.holderIndex == ids.get(t.entity).index) {
+                        flags |= F_HOLD;
+                    }
+                }
+                view[o + FLAGS] = flags;
+            } else if (ball != null) {
+                view[o + VX] = (float) ball.vx;
+                view[o + VY] = (float) ball.vy;
+                view[o + VZ] = (float) ball.vz;
+                view[o + SPIN] = (float) ball.spin;
+                view[o + SATURATION] = (float) ball.saturation;
+                view[o + FLAGS] = F_BALL;
+            } else {
+                // officials without a body: the drawn velocity comes from the positions
+                view[o + VX] = (float) ((t.currX() - t.prevX()) / dt);
+                view[o + VY] = (float) ((t.currY() - t.prevY()) / dt);
+            }
+        }
+    }
+
+    /** Copies the recorded pose state of entity {@code e} at frame position {@code k} (nearest earlier frame) into {@code p}. */
+    void fillPose(double k, int e, ActorSprites.Pose p, double tickSeconds) {
+        if (view == null || e >= entities || size() == 0) {
+            return;
+        }
+        int k0 = (int) Math.max(0, Math.min(size() - 1, Math.floor(k)));
+        int o = slotOf(k0) * entities * VIEW + e * VIEW;
+        p.vx = view[o + VX];
+        p.vy = view[o + VY];
+        p.vz = view[o + VZ];
+        p.spin = view[o + SPIN];
+        p.saturation = view[o + SATURATION];
+        int flags = (int) view[o + FLAGS];
+        if ((flags & F_BODY) != 0) {
+            p.facing = view[o + FACING];
+            p.hasFacing = true;
+            p.down = (flags & F_DOWN) != 0;
+            p.injury = (int) view[o + INJURY];
+            p.charge = (flags & F_CHARGE) != 0;
+            p.stumble = (flags & F_STUMBLE) != 0;
+            p.windup = (flags & F_WINDUP) != 0;
+            p.celebrate = (flags & F_CELEBRATE) != 0;
+            p.dejected = (flags & F_DEJECTED) != 0;
+            p.holding = (flags & F_HOLD) != 0;
+            p.cue = CUES[(int) view[o + CUE]];
+            p.cueAge = view[o + CUE_AGE] + (k - k0) * tickSeconds;
+            p.cueHeading = view[o + CUE_HEADING];
+        }
+    }
+
+    /** Recorded pose value ({@link #FACING} ...) of entity {@code e} at frame {@code k}. */
+    public float viewAt(int k, int e, int field) {
+        return view[slotOf(k) * entities * VIEW + e * VIEW + field];
     }
 
     /** Frames held (at most the capacity). */
@@ -111,6 +264,7 @@ public final class ReplayBuffer {
         }
         if (data == null || entities != other.entities) {
             data = new float[capacity * other.entities * 3];
+            view = new float[capacity * other.entities * VIEW];
             entities = other.entities;
         }
         int n = Math.max(0, Math.min(frames, other.size()));
@@ -119,6 +273,7 @@ public final class ReplayBuffer {
         for (int k = 0; k < n; k++) {
             int s = other.slotOf(skip + k);
             System.arraycopy(other.data, s * stride, data, k * stride, stride);
+            System.arraycopy(other.view, s * entities * VIEW, view, k * entities * VIEW, entities * VIEW);
             ticks[k] = other.ticks[s];
         }
         written = n;

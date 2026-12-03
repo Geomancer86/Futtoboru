@@ -63,7 +63,7 @@ public final class MatchViewer {
         this.step = () -> {
             tick.run();
             interpolation.capture();
-            recorder.record(interpolation, world.tickCount());
+            recorder.record(interpolation, world.tickCount(), frame);
         };
     }
 
@@ -88,6 +88,7 @@ public final class MatchViewer {
         int steps = paused || replaying || introOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
+        frame.setReplaying(replaying);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));

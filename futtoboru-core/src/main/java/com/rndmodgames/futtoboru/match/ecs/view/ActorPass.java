@@ -12,10 +12,12 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
+import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
+import com.rndmodgames.futtoboru.match.ecs.laws.LawRecord;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
@@ -64,6 +66,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<MoveCommand> commands = ComponentMapper.getFor(MoveCommand.class);
     private final ComponentMapper<BallComponent> balls = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
+    private final ComponentMapper<PossessionComponent> possessions = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
@@ -164,10 +167,44 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         LawsSystem laws = getEngine().getSystem(LawsSystem.class);
         if (laws != null && cues.newLaws(view.tick())) {
             for (int k = 0; k < laws.recordCount(); k++) {
-                cues.onLaw(laws.record(k), now);
+                LawRecord law = laws.record(k);
+                cues.onLaw(law, now);
+                if (PoseCues.claim(law)) {
+                    appeal(cues, law, now);
+                }
             }
         }
         cues.setThrowReady(throwTaker());
+    }
+
+    /** ANIM-01: the {@link PoseCues#APPEALERS} outfield men of the claiming side nearest the spot raise an arm. */
+    private void appeal(PoseCues cues, LawRecord law, double now) {
+        int[] best = new int[PoseCues.APPEALERS];
+        double[] bestD = new double[PoseCues.APPEALERS];
+        java.util.Arrays.fill(best, -1);
+        java.util.Arrays.fill(bestD, Double.MAX_VALUE);
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            BodyComponent b = bodies.get(t.entity);
+            if (b == null || b.team.ordinal() != law.appealingTeam || b.slot == 0) {
+                continue;
+            }
+            double d = (b.x - law.x) * (b.x - law.x) + (b.y - law.y) * (b.y - law.y);
+            for (int k = 0; k < best.length; k++) {
+                if (d < bestD[k]) {
+                    for (int m = best.length - 1; m > k; m--) {
+                        best[m] = best[m - 1];
+                        bestD[m] = bestD[m - 1];
+                    }
+                    best[k] = ids.get(t.entity).index;
+                    bestD[k] = d;
+                    break;
+                }
+            }
+        }
+        for (int a : best) {
+            cues.start(a, PoseCues.Cue.APPEAL, Double.NaN, now);
+        }
     }
 
     private BodyComponent bodyOf(int index) {
@@ -263,6 +300,17 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (ballView != null) {
             p.ballX = ballView.x;
             p.ballY = ballView.y;
+            p.ballZ = ballView.z;
+            p.ballKnown = true;
+        }
+        ReplayBuffer clip = interpolation.replay();
+        if (clip != null && t.liveIndex < clip.entities()) {
+            // E-21j-FIX: a replay draws each man from what was recorded with the frame, not from his live body
+            clip.fillPose(interpolation.replayAt(), t.liveIndex, p, view.tickSeconds());
+            if (view.intro() != null) {
+                view.intro().override(id.index, p);
+            }
+            return p;
         }
         BodyComponent body = bodies.get(t.entity);
         BallComponent ball = balls.get(t.entity);
@@ -289,6 +337,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                         Math.sqrt(dx * dx + dy * dy));
             }
             p.celebrate = view.moment().celebrating(body.team, body.slot, view.viewSeconds());
+            p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
+            PossessionComponent poss = ballView == null ? null : possessions.get(ballView.entity);
+            p.holding = poss != null && poss.held && poss.holderIndex == id.index;
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }

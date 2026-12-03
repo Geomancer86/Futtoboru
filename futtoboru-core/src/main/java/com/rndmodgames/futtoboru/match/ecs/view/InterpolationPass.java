@@ -137,6 +137,15 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         this.replayAt = at;
     }
 
+    /** The clip shown instead of the live match, or null. */
+    ReplayBuffer replay() {
+        return replay;
+    }
+
+    double replayAt() {
+        return replayAt;
+    }
+
     /** The entity's view transform, or null when no source reads it (or nothing was captured yet). */
     public ViewTransform of(Entity entity) {
         IdentityComponent id = ids.get(entity);
@@ -174,6 +183,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
         ViewTransform t = slots[index];
         if (t == null) {
             t = new ViewTransform(e);
+            t.liveIndex = liveCount;
             slots[index] = t;
             if (liveCount == live.length) {
                 live = Arrays.copyOf(live, live.length * 2);

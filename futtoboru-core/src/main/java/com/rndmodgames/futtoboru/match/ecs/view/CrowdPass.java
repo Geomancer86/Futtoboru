@@ -31,12 +31,17 @@ import com.rndmodgames.futtoboru.ui.gfx.TickGate;
  * {@code animated} knob is the share of figures that move at all.</li>
  * <li>Sheet scale: 1x only, drawn at whole-screen-pixel multiples ({@link SpriteScale}: two screen pixels per texel
  * and up in the default 10 px/m view, matching the 2x players); figures outside the view are culled.</li>
+ * <li>Moments ({@link CrowdMoments}): the scorer's supporters surge to the ropes and throw hats; a side behind late on
+ * slumps and thins; the winners of a cup final or semi-final run onto the pitch at the whistle. The places and the
+ * moments come from {@link ViewFrame#crowdSeed()}, fixed per match.</li>
  * </ul>
  */
 public class CrowdPass extends EntitySystem implements DrawPass {
 
     public static final String MODULE = "crowd";
     public static final String KNOB_ANIMATED = "animated";
+    /** CROWD-MOMENTS: hats and papers thrown at a goal (0 at low quality, on at medium and above). */
+    public static final String KNOB_TOSS = "toss";
     /** Spectators that fill every place on both sides. */
     public static final int CAPACITY = 16000;
     public static final int LOOKS = 12;
@@ -84,6 +89,19 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private float[] thresholds = new float[0];
     private float[] rolls = new float[0];
     private int[] choices = new int[0];
+    private byte[] stands = new byte[0];
+    private float[] shownXs = new float[0];
+    private float[] shownYs = new float[0];
+    private boolean[] gone = new boolean[0];
+    /** D31 latch: metres a leaver had walked and the view time he was last seen leaving (NaN: never left). */
+    private float[] walkedM = new float[0];
+    private double[] walkedAt = new double[0];
+    private final CrowdMoments.State moments = new CrowdMoments.State();
+    private final CrowdMoments.Pose pose = new CrowdMoments.Pose();
+    private int moved;
+    private int left;
+    private int tossing;
+    private int slumped;
     private int count;
     private int builtSize = -1;
     private int builtCapacity = -1;
@@ -118,6 +136,10 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     @Override
     public void draw(FrameContext frame) {
         drawn = 0;
+        moved = 0;
+        left = 0;
+        tossing = 0;
+        slumped = 0;
         java.util.Arrays.fill(moodCounts, 0);
         GraphicsQuality quality = view.quality();
         if (!quality.on(MODULE)) {
@@ -154,40 +176,99 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         double halfLength = view.pitch().halfLength();
         GoalMoment moment = view.moment();
         double now = frame.viewSeconds();
+        CrowdMoments.State st = moments(quality, moment, now);
         for (int i = 0; i < count; i++) {
-            double sx = cam.screenX(xs[i], ys[i]);
+            double cheer = moment.cheer(xs[i], now);
+            CrowdMoments.pose(st, stands[i], i, xs[i], ys[i], Math.max(0, cheer), pose);
+            double latched = Double.isNaN(walkedAt[i]) ? 0
+                    : walkedM[i] + Math.max(0, now - walkedAt[i]) * CrowdMoments.LEAVE_AFTER_WHISTLE_M_PER_S;
+            if (pose.walked > 0 && pose.walked >= latched) {
+                walkedM[i] = (float) pose.walked;
+                walkedAt[i] = now;
+            } else if (!Double.isNaN(walkedAt[i])) {
+                // he had started for home: the score changing again does not bring him back (D31)
+                CrowdMoments.keepLeaving(stands[i], xs[i], ys[i], walkedM[i], now - walkedAt[i], pose);
+            }
+            gone[i] = pose.gone;
+            shownXs[i] = (float) pose.x;
+            shownYs[i] = (float) pose.y;
+            if (pose.gone) {
+                left++;
+                continue;
+            }
+            if (pose.moved()) {
+                moved++;
+            }
+            if (pose.slump) {
+                slumped++;
+            }
+            double fx = pose.x;
+            double fy = pose.y;
+            double sx = cam.screenX(fx, fy);
             if (sx < -24 || sx > width + 24) {
                 continue;
             }
-            double cheer = moment.cheer(xs[i], now);
             if (cheer > 0 && moment.side() != null) {
                 cheer = CrowdLayout.reaction(cheer, moment.side() == Team.HOME,
                         CrowdLayout.homeShareAt(xs[i], halfLength, view.crowdNeutral()));
             }
             double base = simulated ? sim.moodAt(xs[i], ys[i]) : mood;
-            int m = mood(cheer > 0 ? Math.max(cheer, base) : cheer < 0 ? Math.min(cheer, base) : base, thresholds[i]);
+            double value = cheer > 0 ? Math.max(cheer, base) : cheer < 0 ? Math.min(cheer, base) : base;
+            int m = pose.cheer ? CHEER : mood(pose.slump ? Math.min(0, value) : value, thresholds[i]);
             moodCounts[m]++;
             drawn++;
+            boolean toss = !Double.isNaN(pose.tossZ);
+            if (toss) {
+                tossing++;
+            }
             if (batch == null) {
                 continue;
             }
-            double sy = cam.screenY(ys[i], 0);
+            int choice = choices[i];
+            if (pose.moved() && !near) {
+                choice = SpriteScale.choose(drawScale(cam, fy), mag, 1, cam.pixelsPerMetre());
+            }
+            double sy = cam.screenY(fy, 0) - (pose.slump ? 1 : 0);
+            if (toss) {
+                tossed(batch, art.white(), looks[i], cam.screenX(fx + pose.tossX, fy), cam.screenY(fy, pose.tossZ),
+                        choice, mag);
+            }
             ActorSprites.Sprite[] frames = table == null ? null : table[looks[i]][m];
             if (frames == null || frames.length == 0) {
-                placeholder(batch, art.white(), looks[i], sx, sy, choices[i], mag);
+                placeholder(batch, art.white(), looks[i], sx, sy, choice, mag);
                 continue;
             }
             int f = 0;
-            if (rolls[i] < animated) {
+            if (rolls[i] < animated && !pose.slump) {
                 f = Math.floorMod((int) Math.floor(clock * MOOD_FPS[m] * (cheer > 0.3 ? 1.5 : 1) + phases[i] * frames.length),
                         frames.length);
             }
-            SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choices[i]), mag);
+            SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choice), mag);
         }
         if (batch != null) {
             ViewColors.white(batch);
             batch.end();
         }
+    }
+
+    /** The moments' view of the match this frame. */
+    private CrowdMoments.State moments(GraphicsQuality quality, GoalMoment moment, double now) {
+        CrowdMoments.State s = moments;
+        s.seed = view.crowdSeed();
+        s.halfLength = view.pitch().halfLength();
+        s.halfWidth = view.pitch().halfWidth();
+        s.neutral = view.crowdNeutral();
+        s.toss = quality.knobs(MODULE).contains(KNOB_TOSS) && quality.knob(MODULE, KNOB_TOSS) > 0;
+        s.goalAge = moment.secondsSince(now);
+        s.goalForHome = moment.side() == Team.HOME;
+        s.progress = view.matchProgress();
+        s.period = view.period();
+        s.homeGoals = view.homeGoals();
+        s.awayGoals = view.awayGoals();
+        s.fullTime = view.fullTime();
+        s.sinceWhistle = view.sinceWhistle();
+        s.cupClimax = view.cupClimax();
+        return s;
     }
 
     /**
@@ -226,7 +307,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         builtMagnification = -1;
         double share = CrowdLayout.standFill(near ? CrowdLayout.NEAR : CrowdLayout.MAIN, size, cap);
         double endShare = near ? 0 : CrowdLayout.standFill(CrowdLayout.END, size, cap);
-        Random rng = view.cosmetic();
+        Random rng = new Random(view.crowdSeed());
         double hl = pitch.halfLength() + END_M;
         double hw = pitch.halfWidth();
         int places = (int) Math.ceil(2 * hl / PLACE_M);
@@ -259,6 +340,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
                 phases[count] = phase;
                 thresholds[count] = threshold;
                 rolls[count] = roll;
+                stands[count] = (byte) (near ? CrowdMoments.NEAR : CrowdMoments.FAR);
                 count++;
             }
         }
@@ -286,6 +368,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
                     phases[count] = phase;
                     thresholds[count] = threshold;
                     rolls[count] = roll;
+                    stands[count] = (byte) CrowdMoments.END;
                     count++;
                 }
             }
@@ -301,7 +384,14 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             thresholds = new float[n];
             rolls = new float[n];
             choices = new int[n];
+            stands = new byte[n];
+            shownXs = new float[n];
+            shownYs = new float[n];
+            gone = new boolean[n];
+            walkedM = new float[n];
+            walkedAt = new double[n];
         }
+        java.util.Arrays.fill(walkedAt, Double.NaN);
     }
 
     /** Sprite table from the crowd sheet (once per sprite source). */
@@ -353,6 +443,25 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         ViewColors.white(batch);
     }
 
+    private static final int[] HATS = { ArtMath.SOOT, ArtMath.COAL, ArtMath.WOOD_DK };
+    private static final int PAPER = 0xEDE6D2;
+
+    /** A hat (dark brim and crown) or a paper (a light square) in the air. */
+    private static void tossed(Batch batch, TextureRegion white, int look, double sx, double sy, int choice, int mag) {
+        float k = SpriteScale.texel(choice) / (float) mag;
+        float x = SpriteScale.snap(sx, mag);
+        float y = SpriteScale.snap(sy, mag);
+        if (look % 3 == 0) {
+            ViewColors.set(batch, PAPER, 1f);
+            batch.draw(white, x - k, y, 2 * k, 2 * k);
+        } else {
+            ViewColors.set(batch, HATS[look % HATS.length], 1f);
+            batch.draw(white, x - 2 * k, y, 4 * k, k);
+            batch.draw(white, x - k, y + k, 2 * k, k);
+        }
+        ViewColors.white(batch);
+    }
+
     // ---- inspection -------------------------------------------------------------------------------------------------
 
     /** Spectator figures placed. */
@@ -378,5 +487,44 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     /** Ground line of figure {@code i}. */
     public float figureY(int i) {
         return ys[i];
+    }
+
+    /** Where figure {@code i} stood in the last frame (his place, or where a moment took him). */
+    public float shownX(int i) {
+        return shownXs[i];
+    }
+
+    public float shownY(int i) {
+        return shownYs[i];
+    }
+
+    /** Stand of figure {@code i} ({@link CrowdMoments#FAR}, {@link CrowdMoments#NEAR}, {@link CrowdMoments#END}). */
+    public int stand(int i) {
+        return stands[i];
+    }
+
+    /** Whether figure {@code i} had gone home in the last frame. */
+    public boolean gone(int i) {
+        return gone[i];
+    }
+
+    /** Figures away from their place in the last frame (surging, leaving, on the pitch). */
+    public int moved() {
+        return moved;
+    }
+
+    /** Figures gone home in the last frame. */
+    public int left() {
+        return left;
+    }
+
+    /** Hats and papers in the air (in view) in the last frame. */
+    public int tossing() {
+        return tossing;
+    }
+
+    /** Figures slumped (their side behind late on) in the last frame. */
+    public int slumped() {
+        return slumped;
     }
 }

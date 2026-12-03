@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS next (start after FIX-RED7/8 merge): EV-POST woodwork + near misses as events (feed, report, crowd roar); CROWD-MOMENTS goal hats/surge, full-time drift, cup-climax invasion (view-only); LIGHT-01 winter dusk (view-only); OPP-WATCH our watcher's line on the opposition card (new engine/matchday) | WORKSTATION | `ws/EV-POST`, `ws/CROWD-MOMENTS`, `ws/LIGHT-01`, `ws/OPP-WATCH` | 2026-12-03 |
-| WS docs: DOC-STALE design docs that still list built work as open (MATCH_DAY, MATCH_CROWD_POLISH, MATCH_VIEWER_PLAN, UI_AUDIT, MATCH_ENGINE_ECS) | WORKSTATION | `ws/DOC-STALE` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -33,7 +32,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | B3 engine/graphics queue (chained, one lane): E-21j-FIX replay facing → ANIM-01 player animation set from ECS actions → E-21m delete old engine (Box2D, gdx-ai) → E-21h pitch wear | BOOK3PRO | `b3/E-21j-FIX`, `b3/ANIM-01`, `b3/E-21m`, `b3/E-21h` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
-| E-21m delete MatchEngineScreen, the debug screen, Box2D and gdx-ai dependencies (standalone, WS route offer) | BOOK3PRO | `b3/E-21m` | 2026-12-02 |
+| RGL real-GL viewer check: dev launcher for ViewerBenchmarkApp, confirm E-21k draw counts on real GL; Jenkins llvmpipe baselines + runbook for E-21l shots (queue item 2) | BOOK3PRO | `b3/RGL` | 2026-12-02 |
+| GAP-1.0 analysis: VISION 1.0 (1888-89..1891-92) vs code today → prioritised gap list + lane cards (systems, design, research, polish) for B3 | BOOK3PRO | `b3/GAP-1.0` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
