@@ -1,0 +1,394 @@
+{
+ "club": {
+  "al-hussein-sc-irbid": {
+   "hook": "Un club de Irbid fundado en 1964 que ganó tres ligas jordanas seguidas desde 2023-24.",
+   "history": [
+    "El Al-Hussein se fundó en 1964 en Irbid y llegó a la Liga de Jordania en 1975. Juega en el estadio Al-Hassan.",
+    "Tras descender en 2010-11, ganó la Primera División en 2012-13 y volvió a la élite. Ganó la Pro League en 2023-24, 2024-25 y 2025-26, y la Copa de 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Hussein_SC_(Irbid)"
+   ]
+  },
+  "al-duhail-sc": {
+   "hook": "El club más antiguo de Qatar según su propia página, antes Lekhwiya y ocho veces campeón de liga.",
+   "history": [
+    "El club se fundó en 1938 como Al-Shorta, se reformó como Lekhwiya en 2009 y pasó a llamarse Al-Duhail en 2017, cuando absorbió al El Jaish. Juega en el estadio Abdullah bin Khalifa, en Doha.",
+    "Ganó la Liga de Estrellas de Qatar en su primera temporada en la élite, 2010-11, y otra vez en 2011-12. En 2017-18 tuvo a la vez la liga, la Copa de Qatar y la Copa del Emir."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Duhail_SC"
+   ]
+  },
+  "al-karma-sc": {
+   "hook": "Un club de Anbar fundado en 2020 que llegó a la Liga de Estrellas de Irak en 2024.",
+   "history": [
+    "El Al-Karma se fundó en 2020 en Al-Karmah, en Al-Anbar, y empezó en la cuarta categoría. Ascendió tres veces en cuatro años.",
+    "Fue segundo en la Liga de la División Premier 2023-24, lo que le dio su primer puesto en la Liga de Estrellas de Irak en 2024-25. Su propio estadio no está terminado, así que usa el Al-Ramadi."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Karma_SC"
+   ]
+  },
+  "al-wakrah-sc": {
+   "hook": "Un club qatarí de 1959 de Al Wakrah, con sede en el estadio Al Janoub, de 44.325 plazas.",
+   "history": [
+    "El Al-Wakrah se fundó en 1959 como club juvenil y se reconoció en 1965 con secciones de fútbol y balonmano. Pasó a ser Al-Wakrah Sports Club en 1967.",
+    "Ganó la liga de Qatar en 1998-99 y 2000-01 y la Copa de Qatar en 1999 y 2024. Desde 2019 tiene su sede en el estadio Al Janoub, sede del Mundial de 2022."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Wakrah_SC"
+   ]
+  },
+  "fc-dallas": {
+   "hook": "Un club tejano de la MLS, llamado Dallas Burn hasta 2004, ganador del Supporters Shield en 2016.",
+   "history": [
+    "El club se fundó el 6 de junio de 1995 como Dallas Burn, miembro fundador de la Major League Soccer, y empezó a jugar en 1996. Adoptó el nombre FC Dallas en la temporada 2005 y se mudó al Toyota Stadium de Frisco.",
+    "Ganó la U.S. Open Cup en 1997 y 2016, llegó a la final de la MLS Cup de 2010 y ganó el Supporters Shield en 2016."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Dallas"
+   ]
+  },
+  "fc-nasaf": {
+   "hook": "El club de Qarshi que en 2011 fue el primer equipo uzbeko en ganar la Copa AFC.",
+   "history": [
+    "El Nasaf se fundó en 1986 en Qarshi como Geolog y juega en la primera división uzbeka desde 1997. Juega en el estadio Markaziy.",
+    "En 2011 fue el primer club uzbeko en ganar la Copa AFC. Ganó la Copa de Uzbekistán en 2015, 2021, 2022 y 2023 y la Superliga en 2024."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Nasaf"
+   ]
+  },
+  "fk-neftchi-fergana": {
+   "hook": "Un club de Fergana de 1962, el Neftyanik de la época soviética, seis veces campeón de Uzbekistán.",
+   "history": [
+    "El club se fundó en 1962 y jugó en la Segunda Liga soviética como Neftyanik Fergana hasta 1991. Ganó la zona Este en 1990 y fue 7.º en la Primera Liga soviética en 1991.",
+    "En la primera división uzbeka desde 1992, ganó la liga en 1992-95, 2001 y 2025 y fue tercero en el Campeonato Asiático de Clubes de 1995. Juega en el estadio Istiqlol."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Neftchi_Farg%CA%BBona"
+   ]
+  },
+  "colorado-springs-switchbacks-fc": {
+   "hook": "Un club de Colorado Springs que ganó el USL Championship en 2024.",
+   "history": [
+    "La familia Ragain recibió una franquicia de la USL Pro el 5 de diciembre de 2013 y el nombre Switchbacks se eligió en un concurso de aficionados anunciado el 31 de enero de 2014. El club juega en el Weidner Field.",
+    "Ganó sus primeros títulos de conferencia y de liga en 2024, al vencer 3-0 al Rhode Island FC en la final del USL Championship."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colorado_Springs_Switchbacks_FC"
+   ]
+  },
+  "zed-fc": {
+   "hook": "Un club de Guiza fundado como FC Masr en 2009 y rebautizado ZED en 2020.",
+   "history": [
+    "El ZED se fundó el 1 de noviembre de 2009 como FC Masr, centrado en la cantera, y adoptó el nombre ZED FC el 24 de noviembre de 2020 tras ser adquirido por ZED Sports.",
+    "Subió a la Premier League egipcia en 2023, fue 7.º en 2023-24 y subcampeón de la Copa de Egipto de esa temporada."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/ZED_FC"
+   ]
+  },
+  "al-bataeh-club": {
+   "hook": "Un club de Sharjah fundado en 2012 que llegó a la Pro League de los Emiratos en 2022.",
+   "history": [
+    "El Al Bataeh se fundó en 2012 en Al Bataeh, Sharjah, con tenis de mesa y atletismo; su equipo de fútbol nació en 2013 como academia juvenil.",
+    "Entró en la Primera División en 2019 y ascendió tras ser segundo en 2021-22. En la Pro League fue 7.º en 2023-24 y 11.º en 2024-25."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al_Bataeh_Club"
+   ]
+  },
+  "dibba-al-hisn-sc": {
+   "hook": "Un club de Dibba Al-Hisn formado por Al-Fajr y Al-Dhafir, registrado en 1980.",
+   "history": [
+    "El Al-Fajr se fundó en Dibba Al-Hisn en 1967 y hacia 1974 se fusionó con el Al-Dhafir en el club Al Hisn, que se registró en 1980 como Dibba Al Hisn Sports Club.",
+    "Pasó casi siempre en la segunda categoría, con un ascenso en 2005 y una sola temporada en la élite, la de 2005-06."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dibba_Al-Hisn_SC"
+   ]
+  },
+  "fk-dinamo-samarqand": {
+   "hook": "Un club de Samarcanda de 1960 que ha cambiado de nombre una docena de veces.",
+   "history": [
+    "El Dinamo Samarqand se fundó en 1960 y empezó en la zona dos de la Clase B soviética. Jugó como Spartak, Sogdiana, Stroitel, Maroqand, Afrosiyob y Samarqand-Dinamo antes de adoptar su nombre actual en 2008.",
+    "Su mejor puesto en liga fue el 4.º en 2000, año en que perdió la final de la Copa de Uzbekistán ante el Dustlik. Ganó la Pro League uzbeka en 2016."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Dinamo_Samarqand"
+   ]
+  },
+  "polokwane-city-fc": {
+   "hook": "Un club de Limpopo creado en 2012 a partir de la franquicia del Bay United.",
+   "history": [
+    "El Polokwane City se creó en 2012 cuando los dueños del Bay United vendieron la franquicia a la familia Mogaladi y el equipo se trasladó de Port Elizabeth a Polokwane.",
+    "Ascendió a la Premiership en 2013, descendió en 2019-20 y ganó la Primera División Nacional de 2022-23 para volver."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Polokwane_City_F.C."
+   ]
+  },
+  "pfc-navbahor-namangan": {
+   "hook": "Un club de Namangan de 1978, antes Tekstilshchik, campeón de Uzbekistán en 1996.",
+   "history": [
+    "El club se fundó en 1978 como Tekstilshchik y jugó en las zonas regionales de la Segunda Liga soviética; subió a la Primera Liga tras ser subcampeón en 1990.",
+    "Juega en la liga uzbeka desde 1992 y ganó el título en 1996 y la Copa de Uzbekistán en 1992, 1995 y 1998."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Navbahor_Namangan"
+   ]
+  },
+  "al-najma-sc-unaizah": {
+   "hook": "Un club de Unaizah de 1960 cuyo mejor puesto en liga fue el tercero en 1997-98.",
+   "history": [
+    "El Al-Najma se fundó en 1960 y tiene su sede en Unaizah. Ganó la Primera División saudí en 1989-90 y 1993-94.",
+    "Su mejor resultado en la élite fue el tercer puesto en 1997-98. Tiene una rivalidad local con el Al-Arabi, el derbi de Unaizah."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Najma_SC_(Saudi_Arabia)"
+   ]
+  },
+  "gangwon-fc": {
+   "hook": "Un club provincial de la K League fundado en 2008 que fue subcampeón en 2024.",
+   "history": [
+    "El gobierno de la provincia de Gangwon fundó el club el 18 de diciembre de 2008 como el 15.º de la K League, y entró en 2009.",
+    "Descendió en 2013, volvió en 2016 y fue subcampeón de la K League 1 en 2024, su mejor puesto en liga."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gangwon_FC"
+   ]
+  },
+  "fc-astana": {
+   "hook": "Un club de la capital kazaja formado en 2009 y siete veces campeón de liga.",
+   "history": [
+    "El club nació de la fusión de Megasport y Alma-Ata y empezó como Lokomotiv Astana en 2009; se llama Astana desde 2011.",
+    "Ganó la Liga Premier de Kazajistán siete veces, seis seguidas de 2014 a 2019 y otra en 2022, y llegó a la fase de grupos de la Liga de Campeones en 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Astana"
+   ]
+  },
+  "fcv-dender-eh": {
+   "hook": "Un club de Denderleeuw nacido en 2005 de una fusión, de vuelta en la élite belga en 2023-24.",
+   "history": [
+    "El Verbroedering Denderhoutem se fundó en 1935 y se fusionó con el Denderleeuw Eendracht Hekelgem al final de 2004-05. Jugó su primera temporada en la élite en 2007-08 tras ganar la tercera y la segunda división.",
+    "Descendió en 2009 y volvió en 2023-24. Tras acabar último en 2025-26 perdió el play-off de descenso ante el Lommel SK."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/F.C.V._Dender_E.H."
+   ]
+  },
+  "al-shamal-sc": {
+   "hook": "Un club del norte de Qatar de 1980 que fue subcampeón de liga en 2025-26.",
+   "history": [
+    "Mohammed bin Badr Al-Sadah fundó el club en 1980 en Madinat ash Shamal. Su primer gran éxito fue la Segunda División de 1985-86, que lo subió a la máxima categoría.",
+    "En 2025-26 fue subcampeón de la Liga de Estrellas de Qatar, lo que le dio plaza en la AFC Champions League Elite 2026-27."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Shamal_SC"
+   ]
+  },
+  "el-paso-locomotive-fc": {
+   "hook": "Un club de El Paso fundado en 2018 que llegó a dos finales de conferencia Oeste.",
+   "history": [
+    "El club se anunció como equipo de expansión de la USL en febrero de 2018 y debutó en el USL Championship en 2019 en el Southwest University Park.",
+    "Llegó a las finales de la Conferencia Oeste en 2019 y 2020 y ganó la Copa Tejas en 2021 y 2024."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_Paso_Locomotive_FC"
+   ]
+  },
+  "almere-city-fc": {
+   "hook": "Un club de Almere formado como FC Omniworld en 2001, en la Eredivisie de 2023 a 2025.",
+   "history": [
+    "El club se fundó el 14 de septiembre de 2001 como FC Omniworld, un proyecto deportivo respaldado por la ciudad, y tiene sus raíces en un club de Ámsterdam de 1959 que se mudó a Almere en 1995. Se llama Almere City FC desde 2010.",
+    "Entró en la Eerste Divisie en 2005, ascendió a la Eredivisie en 2023 y volvió a bajar en 2025."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Almere_City_FC"
+   ]
+  },
+  "fc-vizela": {
+   "hook": "Un club de Vizela de 1939 que volvió a la Primeira Liga en 2021.",
+   "history": [
+    "El Futebol Clube de Vizela se fundó en 1939 y entró en la Asociación de Fútbol de Braga en agosto de 1940. Llegó a la Primeira Liga en 1984, pero acabó último en su única temporada.",
+    "Ganó la Segunda División en 2004-05 y volvió a ascender al ser segundo en la Liga Portugal 2 en 2020-21."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/F.C._Vizela"
+   ]
+  },
+  "albirex-niigata": {
+   "hook": "Un club de Niigata de 1955 conocido como los Cisnes Blancos, campeón de la J2 en 2003 y 2022.",
+   "history": [
+    "El club nació en 1955 como el equipo aficionado Niigata Eleven SC y se llama Albirex Niigata desde 1997. Juega en el Denka Big Swan Stadium, inaugurado en 2001.",
+    "Ganó la J2 en 2003 y ascendió, estuvo más de una década en la J1 y descendió en 2017. Volvió a ganar la J2 en 2022 y descendió de la J1 en 2025."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albirex_Niigata"
+   ]
+  },
+  "atlanta-united-fc": {
+   "hook": "El club de la MLS de Atlanta, fundado en 2014 y campeón de la MLS Cup en 2018.",
+   "history": [
+    "El club se fundó el 16 de abril de 2014 y empezó a jugar en la Major League Soccer en 2017 como el 22.º equipo de la liga. Juega en el Mercedes-Benz Stadium.",
+    "Con Gerardo Martino ganó la MLS Cup en 2018, su primer trofeo, y la Campeones Cup en 2019."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atlanta_United_FC"
+   ]
+  },
+  "fc-cincinnati": {
+   "hook": "Un club de Cincinnati fundado en 2015 que ganó el Supporters Shield de la MLS en 2023.",
+   "history": [
+    "El club se anunció en 2015 como franquicia de la USL y jugó en ella de 2016 a 2018. Recibió una franquicia de la MLS en mayo de 2018 y empezó a jugar en la MLS en 2019.",
+    "Se mudó al TQL Stadium en 2021 y ganó el Supporters Shield de la MLS en 2023."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Cincinnati"
+   ]
+  },
+  "abha-club": {
+   "hook": "Un club de Abha de 1966, antes Al-Farouk, apodado los Líderes del Sur.",
+   "history": [
+    "El club se registró en 1966 como Al-Farouk, pasó a ser Al-Wadiea en 1972 y Abha en 1999. Llegó a la élite en 2005 y 2008, pero descendió las dos veces.",
+    "Ganó la Primera División en 2018-19 y volvió a la élite en 2019, y la ganó de nuevo en 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abha_Club"
+   ]
+  },
+  "miami-fc": {
+   "hook": "Un club de Miami fundado en 2015 que pasó de la NASL a la NPSL, la NISA y la USL.",
+   "history": [
+    "El club se anunció el 20 de mayo de 2015 como franquicia de la North American Soccer League y empezó a jugar en 2016. Ganó los campeonatos de primavera y otoño de la NASL en 2017.",
+    "Tras el colapso de la NASL jugó en la NPSL, con el título nacional en 2018 y 2019, luego en la NISA, y entró en el USL Championship en 2020."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Miami_FC"
+   ]
+  },
+  "ae-kifisia-fc": {
+   "hook": "Un club de un suburbio de Atenas formado en 2012 por una fusión y que llegó a la primera división griega.",
+   "history": [
+    "El Kifisia se formó en 2012 por la fusión del A.O. Kifisia y el A.O.K. Elpidoforos, y pasó años en las categorías amateur y regionales.",
+    "Se hizo profesional en 2021, ganó la Super League 2 en 2022-23 y otra vez en 2024-25, y juega en la máxima categoría."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kifisia_F.C."
+   ]
+  },
+  "ksk-beveren": {
+   "hook": "Un club de Beveren de 1934, campeón de Bélgica en 1979 y 1984, refundado en 2022.",
+   "history": [
+    "El club se formó en 1934 con jugadores de un antiguo equipo local y entró en la federación belga en 1935. Ganó la Primera División belga en 1978-79 y 1983-84 y la Copa de Bélgica en 1977-78 y 1982-83.",
+    "El equipo masculino se disolvió en 2010 y se reanudó en 2022-23."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.S.K._Beveren"
+   ]
+  },
+  "terengganu-fc": {
+   "hook": "Un club de Terengganu fundado en 1956 como asociación estatal, ganador de la Copa de Malasia en 2001.",
+   "history": [
+    "El club se fundó el 22 de noviembre de 1956 como Asociación de Fútbol de Terengganu y llegó a finales de la Copa de Malasia en los años setenta y ochenta sin ganarlas.",
+    "Ganó su primera Copa de Malasia en 2001 y la Copa FA de Malasia en 2000 y 2011. No ha ganado la liga de primera división. Juega en el estadio Sultan Mizan Zainal Abidin."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Terengganu_FC"
+   ]
+  },
+  "vvv-venlo": {
+   "hook": "Un club de Venlo que adoptó el nombre VVV el 7 de febrero de 1903 y ganó la Copa neerlandesa de 1959.",
+   "history": [
+    "El VVV nació del De Gouden Leeuw, un equipo fundado por amigos en Venlo, y adoptó su nombre el 7 de febrero de 1903. Juega en De Koel, construido en 1972.",
+    "Ganó la Copa KNVB en 1958-59 y la Eerste Divisie en 1992-93, 2008-09 y 2016-17, y jugó por última vez en la Eredivisie de 2017 a 2021."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VVV-Venlo"
+   ]
+  },
+  "fc-dynamo-makhachkala": {
+   "hook": "Un club de Majachkalá de 1927 que llegó a la Liga Premier rusa en 2024.",
+   "history": [
+    "El club se fundó en 1927 y pasó sus primeras décadas en las divisiones inferiores soviéticas, con la Clase B ganada en 1967. Jugó en la Primera División rusa de 2004 a 2006 y luego perdió su licencia profesional y cayó al nivel amateur.",
+    "Volvió al fútbol profesional, ascendió a la Primera Liga en 2022 y llegó a la Liga Premier en 2024 por primera vez."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Dynamo_Makhachkala"
+   ]
+  },
+  "fc-den-bosch": {
+   "hook": "Un club de 's-Hertogenbosch formado en 1965 como sucesor del BVV, los Dragones Blanquiazules.",
+   "history": [
+    "El FC Den Bosch se fundó el 18 de agosto de 1965 como sucesor del BVV y se fusionó con el Wilhelmina en 1967 en el FC Den Bosch '67. Fue BVV Den Bosch de 1988 a 1992 y desde entonces usa su nombre actual.",
+    "Ganó la Eerste Divisie en 1970-71, lo que le dio su primer ascenso a la Eredivisie, descendió en 1972-73 y otra vez en 2005, y fue finalista de la Copa KNVB en 1990-91. Juega en De Vliert."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Den_Bosch"
+   ]
+  },
+  "fc-barcelona-atletic": {
+   "hook": "El filial del FC Barcelona, formado en 1970 al fusionar Condal y Atlètic Catalunya.",
+   "history": [
+    "El Barcelona Atlètic se formó el 12 de junio de 1970, cuando el presidente del Barcelona fusionó el Condal con el Atlètic Catalunya. También se ha llamado Barcelona B y juega en el Estadi Johan Cruyff.",
+    "Pasó diez temporadas en Segunda y después alternó entre Segunda y Tercera. En 2024-25 cayó a la Segunda Federación, de cuarto nivel."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Barcelona_Atl%C3%A8tic"
+   ]
+  },
+  "el-gouna-fc": {
+   "hook": "Un club de un resort del Mar Rojo fundado en 2003 que subió de la cuarta división a la Premier League.",
+   "history": [
+    "El Gouna empezó en la Cuarta División egipcia en 2003-04 y ganó el título y el ascenso, y repitió en 2004-05.",
+    "Llegó por primera vez a la Premier League en 2008-09 y volvió por ascenso en 2022-23. Juega en el estadio Khaled Bichara."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_Gouna_FC"
+   ]
+  },
+  "kalba-fc": {
+   "hook": "Un club del emirato de Sharjah formado en 1972 con tres clubes, en la máxima categoría desde 2018.",
+   "history": [
+    "El Kalba se formó en 1972 por la fusión del Al Shabab, el Al Rooba y el Al Riyadiya. Juega en el Ittihad Kalba Stadium y se le apoda los Tigres.",
+    "Tras alternar divisiones de 2009 a 2018, fue habitual de la máxima categoría desde 2018-19 y llegó a las semifinales de la Copa de la Liga en 2020-21."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kalba_FC"
+   ]
+  },
+  "malavan-fc": {
+   "hook": "Un club naval de Bandar-e Anzali, tres veces ganador de la Copa Hazfi.",
+   "history": [
+    "Bahman Salehnia fundó el equipo con jóvenes deportistas de Anzali y la Armada iraní pasó a ser su principal patrocinador y propietaria. Entró en la Copa Takht Jamshid de 1973-74 como Malavan Bandar Pahlavi.",
+    "Ganó la Copa Hazfi en 1975-76, 1986-87 y 1990-91 y la Liga Azadegan en 2021-22 para volver a la máxima categoría."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malavan_F.C."
+   ]
+  },
+  "gd-chaves": {
+   "hook": "Un club de Chaves de 1949 que llegó a la final de la Copa de Portugal de 2010.",
+   "history": [
+    "El Grupo Desportivo de Chaves se fundó el 27 de septiembre de 1949 y pasó muchas temporadas en la primera división portuguesa; su mejor puesto fue el quinto en 1986-87 y 1989-90.",
+    "Ganó la Segunda División en 2008-09 y 2012-13, volvió a la Primeira Liga en 2015-16 y fue finalista de la Copa de Portugal en 2009-10."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/G.D._Chaves"
+   ]
+  },
+  "fc-akron-tolyatti": {
+   "hook": "Un club de Togliatti fundado en 2018 que llegó a la Liga Premier rusa en 2024.",
+   "history": [
+    "El club se fundó en 2018 y entró en la Liga Profesional de Fútbol rusa en 2019-20. Tras abandonarse esa temporada por la COVID-19, ascendió a la FNL, de segunda categoría.",
+    "Ascendió a la Liga Premier rusa mediante el play-off en 2023-24, su primera temporada en la élite. Juega en el estadio Kristall de Zhigulyovsk."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Akron_Tolyatti"
+   ]
+  }
+ }
+}
