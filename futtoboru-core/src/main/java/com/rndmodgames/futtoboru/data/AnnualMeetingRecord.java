@@ -47,6 +47,8 @@ public class AnnualMeetingRecord implements Serializable {
     /** LG-14: the League's size next season when the meeting grew it, and the new places; null otherwise. */
     private Integer leagueGrowsTo;
     private Integer extraPlaces;
+    /** ALL-01c: the league whose meeting this was (the Football League, the Alliance); null in older saves. */
+    private String leagueName;
 
     /** FAN-01: the supporters' mood at the meeting (0..100) and its heaviest causes (names); null in older saves. */
     private Integer supportersMood;
@@ -466,6 +468,14 @@ public class AnnualMeetingRecord implements Serializable {
 
     public Integer getLeagueGrowsTo() {
         return leagueGrowsTo;
+    }
+
+    public String getLeagueName() {
+        return leagueName;
+    }
+
+    public void setLeagueName(String leagueName) {
+        this.leagueName = leagueName;
     }
 
     public void setLeagueGrowsTo(Integer leagueGrowsTo) {
