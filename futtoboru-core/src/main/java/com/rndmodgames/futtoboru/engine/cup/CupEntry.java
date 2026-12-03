@@ -97,7 +97,7 @@ public final class CupEntry {
      * GD-PACK: as {@link #next(SaveGame, CompetitionEdition, Collection, int)} with the entry rule of the season pack
      * (edition {@code format}); its first round proper size, exempt count and qualifying rounds replace the
      * placeholders {@link #PROPER_CLUBS}, {@link #EXEMPT_COUNT} and {@link #MAX_QUALIFYING_ROUNDS}. Null: the
-     * placeholders. Nothing calls it with a format yet: the 16 Dec lane feeds the new season's edition format.
+     * placeholders. GD-PACK2: AuthorityManager passes the new season edition format (null while core has none).
      */
     public static Entry next(SaveGame game, CompetitionEdition last, Collection<Match> lastMatches,
             int calendarRounds, CupFormat format) {

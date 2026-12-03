@@ -1160,3 +1160,11 @@ def test_tree_wait_and_arguments(pack):
     out = errors(pack)
     assert "unknown argument `9` for `bouncesBelow`" in out
     assert "`release` is an action, not a condition" in out
+
+
+def test_competition_level_is_an_optional_int(pack):
+    """GD-PACK2: a competition may declare its pyramid `level`; a non-number is an error."""
+    edit(pack / "core" / "competitions.json", lambda d: d[0].update({"level": 2}))
+    assert errors(pack) == ""
+    edit(pack / "core" / "competitions.json", lambda d: d[0].update({"level": "two"}))
+    assert "level" in errors(pack)

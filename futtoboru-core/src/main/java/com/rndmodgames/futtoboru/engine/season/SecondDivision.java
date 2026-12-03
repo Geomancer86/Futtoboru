@@ -97,8 +97,17 @@ public final class SecondDivision {
     }
 
     private static int level() {
-        Integer n = RuleFile.integer(RuleFile.of(DATA_ID), "level");
-        return n != null ? n : 2;
+        return level(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                RuleFile.integer(RuleFile.of(DATA_ID), "level"));
+    }
+
+    /** GD-PACK2: the competition record's own {@code level} wins; else the rule file's; else 2. */
+    public static int level(com.rndmodgames.futtoboru.system.data.GameData data, Integer fromRule) {
+        Integer d = data == null ? null : data.competitionLevel(DATA_ID);
+        if (d != null) {
+            return d;
+        }
+        return fromRule != null ? fromRule : 2;
     }
 
     /**
