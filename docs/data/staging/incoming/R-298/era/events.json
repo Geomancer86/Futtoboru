@@ -93,6 +93,167 @@
     "notes": "R-298: Superliga Argentina 2017-18 (Argentina): champion Boca Juniors. First Superliga season: 28 clubs, a single round-robin of 27 matches. Boca Juniors won their 33rd title \"with one match to spare\"; the page prints Boca Juniors 2-2 Gimnasia y Esgrima (LP) on 9 May 2018 (home side not printed); runner-up not labelled (Godoy Cruz second in the table). Relegated as printed: Temperley, Olimpo, Arsenal, Chacarita Juniors. Top scorer Santiago García 17. Printed deduction: Newell's Old Boys one point for debts owed to former players (table note 3), already in the printed points. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Boca Juniors (C) 18-4-5 50-22 58; 2 Godoy Cruz 17-5-5 45-24 56; 3 San Lorenzo 14-8-5 31-20 50; 4 Huracán 13-9-5 35-24 48; 5 Talleres (C) 13-7-7 33-20 46; 6 Independiente 13-7-7 29-19 46; 7 Racing 13-6-8 46-32 45; 8 River Plate 13-6-8 39-26 45; 9 Defensa y Justicia 13-5-9 41-34 44; 10 Unión 11-10-6 33-23 43; 11 Colón 11-8-8 32-22 41; 12 Argentinos Juniors 12-5-10 36-30 41; 13 Belgrano 10-10-7 29-28 40; 14 Vélez Sarsfield 10-8-9 31-32 38; 15 Atlético Tucumán 8-12-7 29-26 36; 16 Estudiantes (LP) 10-6-11 25-26 36; 17 Banfield 9-8-10 27-24 35; 18 San Martín (SJ) 9-6-12 30-36 33; 19 Patronato 8-9-10 26-32 33; 20 Rosario Central 8-8-11 30-41 32; 21 Newell's Old Boys 8-6-13 23-28 29; 22 Lanús 6-11-10 20-37 29; 23 Gimnasia y Esgrima (LP) 7-6-14 28-43 27; 24 Tigre 4-12-11 26-33 24; 25 Temperley 5-8-14 22-46 23; 26 Chacarita Juniors 4-6-17 23-40 18; 27 Arsenal 3-8-16 19-36 17; 28 Olimpo 3-6-18 16-50 15 [flags as printed, not corrected: table: Newell's Old Boys printed 29 v 3W+D 30] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   },
   {
+    "id": "press-20141231-bolivar-champions-torneo-apertura-2014-bolivia-liga-de-futbol-profesional-boliviano-2014-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-12-31",
+    "effective": "2014-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141231-bolivar-champions-torneo-apertura-2014-bolivia-liga-de-futbol-profesional-boliviano-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Apertura 2014 (Bolivia, Liga de Fútbol Profesional Boliviano 2014-15): champion Bolívar, runner-up Oriente Petrolero. Bolivian LFPB 2014-15, Torneo Apertura (12 clubs, 22 matchdays; Bolívar 23rd title). The runner-up is not labelled (Oriente Petrolero second in the table) and no title day is printed, so 31 December 2014 is a year placeholder. Top scorer Juanmi Callejón (Bolívar) 15. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Bolívar 14-4-4 52-23 46; 2 Oriente Petrolero 13-3-6 33-18 42; 3 The Strongest 11-4-7 39-26 37; 4 Jorge Wilstermann 9-7-6 30-25 34; 5 San José 11-1-10 34-33 34; 6 Blooming 8-7-7 29-30 31; 7 Real Potosí 8-6-8 23-28 30; 8 Universitario de Sucre 9-2-11 26-35 29; 9 Nacional Potosí 7-5-10 29-32 26; 10 Petrolero 7-5-10 27-41 26; 11 Sport Boys 3-11-8 21-28 20; 12 Universitario de Pando 3-3-16 18-42 12 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151231-bolivar-champions-torneo-clausura-2015-bolivia-liga-de-futbol-profesional-boliviano-2014-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-31",
+    "effective": "2015-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151231-bolivar-champions-torneo-clausura-2015-bolivia-liga-de-futbol-profesional-boliviano-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Clausura 2015 (Bolivia, Liga de Fútbol Profesional Boliviano 2014-15): champion Bolívar, runner-up The Strongest. Bolivian LFPB 2014-15, Torneo Clausura (12 clubs; Bolívar 24th title; The Strongest second in the table, not labelled runner-up; no title day printed, 31 December 2015 is a year placeholder). Relegated: Universitario de Pando; Sport Boys played a relegation/promotion playoff and the page says it \"remains at the season 2015-16 LFPB\". Top scorer Martín Palavicini (Universitario de Sucre) 13. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Bolívar 14-4-4 44-22 46; 2 The Strongest 12-6-4 48-28 42; 3 Jorge Wilstermann 10-9-3 23-15 39; 4 Blooming 9-8-5 32-22 35; 5 Oriente Petrolero 9-7-6 39-25 34; 6 Real Potosí 10-3-9 30-23 33; 7 San José 7-6-9 33-29 27; 8 Petrolero 5-11-6 21-25 26; 9 Universitario de Sucre 7-3-12 27-36 24; 10 Nacional Potosí 5-8-9 24-29 23; 11 Sport Boys 5-3-14 24-42 18; 12 Universitario de Pando 2-6-14 15-64 12 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151218-sport-boys-champions-torneo-apertura-2015-bolivia-liga-de-futbol-profesional-boliviano-2015-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-18",
+    "effective": "2015-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151218-sport-boys-champions-torneo-apertura-2015-bolivia-liga-de-futbol-profesional-boliviano-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Apertura 2015 (Bolivia, Liga de Fútbol Profesional Boliviano 2015-16): champion Sport Boys, runner-up Bolívar. Bolivian LFPB 2015-16, Torneo Apertura (12 clubs; Sport Boys first title per the infobox; Bolívar second in the table, not labelled runner-up). The date is the table's \"updated to matches played on 18 December 2015\" note, not a printed title day. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Sport Boys 14-3-5 36-17 45; 2 Bolívar 14-1-7 52-36 43; 3 The Strongest 11-6-5 45-26 39; 4 Universitario de Sucre 10-6-6 44-43 36; 5 Oriente Petrolero 9-7-6 32-30 34; 6 Jorge Wilstermann 8-9-5 34-30 33; 7 Ciclón 9-3-10 31-38 30; 8 Blooming 6-7-9 32-38 25; 9 San José 6-6-10 31-37 24; 10 Nacional Potosí 5-6-11 38-48 21; 11 Petrolero 5-4-13 20-35 19; 12 Real Potosí 5-2-15 31-48 17 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20160516-jorge-wilstermann-champions-torneo-clausura-2016-bolivia-liga-de-futbol-profesional-boliviano-2015-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-16",
+    "effective": "2016-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160516-jorge-wilstermann-champions-torneo-clausura-2016-bolivia-liga-de-futbol-profesional-boliviano-2015-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Clausura 2016 (Bolivia, Liga de Fútbol Profesional Boliviano 2015-16): champion Jorge Wilstermann, runner-up The Strongest. Bolivian LFPB 2015-16, Torneo Clausura (12 clubs; Jorge Wilstermann 13th title per the infobox; The Strongest second in the table, not labelled runner-up). The date is the table's \"updated to matches played on 16 May 2016\" note, not a printed title day. Relegated: Ciclón (to the Liga Nacional B); Petrolero won a relegation/promotion playoff against Universitario de Beni 6-1 on aggregate and stayed up. Top scorer not printed. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Jorge Wilstermann 13-5-4 39-28 44; 2 The Strongest 11-5-6 36-24 38; 3 Universitario de Sucre 9-9-4 38-26 36; 4 Nacional Potosí 10-4-8 38-32 34; 5 Oriente Petrolero 9-7-6 29-23 34; 6 Petrolero 9-5-8 33-31 32; 7 Bolívar 6-8-8 28-30 26; 8 San José 6-7-9 30-34 25; 9 Sport Boys 5-10-7 20-27 25; 10 Real Potosí 7-3-12 31-41 24; 11 Blooming 6-5-11 27-34 23; 12 Ciclón 6-2-14 30-49 20 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161224-the-strongest-champions-torneo-apertura-2016-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-24",
+    "effective": "2016-12-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161224-the-strongest-champions-torneo-apertura-2016-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Apertura 2016 (Bolivia, Liga de Fútbol Profesional Boliviano 2016-17): champion The Strongest, runner-up Bolívar. Bolivian LFPB 2016-17, Torneo Apertura 2016 (12 clubs; The Strongest 15th title). The two clubs finished level on 49 points, so a championship playoff was played on 24 December 2016 at the Estadio Hernando Siles: The Strongest 2-1 Bolívar. Top scorers (14 each) Cristian Alessandrini (Nacional Potosí) and Juanmi Callejón (Bolívar). No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 The Strongest 14-7-1 44-12 49; 2 Bolívar 15-4-3 46-21 49; 3 Oriente Petrolero 10-4-8 25-31 34; 4 Real Potosí 9-4-9 33-30 31; 5 Blooming 8-5-9 24-25 29; 6 Jorge Wilstermann 8-5-9 28-34 29; 7 Nacional Potosí 8-4-10 41-47 28; 8 Sport Boys 6-8-8 27-31 26; 9 Universitario de Sucre 6-7-9 27-37 25; 10 San José 7-3-12 29-42 24; 11 Petrolero 6-5-11 20-19 23; 12 Guabirá 6-2-14 27-42 20 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171231-bolivar-champions-torneo-apertura-2017-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-31",
+    "effective": "2017-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171231-bolivar-champions-torneo-apertura-2017-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Apertura 2017 (Bolivia, Liga de Fútbol Profesional Boliviano 2016-17): champion Bolívar, runner-up The Strongest. Bolivian LFPB 2016-17, Torneo Apertura 2017 (12 clubs; Bolívar 27th title; The Strongest second in the table, not labelled runner-up). No title day printed, 31 December 2017 is a year placeholder. Top scorer Carlos Saucedo (Guabirá) 17. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Bolívar 16-2-4 59-16 50; 2 The Strongest 13-2-7 47-31 41; 3 Guabirá 12-3-7 44-31 39; 4 Oriente Petrolero 11-4-7 40-31 37; 5 Blooming 11-1-10 39-50 34; 6 Nacional Potosí 10-3-9 37-35 33; 7 San José 7-7-8 33-32 28; 8 Sport Boys 8-4-10 41-50 28; 9 Real Potosí 8-1-13 30-50 25; 10 Jorge Wilstermann 6-5-11 26-34 23; 11 Petrolero 5-5-12 36-51 20; 12 Universitario de Sucre 5-3-14 21-42 18 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171231-bolivar-champions-torneo-clausura-2017-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-31",
+    "effective": "2017-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171231-bolivar-champions-torneo-clausura-2017-bolivia-liga-de-futbol-profesional-boliviano-2016-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+    ],
+    "notes": "R-298: Torneo Clausura 2017 (Bolivia, Liga de Fútbol Profesional Boliviano 2016-17): champion Bolívar, runner-up The Strongest. Bolivian LFPB 2016-17, Torneo Clausura 2017 (12 clubs; Bolívar 28th title; The Strongest second in the table, not labelled runner-up). No title day printed, 31 December 2017 is a year placeholder. Printed: Bolívar were awarded two points because of a rules breach by Jorge Wilstermann in their match; Jorge Wilstermann had three points deducted for fielding foreign players in breach of the rules in that match. Relegated: Petrolero (lost the relegation/promotion playoff to Destroyers). Top scorer Gilbert Álvarez (Jorge Wilstermann) 15. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): 1 Bolívar 12-6-4 35-26 44; 2 The Strongest 12-4-6 42-24 40; 3 Jorge Wilstermann 12-4-6 38-23 37; 4 San José 10-3-9 31-26 33; 5 Blooming 7-11-4 24-16 32; 6 Oriente Petrolero 7-7-8 28-30 28; 7 Guabirá 8-4-10 29-32 28; 8 Petrolero 6-8-8 24-23 26; 9 Universitario de Sucre 7-5-10 26-34 26; 10 Real Potosí 7-4-11 21-36 25; 11 Sport Boys 6-5-11 24-41 23; 12 Nacional Potosí 6-3-13 25-36 21 [flags as printed, not corrected: table: Bolívar printed 44 v 3W+D 42, Jorge Wilstermann printed 37 v 3W+D 40] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
     "id": "press-20150503-vasco-da-gama-champions-campeonato-carioca-de-futebol-de-2015",
     "kind": "authority",
     "authority": "press",
@@ -390,6 +551,144 @@
       "https://en.wikipedia.org/wiki/2016_Categor%C3%ADa_Primera_A_season"
     ],
     "notes": "R-298: Torneo Finalización 2016 (Colombia, Categoría Primera A): champion Santa Fe, runner-up Deportes Tolima. Categoría Primera A 2016, Torneo Finalización (20 clubs; Santa Fe 9th title). Finals: 14 December 2016 Deportes Tolima 0-0 Santa Fe (Estadio Manuel Murillo Toro, Ibagué) and 18 December 2016 Santa Fe 1-0 Deportes Tolima (Estadio El Campín, Bogotá). Semi-finals: Santa Fe v Atlético Nacional 5-1 (legs 1-1, 4-0), Atlético Bucaramanga v Deportes Tolima 2-2 (Tolima 4-2 on penalties; legs 1-0, 1-2). Top scorer Ayron del Valle (Millonarios) 12. First stage only below; the aggregate table printed Santa Fe 85, Atlético Nacional 84, Independiente Medellín 83 and is not repeated. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Nacional 9-10-1 32-19 37; 2 Deportivo Cali 10-4-6 25-17 34; 3 Deportes Tolima 8-9-3 25-16 33; 4 Santa Fe 9-6-5 22-15 33; 5 Independiente Medellín 9-6-5 31-26 33; 6 Millonarios 10-3-7 28-23 33; 7 Atlético Bucaramanga 9-5-6 26-19 32; 8 Patriotas 9-5-6 23-19 32; 9 Envigado 9-5-6 23-20 32; 10 Alianza Petrolera 8-6-6 22-17 30; 11 Junior 7-7-6 25-27 28; 12 Rionegro Águilas 7-5-8 23-28 26; 13 Once Caldas 7-4-9 25-24 25; 14 La Equidad 5-8-7 24-27 23; 15 Jaguares 6-5-9 16-20 23; 16 Atlético Huila 6-5-9 18-27 23; 17 Fortaleza 5-5-10 20-28 20; 18 Deportivo Pasto 5-5-10 19-28 20; 19 Cortuluá 3-5-12 22-34 14; 20 Boyacá Chicó 4-2-14 18-33 14 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20170618-atletico-nacional-champions-torneo-apertura-2017-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-18",
+    "effective": "2017-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170618-atletico-nacional-champions-torneo-apertura-2017-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Apertura 2017 (Colombia, Categoría Primera A): champion Atlético Nacional, runner-up Deportivo Cali. Categoría Primera A 2017 (Liga Águila), Torneo Apertura (20 clubs, 20 first-stage rounds; Atlético Nacional 16th title). Finals: 14 June 2017 Deportivo Cali 2-0 Atlético Nacional and 18 June 2017 Atlético Nacional 5-1 Deportivo Cali (5-3 on aggregate). Semi-finals: Millonarios 0-1 Atlético Nacional (0-0 on 7 June, 0-1 on 11 June), América de Cali 0-2 Deportivo Cali (0-0 on 8 June, 0-2 on 11 June). Top scorer Dayro Moreno 14. No deductions printed. First stage only below; first 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Nacional 15-4-1 33-9 49; 2 Independiente Medellín 13-3-4 35-23 42; 3 Deportivo Pasto 10-5-5 31-20 35; 4 Millonarios 10-3-7 29-17 33; 5 Jaguares 8-7-5 18-16 31; 6 Deportivo Cali 7-9-4 27-20 30; 7 América de Cali 8-5-7 26-21 29; 8 Atlético Bucaramanga 8-5-7 16-17 29; 9 Santa Fe 7-7-6 16-20 28; 10 Alianza Petrolera 7-6-7 24-24 27; 11 Patriotas 5-9-6 17-18 24; 12 Junior 6-5-9 25-26 23; 13 La Equidad 5-8-7 15-18 23; 14 Rionegro Águilas 4-9-7 14-21 21; 15 Atlético Huila 6-3-11 16-25 21; 16 Once Caldas 5-6-9 18-29 21; 17 Deportes Tolima 5-5-10 24-28 20; 18 Tigres 4-7-9 11-23 19; 19 Envigado 4-6-10 18-26 18; 20 Cortuluá 4-6-10 19-31 18 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171231-millonarios-champions-torneo-finalizacion-2017-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-31",
+    "effective": "2017-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171231-millonarios-champions-torneo-finalizacion-2017-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Finalización 2017 (Colombia, Categoría Primera A): champion Millonarios, runner-up Santa Fe. Categoría Primera A 2017 (Liga Águila), Torneo Finalización (20 clubs; Millonarios 15th title; the final was against Santa Fe per the article's summary). The final's legs, dates and scores are cut off in the text read, so 31 December is a year placeholder. Top scorers: four players on 11 goals, names not printed. Relegated (2017): Cortuluá and Tigres. No deductions printed. First stage only below; first 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Junior 12-3-5 32-15 39; 2 Santa Fe 11-6-3 21-10 39; 3 Atlético Nacional 12-2-6 25-12 38; 4 Millonarios 10-6-4 26-14 36; 5 Deportes Tolima 9-6-5 25-20 33; 6 América de Cali 8-7-5 19-15 31; 7 La Equidad 7-9-4 25-18 30; 8 Jaguares 7-7-6 25-21 28; 9 Independiente Medellín 7-6-7 23-20 27; 10 Atlético Huila 7-6-7 21-23 27; 11 Envigado 7-5-8 19-23 26; 12 Tigres 7-5-8 13-19 26; 13 Cortuluá 7-3-10 17-28 24; 14 Deportivo Cali 6-5-9 25-32 23; 15 Deportivo Pasto 6-3-11 25-29 21; 16 Patriotas 4-9-7 19-25 21; 17 Once Caldas 5-6-9 16-24 21; 18 Alianza Petrolera 5-4-11 16-28 19; 19 Atlético Bucaramanga 4-6-10 18-23 18; 20 Rionegro Águilas 4-6-10 16-26 18 [flags as printed, not corrected: First stage: sum GF 426 v GA 425] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20180609-deportes-tolima-champions-torneo-apertura-2018-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-06-09",
+    "effective": "2018-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180609-deportes-tolima-champions-torneo-apertura-2018-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Apertura 2018 (Colombia, Categoría Primera A): champion Deportes Tolima, runner-up Atlético Nacional. Categoría Primera A 2018, Torneo Apertura (20 clubs, 19 first-stage rounds; Deportes Tolima 2nd title). Finals: 6 June 2018 Deportes Tolima 0-1 Atlético Nacional (Ibagué) and 9 June 2018 Atlético Nacional 1-2 Deportes Tolima (venue not printed); 2-2 on aggregate, Tolima 4-2 on penalties (Atlético Nacional is not labelled \"runner-up\" in the text). Semi-finals: Atlético Huila 0-0 Atlético Nacional (29 May) and 0-0 (2 June), Nacional 4-2 on penalties; Deportes Tolima 1-0 Independiente Medellín (30 May) and 0-1 (3 June), Tolima 5-3 on penalties. Top scorer Germán Cano 12. Relegated (2018): Boyacá Chicó and Leones. No deductions printed. First stage only below. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage: 1 Atlético Nacional 12-5-2 23-10 41; 2 Independiente Medellín 11-2-6 32-23 35; 3 Deportes Tolima 9-6-4 22-14 33; 4 Atlético Huila 9-3-7 20-12 30; 5 Junior 8-6-5 19-16 30; 6 Deportivo Cali 9-2-8 26-17 29; 7 Patriotas 8-5-6 17-18 29; 8 Once Caldas 8-3-8 26-26 27; 9 Millonarios 7-5-7 19-18 26; 10 Envigado 7-5-7 19-19 26; 11 La Equidad 6-7-6 18-15 25; 12 Santa Fe 7-4-8 20-19 25; 13 Rionegro Águilas 6-7-6 18-22 25; 14 Jaguares 7-4-8 16-23 25; 15 Alianza Petrolera 6-5-8 24-26 23; 16 Atlético Bucaramanga 6-5-8 22-24 23; 17 América de Cali 6-4-9 22-31 22; 18 Deportivo Pasto 5-5-9 15-19 20; 19 Boyacá Chicó 4-4-11 16-32 16; 20 Leones 2-7-10 13-23 13 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151231-fbc-melgar-champions-campeonato-descentralizado-2015-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-31",
+    "effective": "2015-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151231-fbc-melgar-champions-campeonato-descentralizado-2015-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2015"
+    ],
+    "notes": "R-298: Campeonato Descentralizado 2015 (Perú): champion FBC Melgar, runner-up Sporting Cristal. Peruvian Primera División 2015 (17 clubs; FBC Melgar champion, \"2 titles\" in the infobox; runner-up Sporting Cristal). The finals and play-offs, the Clausura and the accumulated table are cut off in the first 100,000 characters (of 337,278), so the title day is not printed (31 December is a year placeholder) and the table below is the Torneo Apertura table only, not the title table. Relegated: Cienciano, Sport Loreto and León de Huánuco (infobox \"Descenso(s)\"); Los Caimanes and San Simón went down to the Segunda División 2015 on the 2014 results. Top scorer Lionard Pajoy (Unión Comercio) 25. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Torneo Apertura: 1 Sporting Cristal 9-4-3 28-16 30; 2 FBC Melgar 8-6-2 22-11 30; 3 Deportivo Municipal 7-7-2 19-13 28; 4 Real Garcilaso 8-4-4 22-20 28; 5 Alianza Lima 8-2-6 20-14 26; 6 Unión Comercio 7-5-4 21-19 26; 7 Universidad César Vallejo 6-6-4 24-20 24; 8 Juan Aurich 6-4-6 24-18 22; 9 Sport Huancayo 5-7-4 19-17 22; 10 Alianza Atlético 6-3-7 19-20 21; 11 Cienciano 5-4-7 23-23 19; 12 León de Huánuco 5-3-8 21-28 18; 13 Sport Loreto 4-5-7 14-18 17; 14 Universitario 3-6-7 10-17 15; 15 Ayacucho FC 4-3-9 15-25 15; 16 UTC 3-5-8 21-31 14; 17 Universidad San Martín 3-4-9 14-23 13 [flags as printed, not corrected: Torneo Apertura: Sporting Cristal printed 30 v 3W+D 31, sum GF 336 v GA 333] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161231-sporting-cristal-champions-campeonato-descentralizado-2016-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-31",
+    "effective": "2016-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161231-sporting-cristal-champions-campeonato-descentralizado-2016-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2016"
+    ],
+    "notes": "R-298: Campeonato Descentralizado 2016 (Perú): champion Sporting Cristal, runner-up FBC Melgar. Peruvian Primera División 2016 (16 clubs; Sporting Cristal champion, \"18 titles\" in the infobox; second FBC Melgar, third Universitario). The page is cut off after the Apertura first-round fixtures (first 100,000 characters of 340,424): the Clausura, accumulated table, play-offs and top-scorer section are not read, so the title day is not printed (31 December is a year placeholder) and the table below is the Torneo Apertura table only (Universitario won the Apertura), not the title table. Relegated (infobox): Universidad César Vallejo and Defensor La Bocana; the body text for the 2015 season names Cienciano, Sport Loreto and León de Huánuco (León de Huánuco inactive after a TAS lawsuit). Top scorer Robinson Aponzá (Alianza Atlético) 30 as the page gives it. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Torneo Apertura: 1 Universitario 11-2-2 31-12 35; 2 Sporting Cristal 7-5-3 21-11 26; 3 Alianza Lima 8-2-5 24-18 26; 4 Deportivo Municipal 7-4-4 19-18 25; 5 FBC Melgar 7-3-5 24-18 24; 6 Alianza Atlético 7-2-6 24-21 23; 7 Juan Aurich 5-7-3 20-20 22; 8 Real Garcilaso 5-5-5 22-22 20; 9 Sport Huancayo 4-7-4 14-12 19; 10 Unión Comercio 5-4-6 18-23 19; 11 Comerciantes Unidos 5-3-7 18-18 18; 12 UTC 4-6-5 21-23 18; 13 Defensor La Bocana 4-4-7 30-31 16; 14 Ayacucho FC 4-4-7 13-26 16; 15 Universidad San Martín 4-2-9 15-26 14; 16 Universidad César Vallejo 1-4-10 14-29 7 [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181231-junior-champions-torneo-finalizacion-2018-colombia-categoria-primera-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-31",
+    "effective": "2018-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181231-junior-champions-torneo-finalizacion-2018-colombia-categoria-primera-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Categor%C3%ADa_Primera_A_season"
+    ],
+    "notes": "R-298: Torneo Finalización 2018 (Colombia, Categoría Primera A): champion Junior, runner-up Independiente Medellín. Categoría Primera A 2018, Torneo Finalización (Junior 8th title; the introduction says Junior beat Independiente Medellín 5-4 on aggregate in the finals). The first-stage table, the semi-finals and the finals' dates and scores are cut off in the first 100,000 characters (of 198,126), so no table is staged and 31 December is a year placeholder. Top scorer Germán Cano 20. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): First stage not read:  [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   },
   {
     "id": "press-20151231-emelec-champions-campeonato-ecuatoriano-de-futbol-2015-serie-a",
@@ -873,5 +1172,97 @@
       "https://en.wikipedia.org/wiki/2018_Uruguayan_Primera_Divisi%C3%B3n_season"
     ],
     "notes": "R-298: Campeonato Uruguayo 2018 (Primera División): champion Peñarol, runner-up Nacional. Uruguayan Primera División 2018 (Peñarol 50th title): Apertura winner Nacional, Intermedio winner Nacional (final 10 June 2018 Nacional 3-2 Torque), Clausura winner Peñarol. Championship playoff 11 November 2018, Estadio Centenario: Nacional 1-2 Peñarol a.e.t. (the page labels it \"Semi-final\"; its bracket is garbled, the scorer attribution is unclear). El Tanque Sisley withdrew over debts (Apertura and Clausura rows 0-0-0-0 with the opponents awarded three points and no goals counted, so the row is left out of the tables below). Liverpool were awarded two points and Boston River had one point deducted for a rules breach by a Boston River staff member in the Apertura. Relegated: Torque, Atenas, El Tanque Sisley (withdrawal). The aggregate table (Serie B points weighted x7/6, decimals such as 50.5) is not integer and is left out: printed top two Peñarol 86 and Nacional 85. Top scorers: Apertura David Terans 10, Intermedio Cristian Palacios 8, Clausura Gabriel Fernández 9. Only the first 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Apertura: 1 Nacional 12-2-1 26-8 38; 2 Peñarol 11-3-1 28-10 36; 3 Danubio 9-3-3 23-13 30; 4 Defensor Sporting 9-3-3 26-20 30; 5 Liverpool 7-4-4 17-16 27; 6 River Plate 7-4-4 28-22 25; 7 Cerro 7-4-4 16-18 25; 8 Progreso 6-3-6 25-17 21; 9 Fénix 6-2-7 18-18 20; 10 Boston River 5-5-5 17-21 19; 11 Montevideo Wanderers 5-3-7 14-20 18; 12 Atenas 5-1-9 11-27 16; 13 Racing 3-3-9 14-24 12; 14 Torque 2-4-9 13-27 10; 15 Rampla Juniors 2-4-9 12-27 10 | Intermedio Serie A: 1 Nacional 5-2-0 19-5 17; 2 Cerro 3-4-0 9-5 13; 3 Danubio 3-1-3 12-12 10; 4 Racing 3-1-3 5-9 10; 5 Montevideo Wanderers 3-0-4 8-10 9; 6 Liverpool 2-2-3 10-11 8; 7 Rampla Juniors 2-0-5 9-14 6; 8 Fénix 1-2-4 7-13 5 | Intermedio Serie B: 1 Torque 4-1-1 10-6 13; 2 Peñarol 4-0-2 20-10 12; 3 River Plate 2-3-1 5-9 9; 4 Atenas 2-2-2 6-5 8; 5 Progreso 1-3-2 5-7 6; 6 Defensor Sporting 2-0-4 4-8 6; 7 Boston River 1-1-4 2-7 4 | Clausura: 1 Peñarol 11-3-1 25-10 36; 2 Nacional 9-3-3 19-14 30; 3 Montevideo Wanderers 8-4-3 26-20 28; 4 Racing 7-4-4 17-13 25; 5 Liverpool 6-5-4 22-17 23; 6 Defensor Sporting 6-4-5 23-19 22; 7 Progreso 6-4-5 21-19 22; 8 Rampla Juniors 5-6-4 16-16 21; 9 Cerro 5-6-4 22-23 21; 10 Danubio 4-8-3 13-15 20; 11 Torque 4-6-5 16-18 18; 12 Fénix 5-3-7 16-19 18; 13 River Plate 4-3-8 20-33 15; 14 Boston River 4-2-9 14-22 14; 15 Atenas 2-7-6 12-24 13 [flags as printed, not corrected: Apertura: Liverpool printed 27 v 3W+D 25, Boston River printed 19 v 3W+D 20, sum W 96 v L 81 / Clausura: sum W 86 v L 71] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20151231-deportivo-tachira-champions-primera-division-de-venezuela-2014-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-12-31",
+    "effective": "2015-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151231-deportivo-tachira-champions-primera-division-de-venezuela-2014-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2014-15"
+    ],
+    "notes": "R-298: Primera División de Venezuela 2014-15: champion Deportivo Táchira, runner-up Trujillanos FC. Venezuelan Primera División 2014-15 (18 clubs, 34 matches in the printed table). The table marks Deportivo Táchira \"(C) Campeón Absoluto\" with no explanation of how the title was decided; the final's first leg Trujillanos FC 0-0 Deportivo Táchira was played on 10 May 2015 at the Estadio José Alberto Pérez, Valera, and the second-leg score and date are cut off, so 31 December 2015 is a year placeholder. Runner-up Trujillanos FC (second in the infobox). The only standings table, titled \"Clasificación de equipos\" (updated 6 May 2015, not labelled Apertura, Clausura or accumulated), is below; Caracas FC top it. Relegated: the page does not name them (the relegations it names are from 2013-14). Top scorer Edwin Aguilar (Deportivo Anzoátegui) 23. No deductions printed. First 100,000 characters read. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Clasificación de equipos: 1 Caracas FC 21-7-6 56-27 70; 2 Deportivo Táchira 19-7-8 64-33 64; 3 Deportivo La Guaira 17-8-9 48-33 59; 4 Deportivo Anzoátegui 17-7-10 59-38 58; 5 Zamora FC 16-10-8 48-33 58; 6 Trujillanos FC 16-8-10 42-35 56; 7 Aragua FC 15-8-11 55-47 53; 8 Deportivo Lara 12-16-6 47-36 52; 9 Mineros de Guayana 13-11-10 43-39 50; 10 Tucanes de Amazonas 10-11-13 22-41 41; 11 Atlético Venezuela 9-12-13 31-35 39; 12 Carabobo FC 9-12-13 41-46 39; 13 Estudiantes de Mérida 12-10-12 38-42 37; 14 Metropolitanos FC 8-10-16 37-55 34; 15 Zulia FC 8-8-18 26-45 32; 16 Deportivo Petare 6-11-15 15-31 28; 17 Llaneros de Guanare 7-5-22 36-62 26; 18 Portuguesa FC 4-11-19 28-58 23 [flags as printed, not corrected: Clasificación de equipos: Estudiantes de Mérida printed 37 v 3W+D 46, Deportivo Petare W+D+L=32 v P 34, Deportivo Petare printed 28 v 3W+D 29] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20161211-zamora-fc-champions-primera-division-de-venezuela-2016-campeonato-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-12-11",
+    "effective": "2016-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161211-zamora-fc-champions-primera-division-de-venezuela-2016-campeonato-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2016"
+    ],
+    "notes": "R-298: Primera División de Venezuela 2016 (Campeonato Nacional): champion Zamora FC, runner-up Zulia FC. Venezuelan Primera División 2016 (Zamora FC's third title as printed). Final: first leg 4 December 2016 Zamora FC 2-1 Zulia FC (Estadio Agustín Tovar, Barinas), second leg and decisive match 11 December 2016 Zulia FC 1-2 Zamora FC (Estadio José Encarnación Romero, Maracaibo). Relegated (infobox): Ureña SC, Llaneros de Guanare, Petare FC, Estudiantes de Caracas; the relegation table of the Torneo de Adecuación sends down Metropolitanos FC (19th) and Tucanes de Amazonas (20th). Top scorer Gabriel Torres (Zamora FC) 22. The standings tables are not in the first 100,000 characters read (page 128,189 characters), so none is staged. No deductions printed. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Tables not read:  [no flags: every row W+D+L = played, points = 3W+D, sum GF = sum GA] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20171213-monagas-sc-and-deportivo-lara-champions-primera-division-de-venezuela-2017",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-12-13",
+    "effective": "2017-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171213-monagas-sc-and-deportivo-lara-champions-primera-division-de-venezuela-2017",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2017"
+    ],
+    "notes": "R-298: Primera División de Venezuela 2017: champion Monagas SC and Deportivo Lara. Venezuelan Primera División 2017: Monagas SC won the Torneo Apertura (first title), Deportivo Lara the Torneo Clausura (second title). The absolute champion is not printed in the part read (the infobox lists Deportivo Lara as \"Segundo\"; the second leg of the final is cut off), so no single champion is stated. Final first leg 13 December 2017, Estadio Monumental de Maturín: Monagas SC 0-1 Deportivo Lara (23,177 spectators); second-leg date and score not printed. Relegated: Deportivo JBL del Zulia and Atlético Socopó F.C. (the page lists Atlético Socopó also as promoted, unresolved). Top scorer not read. Printed sanctions: Deportivo Anzoátegui 3 points deducted and a payments failure for its men's and women's teams; Atlético Venezuela v Mineros de Guayana (round 12) 2-1 changed to 3-0 for Atlético Venezuela for an ineligible player (Angelo Peña); Mineros de Guayana v Portuguesa (round 13) 1-0 changed to 0-3 for the same player; Zulia v Deportivo Táchira (round 17) 2-0 changed to 0-3 for ineligible foreign players. Apertura and Clausura tables are not printed (only a position chart); the accumulated table is below. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Tabla acumulada: 1 Carabobo F.C. 19-9-6 64-25 66; 2 Deportivo Táchira F.C. 16-11-7 48-33 59; 3 A.C.C.D. Mineros de Guayana 16-8-10 58-48 56; 4 A.C. Deportivo Lara 15-10-9 47-35 55; 5 Zamora F.C. 14-12-8 47-35 54; 6 Monagas S.C. 14-11-9 50-39 53; 7 Caracas F.C. 15-8-11 48-39 53; 8 Deportivo La Guaira F.C. 13-8-13 47-39 47; 9 Estudiantes de Mérida F.C. 11-13-10 37-39 46; 10 Zulia F.C. 13-5-16 47-56 44; 11 Trujillanos F.C. 10-10-14 32-47 40; 12 Deportivo Anzoátegui S.C. 9-15-10 35-35 39; 13 Aragua F.C. 9-12-13 34-42 39; 14 Portuguesa F.C. 8-14-12 35-46 38; 15 Metropolitanos F.C. 9-11-14 30-47 38; 16 Atlético Venezuela C.F. 9-9-16 39-52 36; 17 Deportivo JBL del Zulia 10-5-19 34-54 35; 18 Atlético Socopó F.C. 6-9-19 28-52 27 [flags as printed, not corrected: Tabla acumulada: Deportivo Anzoátegui S.C. printed 39 v 3W+D 42, sum GF 760 v GA 763] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20181231-zamora-fc-champions-primera-division-de-venezuela-2018",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-31",
+    "effective": "2018-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181231-zamora-fc-champions-primera-division-de-venezuela-2018",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2018"
+    ],
+    "notes": "R-298: Primera División de Venezuela 2018: champion Zamora FC, runner-up Deportivo Lara. Venezuelan Primera División 2018: Zamora FC won the Torneo Apertura (second title) and Deportivo Lara the Torneo Clausura (third title); the infobox lists Zamora FC first (4 titles) and Deportivo Lara second, but the second leg of the final is cut off. Final first leg 2 December 2018, Estadio Metropolitano de Cabudare: Deportivo Lara 1-1 Zamora FC (14,022 spectators); second-leg date and score not printed, so 31 December 2018 is a year placeholder. Relegated: the page states the rule (the bottom two of the accumulated table descend) but does not name them for 2018. Top scorer Anthony Uribe (Zamora FC) 15. No deductions printed. Apertura and Clausura tables not printed; the accumulated table (last updated 28 October 2018) is below; the page body says \"temporada 2019\" in its introduction. Final table (columns: team, W-D-L, GF-GA, points; printed order; as printed on the page; checked in code before writing: W+D+L = played, points = 3W+D, goal difference, sums of GF and GA): Tabla acumulada: 1 Zamora FC 17-8-9 46-34 59; 2 Caracas FC 17-7-10 44-32 58; 3 Deportivo La Guaira 16-10-9 48-41 58; 4 Mineros de Guayana 14-15-5 45-29 57; 5 Deportivo Lara 14-14-6 41-26 56; 6 Estudiantes de Mérida 14-13-7 52-40 55; 7 Deportivo Táchira 13-12-9 44-34 51; 8 Monagas SC 13-11-10 44-31 50; 9 Carabobo FC 13-11-10 42-35 50; 10 Trujillanos 13-11-10 38-38 50; 11 Zulia FC 9-13-12 49-45 40; 12 Atlético Venezuela 10-10-14 39-46 40; 13 Aragua FC 9-10-15 30-35 37; 14 Academia Puerto Cabello 7-14-13 29-37 35; 15 Estudiantes de Caracas 8-8-18 30-55 32; 16 Portuguesa FC 8-8-18 27-52 32; 17 Metropolitanos FC 6-9-19 27-48 27; 18 Deportivo Anzoátegui 6-14-14 31-48 26 [flags as printed, not corrected: Tabla acumulada: Deportivo La Guaira W+D+L=35 v P 34, Deportivo Anzoátegui printed 26 v 3W+D 32, sum W 207 v L 208] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   }
 ]
