@@ -3016,5 +3016,511 @@
       }
     ],
     "notes": "R-374: Jangwani ward, Ilala District, Dar es Salaam; founded 11 February 1935 (officially recognised history), when Dar es Salaam Africans formed a team to play clubs seen as non-African; a 1936 split produced Queens F.C./Sunderland F.C., now Simba SC; names printed without years: New Young, Dar es Salaam Young Africans SC, Young Africans Sports Club; 2020 consultancy deal with La Liga. Honours as printed: Tanzanian Premier League 26 years listed (1968 to 1972, 1974, 1981, 1983, 1987, 1991, 1996, 1997, 2000, 2005, 2006, 2008, 2009, 2011, 2012-13, 2014-15 to 2016-17, 2021-22 to 2024-25; the page says 27 and the lead cites 31, conflicts kept); FAT Cup 2015-16, 2021-22, 2022-23, 2023-24; CECAFA Club Championship 1975, 1993, 1999, 2011, 2012; CAF Confederation Cup runners-up 2023. Nicknames Wananchi, Vijana Stars, Waarabu Weusi. Ground Benjamin Mkapa Stadium (60,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "lijabatho-fc",
+    "name": "Lijabatho",
+    "fullName": "Lijabatho Football Club",
+    "country": "lesotho",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lijabatho_FC"
+    ],
+    "notes": "R-374: Morija; founding year not printed; promoted to the Lesotho Premier League in 2019 as Southern Stream Division A winners; signed a three-year deal with Metropolitan Lesotho for a supporters' funeral scheme in 2022; received major investment before 2025-26, hired coach James Madidilane in January and won its first league title. Honours as printed: Lesotho Premier League 2025-26. Ground not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "gaborone-united-sc",
+    "name": "Gaborone United",
+    "fullName": "Gaborone United Football Club",
+    "founded": 1967,
+    "country": "botswana",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaborone_United_S.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Moyagoleele",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaborone_United_S.C."
+        ]
+      },
+      {
+        "name": "Reds",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaborone_United_S.C."
+        ]
+      },
+      {
+        "name": "Money Machine",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gaborone_United_S.C."
+        ]
+      }
+    ],
+    "notes": "R-374: Gaborone; founded 1967 (the text calls it Gaborone United Sporting Club); the page prints only two descriptive history sentences. Honours as printed: Botswana Premier League 1967, 1969, 1970, 1986, 1990, 2009, 2022, 2024-25, 2025-26; FA Challenge Cup 1968, 1970, 1984, 1985, 1990, 2012, 2020, 2022, 2023; Independence Cup 1978 to 1981, 1984, 1985, 1992, 1993; Mascom Top 8 Cup 2013, 2015. Nicknames Moyagoleele, Reds, Money Machine. Ground Gaborone United Stadium (5,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "asswehly-sc",
+    "name": "Asswehly",
+    "fullName": "Asswehly Sports Club",
+    "founded": 1944,
+    "country": "lybia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asswehly_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "Red Knights",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      },
+      {
+        "name": "Martyrs Brigades",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "The Workers Club",
+        "from": 1944,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      },
+      {
+        "name": "Alislah",
+        "from": 1945,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      },
+      {
+        "name": "That Arremal",
+        "from": 1948,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      },
+      {
+        "name": "Alahly Misrata",
+        "from": 1951,
+        "to": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      },
+      {
+        "name": "Asswehly",
+        "from": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Asswehly_SC"
+        ]
+      }
+    ],
+    "notes": "R-374: Misrata; founded 11 May 1944; names printed: The Workers Club (founding), Alislah 1945, That Arremal 1948, Alahly Misrata 1951, Asswehly 1972; fields teams in several sports. Honours as printed: Libyan Premier League 2025-26; Libyan Second Division 1965, 1967, 1969, 1971, 1973, 1975, 1979, 1982, 1988, 1990, 1992, 1996; Libyan Cup finalist 1993-94, 1999-2000; Champion of Tripoli Province 1962. Nicknames Red Knights, Martyrs Brigades. Ground Misrata Stadium (10,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "aigles-du-congo",
+    "name": "Aigles du Congo",
+    "fullName": "Football Club Les Aigles du Congo",
+    "founded": 2023,
+    "country": "democratic-republic-of-the-congo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aigles_du_Congo"
+    ],
+    "nicknames": [
+      {
+        "name": "Les Samouraïs",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aigles_du_Congo"
+        ]
+      }
+    ],
+    "notes": "R-374: Kinshasa; founded 21 August 2023 when businessman Vidiye Tshimanga bought the Linafoot licence of JS Kinshasa and announced a multi-sport club that was not a continuation of JS Kinshasa; won its first national championship in 2024-25. Honours as printed: Linafoot 2024-25. Nickname Les Samouraïs. Ground Stade des Martyrs (80,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "apr-fc",
+    "name": "APR",
+    "fullName": "Armée Patriotique Rwandaise Football Club",
+    "founded": 1993,
+    "country": "rwanda",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/APR_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Intare",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/APR_F.C."
+        ]
+      }
+    ],
+    "notes": "R-374: Kigali; founded 1 June 1993 as the team of the Rwandese Patriotic Front; reached the second round of the CAF Champions League in 2022, its first time at that stage. Honours as printed: Rwandan Premier League 22 titles in the text (24 years listed: 1995, 1996, 1999, 2000, 2001, 2003, 2005 to 2007, 2009 to 2012, 2014, 2015, 2016, 2018, 2020 to 2026); Rwandan Cup 1994, 1996, 1999, 2000, 2002, 2006 to 2008, 2010 to 2012, 2014, 2017, 2025, 2026; Kagame Interclub Cup 2004, 2007, 2010 (the page counts conflict and the Super Cup list repeats the Cup years; kept as printed). Nickname Intare (The Lions). Ground Kigali Pelé Stadium (22,000; opening year and coordinates not stated). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "el-merriekh-bentiu",
+    "name": "El Merriekh Bentiu",
+    "fullName": "El Merriekh SC Bentiu",
+    "founded": 1962,
+    "country": "south-sudan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Merriekh_Bentiu"
+    ],
+    "notes": "R-374: Founded 1962; the page lists the city as Juba (the club's name points to Bentiu; the page has no history section). Honours as printed: South Sudan Football Championship 2024; South Sudan National Cup 2018, 2023. Ground Juba Stadium (12,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "heegan-fc",
+    "name": "Heegan",
+    "fullName": "Heegan Football Club",
+    "founded": 1950,
+    "country": "somalia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heegan_FC"
+    ],
+    "nameHistory": [
+      {
+        "name": "Somali Police FC",
+        "from": 1950,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Heegan_FC"
+        ]
+      }
+    ],
+    "notes": "R-374: Horseed, a district of Merca; founded 1950 at the Port of Merca by descendants of Italian colonists during the UN mandate period; Somali Police FC until 2013; won the Somalia League in its inaugural season, 1967, and again in 2014-15. Honours as printed: Somalia League 1967, 2015. Ground Banadir Stadium, rebuilt (20,000; opening year and coordinates not listed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "sidama-coffee-sc",
+    "name": "Sidama Coffee",
+    "fullName": "Sidama Coffee Sport Club",
+    "founded": 2006,
+    "country": "ethiopia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidama_Coffee_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Tigers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sidama_Coffee_SC"
+        ]
+      },
+      {
+        "name": "Dara Kenema",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sidama_Coffee_SC"
+        ]
+      }
+    ],
+    "notes": "R-374: Sidama; founded 27 August 2006 as Dara Kenema (renamed Sidama Coffee, year not printed), one of three clubs representing Sidama Zone in the South regional championships; won the second-division Higher League in 2009 and was promoted; won the 2016 South Castle Cup (3-1 v Arba Minch City). Honours as printed: Ethiopian Premier League 2025-26. Nicknames The Tigers, Dara Kenema. Ground: infobox Fura International Stadium (29,500), the Ground section says Atur Hawassa Stadium (conflict kept); opening year and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "rahimo-fc",
+    "name": "Rahimo",
+    "fullName": "Rahim Ouédraogo Football Club",
+    "founded": 2012,
+    "country": "burkina-faso",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rahimo_FC"
+    ],
+    "notes": "R-374: Bobo-Dioulasso; founded in 2012 by Rahim Ouédraogo, a retired Burkina Faso international; first Burkinabé Premier League title in May 2019, drawn against Enyimba in the 2019-20 CAF Champions League preliminary round. Honours as printed: Burkinabé Premier League 2018-19, 2024-25, 2025-26; Coupe du Faso 2019; SuperCup 2020. Ground Stade Wobi (10,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "asc-kara",
+    "name": "ASC Kara",
+    "fullName": "Association Sportive des Conducteurs de Kozah",
+    "country": "togo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Kara"
+    ],
+    "nicknames": [
+      {
+        "name": "ASCK",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/ASC_Kara"
+        ]
+      }
+    ],
+    "notes": "R-374: Kara; founding year not printed; short name ASCK; Togolese Championnat National 2018-19 and again 2025 (second title; the infobox reads 2025-26). Ground Stade Municipal, Kara (10,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-canchungo",
+    "name": "Canchungo",
+    "fullName": "Futebol Clube de Canchungo",
+    "country": "guinea-bissau",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Canchungo"
+    ],
+    "notes": "R-374: Canchungo; founding year not stated; plays in the Campeonato Nacional da Guiné-Bissau; known for its academy (unsourced on the page). Honours as printed: Taça Nacional da Guiné-Bissau 2014, 2017, 2023. Ground Estádio Francinaldo Embaló (2,000, unsourced on the page; opening year and coordinates not stated). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "teungueth-fc",
+    "name": "Teungueth",
+    "fullName": "Teungueth Football Club",
+    "founded": 2013,
+    "country": "senegal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teungueth_FC"
+    ],
+    "notes": "R-374: Rufisque; founded 2013; a professional club in the Senegal Premier League (11th at the time of reading); the page has no history section and prints no honours. Ground Stade Ngalandou Diouf (7,500; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "colombe-sportive-du-dja-et-lobo",
+    "name": "Colombe Sportive",
+    "fullName": "Colombe Sportive du Dja et Lobo",
+    "founded": 1953,
+    "country": "cameroon",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colombe_Sportive_du_Dja-et-Lobo"
+    ],
+    "nicknames": [
+      {
+        "name": "The Whites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Colombe_Sportive_du_Dja-et-Lobo"
+        ]
+      }
+    ],
+    "notes": "R-374: Sangmélima; founded 1953 (per a category listing); the only Sangmélima club to have played in Elite One, debuting in 1986-87 and staying to 1993, back in 2016 after 23 years. Honours as printed: Cameroon Premiere Division 2024-25, 2026; Cameroon Cup 2024 (runners-up 2025); Super Coupe Roger Milla 2024 (runners-up 2025). Nickname The Whites. Ground Municipal Stadium, Dja-et-Lobo (2,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "asn-nigelec",
+    "name": "ASN Nigelec",
+    "fullName": "Association Sportive Nationale de la Nigelec",
+    "country": "niger",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASN_Nigelec"
+    ],
+    "notes": "R-374: Niamey; founding year not printed; first Super Ligue title in 2021-22; reached the second qualifying round of the CAF Champions League and the playoff round of the Confederation Cup in 2022-23. Honours as printed: Super Ligue 2021-22, 2025-26; Niger Cup 2013. Ground Stade Général Seyni Kountché (50,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-san-pedro",
+    "name": "San Pédro",
+    "fullName": "Football Club San-Pédro",
+    "founded": 2004,
+    "country": "ivory-coast",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_San_Pédro"
+    ],
+    "notes": "R-374: San-Pédro; created 2004 to challenge Séwé Sports, the city's leading club; promoted to the top flight in 2015-16 after losing the second-division final to Williamsville AC; third in 2017-18 (first continental place); knocked out of the 2018-19 CAF Confederation Cup playoff round by Nkana FC. Honours as printed: Ligue 1 2024; Côte d'Ivoire Cup 2019, 2025. Ground Stade Laurent Pokou (20,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "vipers-sc",
+    "name": "Vipers",
+    "fullName": "Vipers Sports Club",
+    "founded": 1969,
+    "country": "uganda",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vipers_SC"
+    ],
+    "nicknames": [
+      {
+        "name": "The Venoms",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vipers_SC"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Bunamwaya FC",
+        "from": 1969,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vipers_SC"
+        ]
+      },
+      {
+        "name": "Vipers SC",
+        "from": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vipers_SC"
+        ]
+      }
+    ],
+    "notes": "R-374: Kitende, Wakiso District; founded 1969 as Bunamwaya FC, renamed Vipers SC on 21 August 2012; first Premier League title 2009-10 with president Lawrence Mulindwa; reached the CAF Champions League group stage for the first time in 2022-23 after a penalty shoot-out win over TP Mazembe. Honours as printed: Ugandan Premier League 2009-10, 2014-15, 2017-18, 2019-20, 2021-22, 2022-23, 2024-25, 2025-26; Ugandan Cup 2015-16, 2019-20, 2022-23, 2024-25; Super Cup 2015; Pilsner Super Cup 2019. Nickname The Venoms. Ground St. Mary's Stadium-Kitende (15,000 in the infobox, 25,000 in the stadium section; refurbished in 2018, opening year not stated; coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "fc-nouadhibou",
+    "name": "Nouadhibou",
+    "fullName": "Football Club Nouadhibou",
+    "founded": 1999,
+    "country": "mauritania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nouadhibou"
+    ],
+    "nicknames": [
+      {
+        "name": "Al Zaaem",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nouadhibou"
+        ]
+      }
+    ],
+    "notes": "R-374: Nouadhibou; founded 1999 by a group of young people led by Ahmed Yahya Ould Abderrahmane, its first president; won the 2018-19 league equalling the record of seven Mauritanian titles at that point (the honours list shows 14 league titles, conflict kept: 2001, 2002, 2011, 2013, 2014, 2017-18 to 2025-26); Coupe du Président 2004, 2008, 2017, 2018, 2023; Super Cup 2011, 2013, 2018. Nickname Al Zaaem. Ground Stade Municipal de Nouadhibou (10,300; opening year and coordinates not listed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "medeama-sc",
+    "name": "Medeama",
+    "fullName": "Medeama Sporting Club",
+    "founded": 2002,
+    "country": "ghana",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Medeama_S.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Mauve and Yellow",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Medeama_S.C."
+        ]
+      }
+    ],
+    "notes": "R-374: Tarkwa, Western Region; infobox founded 18 April 2002, the history section says 2008 (conflict kept); roots in a 2008 side in the Division Three League; bought the defunct Kessben FC in 2010, licensed that December and moved from Abrankese to Tarkwa; renamed from Kessben F.C. to Medeama in January 2011. Honours as printed: Ghana Premier League 2022-23, 2025-26; Ghana FA Cup 2013, 2015; Ghana Super Cup 2015, 2023, 2026. Nickname Mauve and Yellow. Ground TNA Park (infobox) or T&A Stadium (text), 10,000, commissioned August 2024; coordinates not given. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "us-ben-guerdane",
+    "name": "US Ben Guerdane",
+    "fullName": "Union Sportive de Ben Guerdane",
+    "founded": 1936,
+    "country": "tunisia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Ben_Guerdane"
+    ],
+    "nicknames": [
+      {
+        "name": "The Cavaliers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/US_Ben_Guerdane"
+        ]
+      },
+      {
+        "name": "USBG",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/US_Ben_Guerdane"
+        ]
+      }
+    ],
+    "notes": "R-374: Ben Guerdane, southeast Tunisia; founded 1 March 1936; colours yellow and black; reached Ligue Professionnelle 1 for the first time in 2015 and plays there. Honours as printed: CLP-2 2014-15; Tunisian Cup finalist 2016-17 (no titles). Nickname The Cavaliers (USBG). Ground 7 March Stadium (10,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "psbs-biak",
+    "name": "PSBS Biak",
+    "fullName": "Persatuan Sepakbola Biak dan Sekitarnya",
+    "founded": 1964,
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSBS_Biak"
+    ],
+    "nicknames": [
+      {
+        "name": "Badai Pasifik",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSBS_Biak"
+        ]
+      }
+    ],
+    "notes": "R-374: Biak Numfor Regency, Papua; founded 12 December 1964; won the 2010 Liga Indonesia First Division and was promoted for 2011-12; after eight second-tier seasons the club was taken over by rival Persewar Waropen; won the 2023-24 Liga 2 for its first promotion to Liga 1 and was relegated from the Super League in 2025-26. Honours as printed: Liga 2 2023-24; First Division 2010-11. Nickname Badai Pasifik (The Pacific Typhoon). Ground Cendrawasih Stadium (15,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "semen-padang-fc",
+    "name": "Semen Padang",
+    "fullName": "Semen Padang Football Club",
+    "founded": 1980,
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Semen_Padang_F.C."
+    ],
+    "nicknames": [
+      {
+        "name": "Kabau Sirah",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Semen_Padang_F.C."
+        ]
+      }
+    ],
+    "notes": "R-374: Indarung, Padang, West Sumatra; founded 30 November 1980; debuted in the Galatama First Division in 1980 and won it in 1982, going up to the Galatama Premier Division. Honours as printed: top-tier title 2011-12; Piala Galatama/Piala Indonesia 1992; Indonesian Community Shield 2013. Nickname Kabau Sirah (The Red Buffaloes). Ground Gelora Haji Agus Salim Stadium (11,000; opening year and coordinates not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
+  },
+  {
+    "id": "persis-solo",
+    "name": "Persis Solo",
+    "fullName": "Persatuan Sepakbola Indonesia Soerakarta",
+    "founded": 1923,
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Persis_Solo"
+    ],
+    "nicknames": [
+      {
+        "name": "Laskar Sambernyawa",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persis_Solo"
+        ]
+      },
+      {
+        "name": "Alap-Alap Kawah Jawa",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persis_Solo"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Vorstenlandsche Voetbal Bond",
+        "from": 1923,
+        "to": 1932,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Persis_Solo"
+        ]
+      }
+    ],
+    "notes": "R-374: Surakarta, Central Java; founded 8 November 1923 as Vorstenlandsche Voetbal Bond (VVB) by Sastrosaksono, Raden Ngabehi Reksohadiprojo and Sutarman; Persatuan Sepakraga Indonesia Soerakarta from 1933 per the History section (the lead and infobox give 1935, conflict kept, so no nameHistory year for it); one of six clubs that founded the PSSI in 1930. Honours as printed: Perserikatan 1935, 1936, 1939, 1940, 1941, 1942, 1943 (runners-up 1937); Liga 2 2021-22; Perserikatan Second Division 1994; First Division runners-up 2006. Nicknames Laskar Sambernyawa, Alap-Alap Kawah Jawa. Ground Manahan Stadium (20,000; opening year and coordinates not printed). Only the first 100,000 of 109,300 characters were read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id)."
   }
 ]

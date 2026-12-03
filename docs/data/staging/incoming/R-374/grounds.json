@@ -901,5 +901,216 @@
     ],
     "notes": "R-374: Dar es Salaam; capacity 60,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
     "capacity": 60000
+  },
+  {
+    "id": "gaborone-united-stadium",
+    "name": "Gaborone United Stadium",
+    "description": "Gaborone United Stadium, Gaborone.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaborone_United_S.C."
+    ],
+    "notes": "R-374: Gaborone; capacity 5,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 5000
+  },
+  {
+    "id": "misrata-stadium",
+    "name": "Misrata Stadium",
+    "description": "Misrata Stadium, Misrata.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asswehly_SC"
+    ],
+    "notes": "R-374: Misrata; capacity 10,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000
+  },
+  {
+    "id": "stade-des-martyrs",
+    "name": "Stade des Martyrs",
+    "description": "Stade des Martyrs, Kinshasa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aigles_du_Congo"
+    ],
+    "notes": "R-374: Kinshasa; capacity 80,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 80000
+  },
+  {
+    "id": "kigali-pele-stadium",
+    "name": "Kigali Pelé Stadium",
+    "description": "Kigali Pelé Stadium, Kigali.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/APR_F.C."
+    ],
+    "notes": "R-374: Kigali; capacity 22,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 22000
+  },
+  {
+    "id": "juba-stadium",
+    "name": "Juba Stadium",
+    "description": "Juba Stadium, Juba.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Merriekh_Bentiu"
+    ],
+    "notes": "R-374: Juba; capacity 12,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 12000
+  },
+  {
+    "id": "banadir-stadium",
+    "name": "Banadir Stadium",
+    "description": "Banadir Stadium, Mogadishu.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heegan_FC"
+    ],
+    "notes": "R-374: Mogadishu; capacity 20,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20000
+  },
+  {
+    "id": "fura-international-stadium",
+    "name": "Fura International Stadium",
+    "description": "Fura International Stadium, Sidama.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sidama_Coffee_SC"
+    ],
+    "notes": "R-374: Sidama; capacity 29,500 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 29500
+  },
+  {
+    "id": "stade-wobi",
+    "name": "Stade Wobi",
+    "description": "Stade Wobi, Bobo-Dioulasso.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rahimo_FC"
+    ],
+    "notes": "R-374: Bobo-Dioulasso; capacity 10,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000
+  },
+  {
+    "id": "stade-municipal-kara",
+    "name": "Stade Municipal Kara",
+    "description": "Stade Municipal Kara, Kara.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASC_Kara"
+    ],
+    "notes": "R-374: Kara; capacity 10,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000
+  },
+  {
+    "id": "estadio-francinaldo-embalo",
+    "name": "Estádio Francinaldo Embaló",
+    "description": "Estádio Francinaldo Embaló, Canchungo.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Canchungo"
+    ],
+    "notes": "R-374: Canchungo; capacity 2,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 2000
+  },
+  {
+    "id": "stade-ngalandou-diouf",
+    "name": "Stade Ngalandou Diouf",
+    "description": "Stade Ngalandou Diouf, Rufisque.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teungueth_FC"
+    ],
+    "notes": "R-374: Rufisque; capacity 7,500 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 7500
+  },
+  {
+    "id": "municipal-stadium-dja-et-lobo",
+    "name": "Municipal Stadium Dja-et-Lobo",
+    "description": "Municipal Stadium Dja-et-Lobo, Sangmélima.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colombe_Sportive_du_Dja-et-Lobo"
+    ],
+    "notes": "R-374: Sangmélima; capacity 2,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 2000
+  },
+  {
+    "id": "stade-general-seyni-kountche",
+    "name": "Stade Général Seyni Kountché",
+    "description": "Stade Général Seyni Kountché, Niamey.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASN_Nigelec"
+    ],
+    "notes": "R-374: Niamey; capacity 50,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 50000
+  },
+  {
+    "id": "stade-laurent-pokou",
+    "name": "Stade Laurent Pokou",
+    "description": "Stade Laurent Pokou, San-Pédro.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_San_Pédro"
+    ],
+    "notes": "R-374: San-Pédro; capacity 20,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20000
+  },
+  {
+    "id": "st-mary-s-stadium-kitende",
+    "name": "St. Mary's Stadium-Kitende",
+    "description": "St. Mary's Stadium-Kitende, Kitende.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vipers_SC"
+    ],
+    "notes": "R-374: Kitende; capacity 15,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 15000
+  },
+  {
+    "id": "stade-municipal-de-nouadhibou",
+    "name": "Stade Municipal de Nouadhibou",
+    "description": "Stade Municipal de Nouadhibou, Nouadhibou.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nouadhibou"
+    ],
+    "notes": "R-374: Nouadhibou; capacity 10,300 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10300
+  },
+  {
+    "id": "tna-park",
+    "name": "TNA Park",
+    "description": "TNA Park, Tarkwa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Medeama_S.C."
+    ],
+    "notes": "R-374: Tarkwa; capacity 10,000 as printed on the club page; opening year 2024; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000,
+    "opened": 2024
+  },
+  {
+    "id": "7-march-stadium-ben-guerdane",
+    "name": "7 March Stadium Ben Guerdane",
+    "description": "7 March Stadium Ben Guerdane, Ben Guerdane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Ben_Guerdane"
+    ],
+    "notes": "R-374: Ben Guerdane; capacity 10,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 10000
+  },
+  {
+    "id": "cendrawasih-stadium",
+    "name": "Cendrawasih Stadium",
+    "description": "Cendrawasih Stadium, Biak.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSBS_Biak"
+    ],
+    "notes": "R-374: Biak; capacity 15,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 15000
+  },
+  {
+    "id": "gelora-haji-agus-salim-stadium",
+    "name": "Gelora Haji Agus Salim Stadium",
+    "description": "Gelora Haji Agus Salim Stadium, Padang.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Semen_Padang_F.C."
+    ],
+    "notes": "R-374: Padang; capacity 11,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 11000
+  },
+  {
+    "id": "manahan-stadium",
+    "name": "Manahan Stadium",
+    "description": "Manahan Stadium, Surakarta.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Persis_Solo"
+    ],
+    "notes": "R-374: Surakarta; capacity 20,000 as printed on the club page; opening year not printed; coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. Alias check done with remaining_clubs.py --check (no staged or core id).",
+    "capacity": 20000
   }
 ]
