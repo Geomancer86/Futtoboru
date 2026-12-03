@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.system.save;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.IdentityHashMap;
@@ -10,11 +12,13 @@ import java.util.Set;
 import java.util.function.Supplier;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.messages.InboxBudget;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.training.Training;
@@ -39,6 +43,15 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * <li><b>Attribute snapshots</b> (most of a save's bytes): the weekly ones of the last {@link #SNAPSHOT_FULL_DAYS}
  * stay; older ones are thinned to one every {@link #SNAPSHOT_THIN_WEEKS} weeks. Each man's oldest snapshot (the one
  * the squad's change arrows compare with) always stays.</li>
+ * <li><b>Old books</b> (SAVE-03): each club's expense records (the weekly books, and the one-off costs and takings)
+ * dated more than {@link #BOOKS_DETAIL_DAYS} ago are rolled into one record per calendar month and kind, every
+ * category (and the subscriptions and other income) summed exactly. No reader of the books looks back that far: the
+ * running season (Finances page, finance words), the season just ended (the annual meeting's accounts), the last
+ * {@value com.rndmodgames.futtoboru.engine.finances.ClubBooks#YEAR_DAYS} days of one-off takings (the committee's
+ * budget) and the last weekly books (running costs, the week's snapshot, the books' clock), so each shows the same
+ * figures. A club's last {@link #BOOKS_KEEP_WEEKS} weekly books, and every record after them, always keep their
+ * lines. A rolled-up month of weekly books is marked {@link #MONTHLY}; a rolled-up month of one-offs stays a
+ * one-off.</li>
  * </ul>
  * All numbers are {@code placeholder} (D30).
  */
@@ -52,6 +65,16 @@ public final class SavePruning {
     public static final int SNAPSHOT_FULL_DAYS = 35;
     /** {@code placeholder} (D30): older weekly snapshots keep one week in this many. */
     public static final int SNAPSHOT_THIN_WEEKS = 4;
+    /**
+     * {@code placeholder} (D30): expense records older than this are rolled into months. Longer than every reader's
+     * window: a season (at most a year), the annual meeting's season, and the books' year of 364 days.
+     */
+    public static final int BOOKS_DETAIL_DAYS = 400;
+    /** A club's last weekly books always keep their lines (the running costs average the last eight). */
+    public static final int BOOKS_KEEP_WEEKS = 8;
+    /** The kind of a rolled-up month of weekly books. */
+    public static final String MONTHLY = "MONTHLY";
+    static final String WEEKLY = "WEEKLY";
 
     /** The kinds of letter that only report something already kept elsewhere (the match, the man's injury). */
     static final Set<String> REPORT_KINDS = Set.of("MATCH_RESULT", "MATCH_PREVIEW", "CUP_DRAW_RESULT",
@@ -64,9 +87,9 @@ public final class SavePruning {
     }
 
     /** What one pass removed. */
-    public record Result(int letters, int replays, int eventLogs, int snapshots) {
+    public record Result(int letters, int replays, int eventLogs, int snapshots, int books) {
         boolean any() {
-            return letters + replays + eventLogs + snapshots > 0;
+            return letters + replays + eventLogs + snapshots + books > 0;
         }
     }
 
@@ -88,7 +111,8 @@ public final class SavePruning {
         Result r = prune(game, game.getGameDate());
         if (r.any()) {
             Log.info(Log.SYSTEM_INIT, "SavePruning", "pruned " + r.letters() + " old letters, " + r.replays()
-                    + " old replays, " + r.eventLogs() + " event logs, " + r.snapshots() + " attribute snapshots");
+                    + " old replays, " + r.eventLogs() + " event logs, " + r.snapshots() + " attribute snapshots, " + r.books()
+                    + " expense records rolled into months");
         }
     }
 
@@ -97,7 +121,8 @@ public final class SavePruning {
         int letters = pruneLetters(game, today);
         int[] matches = pruneReplays(game, today);
         int snapshots = thinSnapshots(game, today);
-        return new Result(letters, matches[0], matches[1], snapshots);
+        int books = rollUpBooks(game, today);
+        return new Result(letters, matches[0], matches[1], snapshots, books);
     }
 
     // ------------------------------------------------------------------------------------------------ letters
@@ -235,5 +260,129 @@ public final class SavePruning {
                 && Math.floorMod(Math.floorDiv(s.getSnapshotDate().toLocalDate().toEpochDay(), 7L),
                         (long) SNAPSHOT_THIN_WEEKS) != 0);
         return before - all.size();
+    }
+
+    // ------------------------------------------------------------------------------------------------ books
+
+    /** @return the expense records folded away, over all clubs */
+    static int rollUpBooks(SaveGame game, LocalDateTime today) {
+        LocalDateTime cut = today.minusDays(BOOKS_DETAIL_DAYS);
+        int folded = 0;
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c.getExpensesHistory() != null) {
+                folded += rollUp(c.getExpensesHistory(), cut);
+            }
+        }
+        return folded;
+    }
+
+    /**
+     * Rolls the records of {@code books} dated before {@code cut} (and before the club's last
+     * {@link #BOOKS_KEEP_WEEKS} weekly books) into one per calendar month and kind, in place, keeping the order.
+     *
+     * @return the records folded away
+     */
+    static int rollUp(List<ClubExpenses> books, LocalDateTime cut) {
+        int keepFrom = books.size();
+        int weeks = 0;
+        for (int i = books.size() - 1; i >= 0 && weeks < BOOKS_KEEP_WEEKS; i--) {
+            keepFrom = i;
+            ClubExpenses e = books.get(i);
+            if (e != null && WEEKLY.equals(e.getPeriodType())) {
+                weeks++;
+            }
+        }
+        if (weeks < BOOKS_KEEP_WEEKS) {
+            return 0; // fewer weekly books than the running costs read: all keep their lines
+        }
+        Map<String, ClubExpenses> months = new HashMap<>();
+        Map<ClubExpenses, BigDecimal> totals = new IdentityHashMap<>();
+        List<ClubExpenses> out = new ArrayList<>(books.size());
+        int folded = 0;
+        for (int i = 0; i < books.size(); i++) {
+            ClubExpenses e = books.get(i);
+            if (i >= keepFrom || !rollable(e, cut)) {
+                out.add(e);
+                continue;
+            }
+            String kind = Shortlists.ONE_OFF.equals(e.getPeriodType()) ? Shortlists.ONE_OFF : MONTHLY;
+            String key = kind + "|" + e.getPeriodStart().getYear() + "-" + e.getPeriodStart().getMonthValue();
+            ClubExpenses month = months.get(key);
+            if (month == null) {
+                month = new ClubExpenses(e.getClubId(), e.getPeriodStart(), e.getPeriodEnd(), kind);
+                month.setId(e.getId());
+                months.put(key, month);
+                totals.put(month, BigDecimal.ZERO);
+                out.add(month);
+            } else {
+                folded++;
+            }
+            add(month, e);
+            totals.put(month, totals.get(month).add(e.getTotalExpenses()));
+        }
+        if (months.isEmpty()) {
+            return 0;
+        }
+        for (ClubExpenses m : months.values()) {
+            m.setTotalExpenses(totals.get(m));
+            compact(m);
+        }
+        books.clear();
+        books.addAll(out);
+        return folded;
+    }
+
+    /** True when {@code e} is dated before {@code cut} and of a kind the rollup knows (weekly, monthly, one-off). */
+    static boolean rollable(ClubExpenses e, LocalDateTime cut) {
+        return e != null && e.getPeriodStart() != null && e.getPeriodStart().isBefore(cut)
+                && (WEEKLY.equals(e.getPeriodType()) || MONTHLY.equals(e.getPeriodType())
+                        || Shortlists.ONE_OFF.equals(e.getPeriodType()));
+    }
+
+    /** Adds every category of {@code e} into {@code month}, and widens its period (the total is summed apart). */
+    private static void add(ClubExpenses month, ClubExpenses e) {
+        month.setPlayerWages(month.getPlayerWages().add(e.getPlayerWages()));
+        month.setStaffWages(month.getStaffWages().add(e.getStaffWages()));
+        month.setSecretaryWage(month.getSecretaryWage().add(e.getSecretaryWage()));
+        month.setStadiumMaintenance(month.getStadiumMaintenance().add(e.getStadiumMaintenance()));
+        month.setPitchMaintenance(month.getPitchMaintenance().add(e.getPitchMaintenance()));
+        month.setMaterialsEquipment(month.getMaterialsEquipment().add(e.getMaterialsEquipment()));
+        month.setTravelExpenses(month.getTravelExpenses().add(e.getTravelExpenses()));
+        month.setMatchdayExpenses(month.getMatchdayExpenses().add(e.getMatchdayExpenses()));
+        month.setAdministrativeExpenses(month.getAdministrativeExpenses().add(e.getAdministrativeExpenses()));
+        month.setStadiumRent(month.getStadiumRent().add(e.getStadiumRent()));
+        month.setOtherExpenses(month.getOtherExpenses().add(e.getOtherExpenses()));
+        month.setInterestExpenses(month.getInterestExpenses().add(e.getInterestExpenses()));
+        month.setSubscriptions(month.getSubscriptions().add(e.getSubscriptions()));
+        month.setOtherIncome(month.getOtherIncome().add(e.getOtherIncome()));
+        if (e.getPeriodStart().isBefore(month.getPeriodStart())) {
+            month.setPeriodStart(e.getPeriodStart());
+        }
+        if (e.getPeriodEnd() != null && (month.getPeriodEnd() == null || e.getPeriodEnd().isAfter(month.getPeriodEnd()))) {
+            month.setPeriodEnd(e.getPeriodEnd());
+        }
+    }
+
+    /** Zero amounts back to the class default, so the save skips them. */
+    private static void compact(ClubExpenses m) {
+        m.setPlayerWages(zeroed(m.getPlayerWages()));
+        m.setStaffWages(zeroed(m.getStaffWages()));
+        m.setSecretaryWage(zeroed(m.getSecretaryWage()));
+        m.setStadiumMaintenance(zeroed(m.getStadiumMaintenance()));
+        m.setPitchMaintenance(zeroed(m.getPitchMaintenance()));
+        m.setMaterialsEquipment(zeroed(m.getMaterialsEquipment()));
+        m.setTravelExpenses(zeroed(m.getTravelExpenses()));
+        m.setMatchdayExpenses(zeroed(m.getMatchdayExpenses()));
+        m.setAdministrativeExpenses(zeroed(m.getAdministrativeExpenses()));
+        m.setStadiumRent(zeroed(m.getStadiumRent()));
+        m.setOtherExpenses(zeroed(m.getOtherExpenses()));
+        m.setInterestExpenses(zeroed(m.getInterestExpenses()));
+        m.setSubscriptions(zeroed(m.getSubscriptions()));
+        m.setOtherIncome(zeroed(m.getOtherIncome()));
+        m.setTotalExpenses(zeroed(m.getTotalExpenses()));
+    }
+
+    private static BigDecimal zeroed(BigDecimal v) {
+        return v == null || v.signum() == 0 ? BigDecimal.ZERO : v;
     }
 }

@@ -590,7 +590,9 @@ public final class GameInvariants {
                     records++;
                 }
             }
-            check(records == weeks.size() && paid.compareTo(booked) == 0, w, weeks.size() + " weeks away cost "
+            // SAVE-03: a save rolls old one-offs into months, so one record may hold several payments
+            check(records <= weeks.size() && (records > 0) == !weeks.isEmpty() && paid.compareTo(booked) == 0, w,
+                    weeks.size() + " weeks away cost "
                     + booked + ", " + records + " training payments of " + paid);
         }
     }
