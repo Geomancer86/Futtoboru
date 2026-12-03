@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "press-20150529-switzerland-swiss-super-league-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-29",
+    "effective": "2015-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150529-switzerland-swiss-super-league-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Swiss_Super_League"
+    ],
+    "notes": "R-300: Swiss Super League 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Basel (C) 36 24-6-6 84-41 78 pts; 2 Young Boys 36 19-9-8 64-45 66 pts; 3 Zürich 36 15-8-13 55-48 53 pts; 4 Thun 36 13-13-10 47-45 52 pts; 5 Luzern 36 12-11-13 54-46 47 pts; 6 St. Gallen 36 13-8-15 57-65 47 pts; 7 Sion 36 12-9-15 47-48 45 pts; 8 Grasshopper 36 11-10-15 50-56 43 pts; 9 Vaduz 36 7-10-19 28-59 31 pts; 10 Aarau (R) 36 6-12-18 31-64 30 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Season span 19 July 2014 to 29 May 2015 (separate first/last match dates not printed, event dated on the span end); champions Basel (18th title); top scorer Shkëlzen Gashi (Basel) 22 goals; Aarau relegated; footnotes print only European qualification (Sion via the Swiss Cup, Vaduz via the Liechtenstein Cup); classification rules points, goal difference, goals scored; no points deduction footnote printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160525-switzerland-swiss-super-league-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-25",
+    "effective": "2016-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160525-switzerland-swiss-super-league-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Swiss_Super_League"
+    ],
+    "notes": "R-300: Swiss Super League 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Basel (C) 36 26-5-5 88-38 83 pts; 2 Young Boys 36 20-9-7 78-47 69 pts; 3 Luzern 36 15-9-12 59-50 54 pts; 4 Grasshopper 36 15-8-13 65-56 53 pts; 5 Sion 36 14-8-14 52-49 50 pts; 6 Thun 36 10-11-15 45-54 41 pts; 7 St. Gallen 36 10-8-18 41-66 38 pts; 8 Vaduz 36 7-15-14 44-60 36 pts; 9 Lugano 36 9-8-19 46-75 35 pts; 10 Zürich (R) 36 7-13-16 48-71 34 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Season span 18 July 2015 to 25 May 2016 (separate first/last match dates not printed, event dated on the span end); champions Basel (title number not printed); top scorer Mu'nas Dabbur (Grasshopper) 19 goals; Zürich relegated; no points deduction footnote printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170602-switzerland-swiss-super-league-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-02",
+    "effective": "2017-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170602-switzerland-swiss-super-league-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Swiss_Super_League"
+    ],
+    "notes": "R-300: Swiss Super League 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Basel (C) 36 26-8-2 92-35 86 pts; 2 Young Boys 36 20-9-7 72-44 69 pts; 3 Lugano 36 15-8-13 52-61 53 pts; 4 Sion 36 15-6-15 60-55 51 pts; 5 Luzern 36 14-8-14 62-66 50 pts; 6 Thun 36 11-12-13 58-63 45 pts; 7 St. Gallen 36 11-8-17 43-57 41 pts; 8 Grasshopper 36 10-8-18 47-61 38 pts; 9 Lausanne-Sport 36 9-8-19 51-62 35 pts; 10 Vaduz (R) 36 7-9-20 45-78 30 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 23 July 2016, last match 2 June 2017; champions Basel (20th title); top scorer Seydou Doumbia (Basel) 20 goals; Vaduz relegated; no points deduction footnote printed; the page was read only to character 100,000 of 123,551. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180519-switzerland-swiss-super-league-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180519-switzerland-swiss-super-league-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Swiss_Super_League"
+    ],
+    "notes": "R-300: Swiss Super League 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Young Boys (C) 36 26-6-4 84-41 84 pts; 2 Basel 36 20-9-7 72-36 69 pts; 3 Luzern 36 15-9-12 51-51 54 pts; 4 Zürich 36 12-13-11 50-44 49 pts; 5 St. Gallen 36 14-3-19 52-72 45 pts; 6 Sion 36 11-9-16 53-56 42 pts; 7 Thun 36 12-6-18 53-68 42 pts; 8 Lugano 36 12-6-18 38-55 42 pts; 9 Grasshopper 36 10-9-17 43-52 39 pts; 10 Lausanne-Sport (R) 36 9-8-19 46-67 35 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 22 July 2017, last match 19 May 2018; champions Young Boys (12th title); top scorer printed as Albian Ajeti 17 goals (Basel 14, St. Gallen 3); Lausanne-Sport relegated; no points deduction footnote printed; the page was read only to character 100,000 of 142,259. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-austria-austrian-football-bundesliga-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-austria-austrian-football-bundesliga-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-300: Austrian Football Bundesliga 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Red Bull Salzburg (C) 36 22-7-7 99-42 73 pts; 2 Rapid Wien 36 19-10-7 68-38 67 pts; 3 SCR Altach 36 17-8-11 50-49 59 pts; 4 Sturm Graz 36 16-10-10 57-41 58 pts; 5 Wolfsberger AC 36 16-4-16 44-50 52 pts; 6 Ried 36 12-8-16 49-51 44 pts; 7 Austria Wien 36 10-13-13 45-51 43 pts; 8 Grödig 36 10-7-19 46-65 37 pts; 9 Admira Wacker 36 7-13-16 32-61 34 pts; 10 Wiener Neustadt (R) 36 7-8-21 37-79 29 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Season span 19 July 2014 to 31 May 2015 (event dated on the span end); champions Red Bull Salzburg (9th title); top scorer Jonathan Soriano (Red Bull Salzburg) 31 goals; Wiener Neustadt relegated; no points deduction footnote printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160515-austria-austrian-football-bundesliga-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-15",
+    "effective": "2016-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160515-austria-austrian-football-bundesliga-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-300: Austrian Football Bundesliga 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Red Bull Salzburg (C) 36 21-11-4 71-33 74 pts; 2 Rapid Wien 36 20-5-11 66-42 65 pts; 3 Austria Wien 36 17-8-11 65-48 59 pts; 4 Admira Wacker Mödling 36 13-11-12 45-51 50 pts; 5 Sturm Graz 36 12-12-12 40-40 48 pts; 6 Wolfsberger AC 36 11-10-15 33-36 43 pts; 7 Ried 36 11-9-16 36-52 42 pts; 8 Rheindorf Altach 36 11-7-18 39-49 40 pts; 9 Mattersburg 36 10-9-17 40-70 39 pts; 10 Grödig (R) 36 9-8-19 42-56 35 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 25 July 2015, last match 15 May 2016; champions Red Bull Salzburg (title number not printed); top scorer Jonathan Soriano (Red Bull Salzburg) 21 goals; Grödig relegated; no points deduction footnote printed; the page was read only to character 100,000 of 105,581. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170528-austria-austrian-football-bundesliga-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-28",
+    "effective": "2017-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170528-austria-austrian-football-bundesliga-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-300: Austrian Football Bundesliga 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Red Bull Salzburg (C) 36 25-6-5 74-24 81 pts; 2 Austria Wien 36 20-3-13 72-50 63 pts; 3 Sturm Graz 36 19-3-14 55-39 60 pts; 4 Rheindorf Altach 36 15-8-13 46-49 53 pts; 5 Rapid Wien 36 12-10-14 52-42 46 pts; 6 Admira Wacker Mödling 36 13-7-16 36-55 46 pts; 7 Mattersburg 36 12-7-17 39-54 43 pts; 8 Wolfsberger AC 36 11-9-16 40-59 42 pts; 9 St. Pölten 36 9-10-17 41-60 37 pts; 10 Ried (R) 36 10-5-21 33-56 35 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 23 July 2016, last match 28 May 2017; champions Red Bull Salzburg (title number not printed); top scorer Olarenwaju Kayode (Austria Wien) 17 goals; Ried relegated; no points deduction footnote printed; the page was read only to character 100,000 of 100,476. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180527-austria-austrian-football-bundesliga-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-27",
+    "effective": "2018-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180527-austria-austrian-football-bundesliga-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-300: Austrian Football Bundesliga 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Red Bull Salzburg (C) 36 25-8-3 81-29 83 pts; 2 Sturm Graz 36 22-4-10 68-45 70 pts; 3 Rapid Wien 36 17-11-8 68-43 62 pts; 4 LASK 36 17-6-13 49-41 57 pts; 5 Admira Wacker Mödling 36 15-6-15 59-66 51 pts; 6 Mattersburg 36 12-10-14 50-56 46 pts; 7 Austria Wien 36 12-7-17 51-55 43 pts; 8 Rheindorf Altach 36 10-8-18 35-51 38 pts; 9 Wolfsberger AC 36 8-9-19 31-57 33 pts; 10 St. Pölten (O) 36 5-5-26 28-77 20 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 22 July 2017, last match 27 May 2018; champions Red Bull Salzburg (12th title); top scorer Mu'nas Dabbur (Red Bull Salzburg) 22 goals; relegation play-off as printed: 31 May 2018 Wiener Neustadt 0-2 St. Pölten and 3 June 2018 St. Pölten 1-1 Wiener Neustadt (3-1 aggregate); relegated club not printed in the answer read; no points deduction footnote printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-denmark-danish-superliga-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-denmark-danish-superliga-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Danish_Superliga"
+    ],
+    "notes": "R-300: Danish Superliga 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Midtjylland (C) 33 22-5-6 64-34 71 pts; 2 Copenhagen 33 20-7-6 40-22 67 pts; 3 Brøndby 33 16-7-10 43-29 55 pts; 4 Randers 33 14-10-9 39-28 52 pts; 5 AaB 33 13-9-11 39-31 48 pts; 6 Nordsjælland 33 13-5-15 39-44 44 pts; 7 Hobro 33 11-10-12 40-47 43 pts; 8 Esbjerg 33 10-10-13 47-45 40 pts; 9 OB 33 11-7-15 35-43 40 pts; 10 SønderjyskE 33 7-16-10 35-44 37 pts; 11 Vestsjælland (R) 33 9-6-18 31-52 33 pts; 12 Silkeborg (R) 33 2-8-23 26-59 14 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First and last match dates not printed (31 May is a month-certainty placeholder); champions Midtjylland (title number not printed); top scorer Martin Pušić (Esbjerg/Midtjylland) 17 goals in the goalscorer table while the infobox prints Pušić and Mads Hvilsom with 15 each (conflict left as printed); Vestsjælland and Silkeborg relegated; no points deduction footnote printed. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160531-denmark-danish-superliga-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160531-denmark-danish-superliga-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Danish_Superliga"
+    ],
+    "notes": "R-300: Danish Superliga 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Copenhagen (C) 33 21-8-4 62-28 71 pts; 2 SønderjyskE 33 19-5-9 56-36 62 pts; 3 Midtjylland 33 17-8-8 57-33 59 pts; 4 Brøndby 33 16-6-11 43-37 54 pts; 5 AaB 33 15-5-13 56-44 50 pts; 6 Randers 33 13-8-12 45-43 47 pts; 7 Odense 33 14-4-15 50-52 46 pts; 8 Viborg 33 11-7-15 34-42 40 pts; 9 Nordsjælland 33 11-5-17 35-51 38 pts; 10 AGF 33 8-13-12 47-49 37 pts; 11 Esbjerg 33 7-9-17 38-64 30 pts; 12 Hobro (R) 33 4-6-23 26-70 18 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First and last match dates not printed; champions Copenhagen (title number not printed); top scorer Lukas Spalvis (AaB) 18 goals; Hobro relegated; no points deduction footnote printed; the page was read only to character 100,000 of 113,070. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170604-denmark-danish-superliga-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-04",
+    "effective": "2017-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170604-denmark-danish-superliga-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Danish_Superliga"
+    ],
+    "notes": "R-300: Danish Superliga 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Copenhagen 26 19-7-0 57-10 64 pts; 2 Brøndby 26 15-7-4 52-23 52 pts; 3 Lyngby 26 11-6-9 25-23 39 pts; 4 SønderjyskE 26 10-9-7 30-32 39 pts; 5 Midtjylland 26 10-8-8 44-29 38 pts; 6 Nordsjælland 26 9-8-9 41-41 35 pts; 7 Randers 26 9-6-11 26-32 33 pts; 8 AaB 26 9-6-11 28-38 33 pts; 9 Silkeborg 26 7-9-10 31-46 30 pts; 10 Horsens 26 7-8-11 29-45 29 pts; 11 Odense 26 7-7-12 26-32 28 pts; 12 AGF 26 6-7-13 33-40 25 pts; 13 Viborg 26 6-7-13 29-40 25 pts; 14 Esbjerg 26 5-9-12 28-48 24 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative): 1 Copenhagen (C) 36 25-9-2 74-20 84 pts; 2 Brøndby 36 18-8-10 62-40 62 pts; 3 Lyngby 36 17-7-12 42-35 58 pts; 4 Midtjylland (O) 36 15-9-12 67-53 54 pts; 5 Nordsjælland 36 13-10-13 59-55 49 pts; 6 SønderjyskE 36 12-10-14 44-54 46 pts. Checked in code (Championship round (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group A (cumulative): 1 Randers 32 11-8-13 33-35 41 pts; 2 Odense 32 10-9-13 33-38 39 pts; 3 Horsens (O) 32 9-9-14 34-53 36 pts; 4 Esbjerg (R) 32 6-12-14 32-54 30 pts. Checked in code (Relegation round Group A (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group B (cumulative): 1 Silkeborg 32 9-11-12 36-51 38 pts; 2 AaB 32 10-8-14 30-45 38 pts; 3 AGF (O) 32 10-7-15 45-46 37 pts; 4 Viborg (R) 32 8-9-15 35-47 33 pts. Checked in code (Relegation round Group B (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: championship round (top six, cumulative 36 matches) and relegation round Groups A and B (cumulative 32 matches); regular season 26 matches; last match date 4 June 2017 as printed (relegation play-offs, third round); champions Copenhagen (title number not printed); top scorer Marcus Ingvartsen (Nordsjælland) 23 goals; Esbjerg and Viborg relegated; no points deduction footnote printed; the page was read only to character 100,000 of 141,822. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180527-denmark-danish-superliga-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-27",
+    "effective": "2018-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180527-denmark-danish-superliga-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Danish_Superliga"
+    ],
+    "notes": "R-300: Danish Superliga 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Brøndby 26 18-6-2 58-24 60 pts; 2 Midtjylland 26 19-3-4 60-29 60 pts; 3 Nordsjælland 26 15-5-6 62-41 50 pts; 4 Copenhagen 26 13-5-8 50-33 44 pts; 5 Aalborg 26 8-12-6 28-27 36 pts; 6 Horsens 26 7-14-5 32-34 35 pts; 7 Hobro 26 8-8-10 33-33 32 pts; 8 SønderjyskE 26 8-7-11 36-34 31 pts; 9 Odense 26 8-7-11 32-31 31 pts; 10 Aarhus 26 7-8-11 23-36 29 pts; 11 Silkeborg 26 8-4-14 32-49 28 pts; 12 Lyngby 26 4-9-13 31-53 21 pts; 13 Randers 26 4-8-14 23-46 20 pts; 14 Helsingør 26 6-2-18 22-52 20 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative): 1 Midtjylland (C) 36 27-4-5 80-39 85 pts; 2 Brøndby 36 24-9-3 82-37 81 pts; 3 Nordsjælland 36 17-8-11 76-58 59 pts; 4 Copenhagen (O) 36 17-7-12 65-47 58 pts; 5 Aalborg 36 10-15-11 38-44 45 pts; 6 Horsens 36 8-16-12 43-57 40 pts. Checked in code (Championship round (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group A (cumulative): 1 Hobro 32 12-8-12 41-39 44 pts; 2 Aarhus 32 11-8-13 35-43 41 pts; 3 Silkeborg (R) 32 9-5-18 39-60 32 pts; 4 Helsingør (R) 32 8-3-21 28-61 27 pts. Checked in code (Relegation round Group A (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group B (cumulative): 1 Odense 32 11-9-12 43-37 42 pts; 2 SønderjyskE 32 11-8-13 42-40 41 pts; 3 Randers (O) 32 7-9-16 32-52 30 pts; 4 Lyngby (R) 32 4-11-17 35-65 23 pts. Checked in code (Relegation round Group B (cumulative)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: championship round (top six, cumulative 36 matches) and relegation round Groups A and B (cumulative 32 matches); regular season 26 matches; first match 14 July 2017, last match 27 May 2018; champions Midtjylland (title number not printed); top scorer Pål Alexander Kirkevold (Hobro) 22 goals; Helsingør, Lyngby and Silkeborg relegated; no points deduction footnote printed; the page was read only to character 100,000 of 113,195. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20141101-sweden-allsvenskan-2014-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-11-01",
+    "effective": "2014-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141101-sweden-allsvenskan-2014-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Allsvenskan"
+    ],
+    "notes": "R-300: Allsvenskan 2014 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Malmö FF (C) 30 18-8-4 59-31 62 pts; 2 IFK Göteborg 30 15-11-4 58-34 56 pts; 3 AIK 30 15-7-8 59-42 52 pts; 4 IF Elfsborg 30 15-7-8 40-31 52 pts; 5 BK Häcken 30 13-7-10 58-45 46 pts; 6 Örebro SK 30 13-7-10 54-44 46 pts; 7 Djurgårdens IF 30 11-10-9 47-33 43 pts; 8 Åtvidabergs FF 30 12-7-11 39-46 43 pts; 9 Helsingborgs IF 30 10-9-11 41-44 39 pts; 10 Halmstads BK 30 11-6-13 44-50 39 pts; 11 Kalmar FF 30 10-9-11 36-45 39 pts; 12 IFK Norrköping 30 9-9-12 39-50 36 pts; 13 Falkenbergs FF 30 9-6-15 37-49 33 pts; 14 Gefle IF (O) 30 8-8-14 34-42 32 pts; 15 Mjällby AIF (R) 30 8-5-17 29-47 29 pts; 16 IF Brommapojkarna (R) 30 2-6-22 28-69 12 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 30 March 2014, last match 1 November 2014; champions Malmö FF (21st Allsvenskan title); top scorer Lasse Vibe (IFK Göteborg) 23 goals; Mjällby AIF and IF Brommapojkarna relegated; relegation play-off Gefle IF beat Ljungskile SK 4-1 on aggregate (3-1 away, 1-0 home) and stayed up; no points deduction footnote printed; the page was read only to character 100,000 of 185,303. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20151031-sweden-allsvenskan-2015-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-10-31",
+    "effective": "2015-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151031-sweden-allsvenskan-2015-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Allsvenskan"
+    ],
+    "notes": "R-300: Allsvenskan 2015 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 IFK Norrköping (C) 30 20-6-4 60-33 66 pts; 2 IFK Göteborg 30 18-9-3 52-22 63 pts; 3 AIK 30 18-7-5 54-34 61 pts; 4 IF Elfsborg 30 16-7-7 59-42 55 pts; 5 Malmö FF 30 15-9-6 54-34 54 pts; 6 Djurgårdens IF 30 14-9-7 52-37 51 pts; 7 BK Häcken 30 13-6-11 45-39 45 pts; 8 Helsingborgs IF 30 11-4-15 43-45 37 pts; 9 Örebro SK 30 9-10-11 36-50 37 pts; 10 Gefle IF 30 10-6-14 35-50 36 pts; 11 Hammarby IF 30 8-9-13 35-39 33 pts; 12 GIF Sundsvall 30 9-5-16 34-52 32 pts; 13 Kalmar FF 30 8-7-15 31-42 31 pts; 14 Falkenbergs FF (O) 30 7-4-19 38-56 25 pts; 15 Halmstads BK (R) 30 4-9-17 21-44 21 pts; 16 Åtvidabergs FF (R) 30 2-9-19 25-55 15 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 4 April 2015, last match 31 October 2015; champions IFK Norrköping (printed as the 13th Allsvenskan title); top scorer Emir Kujović (IFK Norrköping) 21 goals; Halmstads BK and Åtvidabergs FF relegated; relegation play-off IK Sirius 2-2 Falkenbergs FF (5 November 2015) and Falkenbergs FF 1-1 IK Sirius (8 November 2015), 3-3 aggregate, Falkenbergs FF won on away goals as printed; no points deduction footnote printed; the page was read only to character 100,000 of 165,582. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20161130-sweden-allsvenskan-2016-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-11-30",
+    "effective": "2016-11-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161130-sweden-allsvenskan-2016-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Allsvenskan"
+    ],
+    "notes": "R-300: Allsvenskan 2016 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Malmö FF (C) 30 21-3-6 60-26 66 pts; 2 AIK 30 17-9-4 52-26 60 pts; 3 IFK Norrköping 30 18-6-6 59-37 60 pts; 4 IFK Göteborg 30 14-8-8 56-47 50 pts; 5 IF Elfsborg 30 13-9-8 58-38 48 pts; 6 Kalmar FF 30 12-8-10 45-40 44 pts; 7 Djurgårdens IF 30 14-1-15 48-47 43 pts; 8 Östersunds FK 30 12-6-12 44-46 42 pts; 9 Örebro SK 30 11-8-11 48-51 41 pts; 10 BK Häcken 30 11-7-12 58-45 40 pts; 11 Hammarby IF 30 10-9-11 46-49 39 pts; 12 Jönköpings Södra IF 30 8-11-11 32-39 35 pts; 13 GIF Sundsvall 30 7-9-14 38-54 30 pts; 14 Helsingborgs IF (R) 30 8-5-17 34-52 29 pts; 15 Gefle IF (R) 30 6-9-15 34-56 27 pts; 16 Falkenbergs FF (R) 30 2-4-24 25-84 10 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Season started 2 April 2016; last match date not printed (the page says only that the season ended in November 2016, so the event date is a month-certainty placeholder); champions Malmö FF (22nd Allsvenskan title, 19th Swedish title as printed); top scorer John Owoeri (BK Häcken) 17 goals; Helsingborgs IF, Gefle IF and Falkenbergs FF relegated; relegation play-off Halmstads BK won 3-2 on aggregate against Helsingborgs IF; no points deduction footnote printed; the page was read only to character 100,000 of 148,015. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20171105-sweden-allsvenskan-2017-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-11-05",
+    "effective": "2017-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171105-sweden-allsvenskan-2017-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Allsvenskan"
+    ],
+    "notes": "R-300: Allsvenskan 2017 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Malmö FF (C) 30 19-7-4 63-27 64 pts; 2 AIK 30 16-9-5 47-22 57 pts; 3 Djurgårdens IF 30 15-8-7 54-30 53 pts; 4 BK Häcken 30 14-10-6 42-28 52 pts; 5 Östersunds FK 30 13-11-6 48-32 50 pts; 6 IFK Norrköping 30 14-6-10 45-40 48 pts; 7 IK Sirius 30 11-7-12 46-51 40 pts; 8 IF Elfsborg 30 10-9-11 53-59 39 pts; 9 Hammarby IF 30 9-11-10 42-43 38 pts; 10 IFK Göteborg 30 9-10-11 42-40 37 pts; 11 Örebro SK 30 10-6-14 38-54 36 pts; 12 Kalmar FF 30 9-5-16 30-49 32 pts; 13 GIF Sundsvall 30 7-10-13 29-46 31 pts; 14 Jönköpings Södra IF (R) 30 6-12-12 31-46 30 pts; 15 Halmstads BK (R) 30 5-9-16 29-45 24 pts; 16 AFC Eskilstuna (R) 30 4-8-18 28-55 20 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 1 April 2017, last match \"5 November the same year\" as printed; champions Malmö FF (23rd Allsvenskan title); top scorer Magnus Eriksson (Djurgårdens IF) 14 goals, Karl Holmberg (IFK Norrköping) also listed with 14; Jönköpings Södra IF, Halmstads BK and AFC Eskilstuna relegated; relegation play-off against Jönköpings Södra IF: Trelleborgs FF won 3-1 on aggregate (2-0 on 15 November 2017, 1-1 on 19 November 2017) as printed; no points deduction footnote printed; the page was read only to character 100,000 of 154,926. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20141109-norway-tippeligaen-2014-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-11-09",
+    "effective": "2014-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20141109-norway-tippeligaen-2014-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Tippeligaen"
+    ],
+    "notes": "R-300: Tippeligaen 2014 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Molde (C) 30 22-5-3 62-24 71 pts; 2 Rosenborg 30 18-6-6 64-43 60 pts; 3 Odd 30 17-7-6 52-32 58 pts; 4 Strømsgodset 30 15-5-10 48-42 50 pts; 5 Lillestrøm 30 13-7-10 49-35 46 pts; 6 Vålerenga 30 11-9-10 59-53 42 pts; 7 Aalesund 30 11-8-11 40-39 41 pts; 8 Sarpsborg 08 30 10-10-10 41-48 40 pts; 9 Stabæk 30 11-6-13 44-52 39 pts; 10 Viking 30 8-12-10 42-42 36 pts; 11 Haugesund 30 10-6-14 43-49 36 pts; 12 Start 30 10-5-15 47-60 35 pts; 13 Bodø/Glimt 30 10-5-15 45-60 35 pts; 14 Brann (R) 30 8-5-17 41-54 29 pts; 15 Sogndal (R) 30 6-6-18 31-49 24 pts; 16 Sandnes Ulf (R) 30 4-10-16 27-53 22 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 28 March 2014, last match 9 November 2014 (day and month as printed, year of the season); champions Molde (3rd title); top scorer Viðar Örn Kjartansson (Vålerenga) 25 goals; Brann, Sogndal and Sandnes Ulf relegated (the summary says Brann lost the relegation play-off to Mjøndalen 1-1 and 0-3, 4-1 aggregate, and was relegated; the table flags Brann (R)); no points deduction footnote printed; the page was read only to character 100,000 of 148,435. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20151108-norway-tippeligaen-2015-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-11-08",
+    "effective": "2015-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20151108-norway-tippeligaen-2015-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Tippeligaen"
+    ],
+    "notes": "R-300: Tippeligaen 2015 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Rosenborg (C) 30 21-6-3 73-27 69 pts; 2 Strømsgodset 30 17-6-7 67-44 57 pts; 3 Stabæk 30 17-5-8 54-43 56 pts; 4 Odd 30 15-10-5 61-41 55 pts; 5 Viking 30 17-2-11 53-39 53 pts; 6 Molde 30 15-7-8 62-31 52 pts; 7 Vålerenga 30 14-7-9 49-41 49 pts; 8 Lillestrøm 30 12-9-9 45-43 44 pts; 9 Bodø/Glimt 30 12-4-14 53-56 40 pts; 10 Aalesund 30 11-5-14 42-57 38 pts; 11 Sarpsborg 08 30 8-10-12 37-49 34 pts; 12 Haugesund 30 8-7-15 33-52 31 pts; 13 Tromsø 30 7-8-15 36-50 29 pts; 14 Start (O) 30 5-7-18 35-64 22 pts; 15 Mjøndalen (R) 30 4-9-17 38-69 21 pts; 16 Sandefjord (R) 30 4-4-22 36-68 16 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: differs for Lillestrøm printed 44, 3W+D 45 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. First match 6 April 2015, last match 8 November 2015; champions Rosenborg (23rd title); top scorer Alexander Søderlund (Rosenborg) 22 goals; Mjøndalen and Sandefjord relegated; Start beat Jerv 4-2 on aggregate in the relegation play-off; footnote printed: \"Lillestrøm started the season with a one point deduction due to poor financial reporting.\"; the page was read only to character 100,000 of 159,922. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20161106-norway-tippeligaen-2016-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-11-06",
+    "effective": "2016-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20161106-norway-tippeligaen-2016-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_Tippeligaen"
+    ],
+    "notes": "R-300: Tippeligaen 2016 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Rosenborg (C) 30 21-6-3 65-25 69 pts; 2 Brann 30 16-6-8 42-27 54 pts; 3 Odd 30 15-6-9 44-35 51 pts; 4 Haugesund 30 12-10-8 47-43 46 pts; 5 Molde 30 13-6-11 48-42 45 pts; 6 Sarpsborg 08 30 12-9-9 35-37 45 pts; 7 Strømsgodset 30 12-8-10 44-40 44 pts; 8 Viking 30 12-7-11 33-35 43 pts; 9 Aalesund 30 12-6-12 46-51 42 pts; 10 Vålerenga 30 10-8-12 41-39 38 pts; 11 Sogndal 30 8-12-10 33-37 36 pts; 12 Lillestrøm 30 8-10-12 45-50 34 pts; 13 Tromsø 30 9-7-14 36-46 34 pts; 14 Stabæk (O) 30 8-7-15 35-42 31 pts; 15 Bodø/Glimt (R) 30 8-6-16 36-45 30 pts; 16 Start (R) 30 2-10-18 23-59 16 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 11 March 2016, last match 6 November 2016; champions Rosenborg (24th title); top scorer Christian Gytkjær (Rosenborg) 19 goals; Bodø/Glimt and Start relegated; Stabæk beat Jerv 2-1 on aggregate in the relegation play-off (Jerv 1-0 Stabæk on 30 November 2016, Stabæk 2-0 Jerv on 4 December 2016); no points deduction footnote printed; the page was read only to character 100,000 of 152,309. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20171126-norway-eliteserien-2017-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-11-26",
+    "effective": "2017-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20171126-norway-eliteserien-2017-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Eliteserien"
+    ],
+    "notes": "R-300: Eliteserien 2017 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Rosenborg (C) 30 18-7-5 57-20 61 pts; 2 Molde 30 16-6-8 50-35 54 pts; 3 Sarpsborg 08 30 13-12-5 50-36 51 pts; 4 Strømsgodset 30 14-8-8 45-37 50 pts; 5 Brann 30 13-8-9 51-36 47 pts; 6 Odd 30 12-6-12 27-39 42 pts; 7 Kristiansund 30 10-10-10 44-46 40 pts; 8 Vålerenga 30 11-6-13 48-46 39 pts; 9 Stabæk 30 10-9-11 46-50 39 pts; 10 Haugesund 30 11-6-13 35-39 39 pts; 11 Tromsø 30 10-8-12 42-49 38 pts; 12 Lillestrøm 30 10-7-13 40-43 37 pts; 13 Sandefjord 30 11-3-16 38-51 36 pts; 14 Sogndal (R) 30 8-8-14 38-48 32 pts; 15 Aalesund (R) 30 8-8-14 38-50 32 pts; 16 Viking (R) 30 6-6-18 33-57 24 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First and last match dates printed as \"1 April - 26 November\"; champions Rosenborg (25th title); top scorer Nicklas Bendtner (Rosenborg) 19 goals; Sogndal, Aalesund and Viking relegated; relegation play-off Ranheim won 5-4 on penalties over Sogndal after a 1-1 aggregate (Sogndal 1-0 Ranheim on 29 November 2017, Ranheim 1-0 after extra time Sogndal on 2 December 2017); no points deduction footnote printed; the page was read only to character 100,000 of 155,447. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-poland-ekstraklasa-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-poland-ekstraklasa-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Ekstraklasa"
+    ],
+    "notes": "R-300: Ekstraklasa 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Legia Warsaw 30 17-5-8 57-30 56 pts; 2 Lech Poznań 30 14-12-4 52-27 54 pts; 3 Jagiellonia Białystok 30 14-7-9 43-35 49 pts; 4 Śląsk Wrocław 30 12-10-8 43-36 46 pts; 5 Wisła Kraków 30 11-10-9 47-39 43 pts; 6 Górnik Zabrze 30 11-10-9 43-43 43 pts; 7 Pogoń Szczecin 30 11-8-11 40-38 41 pts; 8 Lechia Gdańsk 30 11-8-11 36-37 41 pts; 9 Korona Kielce 30 10-9-11 34-42 39 pts; 10 Piast Gliwice 30 11-6-13 38-43 39 pts; 11 Podbeskidzie Bielsko-Biała 30 10-9-11 40-48 39 pts; 12 Cracovia 30 10-7-13 35-41 37 pts; 13 Górnik Łęczna 30 8-10-12 31-37 34 pts; 14 Ruch Chorzów 30 8-9-13 33-38 33 pts; 15 GKS Bełchatów 30 8-7-15 24-42 31 pts; 16 Zawisza Bydgoszcz 30 8-5-17 32-52 29 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Lech Poznań (C) 37 19-13-5 67-33 43 pts; 2 Legia Warsaw 37 21-7-9 64-33 42 pts; 3 Jagiellonia Białystok 37 19-8-10 59-44 41 pts; 4 Śląsk Wrocław 37 15-13-9 50-43 35 pts; 5 Lechia Gdańsk 37 13-10-14 45-47 29 pts; 6 Wisła Kraków 37 12-13-12 56-48 28 pts; 7 Górnik Zabrze 37 12-11-14 50-60 26 pts; 8 Pogoń Szczecin 37 11-9-17 45-52 22 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Cracovia 37 15-9-13 50-44 36 pts; 10 Ruch Chorzów 37 12-10-15 44-46 30 pts; 11 Korona Kielce 37 12-11-14 44-55 28 pts; 12 Piast Gliwice 37 13-8-16 50-56 28 pts; 13 Podbeskidzie Bielsko-Biała 37 12-10-15 47-60 27 pts; 14 Górnik Łęczna 37 11-11-15 39-46 27 pts; 15 Zawisza Bydgoszcz (R) 37 10-8-19 45-63 24 pts; 16 GKS Bełchatów (R) 37 9-9-19 35-60 21 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (positions 1-8) and relegation round (positions 9-16), 37 matches each (printed group-table points are not 3W+D: carry-over at the split; no deduction is inferred); first match 18 July 2014; last match date not printed (event dated on a month-certainty placeholder); champions Lech Poznań (7th title); top scorer Kamil Wilczek (Piast Gliwice) 20 goals; Zawisza Bydgoszcz and GKS Bełchatów relegated; no deduction footnote printed; the page was read only to character 100,000 of 143,174. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160531-poland-ekstraklasa-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160531-poland-ekstraklasa-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Ekstraklasa"
+    ],
+    "notes": "R-300: Ekstraklasa 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Legia Warsaw 30 17-9-4 58-28 60 pts; 2 Piast Gliwice 30 17-7-6 49-36 58 pts; 3 Pogoń Szczecin 30 10-16-4 36-30 46 pts; 4 Zagłębie Lubin 30 12-9-9 41-37 45 pts; 5 Cracovia 30 12-9-9 57-42 45 pts; 6 Lech Poznań 30 13-4-13 37-38 43 pts; 7 Lechia Gdańsk 30 10-9-11 45-37 38 pts; 8 Ruch Chorzów 30 11-6-13 37-46 38 pts; 9 Podbeskidzie Bielsko-Biała 30 9-11-10 37-46 38 pts; 10 Korona Kielce 30 9-10-11 32-37 37 pts; 11 Wisła Kraków 30 8-13-9 45-35 36 pts; 12 Jagiellonia Białystok 30 10-5-15 37-54 35 pts; 13 Śląsk Wrocław 30 8-10-12 28-37 34 pts; 14 Nieciecza 30 8-9-13 33-43 33 pts; 15 Górnik Łęczna 30 8-7-15 30-43 31 pts; 16 Górnik Zabrze 30 4-14-12 33-46 25 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: differs for Lechia Gdańsk printed 38, 3W+D 39; Ruch Chorzów printed 38, 3W+D 39; Wisła Kraków printed 36, 3W+D 37; Górnik Zabrze printed 25, 3W+D 26 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Legia Warsaw (C) 37 21-10-6 70-32 43 pts; 2 Piast Gliwice 37 20-9-8 60-45 40 pts; 3 Zagłębie Lubin 37 17-9-11 55-42 38 pts; 4 Cracovia 37 16-10-11 66-50 36 pts; 5 Lechia Gdańsk 37 14-10-13 53-44 32 pts; 6 Pogoń Szczecin 37 12-17-8 43-43 30 pts; 7 Lech Poznań 37 14-6-17 42-47 27 pts; 8 Ruch Chorzów 37 11-8-18 40-60 21 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Wisła Kraków 37 12-15-10 61-45 32 pts; 10 Śląsk Wrocław 37 12-12-13 41-46 31 pts; 11 Jagiellonia Białystok 37 13-6-18 46-62 28 pts; 12 Korona Kielce 37 10-15-12 39-45 27 pts; 13 Nieciecza 37 10-12-15 39-50 26 pts; 14 Górnik Łęczna 37 10-9-18 40-53 24 pts; 15 Górnik Zabrze (R) 37 6-18-13 38-51 23 pts; 16 Podbeskidzie Bielsko-Biała (R) 37 9-12-16 45-63 20 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), 37 matches each (printed group-table points are not 3W+D: carry-over at the split); first and last match dates not printed (month-certainty placeholder); champions Legia Warsaw (11th title); top scorer Nemanja Nikolić (Legia Warsaw) 28 goals; Górnik Zabrze and Podbeskidzie Bielsko-Biała relegated; footnotes printed: Lechia Gdańsk, Ruch Chorzów, Wisła Kraków and Górnik Zabrze \"were punished with a deduction of one point for failing with licensing requirements\" (Lechia: \"On 8 April 2016 the punishment was suspended by Polish Court of Arbitration for Sport\"); the page was read only to character 100,000 of 182,250. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170604-poland-ekstraklasa-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-04",
+    "effective": "2017-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170604-poland-ekstraklasa-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Ekstraklasa"
+    ],
+    "notes": "R-300: Ekstraklasa 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Jagiellonia Białystok 30 18-5-7 56-31 59 pts; 2 Legia Warsaw 30 17-7-6 58-30 58 pts; 3 Lech Poznań 30 16-7-7 50-22 55 pts; 4 Lechia Gdańsk 30 16-5-9 46-37 53 pts; 5 Wisła Kraków 30 13-5-12 45-46 44 pts; 6 Pogoń Szczecin 30 10-12-8 47-40 42 pts; 7 Nieciecza 30 12-6-12 31-38 42 pts; 8 Korona Kielce 30 12-3-15 39-55 39 pts; 9 Wisła Płock 30 10-9-11 42-44 39 pts; 10 Zagłębie Lubin 30 10-9-11 37-36 39 pts; 11 Śląsk Wrocław 30 8-10-12 34-45 34 pts; 12 Arka Gdynia 30 8-7-15 37-50 31 pts; 13 Cracovia 30 6-13-11 38-43 31 pts; 14 Ruch Chorzów 30 10-4-16 37-46 30 pts; 15 Piast Gliwice 30 7-9-14 31-49 30 pts; 16 Górnik Łęczna 30 7-9-14 36-52 30 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: differs for Ruch Chorzów printed 30, 3W+D 34 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Legia Warsaw 37 21-10-6 70-31 44 pts; 2 Jagiellonia Białystok 37 21-8-8 64-39 42 pts; 3 Lech Poznań 37 20-9-8 62-29 42 pts; 4 Lechia Gdańsk 37 20-8-9 57-37 42 pts; 5 Korona Kielce 37 14-5-18 47-65 28 pts; 6 Wisła Kraków 37 14-6-17 54-57 26 pts; 7 Pogoń Szczecin 37 11-13-13 51-54 25 pts; 8 Bruk-Bet Termalica Nieciecza 37 13-7-17 35-55 25 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Zagłębie Lubin 37 14-11-12 51-45 34 pts; 10 Piast Gliwice 37 12-10-15 45-54 31 pts; 11 Śląsk Wrocław 37 12-10-15 49-52 29 pts; 12 Wisła Płock 37 12-11-14 49-57 28 pts; 13 Arka Gdynia 37 10-9-18 44-60 24 pts; 14 Cracovia 37 8-15-14 45-52 24 pts; 15 Górnik Łęczna 37 9-10-18 47-63 22 pts; 16 Ruch Chorzów 37 10-8-19 42-62 19 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), 37 matches each (printed group-table points are not 3W+D: carry-over at the split); first match 15 July 2016, last match 4 June 2017; champions Legia Warsaw (12th title per the infobox); top scorers Marco Paixão (Lechia Gdańsk) and Marcin Robak (Lech Poznań) 18 goals each; Górnik Łęczna and Ruch Chorzów relegated; footnote printed: \"Ruch Chorzów were punished with a deduction of four points due to financial problems.\"; the page was read only to character 100,000 of 183,146. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180520-poland-ekstraklasa-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-20",
+    "effective": "2018-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180520-poland-ekstraklasa-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ekstraklasa"
+    ],
+    "notes": "R-300: Ekstraklasa 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Lech Poznań 30 15-10-5 49-23 55 pts; 2 Jagiellonia Białystok 30 16-6-8 45-36 54 pts; 3 Legia Warsaw 30 17-3-10 43-31 54 pts; 4 Wisła Płock 30 15-4-11 42-35 49 pts; 5 Górnik Zabrze 30 12-11-7 56-46 47 pts; 6 Korona Kielce 30 11-12-7 44-37 45 pts; 7 Wisła Kraków 30 12-8-10 41-36 44 pts; 8 Zagłębie Lubin 30 10-13-7 39-33 43 pts; 9 Arka Gdynia 30 10-10-10 38-32 40 pts; 10 Cracovia 30 10-9-11 40-40 39 pts; 11 Śląsk Wrocław 30 7-10-13 35-48 31 pts; 12 Pogoń Szczecin 30 8-7-15 34-48 31 pts; 13 Piast Gliwice 30 6-12-12 28-38 30 pts; 14 Lechia Gdańsk 30 7-10-13 39-51 30 pts; 15 Bruk-Bet Termalica Nieciecza 30 7-8-15 32-52 29 pts; 16 Sandecja Nowy Sącz 30 4-13-13 27-46 25 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: differs for Lechia Gdańsk printed 30, 3W+D 31 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Legia Warsaw 37 22-4-11 55-35 70 pts; 2 Jagiellonia Białystok 37 20-7-10 55-41 67 pts; 3 Lech Poznań 37 16-12-9 53-34 60 pts; 4 Górnik Zabrze 37 16-12-9 68-54 60 pts; 5 Wisła Płock 37 17-6-14 53-45 57 pts; 6 Wisła Kraków 37 15-10-12 51-42 55 pts; 7 Zagłębie Lubin 37 13-13-11 45-42 52 pts; 8 Korona Kielce 37 12-13-12 49-54 49 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Cracovia 37 13-11-13 51-52 50 pts; 10 Śląsk Wrocław 37 13-11-13 50-54 50 pts; 11 Pogoń Szczecin 37 12-9-16 46-54 45 pts; 12 Arka Gdynia 37 11-10-16 46-48 43 pts; 13 Lechia Gdańsk 37 9-13-15 46-58 39 pts; 14 Piast Gliwice 37 8-13-16 40-48 37 pts; 15 Bruk-Bet Termalica Nieciecza (R) 37 9-9-19 39-66 36 pts; 16 Sandecja Nowy Sącz (R) 37 6-15-16 34-54 33 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), 37 matches each (printed group-table points are not 3W+D: carry-over at the split); first match 14 July 2017, last match 20 May 2018; champions Legia Warsaw (13th title); top scorer Carlitos (Wisła Kraków) 24 goals; Bruk-Bet Termalica Nieciecza and Sandecja Nowy Sącz relegated (infobox; the table marks them (R)); footnotes printed: Górnik Zabrze \"were punished after the 26th round with a deduction of three points\" (appeal accepted 22 March 2018 as paraphrased), Lechia Gdańsk \"were punished with a deduction of one point for failing with licensing requirements\"; the page was read only to character 100,000 of 198,984. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-czech-republic-czech-first-league-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-czech-republic-czech-first-league-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Czech_First_League"
+    ],
+    "notes": "R-300: Czech First League 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Viktoria Plzeň (C) 30 23-3-4 70-24 72 pts; 2 Sparta Prague 30 21-4-5 57-20 67 pts; 3 Jablonec 30 19-7-4 58-22 64 pts; 4 Mladá Boleslav 30 13-7-10 43-34 46 pts; 5 Příbram 30 12-7-11 40-45 43 pts; 6 Dukla Prague 30 11-8-11 34-40 41 pts; 7 Teplice 30 9-11-10 41-37 38 pts; 8 Bohemians 1905 30 10-8-12 35-41 38 pts; 9 Slovácko 30 10-7-13 43-46 37 pts; 10 Vysočina Jihlava 30 10-6-14 33-38 36 pts; 11 Slavia Prague 30 9-7-14 40-45 34 pts; 12 Slovan Liberec 30 7-12-11 39-43 33 pts; 13 Baník Ostrava 30 8-9-13 23-41 33 pts; 14 Zbrojovka Brno 30 9-6-15 34-45 33 pts; 15 Hradec Králové (R) 30 6-7-17 26-52 25 pts; 16 Dynamo České Budějovice (R) 30 5-7-18 29-72 22 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Season started 25 July 2014; last match date not printed (the page says the season ran until the end of May 2015, so the event date is a month-certainty placeholder); champions Viktoria Plzeň (title number not printed); top scorer David Lafata (Sparta Prague) 20 goals; Hradec Králové and Dynamo České Budějovice relegated; no points deduction footnote printed. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160531-czech-republic-czech-first-league-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-31",
+    "effective": "2016-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160531-czech-republic-czech-first-league-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Czech_First_League"
+    ],
+    "notes": "R-300: Czech First League 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Viktoria Plzeň 30 23-2-5 57-25 71 pts; 2 Sparta Prague 30 20-4-6 61-24 64 pts; 3 Slovan Liberec 30 17-7-6 51-35 58 pts; 4 Mladá Boleslav 30 16-9-5 63-37 57 pts; 5 Slavia Prague 30 14-10-6 48-26 52 pts; 6 Zbrojovka Brno 30 14-5-11 37-38 47 pts; 7 Jablonec 30 10-11-9 46-39 41 pts; 8 Slovácko 30 12-4-14 37-51 40 pts; 9 Bohemians 1905 30 8-13-9 35-37 37 pts; 10 Dukla Prague 30 8-11-11 44-41 35 pts; 11 Vysočina Jihlava 30 8-7-15 31-54 31 pts; 12 Teplice 30 7-9-14 37-52 30 pts; 13 Zlín 30 7-9-14 34-50 30 pts; 14 Příbram 30 7-6-17 33-53 27 pts; 15 Sigma Olomouc 30 6-9-15 35-49 27 pts; 16 Baník Ostrava 30 4-2-24 27-65 14 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First and last match dates not printed (month-certainty placeholder); champions Viktoria Plzeň (printed as their fourth Czech title); top scorer David Lafata (Sparta Prague) 20 goals; Baník Ostrava and Sigma Olomouc relegated; no points deduction footnote printed. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-czech-republic-czech-first-league-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-czech-republic-czech-first-league-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Czech_First_League"
+    ],
+    "notes": "R-300: Czech First League 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Slavia Prague (C) 30 20-9-1 65-22 69 pts; 2 Viktoria Plzeň 30 20-7-3 47-21 67 pts; 3 Sparta Prague 30 16-9-5 47-26 57 pts; 4 Mladá Boleslav 30 13-10-7 47-37 49 pts; 5 Teplice 30 13-9-8 38-25 48 pts; 6 Fastav Zlín 30 11-8-11 34-35 41 pts; 7 Dukla Prague 30 11-7-12 39-35 40 pts; 8 Jablonec 30 9-12-9 43-38 39 pts; 9 Slovan Liberec 30 10-9-11 31-28 39 pts; 10 Karviná 30 9-7-14 39-49 34 pts; 11 Zbrojovka Brno 30 6-14-10 32-45 32 pts; 12 Slovácko 30 6-14-10 29-38 32 pts; 13 Bohemians 1905 30 7-7-16 22-39 28 pts; 14 Vysočina Jihlava 30 6-9-15 26-47 27 pts; 15 Hradec Králové (R) 30 8-3-19 29-51 27 pts; 16 Příbram (R) 30 6-4-20 29-61 22 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 29 July 2016, last match 27 May 2017; champions Slavia Prague (title number not printed); top scorers Milan Škoda (Slavia Prague) and David Lafata (Sparta Prague) 15 goals each; Hradec Králové and Příbram relegated; no points deduction footnote printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180526-czech-republic-czech-first-league-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-26",
+    "effective": "2018-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180526-czech-republic-czech-first-league-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Czech_First_League"
+    ],
+    "notes": "R-300: Czech First League 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Viktoria Plzeň (C) 30 20-6-4 55-23 66 pts; 2 Slavia Prague 30 17-8-5 50-19 59 pts; 3 Jablonec 30 16-8-6 49-27 56 pts; 4 Sigma Olomouc 30 15-10-5 41-22 55 pts; 5 Sparta Prague 30 14-11-5 43-25 53 pts; 6 Slovan Liberec 30 13-7-10 37-35 46 pts; 7 Bohemians 1905 30 9-11-10 30-29 38 pts; 8 Teplice 30 8-10-12 32-40 34 pts; 9 Mladá Boleslav 30 9-7-14 31-43 34 pts; 10 Fastav Zlín 30 8-9-13 31-48 33 pts; 11 Dukla Prague 30 9-5-16 32-55 32 pts; 12 Slovácko 30 6-13-11 23-32 31 pts; 13 Baník Ostrava 30 7-10-13 36-43 31 pts; 14 Karviná 30 7-9-14 32-40 30 pts; 15 Vysočina Jihlava (R) 30 8-6-16 30-48 30 pts; 16 Zbrojovka Brno (R) 30 6-6-18 20-43 24 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 28 July 2017, last match 26 May 2018; champions Viktoria Plzeň (title number not printed); top scorer Michal Krmenčík (Viktoria Plzeň) 16 goals; Vysočina Jihlava and Zbrojovka Brno relegated; no points deduction footnote printed; the page was read only to character 100,000 of 101,073. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-slovakia-slovak-first-football-league-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-slovakia-slovak-first-football-league-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Slovak_First_Football_League"
+    ],
+    "notes": "R-300: Slovak First Football League 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Trenčín (C) 33 23-5-5 67-28 74 pts; 2 Žilina 33 20-9-4 68-25 69 pts; 3 Slovan Bratislava 33 18-3-12 49-42 57 pts; 4 Spartak Trnava 33 16-8-9 53-31 56 pts; 5 Senica 33 12-11-10 52-50 47 pts; 6 Košice (R) 33 11-8-14 43-48 41 pts; 7 Ružomberok 33 10-10-13 41-45 40 pts; 8 DAC Dunajská Streda 33 9-12-12 32-44 39 pts; 9 Spartak Myjava 33 11-6-16 38-53 39 pts; 10 ViOn Zlaté Moravce 33 8-8-17 27-54 32 pts; 11 Podbrezová 33 7-8-18 32-54 29 pts; 12 Dukla Banská Bystrica (R) 33 4-10-19 29-57 22 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 11 July 2014, last match 30 May 2015; champions AS Trenčín (printed as their 1st title); top scorer Jan Kalabiška (Senica) 19 goals (the infobox also lists Matej Jelić of Žilina with 19); MFK Košice and Dukla Banská Bystrica relegated (the only table footnote concerns MFK Košice not obtaining a licence for 2015-16); no points deduction footnote printed; the page was read only to character 100,000 of 111,647. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160520-slovakia-slovak-first-football-league-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-20",
+    "effective": "2016-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160520-slovakia-slovak-first-football-league-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Slovak_First_Football_League"
+    ],
+    "notes": "R-300: Slovak First Football League 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Trenčín (C) 33 26-3-4 73-28 81 pts; 2 Slovan Bratislava 33 20-9-4 50-25 69 pts; 3 Spartak Myjava 33 18-6-9 41-33 60 pts; 4 Spartak Trnava 33 16-6-11 49-41 54 pts; 5 Žilina 33 14-6-13 58-46 48 pts; 6 Ružomberok 33 12-9-12 42-41 45 pts; 7 DAC Dunajská Streda 33 12-7-14 38-42 43 pts; 8 Podbrezová 33 10-7-16 43-46 37 pts; 9 ViOn Zlaté Moravce 33 7-10-16 38-57 31 pts; 10 Senica 33 7-9-17 30-48 30 pts; 11 Zemplín Michalovce 33 7-8-18 32-55 29 pts; 12 Skalica (R) 33 6-6-21 30-62 24 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 18 July 2015, last match 20 May 2016; champions AS Trenčín (title number not printed); top scorer Gino van Kessel (Trenčín) 17 goals; Skalica relegated; no points deduction footnote printed; the page was read only to character 100,000 of 131,524. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-slovakia-slovak-first-football-league-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-slovakia-slovak-first-football-league-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Slovak_First_Football_League"
+    ],
+    "notes": "R-300: Slovak First Football League 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Žilina (C) 30 23-4-3 82-25 73 pts; 2 Slovan Bratislava 30 18-3-9 54-34 57 pts; 3 Ružomberok 30 15-7-8 55-38 52 pts; 4 Trenčín 30 14-5-11 53-48 47 pts; 5 Podbrezová 30 12-9-9 34-31 45 pts; 6 Spartak Trnava 30 12-7-11 34-37 43 pts; 7 DAC Dunajská Streda 30 10-12-8 37-34 42 pts; 8 Zemplín Michalovce 30 8-5-17 35-55 29 pts; 9 Senica 30 7-7-16 25-35 28 pts; 10 ViOn Zlaté Moravce 30 5-7-18 29-55 22 pts; 11 Tatran Prešov 30 3-10-17 17-63 19 pts; 12 Spartak Myjava (D, R) 0 0-0-0 0-0 0 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 16 July 2016, last match 27 May 2017; champions Žilina (title number not printed); top scorer Filip Hlohovský (Žilina) 20 goals (the infobox also lists Seydouba Soumah of Slovan Bratislava with 20 goals while the goalscorers table shows Soumah with 3, a page conflict left as printed); Spartak Myjava withdrew from the league on 21 December 2016 and \"their results were expunged\" as printed (row (D, R) with zeros); no points deduction footnote printed; the page was read only to character 100,000 of 135,780. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180519-slovakia-slovak-first-football-league-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180519-slovakia-slovak-first-football-league-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Slovak_First_Football_League"
+    ],
+    "notes": "R-300: Slovak First Football League 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular stage (22 matches): 1 Spartak Trnava 22 16-2-4 34-16 50 pts; 2 Slovan Bratislava 22 11-8-3 45-26 41 pts; 3 DAC Dunajská Streda 22 10-9-3 29-20 39 pts; 4 Žilina 22 12-1-9 42-35 37 pts; 5 Trenčín 22 10-6-6 54-32 36 pts; 6 Ružomberok 22 8-9-5 31-21 33 pts; 7 Nitra 22 7-9-6 19-14 30 pts; 8 Zemplín Michalovce 22 6-6-10 18-25 24 pts; 9 Podbrezová 22 6-2-14 19-37 20 pts; 10 ViOn Zlaté Moravce 22 7-4-11 28-37 25 pts; 11 Senica 22 3-5-14 17-42 14 pts; 12 Tatran Prešov 22 3-5-14 13-44 14 pts. Checked in code (Regular stage (22 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: no, ViOn Zlaté Moravce has more points than the row above; wins = losses: ok; GF = GA: ok. Championship group (cumulative 32 matches): 1 Spartak Trnava (C) 32 20-4-8 41-28 64 pts; 2 Slovan Bratislava 32 17-8-7 58-37 59 pts; 3 DAC Dunajská Streda 32 16-9-7 46-32 57 pts; 4 Žilina 32 17-2-13 63-51 53 pts; 5 Trenčín (O) 32 15-6-11 75-47 51 pts; 6 Ružomberok 32 10-10-12 36-39 40 pts. Checked in code (Championship group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation group (cumulative 32 matches): 7 Nitra 32 11-12-9 33-29 45 pts; 8 Zemplín Michalovce 32 11-8-13 35-34 41 pts; 9 Podbrezová 32 11-5-16 29-43 38 pts; 10 ViOn Zlaté Moravce 32 8-7-17 39-52 31 pts; 11 Senica (O) 32 6-8-18 29-58 26 pts; 12 Tatran Prešov (R) 32 5-11-16 22-56 26 pts. Checked in code (Relegation group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular stage 22 matches, then championship group (top six) and relegation group (bottom six), cumulative 32 matches; season dates 22 July 2017 to 19 May 2018 as printed; champions Spartak Trnava (printed as 1st title); top scorer Samuel Mráz (Žilina) 21 goals (\"Included 2 play-off goals\" as printed); Tatran Prešov relegated; no points deduction footnote printed; the page was read only to character 100,000 of 148,217. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-croatia-croatian-first-football-league-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-croatia-croatian-first-football-league-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Croatian_First_Football_League"
+    ],
+    "notes": "R-300: Croatian First Football League 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Dinamo Zagreb (C) 36 26-10-0 85-21 88 pts; 2 Rijeka 36 22-9-5 76-29 75 pts; 3 Hajduk Split [a] 36 15-8-13 59-56 50 pts; 4 Lokomotiva 36 13-7-16 59-68 46 pts; 5 NK Zagreb 36 13-7-16 45-54 46 pts; 6 Slaven Belupo 36 11-9-16 38-49 42 pts; 7 RNK Split 36 9-14-13 42-49 41 pts; 8 Osijek 36 10-6-20 42-59 36 pts; 9 Istra 1961 36 7-14-15 36-59 35 pts; 10 Zadar (R) 36 8-8-20 37-75 32 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: differs for Hajduk Split [a] printed 50, 3W+D 53 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Season 18 July 2014 to 30 May 2015; champions Dinamo Zagreb (title number not printed; \"successfully defended its ninth consecutive 2014 title\"); top scorer Andrej Kramarić (Rijeka) 21 goals; Zadar relegated; footnote printed: \"Hajduk Split were deducted 3 points for not showing up for the match against Dinamo Zagreb in the 16th round.\"; the page was read only to character 100,000 of 107,738. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160514-croatia-croatian-first-football-league-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-14",
+    "effective": "2016-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160514-croatia-croatian-first-football-league-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Croatian_First_Football_League"
+    ],
+    "notes": "R-300: Croatian First Football League 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Dinamo Zagreb (C) 36 26-7-3 67-19 85 pts; 2 Rijeka 36 21-14-1 56-20 77 pts; 3 Hajduk Split 36 17-10-9 46-28 61 pts; 4 Lokomotiva 36 16-4-16 56-53 52 pts; 5 Inter Zaprešić 36 11-14-11 39-48 47 pts; 6 RNK Split 36 10-16-10 28-29 46 pts; 7 Slaven Belupo 36 10-12-14 41-42 42 pts; 8 Osijek 36 7-13-16 27-49 34 pts; 9 Istra 1961 (O) 36 4-12-20 23-58 24 pts; 10 NK Zagreb (R) 36 3-8-25 27-64 17 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 10 July 2015, last match 14 May 2016; champions Dinamo Zagreb (printed as 10th consecutive title); top scorer Ilija Nestorovski (Inter Zaprešić) 25 goals; NK Zagreb relegated; no points deduction footnote printed; the page was read only to character 100,000 of 115,969. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-croatia-croatian-first-football-league-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-croatia-croatian-first-football-league-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Croatian_First_Football_League"
+    ],
+    "notes": "R-300: Croatian First Football League 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Rijeka (C) 36 27-7-2 71-23 88 pts; 2 Dinamo Zagreb 36 27-5-4 68-24 86 pts; 3 Hajduk Split 36 20-9-7 70-31 69 pts; 4 Osijek 36 20-6-10 52-37 66 pts; 5 Lokomotiva 36 12-8-16 41-38 44 pts; 6 Istra 1961 36 10-9-17 33-49 39 pts; 7 Slaven Belupo 36 9-11-16 36-45 38 pts; 8 Inter Zaprešić 36 5-13-18 26-57 28 pts; 9 Cibalia (O) 36 4-9-23 26-79 21 pts; 10 RNK Split (R) 36 3-9-24 12-52 18 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 15 July 2016, last match 27 May 2017; champions Rijeka (first title, ending Dinamo Zagreb's run of consecutive titles); top scorer Márkó Futács (Hajduk Split) 18 goals; RNK Split relegated; Cibalia (O) stayed up in the relegation play-off against Gorica (5-1 aggregate as printed in a first read); the only table footnote concerns Europa League spots after Rijeka won the cup, no points deduction printed; the page was read only to character 100,000 of 123,052. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180519-croatia-croatian-first-football-league-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180519-croatia-croatian-first-football-league-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Croatian_First_Football_League"
+    ],
+    "notes": "R-300: Croatian First Football League 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Dinamo Zagreb (C) 36 22-7-7 68-34 73 pts; 2 Rijeka 36 22-4-10 75-32 70 pts; 3 Hajduk Split 36 19-9-8 70-38 66 pts; 4 Osijek 36 14-14-8 53-38 56 pts; 5 Lokomotiva 36 14-9-13 47-48 51 pts; 6 Slaven Belupo 36 11-10-15 35-45 43 pts; 7 Inter Zaprešić 36 11-10-15 43-64 43 pts; 8 Rudeš 36 10-10-16 41-62 40 pts; 9 Istra 1961 (O) 36 6-9-21 28-60 27 pts; 10 Cibalia (R) 36 6-8-22 36-75 26 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 14 July 2017, last match 19 May 2018; champions Dinamo Zagreb (printed as their 19th since the league's inception); top scorer El Arabi Hillel Soudani (Dinamo Zagreb) 17 goals; Cibalia relegated; no points deduction footnote printed; the page was read only to character 100,000 of 115,789. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-serbia-serbian-superliga-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-serbia-serbian-superliga-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Serbian_SuperLiga"
+    ],
+    "notes": "R-300: Serbian SuperLiga 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Partizan (C) 30 21-8-1 67-22 71 pts; 2 Red Star Belgrade 30 19-7-4 46-20 64 pts; 3 Čukarički 30 16-9-5 48-24 57 pts; 4 Vojvodina 30 16-4-10 44-36 52 pts; 5 Novi Pazar 30 13-8-9 39-28 47 pts; 6 Rad 30 13-4-13 33-38 43 pts; 7 Mladost Lučani 30 11-7-12 41-47 40 pts; 8 OFK Beograd 30 10-9-11 35-43 39 pts; 9 Radnički 30 9-10-11 25-31 37 pts; 10 Jagodina 30 10-5-15 38-45 35 pts; 11 Spartak Subotica 30 9-7-14 23-33 34 pts; 12 Voždovac 30 9-7-14 24-37 34 pts; 13 Borac Čačak 30 8-9-13 29-35 33 pts; 14 Napredak Kruševac (R) 30 8-7-15 23-34 31 pts; 15 Donji Srem (R) 30 6-8-16 25-42 26 pts; 16 Radnički 1923 (R) 30 4-7-19 17-42 19 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First and last match dates not printed (month-certainty placeholder); champions Partizan (printed as 7th SuperLiga title, 26th domestic title); top scorer Patrick Friday Eze (Mladost Lučani) 15 goals; Donji Srem and Radnički 1923 marked relegated to the Serbian First League, Napredak Kruševac also marked (R) and listed for the play-off as printed; no points deduction footnote printed. The event date is a month-certainty placeholder (last-match date not printed). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160521-serbia-serbian-superliga-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-21",
+    "effective": "2016-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160521-serbia-serbian-superliga-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Serbian_SuperLiga"
+    ],
+    "notes": "R-300: Serbian SuperLiga 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Red Star Belgrade 30 26-4-0 82-19 82 pts; 2 Partizan 30 16-6-8 59-37 54 pts; 3 Čukarički 30 15-8-7 37-22 53 pts; 4 Borac Čačak 30 12-10-8 37-29 46 pts; 5 Vojvodina 30 12-10-8 44-38 46 pts; 6 Radnički Niš 30 12-9-9 26-23 45 pts; 7 Voždovac 30 10-10-10 30-29 40 pts; 8 Radnik Surdulica 30 9-11-10 34-46 38 pts; 9 Javor Ivanjica 30 8-11-11 21-24 35 pts; 10 Metalac Gornji Milanovac 30 8-11-11 29-35 35 pts; 11 Mladost Lučani 30 7-12-11 25-38 33 pts; 12 Novi Pazar 30 7-10-13 21-39 31 pts; 13 OFK Beograd 30 8-4-18 27-44 28 pts; 14 Spartak Subotica 30 6-10-14 20-37 26 pts; 15 Jagodina 30 5-11-14 22-43 26 pts; 16 Rad 30 5-11-14 30-41 26 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: differs for Spartak Subotica printed 26, 3W+D 28 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Red Star Belgrade (C) 37 30-5-2 97-27 54 pts; 2 Partizan 37 20-7-10 72-44 40 pts; 3 Čukarički 37 19-8-10 48-35 39 pts; 4 Vojvodina 37 16-11-10 57-44 36 pts; 5 Radnički Niš 37 16-9-12 40-35 35 pts; 6 Borac Čačak 37 14-11-12 46-43 30 pts; 7 Voždovac 37 11-12-14 34-36 25 pts; 8 Radnik Surdulica 37 11-11-15 41-65 25 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Mladost Lučani 37 11-14-12 34-44 31 pts; 10 Spartak Subotica 37 11-11-15 37-42 29 pts; 11 Metalac Gornji Milanovac 37 10-15-12 41-48 28 pts; 12 Rad 37 9-13-15 40-47 27 pts; 13 Javor Ivanjica 37 10-13-14 25-29 26 pts; 14 Novi Pazar 37 10-10-17 29-50 25 pts; 15 OFK Beograd (R) 37 9-5-23 38-58 18 pts; 16 Jagodina (R) 37 5-13-19 29-61 15 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), cumulative 37 matches (printed group-table points are not 3W+D: carry-over at the split); first match 17 July 2015, last match 21 May 2016; champions Red Star (printed as 3rd SuperLiga title, 28th domestic title); top scorer Aleksandar Katai (Red Star) 21 goals; OFK Beograd and Jagodina relegated; footnote printed: \"Spartak Subotica were penalized two points.\"; the page was read only to character 100,000 of 112,718. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180519-serbia-serbian-superliga-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-19",
+    "effective": "2018-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180519-serbia-serbian-superliga-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Serbian_SuperLiga"
+    ],
+    "notes": "R-300: Serbian SuperLiga 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Red Star Belgrade 30 25-4-1 75-15 77 pts; 2 Partizan 30 20-7-3 59-23 65 pts; 3 Čukarički 30 14-9-7 43-26 51 pts; 4 Radnički Niš 30 14-8-8 46-40 50 pts; 5 Spartak Subotica 30 14-7-9 55-39 49 pts; 6 Voždovac 30 13-8-9 41-29 47 pts; 7 Napredak Kruševac 30 13-7-10 49-42 46 pts; 8 Vojvodina 30 12-8-10 33-29 44 pts; 9 Radnik Surdulica 30 10-6-14 33-52 36 pts; 10 Zemun 30 9-8-13 30-38 35 pts; 11 Mladost Lučani 30 9-8-13 36-44 35 pts; 12 Mačva Šabac 30 9-4-17 31-47 31 pts; 13 Bačka 30 8-6-16 30-53 30 pts; 14 Javor Ivanjica 30 7-4-19 25-48 25 pts; 15 Borac Čačak 30 6-5-19 25-57 23 pts; 16 Rad 30 6-3-21 29-58 21 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: differs for Red Star Belgrade printed 77, 3W+D 79; Partizan printed 65, 3W+D 67 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Red Star Belgrade (C) 37 32-4-1 96-19 60 pts; 2 Partizan 37 23-8-6 71-33 43 pts; 3 Radnički Niš 37 18-8-11 63-51 37 pts; 4 Spartak Subotica 37 18-7-12 62-49 37 pts; 5 Voždovac 37 16-8-13 48-42 33 pts; 6 Čukarički 37 16-9-12 54-44 32 pts; 7 Napredak Kruševac 37 15-8-14 57-55 30 pts; 8 Vojvodina 37 14-8-15 43-43 28 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Radnik Surdulica 37 13-7-17 42-60 28 pts; 10 Mladost Lučani 37 11-11-15 44-52 27 pts; 11 Zemun 37 11-10-16 39-46 26 pts; 12 Mačva Šabac 37 11-8-18 38-52 26 pts; 13 Rad 37 10-6-21 40-64 26 pts; 14 Bačka 37 11-7-19 41-64 25 pts; 15 Javor Ivanjica (R) 37 10-6-21 33-57 24 pts; 16 Borac Čačak (R) 37 7-5-25 31-71 15 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), cumulative 37 matches (printed group-table points are not 3W+D: carry-over at the split); first match 21 July 2017, last match 19 May 2018; champions Red Star Belgrade (printed as 4th SuperLiga title, 29th domestic title); top scorer Aleksandar Pešić (Red Star) 25 goals; Javor Ivanjica and Borac Čačak relegated; footnotes printed: \"Red Star were deducted two points.\" and \"Partizan were deducted two points.\"; the page was read only to character 100,000 of 140,156. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150530-romania-liga-i-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-30",
+    "effective": "2015-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150530-romania-liga-i-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Liga_I"
+    ],
+    "notes": "R-300: Liga I 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Steaua București (C) 34 22-5-7 59-23 71 pts; 2 Târgu Mureș 34 20-8-6 51-25 68 pts; 3 CFR Cluj (I) 34 16-9-9 46-29 57 pts; 4 Astra Giurgiu 34 15-12-7 53-27 57 pts; 5 Universitatea Craiova (I) 34 14-11-9 40-34 53 pts; 6 Petrolul Ploiești (I) 34 14-10-10 42-30 52 pts; 7 Dinamo București (I) 34 13-9-12 47-44 48 pts; 8 Botoșani 34 12-11-11 40-43 47 pts; 9 Pandurii Târgu Jiu 34 12-9-13 47-42 45 pts; 10 CSMS Iași 34 11-10-13 31-39 43 pts; 11 Viitorul 34 11-10-13 44-54 43 pts; 12 Concordia Chiajna (I) 34 9-14-11 39-44 41 pts; 13 Gaz Metan Mediaș (R) 34 8-15-11 29-34 39 pts; 14 Brașov (I, R) 34 9-9-16 33-46 36 pts; 15 Universitatea Cluj (I, R) 34 8-11-15 29-41 35 pts; 16 Rapid București (I, R) 34 8-9-17 21-42 33 pts; 17 Oțelul Galați (I, R) 34 7-11-16 24-45 32 pts; 18 Ceahlăul Piatra Neamț (I, R) 34 6-9-19 25-58 27 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 25 July 2014, last match 30 May 2015; champions Steaua București (26th title); top scorer Grégory Tadé (CFR Cluj) 18 goals; relegated Gaz Metan Mediaș, Brașov, Universitatea Cluj, Rapid București, Oțelul Galați, Ceahlăul Piatra Neamț; footnote printed: \"CFR Cluj were initially deducted 24 points due to financial reasons,\" and \"the decision was adjourned by Court of Arbitration for Sport until the conclusion of the insolvency proceedings.\"; (I) = insolvency flag as printed; the page was read only to character 100,000 of 193,063. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160529-romania-liga-i-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-29",
+    "effective": "2016-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160529-romania-liga-i-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liga_I"
+    ],
+    "notes": "R-300: Liga I 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Astra Giurgiu 26 14-9-3 42-29 51 pts; 2 Dinamo București 26 13-9-4 36-24 48 pts; 3 Pandurii Târgu Jiu 26 13-8-5 35-26 47 pts; 4 Viitorul Constanța 26 13-7-6 49-30 46 pts; 5 Steaua București 26 12-8-6 35-25 44 pts; 6 Târgu Mureș 26 9-11-6 27-21 38 pts; 7 CSMS Iași 26 9-10-7 22-25 37 pts; 8 Universitatea Craiova 26 8-7-11 26-27 31 pts; 9 CFR Cluj 26 9-10-7 31-25 27 pts; 10 Botoșani 26 6-8-12 30-35 26 pts; 11 ACS Poli Timișoara 26 5-10-11 24-35 25 pts; 12 Voluntari 26 5-9-12 28-42 24 pts; 13 Concordia Chiajna 26 3-8-15 22-46 17 pts; 14 Petrolul Ploiești 26 2-8-16 17-34 8 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: differs for CFR Cluj printed 27, 3W+D 37; Petrolul Ploiești printed 8, 3W+D 14 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship play-offs (10 matches): 1 Astra Giurgiu (C) 10 7-1-2 20-9 48 pts; 2 Steaua București 10 6-3-1 18-8 43 pts; 3 Pandurii Târgu Jiu 10 3-6-1 12-7 39 pts; 4 Dinamo București 10 2-6-2 12-15 36 pts; 5 Viitorul Constanța 10 1-3-6 14-21 29 pts; 6 Târgu Mureș 10 0-3-7 8-24 22 pts. Checked in code (Championship play-offs (10 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation play-outs (14 matches): 7 CSMS Iași 14 5-5-4 17-15 39 pts; 8 Universitatea Craiova 14 7-2-5 19-17 39 pts; 9 Botoșani 14 7-4-3 29-19 38 pts; 10 CFR Cluj 14 6-4-4 25-13 36 pts; 11 Concordia Chiajna 14 7-5-2 19-13 35 pts; 12 Voluntari (O) 14 5-2-7 19-20 29 pts; 13 ACS Poli Timișoara 14 1-4-9 14-36 20 pts; 14 Petrolul Ploiești (D, R) 14 4-2-8 9-18 18 pts. Checked in code (Relegation play-outs (14 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches, then championship play-offs (10 matches, points carried over) and relegation play-outs (14 matches; printed group-table points are not 3W+D: carry-over at the split); first match 10 July 2015, last match 29 May 2016; champions Astra Giurgiu (1st title); top scorer Ioan Hora (Pandurii Târgu Jiu) 19 goals; Petrolul Ploiești relegated; footnotes printed: \"CFR Cluj were deducted ten points for failing to comply with licensing requirements.\" and \"Petrolul Ploiești were deducted six points for failing to comply with licensing requirements.\"; (D) as printed; the page was read only to character 100,000 of 180,774. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170605-romania-liga-i-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-05",
+    "effective": "2017-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170605-romania-liga-i-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Liga_I"
+    ],
+    "notes": "R-300: Liga I 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Viitorul Constanța 26 16-3-7 39-22 51 pts; 2 Steaua București 26 13-8-5 34-22 47 pts; 3 Astra Giurgiu 26 13-5-8 32-28 44 pts; 4 CFR Cluj 26 14-7-5 42-23 43 pts; 5 Universitatea Craiova 26 13-4-9 36-26 43 pts; 6 Dinamo București 26 12-5-9 40-33 41 pts; 7 Gaz Metan Mediaș 26 10-9-7 36-27 39 pts; 8 Botoșani 26 9-5-12 30-31 32 pts; 9 Voluntari 26 8-6-12 30-37 30 pts; 10 CSM Politehnica Iași 26 8-5-13 28-31 29 pts; 11 Concordia Chiajna 26 6-7-13 17-32 25 pts; 12 Pandurii Târgu Jiu 26 6-7-13 24-42 19 pts; 13 ACS Poli Timișoara 26 7-7-12 25-42 14 pts; 14 Târgu Mureș 26 5-6-15 20-37 12 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: differs for CFR Cluj printed 43, 3W+D 49; Pandurii Târgu Jiu printed 19, 3W+D 25; ACS Poli Timișoara printed 14, 3W+D 28; Târgu Mureș printed 12, 3W+D 21 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship play-offs (10 matches): 1 Viitorul Constanța (C) 10 5-3-2 12-8 44 pts; 2 FCSB 10 6-2-2 15-7 44 pts; 3 Dinamo București 10 5-4-1 15-8 40 pts; 4 CFR Cluj 10 3-2-5 8-14 33 pts; 5 Universitatea Craiova 10 2-3-5 8-14 31 pts; 6 Astra Giurgiu 10 1-2-7 10-17 27 pts. Checked in code (Championship play-offs (10 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation play-outs (14 matches): 7 CSM Politehnica Iași 14 7-7-0 16-5 43 pts; 8 Gaz Metan Mediaș 14 4-7-3 17-11 39 pts; 9 Voluntari 14 6-4-4 17-16 37 pts; 10 Botoșani 14 4-5-5 15-12 33 pts; 11 Concordia Chiajna 14 4-4-6 14-18 29 pts; 12 ACS Poli Timișoara (O) 14 5-5-4 16-14 27 pts; 13 Pandurii Târgu Jiu (R) 14 4-5-5 12-18 27 pts; 14 Târgu Mureș (R) 14 1-5-8 5-18 14 pts. Checked in code (Relegation play-outs (14 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches, then championship play-offs (10 matches) and relegation play-outs (14 matches; printed group-table points are not 3W+D: carry-over at the split); the page says the season began on 22 July 2016 and concluded on 5 June 2017 (first and last match dates themselves not printed as such); champions Viitorul Constanța (1st title); top scorer Azdren Llullaku (Gaz Metan Mediaș) 16 goals; Pandurii Târgu Jiu and Târgu Mureș relegated; footnotes printed (quoted in part): CFR Cluj \"were deducted six points for failing to comply with licensing requirements\"; Pandurii Târgu Jiu \"were deducted six points\" (the page then states three of these were for licensing and three were penalty points); Poli Timișoara \"were deducted 14 points; eight points for failing to get enough points in the previous season\"; Târgu Mureș \"were deducted nine points for failing to comply with licensing requirements.\"; the page was read only to character 100,000 of 173,696. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180602-romania-liga-i-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-06-02",
+    "effective": "2018-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180602-romania-liga-i-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Liga_I"
+    ],
+    "notes": "R-300: Liga I 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 CFR Cluj 26 18-5-3 42-13 59 pts; 2 FCSB 26 16-7-3 52-18 55 pts; 3 Universitatea Craiova 26 14-9-3 41-26 51 pts; 4 Astra Giurgiu 26 12-8-6 38-27 44 pts; 5 Viitorul Constanța 26 13-5-8 34-21 44 pts; 6 CSM Politehnica Iași 26 11-6-9 34-31 39 pts; 7 Botoșani 26 11-6-9 28-26 39 pts; 8 Dinamo București 26 11-6-9 39-31 39 pts; 9 Concordia Chiajna 26 8-4-14 36-37 28 pts; 10 Voluntari 26 7-7-12 25-35 28 pts; 11 ACS Poli Timișoara 26 6-9-11 22-37 27 pts; 12 Sepsi OSK 26 5-4-17 15-44 19 pts; 13 Gaz Metan Mediaș 26 2-10-14 14-39 16 pts; 14 Juventus București 26 1-8-17 12-47 11 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship play-offs (10 matches): 1 CFR Cluj (C) 10 5-5-0 12-6 50 pts; 2 FCSB 10 6-3-1 14-6 49 pts; 3 Universitatea Craiova 10 3-3-4 10-10 38 pts; 4 Viitorul Constanța 10 3-4-3 13-11 35 pts; 5 Astra Giurgiu 10 3-2-5 9-11 33 pts; 6 CSM Politehnica Iași 10 1-1-8 5-19 24 pts. Checked in code (Championship play-offs (10 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation play-outs (14 matches): 7 Dinamo București 14 11-1-2 29-10 54 pts; 8 Botoșani 14 5-5-4 12-9 40 pts; 9 Sepsi OSK 14 6-6-2 21-14 34 pts; 10 Gaz Metan Mediaș 14 6-4-4 18-15 30 pts; 11 Concordia Chiajna 14 4-4-6 13-17 30 pts; 12 Voluntari (O) 14 3-4-7 16-22 27 pts; 13 ACS Poli Timișoara (R) 14 3-4-7 10-16 27 pts; 14 Juventus București (R) 14 3-2-9 9-25 17 pts. Checked in code (Relegation play-outs (14 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches, then championship play-offs (10 matches) and relegation play-outs (14 matches; printed group-table points are not 3W+D: carry-over at the split); first match 14 July 2017, last match 2 June 2018; champions CFR Cluj (4th title); top scorers George Țucudean (Viitorul Constanța 11, CFR Cluj 4) and Harlem Gnohéré (FCSB) 15 goals each; Juventus București and ACS Poli Timișoara relegated; no points deduction footnote printed; the page was read only to character 100,000 of 186,134. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-hungary-nemzeti-bajnoksag-i-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-hungary-nemzeti-bajnoksag-i-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-300: Nemzeti Bajnokság I 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Videoton (C) 30 22-5-3 64-14 71 pts; 2 Ferencváros 30 19-7-4 49-19 64 pts; 3 MTK 30 18-3-9 39-25 57 pts; 4 Debrecen 30 15-9-6 44-19 54 pts; 5 Paks 30 14-9-7 44-27 51 pts; 6 Újpest 30 14-9-7 40-28 51 pts; 7 Diósgyőr 30 13-9-8 43-36 48 pts; 8 Győr (R) 30 10-8-12 41-44 38 pts; 9 Kecskemét (R) 30 10-8-12 30-39 38 pts; 10 Puskás Akadémia 30 10-5-15 35-40 35 pts; 11 Pécs (R) 30 8-7-15 32-51 31 pts; 12 Nyíregyháza (R) 30 8-6-16 33-49 30 pts; 13 Honvéd 30 6-10-14 26-36 28 pts; 14 Haladás 30 7-4-19 26-53 25 pts; 15 Dunaújváros (R) 30 5-8-17 26-49 22 pts; 16 Pápa (R) 30 4-7-19 14-57 19 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: differs for Dunaújváros (R) printed 22, 3W+D 23 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Infobox dates 25 July 2014 to 31 May 2015 while the body text says the season began 26 July 2014 and concluded on 1 June 2015 (conflict left as printed; event dated on the infobox end); champions Videoton (printed as 2nd title); top scorer Nemanja Nikolić (Videoton) 21 goals; relegated Dunaújváros, Pápa, Győr, Kecskemét, Pécs, Nyíregyháza (as flagged (R) in the table); footnote printed: \"Dunaújváros deducted 1 point\"; the page was read only to character 100,000 of 154,751. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160430-hungary-nemzeti-bajnoksag-i-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-04-30",
+    "effective": "2016-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160430-hungary-nemzeti-bajnoksag-i-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-300: Nemzeti Bajnokság I 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Ferencváros (C) 33 24-4-5 69-23 76 pts; 2 Videoton 33 17-4-12 42-29 55 pts; 3 Debrecen 33 14-11-8 48-34 53 pts; 4 MTK Budapest 33 14-9-10 39-37 51 pts; 5 Haladás 33 13-11-9 33-37 50 pts; 6 Újpest 33 11-13-9 42-37 46 pts; 7 Paks 33 12-7-14 41-40 43 pts; 8 Honvéd 33 12-7-14 40-39 43 pts; 9 Diósgyőr 33 10-8-15 37-47 38 pts; 10 Vasas 33 9-5-19 32-54 32 pts; 11 Puskás Akadémia (R) 33 7-10-16 35-51 31 pts; 12 Békéscsaba (R) 33 6-9-18 25-55 27 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Infobox dates 18 July 2015 to 30 April 2016 while the body text says the season began 17 July 2015 and \"will conclude on 8 May 2016\" (conflict left as printed; event dated on the infobox end); champions Ferencváros (title number not printed); top scorer Dániel Böde (Ferencváros) 17 goals; Puskás Akadémia and Békéscsaba relegated; no points deduction footnote printed; the page was read only to character 100,000 of 150,241. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170527-hungary-nemzeti-bajnoksag-i-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-27",
+    "effective": "2017-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170527-hungary-nemzeti-bajnoksag-i-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-300: Nemzeti Bajnokság I 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Honvéd (C) 33 20-5-8 55-30 65 pts; 2 Videoton 33 18-8-7 65-28 62 pts; 3 Vasas 33 15-7-11 50-40 52 pts; 4 Ferencváros 33 14-10-9 54-44 52 pts; 5 Paks 33 11-12-10 41-37 45 pts; 6 Haladás 33 12-7-14 42-46 43 pts; 7 Újpest 33 10-12-11 47-51 42 pts; 8 Debrecen 33 11-8-14 42-46 41 pts; 9 Mezőkövesd 33 10-10-13 39-54 40 pts; 10 Diósgyőr 33 10-7-16 39-58 37 pts; 11 MTK (R) 33 8-13-12 26-36 37 pts; 12 Gyirmót (R) 33 5-9-19 21-51 24 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 16 July 2016, last match 27 May 2017; champions Honvéd (title number not printed); top scorer Márton Eppel (Honvéd) 16 goals; MTK and Gyirmót relegated; no points deduction footnote printed; the page was read only to character 100,000 of 143,477. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180602-hungary-nemzeti-bajnoksag-i-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-06-02",
+    "effective": "2018-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180602-hungary-nemzeti-bajnoksag-i-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-300: Nemzeti Bajnokság I 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Videoton (C) 33 20-8-5 65-28 68 pts; 2 Ferencváros 33 18-12-3 69-31 66 pts; 3 Újpest 33 12-13-8 41-38 49 pts; 4 Honvéd 33 13-8-12 50-53 47 pts; 5 Debrecen 33 12-8-13 53-47 44 pts; 6 Puskás Akadémia 33 11-10-12 41-46 43 pts; 7 Paks 33 11-9-13 43-48 42 pts; 8 Szombathelyi Haladás 33 11-5-17 35-50 38 pts; 9 Mezőkövesd 33 9-10-14 35-52 37 pts; 10 Diósgyőr 33 10-6-17 44-53 36 pts; 11 Balmazújváros (R) 33 8-12-13 39-46 36 pts; 12 Vasas (R) 33 9-7-17 38-61 34 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. First match 15 July 2017, last match 2 June 2018; champions Videoton (title number not printed); top scorer Davide Lanzafame (Honvéd) 18 goals; Balmazújváros and Vasas relegated; no points deduction footnote printed; the page was read only to character 100,000 of 135,494. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170521-serbia-serbian-superliga-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-21",
+    "effective": "2017-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170521-serbia-serbian-superliga-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Serbian_SuperLiga"
+    ],
+    "notes": "R-300: Serbian SuperLiga 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (30 matches): 1 Red Star Belgrade 30 25-4-1 75-25 79 pts; 2 Partizan 30 23-4-3 59-17 73 pts; 3 Vojvodina 30 18-5-7 51-26 59 pts; 4 Napredak Kruševac 30 15-7-8 35-23 52 pts; 5 Mladost Lučani 30 14-6-10 35-29 48 pts; 6 Radnički Niš 30 12-8-10 37-36 44 pts; 7 Voždovac 30 13-4-13 35-38 43 pts; 8 Javor Ivanjica 30 11-9-10 32-37 42 pts; 9 Čukarički 30 11-7-12 40-42 40 pts; 10 Spartak Subotica 30 10-8-12 38-47 38 pts; 11 Rad 30 9-8-13 26-37 35 pts; 12 Bačka 30 8-3-19 17-37 27 pts; 13 Metalac 30 6-9-15 20-34 27 pts; 14 Radnik Surdulica 30 6-7-17 24-42 25 pts; 15 Novi Pazar 30 5-5-20 22-53 20 pts; 16 Borac Čačak 30 4-6-20 22-45 18 pts. Checked in code (Regular season (30 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 37 matches): 1 Partizan (C) 37 30-4-3 78-22 58 pts; 2 Red Star Belgrade 37 30-4-3 93-33 55 pts; 3 Vojvodina 37 22-6-9 58-31 43 pts; 4 Mladost Lučani 37 18-6-13 46-44 36 pts; 5 Radnički Niš 37 15-9-13 47-46 32 pts; 6 Napredak Kruševac 37 16-8-13 44-36 30 pts; 7 Voždovac 37 14-6-17 41-51 27 pts; 8 Javor Ivanjica 37 11-10-16 34-50 22 pts. Checked in code (Championship round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 37 matches): 9 Čukarički 37 15-7-15 54-49 32 pts; 10 Spartak Subotica 37 14-9-14 47-55 32 pts; 11 Rad 37 11-9-17 29-45 25 pts; 12 Radnik Surdulica 37 9-10-18 35-48 25 pts; 13 Bačka 37 11-3-23 27-46 23 pts; 14 Borac Čačak 37 8-7-22 29-51 22 pts; 15 Metalac (R) 37 8-10-19 27-43 21 pts; 16 Novi Pazar (R) 37 7-6-24 29-68 17 pts. Checked in code (Relegation round (cumulative 37 matches)): P = W+D+L: ok; printed points are not 3W+D here (carry-over at the split), so the points rule is not applied and no deduction is inferred; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 30 matches, then championship round (top eight) and relegation round (bottom eight), cumulative 37 matches (printed group-table points are not 3W+D: carry-over at the split); first and last match dates not printed, the page's latest dated match is 21 May 2017 (stats as of matches played on 21 May 2017, used as the event date); champions Partizan (8th SuperLiga title, 27th domestic title as printed in a first read); top scorers Uroš Đurđević and Leonardo (both Partizan) 24 goals each; Metalac and Novi Pazar relegated; no points deduction printed (a result awarded 0-3 at the green table, Voždovac v Spartak, is a result, not a deduction); the page was read only to character 100,000 of 129,559. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150531-bulgaria-bulgarian-a-football-group-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-31",
+    "effective": "2015-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150531-bulgaria-bulgarian-a-football-group-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_A_Group"
+    ],
+    "notes": "R-300: Bulgarian A Football Group 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- First phase (22 matches): 1 Ludogorets Razgrad 22 14-5-3 46-14 47 pts; 2 CSKA Sofia 22 13-5-4 39-15 44 pts; 3 Lokomotiv Sofia [a] 22 12-3-7 29-24 39 pts; 4 Litex Lovech [a] 22 12-3-7 37-24 39 pts; 5 Beroe Stara Zagora 22 11-5-6 34-21 38 pts; 6 Botev Plovdiv 22 11-3-8 32-26 36 pts; 7 Levski Sofia 22 10-4-8 36-25 34 pts; 8 Cherno More Varna 22 9-4-9 26-24 31 pts; 9 Slavia Sofia 22 6-5-11 24-30 23 pts; 10 Lokomotiv Plovdiv 22 5-5-12 13-36 20 pts; 11 Marek Dupnitsa 22 3-5-14 8-45 14 pts; 12 Haskovo 22 2-1-19 12-52 7 pts. Checked in code (First phase (22 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship group (cumulative 32 matches): 1 Ludogorets Razgrad (C) 32 18-9-5 63-24 63 pts; 2 Beroe [a] 32 15-10-7 46-30 55 pts; 3 Lokomotiv Sofia (R) [a] 32 16-7-9 39-31 55 pts; 4 Litex Lovech 32 16-6-10 49-36 54 pts; 5 CSKA Sofia (D, R) 32 14-10-8 45-27 52 pts; 6 Botev Plovdiv 32 12-6-14 38-39 42 pts. Checked in code (Championship group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation group (cumulative 32 matches): 7 Levski Sofia 32 17-5-10 66-33 56 pts; 8 Cherno More 32 15-5-12 42-36 50 pts; 9 Slavia Sofia 32 12-7-13 40-38 43 pts; 10 Lokomotiv Plovdiv 32 9-5-18 28-52 32 pts; 11 Marek (R) 32 5-5-22 14-71 20 pts; 12 Haskovo (R) 32 4-3-25 18-71 15 pts. Checked in code (Relegation group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: first phase 22 matches, then championship group and relegation group (cumulative 32 matches; printed points are checked in code); season dates printed as 19 July 2014 to 31 May 2015 (event dated on the span end); champions Ludogorets Razgrad (4th consecutive and overall title, \"2 rounds before the end of the season\"); top scorer Añete (Levski Sofia) 14 goals; Marek and Haskovo relegated; Lokomotiv Sofia flagged (R) and CSKA Sofia flagged (D, R) as printed; footnote letters [a] are head-to-head tiebreak notes (Beroe ahead of Lokomotiv Sofia on head-to-head points, 7 pts to 4); no points deduction footnote printed; the page was read only to character 100,000 of 148,583. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160528-bulgaria-bulgarian-a-football-group-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-28",
+    "effective": "2016-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160528-bulgaria-bulgarian-a-football-group-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_A_Group"
+    ],
+    "notes": "R-300: Bulgarian A Football Group 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- 1 Ludogorets Razgrad (C) 32 21-7-4 55-21 70 pts; 2 Levski Sofia 32 16-8-8 36-18 56 pts; 3 Beroe 32 14-11-7 37-27 53 pts; 4 Slavia Sofia [a] 32 14-7-11 36-29 49 pts; 5 Lokomotiv Plovdiv [a] 32 15-4-13 40-45 49 pts; 6 Cherno More 32 10-8-14 36-45 38 pts; 7 Botev Plovdiv 32 8-9-15 27-44 33 pts; 8 Pirin Blagoevgrad 32 5-11-16 27-45 26 pts; 9 Montana (O) 32 4-9-19 23-43 21 pts; 10 Litex Lovech (D, R, R, R) 0 0-0-0 0-0 0 pts. Checked in code (table): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. The page says the season \"started on 17 July 2015 and ended in 28 May 2016\"; champions Ludogorets Razgrad (title number not printed, \"successfully defended the title\"); top scorer Martin Kamburov (Lokomotiv Plovdiv) 18 goals; Litex Lovech expelled (\"were expelled from the league after their players left the field in protest over referee decisions\"), printed as a row of zeros with the played counts in brackets (0 (8) wins, 0 (9) draws, 0 (3) losses, 0 (29) GF, 0 (19) GA; flags (D, R, R, R)); Montana (O); footnote letters [a] tiebreak notes; no points deduction footnote printed; the page was read only to character 100,000 of 148,755. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170604-bulgaria-first-professional-football-league-bulgaria-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-06-04",
+    "effective": "2017-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170604-bulgaria-first-professional-football-league-bulgaria-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_First_Professional_Football_League_(Bulgaria)"
+    ],
+    "notes": "R-300: First Professional Football League (Bulgaria) 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Ludogorets Razgrad 26 21-4-1 69-19 67 pts; 2 Levski Sofia 26 15-6-5 38-17 51 pts; 3 CSKA Sofia 26 13-7-6 35-16 46 pts; 4 Cherno More 26 12-7-7 30-24 43 pts; 5 Lokomotiv Plovdiv 26 10-9-7 35-30 39 pts; 6 Dunav Ruse 26 10-8-8 32-31 38 pts; 7 Botev Plovdiv 26 10-5-11 36-42 35 pts; 8 Beroe 26 10-5-11 27-28 35 pts; 9 Pirin Blagoevgrad 26 10-4-12 30-36 34 pts; 10 Vereya 26 8-6-12 22-36 30 pts; 11 Slavia Sofia 26 8-4-14 30-45 28 pts; 12 Neftochimic 26 7-5-14 27-37 26 pts; 13 Lokomotiv Gorna Oryahovitsa 26 5-7-14 22-39 22 pts; 14 Montana 26 3-3-20 16-49 12 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 Ludogorets Razgrad (C) 36 25-8-3 87-28 83 pts; 2 CSKA Sofia 36 19-10-7 51-21 67 pts; 3 Levski Sofia (O) 36 18-9-9 50-31 63 pts; 4 Dunav Ruse 36 15-10-11 46-44 55 pts; 5 Lokomotiv Plovdiv 36 14-10-12 50-52 52 pts; 6 Cherno More Varna 36 13-8-15 39-45 47 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group A (cumulative 32 matches): 1 Vereya 32 13-6-13 31-40 45 pts; 2 Botev Plovdiv 32 13-5-14 51-50 44 pts; 3 Slavia Sofia (O) 32 11-4-17 37-55 37 pts; 4 Montana (R) 32 4-3-25 24-66 15 pts. Checked in code (Relegation round Group A (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group B (cumulative 32 matches): 1 Beroe 32 12-8-12 35-33 44 pts; 2 Pirin Blagoevgrad 32 12-7-13 41-44 43 pts; 3 Neftochimic (R) 32 8-7-17 33-47 31 pts; 4 Lokomotiv Gorna Oryahovitsa (R) 32 7-9-16 32-51 30 pts. Checked in code (Relegation round Group B (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches, then championship round (top six, cumulative 36) and relegation round Groups A and B (cumulative 32); first match 29 July 2016, last match 4 June 2017; champions Ludogorets Razgrad (6th title); top scorer Claudiu Keșerü (club not printed in the answer read) 22 goals; Neftochimic, Montana and Lokomotiv Gorna Oryahovitsa relegated; Levski Sofia flagged (O) as printed; no points deduction footnote printed; the page was read only to character 100,000 of 255,936. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180525-bulgaria-first-professional-football-league-bulgaria-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-25",
+    "effective": "2018-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180525-bulgaria-first-professional-football-league-bulgaria-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_First_Professional_Football_League_(Bulgaria)"
+    ],
+    "notes": "R-300: First Professional Football League (Bulgaria) 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 Ludogorets Razgrad 26 21-3-2 63-13 66 pts; 2 CSKA Sofia 26 19-6-1 59-14 63 pts; 3 Levski Sofia 26 14-8-4 37-14 50 pts; 4 Beroe 26 12-9-5 33-24 45 pts; 5 Botev Plovdiv 26 11-9-6 44-29 42 pts; 6 Vereya 26 10-5-11 24-34 35 pts; 7 Slavia Sofia 26 8-8-10 34-37 32 pts; 8 Septemvri Sofia 26 9-4-13 25-42 31 pts; 9 Lokomotiv Plovdiv 26 8-7-11 22-37 31 pts; 10 Cherno More 26 7-6-13 24-32 27 pts; 11 Pirin Blagoevgrad 26 6-8-12 20-28 26 pts; 12 Dunav Ruse 26 5-6-15 17-38 21 pts; 13 Etar 26 4-9-13 24-45 21 pts; 14 Vitosha Bistritsa 26 0-8-18 12-51 8 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 Ludogorets Razgrad (C) 36 27-7-2 91-22 88 pts; 2 CSKA Sofia 36 24-9-3 80-26 81 pts; 3 Levski Sofia (O) 36 18-10-8 55-27 64 pts; 4 Beroe 36 16-11-9 45-43 59 pts; 5 Botev Plovdiv 36 15-11-10 62-49 56 pts; 6 Vereya 36 10-6-20 27-61 36 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group A (cumulative 32 matches): 1 Slavia Sofia 32 11-10-11 44-44 43 pts; 2 Cherno More 32 11-7-14 33-35 40 pts; 3 Pirin Blagoevgrad (R) 32 7-9-16 29-42 30 pts; 4 Vitosha Bistritsa (O) 32 1-10-21 17-60 13 pts. Checked in code (Relegation round Group A (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round Group B (cumulative 32 matches): 1 Septemvri Sofia 32 12-5-15 32-48 41 pts; 2 Lokomotiv Plovdiv 32 9-10-13 26-43 37 pts; 3 Dunav Ruse (O) 32 8-7-17 24-44 31 pts; 4 Etar (O) 32 6-10-16 31-52 28 pts. Checked in code (Relegation round Group B (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches, then championship round (top six, cumulative 36) and relegation round Groups A and B (cumulative 32); infobox dates 14 July 2017 to 25 May 2018 (statistics correct as of 25 May 2018); champions Ludogorets Razgrad (printed: on 29 April 2018, four rounds before the end, secured the title \"for a seventh consecutive and overall time\"); top scorer Claudiu Keșerü (infobox, 26 goals, club not printed in the answer read); Pirin Blagoevgrad relegated (infobox); (O) = play-off winners; footnote letters are head-to-head tiebreak notes; no points deduction footnote printed; the page was read only to character 100,000 of 261,404. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20150524-cyprus-cypriot-first-division-2014-15-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2015-05-24",
+    "effective": "2015-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20150524-cyprus-cypriot-first-division-2014-15-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014%E2%80%9315_Cypriot_First_Division"
+    ],
+    "notes": "R-300: Cypriot First Division 2014-15 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- First phase (22 matches): 1 Apollon Limassol 22 15-3-4 49-26 48 pts; 2 APOEL 22 13-7-2 34-13 46 pts; 3 Omonia Nicosia 22 12-3-7 32-22 39 pts; 4 AEK Larnaca 22 11-6-5 41-23 39 pts; 5 Anorthosis Famagusta 22 12-2-8 32-22 38 pts; 6 Ermis Aradippou 22 10-5-7 29-28 35 pts; 7 AEL Limassol 22 7-9-6 33-26 30 pts; 8 Ethnikos Achna 22 5-7-10 18-37 22 pts; 9 Nea Salamis Famagusta 22 4-7-11 16-29 19 pts; 10 Ayia Napa 22 3-7-12 21-42 16 pts; 11 Othellos Athienou 22 3-7-12 13-26 16 pts; 12 Doxa Katokopias 22 3-5-14 14-38 14 pts. Checked in code (First phase (22 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship group (cumulative 32 matches): 1 APOEL (C) 32 17-11-4 52-26 62 pts; 2 AEK Larnaca 32 17-8-7 56-31 59 pts; 3 Apollon Limassol 32 18-5-9 59-41 59 pts; 4 Omonia Nicosia 32 17-5-10 52-34 56 pts; 5 Anorthosis Famagusta 32 16-4-12 50-37 52 pts; 6 Ermis Aradippou 32 11-7-14 38-55 40 pts. Checked in code (Championship group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation group (cumulative 32 matches): 7 Ethnikos Achna 32 11-8-13 36-49 41 pts; 8 AEL Limassol 32 9-12-11 42-42 39 pts; 9 Nea Salamis Famagusta 32 9-9-14 31-37 36 pts; 10 Ayia Napa 32 6-12-14 32-54 30 pts; 11 Doxa Katokopias 32 7-7-18 29-55 28 pts; 12 Othellos Athienou (R) 32 5-10-17 26-42 25 pts. Checked in code (Relegation group (cumulative 32 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: first phase 22 matches (12 clubs), then championship group and relegation group (cumulative 32 matches); began 23 August 2014 and ended 24 May 2015 as printed; champions APOEL (24th title); top scorer Mickaël Poté (Omonia) 17 goals; Othellos Athienou relegated; footnotes printed are head-to-head tiebreak notes (Omonia/AEK on 39 points, Ayia Napa/Othellos on 16 points), not deductions; club flag images give no text; the page was read only to character 100,000 of 132,767. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20160515-cyprus-cypriot-first-division-2015-16-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2016-05-15",
+    "effective": "2016-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20160515-cyprus-cypriot-first-division-2015-16-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Cypriot_First_Division"
+    ],
+    "notes": "R-300: Cypriot First Division 2015-16 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 APOEL 26 20-2-4 72-18 62 pts; 2 AEK Larnaca 26 19-4-3 47-17 61 pts; 3 Anorthosis Famagusta 26 15-7-4 48-22 52 pts; 4 Omonia [a] 26 14-7-5 46-24 49 pts; 5 Apollon Limassol [a] 26 14-7-5 41-24 49 pts; 6 Nea Salamis Famagusta 26 8-9-9 37-52 33 pts; 7 Aris Limassol [b] 26 8-7-11 29-31 31 pts; 8 AEL Limassol [b] 26 9-4-13 22-32 31 pts; 9 Doxa Katokopias 26 7-9-10 31-41 30 pts; 10 Pafos FC 26 6-9-11 35-47 27 pts; 11 Ethnikos Achna [c] 26 5-9-12 27-43 24 pts; 12 Ermis Aradippou [c] 26 6-6-14 22-40 24 pts; 13 Enosis Neon Paralimni (R) 26 4-8-14 28-47 20 pts; 14 Ayia Napa (R) 26 0-6-20 17-64 6 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 APOEL (C) 36 26-5-5 91-26 83 pts; 2 AEK Larnaca 36 23-6-7 61-34 75 pts; 3 Apollon Limassol 36 19-11-6 61-36 68 pts; 4 Omonia 36 20-7-9 63-34 67 pts; 5 Anorthosis Famagusta 36 16-11-9 57-41 59 pts; 6 Nea Salamis Famagusta 36 9-10-17 44-72 37 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 36 matches): 7 AEL Limassol [a] 36 14-7-15 38-43 47 pts; 8 Ermis Aradippou 36 11-9-16 36-52 42 pts; 9 Doxa Katokopias [b] 36 10-11-15 46-59 41 pts; 10 Aris Limassol [b] 36 10-11-15 43-46 41 pts; 11 Ethnikos Achna 36 9-12-15 43-57 39 pts; 12 Pafos FC (R) 36 8-12-16 41-58 36 pts. Checked in code (Relegation round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: differs for AEL Limassol [a] printed 47, 3W+D 49 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches (14 clubs), then championship round (top six, cumulative 36) and relegation round (cumulative 36); season began 22 August 2015 and ended 15 May 2016 as printed; champions APOEL (25th title); top scorers (19 goals each, infobox) Fernando Cavenaghi (APOEL), André Alves (AEK Larnaca), Dimitar Makriev (Nea Salamis Famagusta); relegated Enosis Neon Paralimni, Ayia Napa and Pafos FC; footnote printed: \"On 8 April 2016, AEL Limassol were deducted two points by Cyprus Football Association after failing to meet the financial criteria of UEFA.\"; footnote letters [a], [b], [c] are tiebreak/deduction notes as printed; the page was read only to character 100,000 of 154,733. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20170521-cyprus-cypriot-first-division-2016-17-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2017-05-21",
+    "effective": "2017-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20170521-cyprus-cypriot-first-division-2016-17-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cypriot_First_Division"
+    ],
+    "notes": "R-300: Cypriot First Division 2016-17 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 APOEL 26 19-5-2 62-16 62 pts; 2 AEK Larnaca 26 17-7-2 54-19 58 pts; 3 Apollon Limassol 26 17-6-3 56-19 57 pts; 4 AEL Limassol 26 15-6-5 40-22 51 pts; 5 Omonia 26 15-5-6 56-37 50 pts; 6 Anorthosis Famagusta 26 10-9-7 39-27 39 pts; 7 Ermis Aradippou 26 10-5-11 35-41 35 pts; 8 Nea Salamis Famagusta 26 8-7-11 22-33 31 pts; 9 Ethnikos Achna 26 8-6-12 42-46 30 pts; 10 Karmiotissa Pano Polemidion 26 7-6-13 30-53 27 pts; 11 Aris Limassol 26 6-6-14 30-52 24 pts; 12 Doxa Katokopias 26 5-5-16 20-38 20 pts; 13 Anagennisi Deryneia 26 0-7-19 18-58 7 pts; 14 AEZ Zakakiou 26 1-8-17 20-63 5 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: differs for AEZ Zakakiou printed 5, 3W+D 11 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 APOEL (C) 36 24-8-4 77-24 80 pts; 2 AEK Larnaca 36 22-10-4 66-28 76 pts; 3 Apollon Limassol 36 21-10-5 71-30 73 pts; 4 AEL Limassol 36 19-9-8 53-36 66 pts; 5 Omonia 36 17-6-13 68-57 57 pts; 6 Anorthosis Famagusta 36 12-11-13 48-41 47 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 36 matches): 7 Nea Salamis Famagusta 36 12-9-15 33-44 45 pts; 8 Ethnikos Achna 36 11-10-15 57-66 43 pts; 9 Ermis Aradippou 36 14-6-16 51-61 42 pts; 10 Aris Limassol 36 11-8-17 47-65 41 pts; 11 Doxa Katokopias 36 10-7-19 40-52 37 pts; 12 Karmiotissa Pano Polemidion 36 10-7-19 47-71 37 pts. Checked in code (Relegation round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: differs for Ermis Aradippou printed 42, 3W+D 48 (not inferred as a deduction; footnotes as printed in this note); points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches (14 clubs), then championship round (top six, cumulative 36) and relegation round (cumulative 36); season began 20 August 2016 and ended 21 May 2017 as printed; champions APOEL (26th title); top scorer Matt Derbyshire (Omonia) 24 goals; Karmiotissa, Anagennisi Deryneia and AEZ Zakakiou relegated; footnotes printed: AEZ Zakakiou \"were deducted six points for suspicious betting activity\" and Ermis Aradippou \"were deducted six points for suspicious betting activity\"; the page was read only to character 100,000 of 168,410. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20180513-cyprus-cypriot-first-division-2017-18-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-05-13",
+    "effective": "2018-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20180513-cyprus-cypriot-first-division-2017-18-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cypriot_First_Division"
+    ],
+    "notes": "R-300: Cypriot First Division 2017-18 final table(s) (pos club P W-D-L GF-GA pts [flag as printed]; flags and footnote letters are not an inferred deduction) -- Regular season (26 matches): 1 APOEL 26 20-3-3 72-25 63 pts; 2 Apollon Limassol 26 18-7-1 67-15 61 pts; 3 Anorthosis Famagusta 26 16-8-2 41-17 56 pts; 4 AEK Larnaca 26 16-5-5 57-24 53 pts; 5 AEL Limassol 26 14-6-6 35-17 48 pts; 6 Omonia 26 13-5-8 51-38 44 pts; 7 Doxa Katokopias 26 10-4-12 35-40 34 pts; 8 Ermis Aradippou 26 9-3-14 35-49 30 pts; 9 Pafos FC 26 6-8-12 23-38 26 pts; 10 Nea Salamis Famagusta 26 6-6-14 28-46 24 pts; 11 Alki Oroklini 26 6-5-15 30-57 23 pts; 12 Olympiakos Nicosia 26 4-8-14 22-55 20 pts; 13 Aris Limassol (R) 26 3-7-16 19-49 16 pts; 14 Ethnikos Achna (R) 26 1-5-20 19-64 8 pts. Checked in code (Regular season (26 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins = losses: ok; GF = GA: ok. Championship round (cumulative 36 matches): 1 APOEL (C) 36 27-5-4 92-35 86 pts; 2 Apollon Limassol 36 25-7-4 90-26 82 pts; 3 Anorthosis Famagusta 36 19-12-5 53-29 69 pts; 4 AEK Larnaca 36 20-8-8 74-39 68 pts; 5 AEL Limassol 36 17-7-12 47-38 58 pts; 6 Omonia 36 14-5-17 58-60 47 pts. Checked in code (Championship round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Relegation round (cumulative 36 matches): 7 Nea Salamis Famagusta 36 14-6-16 53-55 48 pts; 8 Ermis Aradippou 36 14-4-18 50-64 46 pts; 9 Doxa Katokopias 36 14-4-18 54-63 46 pts; 10 Pafos FC 36 11-9-16 36-51 42 pts; 11 Alki Oroklini 36 11-6-19 48-73 39 pts; 12 Olympiakos Nicosia (R) 36 5-9-22 34-81 24 pts. Checked in code (Relegation round (cumulative 36 matches)): P = W+D+L: ok; pts = 3W+D: ok; points in order: ok; wins and GF/GA sums not checked (cumulative split table, matches against clubs of the other group). Split format as printed: regular season 26 matches (14 clubs), then championship round (top six, cumulative 36) and relegation round (cumulative 36); first match 19 August 2017, last match 13 May 2018 (the page says the season ended on 13 May 2018); champions APOEL (27th title); top scorer Matt Derbyshire (Omonia) 23 goals; Olympiakos Nicosia, Aris Limassol and Ethnikos Achna relegated; the only footnote is a head-to-head note for Ermis and Doxa, no points deduction printed; the page was read only to character 100,000 of 152,841. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  }
+]
