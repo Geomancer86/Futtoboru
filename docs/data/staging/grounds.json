@@ -5779,9 +5779,10 @@
     "description": "Mar del Plata stadium opened 21 May 1978 for the World Cup (the tournament page calls it the World Cup Stadium); coordinates 38 deg 01' 05\" S, 57 deg 34' 56\" W (page); used today by Alvarado and Aldosivi.",
     "sources": [
       "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella",
-      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Aldosivi"
     ],
-    "notes": "R-202: capacity 35,180 today, 43,542 on the tournament page's venue table. Six first-round matches: Italy 2-1 France 2 June (42,373), Brazil 1-1 Sweden 3 June (32,569), Italy 3-1 Hungary 6 June (26,533), Brazil 0-0 Spain 7 June (34,771 on the Group 3 page, 31,278 on the stadium page), France 3-1 Hungary 10 June (23,127), Brazil 1-0 Austria 11 June (35,221).",
+    "notes": "R-202: capacity 35,180 today, 43,542 on the tournament page's venue table. Six first-round matches: Italy 2-1 France 2 June (42,373), Brazil 1-1 Sweden 3 June (32,569), Italy 3-1 Hungary 6 June (26,533), Brazil 0-0 Spain 7 June (34,771 on the Group 3 page, 31,278 on the stadium page), France 3-1 Hungary 10 June (23,127), Brazil 1-0 Austria 11 June (35,221). R-298: coordinates not printed; the page gives two capacity figures.",
     "capacity": 43542
   },
   {
@@ -12968,5 +12969,47 @@
     "capacity": 35061,
     "opened": 1957,
     "ownedByClub": false
+  },
+  {
+    "id": "parque-artigas-las-piedras",
+    "name": "Parque Artigas",
+    "description": "Home ground of Juventud in Las Piedras, Canelones, capacity 7,000 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_de_Las_Piedras"
+    ],
+    "notes": "R-298: opening year and coordinates not printed.",
+    "capacity": 7000
+  },
+  {
+    "id": "estadio-campeones-olimpicos-florida",
+    "name": "Campeones Olímpicos",
+    "description": "Home ground of Boston River in the city of Florida, capacity 5,124 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Boston_River"
+    ],
+    "notes": "R-298: opening year and coordinates not printed.",
+    "capacity": 5124
+  },
+  {
+    "id": "estadio-norberto-tomaghello-florencio-varela",
+    "name": "Norberto Tomaghello",
+    "description": "Home ground of Defensa y Justicia in Florencio Varela, capacity 20,000 as printed; opened on 26 February 1978.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Defensa_y_Justicia"
+    ],
+    "notes": "R-298: coordinates not printed.",
+    "capacity": 20000,
+    "opened": 1978
+  },
+  {
+    "id": "estadio-olimpico-ucv-caracas",
+    "name": "Olímpico de la UCV",
+    "description": "Home ground of Deportivo La Guaira in Caracas; the infobox gives capacity 20,900 and opening 5 December 1951, the text 24,900 and 1957.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_La_Guaira_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-298: the page is inconsistent on capacity and opening year; coordinates not printed.",
+    "capacity": 20900,
+    "opened": 1951
   }
 ]
