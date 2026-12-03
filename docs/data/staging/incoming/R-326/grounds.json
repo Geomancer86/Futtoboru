@@ -385,5 +385,131 @@
   ],
   "notes": "R-326: club page; no coordinates read.",
   "capacity": 9789
+ },
+ {
+  "id": "ogosta-stadium-montana",
+  "name": "Ogosta Stadium",
+  "description": "Home ground of Montana in Montana, built in 1965 and rebuilt in 2006; capacity 8,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Montana"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 8000,
+  "opened": 1965
+ },
+ {
+  "id": "dragonbet-stadium-bridgend",
+  "name": "DragonBet Stadium",
+  "description": "Home ground of Penybont at Bryntirion Park, Bridgend (once called The KYMCO Stadium); capacity 1,200 as printed; the new pitch was officially opened on 7 January 2014.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Penybont_F.C."
+  ],
+  "notes": "R-326: club page; the year is that of the new pitch opening; no coordinates read.",
+  "capacity": 1200,
+  "opened": 2014
+ },
+ {
+  "id": "bastion-gardens-prestatyn",
+  "name": "Bastion Gardens",
+  "description": "Home ground of Prestatyn Town (Bastion Road) in Prestatyn, opened in 1969 after the club left its original Bastion Road ground; capacity 2,300 (200 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prestatyn_Town_F.C."
+  ],
+  "notes": "R-326: club page; no coordinates read. The Chandypore years are an approximation of the page's late 1940s.",
+  "capacity": 2300,
+  "opened": 1969
+ },
+ {
+  "id": "stadion-park-mladezi-split",
+  "name": "Stadion Park mladeži",
+  "description": "Home ground of RNK Split in Split, in use from 1955 as the page prints; capacity 4,075.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RNK_Split"
+  ],
+  "notes": "R-326: club page; the year is the start of use; no coordinates read.",
+  "capacity": 4075,
+  "opened": 1955
+ },
+ {
+  "id": "ekaterinburg-arena",
+  "name": "Ekaterinburg Arena",
+  "description": "Home ground of Ural Yekaterinburg in Yekaterinburg; capacity 35,061 as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 35061
+ },
+ {
+  "id": "reichshofstadion-lustenau",
+  "name": "Reichshofstadion",
+  "description": "Home ground of SC Austria Lustenau in Lustenau, Vorarlberg, used since 1951 as the page says (named Planet Pure Stadion in the infobox); capacity 5,138.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Austria_Lustenau"
+  ],
+  "notes": "R-326: club page; opening year not printed; no coordinates read.",
+  "capacity": 5138
+ },
+ {
+  "id": "new-eskisehir-stadium",
+  "name": "New Eskişehir Stadium",
+  "description": "Home ground of Eskişehirspor in Eskişehir, opened to the public on 20 November 2016; capacity 32,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esk%C4%B1%C5%9Fehirspor"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 32500,
+  "opened": 2016
+ },
+ {
+  "id": "stadion-miejski-im-zdzislawa-krzyszkowiaka-bydgoszcz",
+  "name": "Stadion Miejski im. Zdzisława Krzyszkowiaka",
+  "description": "Home ground of Zawisza Bydgoszcz in Bydgoszcz; capacity 20,559 as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zawisza_Bydgoszcz"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 20559
+ },
+ {
+  "id": "sydbank-park-haderslev",
+  "name": "Sydbank Park",
+  "description": "Home ground of Sønderjyske in Haderslev; capacity 10,000 (5,100 seated) as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S%C3%B8nderjyskE_Fodbold"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 10000
+ },
+ {
+  "id": "hybel-arena-horsens",
+  "name": "Hybel Arena Horsens",
+  "description": "Home ground of AC Horsens in Horsens; capacity 10,400 (7,500 seated) as printed; opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AC_Horsens"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 10400
+ },
+ {
+  "id": "szektoi-stadion-kecskemet",
+  "name": "Széktói Stadion",
+  "description": "Home ground of Kecskeméti TE in Kecskemét, built in 1962; capacity 6,300 in the infobox, 4,300 seats plus standing room for 2,000 in the stadium section.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kecskem%C3%A9ti_TE"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 6300,
+  "opened": 1962
+ },
+ {
+  "id": "arena-arda-kardzhali",
+  "name": "Arena Arda",
+  "description": "Home ground of Arda Kardzhali in Kardzhali; capacity 11,114 in the infobox and 15,000 in the lead text (not reconciled); opening year not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arda_Kardzhali"
+  ],
+  "notes": "R-326: club page; no coordinates read.",
+  "capacity": 11114
  }
 ]

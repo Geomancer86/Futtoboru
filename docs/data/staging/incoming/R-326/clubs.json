@@ -866,5 +866,296 @@
    "https://en.wikipedia.org/wiki/Alanyaspor"
   ],
   "notes": "R-326: page prints founded 1948 as an amateur side by Dr. Ali Nazım Köseoğlu and local youth (place not stated beyond Alanya); names Alanya Kalespor and Kale Gençlikspor (years not printed), sponsor names Albimo Alanyaspor, Multigroup Alanyaspor (2015-16), Corendon Alanyaspor from June 2022. First professional club in Alanya from 1984-85 (TFF 3. Lig); TFF 3. Lig 1987-88 and 2003-04; promoted to the TFF 1. Lig in 2013-14 via the play-offs and to the Süper Lig in 2015-16 (penalties v Adana Demirspor); fifth in 2019-20 and Turkish Cup final lost 0-2 to Trabzonspor; first European tie 2020-21 (lost to Rosenborg). Orange and green since 1982; nickname Şimşekler (Thunders). Ground Alanya Oba Stadium, capacity 9,789, completed around 1984-85 (no exact year printed). First 100,000 of 121,740 characters read."
+ },
+ {
+  "id": "pfc-montana",
+  "name": "Montana",
+  "fullName": "Professional Football Club Montana",
+  "country": "bulgaria",
+  "origin": "other",
+  "founded": 1921,
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Montana"
+  ],
+  "notes": "R-326: page prints founded 20 March 1921 in Montana by the merger of local amateur clubs, as SC Hristo Mihaylov (the page also gives 1947 for adopting that name); Septemvriyska Slava 1957-1990, PFC Montana 1921 since 1990. First top-flight season 1994-95 (best finish ninth in 1995-96), relegated 1996-97 and fell to the fifth tier after a financial collapse; Second League 2008-09 and 2014-15; Bulgarian Cup final lost 0-1 to CSKA Sofia in 2016; relegated from the First League in 2025-26. Blue, white and red; nickname The Glory. Ground Ogosta Stadium, capacity 8,000, built 1965 and rebuilt 2006. No cup win printed. Whole page read (101,823 characters, last 1,823 not).",
+  "nameHistory": [
+   {
+    "name": "Hristo Mihaylov",
+    "from": 1921,
+    "to": 1957,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Montana"
+    ]
+   },
+   {
+    "name": "Septemvriyska Slava",
+    "from": 1957,
+    "to": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Montana"
+    ]
+   },
+   {
+    "name": "Montana 1921",
+    "from": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Montana"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "penybont-fc",
+  "name": "Penybont",
+  "fullName": "Penybont Football Club",
+  "country": "wales",
+  "origin": "merger",
+  "founded": 2013,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Penybont_F.C."
+  ],
+  "notes": "R-326: page prints founded 2013 in Bridgend by the merger of Bridgend Town and Bryntirion Athletic (funded by the sale of Bridgend Towns Coychurch Road ground to ASDA; artificial turf at Bryntirion Park); first manager Francis Ford, Rhys Griffiths from May 2016; promotion to the Cymru Premier confirmed 13 April 2019; Welsh Football League Division One 2018-19; Welsh Cup runners-up 2021-22; third in 2022-23 and first European tie in 2023-24 (v FC Santa Coloma); Cymru Premier runners-up 2024-25. Blue shirts, white shorts; nickname Bont. Ground DragonBet Stadium (Bryntirion Park, formerly The KYMCO Stadium), capacity 1,200, new pitch officially opened 7 January 2014."
+ },
+ {
+  "id": "prestatyn-town-fc",
+  "name": "Prestatyn Town",
+  "fullName": "Prestatyn Town Football Club",
+  "country": "wales",
+  "origin": "other",
+  "founded": 1910,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prestatyn_Town_F.C."
+  ],
+  "notes": "R-326: page prints founded 1910 (first game 20 October 1910, 3-2 at Rhyl Amateurs; place not stated beyond Prestatyn, Denbighshire; football played in the town since the early 1890s); names Chandypore FC (late 1940s) and Prestatyn Town Nova (1990, a sponsors name). Founder member of the Clwyd Football League 1974-75; Welsh Alliance 2005-06; Cymru Alliance 2007-08 (promoted to the Welsh Premier League for 2008-09) and 2016-17; Welsh Cup 2012-13 (3-1 a.e.t. v Bangor City); relegated 2014-15, promoted 2016-17, relegated the next season; Cymru North 2019-20. Nickname The Seasiders; colours not printed. Ground Bastion Gardens (Bastion Road), capacity 2,300 (200 seated), opened 1969.",
+  "nameHistory": [
+   {
+    "name": "Chandypore",
+    "from": 1947,
+    "to": 1950,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Prestatyn_Town_F.C."
+    ]
+   },
+   {
+    "name": "Prestatyn Town Nova",
+    "from": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Prestatyn_Town_F.C."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rnk-split",
+  "name": "RNK Split",
+  "fullName": "Radnički nogometni klub Split",
+  "country": "croatia",
+  "origin": "other",
+  "founded": 1912,
+  "sources": [
+   "https://en.wikipedia.org/wiki/RNK_Split"
+  ],
+  "notes": "R-326: page prints founded 16 April 1912 as Anarch (HRŠD Anarch; place not stated beyond Split), strongly supported by workers at the Split shipyard; Radnički nogometni klub Split adopted 1933 (first colours black, then all red); other names Borac, Jug, HAŠK, Dalmatinac and Arsenal (years not printed). The page says 120 of its players died with Tito's Partisans in the Second World War. Yugoslav Second League 1956-57 and 1959-60; 2. HNL 1996-97, 1997-98, 2009-10; three promotions 2008-2010 from the fourth tier; 1. HNL third in 2010-11 and first European tie (lost to Fulham 0-2 on aggregate in 2011-12); Croatian Cup runners-up 2014-15; Europa League play-off round 2014-15 (lost to Torino). Nickname Crveni. Ground Stadion Park mladeži, capacity 4,075, in use from 1955. The infobox lists the club in the 2. ŽNL Splitsko-dalmatinska.",
+  "nameHistory": [
+   {
+    "name": "Anarch",
+    "from": 1912,
+    "to": 1933,
+    "sources": [
+     "https://en.wikipedia.org/wiki/RNK_Split"
+    ]
+   },
+   {
+    "name": "Radnički nogometni klub Split",
+    "from": 1933,
+    "sources": [
+     "https://en.wikipedia.org/wiki/RNK_Split"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ural-yekaterinburg",
+  "name": "Ural Yekaterinburg",
+  "fullName": "Football Club Ural Sverdlovsk Oblast",
+  "country": "russia",
+  "origin": "other",
+  "founded": 1930,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg"
+  ],
+  "notes": "R-326: page prints founded 1 September 1930 (infobox; place not stated beyond Yekaterinburg); names Avangard 1930-1948 and 1953-1957, Zenit 1944-1946, Mashinostroitel 1958-1959, Uralmash 1949-1952 and 1960-2002, then Ural after promotion in 2002. Joined the Soviet championships in 1945; Russian Top Division five seasons 1992-1996 (best eighth in 1993 and 1995); Second Division 2002 and 2004; National League 2012-13; Russian Cup finals lost to Lokomotiv Moscow in 2016-17 and 2018-19; relegated in 2024 after 11 seasons in the top tier; lost promotion play-offs to Akhmat in 2025 and Dynamo Makhachkala in 2026. Orange and black; nicknames Shmeli (Bumblebees), Uraltsy. Ground Ekaterinburg Arena, capacity 35,061, opening year not printed.",
+  "nameHistory": [
+   {
+    "name": "Avangard",
+    "from": 1930,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg"
+    ]
+   },
+   {
+    "name": "Uralmash",
+    "from": 1960,
+    "to": 2002,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Ural_Yekaterinburg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sc-austria-lustenau",
+  "name": "Austria Lustenau",
+  "fullName": "Sportclub Austria Lustenau",
+  "country": "austria",
+  "origin": "other",
+  "founded": 1914,
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Austria_Lustenau"
+  ],
+  "notes": "R-326: page prints founded June 1914 (place not stated beyond Lustenau, Vorarlberg); no former names; at the Reichshofstadion since 1951 (the page calls it Planet Pure Stadion). Second League 1996-97, 2021-22 (back in the top flight for 2022-23, first Bundesliga season in 22 years) and 2025-26; Austrian Cup runners-up 2010-11 and 2019-20 (no cup win). Colours and nicknames not printed. Capacity 5,138, opening year not printed. The page is marked a stub."
+ },
+ {
+  "id": "eskisehirspor",
+  "name": "Eskişehirspor",
+  "fullName": "Eskişehirspor Kulübü",
+  "country": "turkey",
+  "origin": "merger",
+  "founded": 1965,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Esk%C4%B1%C5%9Fehirspor"
+  ],
+  "notes": "R-326: page prints founded 19 June 1965 in Eskişehir by merging the regional teams İdman Yurdu, Akademi Gençlik and Yıldıztepe (no other former names); Second League 1965-66 and promoted to the First League in its first professional season; Süper Lig runners-up 1968-69, 1969-70, 1971-72; Turkish Cup 1970-71 (the history text says 1969-1970, which conflicts) and Super Cup 1970-71; Turkish Cup runners-up 1969-70, 1986-87, 2013-14; Balkans Cup runners-up 1975; back in the Süper Lig 2008 through the play-offs, relegated 2016; transfer ban 2019, Third League 2022 and Regional Amateur League 2023, promoted again in 2024-25. Colours inspired by Stade Rennais 1964-65 Coupe de France win (names not printed); nicknames Kırmızı Şimşekler, Anadolu Yıldızı. Ground New Eskişehir Stadium, capacity 32,500, opened 20 November 2016. First 100,000 of 159,159 characters read."
+ },
+ {
+  "id": "sp-zawisza-bydgoszcz",
+  "name": "Zawisza Bydgoszcz",
+  "fullName": "Stowarzyszenie Piłkarskie Zawisza z siedzibą w Bydgoszczy",
+  "country": "poland",
+  "origin": "other",
+  "founded": 1946,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zawisza_Bydgoszcz"
+  ],
+  "notes": "R-326: page prints founded 1946 in Koszalin as a military-sponsored club, moved to Bydgoszcz with army headquarters in 1947; promoted to the top flight in 1961; Polish Cup semi-final 1991, 1993 Intertoto Cup; relegated from the second tier to the fourth in 1997-98; 2001 merger with Chemik Bydgoszcz (Chemik-Zawisza, controversial and unsuccessful); a separate Zawisza Bydgoszcz SA (Kujawiak Włocławek moved to Bydgoszcz) 2005-2007; promoted to I liga 2011, I liga 2013 and Ekstraklasa; Polish Cup 2013-14 and Super Cup 2014; lost its licence after 2015-16 and dissolved, refounded as SP Zawisza from 2016-17 in the eighth tier; III liga group II first of 18 in 2025-26. Nicknames Wojskowi, Niebiesko-Czarni, Rycerze Pomorza; colours not printed. Ground Stadion Miejski im. Zdzisława Krzyszkowiaka, capacity 20,559, opening year not printed.",
+  "nameHistory": [
+   {
+    "name": "Chemik-Zawisza",
+    "from": 2001,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Zawisza_Bydgoszcz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonderjyske-fodbold",
+  "name": "Sønderjyske",
+  "fullName": "Sønderjyske Fodbold",
+  "country": "denmark",
+  "origin": "other",
+  "founded": 2004,
+  "sources": [
+   "https://en.wikipedia.org/wiki/S%C3%B8nderjyskE_Fodbold"
+  ],
+  "notes": "R-326: page prints founded 1 January 2004 (the company uniting several local clubs in Southern Jutland; place not stated beyond Haderslev); names Haderslev FK (14 July 1906 to 31 December 2000), HFK Sønderjylland (2001-2003), SønderjyskE Fodbold (1 January 2004 to 14 October 2022), Sønderjyske Fodbold from 15 October 2022. Superliga 2005-06, from 2008; Superliga runners-up 2015-16 (first Europa League 2016-17); Danish Cup 2019-20 (first trophy, 2-0 v AaB; runners-up 2020-21); sold to an American investor in 2020 and back to local owners in 2022; relegated 2021-22; 1st Division 2004-05 and 2023-24. Colours not printed. Ground Sydbank Park, Haderslev, capacity 10,000 (5,100 seated), opening year not printed.",
+  "nameHistory": [
+   {
+    "name": "Haderslev FK",
+    "from": 1906,
+    "to": 2001,
+    "sources": [
+     "https://en.wikipedia.org/wiki/S%C3%B8nderjyskE_Fodbold"
+    ]
+   },
+   {
+    "name": "HFK Sønderjylland",
+    "from": 2001,
+    "to": 2004,
+    "sources": [
+     "https://en.wikipedia.org/wiki/S%C3%B8nderjyskE_Fodbold"
+    ]
+   },
+   {
+    "name": "SønderjyskE Fodbold",
+    "from": 2004,
+    "to": 2022,
+    "sources": [
+     "https://en.wikipedia.org/wiki/S%C3%B8nderjyskE_Fodbold"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ac-horsens",
+  "name": "Horsens",
+  "fullName": "Alliance Club Horsens",
+  "country": "denmark",
+  "origin": "merger",
+  "founded": 1994,
+  "sources": [
+   "https://en.wikipedia.org/wiki/AC_Horsens"
+  ],
+  "notes": "R-326: page prints founded 1994 as a superstructure on Horsens fS (founded 1915), Stensballe IK and FC Horsens (only Horsens fS remains in it); place not stated beyond Horsens; Danish championship bronze in 1967 as Horsens FS; relegated to the 2nd Division in 1995; promoted to the Superliga in 2004-05 under Kent Nielsen; Danish Cup runners-up 2011-12; 2012-13 Europa League, then relegated; ten Superliga seasons; second in the 1st Division 2025-26 and promoted. Nickname Den Gule Fare; colours not printed. Ground Hybel Arena Horsens, capacity 10,400 (7,500 seated), opening year not printed."
+ },
+ {
+  "id": "kecskemeti-te",
+  "name": "Kecskemét",
+  "fullName": "Kecskeméti Testedző Egyesület",
+  "country": "hungary",
+  "origin": "other",
+  "founded": 1911,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kecskem%C3%A9ti_TE"
+  ],
+  "notes": "R-326: page prints founded 11 June 1911 (place not stated beyond Kecskemét); merged with the other Kecskemét club KSC in July 1913; names KszTE from 1949 and Kecskeméti Kinizsi from 1954; the new club KFC created in 1999 and the KTE name given back in 1998 (the page lists the two years in that order). NB II 1945 and 2007-08; first top-flight season 2008; Magyar Kupa 2010-11 (3-2 v Videoton at the Puskás Ferenc Stadium, 17 May 2011); Ligakupa runners-up 2011-12; NB I runners-up 2022-23; relegated to NB II in May 2025. Purple and white since 1913 (first colours red and green); nickname not printed. Ground Széktói Stadion, capacity 6,300 (infobox) or 4,300 seats plus 2,000 standing, built in 1962. First 100,000 of 149,213 characters read.",
+  "nameHistory": [
+   {
+    "name": "KszTE",
+    "from": 1949,
+    "to": 1954,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kecskem%C3%A9ti_TE"
+    ]
+   },
+   {
+    "name": "Kecskeméti Kinizsi",
+    "from": 1954,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kecskem%C3%A9ti_TE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pfc-arda-1924-kardzhali",
+  "name": "Arda Kardzhali",
+  "fullName": "Professional Football Club Arda 1924 Kardzhali",
+  "country": "bulgaria",
+  "origin": "other",
+  "founded": 1924,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arda_Kardzhali"
+  ],
+  "notes": "R-326: page prints founded 10 August 1924 (infobox) or 13 October 1924 (text, as the football branch of a sports society in the town; not reconciled) in Kardzhali as Rodopski Sokol; Minyor 1945-1957, Arda after (year not printed); dissolved in 2013 for financial reasons and re-established in 2015; bought by PSI Group in 2017; Third League and amateur cup 2017-18, promoted to the First League via a play-off v Septemvri Sofia in 2018-19; First League fourth 2020-21 and 2024-25; Bulgarian Cup final lost 0-1 to CSKA Sofia in 2020-21. Nicknames The Blues from Kardzhali, The Lords of the Rhodopes; colours not printed. Ground Arena Arda, capacity 11,114 (infobox) or 15,000 (lead), opening year not printed. First 100,000 of 106,080 characters read.",
+  "nameHistory": [
+   {
+    "name": "Rodopski Sokol",
+    "from": 1924,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arda_Kardzhali"
+    ]
+   },
+   {
+    "name": "Minyor",
+    "from": 1945,
+    "to": 1957,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arda_Kardzhali"
+    ]
+   }
+  ]
  }
 ]
