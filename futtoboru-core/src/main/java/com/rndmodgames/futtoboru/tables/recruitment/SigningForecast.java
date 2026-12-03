@@ -50,8 +50,8 @@ public final class SigningForecast {
 
     /** AMATEUR-PRO: as above; a semi-professional asks {@code TurnProfessional.SEMI_SHARE} of a professional's wage */
     public static Forecast of(SaveGame game, Club club, Player man, int weeklyPence, LocalDate day, boolean semi) {
-        // FIX-RED6: a preview of the vote Signings.send holds (the means count too): nothing made or stored
-        Committee.WageDecision vote = Committee.previewWage(game, club, Shortlists.pounds(weeklyPence), true);
+        // FIX-RED6: a preview of the vote Signings.send holds (the means and money in hand count too): nothing made or stored
+        Committee.WageDecision vote = Committee.previewSigning(game, club, Shortlists.pounds(weeklyPence)); // FIX-DISMISS
         int ask = estimatedAsk(game, club, man, day);
         int about = about(semi ? (int) Math.ceil(ask * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE)
                 : ask);

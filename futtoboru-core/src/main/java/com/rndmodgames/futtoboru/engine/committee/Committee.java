@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
+import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
@@ -32,8 +33,16 @@ public final class Committee {
     private Committee() {
     }
 
-    /** The committee's answer to a wage. */
-    public record WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly) {
+    /**
+     * The committee's answer to a wage; {@code shortOfMoney}: a new man's season of wages is not in hand
+     * ({@link #approveSigning}), which put it to the vote or weighed in it.
+     */
+    public record WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly,
+            boolean shortOfMoney) {
+
+        public WageDecision(boolean approved, boolean voted, int yes, int no, BigDecimal bandWeekly) {
+            this(approved, voted, yes, no, bandWeekly, false);
+        }
     }
 
     /**
@@ -43,7 +52,7 @@ public final class Committee {
      * @return approved without a vote when within the band; otherwise the members' vote (a majority approves)
      */
     public static WageDecision approveWage(Club club, BigDecimal weekly) {
-        return decide(null, club, weekly, false, false);
+        return decide(null, club, weekly, false, false, false);
     }
 
     /**
@@ -52,7 +61,23 @@ public final class Committee {
      * like the excess over the band (a committee votes down what the gates cannot carry).
      */
     public static WageDecision approveWage(SaveGame game, Club club, BigDecimal weekly) {
-        return decide(game, club, weekly, true, true);
+        return decide(game, club, weekly, true, true, false);
+    }
+
+    /**
+     * FIX-DISMISS (D31): a new man's wage, as {@link #approveWage(SaveGame, Club, BigDecimal)}, and the S-02 money rule
+     * every AI club already keeps ({@link Signings#affords}: his season's wage in hand on top of a month of the bill)
+     * binds the secretary too: a wage the club has not in hand goes to the vote even within the band, the shortfall
+     * counting like the excess over the band. Before it a human secretary could engage a man a month on a club
+     * outside the League (no ground means) with no gates to pay them, all within the band and never voted on.
+     */
+    public static WageDecision approveSigning(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, true, true, true);
+    }
+
+    /** FIX-DISMISS: the vote {@link #approveSigning} would hold today, for the signing form's forecast. */
+    public static WageDecision previewSigning(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, true, false, true);
     }
 
     /**
@@ -60,7 +85,7 @@ public final class Committee {
      * without a committee gets it from the game's seed as for {@link #approveWage(SaveGame, Club, BigDecimal)}.
      */
     public static WageDecision approveStaffWage(SaveGame game, Club club, BigDecimal weekly) {
-        return decide(game, club, weekly, false, true);
+        return decide(game, club, weekly, false, true, false);
     }
 
     /**
@@ -71,10 +96,11 @@ public final class Committee {
      * @param meansCap whether the club's means count (as for a player's wage), or the band alone (staff)
      */
     public static WageDecision previewWage(SaveGame game, Club club, BigDecimal weekly, boolean meansCap) {
-        return decide(game, club, weekly, meansCap, false);
+        return decide(game, club, weekly, meansCap, false, false);
     }
 
-    private static WageDecision decide(SaveGame game, Club club, BigDecimal weekly, boolean meansCap, boolean seat) {
+    private static WageDecision decide(SaveGame game, Club club, BigDecimal weekly, boolean meansCap, boolean seat,
+            boolean signing) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         BigDecimal band = bandWeekly(club);
         BigDecimal means = meansCap && game != null && game.getGameDate() != null && weekly != null
@@ -84,7 +110,9 @@ public final class Committee {
             BigDecimal over = ContractTerms.wageBill(club, false).add(weekly).subtract(means);
             overMeans = over.signum() > 0 ? over.divide(means, 4, RoundingMode.HALF_UP).doubleValue() : 0;
         }
-        if (weekly == null || (weekly.compareTo(band) <= 0 && overMeans <= 0)) {
+        double shortfall = signing && club != null && weekly != null ? Signings.shortfall(club, weekly) : 0;
+        boolean shortOfMoney = shortfall > 0;
+        if (weekly == null || (weekly.compareTo(band) <= 0 && overMeans <= 0 && !shortOfMoney)) {
             return new WageDecision(true, false, 0, 0, band);
         }
         if (club == null) {
@@ -107,14 +135,14 @@ public final class Committee {
             confidence = committee != null ? committee.getConfidence() : CommitteeManager.START_CONFIDENCE;
         }
         double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
-                + overMeans;
+                + overMeans + shortfall;
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         // a year of the extra wage the club can carry: easier; a club in debt: harder
         double money = balance.signum() < 0 ? -0.25
                 : balance.compareTo(weekly.subtract(band).multiply(BigDecimal.valueOf(52))) >= 0 ? 0.1 : -0.1;
         double mood = (confidence - 50) / 100.0 - excess + money;
         if (members.isEmpty()) {
-            return new WageDecision(NEUTRAL_GENEROSITY + mood >= 0.5, true, 0, 0, band); // FIX-RED6: no one made up
+            return new WageDecision(NEUTRAL_GENEROSITY + mood >= 0.5, true, 0, 0, band, shortOfMoney); // FIX-RED6: no one made up
         }
         int yes = 0;
         int no = 0;
@@ -125,7 +153,7 @@ public final class Committee {
                 no++;
             }
         }
-        return new WageDecision(yes > no, true, yes, no, band);
+        return new WageDecision(yes > no, true, yes, no, band, shortOfMoney);
     }
 
     /** @return the weekly wage (pounds) the secretary may agree without a vote */
