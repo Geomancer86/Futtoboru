@@ -67,7 +67,9 @@ def build(season: str) -> list:
     with open(DOCS / f"results_{season}.csv", encoding="utf-8") as f:
         out += [record(r, f"football-league-{season}", aliases, False) for r in csv.DictReader(f)]
     with open(DOCS / f"facup_{season}.csv", encoding="utf-8") as f:
-        out += [record(r, f"fa-cup-{season}", aliases, True) for r in csv.DictReader(f)]
+        # qualifying rounds (Q0..Q4, R-428) are reference data only: they stay out of the core results.json
+        out += [record(r, f"fa-cup-{season}", aliases, True) for r in csv.DictReader(f)
+                if not r["round"].startswith("Q")]
     return out
 
 
