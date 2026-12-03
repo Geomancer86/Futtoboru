@@ -1,0 +1,288 @@
+[
+  {
+    "kind": "club",
+    "id": "newton-heath",
+    "field": "nameHistory",
+    "old": [
+      {
+        "name": "Newton Heath LYR",
+        "from": 1878,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      }
+    ],
+    "new": [
+      {
+        "name": "Newton Heath LYR",
+        "from": 1878,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      },
+      {
+        "name": "Manchester United",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+    ],
+    "notes": "R-359: the page prints that Manchester United was officially born on 24 April 1902 (the name Newton Heath is the staged id)."
+  },
+  {
+    "kind": "club",
+    "id": "ardwick",
+    "field": "nameHistory",
+    "old": [
+      {
+        "name": "St. Mark's (West Gorton)",
+        "from": 1880,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      }
+    ],
+    "new": [
+      {
+        "name": "St. Mark's (West Gorton)",
+        "from": 1880,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Ardwick Association Football Club",
+        "from": 1887,
+        "to": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Manchester City",
+        "from": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+    ],
+    "notes": "R-359: lead of the page: Ardwick Association Football Club in 1887 and Manchester City in 1894."
+  },
+  {
+    "kind": "club",
+    "id": "leicester-fosse",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Leicester Fosse",
+        "from": 1884,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+        ]
+      },
+      {
+        "name": "Leicester City",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    ],
+    "notes": "R-359: founded 1884 as Leicester Fosse; reformed in 1919 as Leicester City after the city status (page text)."
+  },
+  {
+    "kind": "club",
+    "id": "new-brompton",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "New Brompton",
+        "from": 1893,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      },
+      {
+        "name": "Gillingham",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gillingham_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "R-359: directors resolved the change in 1912; shareholders ratified it in 1913."
+  },
+  {
+    "kind": "club",
+    "id": "swansea-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Swansea Town",
+        "from": 1912,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+        ]
+      },
+      {
+        "name": "Swansea City",
+        "from": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+    ],
+    "notes": "R-359: the page says the club changed its name to Swansea City in early 1970."
+  },
+  {
+    "kind": "club",
+    "id": "hartlepools-united",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Hartlepools United",
+        "from": 1908,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+        ]
+      },
+      {
+        "name": "Hartlepool",
+        "from": 1968,
+        "to": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+        ]
+      },
+      {
+        "name": "Hartlepool United",
+        "from": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-359: 1908 is the registration of the company; 1968 the rename to Hartlepool; 1977 back to Hartlepool United."
+  },
+  {
+    "kind": "club",
+    "id": "clapton-orient",
+    "field": "nameHistory",
+    "old": [
+      {
+        "name": "Glyn Cricket Club",
+        "from": 1881,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Eagle Cricket Club",
+        "from": 1886,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1888,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Clapton Orient",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      }
+    ],
+    "new": [
+      {
+        "name": "Glyn Cricket Club",
+        "from": 1881,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Eagle Cricket Club",
+        "from": 1886,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1888,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Clapton Orient",
+        "from": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Orient",
+        "from": 1966,
+        "to": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      },
+      {
+        "name": "Leyton Orient",
+        "from": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "R-359: the name Leyton Orient was adopted after the Second World War (no year printed, so not in the list); Orient 1966; Leyton Orient again 1987. The Clapton Orient entry keeps no end year so the order shows the later names; PM may close it."
+  }
+]
