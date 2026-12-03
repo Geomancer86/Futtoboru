@@ -10239,7 +10239,23 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
     ],
-    "notes": "R-135: founded 15 November 1914 in Santos as Hespanha Foot Ball Club (the 1941 and 1942 Paulista tables print Hespanha, from 1943 Jabaquara); ground Estádio Espanha (capacity 8,031); nicknames Jabuca, Leão da Caneleira. Best attack of the Paulista in 1944; serious financial crisis in 1945."
+    "notes": "R-135: founded 15 November 1914 in Santos as Hespanha Foot Ball Club (the 1941 and 1942 Paulista tables print Hespanha, from 1943 Jabaquara); ground Estádio Espanha (capacity 8,031); nicknames Jabuca, Leão da Caneleira. Best attack of the Paulista in 1944; serious financial crisis in 1945.",
+    "nameHistory": [
+      {
+        "name": "Hespanha Foot Ball Club",
+        "from": 1914,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+        ]
+      },
+      {
+        "name": "Jabaquara",
+        "from": 1942,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+        ]
+      }
+    ]
   },
   {
     "id": "santiago-national",
@@ -54020,7 +54036,7 @@
         ]
       }
     ],
-    "notes": "CLUB-STAGE (unverified): the Crusaders of the FA Cup ties in 1890-91 (lost 0-2 to Birmingham St George's) and 1891-92 (lost 1-4 at home to Accrington) are taken to be the club formed in Brentwood, Essex, in September 1877 as Brentwood F.C. and renamed Crusaders in 1886 when it moved to the Leyton Cricket Ground (rent-free for a share of the gate); the identification is an inference from the name and dates, not stated for those two ties. Not to be confused with the 1859 London Crusaders (defunct 1870) or the Belfast club of 1898. Amateur (no League, no professionalism recorded; status placeholder, D30). Colours chocolate and magenta with white trousers (the page's infobox kits show maroon hoops, a mismatch). FA Cup: quarter-finalist 1885-86 as Brentwood, fourth round 1887-88, last tie a second qualifying round loss to Casuals in 1892-93; friendlies into 1895-96, disbanded by September 1896. Ground: Leyton Cricket Ground (capacity not found). Source: the pages named in sources, read through the fetch tool (a small model summarised each page); items not printed are marked not found. Alias check: no staged or core id."
+    "notes": "R-393: the 1890-91 FA Cup page links the Crusaders first-round tie (17 Jan 1891, 0-2 v Birmingham St George's) to Brentwood F.C. (1877), so the staged id is confirmed by the page (not an inference); the Crusaders F.C. (England) 1859 club is a different club."
   },
   {
     "id": "heanor-town",
@@ -62312,5 +62328,723 @@
       }
     ],
     "notes": "R-392: Welshpool, Wales; founded 28 August 1877 as Welshpool Football Club (back to that name in summer 2011); Welshpool Powysland FC in September 1889; sponsored as Technogroup Welshpool Town until summer 2011 (start not printed); Welshpool Wanderers, Warriors, United and Town without years; pink and slate after 1889. Maes y Dre Recreation Ground, capacity 3,000 (257 seated), opening not printed. Cymru Alliance 2001-02 (runners-up 1992-93, 1993-94, 1995-96); Mid Wales League seven titles 1967-68 to 1979-80; Welsh Amateur Cup 1971-72; Montgomeryshire Challenge Cup 1950-51 and 1999-2000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "winsford-united",
+    "name": "Winsford United",
+    "fullName": "Winsford United F.C.",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+    ],
+    "founded": 1883,
+    "nameHistory": [
+      {
+        "name": "Over Wanderers",
+        "from": 1883,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Winsford_United_F.C."
+        ]
+      }
+    ],
+    "notes": "R-393: Winsford, Cheshire; founded 1883 as Over Wanderers (printed 1883 founding name; unsure pair decided: Over Wanderers of the 1890-91 FA Cup is Winsford United) and renamed Winsford United \"a few years later\" when it moved to its current ground (year not printed). Nickname the Blues; colours not printed in words. Early leagues include the Welsh Combination; Cheshire League founder member after the First World War (champions 1920-21 and 1976-77); North West Counties from 1982; Northern Premier League Division One 1987, runners-up Premier Division 1992-93; best FA Cup first round proper (1975-76, 1991-92, 1997-98); FA Trophy quarter-final 1977-78. Ground Barton Stadium (capacity 3,000, 103 seated; opening date not printed; named after R. G. Barton, who led the post-war re-establishment). Neville Southall played there in the late 1970s. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-atletico-colegiales-argentina",
+    "name": "Colegiales",
+    "fullName": "Club Atlético Colegiales",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Club Atlético Libertarios Unidos",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      },
+      {
+        "name": "Sportivo del Norte",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      },
+      {
+        "name": "Club Atlético Colegiales",
+        "from": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)"
+        ]
+      }
+    ],
+    "notes": "R-393: Buenos Aires; founded 1 April 1908 by a group of anarchists as Club Atlético Libertarios Unidos (first president José Garrone), renamed Sportivo del Norte in 1919 after the government banned anarchist expression (some sources blame Police Chief Ramón Falcón), and Club Atlético Colegiales in 1925, named for the district it moved to in 1924 (unsure pair decided: Sportivo del Norte in the 1922-23 Primera tables links to this club). Colours originally red with a black stripe, from 1924 blue, red and gold. First Primera División season 1920 (8th); promoted again in 1928; 1926 disaffiliated with five other AAmF clubs. Ground Estadio Libertarios Unidos, Florida Oeste (Vicente López), used since 1948, capacity 8,500 (2005 stand). Primera B 1928 and 2024; Primera C 1913, 1914, 1947, 1955, 1992-93, 2002-03, 2007-08. Not the staged Paraguayan colegiales-lambare. Date of the first rename not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dorogi-fc",
+    "name": "Dorogi FC",
+    "fullName": "Dorogi Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dorogi_FC",
+      "https://en.wikipedia.org/wiki/England_v_Hungary_(1953)"
+    ],
+    "founded": 1914,
+    "nameHistory": [
+      {
+        "name": "Dorogi AC",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi Tárna",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi Bányász",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi SE",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Budalakk Konzorcium FC Dorog",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      },
+      {
+        "name": "Dorogi FC",
+        "from": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dorogi_FC"
+        ]
+      }
+    ],
+    "notes": "R-393: Dorog, Komárom-Esztergom County; founded 1914 (name for 1914-19 not printed). Names by season table: Dorogi AC 1919-20 to 1949 (and 1971-84), Dorogi Tárna 1949-50, Dorogi Bányász 1951-52, 1956-62 and others, Dorogi Bányász SK 1953-55, Dorogi Bányász SC 1960-61 and 1985-95 (and other seasons), Dorogi SE 1995-97, Budalakk Konzorcium FC Dorog 1997-98, Dorogi FC from 1998-99 (the events print Dorogi Bányász and Dorogi). Top flight 1945-46 to 1966 with gaps and 1973-74, 1976-77 (22 distinct seasons); Nemzeti Bajnokság II 1945 and 1948-49; Magyar Kupa runner-up 1951-52. Colours home blue with yellow collar, light blue shorts (kit image text). Ground Buzánszky Jenő Stadion, capacity 4,000 (opening not printed). Page read to 100,000 of 115,767 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gorton-villa",
+    "name": "Gorton Villa",
+    "fullName": "Gorton Villa Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorton_Villa_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1883,
+    "notes": "R-393: Gorton, Manchester (the page names no district); founded 1883 (some reports say 1879), nicknames the Villa and the Villans; black and white shirts with blue knickers. Grounds in turn: Reddish Lane 1883-87, Bull's Head Hotel Reddish 1887-88, Church Lane 1888-90, Abbey Hey Park 1890-91 (opened with a win over Hyde before 3,000), Chapman Lane 1891-93. Founder member of the Combination, champions 1890-91 (awarded though Burton Swifts had the better goal average), 9th 1891-92, last 1892-93; applied to the Lancashire League in 1891 and June 1893 and was rejected. FA Cup qualifying rounds 1888-89 to 1892-93, never past the second; Manchester Senior Cup quarter-final 1886-87. Dissolved August 1893 by a vote of nine committee men, each in £21 of debt; supporters went to Ardwick and Fairfield (Ardwick is staged as the early Manchester City; the page does not call it a successor). Capacities not printed. Secretaries T. Buckley, W. G. Struthers, Tom Penny. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nantwich-town",
+    "name": "Nantwich Town",
+    "fullName": "Nantwich Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nantwich_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1884,
+    "notes": "R-393: Nantwich, Cheshire; founded 1884 as Nantwich F.C. (renamed Nantwich Town, year not printed; the page does not say whether the 1884 club is the same entity; the events print Nantwich). Nickname the Dabbers. Earliest recorded match 1892 at home to Liverpool (Liverpool's first FA Cup tie); Shropshire and District League 1891-92 (runners-up), then the Combination; Cheshire County League founder member after the First World War; FA Vase winners 2005-06; Cheshire County League champions 1980-81; FA Cup best first round (2011-12, 2017-18, 2019-20). Grounds: Jackson Avenue (last game 28 Apr 2007; opening not printed), Kingsley Fields temporary c. 1921 (record gate 5,121 on 19 Feb 1921), Swansway Stadium opened 2007 (capacity 3,500). Colours not described in the text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "whitburn-fc-england",
+    "name": "Whitburn",
+    "fullName": "Whitburn Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitburn_F.C._(England)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1882,
+    "notes": "R-393: Whitburn, near Sunderland, County Durham; founded September 1882 at a meeting at Mr Tinkler's; nickname the Village Team; amber and black stripes, white shorts. Grounds Seabank (Jolly Sailor for facilities) and an unnamed ground between Lizard Lane and Bryers Street, opened 1 Oct 1887 with a 12-1 win over Hebburn (capacity not printed). North-Eastern League 1889-90 (collapsed), founder member of the Northern Football Alliance July 1890 (bottom two, not re-elected 1892-93), Wearside League from May 1894 (champions 1896-97). FA Cup qualifying rounds to 1891-92, never the first round proper; last tie lost 10-4 to Gateshead NER after 4-4. Durham Senior Cup semi-final 1886-87. Dissolved June 1932 (debt, ground uncertainty); a new Whitburn club of 1949 is a separate entity. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gateshead-ner",
+    "name": "Gateshead NER",
+    "fullName": "Gateshead North Eastern Railway Works F.C.",
+    "country": "england",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_NER_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1888,
+    "notes": "R-393: Gateshead, County Durham; founded 1888 as the works side of the North Eastern Railway (Gateshead North Eastern Railway Works F.C.; exact date not printed); nickname the Railwaymen; colours black and white, black and red by 1894, red and white by 1902. Ground Park Lane (facilities at the Ellison Arms; capacity and opening not printed). Founder member of the Northern Football Alliance, resigned 1903. FA Cup qualifying rounds to 1902-03, never the first round proper; best third qualifying round 1891-92 (7-2 over Ashington, 10-4 at Whitburn after 4-4, lost 3-1 at Bishop Auckland). Wound up June 1903; no honours listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "whitby-town",
+    "name": "Whitby Town",
+    "fullName": "Whitby Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitby_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1880,
+    "nameHistory": [
+      {
+        "name": "Streaneshalch F.C.",
+        "from": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      },
+      {
+        "name": "Whitby Football Club",
+        "from": 1882,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      },
+      {
+        "name": "Whitby United",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      },
+      {
+        "name": "Whitby Town",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+        ]
+      }
+    ],
+    "notes": "R-393: Whitby, North Yorkshire; founded October 1880 as Streaneshalch F.C., soon after Whitby Church Temperance (year not printed), Whitby Football Club from late 1882, Whitby United in 1926 (merger of Whitby Whitehall Swifts and Whitby Town), Whitby Town again in 1949 (the events print Whitby). Nicknames the Blues and the Seasiders; home blue with white, black and red touches. Ground Turnbull Ground, Upgang Lane (capacity 3,500, 505 seated; opening not printed). Scarborough and East Riding County Cup winners 1886-87 and 1889-90; joined the Northern League in 1893 and left two seasons later for the Cleveland Amateur League, rejoined 1899 (Second Division champions), left again, Northern League from 1926; FA Amateur Cup runners-up 1964-65 (lost 3-1 to Hendon); FA Cup best second round 1983-84 and 1985-86; FA Vase winners 1996-97; Northern League Division One champions 1992-93 and 1996-97; Northern Premier League First Division champions 1997-98. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "tennis-borussia-berlin",
+    "name": "Tennis Borussia Berlin",
+    "fullName": "Tennis Borussia Berlin e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin",
+      "https://en.wikipedia.org/wiki/1928_German_football_championship"
+    ],
+    "founded": 1902,
+    "nameHistory": [
+      {
+        "name": "Berliner Tennis- und Ping-Pong-Gesellschaft Borussia",
+        "from": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin"
+        ]
+      },
+      {
+        "name": "Berliner Tennis-Club Borussia",
+        "from": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin"
+        ]
+      },
+      {
+        "name": "Tennis Borussia Berlin",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tennis_Borussia_Berlin"
+        ]
+      }
+    ],
+    "notes": "R-393: Westend, Berlin; founded 9 April 1902 as Berliner Tennis- und Ping-Pong-Gesellschaft Borussia; Berliner Tennis-Club Borussia from 1913; SG Charlottenburg in the first post-war season 1945-46 (the page gives no year); Berliner Tennis-Club Borussia again 1948-49; Tennis Borussia Berlin on the logo from 2000 and officially from 2005. Nicknames TeBe, Veilchen (Violets), Lila-Weisse; purple named in a cited source. Ground Mommsenstadion (capacity 15,005; opening not printed). Berlin-Brandenburg titles 1932 (Brandenburg football championship) and 1941 (8-2 over Hertha in the Gauliga final); Oberliga Berlin champions 1947, 1950, 1951, 1952, 1958; Bundesliga 1974-75 and 1976-77 (17th both times); German amateur champions 1998; Berlin cup winners 1931, 1949, 1951 and later. Licence refused and forced down in 2000, insolvency 2010. The page was read to 100,000 of 105,229 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sportivo-dock-sud",
+    "name": "Sportivo Dock Sud",
+    "fullName": "Club Sportivo Dock Sud",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
+      "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1916,
+    "nameHistory": [
+      {
+        "name": "Club Atlético Dock Sud",
+        "from": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud"
+        ]
+      },
+      {
+        "name": "Sportivo Dock Sud",
+        "from": 1916,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud"
+        ]
+      }
+    ],
+    "notes": "R-393: Dock Sud district, Avellaneda Partido, Greater Buenos Aires; Club Atlético Dock Sud was founded in 1914 and dissolved soon after (reason not printed), Sportivo Dock Sud formed 1 September 1916 by the same people. Nicknames El Docke, Los Inundados, Darsenero; colours not named in the text. Ground Estadio de Los Inmigrantes, capacity 5,000 (opening not printed). Primera División 1922 to 1926 (best 3rd in 1924); 1933 AAF amateur-league title; Segunda 1932; Divisional Intermedia 1921; Primera D 1984 and 2010-11, Primera C 2021; plays in Primera B Metropolitana. No season list printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-san-fernando",
+    "name": "San Fernando",
+    "fullName": "Club San Fernando",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_San_Fernando",
+      "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1905,
+    "nameHistory": [
+      {
+        "name": "Club Atlético San Fernando",
+        "from": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_San_Fernando"
+        ]
+      },
+      {
+        "name": "Club San Fernando",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Club_San_Fernando"
+        ]
+      }
+    ],
+    "notes": "R-393: San Fernando, Buenos Aires province; Club Atlético San Fernando was founded 25 Nov 1905; Club San Fernando dates from 3 March 1923, when members of Social Unión and Atlético San Fernando approved a merger. Colours green, blue and white (the Tricolor, also Sanfer). Football Primera División 1922-1931, relegated after finishing last in 1931, disaffiliated from the AFA in 1931 and kept football as an internal activity; Segunda División 1918. The page covers field hockey (men 17 Metropolitano titles from 1958, women five), basketball and rugby; the 2009 split founded Delta Rugby Club. Ground, capacity and opening not printed (the events place the club in the 1922-23 Primera). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "boca-alumni",
+    "name": "Boca Alumni",
+    "fullName": "Boca Alumni",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boca_Alumni",
+      "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1907,
+    "notes": "R-393: La Boca, Buenos Aires; founded 1 September 1907 in a bar on Garibaldi street; no name change printed. The page says the colours came from Alumni; colour names not in the text. Grounds Wilde, Villa Dominico from 1917, and finally the Mihanovich shipping company ground on Isla Maciel, Dock Sud, Avellaneda. Primera División 1922 to 1926 by the text (a club list says 1922-27); second division from 1927, last in 1927 with 13 points from 34 games; 1931 best campaign (3rd on the infobox, 2nd in the text, a promotion play-off); no honours. Disaffiliated from the AFA in 1931, dissolved in the 1930s (exact date not printed); the last official match was a 2-1 loss to Progresista, suspended. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "old-wykehamists",
+    "name": "Old Wykehamists",
+    "fullName": "Old Wykehamists Association Football Club",
+    "country": "england",
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Wykehamists_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1876,
+    "notes": "R-393: Winchester, Hampshire; old boys of Winchester College; founded 1876 (first game October 1876 at Westminster School); nickname the Dark Blues; colours red and white at first, dark blue and white by 1882. Ground Bull's Drove (current). FA Cup: entered and withdrew in 1876-77 and 1877-78; 1883-84 beat Upton Rangers 7-0 and Windsor 1-0 and lost the fourth round to Blackburn Olympic (6-0 implied); 1884-85 beat Upton Park at the Oval and lost 7-0 to Queen's Park at Hampden Park; 1885-86 won 10-0 against Luton Wanderers at the Oval (biggest Cup win), the third-round tie at Great Marlow unplayed and both clubs disqualified; qualifying rounds 1888-89 to 1892-93 (last tie lost 4-0 to Ipswich Town). Arthur Dunn Cup winners eight times (1920 to 1961). Five England players were registered with the club. Still active in the Arthurian League; no 1872 Cup entry. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "beeston-fc-nottinghamshire",
+    "name": "Beeston",
+    "fullName": "Beeston Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beeston_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1873,
+    "notes": "R-393: Beeston, Nottinghamshire (then a village near Nottingham); founded 1873 by the club's own claim, active mostly in friendlies in the 1870s and 80s; the name Beeston Town appears in sources from 1889 (no dated change); colours white and navy blue. First ground the cricket ground next to Beeston station (the Victoria Hotel opposite), from 1893 a ground on the Chilwell side of the Midland Railway line (no names, capacities or openings). Never in a league. FA Cup 1889-90 lost 3-2 to Notts Rangers (second qualifying round); 1890-91 drew Newark, who won on the pitch but lost to Beeston's protest, then lost 6-1 at Rotherham Town; 1892-93 beat Gedling Grove 4-1 and lost 6-1 at Kettering. Nottinghamshire Senior Cup 1889-90 (3-1 over Newark at the Gregory Ground); Mansfield Charity Cup runners-up 1894-95 and 1895-96. Walter Luntley and George Lutin joined from Nottingham Forest in 1889. Last noted fixture 1896; never formally disbanded (infobox 1896). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "psim-yogyakarta",
+    "name": "PSIM Yogyakarta",
+    "fullName": "Perserikatan Sepakbola Indonesia Mataram",
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSIM_Yogyakarta",
+      "https://en.wikipedia.org/wiki/Perserikatan"
+    ],
+    "founded": 1929,
+    "nameHistory": [
+      {
+        "name": "Perserikatan Sepak Raga Mataram",
+        "from": 1929,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSIM_Yogyakarta"
+        ]
+      },
+      {
+        "name": "Perserikatan Sepakbola Indonesia Mataram",
+        "from": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSIM_Yogyakarta"
+        ]
+      }
+    ],
+    "notes": "R-393: Yogyakarta, Indonesia; founded 5 September 1929 as Perserikatan Sepak Raga Mataram (PSM), renamed Perserikatan Sepakbola Indonesia Mataram (PSIM) from 27 July 1930 (reason not printed). Nicknames Laskar Mataram, Parang Biru; colours not named in the text. Ground Sultan Agung Stadium, Bantul (capacity 30,000 on the infobox; the lead says Mandala Krida Stadium, opening dates not printed). Perserikatan winners 1932 and 1941-1943 (the page counts two; runners-up 1931, 1938-39, 1939-40); Liga 2 winners 2005 and 2024-25; Liga Indonesia First Division runners-up 1996-97. Still active, promoted to the top division in 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "psm-makassar",
+    "name": "PSM Makassar",
+    "fullName": "Persatuan Sepakbola Makassar",
+    "country": "indonesia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSM_Makassar",
+      "https://en.wikipedia.org/wiki/Perserikatan"
+    ],
+    "founded": 1915,
+    "nameHistory": [
+      {
+        "name": "Makassarsche Voetbalbond",
+        "from": 1915,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSM_Makassar"
+        ]
+      },
+      {
+        "name": "Persatuan Sepakbola Makassar",
+        "from": 1942,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PSM_Makassar"
+        ]
+      }
+    ],
+    "notes": "R-393: Makassar, South Sulawesi; founded 2 November 1915 as Makassarsche Voetbalbond (MVB); renamed Persatuan Sepakbola Makassar in 1942-45 under the Japanese occupation (the page does not print the name PSM Ujungpandang that the Perserikatan page links to the same club). Colours red (red crest with a Pinisi ship); nicknames Juku Eja, Ayam Jantan dari Timur, Pasukan Ramang. Perserikatan titles 1955-57, 1957-59, 1964-65, 1965-66 and 1991-92 (body text: 1957, 1959, 1965, 1966, 1992); Liga Indonesia 1999-2000 and 2022-23; Piala Indonesia 2018-19. Grounds: Andi Mattalatta (Mattoangin) Stadium, Makassar, opened 6 July 1957, about 15,000, demolished 21 Oct 2020; since 2022-23 the Gelora B.J. Habibie Stadium in Parepare (8,500, opened 2001). Page read to 100,000 of 211,692 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "belper-town",
+    "name": "Belper Town",
+    "fullName": "Belper Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belper_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1883,
+    "notes": "R-393: Belper, Derbyshire; founded 1883 and reformed 1951; nickname the Nailers; colours not printed. Derbyshire Senior League founder member 1890, Mid-Derbyshire League champions 1904-05, Notts and Derbyshire League founder 1908 (left in 1911-12 and folded); from 1951 at Christchurch Meadow (capacity 2,650, 500 seated; previously the Acorn Ground); Central Alliance 1951-61, Midland League 1961-82 (Premier Division champions 1979-80), Northern Counties East 1982-97, Northern Premier League from 1997. FA Cup best first round proper 1887-88, lost 3-2 to The Wednesday. Derbyshire Senior Cup five times (1958-59 to 2007-08). Name changes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "matlock-town",
+    "name": "Matlock Town",
+    "fullName": "Matlock Town Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matlock_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1878,
+    "notes": "R-393: Matlock, Derbyshire; founded 1878 as Matlock Football Club, Matlock Town after the First World War (year not printed); nickname the Gladiators; green and white on the kit graphics (home/away not said). Derbyshire Senior League founder 1890, champions 1890-91 and 1891-92; Midland Amateur Alliance 1892; Midland League 1894-96 (lost all 28 matches in 1895-96); Central Alliance 1924-25; Midland League from 1961 (champions 1961-62, 1968-69); Northern Premier League from 1969; FA Trophy winners 1974-75. FA Cup entered from 1885, first win 1890, best the third round 1976-77. Ground Causeway Lane, capacity 2,400 (opening not printed; earlier Hall Leys); record gate 5,123 in 1975. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "old-st-pauls",
+    "name": "Old St Paul's",
+    "fullName": "Old St Paul's Football Club",
+    "country": "england",
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_St_Paul%27s_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup_qualifying_rounds"
+    ],
+    "founded": 1885,
+    "notes": "R-393: London; old boys of St Paul's School, Hammersmith; founded 1885 (earliest record the 1885-86 season); nicknames the Saints and the Old Saints; light blue and black shirts, white after the 1890 merger. Grounds Victoria Park, then Chobham Farm, Leyton (by 1887; the Eagle pub for facilities). Cannon F.C. (formed 1886 by many members) was absorbed before 1887-88. FA Cup: only the 1889-90 qualifying rounds (won three, lost the last qualifying tie to Clapton). London Senior Cup semi-final 1888-89 (lost 3-1 to Royal Arsenal); Middlesex Senior Cup 1889-90 semi-final replay lost to London Caledonians, the last competitive match. Joined City Ramblers at the start of 1890-91 and took the Ramblers' name (infobox 1890). No honours. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gimnastico-futbol-club-valencia",
+    "name": "Gimnástico",
+    "fullName": "Gimnástico Fútbol Club",
+    "country": "spain",
+    "origin": "church",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimn%C3%A1stico_F%C3%BAtbol_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "founded": 1909,
+    "nameHistory": [
+      {
+        "name": "Real Gimnástico Fútbol Club",
+        "from": 1926,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Gimn%C3%A1stico_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Gimnástico Fútbol Club",
+        "from": 1931,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Gimn%C3%A1stico_F%C3%BAtbol_Club"
+        ]
+      }
+    ],
+    "notes": "R-393: Valencia; founded 7 September 1909 (infobox) within the Patronato de la Juventud Obrera, a Catholic body, and separate from it in 1913-14; first recorded match v Sporting 6 Oct 1909. Names: Gimnástico Fútbol Club 1909-1925, Real Gimnástico Fútbol Club 1926-1931, Gimnástico Fútbol Club 1931-1939 (the text also dates a name change to 1913-14). Azulgrana shirts, blue shorts, red socks; nickname Granotes. Grounds: Parque de la Pechina, Campo de la Soledad from 1920, a riverbed stadium leased 1923 (32,000), Estadio de Vallejo from November 1925 (later Levante UD's). Claimed the first Valencia regional championship in 1919 (beat Castellón); won the Valencia title in 1920-21 (the text contradicts itself on 1920 and the 1920-21 final: lost to España 3-2 in the same text) and lost the Levante Norte playoff to Cervantes. Tercera 1929-34, Segunda 1934-35 and 1935-36 (best 4th). Merged with Levante FC in 1939 into Unión Deportiva Levante-Gimnástico, which after three seasons became Levante Unión Deportiva (year not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "petone-fc",
+    "name": "Petone",
+    "fullName": "Petone Football Club",
+    "country": "new-zealand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petone_FC",
+      "https://en.wikipedia.org/wiki/Chatham_Cup"
+    ],
+    "founded": 1898,
+    "nameHistory": [
+      {
+        "name": "Petone Soccer Club",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Petone_FC"
+        ]
+      },
+      {
+        "name": "Petone Football Club",
+        "from": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Petone_FC"
+        ]
+      }
+    ],
+    "notes": "R-393: Petone, Lower Hutt; founded 1898 by the infobox (the categories say 1896, not reconciled) as Petone AFC; Petone Soccer Club 1994, Petone Football Club 2009; an earlier Petone United (founded 1889 as Petone Wanderers, merged with Wellington Rowing Club 1892) disbanded in 1895. Nickname the Settlers. Chatham Cup winners 1928, 1930 and 1949; Central League 1990; Capital Premier 2006, 2007, 2019. Ground Memorial Park, Petone (capacity and opening not printed). Colours not printed. Active. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "waterside-karori",
+    "name": "Waterside Karori",
+    "fullName": "Waterside Karori AFC",
+    "country": "new-zealand",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waterside_Karori",
+      "https://en.wikipedia.org/wiki/Chatham_Cup"
+    ],
+    "founded": 1987,
+    "nameHistory": [
+      {
+        "name": "Columbus Waterside",
+        "from": 1978,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Waterside_Karori"
+        ]
+      },
+      {
+        "name": "Waterside Karori",
+        "from": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Waterside_Karori"
+        ]
+      }
+    ],
+    "notes": "R-393: Karori, Wellington; the club of 1987 (categories say 1988) from the amalgamation of Karori Swifts and Waterside. Waterside was founded in 1921 by dock workers at Kaiwharawhara (clubrooms on council land 1965; Columbus Waterside from 1978; the year of the change from its first name is not printed); Wellington Swifts was founded in 1894 from a Sunday school and became Karori Swifts in the late 1960s (Benburn Park its senior ground then). Black and white (Waterside), maroon (Swifts); nicknames Wharfies and Magpies. Chatham Cup winners 1938, 1939, 1940 and 1947, all as Waterside (the events print Waterside); Central First Division 1970, 1971, 1973, 1977. Ground Karori Park (capacity and opening not printed). Active. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dalhousie-athletic-club",
+    "name": "Dalhousie",
+    "fullName": "Dalhousie Athletic Club",
+    "country": "india",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalhousie_AC",
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "nameHistory": [
+      {
+        "name": "Dalhousie Club",
+        "from": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dalhousie_AC"
+        ]
+      }
+    ],
+    "notes": "R-393: Kolkata (Calcutta); Dalhousie Athletic Club (DAC), formed as the Trades Club (1874 per an Amrita Bazar Patrika account, 1878 on the infobox and in the text) and renamed Dalhousie Club in 1880 (infobox; the body text says \"1980\", a typo) then Dalhousie Athletic Club; club tent on Mayo Road, Maidan. IFA Shield champions 1897 and 1905, runners-up 1900, 1902, 1922, 1927, 1928; Calcutta Football League champions 1910, 1921, 1928, 1929; Trades Cup 1889. No dedicated ground (Maidan fields); colours not printed. Active in the Calcutta Football League; the hockey side plays as Dalhousie Institute. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "calcutta-customs-club",
+    "name": "Calcutta Customs",
+    "fullName": "Calcutta Customs Club",
+    "country": "india",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calcutta_Customs_Club",
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "founded": 1892,
+    "notes": "R-393: Kolkata (Calcutta); founded 1892 (day not printed) as the club of the Calcutta Customs, now Kolkata Customs, which owns it; no name change printed (the customs body was renamed). IFA Shield runners-up four times (1908, 1909, 1915, 1939), no wins; stronger in hockey (Calcutta Hockey League 22 titles, Beighton Cup 12). Ground not stated (a renovated Maidan tent named after Leslie Claudius, 2012, is mentioned, not as the home); colours not printed. Active in the Calcutta Football League Premier Division. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "breslauer-sc-08",
+    "name": "Breslauer SC 08",
+    "fullName": "Breslauer Sportclub 1908 e.V.",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Breslauer_SC_08",
+      "https://en.wikipedia.org/wiki/1925_German_football_championship"
+    ],
+    "founded": 1908,
+    "notes": "R-393: Breslau (now Wroclaw); founded 1908 as Breslauer Sportclub 1908 e.V.; no name change printed (the events print SC Breslau 08). Colours not printed. Ground Roonstrasse (capacity 8,000). Top flight of the South Eastern German football association (SOFV); regional champions 1926 and 1928 (the page also says it was runner-up and qualified for the 1925 finals, not champion). National finals: 1925 beat VfB Leipzig 2-1 and lost 1-4 to 1. FC Nürnberg in the quarter-finals; 1926 lost 0-4 to SpVgg Fürth (quarter-final); 1928 lost 2-3 to VfB Königsberg (last 16); 1929 beat Königsberg (score ambiguous on the page), beat Bayern Munich 4-3 and lost 1-6 to Fürth in the semi-final; 1932 lost 1-4 to Holstein Kiel. Merged in 1933 with Vereinigte Breslauer Sportfreunde (staged vereinigte-breslauer-sportfreunde) into Breslauer SpVg 02, which played in the Gauliga Schlesien to 1943-44; nothing printed on 1945. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hyderabad-city-police-fc",
+    "name": "Hyderabad City Police",
+    "fullName": "Hyderabad City Police Football Club",
+    "country": "india",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hyderabad_City_Police_FC",
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "founded": 1939,
+    "notes": "R-393: Hyderabad; founded 1939 as the football side of the Hyderabad City Police under the Nizam (nickname City Afghans); Andhra Pradesh Police FC from the 1960s (exact year not printed). Colours and ground not printed (\"various\"). The page honours list: Durand Cup titles 1950-51, 1954, 1957-58, 1961 (runners-up 1952, 1956-57, 1963; the Durand Cup page lists wins 1950, 1952, 1954, 1957, 1961, so the sources differ); Rovers Cup nine titles 1950-1964; IFA Shield runners-up 1954 and 1962; Madura Cup 1947; Ashe Gold Cup 1943 (text only). A category tag says disestablished 1963, which conflicts with the 1965 DCM Trophy success as Andhra Pradesh Police. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "1-fc-lok-stendal",
+    "name": "Lok Stendal",
+    "fullName": "1. FC Lok Stendal",
+    "country": "germany",
+    "origin": "works",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal",
+      "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1950/51"
+    ],
+    "nameHistory": [
+      {
+        "name": "SG Eintracht Stendal",
+        "from": 1948,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "BSG Eintracht Hans Wendler Stendal",
+        "from": 1949,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "FSV Lok Altmark Stendal",
+        "from": 1990,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      },
+      {
+        "name": "1. FC Lok Stendal",
+        "from": 2002,
+        "sources": [
+          "https://de.wikipedia.org/wiki/1._FC_Lok_Stendal"
+        ]
+      }
+    ],
+    "notes": "R-393: Stendal, Saxony-Anhalt; the GDR side printed BSG Lokomotive Stendal in the 1950-52 Oberliga tables (the table links to this article). Lineage: SG Nord 1945, SG Blau-Weiss Sep 1948, SG Eintracht Nov 1948, BSG Eintracht Hans Wendler Stendal 17 Sep 1949 (merger with BSG Reichsbahn and BSG RAW), Lokomotive Stendal about 1950 until the end of GDR sport; chronicles give 18 Feb 1949 (BSG Reichsbahn) as the founding. The present club was founded 6 Feb 1990 as FSV Lok Altmark Stendal and merged with 1. FC Stendal on 19 Jun 2002 into 1. FC Lok Stendal; the page gives no formal succession statement. Red and black. Ground Stadion am Hölzchen (built 1909 by F.C. Viktoria and the city; Wilhelm-Helfers-Kampfbahn 1951-2005; capacity about 15,000 after 1968, 6,000 after 2005). GDR Oberliga 15 seasons 1949/50-1953/54, 1955-57, 1959, 1961/62, 1963/64-1967/68 (best 4th in 1956); FDGB-Pokal runner-up 1966 (lost 0-1 to BSG Chemie Leipzig). DFB-Pokal quarter-final 1995. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-union-callao",
+    "name": "Unión Callao",
+    "fullName": "Club Unión Callao de Deportes",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uni%C3%B3n_Callao",
+      "https://en.wikipedia.org/wiki/1951_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1908,
+    "notes": "R-393: Callao; founded 1908 (nickname Canarios); in 1942 president Luis Zegarra Albarracín bought the sporting category of Sportivo Aguila (not a merger) and the club entered the Tercera Regional de Lima y Callao; Primera Division Regional 1945 champions, Segunda 1950, 1952 and 1954. Primera División 1951, 1953 and 1955, last of ten each time (9, 13 and 7 points); relegated 1955, to the Callao provincial league 1956 and 1961; last official season 1963 (the infobox says dissolved 1962). Colours and ground not printed; no name changes dated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-westfalia-herne",
+    "name": "Westfalia Herne",
+    "fullName": "Sport Club Westfalia 04 e. V. Herne",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Westfalia_Herne",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
+    ],
+    "founded": 1904,
+    "nameHistory": [
+      {
+        "name": "SC Westfalia 04 Goldin Herne",
+        "from": 1977,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Westfalia_Herne"
+        ]
+      }
+    ],
+    "notes": "R-393: Herne, North Rhine-Westphalia; founded 13 June 1904 by 16 young merchants, clerks and pupils in the Rittersaal of Schloss Strünkede (founding name not printed); official name Sport Club Westfalia 04 e. V. Herne; Westfalia-Fortuna Herne from a merger with Fortuna Herne begun 1925 and dissolved 1931 (the page dates it by years only); SC Westfalia 04 Goldin Herne for the professional side from summer 1977. Colours red and white, blue and white from 1914. Ground Stadion am Schloss Strünkede (32,000 on the infobox); the 1958/59 final-round home games were played at the Rote Erde in Dortmund because the DFB required 40,000. Gauliga Westfalen 1934/35-1943/44; Oberliga West 1954/55-1962/63, West German champions 1959; in the 1958/59 German championship final round it finished third in its group (1-0 v Tasmania Berlin, 3-1 v Hamburger SV; the page says not a semi-final); Regionalliga West 1963/64-1967/68 and 1970/71-1973/74; 2. Bundesliga Nord 1975/76-1978/79; Goldin tax scandal and licence loss in 1979; insolvency application December 2019. Officially deleted from the register in 1923 but kept playing. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sportivo-villa-urquiza",
+    "name": "Villa Urquiza",
+    "fullName": "Club Sportivo Villa Urquiza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sportivo_Villa_Urquiza",
+      "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "founded": 1916,
+    "nameHistory": [
+      {
+        "name": "Villa Urquiza",
+        "from": 1916,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sportivo_Villa_Urquiza"
+        ]
+      },
+      {
+        "name": "General San Martín",
+        "from": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sportivo_Villa_Urquiza"
+        ]
+      }
+    ],
+    "notes": "R-393: Villa Urquiza, Buenos Aires; founded 1 July 1916 as Villa Urquiza (the events print Villa Urquiza); joined the AFA in 1917 (Segunda), promoted to the Intermedia in 1919 and to the Primera in 1922 when the competitions were annulled; Primera División 1923 to 1925, debut 11 Mar 1923 v Palermo; from 1925 General San Martín after the merger with Club General San Martín (founded 12 Oct 1913), last Primera match as Villa Urquiza 20 Sep 1925 v Universal, first as General San Martín 4 Oct 1925 v Colegiales; the merged club went down after 1926, returned to the Primera in 1934 and disaffiliated in 1935. Copa de Competencia Jockey Club 1919 quarter-final (lost to Progresista). Colours not printed. Grounds: Mariano Acha St. field (earlier used by Club Everest), 1923 Mendoza and Freire in Belgrano (owned by Deutscher Fussball Verein), from 1924 Mitre and Balcarce in San Martín. Main rival Sportivo Coghlan. No honours. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "new-bedford-whalers",
+    "name": "New Bedford Whalers",
+    "fullName": "New Bedford Whalers",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Bedford_Whalers",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "founded": 1913,
+    "notes": "R-393: New Bedford, Massachusetts; one page for three incarnations (the ASL table links two rows to it): I, New Bedford F.C. founded September 1913, the Whalers name from 1915, Southern New England Soccer League 1914-18 (champions 1914-15 and 1916-17), National Challenge Cup semi-final 1913-14 and quarter-final 1915-16; II, formed 1924 by former Fall River Rovers members, American Soccer League 1924-1931 (runners-up 1925-26, 1927-28, Spring 1930, Fall 1930; Lewis Cup 1926), merged into Fall River F.C. on 19 April 1931; III, successor to Fall River F.C. from Fall 1931 with owner Sam Mark reviving the name (ASL Spring 1932 champions, National Challenge Cup 1932), folded during Fall 1932. Colours, grounds and capacities not printed; the page text and tables disagree on Fall 1931 and Spring 1931, and Whalers II-III are one id here because the page and the events use one name (a split is a next-batch question). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "once-deportivo-de-manizales",
+    "name": "Once Deportivo",
+    "fullName": "Once Deportivo de Manizales",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Once_Deportivo_de_Manizales",
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+    ],
+    "founded": 1948,
+    "notes": "R-393: Manizales, Caldas; founded 1948 (day and month not printed), one of the ten clubs that founded the Colombian professional league (page flagged as needing references); no name change printed. Colours white shirts (alternate green; the striped kit green and white; kit text uncited). Ground Estadio Fernando Londoño Londoño, 20,000, demolished in 1992 (Estadio Palogrande built on the site). Categoría Primera A 1948 to 1951 (four seasons, best 9th in 1948, 1949 and 1951, worst 16th in 1950); no honours; coaches Abel Duplá (1948), Donaldo Ross (1951). Left the top flight after 1951; the article says it merged with Deportes Caldas in 1961 to form Once Caldas (staged once-caldas); the page links Deportes Caldas to the Once Caldas article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

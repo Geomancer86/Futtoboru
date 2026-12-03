@@ -25,3 +25,13 @@ Link target known, page not read for time: Notts Olympic F.C., Attercliffe F.C.,
 1. Read the five English cup-qualifier pages above and the FA Cup qualifying pages of 1891-92 (Hunts County, Brierley Hill Alliance) for their link targets.
 2. Resolve the single-link names with the Austria (SV Amateure, FC Wien, Simmering) and Swiss (Locarno, Cantonal Neuchatel) league pages.
 3. New Bedford Whalers I/II/III as separate ids if a season-level use needs it.
+
+## Fold (R-393, 2026-12-03)
+- `incoming/R-393/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `mommsenstadion-berlin` differs from the top-level record (top-level kept, sources/notes merged)
