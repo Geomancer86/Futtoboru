@@ -1,0 +1,793 @@
+{
+ "season": "1897-98",
+ "status": "R-406 newcomer list (SEASON_PACKS section 2: men first recorded in the season, listed in their region with `from` = the season's first year). `from` is the first season whose STAGED squad places the man (staging seasons 1888-89 to 1897-98 and core 1888-89 read); a man a source places earlier but whose earlier squad is not staged would show here too. Reference for promotion; not a staging file kind.",
+ "men": [
+  {
+   "person": "charlie-wilson-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-02",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189801031.html",
+    "https://en.wikipedia.org/wiki/Charlie_Wilson_(footballer,_born_1877)"
+   ]
+  },
+  {
+   "person": "bill-goldie-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-01-22",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189801031.html",
+    "https://londonhearts.com/scores/games/189804231.html",
+    "https://en.wikipedia.org/wiki/William_Goldie"
+   ]
+  },
+  {
+   "person": "bobby-colvin-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-12-05",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189801031.html",
+    "https://londonhearts.com/scores/games/189804231.html",
+    "https://en.wikipedia.org/wiki/Bobby_Colvin"
+   ]
+  },
+  {
+   "person": "joe-lumsden-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-08-21",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189801031.html",
+    "https://en.wikipedia.org/wiki/Joe_Lumsden"
+   ]
+  },
+  {
+   "person": "rab-howell-1865-2",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1867",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804231.html",
+    "https://en.wikipedia.org/wiki/Rab_Howell"
+   ]
+  },
+  {
+   "person": "daniel-cunliffe-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-06-11",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804231.html",
+    "https://en.wikipedia.org/wiki/Dan_Cunliffe",
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+   ]
+  },
+  {
+   "person": "jack-cox-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-12-21",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Cox_(footballer)",
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+   ]
+  },
+  {
+   "person": "pat-finnerhan-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872-03",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Pat_Finnerhan"
+   ]
+  },
+  {
+   "person": "rabbi-howell-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1867-10-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Rab_Howell"
+   ]
+  },
+  {
+   "person": "bobby-marshall-1865",
+   "club": "liverpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189904171.html",
+    "https://en.wikipedia.org/wiki/Bobby_Marshall_(footballer,_born_1876)"
+   ]
+  },
+  {
+   "person": "harry-johnson-1876",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-01-04",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)",
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+    "https://www.englandstats.com/matches.php?mid=68"
+   ]
+  },
+  {
+   "person": "tommy-morren-1865",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1871-03-27",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/Tommy_Morren",
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+   ]
+  },
+  {
+   "person": "harry-howard-1865",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1871",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/Harry_Howard_(footballer,_born_1871)"
+   ]
+  },
+  {
+   "person": "walter-bennett-1865",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-04-29",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/Walter_Bennett_(footballer,_born_1874)",
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+   ]
+  },
+  {
+   "person": "frank-thacker-1865",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-06-11",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/Frank_Thacker"
+   ]
+  },
+  {
+   "person": "jack-almond-1865",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-11-06",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/Jack_Almond"
+   ]
+  },
+  {
+   "person": "john-cunningham-1865-2",
+   "club": "sheffield-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1868",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189804181.html",
+    "https://en.wikipedia.org/wiki/John_Cunningham_(Scottish_footballer)"
+   ]
+  },
+  {
+   "person": "billy-lindsay-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872-12-10",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season",
+    "https://en.wikipedia.org/wiki/Billy_Lindsay"
+   ]
+  },
+  {
+   "person": "jim-lockley-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+   ]
+  },
+  {
+   "person": "tommy-ghee-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season",
+    "https://en.wikipedia.org/wiki/Tommy_Ghee"
+   ]
+  },
+  {
+   "person": "john-allan-1865-2",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+   ]
+  },
+  {
+   "person": "ronald-allan-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+   ]
+  },
+  {
+   "person": "john-campbell-1865-3",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1869-02-19",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season",
+    "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1869)"
+   ]
+  },
+  {
+   "person": "johnny-harvey-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://londonhearts.com/scores/games/189901031.html"
+   ]
+  },
+  {
+   "person": "tommy-niblo-1865",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-09-24",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/190104301.html",
+    "https://en.wikipedia.org/wiki/Tommy_Niblo",
+    "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+   ]
+  },
+  {
+   "person": "william-smith-1865-5",
+   "club": "newcastle-united",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873-07-28",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189901031.html",
+    "https://en.wikipedia.org/wiki/Billy_Smith_(footballer,_born_1873)"
+   ]
+  },
+  {
+   "person": "jimmy-mcgeachan-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1871",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Jimmy_McGeachan"
+   ]
+  },
+  {
+   "person": "joe-murphy-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Joe_Murphy_(footballer,_born_1873)"
+   ]
+  },
+  {
+   "person": "edward-parsons-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1879-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Edward_Parsons_(footballer)"
+   ]
+  },
+  {
+   "person": "jack-ponsonby-1865-2",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Ponsonby"
+   ]
+  },
+  {
+   "person": "tom-hill-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1871",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://www.wikidata.org/wiki/Q7816199",
+    "https://en.wikipedia.org/wiki/Tom_Hill_(footballer)"
+   ]
+  },
+  {
+   "person": "jack-kennedy-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Kennedy_(footballer,_born_1873)"
+   ]
+  },
+  {
+   "person": "harry-mellor-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1878-03",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Harry_Mellor_(footballer,_born_1878)"
+   ]
+  },
+  {
+   "person": "fred-molyneux-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Fred_Molyneux_(footballer,_born_1873)"
+   ]
+  },
+  {
+   "person": "harry-pugh-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-03-08",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Harry_Pugh"
+   ]
+  },
+  {
+   "person": "jack-shaffery-1865",
+   "club": "stoke",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Shaffery"
+   ]
+  },
+  {
+   "person": "tommy-chappell-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+   ]
+  },
+  {
+   "person": "tommy-clare-1865-2",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865-03-12",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Tommy_Clare",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+   ]
+  },
+  {
+   "person": "stuart-munn-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872-12-22",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Stuart_Munn"
+   ]
+  },
+  {
+   "person": "buxton-smith-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+   ]
+  },
+  {
+   "person": "jimmy-whitehead-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1870",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Jimmy_Whitehead"
+   ]
+  },
+  {
+   "person": "pat-leonard-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Patrick_Leonard_(footballer)"
+   ]
+  },
+  {
+   "person": "thomas-read-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+   ]
+  },
+  {
+   "person": "jock-wilson-1865",
+   "club": "ardwick",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1870",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Jock_Wilson_(Scottish_footballer)"
+   ]
+  },
+  {
+   "person": "henry-clutterbuck-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873-06",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Henry_Clutterbuck_(footballer)"
+   ]
+  },
+  {
+   "person": "ike-webb-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-10-10",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Ike_Webb"
+   ]
+  },
+  {
+   "person": "arthur-archer-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Arthur_Archer_(footballer)"
+   ]
+  },
+  {
+   "person": "james-higgins-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/James_Higgins_(footballer)"
+   ]
+  },
+  {
+   "person": "jack-kirton-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1871-07-18",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Kirton"
+   ]
+  },
+  {
+   "person": "wilson-lewis-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1873",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Wilson_Lewis"
+   ]
+  },
+  {
+   "person": "sid-wharton-1865",
+   "club": "small-heath",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-12-19",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season",
+    "https://en.wikipedia.org/wiki/Sid_Wharton"
+   ]
+  },
+  {
+   "person": "frank-wilson-1865",
+   "club": "blackpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+   ]
+  },
+  {
+   "person": "jack-cox-1865",
+   "club": "blackpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-12-21",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Jack_Cox_(footballer)",
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+   ]
+  },
+  {
+   "person": "jack-leadbetter-1865",
+   "club": "blackpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+   ]
+  },
+  {
+   "person": "laurence-halsall-1865",
+   "club": "blackpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1872",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Laurence_Halsall"
+   ]
+  },
+  {
+   "person": "james-banks-1865",
+   "club": "blackpool",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1865",
+   "confidence": "placeholder",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+   ]
+  },
+  {
+   "person": "jack-fryer-1865",
+   "club": "derby-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189904261.html",
+    "https://en.wikipedia.org/wiki/Jack_Fryer_(footballer,_born_1877)"
+   ]
+  },
+  {
+   "person": "john-boag-1865",
+   "club": "derby-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1874-04-06",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+    "https://en.wikipedia.org/wiki/John_Boag_(footballer,_born_1874)"
+   ]
+  },
+  {
+   "person": "jimmy-stevenson-1865",
+   "club": "derby-county",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877",
+   "confidence": "unverified",
+   "sources": [
+    "https://londonhearts.com/scores/games/189901031.html",
+    "https://en.wikipedia.org/wiki/Jimmy_Stevenson",
+    "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+   ]
+  },
+  {
+   "person": "frank-forman-1875",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-05-23",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frank_Forman",
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+    "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+   ]
+  },
+  {
+   "person": "willie-wragg-1865",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+    "https://www.wikidata.org/wiki/Q8021908",
+    "https://en.wikipedia.org/wiki/Willie_Wragg"
+   ]
+  },
+  {
+   "person": "charlie-richards-1865-2",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-08-09",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+    "https://en.wikipedia.org/wiki/Charlie_Richards"
+   ]
+  },
+  {
+   "person": "len-benbow-1865-2",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1876-05-03",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
+    "https://www.wikidata.org/wiki/Q6521678",
+    "https://en.wikipedia.org/wiki/Len_Benbow"
+   ]
+  },
+  {
+   "person": "arthur-capes-1865-2",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1875-02-23",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+    "https://www.wikidata.org/wiki/Q4798198",
+    "https://en.wikipedia.org/wiki/Arthur_Capes"
+   ]
+  },
+  {
+   "person": "alf-spouncer-1877",
+   "club": "nottingham-forest",
+   "from": 1897,
+   "firstSeasonInStaging": "1897-98",
+   "born": "1877-07-01",
+   "confidence": "unverified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alf_Spouncer",
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+    "https://www.englandstats.com/matches.php?mid=69"
+   ]
+  }
+ ]
+}
