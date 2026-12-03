@@ -333,6 +333,15 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String OPPOSITION_NAME = "hub-opposition";
     public static final String OPPOSITION_BACK_NAME = "hub-opposition-back";
 
+    /** LINK-04: name of a man's name cell on the preview elevens (own club / the opposition), for the links test. */
+    public static final String PREVIEW_MAN_OWN = "preview-man-own";
+    public static final String PREVIEW_MAN_OPP = "preview-man-opp";
+
+    /** LINK-04: the menu a name link opens the player's page through (null in tests without the live menu). */
+    private MainMenuManager menu() {
+        return game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+    }
+
     /**
      * MD-01a (PT1-07): the strip of the four steps for the player's side, each with its title (the button that opens
      * it), its state in a word and one line. A step still coming is disabled with a tooltip. Nothing when the player's
@@ -757,9 +766,11 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(man.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
-            left.add(new VisLabel(man.player() != null ? name(man.player())
-                    : LanguageModLoader.getValue("preview_empty_place"))).left()
-                    .width(UiTheme.size("preview.col.name"));
+            // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
+            VisLabel oppMan = man.player() != null
+                    ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), man.player(), name(man.player()))
+                    : new VisLabel(LanguageModLoader.getValue("preview_empty_place"));
+            left.add(oppMan).left().width(UiTheme.size("preview.col.name"));
             if (man.view().seen()) {
                 left.add(PerceptionCard.strong(LanguageModLoader.getValue(man.wordKey()))).left();
             } else {
@@ -1060,6 +1071,7 @@ public class MatchPreviewScreenTable extends VisTable {
         // STARS-01: another club's men are judged by our club's eyes (null without a club of our own)
         ClubJudges judges = club != save.getCurrentClub() && save.getCurrentClub() != null
                 ? ClubJudges.of(save, save.getCurrentClub(), Futtoboru.randomOf(game)) : null;
+        boolean own = club == save.getCurrentClub(); // LINK-04: the opposition column is named apart for the links test
 
         VisTable column = new VisTable(true);
         column.top().left();
@@ -1113,12 +1125,20 @@ public class MatchPreviewScreenTable extends VisTable {
             if (marked) {
                 shown += " (" + LanguageModLoader.getValue("committee_night_mark") + ")";
             }
-            VisLabel man = new VisLabel(shown);
-            if (line.unavailable()) {
-                man.setColor(UiTheme.color("state.critical"));
-            } else if (marked) {
-                man.setColor(UiTheme.color("state.warning"));
+            // LINK-04: a fit man's name opens his player page; a man who cannot play (or the marked place) keeps its
+            // warning colour as plain text, so the warning is never lost to the link's hover paint
+            VisLabel man;
+            if (line.player() != null && !line.unavailable() && !marked) {
+                man = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), line.player(), shown);
+            } else {
+                man = new VisLabel(shown);
+                if (line.unavailable()) {
+                    man.setColor(UiTheme.color("state.critical"));
+                } else if (marked) {
+                    man.setColor(UiTheme.color("state.warning"));
+                }
             }
+            man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
