@@ -1,0 +1,163 @@
+[
+  {
+    "id": "press-20110619-velez-sarsfield-champions-torneo-clausura-2011-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-06-19",
+    "effective": "2011-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20110619-velez-sarsfield-champions-torneo-clausura-2011-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2011_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Clausura 2011: champion Vélez Sarsfield, runner-up Lanús; the last match listed is Vélez Sarsfield 2-1 Racing Club at the José Amalfitani on 19 June 2011 (matchday 19). Top scorers (tied, 11 goals): Javier Cámpora (Huracán) and Teófilo Gutiérrez (Racing Club). Quilmes is marked \"Descendió\" in the matchday 19 results; the page does not mention promotion. Single round-robin of 20 clubs, 19 matchdays. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 12-3-4 36:17 39; 2. Lanús 19 10-5-4 29:16 35; 3. Godoy Cruz 19 10-4-5 33:28 34; 4. Olimpo 19 8-6-5 28:23 30; 5. Argentinos Juniors 19 7-9-3 16:11 30; 6. Independiente 19 7-8-4 30:20 29; 7. Boca Juniors 19 7-7-5 24:22 28; 8. Banfield 19 7-6-6 24:24 27; 9. River Plate 19 6-8-5 15:15 26; 10. Arsenal 19 6-7-6 25:22 25; 11. Tigre 19 6-7-6 25:26 25; 12. All Boys 19 7-4-8 14:19 25; 13. Estudiantes (LP) 19 6-6-7 18:19 24; 14. San Lorenzo 19 5-8-6 19:17 23; 15. Racing Club 19 7-2-10 25:26 23; 16. Colón 19 6-3-10 20:27 21; 17. Quilmes 19 5-5-9 24:27 20; 18. Gimnasia y Esgrima (LP) 19 3-9-7 19:25 18; 19. Newell's Old Boys 19 4-4-11 16:32 16; 20. Huracán 19 3-5-11 18:42 14 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 458]"
+  },
+  {
+    "id": "press-20111212-boca-juniors-champions-torneo-apertura-2011-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2011-12-12",
+    "effective": "2011-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20111212-boca-juniors-champions-torneo-apertura-2011-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Apertura_2011_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Apertura 2011: champion Boca Juniors (30th title, 24th of the professional era), unbeaten; runner-up Racing Club. The page says Boca clinched two matchdays early (\"con dos fechas de anticipación\") and that the tournament closed on 12 December 2011 (used as the date). Top scorer Rubén Ramírez (Godoy Cruz Antonio Tomba), 12 goals. The page does not mention relegation; the bottom finishers were San Lorenzo, Newell's Old Boys, Olimpo and Banfield. Boca qualified for the Copa Libertadores 2012 second phase. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 12-7-0 25:6 43; 2. Racing Club 19 7-10-2 16:8 31; 3. Vélez Sarsfield 19 9-4-6 22:17 31; 4. Belgrano 19 8-7-4 21:16 31; 5. Colón 19 8-7-4 19:15 31; 6. Lanús 19 7-8-4 20:14 29; 7. Tigre 19 7-6-6 22:19 27; 8. Independiente 19 7-6-6 18:17 27; 9. San Martín (SJ) 19 6-8-5 17:14 26; 10. Atlético de Rafaela 19 8-2-9 22:26 26; 11. Unión 19 6-7-6 14:18 25; 12. Godoy Cruz 19 6-6-7 28:24 24; 13. Arsenal 19 6-6-7 21:20 24; 14. Estudiantes (LP) 19 6-5-8 24:24 23; 15. Argentinos Juniors 19 5-7-7 18:24 22; 16. All Boys 19 4-9-6 15:23 21; 17. San Lorenzo 19 5-4-10 13:19 19; 18. Newell's Old Boys 19 1-13-5 13:18 16; 19. Olimpo 19 2-10-7 15:25 16; 20. Banfield 19 3-2-14 13:29 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 376]"
+  },
+  {
+    "id": "press-20120624-arsenal-champions-torneo-clausura-2012-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-06-24",
+    "effective": "2012-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20120624-arsenal-champions-torneo-clausura-2012-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Clausura_2012_(Argentina)"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Clausura 2012: champion Arsenal de Sarandí (first title, coach Gustavo Alfaro), runner-up Tigre; qualified for the Supercopa Argentina 2012 and the Copa Libertadores 2013. The tournament closed on 24 June 2012 (Banfield v Colón, suspended at 83' with the score 0-3 and ended by the AFA on 26 June). Top scorer Carlos Luna (Tigre), 12 goals. Olimpo (19th) and Banfield (20th) are marked \"Descendió\". San Martín (SJ) v Vélez Sarsfield was suspended at 85' (1-3) and the Tribunal de Disciplina awarded Vélez a 3-0 win on 11 May. No deductions listed. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Arsenal 19 11-5-3 30:15 38; 2. Tigre 19 10-6-3 29:15 36; 3. Vélez Sarsfield 19 9-6-4 26:14 33; 4. Boca Juniors 19 9-6-4 30:20 33; 5. All Boys 19 9-6-4 21:13 33; 6. Newell's Old Boys 19 9-5-5 26:19 32; 7. Colón 19 7-8-4 24:18 29; 8. Argentinos Juniors 19 7-6-6 17:15 27; 9. Estudiantes (LP) 19 7-6-6 23:24 27; 10. Lanús 19 7-5-7 19:18 26; 11. Unión 19 5-10-4 21:20 25; 12. San Lorenzo 19 6-7-6 22:23 25; 13. Atlético de Rafaela 19 6-6-7 26:24 24; 14. Belgrano 19 6-6-7 17:20 24; 15. San Martín (SJ) 19 6-4-9 20:29 22; 16. Independiente 19 5-5-9 22:28 20; 17. Racing Club 19 5-4-10 19:27 19; 18. Godoy Cruz 19 2-8-9 11:25 14; 19. Olimpo 19 3-4-12 20:34 13; 20. Banfield 19 2-5-12 15:37 11 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 438]"
+  },
+  {
+    "id": "press-20121209-velez-sarsfield-champions-torneo-inicial-2012",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2012-12-09",
+    "effective": "2012-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20121209-velez-sarsfield-champions-torneo-inicial-2012",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Inicial_2012"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Inicial 2012: champion Vélez Sarsfield (9th title, coach Ricardo Gareca), runner-up Newell's Old Boys; confirmed one matchday early after a 2-0 win over Unión on 2 December 2012 (matchday 18); the closing date is printed as 9 December 2012 (used as the date). Qualified for the Copa Libertadores 2013. Top scorers Facundo Ferreyra (Vélez Sarsfield) and Ignacio Scocco (Newell's Old Boys), 13 goals each. Quilmes v Tigre was postponed to 13 February 2013 because Tigre played the Copa Sudamericana 2012 final. The page does not discuss relegation; Unión finished last (7 points). No deductions in the table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 13-2-4 31:12 41; 2. Newell's Old Boys 19 9-9-1 23:11 36; 3. Belgrano 19 10-6-3 22:13 36; 4. Lanús 19 10-4-5 23:10 34; 5. Racing Club 19 9-6-4 26:12 33; 6. Boca Juniors 19 9-6-4 25:20 33; 7. Arsenal 19 9-4-6 19:22 31; 8. River Plate 19 7-8-4 28:16 29; 9. Estudiantes (LP) 19 8-4-7 19:16 28; 10. Colón 19 6-8-5 26:24 26; 11. San Lorenzo 19 6-8-5 20:20 26; 12. All Boys 19 5-6-8 19:27 21; 13. Atlético de Rafaela 19 5-5-9 20:28 20; 14. Godoy Cruz 19 5-5-9 13:24 20; 15. Quilmes 19 3-10-6 16:23 19; 16. Argentinos Juniors 19 4-7-8 19:29 19; 17. San Martín (SJ) 19 4-5-10 21:27 17; 18. Independiente 19 3-8-8 16:24 17; 19. Tigre 19 1-10-8 16:27 13; 20. Unión 19 0-7-12 16:33 7 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 418]"
+  },
+  {
+    "id": "press-20130623-newell-s-old-boys-champions-torneo-final-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-06-23",
+    "effective": "2013-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20130623-newell-s-old-boys-champions-torneo-final-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Final_2013"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Final 2013: champion Newell's Old Boys (sixth title, clinched one matchday early), runner-up River Plate (35 points); the tournament ran from 8 February to 23 June 2013 (23 June used as the date; the day the title was decided is not printed). Newell's won the right to the championship final against the Torneo Inicial 2012 champion and a place in the Copa Libertadores 2014 (second phase). Top scorers Emmanuel Gigliotti (Colón) and Ignacio Scocco (Newell's Old Boys), 11 goals each. Independiente was relegated to the Primera B Nacional after 101 consecutive years in the top flight; the results section also marks San Martín (SJ) with the relegation icon. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. Newell's Old Boys 19 12-2-5 40:21 38; 2. River Plate 19 10-5-4 28:22 35; 3. Lanús 19 8-9-2 26:14 33; 4. San Lorenzo 19 8-8-3 26:16 32; 5. Quilmes 19 8-7-4 28:22 31; 6. Racing Club 19 8-5-6 24:17 29; 7. Godoy Cruz 19 7-8-4 23:16 29; 8. Arsenal 19 8-5-6 25:22 29; 9. San Martín (SJ) 19 7-5-7 31:28 26; 10. Belgrano 19 4-11-4 14:13 23; 11. Atlético de Rafaela 19 5-8-6 21:23 23; 12. Independiente 19 5-7-7 16:17 22; 13. Tigre 19 6-3-10 22:30 21; 14. Vélez Sarsfield 19 4-8-7 18:20 20; 15. Estudiantes (LP) 19 4-8-7 15:19 20; 16. All Boys 19 5-5-9 15:24 20; 17. Colón 19 5-5-9 20:30 20; 18. Argentinos Juniors 19 4-6-9 13:21 18; 19. Boca Juniors 19 3-9-7 13:29 18; 20. Unión 19 3-8-8 17:32 17 [checked in code; flags (kept as printed): sum GF 435 differs from sum GA 436]"
+  },
+  {
+    "id": "press-20131215-san-lorenzo-champions-torneo-inicial-2013",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2013-12-15",
+    "effective": "2013-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20131215-san-lorenzo-champions-torneo-inicial-2013",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Inicial_2013"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Inicial 2013: champion San Lorenzo (15th title, 12th of the professional era, coach Juan Antonio Pizzi), runner-up Lanús; the tournament closed on 15 December 2013 (the page does not say when the title was decided). Top scorer César Pereyra (Belgrano), 10 goals. The page does not mention relegation. Colón finished last with 6 points after a 6-point deduction imposed by FIFA; its match against Atlético de Rafaela was suspended after Colón did not show up and the tribunal later awarded Rafaela a 1-0 win (not reflected in the table as read). Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. San Lorenzo 19 9-6-4 29:17 33; 2. Lanús 19 8-7-4 32:18 31; 3. Vélez Sarsfield 19 8-7-4 24:16 31; 4. Newell's Old Boys 19 8-7-4 27:21 31; 5. Arsenal 19 7-9-3 22:19 30; 6. Belgrano 19 8-5-6 28:20 29; 7. Boca Juniors 19 8-5-6 25:24 29; 8. Atlético de Rafaela 19 8-5-6 25:25 29; 9. Estudiantes (LP) 19 6-9-4 16:14 27; 10. Rosario Central 19 7-5-7 22:24 26; 11. Gimnasia y Esgrima (LP) 19 6-8-5 21:24 26; 12. Tigre 19 7-4-8 20:21 25; 13. Argentinos Juniors 19 7-4-8 17:19 25; 14. Godoy Cruz 19 6-6-7 17:17 24; 15. Olimpo 19 6-5-8 19:25 23; 16. All Boys 19 5-7-7 19:19 22; 17. River Plate 19 5-6-8 12:14 21; 18. Quilmes 19 5-6-8 14:23 21; 19. Racing Club 19 4-4-11 12:24 16; 20. Colón 19 3-3-13 8:25 6 [checked in code; flags (kept as printed): Colón: 3W+D=12, printed points 6]"
+  },
+  {
+    "id": "press-20140519-river-plate-champions-torneo-final-2014",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2014-05-19",
+    "effective": "2014-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20140519-river-plate-champions-torneo-final-2014",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Final_2014"
+    ],
+    "notes": "R-291: Argentine Primera División, Torneo Final 2014: champion River Plate (36th title, coach Ramón Díaz, his seventh domestic title as a coach), runner-up Boca Juniors (32 points); the tournament closed on 19 May 2014 (the page does not say when River clinched the title). Qualified for the Copa Libertadores 2015 second stage. Top scorer Mauro Zárate (Vélez Sarsfield), 13 goals. All Boys and Argentinos Juniors are marked as relegated in the results section (matchdays 16 and 17); the page does not explain the mechanism. A Lanús v Tigre match was postponed at Lanús's request because of the Copa Libertadores 2014. No deductions in the final table. Final table, printed columns Pos, Equipo, Pts, PJ, PG, PE, PP, GF, GC, Dif (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 11-4-4 28:15 37; 2. Boca Juniors 19 9-5-5 25:15 32; 3. Estudiantes (LP) 19 8-8-3 20:11 32; 4. Godoy Cruz 19 9-5-5 23:18 32; 5. Gimnasia y Esgrima (LP) 19 9-4-6 24:19 31; 6. Vélez Sarsfield 19 9-3-7 34:26 30; 7. Colón 19 8-6-5 14:13 30; 8. Rosario Central 19 7-7-5 21:21 28; 9. Lanús 19 8-4-7 21:23 28; 10. Olimpo 19 7-6-6 19:16 27; 11. San Lorenzo 19 7-6-6 19:20 27; 12. Newell's Old Boys 19 6-7-6 22:18 25; 13. Tigre 19 5-9-5 14:14 24; 14. Quilmes 19 7-3-9 16:22 24; 15. Belgrano 19 3-11-5 17:21 20; 16. Atlético de Rafaela 19 4-8-7 22:28 20; 17. Arsenal 19 5-3-11 19:28 18; 18. Racing Club 19 4-5-10 19:24 17; 19. Argentinos Juniors 19 3-6-10 9:21 15; 20. All Boys 19 3-6-10 14:27 15 [checked in code; all rows W+D+L = played, points = 3W+D, sum GF = sum GA = 400]"
+  }
+]
