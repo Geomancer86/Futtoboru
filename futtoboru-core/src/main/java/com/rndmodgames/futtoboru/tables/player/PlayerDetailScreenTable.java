@@ -979,6 +979,8 @@ public class PlayerDetailScreenTable extends VisTable {
         addAttributeRow(mentalAttributesTable, "Perception", currentPlayer.getPerception());
         addAttributeRow(mentalAttributesTable, "Positioning", currentPlayer.getPositioning());
         addAttributeRow(mentalAttributesTable, "Teamwork", currentPlayer.getTeamwork());
+        // FUT-03 IQ-04: Football sense, the last mental row ("attr_football_iq")
+        addAttributeRow(mentalAttributesTable, "Football IQ", currentPlayer.getFootballIq());
         
         place(mentalAttributesTable);
     }
@@ -1063,8 +1065,8 @@ public class PlayerDetailScreenTable extends VisTable {
 
         // Change indicator (30-day tracking); U-20: small, coloured, nothing when it did not move; STARS-01: the
         // sign only unless "Show figures" is on
-        VisLabel changeLabel = Cards.changeLabel(Cards.changeShown(formatAttributeChange(attributeKey, currentValue),
-                figures));
+        String shown = Cards.changeShown(formatAttributeChange(attributeKey, currentValue), figures);
+        VisLabel changeLabel = Cards.changeLabel(Cards.footballIqChange(attributeKey, shown));
         table.add(changeLabel).left().width(UiTheme.size("col.mid"));
     }
     

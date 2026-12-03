@@ -133,7 +133,9 @@ public final class Perception {
             new Attr("punching", "Punching", Group.KEEPER, Player::getPunching),
             new Attr("hand_to_hand", "Hand to Hand", Group.KEEPER, Player::getHandToHand),
             new Attr("rushing_out", "Rushing Out", Group.KEEPER, Player::getRushingOut),
-            new Attr("area_positioning", "Area Positioning", Group.KEEPER, Player::getAreaPositioning));
+            new Attr("area_positioning", "Area Positioning", Group.KEEPER, Player::getAreaPositioning),
+            // FUT-03 IQ-04: appended last, so every earlier attribute keeps its named draw and its place
+            new Attr("footballIq", "Football IQ", Group.MENTAL, Player::getFootballIq));
 
     /** @return the attribute with this UI name ({@code "Long Shots"}), or null */
     public static Attr byName(String name) {

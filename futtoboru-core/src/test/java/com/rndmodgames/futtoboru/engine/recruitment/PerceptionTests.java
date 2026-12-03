@@ -97,7 +97,7 @@ class PerceptionTests extends BaseTest {
         for (Attr a : Perception.ATTRIBUTES) {
             assertEquals(9f, a.of(p), a.id());
         }
-        assertEquals(33, Perception.ATTRIBUTES.size());
+        assertEquals(34, Perception.ATTRIBUTES.size());
     }
 
     @Test

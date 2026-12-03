@@ -35,6 +35,7 @@ public record TrainingDrift(double share, double up, double down, List<String> p
         case "marking": return p.getMarking();
         case "tackling": return p.getTackling();
         case "dribbling": return p.getDribbling();
+        case "footballIq": return p.getFootballIq();
         default: return null;
         }
     }
@@ -62,6 +63,7 @@ public record TrainingDrift(double share, double up, double down, List<String> p
         case "marking": p.setMarking(v); break;
         case "tackling": p.setTackling(v); break;
         case "dribbling": p.setDribbling(v); break;
+        case "footballIq": p.setFootballIq(v); break;
         default: break;
         }
     }

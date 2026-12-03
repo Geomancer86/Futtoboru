@@ -7,9 +7,11 @@ import java.util.List;
 import java.util.Random;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.PlayerInjury;
+import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
@@ -105,7 +107,53 @@ public final class Ageing {
             double delta = mean + (r.nextDouble() - 0.5) * 0.4;
             TrainingDrift.set(p, name, (float) Math.max(MIN, Math.min(MAX, v + delta)));
         }
+        ageSense(p, age);
         return r.nextDouble() < retireChance(age, ContractTerms.ability(p), longInjured(p));
+    }
+
+    /** FUT-03 IQ-05: appearances that teach one point of Football sense (placeholder, D30) */
+    static final int APPEARANCES_PER_POINT = 40;
+
+    /**
+     * FUT-03 IQ-05: he learns the game: +1 Football sense for every 40 first-team appearances in the club's match logs
+     * (the points earned by the games of the year that ended, none for a free agent), capped at 23; no dice. Stateless:
+     * the total before this year's games and after them give the same count whenever it runs.
+     */
+    public static void learn(Club club, Player p, LocalDate day) {
+        Float v = p.getFootballIq();
+        Long id = ContractManager.idOf(p);
+        if (v == null || id == null || club == null || club.getId() == null || club.getPlayedMatches() == null) {
+            return;
+        }
+        LocalDate from = day.minusYears(1);
+        int total = 0;
+        int thisYear = 0;
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || m.getMatchDateTime() == null || !Boolean.TRUE.equals(m.getIsPlayed())) {
+                continue;
+            }
+            TeamSheet own = club.getId().equals(m.getHomeClubId()) ? m.getHomeSheet() : m.getAwaySheet();
+            if (own == null || !own.selectedIds().contains(id)) {
+                continue;
+            }
+            total++;
+            LocalDate d = m.getMatchDateTime().toLocalDate();
+            if (d.isAfter(from) && !d.isAfter(day)) {
+                thisYear++;
+            }
+        }
+        int gain = total / APPEARANCES_PER_POINT - (total - thisYear) / APPEARANCES_PER_POINT;
+        if (gain > 0) {
+            p.setFootballIq(Math.min(MAX, v + gain));
+        }
+    }
+
+    /** FUT-03 IQ-05: Football sense is left alone until 33, then falls at half the mental rate (no dice) */
+    public static void ageSense(Player p, int age) {
+        Float v = p.getFootballIq();
+        if (v != null && age >= 33) {
+            p.setFootballIq(Math.max(MIN, v + (float) (yearlyChange(age) / 2)));
+        }
     }
 
     /**
@@ -123,7 +171,11 @@ public final class Ageing {
         for (Club club : ContractManager.uniqueClubs(g)) {
             List<Player> men = new ArrayList<>(club.getPlayers());
             for (Player p : men) {
-                if (p != null && p.getPerson() != null && done.add(p) && age(g, season, day, p)) {
+                boolean first = p != null && p.getPerson() != null && done.add(p);
+                if (first) {
+                    learn(club, p, day);
+                }
+                if (first && age(g, season, day, p)) {
                     retire(g, club, p, season);
                     out.add(new Retirement(p, club, ContractTerms.age(p, day)));
                 }
