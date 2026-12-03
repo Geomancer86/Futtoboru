@@ -175,6 +175,9 @@ public final class Committee {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         int pence = committee != null && committee.getWageBandPence() != null ? committee.getWageBandPence()
                 : DEFAULT_BAND_PENCE;
+        if (com.rndmodgames.futtoboru.engine.grounds.GroundLeases.patronSays(club)) { // GRD-03a: a patron's say in signings
+            pence = (int) Math.round(pence * com.rndmodgames.futtoboru.engine.grounds.GroundLeases.SAY_BAND);
+        }
         return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 2, RoundingMode.HALF_UP);
     }
 
