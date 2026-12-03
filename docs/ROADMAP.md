@@ -114,7 +114,7 @@ Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (op
 - E-06 replace `MatchSimulator` internals; keep the 2D prototype as a future viewer
 
 **Phase 4 ECS slice status** (2026-11-28; slice ids from `docs/design/MATCH_ENGINE_ECS.md`; D20/D22/D33)
-- ✔ E-10..E-16, E-16b, E-17a (engine flag), E-17 (events + `MatchResult` stats), E-18 (crowd sections), E-19a/E-19b (per-tick cost), E-20/E-20b/E-20c (calibration to 4.45 goals; 4.47 over 528 matches, H/D/A 55-57/17-18/26-27 against 59/17/24), E-22 (engine version, input snapshot and per-match seed saved, closed by F-11; saveVersion stays 3), E-21a..g, E-21s; Settings "Match engine: Classic / New (beta)" (U-13). ENGINE_VERSION `ecs-0.10`.
+- ✔ E-10..E-16, E-16b, E-17a (engine flag), E-17 (events + `MatchResult` stats), E-18 (crowd sections), E-19a/E-19b (per-tick cost), E-20/E-20b/E-20c (calibration to 4.45 goals; 4.47 over 528 matches, H/D/A 55-57/17-18/26-27 against 59/17/24), E-22 (engine version, input snapshot and per-match seed saved, closed by F-11; saveVersion stays 3), E-21a..g, E-21s; Settings "Match engine: Classic / New (beta)" (U-13). ENGINE_VERSION `ecs-0.17`.
 - Open: E-19 a whole season inside its time budget on the producer's laptop · E-06 the engine becomes the default (D36-1: seven consecutive green daily verdicts, then the producer flips it; D33-8 amended) · RF-02/ORD-01 (D36-12) · whether the instant result stays as the off-screen path (D36-3, would amend D22-3).
 - The game still plays every match on the instant result unless the player picks "New (beta)" in Settings (D30 A2; the instant result was calibrated to the same bands by CAL-00). No new match-view features until E-06 (D36-4); viewer fixes allowed.
 
