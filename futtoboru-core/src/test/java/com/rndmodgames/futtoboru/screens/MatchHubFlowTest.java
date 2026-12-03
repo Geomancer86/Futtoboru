@@ -75,7 +75,8 @@ class MatchHubFlowTest {
 
     @BeforeAll
     static void setUp() throws IOException {
-        application = new Futtoboru();
+        // POST-01: a forced seed, so a frozen or waterlogged ground never postpones a match at random (tests that sweep seeds call setSeed)
+        application = new Futtoboru(1888L);
         HeadlessApplicationConfiguration config = new HeadlessApplicationConfiguration();
         config.updatesPerSecond = 30;
         new HeadlessApplication(application, config);

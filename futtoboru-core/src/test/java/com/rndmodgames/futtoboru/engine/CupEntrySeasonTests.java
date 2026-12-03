@@ -146,8 +146,10 @@ class CupEntrySeasonTests extends BaseTest {
             if (m.getRound() <= q) {
                 assertFalse(next.getExemptClubsIds().contains(m.getHomeClubId())
                         || next.getExemptClubsIds().contains(m.getAwayClubId()), "an exempt club in qualifying");
-                assertTrue(m.getMatchDateTime().isBefore(LocalDateTime.of(1890, 2, 1, 0, 0)),
-                        "a qualifying round before February: " + m.getMatchDateTime());
+                // POST-01: a tie put off by the ground is replayed later, so the round's own date is the one that counts
+                LocalDateTime due = m.getPostponedFrom() != null ? m.getPostponedFrom() : m.getMatchDateTime();
+                assertTrue(due.isBefore(LocalDateTime.of(1890, 2, 1, 0, 0)),
+                        "a qualifying round before February: " + due);
             }
         }
         assertEquals(q + 5, lastRound, q + " qualifying rounds and five proper rounds");

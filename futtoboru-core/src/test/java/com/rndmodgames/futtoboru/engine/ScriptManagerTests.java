@@ -35,7 +35,8 @@ public class ScriptManagerTests {
         config.updatesPerSecond = 30;
 
         // 
-        application = new Futtoboru();
+        // POST-01: a forced seed, so a frozen or waterlogged ground never postpones a match at random (tests that sweep seeds call setSeed)
+        application = new Futtoboru(1888L);
         
         // Initialize the Saved Game
         application.setCurrentGame(new SaveGame());
