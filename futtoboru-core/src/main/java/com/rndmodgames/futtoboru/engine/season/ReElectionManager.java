@@ -117,6 +117,14 @@ public class ReElectionManager {
     private java.util.function.BiConsumer<League, CompetitionEdition> secondDivisionFormed =
             this::formSecondDivision; // LG-1892d
 
+    /** LG-1892f: the First Division places the test matches decide for the season opening on a day (0: none). */
+    private BiFunction<League, LocalDate, Integer> testMatchPlaces = (l, d) -> 0;
+
+    /** LG-1892f: wired by the authority to {@link TestMatches#placesFor}: those places hold no re-election. */
+    public void setTestMatchPlaces(BiFunction<League, LocalDate, Integer> places) {
+        this.testMatchPlaces = places != null ? places : (l, d) -> 0;
+    }
+
     public ReElectionManager(Futtoboru game) {
         this.game = game;
     }
@@ -189,6 +197,11 @@ public class ReElectionManager {
         int retiring = covered ? Math.min(rule.getPlaces(), standings.size() - 1) : 0;
         // LG-14: the League's size for next season, read on its opening day (the era rule, not the real lists, D17)
         LocalDate nextOpening = AuthorityManager.nextSeasonStart(startYear + 1).toLocalDate();
+        // LG-1892f: the test matches decide the First Division's bottom places: no re-election for them (design §4 d)
+        Integer tested = testMatchPlaces.apply(league, nextOpening);
+        if (tested != null && tested > 0) {
+            retiring = 0;
+        }
         Integer size = sizes.apply(league, nextOpening);
         int extra = extraPlaces(standings.size(), size);
         // LG-1892b: a Second Division filled at the same meeting, and the Cup holder excused (era, default none)

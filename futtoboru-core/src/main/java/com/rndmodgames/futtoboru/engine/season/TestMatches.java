@@ -1,0 +1,681 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.function.BiFunction;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.TestMatchSeries;
+import com.rndmodgames.futtoboru.data.TestMatchTie;
+import com.rndmodgames.futtoboru.engine.AuthorityManager;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * LG-1892f: the test matches between the divisions (docs/design/LEAGUE_1892.md §4 (b)-(d); first played 22 April
+ * 1893). When the era gives the League {@code league.testMatchPairs} k &gt; 0 for the next season (default 0: nothing
+ * changes) and both divisions' tables are final, the First Division's n-k+1..n meet the Second's k..1 as 1893 paired
+ * them (16th v 1st, 15th v 2nd, 14th v 3rd), one match each on a neutral ground, the Saturday after both tables end.
+ * A draw is replayed at the same ground (the Thursday after, else the next day both clubs are free), at most
+ * {@link #MAX_REPLAYS} times; after that the First Division club keeps its place (D30: placeholder, no case in
+ * history). The winner plays in the First Division next season: a Second Division winner and its First Division
+ * loser change divisions through {@link Leagues#join} before either next season is made.
+ * <p>
+ * Until the ties are decided neither division's next season is generated and neither annual meeting is held; a
+ * meeting due before the last tie moves to the day after it. The tests replace the First Division's re-election
+ * ({@link #placesFor}: its bottom clubs do not retire); the Second's bottom clubs still seek re-election at its own
+ * meeting. The neutral ground is a League club's ground other than the two clubs' (D30: placeholder, "nearest to
+ * both" needs places the data does not hold yet), drawn from the game's seeded source. The same path for every club,
+ * AI and player alike (D31); the player's club in a tie gets the fixture letter with the reason (its table place),
+ * any replay and the outcome; everybody reads the ties and the results in the news.
+ */
+public final class TestMatches {
+
+    /** The era parameter: the pairs of clubs that meet (0: no test matches). */
+    public static final String PAIRS = "league.testMatchPairs";
+
+    public static final String MSG_FIXTURE = "TEST_MATCH_FIXTURE";
+    public static final String MSG_REPLAY = "TEST_MATCH_REPLAY";
+    public static final String MSG_OUTCOME = "TEST_MATCH_OUTCOME";
+    public static final String MSG_ARRANGED = "TEST_MATCHES_ARRANGED";
+    public static final String MSG_DECIDED = "TEST_MATCHES_DECIDED";
+
+    /** Replays of a drawn tie before the First Division club keeps its place (D30: placeholder). */
+    static final int MAX_REPLAYS = 2;
+    /** Weeks the first match may wait for a Saturday both clubs are free (then it is played anyway). */
+    private static final int MAX_WEEKS = 6;
+
+    private final Futtoboru app;
+    private BiFunction<League, LocalDate, Integer> pairs = TestMatches::pairsFromEra;
+
+    public TestMatches(Futtoboru app) {
+        this.app = app;
+    }
+
+    /** Tests: the pairs the era gives the League for the season that opens on a day (default: the era). */
+    public void setPairs(BiFunction<League, LocalDate, Integer> pairs) {
+        this.pairs = pairs != null ? pairs : (l, d) -> 0;
+    }
+
+    /** @return the era's {@code league.testMatchPairs} on a day, 0 when it says nothing */
+    static int pairsFromEra(League league, LocalDate day) {
+        if (day == null) {
+            return 0;
+        }
+        EraProfile.Resolved era = EraRules.at(day, Leagues.FOOTBALL_LEAGUE);
+        return era.has(PAIRS) ? Math.max(0, era.getInt(PAIRS)) : 0;
+    }
+
+    private SaveGame save() {
+        return app != null ? app.getCurrentGame() : null;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the rule
+
+    /**
+     * The pairs that play after the season starting in {@code year}: the era's word for the next season, when the
+     * Second Division played that season too; never more than half of either division. 0: no test matches.
+     */
+    public int pairsAfter(int year) {
+        SaveGame game = save();
+        League fl = Leagues.footballLeague(game);
+        League second = SecondDivision.of(game);
+        if (fl == null || second == null || second.isLapsed()) {
+            return 0;
+        }
+        CompetitionEdition first = edition(fl, year);
+        CompetitionEdition other = edition(second, year);
+        if (first == null || other == null) {
+            return 0;
+        }
+        Integer n = pairs.apply(fl, AuthorityManager.nextSeasonStart(year + 1).toLocalDate());
+        if (n == null || n <= 0) {
+            return 0;
+        }
+        return Math.max(0, Math.min(n, Math.min(size(first) / 2, size(other) / 2)));
+    }
+
+    /**
+     * The hook of {@link ReElectionManager#open}: the First Division's places the test matches decide for the season
+     * that opens on {@code nextOpening} (its bottom clubs then do not seek re-election); 0 for any other league.
+     */
+    public int placesFor(League league, LocalDate nextOpening) {
+        if (league == null || nextOpening == null || !Leagues.isFootballLeague(save(), league)) {
+            return 0;
+        }
+        return pairsAfter(nextOpening.getYear() - 1);
+    }
+
+    /**
+     * @return true while test matches stand between this division's finished season and its next one (not yet
+     *         arranged, or not yet decided): no next season, no annual meeting
+     */
+    public boolean blocks(League league) {
+        SaveGame game = save();
+        if (league == null || game == null) {
+            return false;
+        }
+        League fl = Leagues.footballLeague(game);
+        League second = SecondDivision.of(game);
+        if (league != fl && league != second) {
+            return false;
+        }
+        int year = finishedYear(fl, second);
+        if (year < 0 || pairsAfter(year) <= 0) {
+            return false;
+        }
+        TestMatchSeries series = edition(fl, year).getTestMatches();
+        return series == null || !series.isApplied();
+    }
+
+    /** @return the series after the season starting in {@code year}, or null */
+    public TestMatchSeries seriesOf(int year) {
+        League fl = Leagues.footballLeague(save());
+        CompetitionEdition e = edition(fl, year);
+        return e != null ? e.getTestMatches() : null;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the day
+
+    /**
+     * Called by the authority every day before the annual meetings: arranges the ties once both tables are final,
+     * then follows each tie (a draw is replayed), and once all are decided moves the clubs between the divisions.
+     */
+    public void daily(LocalDateTime now) {
+        SaveGame game = save();
+        if (game == null || now == null) {
+            return;
+        }
+        League fl = Leagues.footballLeague(game);
+        League second = SecondDivision.of(game);
+        int year = finishedYear(fl, second);
+        if (year < 0) {
+            return;
+        }
+        int n = pairsAfter(year);
+        if (n <= 0) {
+            return;
+        }
+        CompetitionEdition first = edition(fl, year);
+        CompetitionEdition other = edition(second, year);
+        TestMatchSeries series = first.getTestMatches();
+        if (series == null) {
+            if (first.getFinalStandings().isEmpty() || other.getFinalStandings().isEmpty()) {
+                return; // a table is still being played
+            }
+            series = arrange(game, fl, second, first, other, n, now);
+            first.setTestMatches(series);
+        }
+        if (series.isApplied()) {
+            return;
+        }
+        follow(game, fl, second, series, now);
+        if (series.allDecided()) {
+            apply(game, fl, second, series);
+        }
+        meetingsAfterTheLastTie(fl, second, series);
+    }
+
+    /** The ties from the two final tables: the First's n-k+1..n v the Second's k..1, all on one Saturday. */
+    TestMatchSeries arrange(SaveGame game, League fl, League second, CompetitionEdition first,
+            CompetitionEdition other, int n, LocalDateTime now) {
+        TestMatchSeries series = new TestMatchSeries(first.getStartDate() != null ? first.getStartDate().getYear()
+                : SeasonCalendar.startYearOf(now.toLocalDate()));
+        List<LeagueStandingRow> top = other.getFinalStandings();
+        List<LeagueStandingRow> bottom = first.getFinalStandings();
+        Set<Long> playing = new HashSet<>();
+        for (int i = 0; i < n; i++) {
+            LeagueStandingRow low = bottom.get(bottom.size() - 1 - i);
+            LeagueStandingRow high = top.get(i);
+            TestMatchTie tie = new TestMatchTie(low.getClubId(), place(low, bottom.size() - i), high.getClubId(),
+                    place(high, i + 1));
+            series.getTies().add(tie);
+            playing.add(low.getClubId());
+            playing.add(high.getClubId());
+        }
+        List<String> grounds = grounds(game, fl, second, playing);
+        LocalDate today = now.toLocalDate();
+        List<Match> made = new ArrayList<>();
+        for (TestMatchTie tie : series.getTies()) {
+            LocalDate day = firstSaturday(game, tie, today);
+            Match m = match(game, tie.getFirstClubId(), tie.getSecondClubId(), day);
+            Set<String> taken = new HashSet<>();
+            for (Match other2 : made) {
+                if (other2.getMatchDateTime().toLocalDate().equals(day) && other2.getVenue() != null) {
+                    taken.add(other2.getVenue());
+                }
+            }
+            tie.setVenue(venue(grounds, taken, m.getId()));
+            m.setVenue(tie.getVenue());
+            schedule(game, m);
+            tie.getMatchIds().add(m.getId());
+            made.add(m);
+            Log.info(Log.ENGINE_AUTHORITY, "TestMatches", "Test match: " + name(game, tie.getFirstClubId()) + " ("
+                    + tie.getFirstPlace() + ") v " + name(game, tie.getSecondClubId()) + " (" + tie.getSecondPlace()
+                    + ") on " + day + " at " + (tie.getVenue() != null ? tie.getVenue() : "the home ground"));
+        }
+        MessageManager messages = messages();
+        if (messages != null) {
+            messages.deliverMessage(arrangedLetter(game, fl, second, series, n));
+            Club own = game.getCurrentClub();
+            TestMatchTie mine = own != null ? series.tieOf(own.getId()) : null;
+            if (mine != null) {
+                messages.deliverMessage(fixtureLetter(game, fl, second, mine, own, n));
+            }
+        }
+        return series;
+    }
+
+    /** Each undecided tie: its latest match played decides it, or a draw is replayed (capped). */
+    void follow(SaveGame game, League fl, League second, TestMatchSeries series, LocalDateTime now) {
+        Club own = game.getCurrentClub();
+        MessageManager messages = messages();
+        for (TestMatchTie tie : series.getTies()) {
+            if (tie.isDecided()) {
+                continue;
+            }
+            Match last = find(game, tie, tie.lastMatchId());
+            if (last == null) {
+                Log.warn(Log.ENGINE_AUTHORITY, "TestMatches", "Test match " + tie.lastMatchId()
+                        + " not found: the First Division club keeps its place");
+                tie.setWinnerId(tie.getFirstClubId());
+                tie.setDecidedByCommittee(true);
+                continue;
+            }
+            if (!Boolean.TRUE.equals(last.getIsPlayed()) || last.getHomeGoals() == null || last.getAwayGoals() == null) {
+                continue;
+            }
+            int home = last.getHomeGoals();
+            int away = last.getAwayGoals();
+            if (home != away) {
+                tie.setWinnerId(home > away ? last.getHomeClubId() : last.getAwayClubId());
+            } else if (tie.replays() < MAX_REPLAYS) {
+                LocalDate day = replayDay(game, last, now.toLocalDate());
+                Match replay = match(game, last.getAwayClubId(), last.getHomeClubId(), day); // ends swapped, as a cup replay
+                replay.setVenue(last.getVenue()); // the neutral ground is kept
+                schedule(game, replay);
+                tie.getMatchIds().add(replay.getId());
+                Log.info(Log.ENGINE_AUTHORITY, "TestMatches", "Test match drawn " + home + "-" + away + ": replay on "
+                        + day);
+                if (messages != null) {
+                    messages.deliverMessage(replayLetter(game, last, replay, tie, own));
+                }
+            } else {
+                tie.setWinnerId(tie.getFirstClubId());
+                tie.setDecidedByCommittee(true);
+            }
+        }
+    }
+
+    /** Every tie decided: the Second Division winners and the First Division losers change divisions. */
+    void apply(SaveGame game, League fl, League second, TestMatchSeries series) {
+        for (TestMatchTie tie : series.getTies()) {
+            if (!tie.swaps()) {
+                continue;
+            }
+            Club up = game.getClubById(tie.getSecondClubId());
+            Club down = game.getClubById(tie.getFirstClubId());
+            if (up != null) {
+                Leagues.join(game, fl, up);
+            }
+            if (down != null) {
+                Leagues.join(game, second, down);
+            }
+            Log.info(Log.ENGINE_AUTHORITY, "TestMatches", (up != null ? up.getName() : tie.getSecondClubId())
+                    + " goes up to " + fl.getName() + ", " + (down != null ? down.getName() : tie.getFirstClubId())
+                    + " goes down to " + second.getName());
+        }
+        series.setApplied(true);
+        MessageManager messages = messages();
+        if (messages != null) {
+            messages.deliverMessage(decidedLetter(game, fl, second, series));
+            Club own = game.getCurrentClub();
+            TestMatchTie mine = own != null ? series.tieOf(own.getId()) : null;
+            if (mine != null) {
+                messages.deliverMessage(outcomeLetter(game, fl, second, series, mine, own));
+            }
+        }
+    }
+
+    /** A pending meeting of either division due on or before the last tie's day moves to the day after it. */
+    void meetingsAfterTheLastTie(League fl, League second, TestMatchSeries series) {
+        LocalDate last = lastTieDay(save(), series);
+        if (last == null || series.getYear() == null) {
+            return;
+        }
+        for (League league : new League[] { fl, second }) {
+            CompetitionEdition e = edition(league, series.getYear());
+            ReElection vote = e != null ? e.getReElection() : null;
+            if (vote != null && !vote.isHeld() && vote.getMeeting() != null
+                    && !vote.getMeeting().toLocalDate().isAfter(last)) {
+                vote.setMeeting(last.plusDays(1).atStartOfDay());
+                Log.info(Log.ENGINE_AUTHORITY, "TestMatches", league.getName() + "'s annual meeting moves to "
+                        + vote.getMeeting().toLocalDate() + ", after the last test match");
+            }
+        }
+    }
+
+    /** @return the day of the series' latest match (played or not), or null */
+    public static LocalDate lastTieDay(SaveGame game, TestMatchSeries series) {
+        LocalDate last = null;
+        if (game == null || series == null) {
+            return null;
+        }
+        for (TestMatchTie tie : series.getTies()) {
+            for (Long id : tie.getMatchIds()) {
+                Match m = find(game, tie, id);
+                if (m != null && m.getMatchDateTime() != null
+                        && (last == null || m.getMatchDateTime().toLocalDate().isAfter(last))) {
+                    last = m.getMatchDateTime().toLocalDate();
+                }
+            }
+        }
+        return last;
+    }
+
+    // ------------------------------------------------------------------------------------------------ days, grounds
+
+    /** The first Saturday after today both clubs are free (a later one when not, up to {@link #MAX_WEEKS}). */
+    static LocalDate firstSaturday(SaveGame game, TestMatchTie tie, LocalDate today) {
+        LocalDate d = today.plusDays(1);
+        while (d.getDayOfWeek() != DayOfWeek.SATURDAY) {
+            d = d.plusDays(1);
+        }
+        for (int week = 0; week < MAX_WEEKS; week++) {
+            LocalDate s = d.plusWeeks(week);
+            if (SeasonCalendar.isFree(game, tie.getFirstClubId(), s) && SeasonCalendar.isFree(game, tie.getSecondClubId(), s)) {
+                return s;
+            }
+        }
+        return d;
+    }
+
+    /** The replay: the Thursday after the drawn match, else the next day (not a Sunday) both clubs are free. */
+    static LocalDate replayDay(SaveGame game, Match drawn, LocalDate today) {
+        LocalDate base = drawn.getMatchDateTime() != null ? drawn.getMatchDateTime().toLocalDate() : today;
+        if (base.isBefore(today)) {
+            base = today;
+        }
+        LocalDate d = base.plusDays(1);
+        while (d.getDayOfWeek() != DayOfWeek.THURSDAY) {
+            d = d.plusDays(1);
+        }
+        for (int i = 0; i < 28; i++) {
+            LocalDate t = d.plusDays(i);
+            if (t.getDayOfWeek() != DayOfWeek.SUNDAY && SeasonCalendar.isFree(game, drawn.getHomeClubId(), t)
+                    && SeasonCalendar.isFree(game, drawn.getAwayClubId(), t)) {
+                return t;
+            }
+        }
+        return d;
+    }
+
+    /** The League's grounds (both divisions) other than the playing clubs', in table order of the clubs. */
+    static List<String> grounds(SaveGame game, League fl, League second, Set<Long> playing) {
+        List<String> out = new ArrayList<>();
+        for (League l : new League[] { fl, second }) {
+            if (l == null || l.getLeagueClubs() == null) {
+                continue;
+            }
+            for (Club c : l.getLeagueClubs()) {
+                Stadium s = c != null ? c.getStadium() : null;
+                if (s != null && s.getDataId() != null && !s.getDataId().isBlank() && !playing.contains(c.getId())
+                        && !out.contains(s.getDataId())) {
+                    out.add(s.getDataId());
+                }
+            }
+        }
+        // a ground shared with a playing club is not neutral
+        for (Long id : playing) {
+            Club c = game.getClubById(id);
+            if (c != null && c.getStadium() != null) {
+                out.remove(c.getStadium().getDataId());
+            }
+        }
+        return out;
+    }
+
+    /** A ground from the pool not taken that day, drawn from {@code fork("testmatch:venue:" + matchId)}; null if none. */
+    private String venue(List<String> grounds, Set<String> taken, Long matchId) {
+        List<String> pool = new ArrayList<>();
+        for (String g : grounds) {
+            if (!taken.contains(g)) {
+                pool.add(g);
+            }
+        }
+        if (pool.isEmpty()) {
+            pool.addAll(grounds);
+        }
+        if (pool.isEmpty()) {
+            return null;
+        }
+        RandomSource rng = (app != null ? app.random() : RandomSource.seeded(0L)).fork("testmatch:venue:" + matchId);
+        return pool.get(rng.nextInt(pool.size()));
+    }
+
+    /** A test match (cup type, no cup edition) at kick-off on the day; not yet in the clubs' lists. */
+    private static Match match(SaveGame game, Long home, Long away, LocalDate day) {
+        Match m = new Match();
+        m.setId(game.getIdAllocator().nextId());
+        m.setMatchType(Match.CUP_MATCH);
+        m.setTestMatch(true);
+        m.setHomeClubId(home);
+        m.setAwayClubId(away);
+        m.setMatchDateTime(day.atTime(SeasonCalendar.KICK_OFF));
+        m.setIsProposed(false);
+        m.setIsAccepted(true);
+        m.setIsPlayed(false);
+        return m;
+    }
+
+    private static void schedule(SaveGame game, Match m) {
+        for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
+            Club c = game.getClubById(id);
+            if (c != null) {
+                if (c.getScheduledMatches() == null) {
+                    c.setScheduledMatches(new ArrayList<>());
+                }
+                c.getScheduledMatches().add(m);
+            }
+        }
+    }
+
+    /** The tie's match by id, from either club's fixtures or results. */
+    static Match find(SaveGame game, TestMatchTie tie, Long matchId) {
+        if (game == null || matchId == null) {
+            return null;
+        }
+        for (Long clubId : new Long[] { tie.getFirstClubId(), tie.getSecondClubId() }) {
+            Club c = game.getClubById(clubId);
+            if (c == null) {
+                continue;
+            }
+            for (List<Match> list : List.of(nonNull(c.getScheduledMatches()), nonNull(c.getPlayedMatches()))) {
+                for (Match m : list) {
+                    if (m != null && matchId.equals(m.getId())) {
+                        return m;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    private static List<Match> nonNull(List<Match> l) {
+        return l != null ? l : List.of();
+    }
+
+    // ------------------------------------------------------------------------------------------------ seasons
+
+    /** @return the latest start year either division has a final table for, or -1 */
+    private static int finishedYear(League fl, League second) {
+        int year = -1;
+        for (League l : new League[] { fl, second }) {
+            if (l == null || l.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : l.getEditions()) {
+                if (e != null && e.getStartDate() != null && !e.getFinalStandings().isEmpty()) {
+                    year = Math.max(year, e.getStartDate().getYear());
+                }
+            }
+        }
+        return year;
+    }
+
+    static CompetitionEdition edition(League league, int year) {
+        if (league == null || league.getEditions() == null) {
+            return null;
+        }
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year
+                    && (DatabaseLoader.getInstance() == null || DatabaseLoader.getInstance().isPlayEdition(e))) {
+                return e;
+            }
+        }
+        return null;
+    }
+
+    private static int size(CompetitionEdition e) {
+        if (!e.getFinalStandings().isEmpty()) {
+            return e.getFinalStandings().size();
+        }
+        return e.getParticipantClubsIds() != null ? e.getParticipantClubsIds().size() : 0;
+    }
+
+    private static int place(LeagueStandingRow row, int fallback) {
+        return row.getPosition() != null ? row.getPosition() : fallback;
+    }
+
+    private MessageManager messages() {
+        return app != null && app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
+    }
+
+    // ------------------------------------------------------------------------------------------------ letters
+
+    private static String name(SaveGame game, Long id) {
+        Club c = id != null ? game.getClubById(id) : null;
+        return c != null ? c.getName() : String.valueOf(id);
+    }
+
+    /** The ground's name for a letter: the neutral ground's, else the First Division club's own. */
+    static String groundName(SaveGame game, TestMatchTie tie) {
+        Stadium s = null;
+        if (tie.getVenue() != null) {
+            s = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGroundByDataId(tie.getVenue()) : null;
+            if (s == null) {
+                for (Club c : game.getAllClubs()) {
+                    if (c != null && c.getStadium() != null && tie.getVenue().equals(c.getStadium().getDataId())) {
+                        s = c.getStadium();
+                        break;
+                    }
+                }
+            }
+        }
+        if (s == null) {
+            Club home = game.getClubById(tie.getFirstClubId());
+            s = home != null ? home.getStadium() : null;
+        }
+        return s != null && s.getName() != null ? s.getName() : LanguageModLoader.getValue("test_match_ground_unnamed");
+    }
+
+    private static String day(Match m) {
+        return GameFormat.weekdayDate(m.getMatchDateTime().toLocalDate());
+    }
+
+    private static String season(TestMatchSeries series) {
+        return Season.label(series.getYear() != null ? series.getYear() : 0);
+    }
+
+    Message arrangedLetter(SaveGame game, League fl, League second, TestMatchSeries series, int n) {
+        StringBuilder lines = new StringBuilder();
+        for (TestMatchTie tie : series.getTies()) {
+            Match m = find(game, tie, tie.getMatchIds().get(0));
+            lines.append("\n").append(LanguageModLoader.format("test_matches_tie_line", name(game, tie.getFirstClubId()),
+                    tie.getFirstPlace(), name(game, tie.getSecondClubId()), tie.getSecondPlace(),
+                    groundName(game, tie), m != null ? day(m) : ""));
+        }
+        return message(MSG_ARRANGED, MessagePriority.NORMAL,
+                LanguageModLoader.format("test_matches_arranged_title", season(series)),
+                LanguageModLoader.format("test_matches_arranged_text", n, fl.getName(), second.getName()) + "\n"
+                        + lines);
+    }
+
+    /** The player's club's fixture: the tie, the day and ground, and why (its table place). */
+    public static Message fixtureLetter(SaveGame game, League fl, League second, TestMatchTie tie, Club own, int n) {
+        Match m = find(game, tie, tie.getMatchIds().get(0));
+        boolean first = own.getId().equals(tie.getFirstClubId());
+        String opponent = name(game, first ? tie.getSecondClubId() : tie.getFirstClubId());
+        String text = LanguageModLoader.format("test_match_fixture_text", own.getName(), opponent,
+                groundName(game, tie), m != null ? day(m) : "")
+                + "\n\n" + LanguageModLoader.format(first ? "test_match_why_first" : "test_match_why_second",
+                        own.getName(), first ? tie.getFirstPlace() : tie.getSecondPlace(),
+                        (first ? fl : second).getName(), n, fl.getName(), second.getName())
+                + "\n\n" + LanguageModLoader.format(first ? "test_match_stakes_first" : "test_match_stakes_second",
+                        own.getName(), fl.getName(), second.getName());
+        Message letter = message(MSG_FIXTURE, MessagePriority.URGENT,
+                LanguageModLoader.format("test_match_fixture_title", own.getName(), opponent,
+                        m != null ? GameFormat.mediumDate(m.getMatchDateTime().toLocalDate()) : ""), text);
+        return letter;
+    }
+
+    private static Message replayLetter(SaveGame game, Match drawn, Match replay, TestMatchTie tie, Club own) {
+        String text = LanguageModLoader.format("test_match_replay_text", name(game, drawn.getHomeClubId()),
+                drawn.getHomeGoals(), drawn.getAwayGoals(), name(game, drawn.getAwayClubId()), day(replay),
+                groundName(game, tie));
+        boolean mine = own != null && tie.involves(own.getId());
+        Message letter = message(MSG_REPLAY, mine ? MessagePriority.URGENT : MessagePriority.NORMAL,
+                LanguageModLoader.format("test_match_replay_title", name(game, replay.getHomeClubId()),
+                        name(game, replay.getAwayClubId()), GameFormat.mediumDate(replay.getMatchDateTime().toLocalDate())),
+                text);
+        return letter;
+    }
+
+    private static String scores(SaveGame game, TestMatchTie tie) {
+        List<String> out = new ArrayList<>();
+        for (Long id : tie.getMatchIds()) {
+            Match m = find(game, tie, id);
+            if (m != null && m.getHomeGoals() != null && m.getAwayGoals() != null) {
+                out.add(LanguageModLoader.format("test_matches_score", name(game, m.getHomeClubId()), m.getHomeGoals(),
+                        m.getAwayGoals(), name(game, m.getAwayClubId())));
+            }
+        }
+        return String.join("; ", out);
+    }
+
+    private static String meaning(SaveGame game, League fl, League second, TestMatchTie tie) {
+        if (tie.isDecidedByCommittee()) {
+            return LanguageModLoader.format("test_matches_line_committee", name(game, tie.getFirstClubId()),
+                    fl.getName());
+        }
+        if (tie.swaps()) {
+            return LanguageModLoader.format("test_matches_line_up", name(game, tie.getSecondClubId()), fl.getName(),
+                    name(game, tie.getFirstClubId()), second.getName());
+        }
+        return LanguageModLoader.format("test_matches_line_stays", name(game, tie.getFirstClubId()), fl.getName(),
+                name(game, tie.getSecondClubId()), second.getName());
+    }
+
+    Message decidedLetter(SaveGame game, League fl, League second, TestMatchSeries series) {
+        StringBuilder lines = new StringBuilder();
+        for (TestMatchTie tie : series.getTies()) {
+            lines.append("\n").append(scores(game, tie)).append(": ").append(meaning(game, fl, second, tie));
+        }
+        return message(MSG_DECIDED, MessagePriority.NORMAL,
+                LanguageModLoader.format("test_matches_decided_title", season(series)),
+                LanguageModLoader.format("test_matches_decided_text", fl.getName(), second.getName()) + "\n" + lines);
+    }
+
+    private static Message outcomeLetter(SaveGame game, League fl, League second, TestMatchSeries series,
+            TestMatchTie tie, Club own) {
+        boolean won = own.getId().equals(tie.getWinnerId());
+        boolean first = own.getId().equals(tie.getFirstClubId());
+        String key = first ? (won ? "test_match_outcome_first_won" : "test_match_outcome_first_lost")
+                : (won ? "test_match_outcome_second_won" : "test_match_outcome_second_lost");
+        String text = scores(game, tie) + "\n\n" + LanguageModLoader.format(key, own.getName(), fl.getName(),
+                second.getName());
+        if (tie.isDecidedByCommittee()) {
+            text += "\n\n" + LanguageModLoader.format("test_match_outcome_committee", MAX_REPLAYS);
+        }
+        Message letter = message(MSG_OUTCOME, MessagePriority.URGENT,
+                LanguageModLoader.format(won ? "test_match_outcome_title_won" : "test_match_outcome_title_lost",
+                        own.getName(), season(series)), text);
+        return letter;
+    }
+
+    private static Message message(String type, MessagePriority priority, String title, String text) {
+        Message m = new Message();
+        m.setCategory(MessageCategory.AUTHORITY);
+        m.setMessageType(type);
+        m.setPriority(priority);
+        m.setTitle(title);
+        m.setPlainTextMessage(text);
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+}

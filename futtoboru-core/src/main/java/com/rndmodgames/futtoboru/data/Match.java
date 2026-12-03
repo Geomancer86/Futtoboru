@@ -120,6 +120,12 @@ public class Match implements Serializable {
     private String eventLog;
 
     /**
+     * LG-1892f: a test match between the First Division's bottom clubs and the Second's top clubs (engine/season/
+     * TestMatches): a one-off tie (cup type, no cup edition) on a neutral ground. Null in older saves and other matches.
+     */
+    private Boolean testMatch;
+
+    /**
      * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
      * an unplayed match or an older save.
      */
@@ -603,6 +609,19 @@ public class Match implements Serializable {
 
     public void setGuarantee(java.math.BigDecimal guarantee) {
         this.guarantee = guarantee;
+    }
+
+    /** @return true for a test match between the divisions (LG-1892f) */
+    public boolean isTestMatch() {
+        return Boolean.TRUE.equals(testMatch);
+    }
+
+    public Boolean getTestMatch() {
+        return testMatch;
+    }
+
+    public void setTestMatch(Boolean testMatch) {
+        this.testMatch = testMatch;
     }
 
     /** E-17: the match's events in their compact saved form, null when none (instant engine, older save). */
