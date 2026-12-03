@@ -29,6 +29,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | STARS-FIX: D31: D46RecruitmentStarsTest.theCommitteeScreenShowsTheSupportersStarsAndFitsInEveryMode red on develop | WORKSTATION | `ws/STARS-FIX` | 2026-12-03 |
 | ENG-MEN1: FUT-03 wave 'Between men' part 1 (result-changing, serial): B-03 pass safety race + weight, B-05 close control, B-04 tackle + B-16 trips/pushes/handball | WORKSTATION | `ws/ENG-MEN1` | 2026-12-03 |
 | CAL-MEN1: FUT-03 CAL pass for Between men part 1 (ecs-0.27): fouls 82->band, passes, H/D/A back in band via data knobs | WORKSTATION | `ws/CAL-MEN1` | 2026-12-03 |
+| ENG-MEN2: FUT-03 wave 'Between men' part 2 (result-changing, serial): B-07 steering layer, B-14 wire the 21 unread ratings + real condition (D-T3), A-07 one shared ball ranking per side | WORKSTATION | `ws/ENG-MEN2` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
