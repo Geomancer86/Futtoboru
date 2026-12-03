@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.engine.inbox.DeskPreset;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -119,6 +120,8 @@ public class NewCareerScreen implements Screen {
     // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
     private ShellChoice presetChoice;
     private Label presetWhy;
+    // DESK-PRESET: the desk preset dial of the Your start step and its why line
+    private Label deskWhy;
     /** E06-FLIP: the one-line why of the picked match engine mode */
     private Label engineWhy;
     private ShellChoice inflationChoice;
@@ -603,6 +606,14 @@ public class NewCareerScreen implements Screen {
         showPreset();
     }
 
+    /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
+    void pickDesk(int index) {
+        choices.deskPreset(DeskPreset.values()[index]);
+        if (deskWhy != null) {
+            deskWhy.setText(text(choices.deskPreset().whyKey()));
+        }
+    }
+
     /** SET-PRESET: the inflation row changed by hand: the dial turns to Custom */
     void pickInflation(int index) {
         Inflation.select(Inflation.MODES[index]);
@@ -733,6 +744,22 @@ public class NewCareerScreen implements Screen {
             hint.setWrap(true);
             shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
         }
+
+        // DESK-PRESET (D57 Q-G2): who answers which desk from the first day; any desk can be taken back later
+        content.add(caption("newcareer_desk")).padBottom(UiTheme.space("xs")).row();
+        DeskPreset[] desks = DeskPreset.values();
+        String[] deskLabels = new String[desks.length];
+        for (int i = 0; i < desks.length; i++) {
+            deskLabels[i] = text(desks[i].labelKey());
+        }
+        ShellChoice deskChoice = skin.segmented(deskLabels, choices.deskPreset().ordinal(), this::pickDesk);
+        deskChoice.setName("desk-dial");
+        content.add(deskChoice).left().row();
+        deskWhy = new Label(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
+        deskWhy.setName("desk-why");
+        deskWhy.setWrap(true);
+        shareWidth(content.add(deskWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("md")).row();
 
         List<Country> selected = choices.countries();
         if (selected.size() > 1) {
