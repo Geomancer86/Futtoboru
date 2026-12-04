@@ -656,16 +656,16 @@
       "tommy-morrison-1865",
       "dick-pegg-1865",
       "sandy-robertson-1865",
-      "thomas-robertson-1865-2",
       "alf-schofield-1865-2",
       "joseph-schofield-1865",
       "harry-wilkinson-1865",
       "henry-small-1865",
       "john-christie-1865-2",
       "tommy-arkesden-1878",
-      "john-willie-sutcliffe-1868-newton-heath"
+      "john-willie-sutcliffe-1868-newton-heath",
+      "tom-robertson-1865"
     ],
-    "notes": "R-82: Manchester United (club id newton-heath, renamed 24 April 1902): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain not stated). Mangnall is the page's manager line. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season R-524: men placed at newton-heath in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q3182547, https://www.wikidata.org/wiki/Q3439401, https://www.wikidata.org/wiki/Q5728410, https://www.wikidata.org/wiki/Q6226038, https://www.wikidata.org/wiki/Q7819183)",
+    "notes": "R-82: Manchester United (club id newton-heath, renamed 24 April 1902): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain not stated). Mangnall is the page's manager line. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season R-524: men placed at newton-heath in 1903-04 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q3182547, https://www.wikidata.org/wiki/Q3439401, https://www.wikidata.org/wiki/Q5728410, https://www.wikidata.org/wiki/Q6226038, https://www.wikidata.org/wiki/Q7819183) R-754: Tommy Robertson (b. 1876-10-17; Manchester United 1903 on his own page) re-pointed from thomas-robertson-1865-2, who is the Southampton full-back Tom Robertson (b. 1877, Southampton 1902-04). Sources: https://en.wikipedia.org/wiki/Tommy_Robertson",
     "ground": "bank-street-clayton"
   },
   {

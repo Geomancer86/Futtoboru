@@ -359,7 +359,6 @@
       "johnny-walker-1865",
       "george-allan-1865",
       "hugh-morgan-1865",
-      "thomas-robertson-1865-2",
       "jack-cox-1865",
       "fred-geary-1868",
       "archie-goldie-1865",
@@ -369,9 +368,10 @@
       "general-stevenson-1865",
       "harry-storer-1865",
       "tom-wilkie-1865-2",
-      "charlie-wilson-1865"
+      "charlie-wilson-1865",
+      "tom-robertson-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Liverpool in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-69: 1898-99 Liverpool squad table (First Division, 2nd on 43 points, manager Tom Watson; the fold unions it with the R-50 and R-61 entries). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-raisbeck-1865, andrew-mccowie-1865, archie-goldie-1865, bill-goldie-1865, bill-perkins-1865, billy-dunlop-1865-2, bobby-marshall-1865, charlie-wilson-1865, fred-geary-1865, george-allan-1865, harry-storer-1865, hugh-morgan-1865, jack-cox-1865, john-walker-1865-4, matt-mcqueen-1865, rab-howell-1865, thomas-cleghorn-1865-2, thomas-robertson-1865-2, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season",
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Liverpool in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189904171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-69: 1898-99 Liverpool squad table (First Division, 2nd on 43 points, manager Tom Watson; the fold unions it with the R-50 and R-61 entries). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): alex-raisbeck-1865, andrew-mccowie-1865, archie-goldie-1865, bill-goldie-1865, bill-perkins-1865, billy-dunlop-1865-2, bobby-marshall-1865, charlie-wilson-1865, fred-geary-1865, george-allan-1865, harry-storer-1865, hugh-morgan-1865, jack-cox-1865, john-walker-1865-4, matt-mcqueen-1865, rab-howell-1865, thomas-cleghorn-1865-2, thomas-robertson-1865-2, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season R-754: Tommy Robertson (b. 1876-10-17, outside left; Liverpool 1898-1902 on his own page) re-pointed from thomas-robertson-1865-2, who is the Stoke full-back Tom Robertson (b. 1877). Sources: https://en.wikipedia.org/wiki/Tommy_Robertson",
     "ground": "anfield"
   },
   {

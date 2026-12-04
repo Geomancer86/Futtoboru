@@ -28,3 +28,15 @@ Defender / midfielder only or other group: Bartlett (both ids), Burton, Wilkes, 
 
 ## Where I stopped
 About 325 of the 388 own-article men are unread (about 60 articles read) (rebuild the list by script: staged 1905-06 men with no positions_*.json row, own article among sources). Read so far, roughly in order: Liverpool, Preston, Sheffield Wednesday, Newcastle, Aston Villa, Blackburn, Bolton, Everton, part of Arsenal and Sheffield United. Not started: Derby, Sunderland, Bury, Middlesbrough, Leeds City, Nottingham Forest, Wolves, Burnley, West Brom, Bristol City, Chelsea/Blackpool/Hull/Stockport article men, Stoke article men, and the other 17 clubs. No site was dead (Wikipedia raw only; no Wikidata).
+
+## Fold (R-754, 2026-12-04)
+- `incoming/R-754/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-754.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1898-99/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1903-04/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1897-98/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)

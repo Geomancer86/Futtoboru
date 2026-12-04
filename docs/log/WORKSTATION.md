@@ -1320,3 +1320,4 @@
 - 2026-12-04 · MERGE (research) · R-748 @ 0780d260 · 17 positions, 1898-99 54.4% (validate 0 errors); branch deleted (D49). CLAIM R-750, R-751.
 - 2026-12-04 · MERGE (research) · R-749 + R-750 @ 1fac7c6f + R-751 @ 83ba207a · 1925-26 positions 28.5%, 1919-20 26.2%, 1898-99 62.6% (L1 passed; 10 merges) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-752..R-754.
 - 2026-12-04 · MERGE (research) · R-752 + R-753 @ 36ca3f0d · 1925-26 positions 31.2%, 1919-20 31.8% (validate 0 errors); branches deleted (D49). CLAIM R-755, R-756.
+- 2026-12-04 · MERGE (research) · R-754 @ fef5d636 · Robertson split fixed (3 squad entries repointed); 192 positions, 1905-06 ~30% (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-757.
