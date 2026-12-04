@@ -1870,6 +1870,73 @@ TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-
 TACTIC_SOURCE_TAGS = ("H", "M", "L")
 
 
+def check_tactics_identities(data, where: str, rep: Report, refs: list, options: dict | None):
+    """TAC-11 (Tactics Core 5.6): tactics/identities.json, each club's starting way of playing. One entry per club
+    (a club ref); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
+    shape, steps or source: the game takes them from the club's eleven; an optional `note`). Same reading as
+    ClubIdentities.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "clubs"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    steps = {}
+    for s in (options or {}).get("settings") or []:
+        if isinstance(s, dict) and isinstance(s.get("id"), str):
+            steps[s["id"]] = {p.get("id") for p in s.get("steps") or [] if isinstance(p, dict)}
+    clubs = data.get("clubs")
+    if not isinstance(clubs, list) or not clubs:
+        rep.error(where, "`clubs` must be a non-empty list")
+        return
+    seen = set()
+    for i, c in enumerate(clubs):
+        w = f"{where}.clubs[{i}]"
+        if not isinstance(c, dict) or not isinstance(c.get("club"), str):
+            rep.error(w, "an entry needs a `club` id")
+            continue
+        w = f"{w} `{c['club']}`"
+        refs.append(("club", c["club"], w))
+        if c["club"] in seen:
+            rep.error(w, "club listed twice")
+        seen.add(c["club"])
+        for k in c:
+            if k not in ("club", "basis", "name", "shape", "settings", "source", "note"):
+                rep.error(w, f"unknown field `{k}`")
+        basis = c.get("basis")
+        if basis == "derived":
+            for k in ("shape", "settings", "source"):
+                if k in c:
+                    rep.error(w, f"a derived identity has no `{k}` (the eleven decide)")
+            continue
+        if basis != "sourced":
+            rep.error(w, "`basis` must be sourced or derived")
+            continue
+        if c.get("shape") not in TACTIC_SHAPES:
+            rep.error(w, f"`shape` must be one of {TACTIC_SHAPES}")
+        src = c.get("source")
+        if not isinstance(src, dict) or src.get("tag") not in TACTIC_SOURCE_TAGS \
+                or not isinstance(src.get("ref"), str) or not src["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}")
+        if c.get("name") is not None and not isinstance(c.get("name"), str):
+            rep.error(w, "`name` must be a text")
+        settings = c.get("settings")
+        if not isinstance(settings, dict) or not settings:
+            rep.error(w, "`settings` must name at least one catalogue step")
+            continue
+        for sid, step in settings.items():
+            if sid == "shape":
+                rep.error(w, "the shape goes in `shape`, not in `settings`")
+            elif options is not None and sid not in steps:
+                rep.error(w, f"unknown setting `{sid}` (tactics/options.json)")
+            elif options is not None and step not in steps[sid]:
+                rep.error(w, f"`{sid}`: unknown step `{step}`")
+
+
 def tactic_era_seasons(root: Path | None):
     """TAC-13: era event id -> the season start year its `effective` date falls in (July onwards: that year), read from
     the core pack's era/events.json; None when the file is not there."""
@@ -2681,6 +2748,10 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
             if parts[0] == "tactics":
                 if f == "tactics/options.json":
                     check_tactics_options(data, where, rep, root)
+                elif f == "tactics/identities.json":
+                    options = pdir / "tactics" / "options.json"
+                    opts = json.loads(options.read_text(encoding="utf-8")) if options.exists() else None
+                    check_tactics_identities(data, where, rep, refs, opts)
                 elif f == "tactics/presets.json":
                     options_file = pdir / "tactics" / "options.json"
                     options = None
@@ -2691,7 +2762,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                             options = None
                     check_tactics_presets(data, where, rep, options, root)
                 else:
-                    rep.error(where, "unknown tactics file (options.json, presets.json)")
+                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json)")
                 continue
             if parts[0] == "engine":
                 if f == "engine/ticks.json":

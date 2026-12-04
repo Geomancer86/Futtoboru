@@ -227,6 +227,13 @@ final class MatchEngineCalibration {
             }
         }
         prepare.accept(clubs.values());
+        // TAC-11: every club plays its identity, as the AI clubs of a new game do (sourced, or from the eleven)
+        if (IDENTITIES) {
+            for (Club c : clubs.values()) {
+                com.rndmodgames.futtoboru.engine.team.AiTactics.ensure(c, pairings.get(0).date().atStartOfDay(),
+                        com.rndmodgames.futtoboru.engine.tactics.ClubIdentities.loadDefault());
+            }
+        }
         InjuryRules rules = InjuryRules.current();
         if (season) {
             return playSeasons(engine, repeats, pairings, clubs, root, rules);
@@ -239,8 +246,11 @@ final class MatchEngineCalibration {
                 Club away = clubs.get(p.away());
                 String key = "cal:" + rep + ":" + p.date() + ":" + p.home() + "-" + p.away();
                 // CAL-01: the sheet an AI club picks for each match (TeamSheets.aiPick: best eleven on seeded form)
-                TeamSheet homeSheet = pick(home, root.fork("teamsheet:" + key + ":" + home.getId()));
-                TeamSheet awaySheet = pick(away, root.fork("teamsheet:" + key + ":" + away.getId()));
+                // TAC-11: an AI club's identity, shape for its men and a counter to the other side (AiTactics)
+                TeamSheet homeSheet = pick(home, away, p.date().atTime(15, 30),
+                        root.fork("teamsheet:" + key + ":" + home.getId()));
+                TeamSheet awaySheet = pick(away, home, p.date().atTime(15, 30),
+                        root.fork("teamsheet:" + key + ":" + away.getId()));
                 MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
                 RandomSource hurt = root.fork("injuries:" + key);
                 fixtures.add(new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false,
@@ -292,8 +302,10 @@ final class MatchEngineCalibration {
         Club home = clubs.get(p.home());
         Club away = clubs.get(p.away());
         String key = "cal:" + rep + ":" + p.date() + ":" + p.home() + "-" + p.away();
-        TeamSheet homeSheet = pick(home, root.fork("teamsheet:" + key + ":" + home.getId()));
-        TeamSheet awaySheet = pick(away, root.fork("teamsheet:" + key + ":" + away.getId()));
+        TeamSheet homeSheet = pick(home, away, p.date().atTime(15, 30),
+                root.fork("teamsheet:" + key + ":" + home.getId()));
+        TeamSheet awaySheet = pick(away, home, p.date().atTime(15, 30),
+                root.fork("teamsheet:" + key + ":" + away.getId()));
         MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
         RandomSource hurt = root.fork("injuries:" + key);
         return new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false, homeSheet, awaySheet,
@@ -347,9 +359,16 @@ final class MatchEngineCalibration {
         return new Played(scores, strongerWins, decided);
     }
 
-    private static TeamSheet pick(Club club, RandomSource rng) {
+    /** TAC-11: false plays the committee's old rule for every club (the before-TAC-11 numbers). */
+    static final boolean IDENTITIES = !Boolean.getBoolean("futtoboru.cal.noIdentities");
+
+    private static TeamSheet pick(Club club, Club opponent, java.time.LocalDateTime kickOff, RandomSource rng) {
         List<Player> fit = TeamSheets.available(club);
-        return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
+        java.util.Map<Long, Double> form = TeamSelector.form(fit, rng);
+        com.rndmodgames.futtoboru.engine.team.AiTactics.Choice choice = IDENTITIES
+                ? com.rndmodgames.futtoboru.engine.team.AiTactics.choose(null, club, opponent, kickOff, fit, form, rng)
+                : null;
+        return choice != null ? choice.sheet() : TeamSelector.bestSheet(club.getId(), fit, form);
     }
 
     private static double strength(TeamSheet sheet, Club club) {
