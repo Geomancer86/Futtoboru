@@ -183971,5 +183971,73 @@
     "old": "East of Scotland Shield final 1892-93: Heart of Midlothian beat St Bernard's, 3-1 (Heart of Midlothian). Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue.",
     "new": "East of Scotland Shield final 1892-93: Heart of Midlothian beat St Bernard's, 3-1 (Heart of Midlothian). Crowd not printed.  Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. The Wikipedia page prints no date or venue. Match date: 1893-02-25 (Hearts 1892-93 season page: 25 February 1893, Hearts 3-1 St Bernard's at Tynecastle Park.)",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "hfc-haarlem",
+    "field": "notes",
+    "old": "Founding date conflict: en Wikipedia HFC Haarlem page 1 Oct 1889; Pim Mulier page dates the club 1879 (Mulier co-founder) while historians Luitzen and Zonneveld argue Dec 1882 without Mulier. 1889 used. Unofficial 1889-90 champion (proclaimed by H.E.P. Coops of Nederlandsche Sport; 11 points, ahead of RAP 10, HVV 9; RSSSF https://www.rsssf.org/tablesn/ned1890.html); later lists count it as champion 1889-90, 1892-93, 1894-95. Early ground not sourced.",
+    "new": "Founding date conflict: en Wikipedia HFC Haarlem page 1 Oct 1889; Pim Mulier page dates the club 1879 (Mulier co-founder) while historians Luitzen and Zonneveld argue Dec 1882 without Mulier. 1889 used. Unofficial 1889-90 champion (proclaimed by H.E.P. Coops of Nederlandsche Sport; 11 points, ahead of RAP 10, HVV 9; RSSSF https://www.rsssf.org/tablesn/ned1890.html); later lists count it as champion 1889-90, 1892-93, 1894-95. Early ground not sourced. R-449: the nl Wikipedia pages Koninklijke_HFC and HFC_Haarlem print the two as separate clubs (\"Niet te verwarren met\"). nl HFC_Haarlem: founded 1 October 1889, names Haarlem (1955-1980), FC Haarlem (from the 1980-81 season), HFC Haarlem (from 1992-93, to 2010). nl Koninklijke_HFC lists the Dutch titles 1890, 1893 and 1895 (seasons 1889-90, 1892-93, 1894-95, \"officieus\") under Koninklijke HFC, so the unofficial 1889-90, 1892-93 and 1894-95 champion claims above belong to koninklijke-hfc, not here. Whether the \"HFC Haarlem\" row of the 1897-98 Eerste Klasse West table is koninklijke-hfc is not decided by either page (the nl Koninklijke page calls HFC its short form): left as staged.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/HFC_Haarlem",
+      "https://nl.wikipedia.org/wiki/Koninklijke_HFC"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "koninklijke-hfc",
+    "field": "notes",
+    "old": "R-403: Haarlem; founded 15 September 1879 by Pim Mulier as a rugby club (HFC), switched to association football in 1883, called Koninklijk (Royal) from 1959; the page calls it the oldest existing club in Dutch football. Distinct from the staged professional club hfc-haarlem (the page says it is not to be confused with HFC Haarlem). Ground Spanjaardslaan, Haarlem, since 1899 (earlier De Koekamp; capacity 1,000; coordinates printed 52.363806 N, 4.622889 E). Three unofficial national titles 1889-90, 1892-93 and 1894-95 and the KNVB Cup in 1904, 1913 and 1915; the list of Dutch football champions links both the labels Koninklijke HFC and HFC (1889-90, 1892-93, 1894-95) to this article. Hosted two Netherlands internationals, both against Belgium. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "new": "R-403: Haarlem; founded 15 September 1879 by Pim Mulier as a rugby club (HFC), switched to association football in 1883, called Koninklijk (Royal) from 1959; the page calls it the oldest existing club in Dutch football. Distinct from the staged professional club hfc-haarlem (the page says it is not to be confused with HFC Haarlem). Ground Spanjaardslaan, Haarlem, since 1899 (earlier De Koekamp; capacity 1,000; coordinates printed 52.363806 N, 4.622889 E). Three unofficial national titles 1889-90, 1892-93 and 1894-95 and the KNVB Cup in 1904, 1913 and 1915; the list of Dutch football champions links both the labels Koninklijke HFC and HFC (1889-90, 1892-93, 1894-95) to this article. Hosted two Netherlands internationals, both against Belgium. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed. R-449 (nl Wikipedia Koninklijke_HFC): founding date disputed: infobox 15 September 1879; Jan Luitzen and Wim Zonneveld consider 17 December 1882 most likely; the Sportalmanak of 1890 gives 1 September 1881. Football was first a section of the cricket club Rood en Wit for one to two years; the cricket club Rood en Zwart (spring 1881) became the football club Haarlemsche Football Club in December 1882. Koninklijk predicate 1959 (80th anniversary). Titles 1890, 1893, 1895 and the Holdert statue 1894, as printed; full name Koninklijke Haarlemsche Football Club.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Koninklijke_HFC"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "go-ahead-wageningen",
+    "field": "founded",
+    "old": null,
+    "new": 1886,
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Go_Ahead_Wageningen"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "go-ahead-wageningen",
+    "field": "notes",
+    "old": "Printed as Go Ahead Wageningen in the Eerste Klasse West 1893-94 to 1895-96 (marked not participating after 1895-96) and the Eerste Klasse East 1897-98 (2nd of 3). Not the staged go-ahead-deventer (founded 1902): the tables name Wageningen. Founding not found (en Wikipedia page Go_Ahead_Wageningen is 404).",
+    "new": "Printed as Go Ahead Wageningen in the Eerste Klasse West 1893-94 to 1895-96 (marked not participating after 1895-96) and the Eerste Klasse East 1897-98 (2nd of 3). Not the staged go-ahead-deventer (founded 1902): the tables name Wageningen. Founding not found (en Wikipedia page Go_Ahead_Wageningen is 404). R-449 (nl Wikipedia Go_Ahead_Wageningen, the page of the GVC club): Go Ahead founded 4 December 1886; Victoria (page lead: 1889; history: Victoria youth separated from Go Ahead in 1893); the two merged on 14 September 1903 into GVC (Go-Ahead Victoria Combination), still active in 2021-22. The page does not link GVC to the league tables; the staged tables name Go Ahead Wageningen only.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Go_Ahead_Wageningen"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "victoria-wageningen",
+    "field": "notes",
+    "old": "Minimal record: East division champion in 1899-1900, 1900-01 and 1901-02, and the beaten finalist against HVV in each of those play-offs. Founding year and ground not read.",
+    "new": "Minimal record: East division champion in 1899-1900, 1900-01 and 1901-02, and the beaten finalist against HVV in each of those play-offs. Founding year and ground not read. R-449 (nl Wikipedia Go_Ahead_Wageningen): Victoria dated 1889 on the lead, its youth separated from Go Ahead in 1893; merged with Go Ahead on 14 September 1903 into GVC (see go-ahead-wageningen).",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Go_Ahead_Wageningen"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "victoria-rotterdam",
+    "field": "notes",
+    "old": "Rotterdam club in the Eerste Klasse West 1893-94 to 1896-97 (6th of 6 in 1893-94, marked not participating the next season, back in 1895-96 and 1896-97). Founding and fate not found (nl Wikipedia page not at the tried titles). Distinct from staged victoria-wageningen.",
+    "new": "Rotterdam club in the Eerste Klasse West 1893-94 to 1896-97 (6th of 6 in 1893-94, marked not participating the next season, back in 1895-96 and 1896-97). Founding and fate not found (nl Wikipedia page not at the tried titles). Distinct from staged victoria-wageningen. R-449 (nl Wikipedia RC_&_VV_Victoria): a Rotterdam club Rotterdamsche cricket- en voetbalvereeniging Victoria (\"RC & VV Victoria\") founded 17 November 1881, infobox dissolved (\"Opgeheven\") 1906, text: football section abolished 1899, cricket 1999; successor SV Victoria / HV Victoria (hockey, founded 22 September 1899). The page does not mention the Eerste Klasse or Victoria Rotterdam, and the 1892-93 table also names an \"RC en VV Rotterdam\": whether this is the club of the tables is not decided by the pages, so no founding is set.",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/RC_%26_VV_Victoria",
+      "https://nl.wikipedia.org/wiki/Victoria_Rotterdam"
+    ],
+    "applied": true
   }
 ]

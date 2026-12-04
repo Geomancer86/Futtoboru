@@ -28,3 +28,10 @@ Branch `ws/R-R-449`, 2026-12-03. Sources (fetch tool only): de Wikipedia (DFuCB 
 1. Hamburg-Altona season pages and Norddeutsche pages (de Wikipedia) for tables; DFuCB Second Class tables.
 2. RSSSF Netherlands/Denmark 1893-98 pages for Danish tables and Dutch club foundings (Celeritas, RC en VV, PW Enschede).
 3. Link or stage BFC Vorwaerts 1890 and Tasmania 1890 history (de Wikipedia club pages).
+
+## Fold (R-449, 2026-12-03)
+- `incoming/R-449/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

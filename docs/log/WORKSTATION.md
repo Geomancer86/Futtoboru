@@ -1040,3 +1040,4 @@
 - 2026-12-03 · MERGE (research) · R-445 @ 3010f9f0 (10 dedupes), R-444 @ 64d13eb5 (Pack A short newcomers), R-443 @ 88409b88 (Scottish squads, thin); branches deleted (D49). CLAIM R-446 Scottish sources + Irish squads, R-447 Pack A new countries.
 - 2026-12-03 · MERGE (research) · R-447 @ c3609581 · Dutch/Argentine tables 1893-98, 4 Dutch clubs; branch deleted (D49). CLAIM R-449 Germany/Denmark/Dutch clubs 1893-98.
 - 2026-12-03 · MERGE (research) · R-446 @ 500d4a81 (St Mirren/Abercorn/Irish squads), R-448 @ da2293c2 (18 county finals dated; Lancashire 1891 derived date held); branches deleted (D49). PLAN row R-448 restored (dropped by a lane's PLAN edit; briefs now forbid lane PLAN edits). CLAIM R-450 Cairter's Corner/NI blog squads, R-451 grounds 1888-93.
+- 2026-12-03 · MERGE (research) · R-449 @ 6c80e289 · Berlin/Hamburg/Danish 1893-98, Dutch club fixes (2 derived goal figures flagged); branch deleted (D49). CLAIM R-452 Pack A county cups.
