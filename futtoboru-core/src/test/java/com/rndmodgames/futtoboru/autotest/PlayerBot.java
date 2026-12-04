@@ -1319,6 +1319,9 @@ public final class PlayerBot {
             } catch (IOException e) {
                 throw new UncheckedIOException(e);
             }
+            // SAVE-02: the save prunes the live game too (old letters, replays, thinned attribute snapshots), so the
+            // game to compare the reload with is the one just saved
+            before = com.rndmodgames.futtoboru.system.save.GameFingerprint.of(game()).toString();
         }
         app.awaitAutosave();
         LoadResult result = SaveLoadSystem.loadGame(file);
