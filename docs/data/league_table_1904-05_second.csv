@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1904-05,1,liverpool,34,27,4,3,93,25,58,champions; promoted,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,2,bolton-wanderers,34,27,2,5,87,32,56,promoted,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,3,newton-heath,34,24,5,5,81,30,53,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,4,bristol-city,34,19,4,11,66,45,42,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,5,chesterfield-town,34,14,11,9,44,35,39,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,6,gainsborough-trinity,34,14,8,12,61,58,36,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,7,barnsley,34,14,5,15,38,56,33,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,8,bradford-city,34,12,8,14,45,49,32,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,9,lincoln-city,34,12,7,15,42,40,31,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,10,west-bromwich-albion,34,13,4,17,56,48,30,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,11,burnley,34,12,6,16,43,52,30,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,12,glossop-north-end,34,10,10,14,37,46,30,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,13,grimsby-town,34,11,8,15,33,46,30,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,14,leicester-fosse,34,11,7,16,40,55,29,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,15,blackpool,34,9,10,15,36,48,28,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,16,burslem-port-vale,34,10,7,17,47,72,27,re-elected,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,17,burton-united,34,8,4,22,30,84,20,re-elected,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-05,18,doncaster-rovers,34,3,2,29,23,81,8,failed re-election,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
