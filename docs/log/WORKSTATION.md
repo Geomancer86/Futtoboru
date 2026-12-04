@@ -1154,3 +1154,4 @@
 - 2026-12-04 · MERGE (research) · R-548 @ b1d7424e · Irish 1910-15 + clubs (validate 0 errors, validate.py 0, pytest subset 103); branch deleted (D49). CLAIM R-550 Welsh clubs, R-551 open conflicts.
 - 2026-12-04 · MERGE (research) · R-550 @ 74288804 · 82 Welsh clubs + 3 links (validate 0 errors, validate.py 0, pytest subset 103); branch deleted (D49). CLAIM R-552 new countries 1905-15.
 - 2026-12-04 · MERGE (research) · R-549 @ 87947db2 · squads 1912-14 (312 men, 23 merges; 1910-11 Chesterfield id fixed to the 1867 club; validate 0 errors, validate.py 0, age check 0); branch deleted (D49). CLAIM R-553 births 1906-14.
+- 2026-12-04 · MERGE (research) · R-551 @ df2de502 · 7 conflicts decided by two sources (validate 0 errors, validate.py 0, pytest subset 104); branch deleted (D49). CLAIM R-554 squads 1914-15.

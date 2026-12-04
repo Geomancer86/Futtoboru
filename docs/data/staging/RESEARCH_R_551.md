@@ -26,3 +26,8 @@ RSSSF "Athletic Ground, Tonypandy"; Wikipedia list "Mid-Rhondda Ground, Tonypand
 ## Still open
 - Irish grids (1911-12 two clubs, 1914-15 two clubs) differ from the decided tables at match level; needs a match-level source (Irish League Archive, newspapers).
 - 1907-08 RSSSF GA column sum (1009) against GF 1006: re-read the page by other means if a second look is wanted.
+
+## Fold (R-551, 2026-12-04)
+- `incoming/R-551/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
