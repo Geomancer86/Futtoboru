@@ -37,7 +37,9 @@ public class SpanishRegisterTest {
     /** Dressing-room and player-to-player lines keep tu. */
     static final java.util.Set<String> LABELS = java.util.Set.of("tac_step_toss_captaindecides", "scene_keeper_trial",
             "trial_done", "trial_on", "calendar_deadline_retained_closes", "calendar_deadline_retained_opens",
-            "desk_overview_handled_by", "second_xi_need_injury", "era.league-1891-fourteen-clubs.body", "era.ifab-1925-offside-two.title", "settings_sound_test");
+            "desk_overview_handled_by", "second_xi_need_injury", "era.league-1891-fourteen-clubs.body", "era.ifab-1925-offside-two.title", "settings_sound_test",
+            // third person ("the paper writes", "the referee decides"), not tu imperatives
+            "press_stance_sharp", "press_stance_plain", "ground_call_why_inspect");
 
     static boolean exempt(String key) {
         return LABELS.contains(key) || key.startsWith("voices_") || key.startsWith("voice_");
