@@ -1126,3 +1126,4 @@
 - 2026-12-04 · CLAIM · MC-01 · D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB
 - 2026-12-04 · CLAIM · UX-02 · D60 P4: sortable/filterable table helper, wired to the main list screens
 - 2026-12-04 · CLAIM · RIV-01 · D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same
+- 2026-12-04 · CLAIM · STATURE · D60 P6: club stature (D50 CG-D3) fully on: Club.stature words+stars, rollover mover, gates on capacity/fanbase/gate, AI same
