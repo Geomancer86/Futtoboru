@@ -1,0 +1,422 @@
+[
+ {
+  "person": "george-perrins-1873",
+  "season": "1892-93",
+  "club": "newton-heath",
+  "leagueApps": 30,
+  "leagueGoals": 0,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "",
+  "source": [
+   "https://en.wikipedia.org/wiki/George_Perrins (career statistics table)"
+  ]
+ },
+ {
+  "person": "george-perrins-1873",
+  "season": "1893-94",
+  "club": "newton-heath",
+  "leagueApps": 28,
+  "leagueGoals": 0,
+  "cupApps": 3,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "",
+  "source": [
+   "https://en.wikipedia.org/wiki/George_Perrins (career statistics table)"
+  ]
+ },
+ {
+  "person": "fred-erentz-1865",
+  "season": "1892-93",
+  "club": "newton-heath",
+  "leagueApps": 31,
+  "leagueGoals": 0,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints Frederick Charles Erentz born 1870; staged id says 1865; matched on name (one Erentz in the squad).",
+  "source": [
+   "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)"
+  ]
+ },
+ {
+  "person": "fred-erentz-1865",
+  "season": "1893-94",
+  "club": "newton-heath",
+  "leagueApps": 23,
+  "leagueGoals": 3,
+  "cupApps": 3,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints born 1870; staged id says 1865; matched on name.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)"
+  ]
+ },
+ {
+  "person": "bob-donaldson-1865",
+  "season": "1892-93",
+  "club": "newton-heath",
+  "leagueApps": 26,
+  "leagueGoals": 16,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints Robert Donaldson born 1868; only one Donaldson in this staged squad; the 1893-94 squad has bob-donaldson-1868 for the same man.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)"
+  ]
+ },
+ {
+  "person": "bob-donaldson-1868",
+  "season": "1893-94",
+  "club": "newton-heath",
+  "leagueApps": 24,
+  "leagueGoals": 7,
+  "cupApps": 3,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints born 27 August 1868 = staged id year; the other staged bob-donaldson-1865 is not used.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)"
+  ]
+ },
+ {
+  "person": "alf-farman-1869",
+  "season": "1892-93",
+  "club": "newton-heath",
+  "leagueApps": 28,
+  "leagueGoals": 10,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "",
+  "source": [
+   "https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)"
+  ]
+ },
+ {
+  "person": "alf-farman-1869",
+  "season": "1893-94",
+  "club": "newton-heath",
+  "leagueApps": 18,
+  "leagueGoals": 8,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "",
+  "source": [
+   "https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)"
+  ]
+ },
+ {
+  "person": "john-davies-1865",
+  "season": "1892-93",
+  "club": "newton-heath",
+  "leagueApps": 7,
+  "leagueGoals": 0,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page labels the row Second Division (likely a page error: Newton Heath were in the First Division); League apps copied as printed.",
+  "source": [
+   "https://en.wikipedia.org/wiki/John_Davies_(goalkeeper) (career statistics table)"
+  ]
+ },
+ {
+  "person": "jack-peden-1863",
+  "season": "1893-94",
+  "club": "newton-heath",
+  "leagueApps": 28,
+  "leagueGoals": 7,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Infobox senior-career row 1893-1894 Newton Heath 28 (7), a one-season spell; no season table on the page.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Jack_Peden (career statistics table)"
+  ]
+ },
+ {
+  "person": "bob-chatt-1865",
+  "season": "1892-93",
+  "club": "aston-villa",
+  "leagueApps": 1,
+  "leagueGoals": null,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page: 1 League app, goals/cup printed as dashes. Page gives birth 1869 in infobox, August 1870 in text.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)"
+  ]
+ },
+ {
+  "person": "bob-chatt-1869",
+  "season": "1893-94",
+  "club": "aston-villa",
+  "leagueApps": 13,
+  "leagueGoals": 5,
+  "cupApps": 4,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "FA Cup apps 4, goals 4.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)"
+  ]
+ },
+ {
+  "person": "dennis-hodgetts-1863",
+  "season": "1892-93",
+  "club": "aston-villa",
+  "leagueApps": 28,
+  "leagueGoals": 8,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints born 28 Nov 1863.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Dennis_Hodgetts (career statistics table)"
+  ]
+ },
+ {
+  "person": "willie-groves-1869",
+  "season": "1893-94",
+  "club": "aston-villa",
+  "leagueApps": 22,
+  "leagueGoals": 4,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Infobox senior-career row 1893-1894 Aston Villa 22 (4), a one-season spell; page prints Patrick William Groves born 1868; staged id says 1869; the 1892-93 WBA man is a different staged id and not used.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Willie_Groves (career statistics table)"
+  ]
+ },
+ {
+  "person": "jack-reynolds-1865",
+  "season": "1892-93",
+  "club": "west-bromwich-albion",
+  "leagueApps": 20,
+  "leagueGoals": 1,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints John Reynolds born 21 Feb 1869; staged id says 1865; matched on name (one Jack Reynolds in the squad). No 1893-94 season row (page gives a combined Villa 1893-97 spell).",
+  "source": [
+   "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869) (career statistics table)"
+  ]
+ },
+ {
+  "person": "steve-bloomer-1874",
+  "season": "1892-93",
+  "club": "derby-county",
+  "leagueApps": 28,
+  "leagueGoals": 11,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "FA Cup printed as a dash.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)"
+  ]
+ },
+ {
+  "person": "steve-bloomer-1874",
+  "season": "1893-94",
+  "club": "derby-county",
+  "leagueApps": 25,
+  "leagueGoals": 19,
+  "cupApps": 2,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "",
+  "source": [
+   "https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)"
+  ]
+ },
+ {
+  "person": "john-goodall-1863",
+  "season": "1892-93",
+  "club": "derby-county",
+  "leagueApps": 25,
+  "leagueGoals": 13,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "From the page's Goalscoring record in Football League table; no season FA Cup figures.",
+  "source": [
+   "https://en.wikipedia.org/wiki/John_Goodall (career statistics table)"
+  ]
+ },
+ {
+  "person": "john-goodall-1863",
+  "season": "1893-94",
+  "club": "derby-county",
+  "leagueApps": 29,
+  "leagueGoals": 12,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "From the page's Goalscoring record in Football League table.",
+  "source": [
+   "https://en.wikipedia.org/wiki/John_Goodall (career statistics table)"
+  ]
+ },
+ {
+  "person": "ernest-needham-1873",
+  "season": "1893-94",
+  "club": "sheffield-united",
+  "leagueApps": 28,
+  "leagueGoals": 5,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page also prints 1892-93 20 apps 5 goals cup 2 goals 2.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Ernest_Needham (career statistics table)"
+  ]
+ },
+ {
+  "person": "billy-hendry-1865",
+  "season": "1893-94",
+  "club": "sheffield-united",
+  "leagueApps": 29,
+  "leagueGoals": 0,
+  "cupApps": 1,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints William Harold Hendry born 1869; staged id says 1865.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Billy_Hendry (career statistics table)"
+  ]
+ },
+ {
+  "person": "fred-geary-1868",
+  "season": "1892-93",
+  "club": "everton",
+  "leagueApps": 24,
+  "leagueGoals": 19,
+  "cupApps": 3,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Cup goals 4. The page prints 1893-94 as 9 games 8 goals without a League/cup split; not entered.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Fred_Geary (career statistics table)"
+  ]
+ },
+ {
+  "person": "jimmy-ross-1866",
+  "season": "1892-93",
+  "club": "preston-north-end",
+  "leagueApps": 25,
+  "leagueGoals": 8,
+  "cupApps": 7,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Cup goals 4.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866) (career statistics table)"
+  ]
+ },
+ {
+  "person": "jimmy-ross-1866",
+  "season": "1893-94",
+  "club": "preston-north-end",
+  "leagueApps": 24,
+  "leagueGoals": 18,
+  "cupApps": 2,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Cup goals 7. Staged also has jimmy-ross-1865 in this squad; page born 1866 chooses the 1866 id.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866) (career statistics table)"
+  ]
+ },
+ {
+  "person": "davie-russell-1871",
+  "season": "1892-93",
+  "club": "preston-north-end",
+  "leagueApps": 18,
+  "leagueGoals": 14,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints David Russell born 9 Jan 1871 = staged id year; staged david-russel-1863 is another man, not used.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Davie_Russell (career statistics table)"
+  ]
+ },
+ {
+  "person": "dan-allsopp-1865",
+  "season": "1892-93",
+  "club": "nottingham-forest",
+  "leagueApps": 10,
+  "leagueGoals": 0,
+  "cupApps": 0,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints Dennis Watkin Allsopp born 1871; staged id says 1865; matched on name (one Allsopp in the squad).",
+  "source": [
+   "https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)"
+  ]
+ },
+ {
+  "person": "dan-allsopp-1865",
+  "season": "1893-94",
+  "club": "nottingham-forest",
+  "leagueApps": 25,
+  "leagueGoals": 0,
+  "cupApps": 4,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page prints born 1871; staged id says 1865.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)"
+  ]
+ },
+ {
+  "person": "william-townley-1866",
+  "season": "1893-94",
+  "club": "blackburn-rovers",
+  "leagueApps": 20,
+  "leagueGoals": 10,
+  "cupApps": null,
+  "caps": null,
+  "honours": null,
+  "captain": false,
+  "notes": "Page career summary row for 1893-94; no FA Cup figures.",
+  "source": [
+   "https://en.wikipedia.org/wiki/Billy_Townley (career statistics table)"
+  ]
+ }
+]
