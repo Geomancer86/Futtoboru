@@ -11,6 +11,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubEconomy;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.finances.AdmissionDelegate;
 import com.rndmodgames.futtoboru.engine.finances.ClubEconomies;
 import com.rndmodgames.futtoboru.engine.finances.GateBook;
 import com.rndmodgames.futtoboru.engine.finances.GatePrice;
@@ -51,6 +52,8 @@ final class GateBookCard {
         java.time.LocalDate today = save.getGameDate().toLocalDate();
         ClubEconomy economy = ClubEconomies.of(save, club, today);
         double[] steps = economy.getAdmissionSteps();
+        // PRICE-AI: the committee may be handed the gate; while it holds it the prices are set by rule, not by hand
+        boolean committeePrices = addCommittee(card, save, club, refresh);
         int[] kinds = { Match.LEAGUE_MATCH, Match.CUP_MATCH, Match.FRIENDLY_MATCH };
         String[] names = { "gate_price_league", "gate_price_cup", "gate_price_friendly" };
         for (int i = 0; i < kinds.length; i++) {
@@ -62,12 +65,12 @@ final class GateBookCard {
                 GatePrice.step(save, club, kind, -1, today);
                 refresh.run();
             });
-            less.setDisabled(refresh == null || pence <= steps[0]);
+            less.setDisabled(refresh == null || committeePrices || pence <= steps[0]);
             VisTextButton more = MonthView.button("gate_price_more", () -> {
                 GatePrice.step(save, club, kind, 1, today);
                 refresh.run();
             });
-            more.setDisabled(refresh == null || pence >= steps[steps.length - 1]);
+            more.setDisabled(refresh == null || committeePrices || pence >= steps[steps.length - 1]);
             line.add(less).padRight(UiTheme.space("xs"));
             line.add(more).padRight(UiTheme.space("xs"));
             String price = LanguageModLoader.format("gate_price_pence", penceText(pence));
@@ -103,6 +106,51 @@ final class GateBookCard {
         tickets.setName("gate-tickets");
         com.rndmodgames.futtoboru.ui.FillerMark.source(tickets, economy.getConfidence(), economy.getSources()); // FILLER-MARK
         card.add(tickets).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
+    }
+
+    /**
+     * PRICE-AI: the "Let the committee set admission prices" toggle and its goal. On, the committee prices each home
+     * match by rule (fill the ground / best gate) and the manual steps are read-only; off restores manual pricing.
+     *
+     * @return true when the committee now holds the gate (the manual steps are disabled)
+     */
+    private static boolean addCommittee(VisTable card, SaveGame save, Club club, Runnable refresh) {
+        boolean on = AdmissionDelegate.isDelegated(save, club);
+        AdmissionDelegate.Goal goal = AdmissionDelegate.goalOf(club);
+        VisTable row = new VisTable();
+        row.defaults().left();
+        VisTextButton toggle = MonthView.button(on ? "price_ai_off" : "price_ai_on", () -> {
+            if (on) {
+                AdmissionDelegate.takeBack(save, club);
+            } else {
+                AdmissionDelegate.delegate(save, club, AdmissionDelegate.goalOf(club), save.getGameDate());
+            }
+            refresh.run();
+        });
+        toggle.setName("gate-ai");
+        toggle.setDisabled(refresh == null);
+        row.add(toggle).padRight(UiTheme.space("xs"));
+        if (on) {
+            java.util.List<String> goals = java.util.List.of(LanguageModLoader.getValue("price_ai_goal_fill"),
+                    LanguageModLoader.getValue("price_ai_goal_best"));
+            int index = goal == AdmissionDelegate.Goal.FILL_GROUND ? 0 : 1;
+            VisTable bar = ListControls.bar();
+            ListControls.choice(bar, "price_ai_goal_label", goals, index,
+                    i -> AdmissionDelegate.delegate(save, club,
+                            i == 0 ? AdmissionDelegate.Goal.FILL_GROUND : AdmissionDelegate.Goal.BEST_GATE,
+                            save.getGameDate()),
+                    refresh != null ? refresh : () -> { });
+            row.add(bar).left();
+        }
+        card.add(row).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
+        if (on) {
+            VisLabel note = small(LanguageModLoader.getValue(
+                    goal == AdmissionDelegate.Goal.FILL_GROUND ? "price_ai_note_fill" : "price_ai_note_best"),
+                    "text.muted");
+            note.setName("gate-ai-note");
+            card.add(note).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
+        }
+        return on;
     }
 
     private static String penceText(double pence) {
