@@ -36,6 +36,7 @@ THRESHOLDS = {
     "G2.placeholder": {"op": "max", "unit": "%", "L1": 10, "L2": 3, "L3": 0},         # placeholder men
     "G2.births":      {"op": "min", "unit": "%", "L1": 50, "L2": 70, "L3": 85},       # exact birth dates
     "G2.positions":   {"op": "min", "unit": "%", "L1": 60, "L2": 90, "L3": 100},      # men with a position
+    "G2.ratings":     {"op": "min", "unit": "%", "L1": None, "L2": 80, "L3": 80},      # squad men with evidence-based ratings (RAT-E1, to review)
     "G2.economy":     {"op": "min", "unit": "lvl", "L1": 0, "L2": 1, "L3": 1},        # 0 inherit, 1 sourced
     "G3.rules":       {"op": "min", "unit": "%", "L1": 100, "L2": 100, "L3": 100},    # rule events coded (effects non-empty)
 }
@@ -45,7 +46,7 @@ LABELS = {
     "G1.grounds": "clubs with a ground", "G1.capacity": "clubs with ground capacity",
     "G1.towns": "club towns present in places", "G2.sourced": "squad men sourced",
     "G2.placeholder": "placeholder men", "G2.births": "exact birth dates",
-    "G2.positions": "men with a position", "G2.economy": "season economy", "G3.rules": "era rule events coded",
+    "G2.positions": "men with a position", "G2.ratings": "men with evidence ratings", "G2.economy": "season economy", "G3.rules": "era rule events coded",
 }
 ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
 
@@ -131,6 +132,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     pos_rows = {r.get("person") for r in _rows(proposed / "positions_R-701.json")
                 if isinstance(r, dict) and r.get("season") in (season, None) and r.get("position")}
     with_pos = sum(1 for m in uniq if m in pos_rows or (people.get(m) or {}).get("position"))
+    rd = _json(proposed / "ratings_RAT-E1.json", {})
+    rated = {r.get("person") for r in (rd.get("rows") if isinstance(rd, dict) else rd) or []
+             if isinstance(r, dict) and r.get("season") == season}
     n = len(uniq)
     clubs_n = len(members)
     c11 = sum(1 for _c, _n, s in rep["squads"] if s >= 11)
@@ -169,6 +173,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G2.placeholder": _pct(placeholders, n),
         "G2.births": _pct(sum(1 for p in known if exact_birth(p)), n),
         "G2.positions": _pct(with_pos, n),
+        "G2.ratings": _pct(sum(1 for m in uniq if m in rated), n),
         "G2.economy": 1 if econ else 0,
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
         "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ},
