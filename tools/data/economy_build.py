@@ -174,6 +174,10 @@ def _reducer(field: str):
     return next((x[2] for x in ITEM_MAP.values() if x[1] == field), max)
 
 
+# D65: sourced rules that stay in force in later seasons (the 6d League minimum set at the 1890 annual meeting)
+RULE_ITEMS = {"leagueAdmissionPence": "1890 annual meeting"}
+
+
 def _record(f, st, prev, prev_season, base):
     """The standing's record before this season's sourced rows: core base (first season) or the previous season, inherited."""
     if prev is None:
@@ -190,7 +194,13 @@ def _record(f, st, prev, prev_season, base):
     prov = {}
     for k, p in rec.pop("provenance", {}).items():
         p = dict(p)
-        if p["status"] == "sourced":
+        if p["status"] == "rule-in-force":
+            pass  # D65: a sourced rule stays in force until a later rule changes it
+        elif p["status"] == "sourced" and st == "league" and k in RULE_ITEMS and prev_season >= "1890-91":
+            p.update(status="rule-in-force", source=RULE_ITEMS[k])
+            p.pop("sources", None)
+            p.pop("note", None)
+        elif p["status"] == "sourced":
             p.update(status="inherited", inheritedFrom=prev_season)
             p.pop("sources", None)
             p.pop("note", None)
@@ -286,7 +296,7 @@ def report(built: dict) -> str:
         st = league_status(files)
         sym = {k: v[0].upper() for k, v in st.items()}
         for k, v in st.items():
-            tot.setdefault(k, {"sourced": 0, "inherited": 0, "missing": 0})[v] += 1
+            tot.setdefault(k, {"sourced": 0, "inherited": 0, "missing": 0, "rule-in-force": 0})[v] += 1
         ok = all(v == "sourced" for v in st.values())
         out.append(f"| {s} | {sym['seasonWageMin']} | {sym['seasonWageMax']} | {sym['leagueAdmissionPence']} | "
                    f"{sym['prizeMoneyPence']} | {'sourced' if ok else 'inherit'} | {len(files['evidence'])} |")

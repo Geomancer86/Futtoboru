@@ -15,6 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import gen_fill  # noqa: E402
 import pack_ready  # noqa: E402
 
 REPO = HERE.parent.parent
@@ -48,6 +49,10 @@ LABELS = {
     "G2.placeholder": "placeholder men", "G2.births": "exact birth dates",
     "G2.positions": "men with a position", "G2.ratings": "men with evidence ratings", "G2.economy": "season economy", "G3.rules": "era rule events coded",
 }
+# D65: at L1/L2 these conditions count a value as met when it is sourced OR generated (labelled `generated`, see gen_fill.py:
+# `generated: true` on the person, a rating source starting `generated`); at L3 only sourced values count.
+GEN_KEYS = ("G1.men11", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings")
+GEN_LEVELS = ("L1", "L2")
 ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
 
 
@@ -86,7 +91,7 @@ def _economy_sourced(season_dir: Path) -> bool:
     side = _json(season_dir / "economy_provenance.json", {})
     for f, field in ECON_CORE_ITEMS:
         prov = ((side.get(f) or {}).get("league") or {}).get(field) if isinstance(side, dict) else None
-        if not isinstance(prov, dict) or prov.get("status") != "sourced":
+        if not isinstance(prov, dict) or prov.get("status") not in ("sourced", "rule-in-force"):
             return False
     return True
 
@@ -174,6 +179,16 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
              and lo <= _norm(e.get("effective") or e.get("announced")) <= hi]
     coded = sum(1 for e in rules if e.get("effects"))
 
+    # D65: what the generator's fill (gen_fill, run by promote_season) adds on top of the sourced values
+    sizes = [s for _c, _n, s in rep["squads"]]
+    gen = {
+        "G1.men11": _pct(sum(1 for sz in sizes if sz + gen_fill.topup_count(sz) >= gen_fill.MEN_TARGET), len(sizes)),
+        "G2.sourced": _pct(len(known), n),
+        "G2.placeholder": _pct(sum(1 for p in known if is_placeholder(p) and not gen_fill.is_generated(p)
+                                   and gen_fill.birth_for(p, season) is None) + (n - len(known)), n),
+        "G2.births": _pct(sum(1 for p in known if exact_birth(p) or gen_fill.birth_for(p, season)), n),
+        "G2.ratings": _pct(sum(1 for m in uniq if m in rated or m in people), n),
+    }
     placeholders = sum(1 for p in known if is_placeholder(p)) + (n - len(known))
     return {
         "G1.core": _pct(clubs_n - len(rep["missing_in_core"]), clubs_n),
@@ -188,6 +203,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G2.ratings": _pct(sum(1 for m in uniq if m in rated), n),
         "G2.economy": 1 if econ else 0,
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
+        "_gen": gen,
         "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ},
     }
 
@@ -202,8 +218,10 @@ def passes(key: str, value, level: str):
 def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
     m = measure(season, staging, core_root)
     conds = [{"key": key, "gate": key.split(".")[0], "label": LABELS[key], "measured": m[key],
+              "generated": m["_gen"].get(key),
               "thresholds": {lv: THRESHOLDS[key][lv] for lv in LEVELS},
-              "pass": {lv: passes(key, m[key], lv) for lv in LEVELS}} for key in THRESHOLDS]
+              "pass": {lv: passes(key, m["_gen"][key] if key in GEN_KEYS and lv in GEN_LEVELS else m[key], lv)
+                       for lv in LEVELS}} for key in THRESHOLDS]
 
     def reached(cs) -> int:
         n = 0
@@ -233,14 +251,16 @@ def _fmt(key: str, v) -> str:
 def render(res: dict, level: str = "L3") -> list[str]:
     g = res["gates"]
     out = [f"== {res['season']}: level {res['level']} (G1 {g['G1']}, G2 {g['G2']}, G3 {g['G3']}); status checks {level} ==",
-           f"{'gate':<4} {'condition':<30} {'measured':>10} {'L1':>11} {'L2':>11} {'L3':>11}  status"]
+           f"{'gate':<4} {'condition':<30} {'sourced / +generated':>20} {'L1':>11} {'L2':>11} {'L3':>11}  status"]
     for c in res["conditions"]:
         k, mv = c["key"], c["measured"]
         u = THRESHOLDS[k]["unit"]
         shown = ECONOMY_NAMES[mv] if u == "lvl" else f"{mv:g}{'%' if u == '%' else ''}"
+        if c.get("generated") is not None:  # D65: sourced share (L3) / with the generated fill (L1, L2)
+            shown = f"{mv:g}% / {c['generated']:g}%"
         ok = c["pass"][level]
         status = "-" if ok is None else ("PASS" if ok else "FAIL")
-        out.append(f"{c['gate']:<4} {c['label']:<30} {shown:>10} "
+        out.append(f"{c['gate']:<4} {c['label']:<30} {shown:>20} "
                    + " ".join(f"{_fmt(k, c['thresholds'][lv]):>11}" for lv in LEVELS) + f"  {status}")
     out.append(f"highest level reached: {res['level']}")
     return out
