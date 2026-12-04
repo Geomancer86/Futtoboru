@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "club",
+  "id": "crewe-alexandra-hornets",
+  "field": "notes",
+  "old": "R-481: Crewe Alexandra Hornets, as printed on the Welsh Cup pages (1889-90 (1), 1891-92 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. Possibly the reserve side of `crewe-alexandra`; not stated, kept apart. confidence placeholder.",
+  "new": "R-481: Crewe Alexandra Hornets, as printed on the Welsh Cup pages (1889-90 (1), 1891-92 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. Possibly the reserve side of `crewe-alexandra`; not stated, kept apart. confidence placeholder. | R-490: RSSF Wales 1889/90 prints the note \"Crewe Alexandra Hornets were the reserve side of Crewe Alexandra\" and a round-2 result annulled because Crewe had not registered any players and were disqualified. So the record is the reserve side of `crewe-alexandra` per that page; kept as a separate record (the page gives no town, founded or ground).",
+  "sources": [
+   "https://rsssf.org/tablesw/wal1890.html"
+  ],
+  "notes": "R-490: as printed on the cited RSSF page (page read through the fetch tool)",
+  "applied": false
+ }
+]
