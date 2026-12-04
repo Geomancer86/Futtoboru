@@ -19,3 +19,15 @@ See the table the lane reported; clubs still short after this batch: Walsall 3, 
 ## Next
 1. Second Division line-ups need a source with names: the Newton Heath/Man City/Small Heath/Port Vale/Blackpool/Burton club sites; Glossop North End history, Barnsley (Oakwell archive), Walsall (Saddlers archive), Darwen (Darwen FC history), Loughborough (Leicestershire Football Archive PDFs, surnames only).
 2. Wikidata births for the placeholder men reused from earlier seasons.
+
+## Fold (R-503, 2026-12-04)
+- `incoming/R-503/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 146 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/squads.json`: 27 new, 0 identical, 5 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1898-99/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `blackpool` differs from the top-level record (top-level kept, sources/notes merged)

@@ -185940,5 +185940,126 @@
     ],
     "notes": "R-490: formed 1880 as printed",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-mclintock-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4613",
+      "https://www.lfchistory.net/games/4628"
+    ],
+    "notes": "R-503: printed with his full name at burnley in 1898-99 on the cited page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-dunn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4624"
+    ],
+    "notes": "R-503: printed with his full name at preston-north-end in 1898-99 on the cited page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-robinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-503: printed with his full name at leicester-fosse in 1898-99 on the cited page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-parr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-hoyle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "richard-howson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-nightingale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-hateley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-jones-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-harrison-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-503: printed with his full name and appearances on the 1898-99 Blackpool season page (already in the staged squad)",
+    "applied": true
   }
 ]

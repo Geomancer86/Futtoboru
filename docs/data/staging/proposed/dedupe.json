@@ -11775,5 +11775,115 @@
     ],
     "notes": "R-468: Wikipedia: William Tatham, goalkeeper, Burnley 1895-97, Bolton Wanderers 1897-98, Burnley 1898-1901.",
     "applied": true
+  },
+  {
+    "keep": "harry-edwards-1870",
+    "drop": "harry-edwards-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1872-09-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "smart-arridge-1872",
+    "drop": "smart-arridge-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html",
+      "https://en.wikipedia.org/wiki/Smart_Arridge"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1872-06-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-perkins-1876",
+    "drop": "bill-perkins-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/189904171.html",
+      "https://en.wikipedia.org/wiki/Bill_Perkins_(footballer,_born_1876)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-01-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-worrall-1869",
+    "drop": "arthur-worrall-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Worrall"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-09-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-parkinson-1873",
+    "drop": "bob-parkinson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_Parkinson_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1873-04-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-pugh-1875",
+    "drop": "harry-pugh-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Pugh"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1875-03-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-richards-1875",
+    "drop": "charlie-richards-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Charlie_Richards"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1875-08-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "adrian-capes-1873",
+    "drop": "adrian-capes-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1873-04-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "james-mcewen-1872",
+    "drop": "james-mcewen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/James_McEwen_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1872-10-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "george-spence-1877",
+    "drop": "george-spence-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1877-09-27 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
