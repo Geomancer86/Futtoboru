@@ -1,0 +1,462 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1926-welsh-cup-final-ebbw-vale",
+    "field": "announced",
+    "old": "1926-04-30",
+    "new": "1926-04-29",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1926.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-welsh-cup-final-ebbw-vale",
+    "field": "effective",
+    "old": "1926-04-30",
+    "new": "1926-04-29",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1926.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-welsh-cup-final-ebbw-vale",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1926.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-welsh-cup-final-ebbw-vale",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1925-26 final: Ebbw Vale beat Swansea Town 3-2 at Welfare Ground (Eugene Cross Park), Ebbw Vale (attendance 2,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1925-26 final: Ebbw Vale beat Swansea Town 3-2 at Welfare Ground (Eugene Cross Park), Ebbw Vale (attendance 2,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1926.html prints the final Ebbw Vale 3-2 Swansea Town on 1926-04-29 at Ebbw Vale, attendance 2500; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1926.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1927-04-30",
+    "new": "1927-05-05",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1927.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1927-04-30",
+    "new": "1927-05-05",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1927.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1927.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1926-27 final: Cardiff City beat Rhyl Athletic 2-0 at Racecourse Ground, Wrexham (attendance 9,690). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1926-27 final: Cardiff City beat Rhyl Athletic 2-0 at Racecourse Ground, Wrexham (attendance 9,690). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1927.html prints the final Cardiff City 2-0 Rhyl on 1927-05-05 at Racecourse Ground, Wrexham, attendance 9690; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1927.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1928-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1928-04-30",
+    "new": "1928-05-02",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1928-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1928-04-30",
+    "new": "1928-05-02",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1928-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1928-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1927-28 final: Cardiff City beat Bangor Athletic 2-0 at Farrar Road, Bangor (attendance 12,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1927-28 final: Cardiff City beat Bangor Athletic 2-0 at Farrar Road, Bangor (attendance 12,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1928.html prints the final Bangor 0-2 Cardiff City on 1928-05-02 at Farrar Road, Bangor, attendance 12000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1928.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-welsh-cup-final-connah-s-quay-shotton",
+    "field": "announced",
+    "old": "1929-04-30",
+    "new": "1929-05-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1929.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-welsh-cup-final-connah-s-quay-shotton",
+    "field": "effective",
+    "old": "1929-04-30",
+    "new": "1929-05-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1929.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-welsh-cup-final-connah-s-quay-shotton",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1929.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-welsh-cup-final-connah-s-quay-shotton",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1928-29 final: Connah's Quay & Shotton beat Cardiff City 3-0 at Racecourse Ground, Wrexham (attendance 9,623). The 1928-29 Cardiff season page also prints the 3-0 defeat (Cardiff were relegated from the First Division that season). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1928-29 final: Connah's Quay & Shotton beat Cardiff City 3-0 at Racecourse Ground, Wrexham (attendance 9,623). The 1928-29 Cardiff season page also prints the 3-0 defeat (Cardiff were relegated from the First Division that season). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1929.html prints the final Connah's Quay & Shotton 3-0 Cardiff City on 1929-05-01 at Racecourse Ground, Wrexham, attendance 9623; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1929.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1931-04-30",
+    "new": "1931-04-27",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1931-04-30",
+    "new": "1931-04-27",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1930-31 final: Wrexham beat Shrewsbury Town 7-0 at Racecourse Ground, Wrexham (attendance 8,868). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1930-31 final: Wrexham beat Shrewsbury Town 7-0 at Racecourse Ground, Wrexham (attendance 8,868). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1931.html prints the final Wrexham 7-0 Shrewsbury Town on 1931-04-27 at Racecourse Ground, Wrexham, attendance 8868; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1931.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-welsh-cup-final-swansea-town",
+    "field": "announced",
+    "old": "1932-04-30",
+    "new": "1932-05-06",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-welsh-cup-final-swansea-town",
+    "field": "effective",
+    "old": "1932-04-30",
+    "new": "1932-05-06",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-welsh-cup-final-swansea-town",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-welsh-cup-final-swansea-town",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1931-32 final: Swansea Town beat Wrexham 2-0 in a replay at Vetch Field, Swansea (5,000), after a 1-1 draw with Wrexham at the Racecourse Ground, Wrexham (8,300). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1931-32 final: Swansea Town beat Wrexham 2-0 in a replay at Vetch Field, Swansea (5,000), after a 1-1 draw with Wrexham at the Racecourse Ground, Wrexham (8,300). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1932.html prints the final Wrexham 0-2 Swansea Town in the replay (first match Wrexham 1-1 Swansea Town, 1932-05-05) on 1932-05-06 at Vetch Field, Swansea, attendance 5000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1932.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-welsh-cup-final-chester",
+    "field": "announced",
+    "old": "1933-04-30",
+    "new": "1933-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-welsh-cup-final-chester",
+    "field": "effective",
+    "old": "1933-04-30",
+    "new": "1933-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-welsh-cup-final-chester",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-welsh-cup-final-chester",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1932-33 final: Chester beat Wrexham 2-0 at Sealand Road, Chester (attendance 15,000). Chester, an English club, won the Welsh Cup. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1932-33 final: Chester beat Wrexham 2-0 at Sealand Road, Chester (attendance 15,000). Chester, an English club, won the Welsh Cup. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1933.html prints the final Chester 2-0 Wrexham on 1933-05-03 at Sealand Road, Chester, attendance 15000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1933.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-welsh-cup-final-bristol-city",
+    "field": "announced",
+    "old": "1934-04-30",
+    "new": "1934-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-welsh-cup-final-bristol-city",
+    "field": "effective",
+    "old": "1934-04-30",
+    "new": "1934-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-welsh-cup-final-bristol-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-welsh-cup-final-bristol-city",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1933-34 final: Bristol City beat Tranmere Rovers 3-0 in a replay at Sealand Road, Chester (4,000), after a 1-1 draw with Tranmere Rovers (England) at the Racecourse Ground, Wrexham (4,922). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1933-34 final: Bristol City beat Tranmere Rovers 3-0 in a replay at Sealand Road, Chester (4,000), after a 1-1 draw with Tranmere Rovers (England) at the Racecourse Ground, Wrexham (4,922). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1934.html prints the final Tranmere Rovers 0-3 Bristol City in the replay (first match Tranmere Rovers 1-1 Bristol City, 1934-04-24) on 1934-05-03 at Sealand Road, Chester, attendance 4000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1934.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-welsh-cup-final-tranmere-rovers",
+    "field": "announced",
+    "old": "1935-04-30",
+    "new": "1935-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-welsh-cup-final-tranmere-rovers",
+    "field": "effective",
+    "old": "1935-04-30",
+    "new": "1935-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-welsh-cup-final-tranmere-rovers",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-welsh-cup-final-tranmere-rovers",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1934-35 final: Tranmere Rovers beat Chester 1-0 at Sealand Road, Chester (attendance 10,000). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1934-35 final: Tranmere Rovers beat Chester 1-0 at Sealand Road, Chester (attendance 10,000). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1935.html prints the final Chester 0-1 Tranmere Rovers on 1935-05-04 at Sealand Road, Chester, attendance 10000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1935.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-welsh-cup-final-crewe-alexandra",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-welsh-cup-final-crewe-alexandra",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1935-36 final: Crewe Alexandra beat Chester 2-0 at Racecourse Ground, Wrexham (attendance 6,807). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1935-36 final: Crewe Alexandra beat Chester 2-0 at Racecourse Ground, Wrexham (attendance 6,807). Both finalists were English clubs. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1936.html prints the final Crewe Alexandra 2-0 Chester on 1936-04-30 at Racecourse Ground, Wrexham, attendance 6807; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1936.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-welsh-cup-final-crewe-alexandra",
+    "field": "announced",
+    "old": "1937-04-30",
+    "new": "1937-05-05",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-welsh-cup-final-crewe-alexandra",
+    "field": "effective",
+    "old": "1937-04-30",
+    "new": "1937-05-05",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-welsh-cup-final-crewe-alexandra",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-welsh-cup-final-crewe-alexandra",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1936-37 final: Crewe Alexandra beat Rhyl Athletic 3-1 in a replay at Sealand Road, Chester, after a 1-1 draw with Rhyl Athletic at Sealand Road, Chester. Attendances are printed as unknown. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1936-37 final: Crewe Alexandra beat Rhyl Athletic 3-1 in a replay at Sealand Road, Chester, after a 1-1 draw with Rhyl Athletic at Sealand Road, Chester. Attendances are printed as unknown. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1937.html prints the final Crewe Alexandra 3-1 Rhyl in the replay (first match Crewe Alexandra 1-1 Rhyl, 1937-04-29) on 1937-05-05 at Sealand Road, Chester, attendance not printed; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1937.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1939-welsh-cup-final-south-liverpool",
+    "field": "announced",
+    "old": "1939-04-30",
+    "new": "1939-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1939-welsh-cup-final-south-liverpool",
+    "field": "effective",
+    "old": "1939-04-30",
+    "new": "1939-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1939-welsh-cup-final-south-liverpool",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1939-welsh-cup-final-south-liverpool",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1938-39 final: South Liverpool beat Cardiff City 2-1 at Racecourse Ground, Wrexham (attendance 5,000). The 1938-39 Cardiff season page also prints the 1-2 defeat. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1938-39 final: South Liverpool beat Cardiff City 2-1 at Racecourse Ground, Wrexham (attendance 5,000). The 1938-39 Cardiff season page also prints the 1-2 defeat. Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-592: RSSSF https://www.rsssf.org/tablesw/wal1939.html prints the final South Liverpool 2-1 Cardiff City on 1939-05-04 at Racecourse Ground, Wrexham, attendance 5000; event dated by the deciding match.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1939.html"
+    ]
+  }
+]
