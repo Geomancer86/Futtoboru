@@ -1154,3 +1154,4 @@
 - 2026-12-04 · CLAIM · RATINGS-D · D61 F2 design: ratings from evidence (develop, docs)
 - 2026-12-04 · CLAIM · ACT-01 · D61 F6/F9 prep: activation classes spec + rule-event triage (research)- 2026-12-04 · MERGE · MC-05 @ 8550de95e · governing bodies screen (IFAB > national FAs > leagues), competitions grouped/filtered by country with governing body column, league-created letter names each league Branch deleted (D49).
 - 2026-12-04 · MERGE · UX-03 @ 9d60ff202 · tooltip pass: ~128 tips (finances, watch, retained, recruitment, training, desk, committee...), guard: short buttons need a tip Branch deleted (D49).
+- 2026-12-04 · MERGE · WEATHER-01 @ bf84a0125 · weather calls: morning letter play/inspect/call off for the player's home club, seeded inspection, ground-risk knocks + smaller gate, refunds + visitors' protest, drainage ground work halves unfit odds Branch deleted (D49).
