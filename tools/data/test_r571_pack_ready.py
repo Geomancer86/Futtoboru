@@ -80,7 +80,8 @@ def test_exceptions_file_entries_are_complete():
     data = json.loads((DATA / "table_exceptions.json").read_text(encoding="utf-8"))
     assert {(e["season"], e["competition"]) for e in data} == {
         ("1919-20", "football-league-second"), ("1921-22", "football-league-third-north"),
-        ("1922-23", "football-league-third-south"), ("1924-25", "football-league-second")}
+        ("1922-23", "football-league-third-south"), ("1924-25", "football-league-second"),
+        ("1926-27", "football-league"), ("1926-27", "football-league-second"), ("1926-27", "football-league-third-north")}
     for e in data:
         assert e["kind"] in ("takeover", "conflict") and e["clubs"] and e["reason"] and e["sources"]
         if e["kind"] == "takeover":
