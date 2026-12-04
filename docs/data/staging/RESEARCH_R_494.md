@@ -17,3 +17,8 @@ Sources: Wikipedia club articles read through the fetch tool (page summaries by 
 ## Gaps / next
 - `barry-district` may be the 1892 Barry and Cadoxton District of the Barry Town page (names undated): needs a dated source.
 - Remaining placeholders have no article found; Welsh/Irish newspaper sources are dead or unreached.
+
+## Fold (R-494, 2026-12-04)
+- `incoming/R-494/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 33 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
