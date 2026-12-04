@@ -1,6 +1,6 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,1932-11-26,chester,rotherham-united,4,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1,1932-11-26,darlington,boston-town-1932,1,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
+R1,1932-11-26,darlington,boston-town,1,0,,,"SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup repoint:https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s) (R-587: printed Boston Town, linked to Boston Town F.C. (1920s), the article of staged boston-town)"
 R1,1932-11-26,dartford,yeovil-town,0,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup NOTE PM (R-584 fold): id yeovil-town (Yeovil & Petters United merged into yeovil-town by R-584, one article)
 R1R,1932-12-01,yeovil-town,dartford,4,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup NOTE PM (R-584 fold): id yeovil-town (Yeovil & Petters United merged into yeovil-town by R-584, one article)
 R1,1932-11-26,barrow,south-shields,0,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
@@ -10,14 +10,14 @@ R1,1932-11-26,marine,hartlepools-united,2,5,,,SRC:https://en.wikipedia.org/wiki/
 R1,1932-11-26,reading,brentford,3,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,walsall,mansfield-town,4,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,folkestone,norwich-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1,1932-11-26,new-brompton,wycombe-wanderers-1932,1,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1R,1932-11-30,wycombe-wanderers-1932,new-brompton,2,4,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
+R1,1932-11-26,new-brompton,wycombe-wanderers,1,1,,,"SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup repoint:https://en.wikipedia.org/wiki/Wycombe_Wanderers_F.C. (R-587: printed Wycombe Wanderers, linked to Wycombe Wanderers F.C., the article the 1896-97 Southern League page also links; one club 1887 to date)"
+R1R,1932-11-30,wycombe-wanderers,new-brompton,2,4,,,"SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup repoint:https://en.wikipedia.org/wiki/Wycombe_Wanderers_F.C. (R-587: printed Wycombe Wanderers, linked to Wycombe Wanderers F.C., the article the 1896-97 Southern League page also links; one club 1887 to date)"
 R1,1932-11-26,crewe-alexandra,crook-town,4,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,luton-town,kingstonian,2,2,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1R,1932-11-30,kingstonian,luton-town,2,3,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,swindon-town,dulwich-hamlet,4,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,doncaster-rovers,gainsborough-trinity,4,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
-R1,1932-11-26,wrexham,spennymoor,3,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
+R1,1932-11-26,wrexham,spennymoor-united,3,0,,,"SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_A.F.C. (R-587: printed Spennymoor United, linked to Spennymoor United A.F.C. (formed 1904); the id spennymoor is the Town side of 1890)"
 R1,1932-11-26,tranmere-rovers,new-brighton,3,0,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,accrington-stanley,hereford-united,2,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup
 R1,1932-11-26,northampton-town,lloyds-sittingbourne,8,1,,,SRC:https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup

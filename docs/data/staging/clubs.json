@@ -78134,15 +78134,6 @@
     "notes": "R-562 minimal record: name as printed as a county cup finalist 1905-15 on the Sheffield & Hallamshire Senior Cup page. No club page read: founding, town and ground not researched. confidence placeholder."
   },
   {
-    "id": "mexborough-town",
-    "name": "Mexborough Town",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Sheffield_%26_Hallamshire_Senior_Cup"
-    ],
-    "notes": "R-562 minimal record: name as printed as a county cup finalist 1905-15 on the Sheffield & Hallamshire Senior Cup page. No club page read: founding, town and ground not researched. Not the staged `mexborough` (1876-1900, which notes it is not Mexborough Town). confidence placeholder."
-  },
-  {
     "id": "altrincham",
     "name": "Altrincham",
     "country": "england",
@@ -80029,28 +80020,6 @@
     ]
   },
   {
-    "id": "wellingborough-town-1928",
-    "name": "Wellingborough Town",
-    "fullName": "Wellingborough Town",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
-      "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
-    ],
-    "notes": "R-579: table-only record: Wellingborough Town as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. | R-584: 1928-29 page links Wellingborough Town to Wellingborough Town F.C. (redirect): \"origins\" 1867, Wellingborough Redwell from 1905 reverting to Town in 1919, folded 2001-02; a new club formed 2004. The page does not tie the 1888-89 qualifying ties of staged `wellingborough-town` (R-431): kept apart. OPEN: that pair.",
-    "founded": 1867,
-    "nameHistory": [
-      {
-        "name": "Wellingborough Redwell",
-        "from": 1905,
-        "to": 1919,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Wellingborough_Town_F.C."
-        ]
-      }
-    ]
-  },
-  {
     "id": "lancaster-town",
     "name": "Lancaster Town",
     "fullName": "Lancaster Town",
@@ -80312,26 +80281,6 @@
     "founded": 1918
   },
   {
-    "id": "altrincham-1933",
-    "name": "Altrincham",
-    "fullName": "Altrincham",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
-    ],
-    "notes": "R-583: table-only record: Altrincham as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `altrincham` is a 1905-15 Cheshire Senior Cup placeholder with no town or era tie."
-  },
-  {
-    "id": "boston-town-1932",
-    "name": "Boston Town",
-    "fullName": "Boston Town",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
-    ],
-    "notes": "R-583: table-only record: Boston Town as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `boston-town` is the 1964 club, `boston` the 1878 club dissolved 1892 and `boston-fc` the name Boston as printed in 1926-27; no page read ties this side to any of them."
-  },
-  {
     "id": "epsom-town",
     "name": "Epsom Town",
     "fullName": "Epsom Town",
@@ -80420,16 +80369,6 @@
       "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
     ],
     "notes": "R-583: table-only record: Sutton Town as printed in the 1933-34 FA Cup page (docs/data/facup_1933-34.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `sutton-town-afc` is a 1888-89 qualifying-round placeholder; no page read ties the two."
-  },
-  {
-    "id": "wycombe-wanderers-1932",
-    "name": "Wycombe Wanderers",
-    "fullName": "Wycombe Wanderers",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
-    ],
-    "notes": "R-583: table-only record: Wycombe Wanderers as printed in the 1932-33 FA Cup page (docs/data/facup_1932-33.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year; staged `wycombe-wanderers` is the Southern League 1896-1901 table-only record; no page read ties it to this side."
   },
   {
     "id": "spennymoor-united",
