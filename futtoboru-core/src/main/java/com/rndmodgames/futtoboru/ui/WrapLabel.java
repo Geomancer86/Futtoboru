@@ -24,7 +24,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 public class WrapLabel extends VisLabel {
 
     /** the floor when the theme is not loaded (headless tests) */
-    static final float DEFAULT_MIN = 220f;
+    static final float DEFAULT_MIN = 120f;
     /** the cap when the theme is not loaded */
     static final float DEFAULT_MAX = 600f;
 

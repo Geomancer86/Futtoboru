@@ -637,6 +637,51 @@ class MatchHubFlowTest {
         return null;
     }
 
+    /**
+     * Playtest 4 Dec (sitting 3, bug 12): maximised, the hub's step cards 1-4 had their buttons and lines running past
+     * the card and the window. Every step button, and every actor in its card, lies inside its card and the stage.
+     */
+    @Test
+    void theStepCardsFitAtBothSizes() {
+        Match match = nextMatch(game.getCurrentClub());
+        assertNotNull(match);
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+        try {
+            for (float[] size : new float[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                graphics.set((int) size[0], (int) size[1]);
+                application.getSession().navigation().reset();
+                MainGameScreen screen = new MainGameScreen(application);
+                try {
+                    screen.resize((int) size[0], (int) size[1]);
+                    frame(screen);
+                    screen.menuManager.openMenuEntry(GameScreenId.HOME);
+                    screen.menuManager.showMatchPreview(match);
+                    frame(screen);
+                    frame(screen);
+                    float stageW = screen.stage().getWidth();
+                    for (MatchHub.Step step : MatchHub.Step.values()) {
+                        Button b = stepButton(screen, step);
+                        assertNotNull(b, step.name());
+                        Group card = b.getParent();
+                        com.badlogic.gdx.math.Vector2 c0 = card.localToStageCoordinates(new com.badlogic.gdx.math.Vector2(0, 0));
+                        String where = (int) size[0] + "x" + (int) size[1] + " step " + step;
+                        assertTrue(c0.x >= -0.5f && c0.x + card.getWidth() <= stageW + 0.5f,
+                                where + ": card " + c0.x + "+" + card.getWidth() + " past the stage " + stageW);
+                        for (Actor a : card.getChildren()) {
+                            assertTrue(a.getX() >= -0.5f && a.getX() + a.getWidth() <= card.getWidth() + 0.5f,
+                                    where + ": " + a + " " + a.getX() + "+" + a.getWidth() + " past its card "
+                                            + card.getWidth());
+                        }
+                    }
+                } finally {
+                    screen.dispose();
+                }
+            }
+        } finally {
+            graphics.set(1280, 720);
+        }
+    }
+
     private static void assertHub(MainGameScreen screen, String when) {
         assertEquals(GameScreenId.MATCH_PREVIEW, current(), when + ": the hub");
         for (MatchHub.Step step : MatchHub.Step.values()) {
