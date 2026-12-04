@@ -1,92 +1,92 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
 1891-05-21,dumbarton,rangers,2,2,10000,"SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League (play-off, not in grid; not a league fixture)"
-,abercorn,cambuslang,2,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,celtic,1,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,cowlairs,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,dumbarton,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,vale-of-leven,6,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,abercorn,third-lanark,2,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,abercorn,4,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,celtic,3,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,cowlairs,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,dumbarton,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,rangers,2,6,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,vale-of-leven,8,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cambuslang,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,abercorn,2,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,cambuslang,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,cowlairs,2,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,vale-of-leven,9,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,celtic,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,abercorn,7,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,cambuslang,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,celtic,0,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,dumbarton,1,6,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,heart-of-midlothian,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,st-mirren,4,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,vale-of-leven,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,cowlairs,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,abercorn,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,cambuslang,5,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,celtic,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,cowlairs,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,heart-of-midlothian,3,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,rangers,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,vale-of-leven,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,dumbarton,third-lanark,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,abercorn,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,cambuslang,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,celtic,0,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,cowlairs,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,dumbarton,0,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,vale-of-leven,8,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,heart-of-midlothian,third-lanark,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,abercorn,2,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,cambuslang,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,cowlairs,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,dumbarton,4,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,heart-of-midlothian,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,st-mirren,8,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,vale-of-leven,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,rangers,third-lanark,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,abercorn,4,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,cambuslang,2,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,celtic,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,cowlairs,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,dumbarton,2,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,rangers,3,7,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,vale-of-leven,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,st-mirren,third-lanark,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,cambuslang,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,celtic,3,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,cowlairs,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,dumbarton,1,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,heart-of-midlothian,2,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,st-mirren,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,vale-of-leven,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,cambuslang,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,celtic,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,cowlairs,3,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,dumbarton,1,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,heart-of-midlothian,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,st-mirren,5,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
-,third-lanark,vale-of-leven,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League
+1890-12-06,abercorn,cambuslang,2,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-25,abercorn,celtic,1,5,5000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-21,abercorn,cowlairs,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-12-27,abercorn,dumbarton,1,2,6000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-25,abercorn,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-07,abercorn,rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-24,abercorn,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-07,abercorn,vale-of-leven,6,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-04,abercorn,third-lanark,2,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-11,cambuslang,abercorn,4,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-07,cambuslang,celtic,3,1,4000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-17,cambuslang,cowlairs,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-21,cambuslang,dumbarton,2,2,3000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-02,cambuslang,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-23,cambuslang,rangers,2,6,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-09-13,cambuslang,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-16,cambuslang,vale-of-leven,8,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-28,cambuslang,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-12,celtic,abercorn,2,0,1500,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-30,celtic,cambuslang,5,2,3500,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-14,celtic,cowlairs,2,0,6000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-11,celtic,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-28,celtic,heart-of-midlothian,1,0,8000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-21,celtic,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-07,celtic,st-mirren,3,2,2000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-05,celtic,vale-of-leven,9,1,1800,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-25,celtic,third-lanark,1,1,6000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-28,cowlairs,abercorn,7,5,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-18,cowlairs,cambuslang,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-29,cowlairs,celtic,0,5,2500,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-25,cowlairs,dumbarton,1,6,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-07,cowlairs,heart-of-midlothian,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-28,cowlairs,rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-25,cowlairs,st-mirren,4,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-23,cowlairs,vale-of-leven,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-11,cowlairs,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-11,dumbarton,abercorn,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-24,dumbarton,cambuslang,5,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-21,dumbarton,celtic,2,2,6000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-16,dumbarton,cowlairs,1,1,3000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-30,dumbarton,heart-of-midlothian,3,1,3000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-09-13,dumbarton,rangers,5,1,4000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-07,dumbarton,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-28,dumbarton,vale-of-leven,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-28,dumbarton,third-lanark,5,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-28,heart-of-midlothian,abercorn,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-14,heart-of-midlothian,cambuslang,2,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-23,heart-of-midlothian,celtic,0,5,5000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-09-13,heart-of-midlothian,cowlairs,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-20,heart-of-midlothian,dumbarton,0,4,5500,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-24,heart-of-midlothian,rangers,0,1,5000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-21,heart-of-midlothian,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-25,heart-of-midlothian,vale-of-leven,8,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-21,heart-of-midlothian,third-lanark,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-14,rangers,abercorn,2,0,5000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-21,rangers,cambuslang,2,1,2000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-02,rangers,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-18,rangers,cowlairs,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-25,rangers,dumbarton,4,2,12000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-16,rangers,heart-of-midlothian,5,2,3400,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-04,rangers,st-mirren,8,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-04,rangers,vale-of-leven,4,0,2000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-09,rangers,third-lanark,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-09-20,st-mirren,abercorn,4,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-28,st-mirren,cambuslang,2,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-04,st-mirren,celtic,1,0,5000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-30,st-mirren,cowlairs,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-02,st-mirren,dumbarton,2,4,3000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-11,st-mirren,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-28,st-mirren,rangers,3,7,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-11,st-mirren,vale-of-leven,1,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-14,st-mirren,third-lanark,3,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-30,vale-of-leven,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-25,vale-of-leven,cambuslang,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-24,vale-of-leven,celtic,3,1,4000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-07,vale-of-leven,cowlairs,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-04,vale-of-leven,dumbarton,1,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-09,vale-of-leven,heart-of-midlothian,2,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-01-17,vale-of-leven,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-21,vale-of-leven,st-mirren,5,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-02,vale-of-leven,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-28,third-lanark,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-04,third-lanark,cambuslang,1,2,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-09-13,third-lanark,celtic,2,1,12000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-05-06,third-lanark,cowlairs,3,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1890-08-23,third-lanark,dumbarton,1,3,4000,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-04-18,third-lanark,heart-of-midlothian,4,0,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1891-03-07,third-lanark,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1891.html
+1890-10-25,third-lanark,st-mirren,5,3,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
+1891-02-21,third-lanark,vale-of-leven,4,1,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1891.html
