@@ -949,6 +949,9 @@ public class FuttoboruGameEngine {
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
             step("money.monthReset", this::resetMonthTotals);
+            // W-04: Living History measures the world's pressures once a month (Historical returns at once)
+            step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
+                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
         }
 
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
