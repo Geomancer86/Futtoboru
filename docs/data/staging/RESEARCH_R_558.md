@@ -20,3 +20,8 @@ Branch `ws/R-R-558`, 2026-12-04. Fetch tool only; sources English Wikipedia page
 1. A free newspaper-transcription or club-history page with 1905-15 Amateur Cup final days and crowds (Wikipedia season pages for the Amateur Cup do not exist).
 2. Wikipedia "N-M Scottish football" season pages 1905-15 for Qualifying/Consolation dates.
 3. Per-match pages for England amateur internationals (scorers, XIs) from a free source.
+
+## Fold (R-558, 2026-12-04)
+- `incoming/R-558/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 55 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

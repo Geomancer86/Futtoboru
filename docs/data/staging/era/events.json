@@ -629743,5 +629743,1288 @@
       "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_%D0%BF%D0%BE_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%83_1912_%D0%B3%D0%BE%D0%B4%D0%B0"
     ],
     "notes": "Russian Empire football championship 1912, final replay: St Petersburg beat Moscow 4-1 at the ZKS ground, Moscow, 4,000 spectators, referee A. N. Shults (page: 7 (20) October 1912). St Petersburg became the first champion of the Russian Empire; five teams entered (Kharkov, Odessa, Kiev, Moscow, St Petersburg) of eight planned (Sevastopol, Nikolaev and Yuzovka did not take part). Scorers named on the page (Lann for Moscow; Monro, Butusov twice, Sokolov for St Petersburg); a footnote gives a different account of the second half, unresolved. The page gives Old Style dates with the new style in brackets; the new-style date is used. Page read through a summarising model, so unverified; no scores, line-ups or match dates unless stated."
+  },
+  {
+    "id": "press-1906-1215-ireland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-15",
+    "effective": "1906-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-1215-ireland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Ireland v England Amateurs, 1906-12-15, Dalymount Park, Dublin, amateur international, 1-2 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1907-1207-england-amateurs-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-07",
+    "effective": "1907-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-1207-england-amateurs-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Ireland, 1907-12-07, White Hart Lane, London, amateur international, 6-1 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1908-0222-england-amateurs-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-02-22",
+    "effective": "1908-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0222-england-amateurs-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Wales, 1908-02-22, Edgeley Park, Stockport, amateur international, 1-0 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1908-1121-ireland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-11-21",
+    "effective": "1908-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1121-ireland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Ireland v England Amateurs, 1908-11-21, Dalymount Park, Dublin, amateur international, 1-5 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1909-0220-wales-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-02-20",
+    "effective": "1909-02-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0220-wales-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Wales v England Amateurs, 1909-02-20, Ynys Field, Aberdare, amateur international, 2-5 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1909-0520-switzerland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-20",
+    "effective": "1909-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0520-switzerland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Switzerland v England Amateurs, 1909-05-20, Landhof, Basel, amateur international, 0-9 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1910-0219-england-amateurs-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-02-19",
+    "effective": "1910-02-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0219-england-amateurs-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Wales, 1910-02-19, Leeds Road, Huddersfield, amateur international, 6-0 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1910-0409-england-amateurs-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-09",
+    "effective": "1910-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0409-england-amateurs-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Switzerland, 1910-04-09, Park Royal Stadium, London, amateur international, 6-1 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1910-1119-ireland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-11-19",
+    "effective": "1910-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-1119-ireland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Ireland v England Amateurs, 1910-11-19, Cliftonville Cricket Ground, Belfast, amateur international, 3-2 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1911-0218-wales-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-02-18",
+    "effective": "1911-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0218-wales-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Wales v England Amateurs, 1911-02-18, Recreation Ground, Newtown, amateur international, 1-5 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1911-0525-switzerland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-05-25",
+    "effective": "1911-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0525-switzerland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Switzerland v England Amateurs, 1911-05-25, Spitalacker-Platz, Bern, amateur international, 1-4 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1911-1118-england-amateurs-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-11-18",
+    "effective": "1911-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-1118-england-amateurs-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Ireland, 1911-11-18, Leeds Road, Huddersfield, amateur international, 2-0 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1912-0217-england-amateurs-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-02-17",
+    "effective": "1912-02-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0217-england-amateurs-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Wales, 1912-02-17, Bishop Auckland ground, Bishop Auckland, amateur international, 3-0 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1912-0406-bruges-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-06",
+    "effective": "1912-04-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0406-bruges-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Bruges v England Amateurs, 1912-04-06, Rattenplein, Brugge, amateur international, 1-2 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1912-1005-ireland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-10-05",
+    "effective": "1912-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-1005-ireland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Ireland v England Amateurs, 1912-10-05, Cliftonville Cricket Ground, Belfast, amateur international, 3-2 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1913-0208-wales-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-02-08",
+    "effective": "1913-02-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0208-wales-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Wales v England Amateurs, 1913-02-08, The Oval, Llandudno, amateur international, 1-3 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1913-1108-ireland-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-11-08",
+    "effective": "1913-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-1108-ireland-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: Ireland v England Amateurs, 1913-11-08, The Oval, Belfast, amateur international, 0-2 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1914-0207-england-amateurs-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-02-07",
+    "effective": "1914-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0207-england-amateurs-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_amateur_football_team"
+    ],
+    "notes": "R-558: England Amateurs v Wales, 1914-02-07, Home Park, Plymouth, amateur international, 9-1 (home side first as the page orders the fixture). Page: Wikipedia England national amateur football team results table, read through a summarising model: no attendance, scorers, referee or XI taken. Opponent country id for a club side (Bruges) is Belgium by place only."
+  },
+  {
+    "id": "press-1909-charity-shield-newcastle-united-northampton-town",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-28",
+    "effective": "1909-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-charity-shield-newcastle-united-northampton-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909_FA_Charity_Shield"
+    ],
+    "notes": "R-558: FA Charity Shield 1909, 28 April 1909, Stamford Bridge, London, attendance 7,000: Newcastle United 2-0 Northampton Town; goals by Jack Allan and Jock Rutherford either side of half-time. No referee printed. No club ids linked."
+  },
+  {
+    "id": "press-1906-fa-amateur-cup-final-oxford-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-fa-amateur-cup-final-oxford-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1905-06: Oxford City beat Bishop Auckland 3-0; venue Stockton-on-Tees (town only). Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1907-fa-amateur-cup-final-clapton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-fa-amateur-cup-final-clapton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1906-07: Clapton beat Stockton 2-1; venue Stamford Bridge. Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1908-fa-amateur-cup-final-depot-battalion-royal-engineers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-fa-amateur-cup-final-depot-battalion-royal-engineers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1907-08: Depot Battalion, Royal Engineers beat Stockton 2-1; venue Bishop Auckland (town only). Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1909-fa-amateur-cup-final-clapton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-fa-amateur-cup-final-clapton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1908-09: Clapton beat Eston United 6-0; venue Ilford (town only). Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1910-fa-amateur-cup-final-rmli-gosport",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-fa-amateur-cup-final-rmli-gosport",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1909-10: RMLI Gosport beat South Bank 2-1; venue Bishop Auckland (town only). Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1911-fa-amateur-cup-final-bromley",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-01",
+    "effective": "1911-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-fa-amateur-cup-final-bromley",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1910-11: Bromley beat Bishop Auckland 1-0; venue ground of West Norwood F.C., Herne Hill. Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1912-fa-amateur-cup-final-stockton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-01",
+    "effective": "1912-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-fa-amateur-cup-final-stockton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1911-12: Stockton beat Eston United 1-0 after a 0-0 draw (extra time), replay at the same ground; venue Ayresome Park. Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1913-fa-amateur-cup-final-south-bank",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-01",
+    "effective": "1913-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-fa-amateur-cup-final-south-bank",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1912-13: South Bank beat Oxford City 1-0 after a 1-1 draw (extra time); replay at Kingsway, Bishop Auckland; venue Elm Park (first game). Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1914-fa-amateur-cup-final-bishop-auckland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-01",
+    "effective": "1914-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-fa-amateur-cup-final-bishop-auckland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1913-14: Bishop Auckland beat Northern Nomads 1-0; venue Elland Road. Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1915-fa-amateur-cup-final-clapton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-04-01",
+    "effective": "1915-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-fa-amateur-cup-final-clapton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FA_Amateur_Cup_finals"
+    ],
+    "notes": "R-558: FA Amateur Cup final 1914-15: Clapton beat Bishop Auckland 1-0; venue The Den. Page prints season, not the day, attendance or referee; the date is a year placeholder (1 April of the final's year)."
+  },
+  {
+    "id": "press-1908-scottish-consolation-cup-alloa-athletic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-scottish-consolation-cup-alloa-athletic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1908: Alloa Athletic beat Dumbarton, 2-0. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1909-scottish-consolation-cup-wishaw-thistle",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-scottish-consolation-cup-wishaw-thistle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1909: Wishaw Thistle beat Arbroath, 2-1. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1910-scottish-consolation-cup-arthurlie",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-scottish-consolation-cup-arthurlie",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1910: Arthurlie beat St Johnstone, one table cell 1:4 v 1:2, the page does not say how to read it. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1911-scottish-consolation-cup-st-johnstone",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-01",
+    "effective": "1911-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-scottish-consolation-cup-st-johnstone",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1911: St Johnstone beat Dumbarton, 2-1. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1912-scottish-consolation-cup-johnstone",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-01",
+    "effective": "1912-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-scottish-consolation-cup-johnstone",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1912: Johnstone beat Galston, 2-0. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1913-scottish-consolation-cup-galston",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-01",
+    "effective": "1913-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-scottish-consolation-cup-galston",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1913: Galston beat Stenhousemuir, one table cell 2:2 v 2:0, the page does not say how to read it. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1914-scottish-consolation-cup-st-johnstone",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-01",
+    "effective": "1914-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-scottish-consolation-cup-st-johnstone",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-558: Scottish Consolation Cup (for clubs out of the Qualifying Cup early) 1914: St Johnstone beat St Bernard's, one table cell 0:2 v 0:1, the page does not say how to read it. RSSSF Scottish Qualifying Cup history prints the year label only: no day, venue or crowd. The label is not safely a season start (the Wikipedia 1908-09 Scottish football page lists Wishaw Thistle, RSSSF 1909, under 1908-09), so the date is a year placeholder."
+  },
+  {
+    "id": "press-1906-welsh-amateur-cup-final-buckley-engineers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-welsh-amateur-cup-final-buckley-engineers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1905-06: Buckley Engineers beat Porthmadog 3-1; Welshpool (replay; first game 2-2). Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1907-welsh-amateur-cup-final-buckley-engineers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-welsh-amateur-cup-final-buckley-engineers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1906-07: Buckley Engineers beat Aberystwyth 2-1; Newtown (replay; first game 2-2). Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1908-welsh-amateur-cup-final-esclusham-white-stars",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-welsh-amateur-cup-final-esclusham-white-stars",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1907-08: Esclusham White Stars beat Brymbo Victoria 1-0; Wrexham. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1909-welsh-amateur-cup-final-caernarfon-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-welsh-amateur-cup-final-caernarfon-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1908-09: Caernarfon United beat Oak Alyn Rovers 5-1; Colwyn Bay. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1910-welsh-amateur-cup-final-johnstown-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-welsh-amateur-cup-final-johnstown-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1909-10: Johnstown Amateurs beat Bangor Reserves 2-1; Sealand Road, Chester. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1911-welsh-amateur-cup-final-buckley-engineers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-01",
+    "effective": "1911-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-welsh-amateur-cup-final-buckley-engineers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1910-11: Buckley Engineers beat Aberystwyth Town 1-0; Newtown. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1912-welsh-amateur-cup-final-rhosllanerchrugog",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-01",
+    "effective": "1912-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-welsh-amateur-cup-final-rhosllanerchrugog",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1911-12: Rhosllanerchrugog beat Summerhill 2-1; venue not listed (replay; first game 1-1). Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1913-welsh-amateur-cup-final-johnstown-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-01",
+    "effective": "1913-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-welsh-amateur-cup-final-johnstown-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1912-13: Johnstown Amateurs beat Aberaman Athletic 3-1; venue not listed. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1914-welsh-amateur-cup-final-cardiff-corinthians",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-01",
+    "effective": "1914-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-welsh-amateur-cup-final-cardiff-corinthians",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welsh_Amateur_Cup"
+    ],
+    "notes": "R-558: Welsh Amateur Cup final 1913-14: Cardiff Corinthians beat Holywell Town 1-0; Newtown. Page lists the season only: no day, crowd or referee; date is a year placeholder (1 April of the final's year). 1914-15: no competition per the page."
+  },
+  {
+    "id": "press-1906-irish-intermediate-cup-forth-river",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-irish-intermediate-cup-forth-river",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1905-06 won by Forth River. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1907-irish-intermediate-cup-forth-river",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-irish-intermediate-cup-forth-river",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1906-07 won by Forth River. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1908-irish-intermediate-cup-glenavon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-irish-intermediate-cup-glenavon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1907-08 won by Glenavon. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1909-irish-intermediate-cup-glentoran-ii",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-irish-intermediate-cup-glentoran-ii",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1908-09 won by Glentoran II (reserve team). Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1910-irish-intermediate-cup-st-james-gate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-irish-intermediate-cup-st-james-gate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1909-10 won by St James' Gate. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1911-irish-intermediate-cup-glenavon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-01",
+    "effective": "1911-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-irish-intermediate-cup-glenavon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1910-11 won by Glenavon. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1912-irish-intermediate-cup-derry-guilds",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-01",
+    "effective": "1912-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-irish-intermediate-cup-derry-guilds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1911-12 won by Derry Guilds. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1913-irish-intermediate-cup-glentoran-ii",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-01",
+    "effective": "1913-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-irish-intermediate-cup-glentoran-ii",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1912-13 won by Glentoran II (reserve team). Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1914-irish-intermediate-cup-belfast-celtic-ii",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-01",
+    "effective": "1914-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-irish-intermediate-cup-belfast-celtic-ii",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1913-14 won by Belfast Celtic II (reserve team). Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
+  },
+  {
+    "id": "press-1915-irish-intermediate-cup-ucd",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-04-01",
+    "effective": "1915-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-irish-intermediate-cup-ucd",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Intermediate_Cup"
+    ],
+    "notes": "R-558: Irish Intermediate Cup 1914-15 won by UCD. Page lists winners only: no runner-up, score, venue, day or crowd; date is a year placeholder (1 April of the final's year). Intermediate Cup of the Irish FA (Belfast); club not linked to a club id."
   }
 ]
