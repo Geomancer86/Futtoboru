@@ -376,6 +376,7 @@ public class InboxScreenTable extends VisTable {
 
         filtersTable.add().height(UiTheme.space("sm")).row();
         VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(markAll, "tip_ux_inbox_mark_all");
         markAll.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -513,6 +514,7 @@ public class InboxScreenTable extends VisTable {
     private VisTable readingBar(List<Message> shown) {
         VisTable bar = new VisTable(true);
         VisTextButton back = new VisTextButton(LanguageModLoader.getValue("inbox_back_to_list"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(back, "tip_ux_inbox_back");
         back.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

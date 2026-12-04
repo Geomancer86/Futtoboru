@@ -98,10 +98,11 @@ public final class SceneWatchView {
         lines.setWrap(true);
         lines.setAlignment(Align.topLeft);
         VisTable controls = new VisTable(true);
-        controls.add(pauseButton);
+        controls.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(pauseButton, "tip_ux_scene_pause"));
         ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
         for (double s : SPEEDS) {
             VisTextButton b = new VisTextButton((int) s + "x", UiTheme.style("button.toggle"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "tip_ux_scene_speed");
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
@@ -113,9 +114,9 @@ public final class SceneWatchView {
             controls.add(b);
         }
         speeds.getButtons().get(0).setChecked(true);
-        controls.add(nextButton);
-        controls.add(skipButton);
-        controls.add(doneButton);
+        controls.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_scene_next"));
+        controls.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(skipButton, "tip_ux_scene_skip"));
+        controls.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(doneButton, "tip_ux_scene_done"));
         pauseButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

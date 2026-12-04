@@ -49,7 +49,7 @@ public final class DrinkRumourActions {
         }
         t.add(new VisLabel(LanguageModLoader.getValue("rumour_trust_label"))).left();
         t.add(new VisLabel(LanguageModLoader.getValue(DrinkRumours.trustKey(d.getTrust())))).left();
-        t.add(new StarRating(DrinkRumours.trustRating(d.getTrust()))).left().row();
+        t.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(DrinkRumours.trustRating(d.getTrust()))).left().row();
         for (DrinkRumours.Answer a : DrinkRumours.Answer.values()) {
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(switch (a) {
                 case WORD -> "rumour_word";

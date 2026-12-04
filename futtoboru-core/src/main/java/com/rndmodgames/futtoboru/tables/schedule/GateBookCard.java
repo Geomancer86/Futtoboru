@@ -65,11 +65,13 @@ final class GateBookCard {
                 GatePrice.step(save, club, kind, -1, today);
                 refresh.run();
             });
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(less, "tip_ux_gate_price_less");
             less.setDisabled(refresh == null || committeePrices || pence <= steps[0]);
             VisTextButton more = MonthView.button("gate_price_more", () -> {
                 GatePrice.step(save, club, kind, 1, today);
                 refresh.run();
             });
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(more, "tip_ux_gate_price_more");
             more.setDisabled(refresh == null || committeePrices || pence >= steps[steps.length - 1]);
             line.add(less).padRight(UiTheme.space("xs"));
             line.add(more).padRight(UiTheme.space("xs"));

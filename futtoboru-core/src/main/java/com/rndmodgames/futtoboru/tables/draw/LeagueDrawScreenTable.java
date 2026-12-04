@@ -211,6 +211,7 @@ public class LeagueDrawScreenTable extends VisTable {
         // Next button (only show if not all revealed)
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_draw_next");
             nextButton.addListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
@@ -233,6 +234,7 @@ public class LeagueDrawScreenTable extends VisTable {
         // Draw All button (only show if not all revealed): the primary action
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
             drawAllButton.addListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {

@@ -637,6 +637,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable buttons = new VisTable(true);
         VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
                 UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(confirm, "tip_ux_orders_confirm");
         confirm.setName(ORDERS_CONFIRM_NAME);
         confirm.addListener(new ChangeListener() {
             @Override
@@ -647,6 +648,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         });
         VisTextButton close = new VisTextButton(LanguageModLoader.getValue("orders_close"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(close, "tip_ux_orders_close");
         close.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -866,6 +868,7 @@ public class MatchPreviewScreenTable extends VisTable {
         bar.setBackground(CompetitionUi.card());
         VisTextButton back = new VisTextButton(LanguageModLoader.getValue("hub_back_to_match"),
                 UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(back, "tip_ux_hub_back");
         back.setName(OPPOSITION_BACK_NAME);
         back.addListener(new ChangeListener() {
             @Override

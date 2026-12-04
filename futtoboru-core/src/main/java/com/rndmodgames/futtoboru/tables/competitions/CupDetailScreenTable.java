@@ -129,6 +129,7 @@ public class CupDetailScreenTable extends VisTable {
 
         // View Bracket Button
         VisTextButton bracketButton = new VisTextButton(LanguageModLoader.getValue("cup_view_bracket"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(bracketButton, "tip_ux_cup_bracket");
         bracketButton.addListener(new InputListener() {
             @Override
             public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {

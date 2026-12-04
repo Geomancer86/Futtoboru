@@ -112,6 +112,7 @@ public class HistoryScreenTable extends VisTable {
             honours.add(new VisLabel(sourceLabel(e))).left();
             if (!e.table.isEmpty() || !e.ties.isEmpty()) {
                 VisTextButton view = new VisTextButton(LanguageModLoader.getValue("history_view"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(view, "tip_ux_history_view");
                 view.addListener(new ClickListener() {
                     @Override
                     public void clicked(InputEvent event, float x, float y) {

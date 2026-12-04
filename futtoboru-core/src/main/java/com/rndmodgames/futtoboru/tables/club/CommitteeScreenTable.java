@@ -449,6 +449,7 @@ public class CommitteeScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
+        com.rndmodgames.futtoboru.ui.UiTooltips.tipText(b, whyNot != null ? LanguageModLoader.getValue(whyNot) : LanguageModLoader.getValue("tip_ux_committee_lease"));
         card.add(b).colspan(2).left().row();
         String line = whyNot != null ? LanguageModLoader.getValue(whyNot) : info;
         if (line != null) {
@@ -491,6 +492,7 @@ public class CommitteeScreenTable extends VisTable {
                 });
             }
         });
+        com.rndmodgames.futtoboru.ui.UiTooltips.tipText(put, why != null ? LanguageModLoader.getValue(why) : LanguageModLoader.getValue(ground ? "tip_ux_committee_work_put" : "tip_ux_committee_motion_put"));
         card.add(put).left().top();
         card.row();
         if (ground) {

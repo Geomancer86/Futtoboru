@@ -141,7 +141,7 @@ public final class InboxDelegationActions {
         }
         InboxDelegate.Choice preview = InboxDelegate.choose(game, club, o, letter, root);
         if (preview != null && preview.score() != null && preview.score().seen()) {
-            row.add(new StarRating(preview.score())).left();
+            row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(preview.score())).left();
         }
         // DEL-01d: his eye for this kind as the secretary sees it, after how his past picks turned out
         com.rndmodgames.futtoboru.system.data.DataRecord rule = DelegationCatalog.ruleFor(letter);
@@ -152,7 +152,7 @@ public final class InboxDelegationActions {
             VisLabel eyeWord = new VisLabel(LanguageModLoader.getValue("desk_trust_eye"));
             eyeWord.setColor(UiTheme.color("text.secondary"));
             row.add(eyeWord).left().padLeft(UiTheme.space("xs"));
-            StarRating eyeStars = new StarRating(eye);
+            StarRating eyeStars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(eye);
             eyeStars.setName(EYE_NAME + o.key());
             row.add(eyeStars).left();
         }
@@ -183,6 +183,7 @@ public final class InboxDelegationActions {
         VisTable box = new VisTable(true);
         box.left();
         VisTextButton toggle = new VisTextButton(LanguageModLoader.getValue("inbox_deleg_why_show"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(toggle, "tip_ux_inbox_deleg_why");
         toggle.setName(WHY_TOGGLE_NAME);
         VisTable list = new VisTable(true);
         list.setName(WEIGHED_LIST_NAME);
@@ -220,7 +221,7 @@ public final class InboxDelegationActions {
             words.setColor(UiTheme.color(w.chosen() ? "text.primary" : "text.secondary"));
             row.add(words).left().growX().minWidth(UiTheme.space("none"));
             if (w.rating() != null && w.rating().seen()) {
-                row.add(new StarRating(w.rating())).left().padLeft(UiTheme.space("xs"));
+                row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(w.rating())).left().padLeft(UiTheme.space("xs"));
             }
             if (w.chosen()) {
                 VisLabel pick = new VisLabel(LanguageModLoader.getValue("inbox_deleg_why_his_pick"));
@@ -237,6 +238,7 @@ public final class InboxDelegationActions {
         String why = DelegateUndo.whyNot(game, letter, today);
         if (why == null) {
             VisTextButton undo = new VisTextButton(LanguageModLoader.getValue("inbox_deleg_answer_myself"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(undo, "tip_ux_inbox_deleg_myself");
             undo.setName(UNDO_NAME);
             undo.addListener(new ChangeListener() {
                 @Override

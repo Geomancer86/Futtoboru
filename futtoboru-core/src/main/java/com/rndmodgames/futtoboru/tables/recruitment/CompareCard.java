@@ -32,6 +32,7 @@ final class CompareCard {
     /** The "Compare" button of a list row; {@code toggle} opens or closes the card. */
     static VisTextButton button(Runnable toggle) {
         VisTextButton b = new VisTextButton(LanguageModLoader.getValue("compare_button"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, "tip_ux_compare_button");
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -56,6 +57,7 @@ final class CompareCard {
                 : CandidateSourcesText.name(his);
         top.add(com.rndmodgames.futtoboru.tables.player.Cards.titleLabel(title)).left();
         VisTextButton x = new VisTextButton(LanguageModLoader.getValue("compare_close"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(x, "tip_ux_compare_close");
         x.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
