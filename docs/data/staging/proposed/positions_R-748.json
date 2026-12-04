@@ -1,5 +1,5 @@
 {
-  "_comment": "R-748: position from the man's own en.wikipedia article (found with the search API), only where the article holds the staged club with a year range covering 1898-99, the name ties, and the birth agrees or the staged one is the 1865 placeholder. Mapping as R-740. Confidence low (career-long).",
+  "_comment": "R-748: position from the man's own en.wikipedia article (found with the search API), only where the article holds the staged club with a year range covering 1898-99, the name ties, and the birth agrees or the staged one is the 1865 placeholder. Mapping as R-740. Confidence low (career-long). PM 2026-12-04: dropped Maconnachie and Prescott (the article prints only a fuller name; one page must print both forms).",
   "rows": [
     {
       "person": "tom-mcinnes-1869",
@@ -62,18 +62,6 @@
       "note": "Own Wikipedia article found by search; Derby 1891-1899; birth 31 Dec 1870 agrees"
     },
     {
-      "person": "alexander-maconnachie-1865",
-      "nameAsPrinted": "Alexander Maconnachie",
-      "club": "notts-county",
-      "season": "1898-99",
-      "position": "forward",
-      "printedAs": "inside forward",
-      "source": "https://en.wikipedia.org/wiki/Alex_Maconnachie",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Own Wikipedia article found by search; Notts County 1898-1901; staged birth 1865 placeholder (article 13 May 1876); lead prints Alexander Jackson Maconnachie, infobox position"
-    },
-    {
       "person": "edgar-sanderson-1865",
       "nameAsPrinted": "Edgar Sanderson",
       "club": "notts-county",
@@ -84,18 +72,6 @@
       "confidence": "low",
       "idMatch": "exact",
       "note": "Own Wikipedia article found by search; Notts County 1897-1899; staged birth 1865 placeholder (article 16 Mar 1874)"
-    },
-    {
-      "person": "thomas-prescott-1865",
-      "nameAsPrinted": "Thomas Prescott",
-      "club": "notts-county",
-      "season": "1898-99",
-      "position": "full-back",
-      "printedAs": "full back",
-      "source": "https://en.wikipedia.org/wiki/Tom_Prescott",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Own Wikipedia article found by search; Notts County 1896-1905; staged birth 1865 placeholder (article 8 Jan 1875); lead prints Thomas George Prescott, title Tom; infobox full back (a category says forward)"
     },
     {
       "person": "arthur-saxton-1865",

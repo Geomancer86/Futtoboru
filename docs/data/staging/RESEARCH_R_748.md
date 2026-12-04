@@ -20,3 +20,8 @@ None; en.wikipedia.org answered every fetch.
 ## Result
 - 19 rows (preston 3, notts county 3, everton 3, forest 2, derby 2, newcastle 1, luton 1, burnley 1, wolves 1, sunderland 1, blackburn 1).
 - Scratch measure (pack_gate.measure, 1898-99): see the report line below; L1 needs 60. The remaining men mostly have no own article.
+
+## Fold (R-748, 2026-12-04)
+- `incoming/R-748/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-748.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
