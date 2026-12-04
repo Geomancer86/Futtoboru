@@ -1,0 +1,180 @@
+[
+  {
+    "kind": "person",
+    "id": "archie-gray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4246",
+      "https://www.lfchistory.net/games/4266"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-birkett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4931837"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "fred-parnell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Parnell"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-garratt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4260"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-singleton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Singleton"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "hugh-bolton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4280"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-armstrong-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4274"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-dewhurst-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4256"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-lavery-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lavery"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-pedley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4261",
+      "https://www.lfchistory.net/games/4281"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-wilson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4258",
+      "https://www.lfchistory.net/games/4277"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-young-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4255"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4248",
+      "https://www.lfchistory.net/games/4260"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-edmondson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4255",
+      "https://www.lfchistory.net/games/4273"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "marshall-mcewan-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4264",
+      "https://www.lfchistory.net/games/4282"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "teddy-emberton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4263",
+      "https://www.lfchistory.net/games/4276"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tom-kay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4256",
+      "https://www.lfchistory.net/games/4278"
+    ]
+  }
+]
