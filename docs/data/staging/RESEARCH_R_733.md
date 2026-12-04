@@ -13,3 +13,9 @@ Left listed (one source only, or sources disagree):
 - john-givens-1865: lfchistory 2 Aug 1871 vs Wikipedia Jan 1870 (disagree); liverpoolfc.com no date.
 - davy-henderson-1865: lfchistory 1 Dec 1868 vs Liverpool Boot Room (via search summary) 1 Nov 1868; no two agree on the day.
 - Buchanan, Davies (R-725): no second source found in this lane (not re-researched beyond the list).
+
+## Fold (R-733, 2026-12-04)
+- `incoming/R-733/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_births_R-733.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -450195,12 +450195,13 @@
     "id": "allan-maxwell-1870",
     "firstName": "Allan",
     "lastName": "Maxwell",
-    "born": "1870-01-01",
+    "born": "1869-04-02",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Allan_Maxwell",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://efcheritagesociety.com/the-allan-maxwell-story-by-tony-onslow/"
     ],
     "notes": "R-409: Wikidata P54 span darwen 1893-1895 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Allan_Maxwell)."
   },
