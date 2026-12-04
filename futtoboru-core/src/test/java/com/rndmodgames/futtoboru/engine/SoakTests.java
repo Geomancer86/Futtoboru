@@ -138,7 +138,10 @@ class SoakTests extends BaseTest {
                 NewGameFixture.play(app, game, 1, true);
             }
             // the next season's edition is generated after the annual meeting (G-08), some weeks after the rollover
-            for (int extra = 0; extra < 200 && !nextEditionsExist(game, season - 1); extra++) {
+            // POST-01: one league can finish (and roll over) days before another whose last match was rearranged
+            // past its closing (FIX-RED: seed 100619, the Alliance on 19 Apr, the League on 21 Apr): wait for all
+            for (int extra = 0; extra < 200 && !(nextEditionsExist(game, season - 1) && leaguesFinished(game,
+                    season - 1)); extra++) {
                 NewGameFixture.play(app, game, 1, true);
             }
             String where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
@@ -147,6 +150,21 @@ class SoakTests extends BaseTest {
             checkSolvency(where, game);
             checkSaveRoundTrip(where, game);
         }
+    }
+
+    /** @return true when no running league's edition {@code index} (started, not lapsed) still lacks its final table */
+    static boolean leaguesFinished(SaveGame game, int index) {
+        for (League league : game.getMainAuthority().getLeagues()) {
+            if (league == null || league.isLapsed() || league.getEditions().size() <= index) {
+                continue;
+            }
+            CompetitionEdition e = league.getEditions().get(index);
+            if (e.getFinalStandings().isEmpty() && e.getStartDate() != null
+                    && !e.getStartDate().isAfter(game.getGameDate())) {
+                return false;
+            }
+        }
+        return true;
     }
 
     static boolean nextEditionsExist(SaveGame game, int index) {
@@ -176,7 +194,17 @@ class SoakTests extends BaseTest {
             assertTrue(league.getEditions().get(index + 1).getFinalStandings().isEmpty(),
                     where + ": the next season starts with no final table");
         }
-        assertTrue(leagues > 0, where + ": a league finished its season");
+        if (leagues == 0) {
+            StringBuilder state = new StringBuilder();
+            for (League league : game.getMainAuthority().getLeagues()) {
+                state.append(" | ").append(league.getName()).append(league.isLapsed() ? " (lapsed)" : "").append(':');
+                for (CompetitionEdition e : league.getEditions()) {
+                    state.append(' ').append(e.getStartDate()).append("..").append(e.getEndDate()).append(" final ")
+                            .append(e.getFinalStandings().size());
+                }
+            }
+            throw new AssertionError(where + ": a league finished its season" + state);
+        }
         int cups = 0;
         for (Competition cup : game.getAllCups()) {
             if (cup.getEditions().size() <= index) {
@@ -234,7 +262,19 @@ class SoakTests extends BaseTest {
                 }
             }
         }
-        assertEquals(n * (n - 1), played.size(), where + ": league matches played");
+        Set<String> outside = new java.util.TreeSet<>(); // FIX-RED: rearranged matches the edition lost
+        for (Club c : game.getAllClubs()) {
+            if (clubs.contains(c.getId())) {
+                for (Match m : c.getPlayedMatches()) {
+                    if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH && !inEdition(m, edition)
+                            && m.getPostponedFrom() != null) {
+                        outside.add(m.getId() + " on " + m.getMatchDateTime() + " (from " + m.getPostponedFrom() + ")");
+                    }
+                }
+            }
+        }
+        assertEquals(n * (n - 1), played.size(), where + ": league matches played (edition " + edition.getStartDate()
+                + ".." + edition.getEndDate() + "; rearranged outside it: " + outside + ")");
         Set<String> pairs = new HashSet<>();
         for (Match m : played.values()) {
             assertTrue(Boolean.TRUE.equals(m.getIsPlayed()), where + ": match " + m.getId() + " played");

@@ -378,4 +378,32 @@ class PostponementsTests extends BaseTest {
         assertTrue(hard.getPlainTextMessage().contains("great frost of this winter"), hard.getPlainTextMessage());
         assertFalse(plain.getPlainTextMessage().contains("great frost of this winter"));
     }
+
+    /** FIX-RED: a League match rearranged past the closing stays in its season: the edition's end follows it. */
+    @Test
+    void aLeagueMatchRearrangedPastTheClosingStretchesItsSeason() {
+        SaveGame game = new SaveGame();
+        Club home = club(game, "Preston", "g1");
+        Club away = club(game, "Bolton", "g2");
+        Club other = club(game, "Derby", "g3");
+        com.rndmodgames.futtoboru.data.CompetitionEdition season = new com.rndmodgames.futtoboru.data.CompetitionEdition();
+        season.setStartDate(LocalDate.of(1888, 9, 1).atStartOfDay());
+        season.setEndDate(LocalDate.of(1889, 4, 20).atTime(23, 59));
+        com.rndmodgames.futtoboru.data.League league = new com.rndmodgames.futtoboru.data.League();
+        league.setLeagueClubs(new ArrayList<>(List.of(home, away)));
+        league.setEditions(new ArrayList<>(List.of(season)));
+        com.rndmodgames.futtoboru.data.Authority fa = new com.rndmodgames.futtoboru.data.Authority();
+        fa.setLeagues(new ArrayList<>(List.of(league)));
+        game.setMainAuthority(fa);
+        Match m = match(Match.LEAGUE_MATCH, home, away, LocalDate.of(1889, 4, 20));
+        LocalDateTime from = m.getMatchDateTime();
+        Postponements.stretchSeason(game, m, from, LocalDate.of(1889, 4, 22).atTime(KICK_OFF));
+        assertEquals(LocalDate.of(1889, 4, 22).atTime(23, 59), season.getEndDate(), "the season ends with the match");
+        Postponements.stretchSeason(game, m, from, LocalDate.of(1889, 4, 10).atTime(KICK_OFF));
+        assertEquals(LocalDate.of(1889, 4, 22).atTime(23, 59), season.getEndDate(), "never shortened");
+        Match notLeague = match(Match.LEAGUE_MATCH, home, other, LocalDate.of(1889, 4, 20));
+        Postponements.stretchSeason(game, notLeague, notLeague.getMatchDateTime(),
+                LocalDate.of(1889, 5, 1).atTime(KICK_OFF));
+        assertEquals(LocalDate.of(1889, 4, 22).atTime(23, 59), season.getEndDate(), "a club outside the league: no");
+    }
 }
