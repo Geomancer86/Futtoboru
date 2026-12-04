@@ -13162,5 +13162,641 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1895-12-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bertram-goode-wrexham-1865",
+    "firstName": "Bertram",
+    "lastName": "Goode",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-matthias-wrexham-1865",
+    "firstName": "Tommy",
+    "lastName": "Matthias",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "noel-edwards-wrexham-1865",
+    "firstName": "Noel",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-godding-wrexham-1865",
+    "firstName": "George",
+    "lastName": "Godding",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-regan-wrexham-1865",
+    "firstName": "Ted",
+    "lastName": "Regan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-savage-wrexham-1865",
+    "firstName": "George",
+    "lastName": "Savage",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-finnigan-wrexham-1865",
+    "firstName": "Dick",
+    "lastName": "Finnigan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "archie-longmuir-wrexham-1865",
+    "firstName": "Archie",
+    "lastName": "Longmuir",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at wrexham in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-carmichael-grimsby-town-1865",
+    "firstName": "Jimmy",
+    "lastName": "Carmichael",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at grimsby-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wilf-gillow-grimsby-town-1865",
+    "firstName": "Wilf",
+    "lastName": "Gillow",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at grimsby-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-mckenna-grimsby-town-1865",
+    "firstName": "Frank",
+    "lastName": "McKenna",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at grimsby-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-marshall-grimsby-town-1865",
+    "firstName": "Billy",
+    "lastName": "Marshall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at grimsby-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-lockett-northampton-town-1865",
+    "firstName": "William",
+    "lastName": "Lockett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-pease-northampton-town-1865",
+    "firstName": "Billy",
+    "lastName": "Pease",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-smith-northampton-town-1865",
+    "firstName": "Charles",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "willie-watson-northampton-town-1865",
+    "firstName": "Willie",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-williams-northampton-town-1865",
+    "firstName": "Billy",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-jeffs-northampton-town-1865",
+    "firstName": "Thomas",
+    "lastName": "Jeffs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-brett-northampton-town-1865",
+    "firstName": "Frank",
+    "lastName": "Brett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-cockle-northampton-town-1865",
+    "firstName": "Ernie",
+    "lastName": "Cockle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ralph-hoten-northampton-town-1865",
+    "firstName": "Ralph",
+    "lastName": "Hoten",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-hammond-northampton-town-1865",
+    "firstName": "Len",
+    "lastName": "Hammond",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-archer-swindon-town-1865",
+    "firstName": "Bob",
+    "lastName": "Archer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reggie-cooper-swindon-town-1865",
+    "firstName": "Reggie",
+    "lastName": "Cooper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bertie-davies-swindon-town-1865",
+    "firstName": "Bertie",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bertie-denyer-swindon-town-1865",
+    "firstName": "Bertie",
+    "lastName": "Denyer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dave-rogers-swindon-town-1865",
+    "firstName": "Dave",
+    "lastName": "Rogers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-nash-swindon-town-1865",
+    "firstName": "Ted",
+    "lastName": "Nash",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-johnson-swindon-town-1865",
+    "firstName": "Jack",
+    "lastName": "Johnson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-wareing-swindon-town-1865",
+    "firstName": "Billy",
+    "lastName": "Wareing",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at swindon-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-tirrell-luton-town-1865",
+    "firstName": "Alf",
+    "lastName": "Tirrell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-walker-luton-town-1865",
+    "firstName": "Jimmy",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "rob-millar-luton-town-1865",
+    "firstName": "Rob",
+    "lastName": "Millar",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-graham-luton-town-1865",
+    "firstName": "Bob",
+    "lastName": "Graham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-jennings-luton-town-1865",
+    "firstName": "Bill",
+    "lastName": "Jennings",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-dennis-luton-town-1865",
+    "firstName": "George",
+    "lastName": "Dennis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at luton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reg-wilkinson-brighton-and-hove-albion-1865",
+    "firstName": "Reg",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wally-little-brighton-and-hove-albion-1865",
+    "firstName": "Wally",
+    "lastName": "Little",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-coomber-brighton-and-hove-albion-1865",
+    "firstName": "George",
+    "lastName": "Coomber",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-jenkins-brighton-and-hove-albion-1865",
+    "firstName": "Jack",
+    "lastName": "Jenkins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-cook-brighton-and-hove-albion-1865",
+    "firstName": "Tommy",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-nightingale-brighton-and-hove-albion-1865",
+    "firstName": "Jack",
+    "lastName": "Nightingale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reg-smith-brighton-and-hove-albion-1865",
+    "firstName": "Reg",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-thompson-brighton-and-hove-albion-1865",
+    "firstName": "Jack",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at brighton-and-hove-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-martin-norwich-city-1865",
+    "firstName": "George",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sam-austin-norwich-city-1865",
+    "firstName": "Sam",
+    "lastName": "Austin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "robert-dennison-norwich-city-1865",
+    "firstName": "Robert",
+    "lastName": "Dennison",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-bradbrook-norwich-city-1865",
+    "firstName": "Charles",
+    "lastName": "Bradbrook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-hannah-norwich-city-1865",
+    "firstName": "Joe",
+    "lastName": "Hannah",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "phil-hope-norwich-city-1865",
+    "firstName": "Phil",
+    "lastName": "Hope",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-stoakes-norwich-city-1865",
+    "firstName": "James",
+    "lastName": "Stoakes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-dennington-norwich-city-1865",
+    "firstName": "Charles",
+    "lastName": "Dennington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-jackson-norwich-city-1865",
+    "firstName": "James",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players"
+    ],
+    "notes": "R-575: full name as printed on a fetched page placing him at norwich-city in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   }
 ]

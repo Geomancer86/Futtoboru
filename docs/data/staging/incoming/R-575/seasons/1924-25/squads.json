@@ -53,7 +53,7 @@
       "harold-pearson-1901",
       "wally-clark-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1924.htm"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1924.htm"
   },
   {
     "club": "leicester-fosse",
@@ -336,7 +336,7 @@
       "jack-farmery-1901",
       "ronald-mitchell-1902"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1924.htm"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1924.htm"
   },
   {
     "club": "blackpool",
@@ -1138,9 +1138,15 @@
       "ernest-williamson-1890",
       "jimmy-banks-1893",
       "joe-north-1895",
-      "john-duffus-1901"
+      "john-duffus-1901",
+      "george-martin-norwich-city-1865",
+      "charles-bradbrook-norwich-city-1865",
+      "joe-hannah-norwich-city-1865",
+      "james-stoakes-norwich-city-1865",
+      "charles-dennington-norwich-city-1865",
+      "james-jackson-norwich-city-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "aberdare-athletic",
@@ -1309,9 +1315,12 @@
       "joe-cooper-1899",
       "joe-robson-1903",
       "john-pearson-1896",
-      "richard-field-1891"
+      "richard-field-1891",
+      "jimmy-carmichael-grimsby-town-1865",
+      "frank-mckenna-grimsby-town-1865",
+      "billy-marshall-grimsby-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "rochdale",
@@ -1408,9 +1417,16 @@
     "club": "wrexham",
     "players": [
       "alfred-jones-1900",
-      "tom-griffiths-1906"
+      "tom-griffiths-1906",
+      "bertram-goode-wrexham-1865",
+      "tommy-matthias-wrexham-1865",
+      "noel-edwards-wrexham-1865",
+      "george-godding-wrexham-1865",
+      "ted-regan-wrexham-1865",
+      "george-savage-wrexham-1865",
+      "archie-longmuir-wrexham-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "ashington",
@@ -1521,9 +1537,15 @@
       "eddie-fuller-1900",
       "ernie-ison-1903",
       "fred-hoyland-1898",
-      "james-hopkins-1901"
+      "james-hopkins-1901",
+      "reg-wilkinson-brighton-and-hove-albion-1865",
+      "wally-little-brighton-and-hove-albion-1865",
+      "jack-jenkins-brighton-and-hove-albion-1865",
+      "tommy-cook-brighton-and-hove-albion-1865",
+      "jack-nightingale-brighton-and-hove-albion-1865",
+      "reg-smith-brighton-and-hove-albion-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "bristol-rovers",
@@ -1547,9 +1569,16 @@
       "george-butcher-1890",
       "gilbert-brookes-1895",
       "jim-mackey-1897",
-      "reg-tricker-1904"
+      "reg-tricker-1904",
+      "jimmy-walker-luton-town-1865",
+      "rob-millar-luton-town-1865",
+      "bob-graham-luton-town-1865",
+      "bill-jennings-luton-town-1865",
+      "george-dennis-luton-town-1865",
+      "syd-hoar-1895",
+      "arthur-roe-1892"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "millwall-athletic",
@@ -1571,9 +1600,19 @@
       "bob-hewison-1889",
       "edmund-wood-1903",
       "george-needham-1894",
-      "louis-page-1899"
+      "louis-page-1899",
+      "william-lockett-northampton-town-1865",
+      "billy-pease-northampton-town-1865",
+      "charles-smith-northampton-town-1865",
+      "willie-watson-northampton-town-1865",
+      "billy-williams-northampton-town-1865",
+      "thomas-jeffs-northampton-town-1865",
+      "frank-brett-northampton-town-1865",
+      "ernie-cockle-northampton-town-1865",
+      "ralph-hoten-northampton-town-1865",
+      "len-hammond-northampton-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
   {
     "club": "plymouth-argyle",
@@ -1617,8 +1656,16 @@
       "frank-richardson-1897",
       "jack-price-1900",
       "tober-weston-1888",
-      "wally-dickinson-1895"
+      "wally-dickinson-1895",
+      "bob-archer-swindon-town-1865",
+      "reggie-cooper-swindon-town-1865",
+      "bertie-davies-swindon-town-1865",
+      "bertie-denyer-swindon-town-1865",
+      "dave-rogers-swindon-town-1865",
+      "ted-nash-swindon-town-1865",
+      "jack-johnson-swindon-town-1865",
+      "billy-wareing-swindon-town-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    "notes": "R-575: men a fetched page places at this club in 1924-25; not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players ; https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   }
 ]
