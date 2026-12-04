@@ -14,3 +14,7 @@ facup_1888-89 168 / 147; facup_1889-90 152 / 147; facup_1890-91 170 / 158; facup
 
 ## Next
 - Early-round crowds exist only on club season pages (R-421 listed which 404) or in newspaper archives (dead or paywalled).
+
+## Fold (R-477, 2026-12-03)
+- `incoming/R-477/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

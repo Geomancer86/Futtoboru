@@ -1059,3 +1059,4 @@
 - 2026-12-03 · MERGE (research) · R-473 @ 4ad1af41 · Irish League results CSVs 1890-93 (validate.py 0 errors); branch deleted (D49). CLAIM R-475 Scottish Cup 1888-93.
 - 2026-12-03 · MERGE (research) · R-474 @ d3b7ee70 · 210 Alliance results dated (validate.py 0 errors); branch deleted (D49). CLAIM R-476 footballsite crowds/dates 1888-93.
 - 2026-12-03 · MERGE (research) · R-476 @ d79f44a0 · footballsite has no crowds (nothing filled); branch deleted (D49). CLAIM R-477 FA Cup crowds 1888-93.
+- 2026-12-03 · MERGE (research) · R-477 @ d706ce7e · no FA Cup crowds on Wikipedia; branch deleted (D49). CLAIM R-478 Blue Correspondent gates into CSVs.
