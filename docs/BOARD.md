@@ -16,15 +16,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
 | TR-IND (D60 P5): individual training on the TR-2 grid — a man's own work for N weeks (sprints, ball practice, rest a weak leg, walking cure), forecast in words + stars, limits; AI the same | BOOK3PRO | `b3/TR-IND` | 2026-12-04 |
-| W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
-| W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
 | RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
+| W-03: D63 scheduled era profile + ledger in the save (EraProfile.withSchedule, SaveGame optional fields, EraRules reads the game's profile) + season-level Historical identity guard | WORKSTATION | `ws/W-03` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
 | W-01 (claimed WS) | World mode key and presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | Sonnet | none |
 | W-02 (claimed WS) | Activation fields on EraProfile.Event at load + the Historical bit-identical guard | Sonnet | none |
-| W-03..W-05, W-07 | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
+| W-03 (claimed WS), W-04, W-05, W-07 | schedule + ledger, pressure readers, meetings, AI stance | Sonnet/Opus (W-05) | in order |
 | W-13 | GB-1 delegate seat (D63 Q10: now) | Sonnet | W-05, W-07 |
 
 ## Ready to take: D61 foundations for BOOK3PRO (2026-12-04, WS PM; producer "go" to rebalance)
