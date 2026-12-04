@@ -544,7 +544,7 @@
       "bobby-moffatt-1865",
       "william-paterson-1865-3",
       "jim-platt-1865",
-      "dick-ray-1865",
+      "dick-ray-1876",
       "bert-read-1865",
       "george-robinson-1865",
       "james-sharples-1865",
@@ -997,7 +997,7 @@
   {
     "club": "leicester-fosse",
     "players": [
-      "george-swift-1865",
+      "george-swift-1870",
       "johnny-mcmillan-1871",
       "albert-carnelly-1865",
       "harry-bailey-1865",
@@ -1197,7 +1197,7 @@
       "john-campbell-1865-3",
       "bill-raisbeck-1876",
       "billy-dunlop-1865",
-      "peter-boyle-1865-2"
+      "peter-boyle-1876"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
   },

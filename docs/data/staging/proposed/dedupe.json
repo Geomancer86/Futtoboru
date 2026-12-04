@@ -12928,5 +12928,93 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1878-08-12 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "george-swift-1870",
+    "drop": "george-swift-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/George_Swift_(footballer)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1870-02-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-frail-1869",
+    "drop": "joe-frail-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Frail"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-03-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-ray-1876",
+    "drop": "dick-ray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Dick_Ray"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-02-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-boyle-1876",
+    "drop": "peter-boyle-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://londonhearts.com/scores/games/190304271.html",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-04-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sid-cavendish-1876",
+    "drop": "sid-cavendish-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Sid_Cavendish"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-02-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-proudfoot-1882",
+    "drop": "peter-proudfoot-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Chelsea_F.C._season",
+      "https://en.wikipedia.org/wiki/Peter_Proudfoot"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1882-11-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-axcell-1880",
+    "drop": "charlie-axcell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Stoke_F.C._season",
+      "https://en.wikipedia.org/wiki/Charlie_Axcell"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1880-03-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "edgar-chadwick-glossop-north-end-1869",
+    "drop": "edgar-chadwick-blackpool-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4235",
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1869-06-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

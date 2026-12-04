@@ -24,3 +24,38 @@ All 40 participants now have >= 11. Minimum 11 (Chesterfield Town, Glossop North
 ## Next
 1. Chesterfield, Glossop, Leeds, Leicester sit at 11: more Second Division line-ups (theoszone.com line-ups for Clapton Orient, other club archives).
 2. Wikidata births for the 1865-placeholder men; Jimmy McLean (Preston, printed in 4277) also has an Orient 1905-06 Wikidata span (left out of Orient).
+
+## Fold (R-534, 2026-12-04)
+- `incoming/R-534/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 225 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 15 new, 1 identical, 1 differing, 0 squads unioned
+- `seasons/1905-06/squads.json`: 7 new, 0 identical, 27 differing, 26 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'joe-bache-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `middlesbrough` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `bradford-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `blackpool` differs from the top-level record (top-level kept, sources/notes merged)

@@ -33425,7 +33425,9 @@
       "https://www.lfchistory.net/games/4158",
       "https://www.lfchistory.net/games/4101",
       "https://www.lfchistory.net/games/4191",
-      "https://www.lfchistory.net/games/4207"
+      "https://www.lfchistory.net/games/4207",
+      "https://www.lfchistory.net/games/4248",
+      "https://www.lfchistory.net/games/4260"
     ],
     "notes": "R-81: sourced birth R-517: printed with his full name at aston-villa in 1902-03 on the cited lfchistory.net game page R-520: printed with his full name at aston-villa in 1900-01; aston-villa in 1903-04 on the cited lfchistory.net game page",
     "applied": true
@@ -189453,6 +189455,178 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Western_Football_League"
     ],
     "notes": "R-532: Mount Hill = Bristol East (printed rename year)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-gray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4246",
+      "https://www.lfchistory.net/games/4266"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-parnell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Parnell"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-garratt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4260"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-singleton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Singleton"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-bolton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4280"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-armstrong-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4274"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-dewhurst-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4256"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-lavery-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lavery"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-pedley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4261",
+      "https://www.lfchistory.net/games/4281"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-wilson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4258",
+      "https://www.lfchistory.net/games/4277"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-young-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4255"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-edmondson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4255",
+      "https://www.lfchistory.net/games/4273"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "marshall-mcewan-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4264",
+      "https://www.lfchistory.net/games/4282"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "teddy-emberton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4263",
+      "https://www.lfchistory.net/games/4276"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-kay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.lfchistory.net/games/4256",
+      "https://www.lfchistory.net/games/4278"
+    ],
     "applied": true
   }
 ]
