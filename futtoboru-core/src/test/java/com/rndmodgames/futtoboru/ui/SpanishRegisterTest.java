@@ -12,34 +12,35 @@ import java.util.regex.Pattern;
 import org.junit.jupiter.api.Test;
 
 /**
- * D60 P8 guard: Spanish text that a letter, the committee, the press, an official, a landlord, a doctor or another
- * club's secretary addresses to the secretary is in "usted" (su, le, "considere", "responda"). "Tu" belongs only
+ * D60 P8 guard: every Spanish string where the game, a letter, the committee, the press, an official, a landlord, a
+ * doctor or another club's secretary speaks to the secretary is in "usted" (su, le, "considere", "responda"). "Tu" belongs only
  * between players and in dressing-room talk (voices_*, voice_*), and UI labels stay neutral (infinitive).
- * This flags tu/tus/te/ti, vuestro, the tu past ("aceptaste") and tu imperatives ("Elige", "Pon") in the keys of
- * those families, in both Spanish bundles (fragments included).
+ * This flags tu/tus/te/ti, vuestro, the tu past ("aceptaste") and tu imperatives ("Elige", "Pon") in every key
+ * (the LABELS set holds bare labels and third-person lines the imperative pattern misreads), in both Spanish bundles (fragments included).
  */
 public class SpanishRegisterTest {
 
     /** Key prefixes whose text is letter, committee, press or official voice or a log line about the secretary. */
-    static final Pattern FORMAL_KEYS = Pattern.compile("^(friendly_(reason|letter|accepted|declined|cancelled|invitation|lapsed|alliance)"
-            + "|discipline_|unrest_|petition_|alliance_answer|rumour_(done|him|text|why)|health_rumour_|ground_rent|ground_landlord"
-            + "|ground_lease|ground_seek|trainer_note|retained_(row|status|terms|follow|open|answer|books)|poach_|negotiation_"
-            + "|watch_trip|inbox_deleg|trial_(taken|confirm|letter)|jobs_(application|counter|accept)|club_application"
-            + "|agm_|committee_|motion_|msg_|paper_|regs_|turnpro_|continue_stop|training_booking|drink_why).*");
+    /** Every Spanish key is formal except the dressing-room voices (see {@link #exempt}). */
+    static final Pattern FORMAL_KEYS = Pattern.compile(".*");
 
     /** Words that end in -iste/-aste but are not a tu past tense. */
-    static final String NOT_PAST = "triste|existe|insiste|persiste|resiste|consiste|asiste|desiste|baste|contraste|engaste|chiste";
+    static final String NOT_PAST = "triste|existe|insiste|persiste|resiste|consiste|asiste|desiste|baste|contraste|engaste|chiste|desgaste|engaste|baste|gaste";
 
-    static final Pattern TU = Pattern.compile("(?iu)(?<![\\p{L}])(tu|tus|te|ti|contigo|vuestr[oa]s?|vosotros|(?!(?:" + NOT_PAST
+    static final Pattern TU = Pattern.compile("(?iu)(?<![\\p{L}])(tu|tus|te|ti|contigo|puedes|quieres|tienes|eres|estás|sabes|vas|verás|ves|debes|necesitas|conoces|llevas|eliges|contestas|pongas|hagas|elijas|vayas|tengas|puedas|vuestr[oa]s?|vosotros|(?!(?:" + NOT_PAST
             + ")\\b)\\p{L}+(?:aste|iste|steis))(?![\\p{L}])");
 
     static final Pattern TU_IMPERATIVE = Pattern.compile("(?u)(^|[.:;?!¿¡]\\s*)(Elige|Escribe|Fija|Decide|Ofrece|Hazle"
             + "|Escucha|Abre|Pon|Pulsa|Mira|Piensa|Revisa|Considera|Responde|Usa|Haz|Ve|Ten|Cuida|Recuerda|Pregunta"
-            + "|Cambia|Prueba|Compara|Contesta|Busca|Lee|Cierra|Compra|Envia|Envía)\\b");
+            + "|Cambia|Prueba|Compara|Contesta|Busca|Lee|Cierra|Compra|Vuelve|Avanza|Envia|Envía)\\b");
 
     /** Dressing-room and player-to-player lines keep tu. */
+    static final java.util.Set<String> LABELS = java.util.Set.of("tac_step_toss_captaindecides", "scene_keeper_trial",
+            "trial_done", "trial_on", "calendar_deadline_retained_closes", "calendar_deadline_retained_opens",
+            "desk_overview_handled_by", "second_xi_need_injury", "era.league-1891-fourteen-clubs.body", "era.ifab-1925-offside-two.title", "settings_sound_test");
+
     static boolean exempt(String key) {
-        return key.startsWith("voices_") || key.startsWith("voice_");
+        return LABELS.contains(key) || key.startsWith("voices_") || key.startsWith("voice_");
     }
 
     @Test
