@@ -1,0 +1,922 @@
+[
+ {
+  "id": "press-1899-southern-league-tables-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-southern-league-tables-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+  ],
+  "notes": "Southern League 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Southampton (Division One) and Thames Ironworks (Division Two, London section; beat Cowes, South-West section winners, 3-1 at The Den in a play-off). Warmley resigned after 17 matches (record expunged, zero row as printed); Royal Artillery Portsmouth lost the test match 1-4 to Cowes, were relegated and disbanded; Sheppey United drew 1-1 with Thames Ironworks and stayed up. Division One: 1 Southampton [southampton] P24 W15 D5 L4 54-24 35 pts; 2 Bristol City [bristol-city] P24 W15 D3 L6 55-33 33 pts; 3 Millwall Athletic [millwall-athletic] P24 W12 D6 L6 59-35 30 pts; 4 Chatham Town [chatham-town] P24 W10 D8 L6 32-23 28 pts; 5 Reading [reading] P24 W9 D8 L7 31-24 26 pts; 6 New Brompton [new-brompton] P24 W10 D5 L9 38-30 25 pts; 7 Tottenham Hotspur [tottenham-hotspur] P24 W10 D4 L10 40-36 24 pts; 8 Bedminster [bedminster] P24 W10 D4 L10 35-39 24 pts; 9 Swindon Town [swindon-town] P24 W9 D5 L10 43-49 23 pts; 10 Brighton United [brighton-united] P24 W9 D2 L13 37-48 20 pts; 11 Gravesend United [gravesend-united] P24 W7 D5 L12 42-52 19 pts; 12 Sheppey United [sheppey-united] P24 W5 D3 L16 23-53 13 pts; 13 Royal Artillery Portsmouth [royal-artillery-portsmouth] P24 W4 D4 L16 17-60 12 pts; - Warmley [warmley] P0 W0 D0 L0 0-0 0 pts. Division Two London: 1 Thames Ironworks [west-ham-united] P22 W19 D1 L2 64-16 39 pts; 2 Wolverton L&NWR [wolverton-lnwr] P22 W13 D4 L5 88-43 30 pts; 3 Watford [watford] P22 W14 D2 L6 62-35 30 pts; 4 Brentford [brentford] P22 W11 D3 L8 59-39 25 pts; 5 Wycombe Wanderers [wycombe-wanderers] P22 W10 D2 L10 55-57 22 pts; 6 Southall [southall] P22 W11 D0 L11 44-55 22 pts; 7 Chesham P22 W9 D2 L11 45-62 20 pts; 8 St Albans [st-albans] P22 W8 D3 L11 45-59 19 pts; 9 Shepherds Bush [shepherds-bush] P22 W7 D3 L12 37-53 17 pts; 10 Fulham [fulham] P22 W6 D4 L12 36-44 16 pts; 11 Uxbridge [uxbridge] P22 W7 D2 L13 29-48 16 pts; 12 Maidenhead [maidenhead] P22 W3 D2 L17 33-86 8 pts. Division Two South-West: 1 Cowes [cowes] P10 W10 D0 L0 52-10 20 pts; 2 Ryde [ryde] P10 W7 D0 L3 30-11 14 pts; 3 Freemantle [freemantle] P10 W5 D0 L5 21-32 10 pts; 4 Sandown Bay [sandown-bay] P10 W4 D0 L6 22-34 8 pts; 5 Eastleigh Athletic [eastleigh-athletic] P10 W2 D0 L8 19-32 4 pts; 6 Andover [andover] P10 W2 D0 L8 16-41 4 pts; - East Lancs Regiment [east-lancs-regiment] P0 W0 D0 L0 0-0 0 pts; - Trowbridge Town [trowbridge-town] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: Division One : wins 125, losses 125, goals 506-506; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two London : wins 118, losses 118, goals 597-597; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two South-West : wins 30, losses 30, goals 160-160; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-southern-league-tables-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-southern-league-tables-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+  ],
+  "notes": "Southern League 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Tottenham Hotspur (Division One, first title) and Watford (Division Two). Test matches 30 April 1900: Thames Ironworks beat Fulham 5-1 at White Hart Lane (kept their place; renamed West Ham United at season end); Watford beat Sheppey United 2-1 (promoted; Sheppey relegated). Bedminster marked merged (as printed); Brighton United (after 22 matches) and Cowes (after 13) resigned, records expunged, zero rows as printed. Wolverton L&NWR and Dartford resigned from Division Two. Division One: 1 Tottenham Hotspur [tottenham-hotspur] P28 W20 D4 L4 67-26 44 pts; 2 Portsmouth [portsmouth] P28 W20 D1 L7 59-29 41 pts; 3 Southampton [southampton] P28 W17 D1 L10 70-33 35 pts; 4 Reading [reading] P28 W15 D2 L11 41-28 32 pts; 5 Swindon Town [swindon-town] P28 W15 D2 L11 50-42 32 pts; 6 Bedminster [bedminster] P28 W13 D2 L13 44-45 28 pts; 7 Millwall Athletic [millwall-athletic] P28 W12 D3 L13 36-37 27 pts; 8 Queens Park Rangers [queens-park-rangers] P28 W12 D2 L14 50-58 26 pts; 9 Bristol City [bristol-city] P28 W9 D7 L12 44-47 25 pts; 10 Bristol Rovers [bristol-rovers] P28 W11 D3 L14 46-55 25 pts; 11 New Brompton [new-brompton] P28 W9 D6 L13 39-49 24 pts; 12 Gravesend United [gravesend-united] P28 W10 D4 L14 38-58 24 pts; 13 Chatham Town [chatham-town] P28 W10 D3 L15 38-58 23 pts; 14 Thames Ironworks [west-ham-united] P28 W8 D5 L15 30-45 21 pts; 15 Sheppey United [sheppey-united] P28 W3 D7 L18 24-66 13 pts; - Brighton United [brighton-united] P0 W0 D0 L0 0-0 0 pts; - Cowes [cowes] P0 W0 D0 L0 0-0 0 pts. Division Two: 1 Watford [watford] P20 W14 D2 L4 57-25 30 pts; 2 Fulham [fulham] P20 W10 D4 L6 44-23 24 pts; 3 Chesham Town [chesham-town] P20 W11 D2 L7 43-37 24 pts; 4 Wolverton L&NWR [wolverton-lnwr] P20 W9 D6 L5 46-36 24 pts; 5 Grays United [grays-united] P20 W8 D6 L6 63-29 22 pts; 6 Shepherds Bush [shepherds-bush] P20 W9 D4 L7 45-37 22 pts; 7 Dartford [dartford] P20 W8 D3 L9 36-44 19 pts; 8 Wycombe Wanderers [wycombe-wanderers] P20 W8 D3 L9 35-50 19 pts; 9 Brentford [brentford] P20 W5 D7 L8 31-48 17 pts; 10 Southall [southall] P20 W6 D3 L11 21-44 15 pts; 11 Maidenhead [maidenhead] P20 W1 D2 L17 16-64 4 pts.  Checks run in code per division: Division One : wins 184, losses 184, goals 676-676; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 89, losses 89, goals 437-437; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-southern-league-tables-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-southern-league-tables-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+  ],
+  "notes": "Southern League 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Southampton (Division One) and Brentford (Division Two, promoted). Bristol City were elected to the Football League Second Division. Test matches: Swindon Town 0-0 Brentford and Watford 0-0 Grays United, so both Division One clubs kept their places; Grays were refused promotion for refusing extra time. Chatham Town resigned after 10 matches, record expunged (zero row as printed). Gravesend United left (the page says both dropped into the Kent League and resigned); Sheppey United (Division Two) resigned and dropped into the Kent League. Division One: 1 Southampton [southampton] P28 W18 D5 L5 58-26 41 pts; 2 Bristol City [bristol-city] P28 W17 D5 L6 54-27 39 pts; 3 Portsmouth [portsmouth] P28 W17 D4 L7 56-32 38 pts; 4 Millwall Athletic [millwall-athletic] P28 W17 D2 L9 55-32 36 pts; 5 Tottenham Hotspur [tottenham-hotspur] P28 W16 D4 L8 55-33 36 pts; 6 West Ham United [west-ham-united] P28 W14 D5 L9 40-28 33 pts; 7 Bristol Rovers [bristol-rovers] P28 W14 D4 L10 46-35 32 pts; 8 Queens Park Rangers [queens-park-rangers] P28 W11 D4 L13 43-48 26 pts; 9 Reading [reading] P28 W8 D8 L12 24-25 24 pts; 10 Luton Town [luton-town] P28 W11 D2 L15 43-49 24 pts; 11 Kettering [kettering] P28 W7 D9 L12 33-46 23 pts; 12 New Brompton [new-brompton] P28 W7 D5 L16 34-51 19 pts; 13 Gravesend United [gravesend-united] P28 W6 D7 L15 32-85 19 pts; 14 Watford [watford] P28 W6 D4 L18 24-52 16 pts; 15 Swindon Town [swindon-town] P28 W3 D8 L17 19-47 14 pts; - Chatham Town [chatham-town] P0 W0 D0 L0 0-0 0 pts. Division Two: 1 Brentford [brentford] P16 W14 D2 L0 63-11 30 pts; 2 Grays United [grays-united] P16 W12 D2 L2 62-12 26 pts; 3 Sheppey United [sheppey-united] P16 W8 D1 L7 44-26 17 pts; 4 Shepherds Bush [shepherds-bush] P16 W8 D1 L7 30-30 17 pts; 5 Fulham [fulham] P16 W8 D0 L8 38-26 16 pts; 6 Chesham Town [chesham-town] P16 W5 D1 L10 26-39 11 pts; 7 Maidenhead [maidenhead] P16 W4 D1 L11 21-49 9 pts; 8 Wycombe Wanderers [wycombe-wanderers] P16 W4 D1 L11 23-68 9 pts; 9 Southall [southall] P16 W4 D1 L11 22-68 9 pts.  Checks run in code per division: Division One : wins 172, losses 172, goals 616-616; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 67, losses 67, goals 329-329; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-southern-league-tables-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-southern-league-tables-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League"
+  ],
+  "notes": "Southern League 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Portsmouth (Division One) and Fulham (Division Two). Test matches: Swindon Town beat Fulham 3-0 (30 April 1902, Elm Park, Reading) and kept their place; Brentford drew 1-1 with Grays United (28 April 1902) and stayed up (outcome implied, not stated); Grays were refused promotion for refusing extra time. West Hampstead, Shepherds Bush and Maidenhead resigned from Division Two. Division One: 1 Portsmouth [portsmouth] P30 W20 D7 L3 67-24 47 pts; 2 Tottenham Hotspur [tottenham-hotspur] P30 W18 D6 L6 61-22 42 pts; 3 Southampton [southampton] P30 W18 D6 L6 71-28 42 pts; 4 West Ham United [west-ham-united] P30 W17 D6 L7 45-28 40 pts; 5 Reading [reading] P30 W16 D7 L7 57-24 39 pts; 6 Millwall Athletic [millwall-athletic] P30 W13 D6 L11 46-31 32 pts; 7 Luton Town [luton-town] P30 W11 D10 L9 31-36 32 pts; 8 Kettering [kettering] P30 W12 D5 L13 44-39 29 pts; 9 Bristol Rovers [bristol-rovers] P30 W12 D5 L13 43-39 29 pts; 10 New Brompton [new-brompton] P30 W10 D7 L13 39-38 27 pts; 11 Northampton Town [northampton-town] P30 W11 D5 L14 53-65 27 pts; 12 Queens Park Rangers [queens-park-rangers] P30 W9 D6 L15 34-55 24 pts; 13 Watford [watford] P30 W9 D4 L17 36-58 22 pts; 14 Wellingborough [wellingborough] P30 W9 D3 L18 34-72 21 pts; 15 Brentford [brentford] P30 W7 D6 L17 34-61 20 pts; 16 Swindon Town [swindon-town] P30 W2 D3 L25 17-92 7 pts. Division Two: 1 Fulham [fulham] P16 W13 D0 L3 51-19 26 pts; 2 Grays United [grays-united] P16 W12 D1 L3 49-14 25 pts; 3 Brighton & Hove Albion [brighton-and-hove-albion] P16 W11 D0 L5 34-17 22 pts; 4 Wycombe Wanderers [wycombe-wanderers] P16 W7 D3 L6 36-30 17 pts; 5 West Hampstead [west-hampstead] P16 W6 D4 L6 39-29 16 pts; 6 Shepherds Bush [shepherds-bush] P16 W6 D1 L9 31-31 13 pts; 7 Southall [southall] P16 W5 D2 L9 28-52 12 pts; 8 Maidenhead [maidenhead] P16 W3 D1 L12 23-59 7 pts; 9 Chesham Town [chesham-town] P16 W2 D2 L12 24-64 6 pts.  Checks run in code per division: Division One : wins 194, losses 194, goals 712-712; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 65, losses 65, goals 315-315; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1903-southern-league-tables-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-southern-league-tables-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Southern_Football_League"
+  ],
+  "notes": "Southern League 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Southampton (Division One) and Fulham (Division Two, promoted because Division One was enlarged to 18 clubs). Fulham and Brighton & Hove Albion level on 15 points, Fulham first on goal average. Test matches 27 April 1903: Brentford beat Fulham 7-2 (stayed up); Brighton & Hove Albion beat Watford 5-3 at the Memorial Grounds (Brighton promoted, Watford relegated). Millwall Athletic became Millwall at season end. Division One: 1 Southampton [southampton] P30 W20 D8 L2 83-20 48 pts; 2 Reading [reading] P30 W19 D7 L4 72-30 45 pts; 3 Portsmouth [portsmouth] P30 W17 D7 L6 69-32 41 pts; 4 Tottenham Hotspur [tottenham-hotspur] P30 W14 D7 L9 47-31 35 pts; 5 Bristol Rovers [bristol-rovers] P30 W13 D8 L9 46-34 34 pts; 6 New Brompton [new-brompton] P30 W11 D11 L8 37-35 33 pts; 7 Millwall Athletic [millwall-athletic] P30 W14 D3 L13 52-37 31 pts; 8 Northampton Town [northampton-town] P30 W12 D6 L12 39-48 30 pts; 9 Queens Park Rangers [queens-park-rangers] P30 W11 D6 L13 34-42 28 pts; 10 West Ham United [west-ham-united] P30 W9 D10 L11 35-49 28 pts; 11 Luton Town [luton-town] P30 W10 D7 L13 43-44 27 pts; 12 Swindon Town [swindon-town] P30 W10 D7 L13 38-46 27 pts; 13 Kettering [kettering] P30 W8 D11 L11 33-40 27 pts; 14 Wellingborough [wellingborough] P30 W11 D3 L16 36-56 25 pts; 15 Watford [watford] P30 W6 D4 L20 35-87 16 pts; 16 Brentford [brentford] P30 W2 D1 L27 16-84 5 pts. Division Two: 1 Fulham [fulham] P10 W7 D1 L2 27-7 15 pts; 2 Brighton & Hove Albion [brighton-and-hove-albion] P10 W7 D1 L2 34-11 15 pts; 3 Grays United [grays-united] P10 W7 D0 L3 28-12 14 pts; 4 Wycombe Wanderers [wycombe-wanderers] P10 W3 D3 L4 13-19 9 pts; 5 Chesham Town [chesham-town] P10 W2 D1 L7 9-37 5 pts; 6 Southall [southall] P10 W1 D0 L9 10-35 2 pts.  Checks run in code per division: Division One : wins 187, losses 187, goals 715-715; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 27, losses 27, goals 121-121; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1904-southern-league-tables-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-southern-league-tables-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Southern_Football_League"
+  ],
+  "notes": "Southern League 1903-04, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Southampton (Division One) and Watford (Division Two, promoted; the first season without test matches). Kettering left the league at season end (resigned); in Division Two Millwall II and Chesham Town resigned. No club applied to the Football League. Division One: 1 Southampton [southampton] P34 W22 D6 L6 75-30 50 pts; 2 Tottenham Hotspur [tottenham-hotspur] P34 W16 D11 L7 54-37 43 pts; 3 Bristol Rovers [bristol-rovers] P34 W17 D8 L9 64-42 42 pts; 4 Portsmouth [portsmouth] P34 W17 D8 L9 41-38 42 pts; 5 Queens Park Rangers [queens-park-rangers] P34 W15 D11 L8 53-37 41 pts; 6 Reading [reading] P34 W14 D13 L7 48-35 41 pts; 7 Millwall [millwall-athletic] P34 W16 D8 L10 64-42 40 pts; 8 Luton Town [luton-town] P34 W14 D12 L8 38-33 40 pts; 9 Plymouth Argyle [plymouth-argyle] P34 W13 D10 L11 44-34 36 pts; 10 Swindon Town [swindon-town] P34 W10 D11 L13 30-42 31 pts; 11 Fulham [fulham] P34 W9 D12 L13 34-36 30 pts; 12 West Ham United [west-ham-united] P34 W10 D7 L17 39-44 27 pts; 13 Brentford [brentford] P34 W9 D9 L16 34-48 27 pts; 14 Wellingborough [wellingborough] P34 W11 D5 L18 44-63 27 pts; 15 Northampton Town [northampton-town] P34 W10 D7 L17 36-60 27 pts; 16 New Brompton [new-brompton] P34 W6 D13 L15 26-43 25 pts; 17 Brighton & Hove Albion [brighton-and-hove-albion] P34 W6 D12 L16 46-69 24 pts; 18 Kettering [kettering] P34 W6 D7 L21 39-76 19 pts. Division Two: 1 Watford [watford] P20 W18 D2 L0 70-15 38 pts; 2 Portsmouth II P20 W15 D2 L3 85-25 32 pts; 3 Millwall II P20 W9 D4 L7 35-39 22 pts; 4 Southampton II P20 W9 D3 L8 59-35 21 pts; 5 Grays United [grays-united] P20 W9 D3 L8 25-55 21 pts; 6 Fulham II P20 W8 D4 L8 40-34 20 pts; 7 Swindon Town II P20 W8 D3 L9 50-44 19 pts; 8 Reading II P20 W8 D2 L10 43-42 18 pts; 9 Wycombe Wanderers [wycombe-wanderers] P20 W5 D5 L10 29-64 15 pts; 10 Southall [southall] P20 W4 D2 L14 25-62 10 pts; 11 Chesham Town [chesham-town] P20 W1 D2 L17 19-65 4 pts.  Checks run in code per division: Division One : wins 221, losses 221, goals 809-809; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 94, losses 94, goals 480-480; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1905-southern-league-tables-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-southern-league-tables-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League"
+  ],
+  "notes": "Southern League 1904-05, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Bristol Rovers (Division One, first title) and Fulham II (Division Two). Wellingborough left (resigned). Division Two: Clapton Orient were elected to the Football League; Brighton & Hove Albion II and Southall resigned. No test matches. Division One: 1 Bristol Rovers [bristol-rovers] P34 W20 D8 L6 74-36 48 pts; 2 Reading [reading] P34 W18 D7 L9 57-38 43 pts; 3 Southampton [southampton] P34 W18 D7 L9 54-40 43 pts; 4 Plymouth Argyle [plymouth-argyle] P34 W18 D5 L11 57-39 41 pts; 5 Tottenham Hotspur [tottenham-hotspur] P34 W15 D8 L11 53-34 38 pts; 6 Fulham [fulham] P34 W14 D10 L10 46-34 38 pts; 7 Queens Park Rangers [queens-park-rangers] P34 W14 D8 L12 51-46 36 pts; 8 Portsmouth [portsmouth] P34 W16 D4 L14 61-56 36 pts; 9 New Brompton [new-brompton] P34 W11 D11 L12 40-40 33 pts; 10 Watford [watford] P34 W15 D3 L16 44-45 33 pts; 11 West Ham United [west-ham-united] P34 W12 D8 L14 48-42 32 pts; 12 Brighton & Hove Albion [brighton-and-hove-albion] P34 W13 D6 L15 44-45 32 pts; 13 Northampton Town [northampton-town] P34 W12 D8 L14 43-54 32 pts; 14 Brentford [brentford] P34 W10 D9 L15 33-38 29 pts; 15 Millwall [millwall-athletic] P34 W11 D7 L16 38-47 29 pts; 16 Swindon Town [swindon-town] P34 W12 D5 L17 41-59 29 pts; 17 Luton Town [luton-town] P34 W12 D3 L19 45-54 27 pts; 18 Wellingborough [wellingborough] P34 W5 D3 L26 25-107 13 pts. Division Two: 1 Fulham II P22 W16 D4 L2 78-25 36 pts; 2 Portsmouth II P22 W14 D2 L6 75-28 30 pts; 3 Swindon Town II P22 W12 D3 L7 54-47 27 pts; 4 Grays United [grays-united] P22 W11 D3 L8 61-40 25 pts; 5 Southampton II P22 W10 D5 L7 52-35 25 pts; 6 Brighton & Hove Albion II P22 W9 D3 L10 48-49 21 pts; 7 West Ham United II P22 W8 D5 L9 45-47 21 pts; 8 Clapton Orient [clapton-orient] P22 W7 D7 L8 47-56 21 pts; 9 Watford II P22 W5 D6 L11 30-62 16 pts; 10 Southall [southall] P22 W7 D2 L13 31-66 16 pts; 11 Wycombe Wanderers [wycombe-wanderers] P22 W6 D2 L14 37-70 14 pts; 12 Reading II P22 W4 D4 L14 24-57 12 pts.  Checks run in code per division: Division One : wins 246, losses 246, goals 854-854; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 109, losses 109, goals 582-582; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1899-midland-league-table-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-midland-league-table-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Doncaster Rovers. Printed footers: Chesterfield FL2 (Football League Second Division); Sheffield United II, The Wednesday II, Long Eaton Rangers and Mexborough marked left. Newly admitted: Northampton Town, Newark, Barnsley II and Lincoln City II. Printed total 646 goals. Table: 1 Doncaster Rovers [doncaster-rovers] P26 W14 D5 L7 56-47 33 pts; 2 Ilkeston Town [ilkeston-town-1882] P26 W15 D2 L9 55-37 32 pts; 3 Kettering [kettering] P26 W12 D7 L7 47-32 31 pts; 4 Chesterfield [chesterfield-town] P26 W14 D3 L9 59-42 31 pts; 5 Wellingborough [wellingborough] P26 W11 D6 L9 49-34 28 pts; 6 Burton Wanderers [burton-wanderers] P26 W11 D5 L10 49-38 27 pts; 7 Rushden Town [rushden-town] P26 W12 D3 L11 44-42 27 pts; 8 Derby County II P26 W10 D5 L11 61-47 25 pts; 9 Sheffield United II P26 W9 D7 L10 45-45 25 pts; 10 The Wednesday II P26 W10 D5 L11 42-52 25 pts; 11 Heanor Town [heanor-town] P26 W8 D5 L13 35-53 21 pts; 12 Leicester Fosse II P26 W9 D2 L15 34-58 20 pts; 13 Long Eaton Rangers [long-eaton-rangers] P26 W9 D2 L15 37-65 20 pts; 14 Mexborough [mexborough] P26 W8 D3 L15 33-54 19 pts.  Checks run in code per division: : wins 152, losses 152, goals 646-646; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-midland-league-table-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-midland-league-table-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Kettering (also marked SL1: joined Southern League Division One). Heanor Town and Barnsley II marked left. Newly admitted: Sheffield United II, Hinckley Town, Worksop Town and Coalville Town FC. Printed total 622 goals. Table: 1 Kettering [kettering] P24 W16 D5 L3 57-24 37 pts; 2 Wellingborough [wellingborough] P24 W16 D4 L4 64-38 36 pts; 3 Northampton Town [northampton-town] P24 W16 D2 L6 66-36 34 pts; 4 Derby County II P24 W11 D5 L8 63-46 27 pts; 5 Lincoln City II P24 W11 D3 L10 45-46 25 pts; 6 Heanor Town [heanor-town] P24 W9 D7 L8 31-36 25 pts; 7 Doncaster Rovers [doncaster-rovers] P24 W9 D6 L9 51-42 24 pts; 8 Ilkeston Town [ilkeston-town-1882] P24 W9 D6 L9 43-44 24 pts; 9 Newark [newark-fc] P24 W10 D1 L13 51-50 21 pts; 10 Burton Wanderers [burton-wanderers] P24 W6 D6 L12 40-62 18 pts; 11 Rushden Town [rushden-town] P24 W7 D2 L15 38-56 16 pts; 12 Barnsley II P24 W5 D6 L13 39-68 16 pts; 13 Leicester Fosse II P24 W3 D3 L18 34-74 9 pts.  Checks run in code per division: : wins 128, losses 128, goals 622-622; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-midland-league-table-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-midland-league-table-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Sheffield United II. Printed footers: Doncaster Rovers FL2; Northampton Town and Wellingborough SL1 (Southern League Division One); Rushden Town left; Burton Wanderers merge. Newly admitted: Walsall (FL2), The Wednesday II (Sheffield), Whitwick White Cross, Grimsby Town II, Barnsley II and Burton United II. Printed total 783 goals. Table: 1 Sheffield United II P26 W21 D3 L2 78-23 45 pts; 2 Doncaster Rovers [doncaster-rovers] P26 W17 D2 L7 87-32 36 pts; 3 Northampton Town [northampton-town] P26 W13 D7 L6 65-43 33 pts; 4 Derby County II P26 W14 D4 L8 74-45 32 pts; 5 Hinckley Town [hinckley-town] P26 W12 D6 L8 55-44 30 pts; 6 Newark [newark-fc] P26 W13 D2 L11 56-50 28 pts; 7 Wellingborough [wellingborough] P26 W12 D4 L10 44-46 28 pts; 8 Ilkeston Town [ilkeston-town-1882] P26 W10 D4 L12 70-50 24 pts; 9 Leicester Fosse II P26 W11 D1 L14 60-64 23 pts; 10 Lincoln City II P26 W7 D7 L12 46-49 21 pts; 11 Rushden Town [rushden-town] P26 W8 D5 L13 35-61 21 pts; 12 Worksop Town [worksop-town] P26 W8 D4 L14 50-75 20 pts; 13 Coalville Town FC P26 W5 D2 L19 30-102 12 pts; 14 Burton Wanderers [burton-wanderers] P26 W4 D3 L19 33-99 11 pts.  Checks run in code per division: : wins 155, losses 155, goals 783-783; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-midland-league-table-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-midland-league-table-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Barnsley II. Coalville Town FC marked left. Newly admitted: Denaby United, Gainsborough Trinity II, Chesterfield II and Doncaster Rovers II. Printed total 887 goals. Table: 1 Barnsley II P28 W19 D4 L5 72-46 42 pts; 2 Sheffield United II P28 W18 D3 L7 92-31 39 pts; 3 The Wednesday II P28 W13 D11 L4 82-32 37 pts; 4 Grimsby Town II P28 W16 D3 L9 72-38 35 pts; 5 Walsall [walsall] P28 W14 D7 L7 51-37 35 pts; 6 Newark [newark-fc] P28 W13 D5 L10 58-45 31 pts; 7 Whitwick White Cross [whitwick-white-cross] P28 W14 D3 L11 71-56 31 pts; 8 Lincoln City II P28 W12 D5 L11 53-57 29 pts; 9 Hinckley Town [hinckley-town] P28 W11 D4 L13 59-55 26 pts; 10 Worksop Town [worksop-town] P28 W9 D7 L12 61-67 25 pts; 11 Derby County II P28 W10 D2 L16 57-90 22 pts; 12 Ilkeston Town [ilkeston-town-1882] P28 W9 D1 L18 48-80 19 pts; 13 Leicester Fosse II P28 W7 D5 L16 38-70 19 pts; 14 Burton United II P28 W7 D4 L17 41-77 18 pts; 15 Coalville Town FC P28 W5 D2 L21 32-106 12 pts.  Checks run in code per division: : wins 177, losses 177, goals 887-887; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1903-midland-league-table-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-midland-league-table-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: The Wednesday II (Sheffield). Footers: Doncaster Rovers II, Walsall, Burton United II and Leicester Fosse II marked left; Ilkeston Town printed with a zero row (left). Newly admitted: Doncaster Rovers (FL2), Rotherham Town, Nottingham Forest II, Gresley Rovers and Thornhill United. Printed total 927 goals. Table: 1 The Wednesday II P32 W24 D3 L5 98-26 51 pts; 2 Derby County II P32 W17 D10 L5 63-44 44 pts; 3 Worksop Town [worksop-town] P32 W19 D5 L8 69-51 43 pts; 4 Sheffield United II P32 W16 D7 L9 56-48 39 pts; 5 Barnsley II P32 W16 D6 L10 55-43 38 pts; 6 Hinckley Town [hinckley-town] P32 W14 D7 L11 61-51 35 pts; 7 Whitwick White Cross [whitwick-white-cross] P32 W13 D8 L11 56-48 34 pts; 8 Doncaster Rovers II P32 W13 D5 L14 52-46 31 pts; 9 Walsall [walsall] P32 W12 D7 L13 52-48 31 pts; 10 Newark [newark-fc] P32 W14 D3 L15 60-57 31 pts; 11 Chesterfield II P32 W12 D6 L14 48-49 30 pts; 12 Grimsby Town II P32 W12 D4 L16 51-47 28 pts; 13 Burton United II P32 W11 D6 L15 54-72 28 pts; 14 Denaby United [denaby-united] P32 W9 D8 L15 40-59 26 pts; 15 Lincoln City II P32 W9 D2 L21 44-73 20 pts; 16 Gainsborough Trinity II P32 W6 D7 L19 38-78 19 pts; 17 Leicester Fosse II P32 W6 D4 L22 30-87 16 pts; - Ilkeston Town [ilkeston-town-1882] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: : wins 223, losses 223, goals 927-927; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1904-midland-league-table-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-midland-league-table-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1903-04, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Sheffield United II. Footers: Chesterfield II namechange; Grimsby Town II, Hinckley Town and Whitwick White Cross left; Doncaster Rovers FL2. Newly admitted: Stockport County (FL2), Doncaster Rovers II and Notts County II (Nottingham). Printed total 1107 goals. Table: 1 Sheffield United II P34 W26 D4 L4 101-24 56 pts; 2 The Wednesday II P34 W25 D5 L4 104-28 55 pts; 3 Newark [newark-fc] P34 W17 D5 L12 64-45 39 pts; 4 Nottingham Forest II P34 W15 D9 L10 57-50 39 pts; 5 Chesterfield II P34 W14 D10 L10 57-50 38 pts; 6 Rotherham Town [rotherham-town] P34 W15 D8 L11 67-49 38 pts; 7 Derby County II P34 W15 D6 L13 63-53 36 pts; 8 Barnsley II P34 W16 D2 L16 66-70 34 pts; 9 Grimsby Town II P34 W15 D4 L15 56-62 34 pts; 10 Hinckley Town [hinckley-town] P34 W15 D4 L15 61-73 34 pts; 11 Doncaster Rovers [doncaster-rovers] P34 W13 D5 L16 58-55 31 pts; 12 Thornhill United [thornhill-united] P34 W10 D9 L15 49-58 29 pts; 13 Gresley Rovers [gresley-rovers] P34 W10 D8 L16 60-84 28 pts; 14 Denaby United [denaby-united] P34 W8 D11 L15 40-75 27 pts; 15 Whitwick White Cross [whitwick-white-cross] P34 W10 D6 L18 47-67 26 pts; 16 Worksop Town [worksop-town] P34 W10 D6 L18 57-83 26 pts; 17 Gainsborough Trinity II P34 W7 D9 L18 52-89 23 pts; 18 Lincoln City II P34 W7 D5 L22 48-92 19 pts.  Checks run in code per division: : wins 248, losses 248, goals 1107-1107; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1905-midland-league-table-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-midland-league-table-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engmidlandhist.html"
+  ],
+  "notes": "Midland League 1904-05, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Sheffield United II. Footers: Thornhill United namechange; Stockport County FL2; Chesterfield Town II, Derby County II and Doncaster Rovers II left. Newly admitted: Doncaster Rovers (FL2), Mexborough, Grimsby Town II, Leeds City II and Grantham Avenue. Printed total 1022 goals. Table: 1 Sheffield United II P32 W22 D4 L6 107-33 48 pts; 2 Nottingham Forest II P32 W20 D5 L7 85-49 45 pts; 3 Newark [newark-fc] P32 W16 D12 L4 61-30 44 pts; 4 The Wednesday II P32 W18 D6 L8 80-43 42 pts; 5 Thornhill United [thornhill-united] P32 W18 D5 L9 58-41 41 pts; 6 Rotherham Town [rotherham-town] P32 W17 D6 L9 74-46 40 pts; 7 Notts County II P32 W17 D5 L10 79-48 39 pts; 8 Gainsborough Trinity II P32 W14 D3 L15 67-70 31 pts; 9 Worksop Town [worksop-town] P32 W11 D8 L13 63-62 30 pts; 10 Denaby United [denaby-united] P32 W12 D5 L15 45-50 29 pts; 11 Stockport County [stockport-county] P32 W12 D4 L16 47-83 28 pts; 12 Barnsley II P32 W12 D3 L17 56-63 27 pts; 13 Chesterfield Town II P32 W9 D6 L17 34-55 24 pts; 14 Derby County II P32 W9 D5 L18 53-99 23 pts; 15 Gresley Rovers [gresley-rovers] P32 W8 D6 L18 46-73 22 pts; 16 Lincoln City II P32 W7 D7 L18 38-72 21 pts; 17 Doncaster Rovers II P32 W3 D4 L25 29-105 10 pts.  Checks run in code per division: : wins 225, losses 225, goals 1022-1022; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1899-lancashire-league-table-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-lancashire-league-table-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/englancashirehist.html"
+  ],
+  "notes": "Lancashire League 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Chorley. Footers: Ashton North End, Halliwell Rovers left; FC Nelson folded (zero row as printed). Newly admitted: Blackpool (FL2), Darwen (FL2), White Star Wanderers, Earlestown and South Liverpool FC. Printed total 540 goals. Table: 1 Chorley [chorley] P24 W17 D5 L2 42-17 39 pts; 2 Southport Central [southport-central] P24 W12 D8 L4 41-18 32 pts; 3 Ashton North End [ashton-north-end] P24 W13 D5 L6 35-29 31 pts; 4 Crewe Alexandra [crewe-alexandra] P24 W11 D5 L8 61-34 27 pts; 5 Stalybridge Rovers [stalybridge-rovers] P24 W12 D3 L9 53-53 27 pts; 6 Stockport County [stockport-county] P24 W12 D2 L10 48-42 26 pts; 7 Wigan County [wigan-county] P24 W8 D8 L8 57-36 24 pts; 8 Middleton [middleton-fc] P24 W8 D8 L8 40-41 24 pts; 9 Haydock [haydock] P24 W10 D0 L14 43-48 20 pts; 10 Halliwell Rovers [halliwell-rovers] P24 W6 D5 L13 31-42 17 pts; 11 Horwich [horwich] P24 W8 D1 L15 27-47 17 pts; 12 Rochdale [rochdale-afc-1896] P24 W6 D3 L15 34-80 15 pts; 13 South Shore [south-shore] P24 W5 D3 L16 28-53 13 pts; - FC Nelson [nelson] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: : wins 128, losses 128, goals 540-540; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-lancashire-league-table-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-lancashire-league-table-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/englancashirehist.html"
+  ],
+  "notes": "Lancashire League 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Stockport County (also marked FL2: elected to the Football League Second Division). Blackpool also FL2/merge: Blackpool and South Shore merged to form Blackpool (South Shore zero row as printed). White Star Wanderers marked Comb (to The Combination); Rochdale, Wigan County, South Liverpool FC, Horwich and Middleton left. Newly admitted: Blackburn Rovers II, Wigan United, Nelson FC and Bolton Wanderers II. Printed total 745 goals. Table: 1 Stockport County [stockport-county] P28 W21 D3 L4 80-23 45 pts; 2 Stalybridge Rovers [stalybridge-rovers] P28 W16 D8 L4 61-23 40 pts; 3 Blackpool [blackpool] P28 W16 D6 L6 79-36 38 pts; 4 Crewe Alexandra [crewe-alexandra] P28 W16 D4 L8 87-48 36 pts; 5 Darwen [darwen] P28 W13 D10 L5 56-31 36 pts; 6 Chorley [chorley] P28 W15 D6 L7 49-28 36 pts; 7 Southport Central [southport-central] P28 W14 D5 L9 49-32 33 pts; 8 White Star Wanderers [white-star-wanderers] P28 W11 D4 L13 51-56 26 pts; 9 Rochdale [rochdale-afc-1896] P28 W9 D7 L12 50-53 25 pts; 10 Haydock [haydock] P28 W9 D5 L14 40-57 23 pts; 11 Earlestown [earlestown] P28 W7 D5 L16 40-64 19 pts; 12 Wigan County [wigan-county] P28 W5 D8 L15 26-59 18 pts; 13 South Liverpool FC P28 W5 D7 L16 32-66 17 pts; 14 Horwich [horwich] P28 W5 D6 L17 27-70 16 pts; 15 Middleton [middleton-fc] P28 W5 D2 L21 18-99 12 pts; - South Shore [south-shore] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: : wins 167, losses 167, goals 745-745; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-lancashire-league-table-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-lancashire-league-table-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/englancashirehist.html"
+  ],
+  "notes": "Lancashire League 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Stalybridge Rovers (level with Southport Central on 33 points, printed in this order). Footers: Crewe Alexandra left; Blackburn Rovers II, Nelson FC and Bolton Wanderers II marked LComb (Lancashire Combination). Newly admitted: St.Helens Town, Rochdale, Workington FC, Prescot, Barrow and Bacup. Printed total 377 goals. Table: 1 Stalybridge Rovers [stalybridge-rovers] P20 W15 D3 L2 55-14 33 pts; 2 Southport Central [southport-central] P20 W15 D3 L2 49-15 33 pts; 3 Crewe Alexandra [crewe-alexandra] P20 W12 D2 L6 45-23 26 pts; 4 Darwen [darwen] P20 W10 D3 L7 40-25 23 pts; 5 Blackburn Rovers II P20 W6 D8 L6 34-31 20 pts; 6 Nelson FC [nelson] P20 W8 D4 L8 33-35 20 pts; 7 Chorley [chorley] P20 W9 D1 L10 31-26 19 pts; 8 Earlestown [earlestown] P20 W8 D3 L9 31-45 19 pts; 9 Bolton Wanderers II P20 W4 D4 L12 26-41 12 pts; 10 Wigan United [wigan-united] P20 W3 D3 L14 21-49 9 pts; 11 Haydock [haydock] P20 W2 D2 L16 12-73 6 pts.  Checks run in code per division: : wins 92, losses 92, goals 377-377; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-lancashire-league-table-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-lancashire-league-table-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/englancashirehist.html"
+  ],
+  "notes": "Lancashire League 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Darwen. Prescot and Haydock marked left. Newly admitted: St.Helens Recreation. Printed total 611 goals. Table: 1 Darwen [darwen] P24 W18 D6 L0 78-16 42 pts; 2 Southport Central [southport-central] P24 W16 D4 L4 56-25 36 pts; 3 Wigan United [wigan-united] P24 W15 D3 L6 56-25 33 pts; 4 Earlestown [earlestown] P24 W12 D5 L7 54-37 29 pts; 5 Stalybridge Rovers [stalybridge-rovers] P24 W11 D4 L9 36-29 26 pts; 6 St.Helens Town [st-helens-town] P24 W11 D3 L10 42-43 25 pts; 7 Rochdale [rochdale-afc-1896] P24 W10 D3 L11 48-46 23 pts; 8 Workington FC P24 W9 D4 L11 57-50 22 pts; 9 Prescot [prescot] P24 W9 D4 L11 40-40 22 pts; 10 Barrow [barrow] P24 W8 D3 L13 52-58 19 pts; 11 Chorley [chorley] P24 W7 D4 L13 44-57 18 pts; 12 Bacup [bacup-borough] P24 W4 D3 L17 31-81 11 pts; 13 Haydock [haydock] P24 W2 D2 L20 17-104 6 pts.  Checks run in code per division: : wins 132, losses 132, goals 611-611; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1903-lancashire-league-table-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-lancashire-league-table-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/englancashirehist.html"
+  ],
+  "notes": "Lancashire League 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Southport Central (also marked LComb2: to Lancashire Combination Division Two). The page prints Darwen LComb1 and says the Lancashire League folded after this season (its 14th). Footers: Workington FC, Rochdale and Wigan United left. Printed total 516(519) goals. Table: 1 Southport Central [southport-central] P22 W17 D2 L3 49-18 36 pts; 2 Darwen [darwen] P22 W15 D1 L6 68-21 31 pts; 3 Barrow [barrow] P22 W14 D3 L5 42-24 31 pts; 4 Stalybridge Rovers [stalybridge-rovers] P22 W12 D4 L6 40-25 28 pts; 5 St.Helens Recreation [st-helens-recreation] P22 W13 D1 L8 51-41 27 pts; 6 Workington FC P22 W11 D3 L8 57-47 25 pts; 7 Rochdale [rochdale-afc-1896] P22 W9 D3 L10 54-52 21 pts; 8 St.Helens Town [st-helens-town] P22 W8 D2 L12 31-42 18 pts; 9 Earlestown [earlestown] P22 W8 D0 L14 43-48 16 pts; 10 Chorley [chorley] P22 W7 D2 L13 38-50 16 pts; 11 Bacup [bacup-borough] P22 W3 D4 L15 25-77 10 pts; 12 Wigan United [wigan-united] P22 W1 D3 L18 18-74 5 pts.  Checks run in code per division: : wins 118, losses 118, goals 516-519; printed mismatches: GF 516 v GA 519."
+ },
+ {
+  "id": "press-1899-combination-league-table-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-combination-league-table-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Everton Liverpool II (also marked LComb: Lancashire Combination, with Liverpool II). White Star Wanderers (-2) as printed; Tranmere Rovers, Chester, Buxton and Garston Copper Works marked left; White Star Wanderers and South Liverpool FC marked LLg (Lancashire League). Newly admitted: Birkenhead, Newtown AFC and Aberystwyth FC. Printed total 849 goals. Table: 1 Everton Liverpool II P28 W23 D4 L1 112-18 50 pts; 2 Liverpool II P28 W21 D3 L4 87-22 45 pts; 3 Tranmere Rovers [tranmere-rovers] P28 W15 D4 L9 54-33 34 pts; 4 Druids Ruabon [druids] P28 W16 D1 L11 64-31 33 pts; 5 Wrexham [wrexham] P28 W15 D3 L10 55-48 33 pts; 6 Chester [chester] P28 W13 D5 L10 60-57 31 pts; 7 Bangor FC [bangor] P28 W12 D6 L10 63-78 30 pts; 8 Chirk AAA [chirk] P28 W12 D3 L13 44-48 27 pts; 9 Llandudno Swifts [llandudno-swifts] P28 W12 D3 L13 48-58 27 pts; 10 White Star Wanderers [white-star-wanderers] P28 W11 D6 L11 68-54 26 pts (-2); 11 South Liverpool FC P28 W9 D4 L15 36-52 22 pts; 12 Oswestry United [oswestry-united] P28 W9 D2 L17 49-73 20 pts; 13 Buxton [buxton] P28 W7 D2 L19 43-102 16 pts; 14 Garston Copper Works [garston-copper-works] P28 W5 D2 L21 31-77 12 pts; 15 Rhyl [rhyl] P28 W6 D0 L22 35-98 12 pts.  Checks run in code per division: : wins 186, losses 186, goals 849-849; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-combination-league-table-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-combination-league-table-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Chirk AAA. Oswestry United (-2) as printed. Druids Ruabon, Newtown AFC and Aberystwyth FC marked left; Llandudno Swifts zero row (left). The page cites The Cardigan County Times, 5 May 1900, for this table (not fetched here). Newly admitted: White Star Wanderers, Hudson's Liverpool, Tranmere Rovers (Birkenhead), Warrington, Buckley Victoria and Newton-le-Willows. Printed total 309 goals (page totals line 144-142 points, 59 26 59 W D L): the rows sum to 307 goals each side, so the printed 309 does not match the rows (printed mismatch, not resolved). Table: 1 Chirk AAA [chirk] P16 W10 D4 L2 36-12 24 pts; 2 Wrexham [wrexham] P16 W11 D1 L4 58-25 23 pts; 3 Druids Ruabon [druids] P16 W9 D3 L4 38-22 21 pts; 4 Bangor FC [bangor] P16 W8 D1 L7 37-36 17 pts; 5 Birkenhead [birkenhead] P16 W4 D5 L7 26-36 13 pts; 6 Newtown AFC [newtown] P16 W6 D1 L9 34-56 13 pts; 7 Aberystwyth FC [aberystwyth-town] P16 W4 D4 L8 22-35 12 pts; 8 Oswestry United [oswestry-united] P16 W5 D2 L9 30-38 10 pts (-2); 9 Rhyl [rhyl] P16 W2 D5 L9 26-47 9 pts; - Llandudno Swifts [llandudno-swifts] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: : wins 59, losses 59, goals 307-307; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-combination-league-table-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-combination-league-table-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Wrexham. Hudson's Liverpool, Warrington and Buckley Victoria marked left. Newly admitted: Burslem Port Vale II, Nantwich, Chester, Witton Albion and Wellington Town. Printed total 526 goals. Table: 1 Wrexham [wrexham] P22 W16 D3 L3 62-20 35 pts; 2 Rhyl [rhyl] P22 W15 D2 L5 49-33 32 pts; 3 Bangor FC [bangor] P22 W13 D3 L6 62-45 29 pts; 4 Oswestry United [oswestry-united] P22 W10 D8 L4 57-28 28 pts; 5 Chirk AAA [chirk] P22 W10 D5 L7 46-40 25 pts; 6 White Star Wanderers [white-star-wanderers] P22 W8 D6 L8 45-40 22 pts; 7 Hudson's Liverpool P22 W7 D3 L12 39-42 17 pts; 8 Tranmere Rovers [tranmere-rovers] P22 W6 D5 L11 32-37 17 pts; 9 Birkenhead [birkenhead] P22 W6 D4 L12 37-52 16 pts; 10 Warrington P22 W7 D2 L13 27-57 16 pts; 11 Buckley Victoria [buckley-victoria] P22 W6 D4 L12 32-68 16 pts; 12 Newton-le-Willows P22 W3 D5 L14 38-64 11 pts.  Checks run in code per division: : wins 107, losses 107, goals 526-526; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-combination-league-table-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-combination-league-table-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Wrexham. Burslem Port Vale II (-2) and Chester (-2) as printed; Wellington Town and White Star Wanderers marked left. Newly admitted: Middlewich and Winsford United. Printed total 717(718) goals; page totals line 364-360 points, wins/draws/losses 144 76 144. Table: 1 Wrexham [wrexham] P26 W17 D7 L2 80-21 41 pts; 2 Burslem Port Vale II P26 W14 D7 L5 61-43 33 pts (-2); 3 Oswestry United [oswestry-united] P26 W12 D6 L8 55-33 30 pts; 4 Nantwich P26 W13 D4 L9 68-47 30 pts; 5 Wellington Town P26 W11 D5 L10 39-36 27 pts; 6 Bangor FC [bangor] P26 W11 D5 L10 51-74 27 pts; 7 Birkenhead [birkenhead] P26 W9 D8 L9 42-40 26 pts; 8 Witton Albion P26 W11 D3 L12 47-52 25 pts; 9 Newton-le-Willows P26 W9 D6 L11 40-71 24 pts; 10 Tranmere Rovers [tranmere-rovers] P26 W8 D7 L11 45-49 23 pts; 11 Rhyl [rhyl] P26 W6 D8 L12 45-53 20 pts; 12 White Star Wanderers [white-star-wanderers] P26 W9 D2 L15 50-63 20 pts; 13 Chirk AAA [chirk] P26 W8 D1 L17 48-69 17 pts; 14 Chester [chester] P26 W6 D7 L13 46-67 17 pts (-2).  Checks run in code per division: : wins 144, losses 144, goals 717-718; printed mismatches: GF 717 v GA 718."
+ },
+ {
+  "id": "press-1903-combination-league-table-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-combination-league-table-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Wrexham. Bangor FC (-2), Winsford United (-2) and Rhyl (-2) as printed; Burslem Port Vale II left; Newton-le-Willows marked LComb2. Newly admitted: Broughton United. Printed total 737 goals. Table: 1 Wrexham [wrexham] P26 W19 D5 L2 80-23 43 pts; 2 Nantwich P26 W15 D4 L7 69-43 34 pts; 3 Birkenhead [birkenhead] P26 W15 D4 L7 53-36 34 pts; 4 Burslem Port Vale II P26 W12 D7 L7 63-35 31 pts; 5 Oswestry United [oswestry-united] P26 W14 D2 L10 57-42 30 pts; 6 Witton Albion P26 W11 D8 L7 52-49 30 pts; 7 Chester [chester] P26 W9 D8 L9 48-49 26 pts; 8 Middlewich P26 W9 D8 L9 43-62 26 pts; 9 Bangor FC [bangor] P26 W9 D8 L9 53-72 24 pts (-2); 10 Winsford United [winsford-united] P26 W8 D5 L13 51-54 19 pts (-2); 11 Newton-le-Willows P26 W8 D3 L15 52-74 19 pts; 12 Rhyl [rhyl] P26 W8 D4 L14 52-64 18 pts (-2); 13 Tranmere Rovers [tranmere-rovers] P26 W4 D5 L17 30-64 13 pts; 14 Chirk AAA [chirk] P26 W4 D3 L19 34-70 11 pts.  Checks run in code per division: : wins 145, losses 145, goals 737-737; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1904-combination-league-table-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-combination-league-table-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1903-04, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Birkenhead. Winsford United and Witton Albion marked left. Newly admitted: Port Sunlight, Whitchurch and Druids Ruabon. Printed total 607(619) goals; page totals line 312-310 points, wins/draws/losses 131 48 133. Table: 1 Birkenhead [birkenhead] P24 W17 D3 L4 49-22 37 pts; 2 Chester [chester] P24 W14 D4 L6 64-31 32 pts; 3 Nantwich P24 W14 D3 L7 60-30 31 pts; 4 Tranmere Rovers [tranmere-rovers] P24 W13 D2 L9 46-43 28 pts; 5 Wrexham [wrexham] P24 W12 D4 L8 53-34 28 pts; 6 Bangor FC [bangor] P24 W12 D2 L10 60-54 26 pts; 7 Oswestry United [oswestry-united] P24 W11 D2 L11 42-55 24 pts; 8 Rhyl [rhyl] P24 W10 D1 L13 53-52 21 pts; 9 Middlewich P24 W8 D5 L11 37-67 21 pts; 10 Broughton United [broughton-united] P24 W8 D3 L13 40-52 19 pts; 11 Winsford United [winsford-united] P24 W6 D6 L12 39-45 18 pts; 12 Witton Albion P24 W3 D8 L13 28-59 14 pts; 13 Chirk AAA [chirk] P24 W3 D5 L16 36-75 11 pts.  Checks run in code per division: : wins 131, losses 133, goals 607-619; printed mismatches: wins 131 v losses 133; GF 607 v GA 619."
+ },
+ {
+  "id": "press-1905-combination-league-table-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-combination-league-table-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/engcombinationhist.html"
+  ],
+  "notes": "The Combination 1904-05, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Wrexham (also marked left: the club left the league). Newly admitted: Glossop II and Crewe Alexandra II. Printed total 683 goals. Table: 1 Wrexham [wrexham] P26 W21 D1 L4 70-16 43 pts; 2 Chester [chester] P26 W17 D3 L6 69-35 37 pts; 3 Broughton United [broughton-united] P26 W14 D5 L7 43-44 33 pts; 4 Nantwich P26 W11 D7 L8 66-39 29 pts; 5 Port Sunlight [port-sunlight] P26 W11 D5 L10 56-50 27 pts; 6 Tranmere Rovers [tranmere-rovers] P26 W10 D7 L9 41-37 27 pts; 7 Rhyl [rhyl] P26 W11 D5 L10 40-44 27 pts; 8 Whitchurch P26 W11 D4 L11 60-58 26 pts; 9 Middlewich P26 W10 D2 L14 44-55 22 pts; 10 Oswestry United [oswestry-united] P26 W10 D2 L14 43-62 22 pts; 11 Birkenhead [birkenhead] P26 W7 D6 L13 35-47 20 pts; 12 Bangor FC [bangor] P26 W8 D3 L15 55-61 19 pts; 13 Druids Ruabon [druids] P26 W7 D5 L14 29-54 19 pts; 14 Chirk AAA [chirk] P26 W4 D5 L17 32-81 13 pts.  Checks run in code per division: : wins 152, losses 152, goals 683-683; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1899-northern-league-tables-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-northern-league-tables-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Northern_Football_League"
+  ],
+  "notes": "Northern League 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Bishop Auckland (Division One) and Stockton St. John's (Division Two). The page derives Pos, P and Pts from W/D/L (template tables); the page's promotion markup is ambiguous. Division Two: Brotton, Stockton Vulcan, Shildon United, Scarborough, Loftus and Howden-le-Wear played fewer than 18 matches (unplayed matches: Howden-le-Wear v Brotton, Scarborough v Shildon United, Shildon United v Scarborough, Stockton Vulcan v Loftus). Division One: 1 Bishop Auckland [bishop-auckland] P16 W9 D7 L0 35-16 25 pts; 2 Darlington [darlington] P16 W10 D3 L3 50-29 23 pts; 3 Middlesbrough [middlesbrough] P16 W7 D4 L5 29-27 18 pts; 4 South Bank [south-bank] P16 W6 D6 L4 20-21 18 pts; 5 Darlington St Augustine's [darlington-st-augustines] P16 W5 D5 L6 19-23 15 pts; 6 Leadgate Park [leadgate-park] P16 W4 D4 L8 25-30 12 pts; 7 Stockton [stockton] P16 W4 D4 L8 25-31 12 pts; 8 Tow Law [tow-law] P16 W3 D6 L7 18-25 12 pts; 9 Crook Town [crook-town] P16 W4 D1 L11 25-44 9 pts. Division Two: 1 Stockton St. John's [stockton-st-johns] P18 W11 D5 L2 38-11 27 pts; 2 Thornaby Utopians [thornaby-utopians] P18 W10 D4 L4 45-21 24 pts; 3 Thornaby [thornaby] P18 W10 D1 L7 42-28 21 pts; 4 Brotton [brotton] P17 W9 D2 L6 33-22 20 pts; 5 Stockton Vulcan P17 W10 D0 L7 29-30 20 pts; 6 Shildon United [shildon-united] P16 W7 D1 L8 21-20 15 pts; 7 West Hartlepool [west-hartlepool] P18 W6 D1 L11 23-48 13 pts; 8 Scarborough [scarborough] P16 W5 D1 L10 21-37 11 pts; 9 Loftus [loftus] P17 W4 D3 L10 18-41 11 pts; 10 Howden-le-Wear [howden-le-wear] P17 W4 D2 L11 21-33 10 pts.  Checks run in code per division: Division One : wins 52, losses 52, goals 246-246; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 76, losses 76, goals 291-291; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-northern-league-tables-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-northern-league-tables-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Northern_Football_League"
+  ],
+  "notes": "Northern League 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Darlington (Division One) and Whitby (Division Two). Division One: Tow Law left the league. Division Two: Whitby, West Hartlepool and Scarborough promoted; Thornaby, Grangetown Athletic, Loftus, Stockton Vulcan and Brotton left. Dorman, Long & Co. (resigned 15 Nov 1899, P8 W1 D1 L6 8-26) and Shildon United (resigned 13 Jan 1900, P5 W3 D1 L1 13-5) had their records expunged; they are not in the rows and not counted in the checks. Division One: 1 Darlington [darlington] P16 W12 D3 L1 42-16 27 pts; 2 Stockton St. John's [stockton-st-johns] P16 W10 D3 L3 32-17 23 pts; 3 Bishop Auckland [bishop-auckland] P16 W9 D2 L5 41-21 20 pts; 4 Darlington St Augustine's [darlington-st-augustines] P16 W7 D4 L5 34-27 18 pts; 5 South Bank [south-bank] P16 W7 D3 L6 18-26 17 pts; 6 Crook Town [crook-town] P16 W3 D7 L6 14-24 13 pts; 7 Thornaby Utopians [thornaby-utopians] P16 W3 D6 L7 14-25 12 pts; 8 Tow Law [tow-law] P16 W3 D3 L10 23-43 9 pts; 9 Stockton [stockton] P16 W2 D1 L13 25-44 5 pts. Division Two: 1 Whitby [whitby-town] P14 W9 D3 L2 49-23 21 pts; 2 Thornaby [thornaby] P14 W8 D3 L3 29-15 19 pts; 3 Grangetown Athletic [grangetown-athletic] P14 W7 D5 L2 36-24 19 pts; 4 Loftus [loftus] P14 W6 D2 L6 23-24 14 pts; 5 West Hartlepool [west-hartlepool] P14 W6 D0 L8 28-28 12 pts; 6 Scarborough [scarborough] P14 W4 D3 L7 27-34 11 pts; 7 Stockton Vulcan P14 W4 D2 L8 20-36 10 pts; 8 Brotton [brotton] P14 W3 D0 L11 20-48 6 pts.  Checks run in code per division: Division One : wins 56, losses 56, goals 243-243; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 47, losses 47, goals 232-232; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-northern-league-table-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-northern-league-table-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1900%E2%80%9301_Northern_Football_League"
+  ],
+  "notes": "Northern League 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Bishop Auckland (single division again). Thornaby Utopians and Whitby left the league. Page infobox: 110 matches, 386 goals. Goal-ratio tie-break. Table: 1 Bishop Auckland [bishop-auckland] P20 W12 D5 L3 61-22 29 pts; 2 Darlington St Augustine's [darlington-st-augustines] P20 W10 D5 L5 37-25 25 pts; 3 Darlington [darlington] P20 W11 D2 L7 55-37 24 pts; 4 Stockton [stockton] P20 W8 D5 L7 34-25 21 pts; 5 Crook Town [crook-town] P20 W7 D7 L6 38-30 21 pts; 6 Scarborough [scarborough] P20 W9 D3 L8 25-28 21 pts; 7 South Bank [south-bank] P20 W9 D3 L8 35-45 21 pts; 8 Thornaby Utopians [thornaby-utopians] P20 W8 D2 L10 30-37 18 pts; 9 Stockton St. John's [stockton-st-johns] P20 W7 D3 L10 23-35 17 pts; 10 West Hartlepool [west-hartlepool] P20 W5 D5 L10 31-37 15 pts; 11 Whitby [whitby-town] P20 W2 D4 L14 17-65 8 pts.  Checks run in code per division: : wins 88, losses 88, goals 386-386; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-northern-league-table-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-northern-league-table-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901%E2%80%9302_Northern_Football_League"
+  ],
+  "notes": "Northern League 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Bishop Auckland. Page infobox: 90 matches, 293 goals. The page cites an archived poolstats.co.uk page (dead link). Table: 1 Bishop Auckland [bishop-auckland] P18 W12 D3 L3 48-22 27 pts; 2 Grangetown Athletic [grangetown-athletic] P18 W9 D8 L1 34-14 26 pts; 3 Darlington [darlington] P18 W9 D4 L5 37-22 22 pts; 4 South Bank [south-bank] P18 W7 D6 L5 32-23 20 pts; 5 Darlington St Augustine's [darlington-st-augustines] P18 W7 D5 L6 31-22 19 pts; 6 Stockton [stockton] P18 W6 D7 L5 25-25 19 pts; 7 Crook Town [crook-town] P18 W5 D3 L10 29-41 13 pts; 8 West Hartlepool [west-hartlepool] P18 W5 D3 L10 24-48 13 pts; 9 Scarborough [scarborough] P18 W5 D3 L10 20-35 13 pts; 10 Stockton St. John's [stockton-st-johns] P18 W2 D4 L12 13-41 8 pts.  Checks run in code per division: : wins 67, losses 67, goals 293-293; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1903-northern-league-table-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-northern-league-table-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Northern_Football_League"
+  ],
+  "notes": "Northern League 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Newcastle United A (2 points deducted for an ineligible player, still first). Stockton St. John's also lost 2 points for an ineligible player. Page infobox: 156 matches, 571 goals. Table: 1 Newcastle United A P24 W22 D0 L2 100-14 42 pts (-2); 2 Sunderland A P24 W18 D4 L2 93-22 40 pts; 3 Middlesbrough A P24 W13 D7 L4 66-30 33 pts; 4 Bishop Auckland [bishop-auckland] P24 W13 D3 L8 57-35 29 pts; 5 Stockton [stockton] P24 W9 D5 L10 35-38 23 pts; 6 Darlington [darlington] P24 W10 D3 L11 34-50 23 pts; 7 South Bank [south-bank] P24 W8 D6 L10 30-44 22 pts; 8 Crook Town [crook-town] P24 W9 D4 L11 27-41 22 pts; 9 Grangetown Athletic [grangetown-athletic] P24 W8 D4 L12 34-47 20 pts; 10 Stockton St. John's [stockton-st-johns] P24 W6 D5 L13 24-52 15 pts (-2); 11 Scarborough [scarborough] P24 W5 D4 L15 23-69 14 pts; 12 Darlington St Augustine's [darlington-st-augustines] P24 W4 D5 L15 21-58 13 pts; 13 West Hartlepool [west-hartlepool] P24 W3 D6 L15 27-71 12 pts.  Checks run in code per division: : wins 128, losses 128, goals 571-571; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1904-northern-league-table-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-northern-league-table-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Northern_Football_League"
+  ],
+  "notes": "Northern League 1903-04, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Newcastle United A. Stockton St. John's resigned on 8 October 1903; the page says their record (P3 W0 D0 L3 2-7) was transferred to Shildon Athletic and does not say whether the Shildon row includes it. Page infobox: 156 matches, 608 goals. Table: 1 Newcastle United A P24 W19 D1 L4 97-23 39 pts; 2 Bishop Auckland [bishop-auckland] P24 W17 D2 L5 55-27 36 pts; 3 Sunderland A P24 W14 D6 L4 66-32 34 pts; 4 Middlesbrough A P24 W12 D5 L7 56-32 29 pts; 5 Stockton [stockton] P24 W13 D2 L9 36-34 28 pts; 6 Darlington [darlington] P24 W11 D3 L10 48-49 25 pts; 7 Grangetown Athletic [grangetown-athletic] P24 W10 D3 L11 50-49 23 pts; 8 South Bank [south-bank] P24 W9 D1 L14 42-56 19 pts; 9 Darlington St Augustine's [darlington-st-augustines] P24 W8 D2 L14 30-58 18 pts; 10 Shildon Athletic P24 W8 D2 L14 28-54 18 pts; 11 Scarborough [scarborough] P24 W7 D2 L15 36-70 16 pts; 12 Crook Town [crook-town] P24 W5 D4 L15 33-62 14 pts; 13 West Hartlepool [west-hartlepool] P24 W5 D3 L16 31-62 13 pts.  Checks run in code per division: : wins 138, losses 138, goals 608-608; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1905-northern-league-table-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-northern-league-table-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Northern_Football_League"
+  ],
+  "notes": "Northern League 1904-05, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Newcastle United A. Sunderland A lost 2 points for an ineligible player (35 before the deduction). The page's infobox says 608 goals, but the rows sum to 572 goals each side (printed mismatch, not resolved; 608 is also the 1903-04 figure). No new clubs joined. Table: 1 Newcastle United A P24 W22 D0 L2 83-12 44 pts; 2 Sunderland A P24 W16 D3 L5 59-29 33 pts (-2); 3 Middlesbrough A P24 W13 D6 L5 69-35 32 pts; 4 Darlington [darlington] P24 W9 D6 L9 38-38 24 pts; 5 Shildon Athletic P24 W8 D7 L9 48-48 23 pts; 6 South Bank [south-bank] P24 W9 D5 L10 42-44 23 pts; 7 West Hartlepool [west-hartlepool] P24 W10 D3 L11 35-44 23 pts; 8 Bishop Auckland [bishop-auckland] P24 W10 D2 L12 51-49 22 pts; 9 Stockton [stockton] P24 W8 D6 L10 32-37 22 pts; 10 Darlington St Augustine's [darlington-st-augustines] P24 W9 D4 L11 34-43 22 pts; 11 Grangetown Athletic [grangetown-athletic] P24 W8 D4 L12 36-52 20 pts; 12 Scarborough [scarborough] P24 W4 D5 L15 22-60 13 pts; 13 Crook Town [crook-town] P24 W4 D1 L19 23-81 9 pts.  Checks run in code per division: : wins 130, losses 130, goals 572-572; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1899-western-league-tables-1898-99",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-western-league-tables-1898-99",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Western_Football_League"
+  ],
+  "notes": "Western League 1898-99, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Swindon Town (Division One) and Staple Hill (Division Two, Amateur). Warmley resigned Jan 1899 (expunged P5 W2 D0 L3 6-15) and Trowbridge Town Oct 1898 (expunged P5 W0 D0 L5 4-18); neither is in the rows. Division Two: Midsomer Norton \"2 points deducted?\" (page shows the query); page notes its own tables contained errors. Division One: 1 Swindon Town [swindon-town] P8 W5 D1 L2 16-10 11 pts; 2 Bristol St George [bristol-st-george] P8 W4 D1 L3 18-15 9 pts; 3 Southampton [southampton] P8 W4 D0 L4 18-16 8 pts; 4 Bristol Eastville Rovers P8 W2 D2 L4 14-18 6 pts; 5 Bedminster [bedminster] P8 W2 D2 L4 9-16 6 pts. Division Two (Amateur): 1 Staple Hill [staple-hill] P14 W11 D1 L2 55-15 23 pts; 2 Fishponds P14 W10 D2 L2 42-15 22 pts; 3 Mount Hill P14 W5 D3 L6 31-28 13 pts; 4 Midsomer Norton P14 W6 D3 L5 20-32 13 pts (-2); 5 Bristol Amateurs P14 W5 D2 L7 31-41 12 pts; 6 Hanham P14 W4 D3 L7 16-28 11 pts; 7 Barton Hill P14 W4 D1 L9 14-31 9 pts; 8 Cotham P14 W2 D3 L9 22-41 7 pts.  Checks run in code per division: Division One : wins 17, losses 17, goals 75-75; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two (Amateur) : wins 47, losses 47, goals 231-231; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1900-western-league-tables-1899-1900",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-western-league-tables-1899-1900",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Western_Football_League"
+  ],
+  "notes": "Western League 1899-1900, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Bristol Rovers (Division One) and Bristol East (Division Two). The page prints no position column; rows are in page order and the table is a four-club one (Bristol City rejoined from the Southern League). Division One: 1 Bristol Rovers [bristol-rovers] P6 W3 D1 L2 8-6 7 pts; 2 Bedminster [bedminster] P6 W3 D1 L2 10-12 7 pts; 3 Swindon Town [swindon-town] P6 W3 D0 L3 7-7 6 pts; 4 Bristol City [bristol-city] P6 W2 D0 L4 12-12 4 pts. Division Two: 1 Bristol East [bristol-east] P8 W6 D2 L0 31-5 14 pts; 2 Staple Hill [staple-hill] P8 W4 D4 L0 22-5 12 pts; 3 Fishponds P8 W3 D1 L4 16-29 7 pts; 4 Weston (Bath) P8 W2 D1 L5 7-19 5 pts; 5 Cotham P8 W1 D0 L7 8-26 2 pts.  Checks run in code per division: Division One : wins 11, losses 11, goals 37-37; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 16, losses 16, goals 84-84; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1901-western-league-tables-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-western-league-tables-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1900%E2%80%9301_Western_Football_League"
+  ],
+  "notes": "Western League 1900-01, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Portsmouth (Division One) and Bristol East (Division Two). Bristol City elected to the Football League Second Division. Division Two not completed: games played vary; Fishponds had 2 points deducted for an ineligible player; Bedminster St Francis and Fishponds left at season end; Weston (Bath) resigned without playing (zero row). Rows in page order. Division One: 1 Portsmouth [portsmouth] P16 W11 D2 L3 36-23 24 pts; 2 Millwall Athletic [millwall-athletic] P16 W9 D5 L2 33-14 23 pts; 3 Tottenham Hotspur [tottenham-hotspur] P16 W8 D5 L3 37-19 21 pts; 4 Queens Park Rangers [queens-park-rangers] P16 W7 D4 L5 39-24 18 pts; 5 Bristol City [bristol-city] P16 W6 D4 L6 27-24 16 pts; 6 Reading [reading] P16 W5 D5 L6 23-31 15 pts; 7 Southampton [southampton] P16 W5 D2 L9 19-29 12 pts; 8 Bristol Rovers [bristol-rovers] P16 W4 D1 L11 18-42 9 pts; 9 Swindon Town [swindon-town] P16 W2 D2 L12 9-35 6 pts. Division Two: 1 Bristol East [bristol-east] P12 W11 D0 L1 41-8 22 pts; 2 Paulton Rovers P9 W6 D2 L1 32-12 14 pts; 3 Staple Hill [staple-hill] P10 W6 D1 L3 34-17 13 pts; 4 Cotham P11 W3 D2 L6 20-49 8 pts; 5 Bedminster St Francis P6 W3 D1 L2 16-13 7 pts; 6 Weston-super-Mare P10 W2 D0 L8 12-22 4 pts; 7 Fishponds P12 W1 D0 L11 6-40 0 pts (-2); - Weston (Bath) P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: Division One : wins 57, losses 57, goals 241-241; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 32, losses 32, goals 161-161; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1902-western-league-tables-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-western-league-tables-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901%E2%80%9302_Western_Football_League"
+  ],
+  "notes": "Western League 1901-02, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Portsmouth (Division One) and Bristol East (Division Two). Swindon Town (Division One) and Weston-super-Mare (Division Two) left at season end. Rows in page order. Division One: 1 Portsmouth [portsmouth] P16 W13 D1 L2 53-16 27 pts; 2 Tottenham Hotspur [tottenham-hotspur] P16 W11 D3 L2 42-17 25 pts; 3 Reading [reading] P16 W7 D3 L6 29-22 17 pts; 4 Millwall Athletic [millwall-athletic] P16 W8 D1 L7 25-29 17 pts; 5 Bristol Rovers [bristol-rovers] P16 W8 D0 L8 25-31 16 pts; 6 Southampton [southampton] P16 W7 D1 L8 30-28 15 pts; 7 West Ham United [west-ham-united] P16 W6 D2 L8 30-20 14 pts; 8 Queens Park Rangers [queens-park-rangers] P16 W5 D1 L10 17-43 11 pts; 9 Swindon Town [swindon-town] P16 W0 D2 L14 8-53 2 pts. Division Two: 1 Bristol East [bristol-east] P16 W13 D1 L2 55-11 27 pts; 2 Bristol Rovers Reserves P16 W10 D3 L3 54-18 23 pts; 3 Paulton Rovers P16 W9 D3 L4 51-29 21 pts; 4 Staple Hill [staple-hill] P16 W9 D3 L4 30-24 21 pts; 5 Swindon Town Reserves P16 W7 D2 L7 44-35 16 pts; 6 Trowbridge Town [trowbridge-town] P16 W6 D3 L7 30-43 15 pts; 7 Bristol St George [bristol-st-george] P16 W6 D2 L8 29-36 14 pts; 8 Weston-super-Mare P16 W1 D2 L13 19-68 4 pts; 9 Cotham Amateurs P16 W1 D1 L14 23-71 3 pts.  Checks run in code per division: Division One : wins 65, losses 65, goals 259-259; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 62, losses 62, goals 335-335; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1903-western-league-tables-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-western-league-tables-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Western_Football_League"
+  ],
+  "notes": "Western League 1902-03, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Portsmouth (Division One, third title) and Bristol Rovers Reserves (Division Two). Millwall Athletic left the league at season end; Bristol St George and Cotham Amateurs (Division Two) left. The page notes some Division Two columns do not balance (source Robinson, Non-League Football Tables 1889-2006). Division One: 1 Portsmouth [portsmouth] P16 W10 D4 L2 34-14 24 pts; 2 Bristol Rovers [bristol-rovers] P16 W9 D2 L5 36-22 20 pts; 3 Southampton [southampton] P16 W7 D6 L3 32-20 20 pts; 4 Tottenham Hotspur [tottenham-hotspur] P16 W6 D7 L3 20-14 19 pts; 5 Millwall Athletic [millwall-athletic] P16 W6 D3 L7 23-29 15 pts; 6 Reading [reading] P16 W7 D0 L9 20-21 14 pts; 7 Queens Park Rangers [queens-park-rangers] P16 W6 D2 L8 18-31 14 pts; 8 Brentford [brentford] P16 W3 D4 L9 16-34 10 pts; 9 West Ham United [west-ham-united] P16 W2 D4 L10 15-29 8 pts. Division Two: 1 Bristol Rovers Reserves P14 W10 D2 L2 45-10 22 pts; 2 Bristol St George [bristol-st-george] P14 W9 D1 L4 37-25 19 pts; 3 Swindon Town Reserves P14 W8 D0 L6 59-24 16 pts; 4 Bristol East [bristol-east] P14 W6 D3 L5 23-27 15 pts; 5 Staple Hill [staple-hill] P14 W5 D3 L6 27-20 13 pts; 6 Paulton Rovers P14 W6 D1 L7 27-27 13 pts; 7 Trowbridge Town [trowbridge-town] P14 W5 D1 L8 20-48 11 pts; 8 Cotham Amateurs P14 W1 D1 L12 14-71 3 pts.  Checks run in code per division: Division One : wins 56, losses 56, goals 214-214; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 50, losses 50, goals 252-252; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1904-western-league-tables-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-western-league-tables-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Western_Football_League"
+  ],
+  "notes": "Western League 1903-04, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Tottenham Hotspur (Division One, first title) and Bristol City Reserves (Division Two). Division Two: a club marked \"Moved to the Somerset Senior League\" without a name given. The page says some Division Two columns do not balance. Division One: 1 Tottenham Hotspur [tottenham-hotspur] P16 W11 D3 L2 32-12 25 pts; 2 Southampton [southampton] P16 W9 D3 L4 30-18 21 pts; 3 Plymouth Argyle [plymouth-argyle] P16 W8 D4 L4 23-19 20 pts; 4 Portsmouth [portsmouth] P16 W7 D2 L7 24-22 16 pts; 5 Brentford [brentford] P16 W6 D4 L6 19-23 16 pts; 6 Queens Park Rangers [queens-park-rangers] P16 W5 D5 L6 15-21 15 pts; 7 Reading [reading] P16 W4 D4 L8 16-26 12 pts; 8 Bristol Rovers [bristol-rovers] P16 W4 D3 L9 29-29 11 pts; 9 West Ham United [west-ham-united] P16 W2 D4 L10 13-31 8 pts. Division Two: 1 Bristol City Reserves P18 W15 D2 L1 64-17 32 pts; 2 Staple Hill [staple-hill] P18 W13 D1 L4 53-19 27 pts; 3 Swindon Town Reserves P18 W10 D3 L5 50-30 23 pts; 4 Bristol Rovers Reserves P18 W9 D2 L7 50-30 20 pts; 5 Bristol East [bristol-east] P18 W9 D1 L8 30-27 19 pts; 6 Paulton Rovers P18 W9 D1 L8 37-46 19 pts; 7 Trowbridge Town [trowbridge-town] P18 W6 D2 L10 22-54 14 pts; 8 Warmley [warmley] P18 W3 D3 L12 32-52 9 pts; 9 Welton Rovers P18 W3 D3 L12 32-67 9 pts; 10 Radstock Town P18 W3 D2 L13 26-54 8 pts.  Checks run in code per division: Division One : wins 56, losses 56, goals 201-201; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 80, losses 80, goals 396-396; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ },
+ {
+  "id": "press-1905-western-league-tables-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-western-league-tables-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Western_Football_League"
+  ],
+  "notes": "Western League 1904-05, final tables as printed (rows: pos club [staged id] P W D L GF-GA pts; clubs without a staged record carry no id; pos \"-\" = a zero-played row kept as printed). Champions: Plymouth Argyle (Division One, first title) and Bristol Rovers Reserves (Division Two, unbeaten). Warmley resigned after 10 matches in Division Two, record expunged (zero row as printed). The Division Two template marks position 3 (Swindon Town Reserves) as left at season end, which the page text does not mention. Paulton Rovers left before the season. Division One: 1 Plymouth Argyle [plymouth-argyle] P20 W13 D4 L3 52-18 30 pts; 2 Brentford [brentford] P20 W11 D6 L3 30-22 28 pts; 3 Southampton [southampton] P20 W11 D2 L7 45-22 24 pts; 4 Portsmouth [portsmouth] P20 W10 D3 L7 29-30 23 pts; 5 West Ham United [west-ham-united] P20 W8 D4 L8 37-42 20 pts; 6 Fulham [fulham] P20 W7 D3 L10 29-32 17 pts; 7 Millwall [millwall-athletic] P20 W7 D3 L10 32-40 17 pts; 8 Tottenham Hotspur [tottenham-hotspur] P20 W5 D6 L9 20-28 16 pts; 9 Reading [reading] P20 W6 D3 L11 27-37 15 pts; 10 Bristol Rovers [bristol-rovers] P20 W7 D1 L12 32-44 15 pts; 11 Queens Park Rangers [queens-park-rangers] P20 W6 D3 L11 27-45 15 pts. Division Two: 1 Bristol Rovers Reserves P16 W13 D3 L0 76-5 29 pts; 2 Bristol City Reserves P16 W14 D1 L1 46-8 29 pts; 3 Swindon Town Reserves P16 W11 D2 L3 53-21 24 pts; 4 Staple Hill [staple-hill] P16 W7 D3 L6 27-23 17 pts; 5 Bristol East [bristol-east] P16 W7 D1 L8 38-27 15 pts; 6 Welton Rovers P16 W5 D1 L10 27-58 11 pts; 7 Radstock Town P16 W4 D1 L11 21-57 9 pts; 8 Trowbridge Town [trowbridge-town] P16 W2 D2 L12 25-64 6 pts; 9 Chippenham Town [chippenham-town] P16 W2 D0 L14 24-74 4 pts; - Warmley [warmley] P0 W0 D0 L0 0-0 0 pts.  Checks run in code per division: Division One : wins 91, losses 91, goals 360-360; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA | Division Two : wins 65, losses 65, goals 337-337; every row P = W+D+L and Pts = 2W+D, wins = losses, GF = GA."
+ }
+]
