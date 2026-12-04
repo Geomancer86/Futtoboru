@@ -1,7 +1,7 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,1928-11-24,chesterfield-fc,rochdale,3,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,darlington,new-brighton,3,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
-R1,1928-11-24,grantham-town,rhyl-athletic-1928,1,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
+R1,1928-11-24,grantham-town,rhyl,1,0,,,"SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup repoint:https://en.wikipedia.org/wiki/Rhyl_F.C. (R-584: printed Rhyl Athletic, linked to Rhyl F.C. (limited company 1928 as Rhyl Athletic, back to Rhyl 1936))"
 R1,1928-11-24,walsall,worcester-city,3,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,new-brompton,torquay-united,0,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1R,1928-11-28,torquay-united,new-brompton,5,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
@@ -21,15 +21,15 @@ R1,1928-11-24,norwich-city,chatham-town,6,1,,,SRC:https://en.wikipedia.org/wiki/
 R1,1928-11-24,northfleet,ilford,5,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,bradford-city,doncaster-rovers,4,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,crystal-palace,kettering,2,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
-R1,1928-11-24,spennymoor,hartlepools-united,5,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
+R1,1928-11-24,spennymoor-united,hartlepools-united,5,2,,,"SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_F.C. (R-584: printed Spennymoor United, linked to Spennymoor United F.C. (formed 1904 from Spennymoor Town and Weardale Ironopolis); staged spennymoor is the 1890 Town side)"
 R1,1928-11-24,annfield-plain,southport-central,1,4,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,lancaster-town,lincoln-city,1,3,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,exeter-city,barking-town,6,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,merthyr-town,dulwich-hamlet,4,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,shirebrook,mansfield-town,2,4,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
-R1,1928-11-24,newport-county,woking-1928,7,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
+R1,1928-11-24,newport-county,woking,7,0,,,"SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup repoint:https://en.wikipedia.org/wiki/Woking_F.C. (R-584: printed Woking, linked to Woking F.C. (founded 1887), the same article as the 1926-27 row)"
 R1,1928-11-24,horwich-rmi,scarborough,1,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
-R1,1928-11-24,yeovil-and-petters-united,plymouth-argyle,1,4,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
+R1,1928-11-24,yeovil-town,plymouth-argyle,1,4,,,"SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup repoint:https://en.wikipedia.org/wiki/Yeovil_Town_F.C. (R-584: printed Yeovil & Petter's United, linked to Yeovil Town F.C. (page prints the name Yeovil and Petters United after the Petters amalgamation))"
 R1,1928-11-24,wigan-borough,ashington,2,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,york-city,barrow,0,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R1,1928-11-24,peterborough-and-fletton-united,charlton-athletic,0,2,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
@@ -44,7 +44,7 @@ R2,1928-12-08,tranmere-rovers,bradford-city,0,1,,,SRC:https://en.wikipedia.org/w
 R2,1928-12-08,stockport-county,southport-central,3,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R2,1928-12-08,fulham,luton-town,0,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R2R,1928-12-13,luton-town,fulham,4,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
-R2,1928-12-08,accrington-stanley,spennymoor,7,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
+R2,1928-12-08,accrington-stanley,spennymoor-united,7,0,,,"SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_F.C. (R-584: printed Spennymoor United, linked to Spennymoor United F.C. (formed 1904 from Spennymoor Town and Weardale Ironopolis); staged spennymoor is the 1890 Town side)"
 R2,1928-12-08,brentford,plymouth-argyle,0,1,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R2,1928-12-08,norwich-city,newport-county,6,0,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup
 R2,1928-12-08,northfleet,charlton-athletic,1,5,,,SRC:https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup

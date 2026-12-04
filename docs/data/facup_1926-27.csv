@@ -13,13 +13,13 @@ R1,1926-11-27,grimsby-town,halifax-town,3,2,,,SRC:https://en.wikipedia.org/wiki/
 R1,1926-11-27,crewe-alexandra,northern-nomads,4,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,lincoln-city,rotherham-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,luton-town,london-caledonians,4,2,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
-R1,1926-11-27,boston-fc,northampton-town,1,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
+R1,1926-11-27,boston-town,northampton-town,1,1,,,"SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup repoint:https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s) (R-584: printed Boston, linked to Boston Town F.C. (1920s), formed 1894, Boston Town again from 1924)"
 R1,1926-11-27,stockton,ashington,1,2,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-12-02,doncaster-rovers,desborough-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,wrexham,new-brighton,1,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,bishop-auckland,bedlington-united,0,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,poole,newport-county,1,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
-R1,1926-11-27,sittingbourne,northfleet-united,1,3,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
+R1,1926-11-27,sittingbourne,northfleet,1,3,,,"SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
 R1,1926-11-27,wellington-town,mansfield-town,1,2,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,accrington-stanley,rochdale,4,3,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1,1926-11-27,brighton-and-hove-albion,barnet-fc,3,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
@@ -41,7 +41,7 @@ R1R,1926-12-01,brentford,clapton,7,3,,,SRC:https://en.wikipedia.org/wiki/1926%E2
 R1R,1926-11-29,swindon-town,afc-bournemouth,3,4,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1R,1926-12-01,new-brompton,barking-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1R,1926-12-01,reading,weymouth,5,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
-R1R,1926-12-02,northampton-town,boston-fc,2,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
+R1R,1926-12-02,northampton-town,boston-town,2,1,,,"SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup repoint:https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s) (R-584: printed Boston, linked to Boston Town F.C. (1920s), formed 1894, Boston Town again from 1924)"
 R1R,1926-12-01,new-brighton,wrexham,2,2,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1R,1926-12-06,wrexham,new-brighton,3,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R1R,1926-12-01,norwich-city,crystal-palace,1,0,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
@@ -58,7 +58,7 @@ R2,1926-12-11,walsall,mansfield-town,2,0,,,SRC:https://en.wikipedia.org/wiki/192
 R2,1926-12-11,new-brompton,brentford,1,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R2,1926-12-11,grimsby-town,york-city,2,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R2,1926-12-11,crewe-alexandra,wigan-borough,4,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
-R2,1926-12-11,luton-town,northfleet-united,6,2,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
+R2,1926-12-11,luton-town,northfleet,6,2,,,"SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
 R2,1926-12-11,doncaster-rovers,chesterfield-fc,0,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R2,1926-12-11,bristol-rovers,charlton-athletic,4,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup
 R2,1926-12-11,coventry-city,lincoln-city,1,1,,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup

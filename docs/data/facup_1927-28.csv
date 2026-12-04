@@ -18,10 +18,10 @@ R1,1927-11-26,northampton-town,leyton,8,0,,,SRC:https://en.wikipedia.org/wiki/19
 R1,1927-11-26,coventry-city,afc-bournemouth,2,2,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,denaby-united,southport-central,2,3,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,shildon,new-brighton,1,3,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
-R1,1927-11-26,northfleet-united,london-caledonians,0,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
+R1,1927-11-26,northfleet,london-caledonians,0,1,,,"SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup repoint:https://en.wikipedia.org/wiki/Northfleet_United_F.C. (R-584: printed Northfleet United, linked to Northfleet United F.C. (the article R-578 tied to northfleet))"
 R1,1927-11-26,bradford-city,workington,6,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,carlisle-united,doncaster-rovers,2,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
-R1,1927-11-26,spennymoor,rotherham-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
+R1,1927-11-26,spennymoor-united,rotherham-united,1,1,,,"SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_F.C. (R-584: printed Spennymoor United, linked to Spennymoor United F.C. (formed 1904 from Spennymoor Town and Weardale Ironopolis); staged spennymoor is the 1890 Town side)"
 R1,1927-11-26,southend-united,wellington-town,1,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,exeter-city,aberdare-athletic,9,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,merthyr-town,charlton-athletic,0,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
@@ -29,14 +29,14 @@ R1,1927-11-26,halifax-town,hartlepools-united,3,0,,,SRC:https://en.wikipedia.org
 R1,1927-11-26,shirebrook,tranmere-rovers,1,3,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,newport-county,swindon-town,0,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,durham-city,wrexham,1,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
-R1,1927-11-30,botwell-mission,peterborough-and-fletton-united,3,4,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
+R1,1927-11-30,hayes,peterborough-and-fletton-united,3,4,,,"SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup repoint:https://en.wikipedia.org/wiki/Hayes_F.C. (R-584: printed Botwell Mission, linked to Hayes F.C. (formed 1909 as Botwell Mission, Hayes from 1929))"
 R1,1927-11-26,rhyl,wigan-borough,4,3,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-26,kettering,chatham-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1,1927-11-30,aldershot,queens-park-rangers,2,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1R,1927-11-30,ashington,crewe-alexandra,0,2,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1R,1927-12-01,norwich-city,poole,5,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1R,1927-11-30,afc-bournemouth,coventry-city,2,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
-R1R,1927-12-01,rotherham-united,spennymoor,4,2,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
+R1R,1927-12-01,rotherham-united,spennymoor-united,4,2,,,"SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup repoint:https://en.wikipedia.org/wiki/Spennymoor_United_F.C. (R-584: printed Spennymoor United, linked to Spennymoor United F.C. (formed 1904 from Spennymoor Town and Weardale Ironopolis); staged spennymoor is the 1890 Town side)"
 R1R,1927-11-30,charlton-athletic,merthyr-town,2,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R1R,1927-11-30,wrexham,durham-city,4,0,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
 R2,1927-12-10,darlington,rochdale,2,1,,,SRC:https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup
