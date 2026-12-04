@@ -1,0 +1,90 @@
+"""TAC-01: tests for the tactics catalogue spec (tactics/options.json). Run: python -m pytest tools/data"""
+import json
+import shutil
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import validate  # noqa: E402
+
+ROOT = validate.DEFAULT_ROOT
+FILE = Path("core") / "tactics" / "options.json"
+
+
+@pytest.fixture
+def pack(tmp_path):
+    dst = tmp_path / "gamedata"
+    shutil.copytree(ROOT, dst)
+    shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
+    return dst
+
+
+def edit(pack, change):
+    f = pack / FILE
+    data = json.loads(f.read_text(encoding="utf-8"))
+    change(data)
+    f.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    return validate.validate(pack).errors
+
+
+def step(data, setting, step_id):
+    s = next(s for s in data["settings"] if s["id"] == setting)
+    return next(p for p in s["steps"] if p["id"] == step_id)
+
+
+def test_shipped_catalogue_is_valid_and_complete():
+    data = json.loads((ROOT / FILE).read_text(encoding="utf-8"))
+    assert validate.validate(ROOT).errors == []
+    assert len(data["settings"]) >= 12
+    for s in data["settings"]:
+        for p in s["steps"]:
+            assert p["source"]["tag"] in ("H", "M", "L") and p["source"]["ref"]
+            assert "instant" in p and "ecs" in p and p["counterKey"].startswith("tac_counter_")
+
+
+def test_a_default_step_must_be_neutral(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "usual")["instant"].update(defence=1.02))
+    assert any("default step must be neutral" in e for e in errors)
+
+
+def test_a_multiplier_beyond_the_cap_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "stayHome")["instant"].update(defence=1.5))
+    assert any("multiplier within" in e for e in errors)
+
+
+def test_an_unknown_knob_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "playUp")["ecs"]["knobs"].update(warpDrive=1))
+    assert any("unknown knob `warpDrive`" in e for e in errors)
+
+
+def test_a_missing_text_key_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "playUp").update(counterKey="tac_no_such_key"))
+    assert any("tac_no_such_key" in e and "not in the language bundles" in e for e in errors)
+
+
+def test_a_missing_source_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "playUp").pop("source"))
+    assert any("`source` must be" in e for e in errors)
+
+
+def test_an_instruction_must_map_once(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "stayHome").update(instruction="BACKS_UP"))
+    assert any("instruction `BACKS_UP` already maps" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "closing", "goToMan").pop("instruction"))
+    assert any("instruction `PRESS` maps to no step" in e for e in errors)
+
+
+def test_a_counter_between_defaults_is_an_error(pack):
+    def change(d):
+        d["counters"].append({"id": "bad", "side": "passing:combination", "opponent": "backs:usual",
+                              "attack": 1.02, "defence": 1.0, "source": {"tag": "L", "ref": "test"}})
+    errors = edit(pack, change)
+    assert any("two default steps" in e for e in errors)
+
+
+def test_a_gated_default_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "rushKeeper", "atCorners").update(untilSeason=1892))
+    assert any("default step cannot be era-gated" in e for e in errors)

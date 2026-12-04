@@ -80,6 +80,14 @@ public class Club implements Serializable {
      */
     private TeamSheet secondSheet;
 
+    /**
+     * TAC-01: the club's tactic library (named tactics, {@code engine.tactics.TacticLibrary}); empty until the club
+     * keeps one (an old save gets its sheet's tactic by migration). Optional in saves.
+     */
+    private List<Tactic> tactics = new ArrayList<>();
+    /** TAC-01: the id of the library tactic in force on the standing sheet; null = none chosen. Optional in saves. */
+    private String activeTacticId;
+
     /** RES-01: the second eleven's last matches, newest last (a few only). Optional in saves. */
     private List<ReserveResult> reserveResults = new ArrayList<>();
 
@@ -368,6 +376,27 @@ public class Club implements Serializable {
 
     public void setTeamSheet(TeamSheet teamSheet) {
         this.teamSheet = teamSheet;
+    }
+
+    /** TAC-01: the tactic library, live and never null (a club with none yet has an empty list). */
+    public List<Tactic> getTactics() {
+        if (tactics == null) {
+            tactics = new ArrayList<>();
+        }
+        return tactics;
+    }
+
+    public void setTactics(List<Tactic> tactics) {
+        this.tactics = tactics;
+    }
+
+    /** TAC-01: the id of the library tactic in force, or null. */
+    public String getActiveTacticId() {
+        return activeTacticId;
+    }
+
+    public void setActiveTacticId(String activeTacticId) {
+        this.activeTacticId = activeTacticId;
     }
 
     /** RES-01: the player's second-eleven sheet, null when the committee picks it. */

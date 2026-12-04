@@ -53,7 +53,7 @@ class WorldOptionsTests {
         game.setSeed(42L);
         WorldOptions.record(game, season(1890), "ecs");
         String text = SaveCodec.encode(game, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(5, SaveCodec.SAVE_VERSION); // v5 = SAVE-RED (E06-FLIP switch only below it), not the world options
+        assertEquals(6, SaveCodec.SAVE_VERSION); // v6 = TAC-01 (tactic library), not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals("1890", result.getGame().getWorld().get(WorldOptions.START_SEASON));
