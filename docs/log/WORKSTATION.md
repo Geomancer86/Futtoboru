@@ -1299,3 +1299,4 @@
 - 2026-12-04 · MERGE (research) · R-716 @ 8e4353be · 60 short-form births tied by page; gate 1925-26 27 → 21 short (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-719.
 - 2026-12-04 · MERGE (research) · R-718 @ 38beba37 · 2 places; towns 82.1→89.3% (1892-93); TOOL pack_gate reads proposed/club_towns.json (+test) (validate 0 errors); branch deleted (D49). CLAIM R-720 club towns.
 - 2026-12-04 · MERGE (research) · R-717 @ ddb009af + R-719 @ bd6f8f25 · 14 new men, 8 page-tied merges; gate 1919-20 3 short, 1925-26 18 (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-721, R-722.
+- 2026-12-04 · MERGE (research) · R-720 + R-721 @ aed1884a + R-722 @ 1da24e26 · towns 100% all start seasons; 11 short-form births (1925-26 16 short); 6 pilot births (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-723 pilot positions.

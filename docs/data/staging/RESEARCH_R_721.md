@@ -25,3 +25,8 @@ Per club: Derby 1, Preston 1, Oldham 1, Bradford PA 1, Middlesbrough 1, Notts 1,
 - `joe-crozier-1865` (Middlesbrough) and `joe-crozier-bradford-park-avenue-1865` are one man.
 - `bill-harvey-1865` / `bill-harvey-small-heath-1865` / `bill-harvey-chesterfield-fc-1865` likely one man (William Henry Harvey, Wednesday, Birmingham, Chesterfield manager); not written (birth conflict).
 - Hammond's page also lists Notts County from 1933, Hebden Leicester City, Plunkett Rochdale 1930-31 (`adam-plunkett-rochdale-1865`): separate staged ids, same man, not written (outside the listed seasons).
+
+## Fold (R-721, 2026-12-04)
+- `incoming/R-721/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

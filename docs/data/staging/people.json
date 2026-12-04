@@ -16867,12 +16867,13 @@
     "id": "jimmy-munro-1865",
     "firstName": "Jimmy",
     "lastName": "Munro",
-    "born": "1865",
+    "born": "1870-01-23",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+      "https://www.wikidata.org/wiki/Q6200892"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1890-93 (52 apps) per the Wikipedia 25-99 apps list."
   },
@@ -17385,12 +17386,13 @@
     "id": "john-clarkin-1865",
     "firstName": "John",
     "lastName": "Clarkin",
-    "born": "1865",
+    "born": "1872-04-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://footballfacts.co.uk/clubs/england/bootle/bootle.php",
-      "https://bluecorrespondent.co.uk/1892-93/december1892.html"
+      "https://bluecorrespondent.co.uk/1892-93/december1892.html",
+      "https://www.wikidata.org/wiki/Q6226245"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 10 apps, 8 goals (footballfacts.co.uk). Nationality guessed."
   },
@@ -453115,11 +453117,12 @@
     "id": "james-stothert-lincoln-city-1865",
     "firstName": "James",
     "lastName": "Stothert",
-    "born": "1865",
+    "born": "1870-04-07",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4461"
+      "https://www.lfchistory.net/games/4461",
+      "https://www.wikidata.org/wiki/Q6143727"
     ],
     "notes": "R-424: printed with his full name in the lincoln-city line-up of the Liverpool 1893-94 Second Division match(es) of 17 Mar 1894 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used."
   },
@@ -478457,7 +478460,7 @@
     "id": "joe-walters-oldham-athletic-1865",
     "firstName": "Joe",
     "lastName": "Walters",
-    "born": "1865",
+    "born": "1886-12-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -478465,7 +478468,8 @@
       "https://www.bounder.friardale.co.uk/Results/1913.htm",
       "https://www.lfchistory.net/games/3920",
       "https://www.lfchistory.net/games/3966",
-      "https://www.lfchistory.net/games/3984"
+      "https://www.lfchistory.net/games/3984",
+      "https://en.wikipedia.org/wiki/Joe_Walters_(English_footballer)"
     ],
     "notes": "R-549: printed in the line-up(s) at oldham-athletic in 1912-13, oldham-athletic in 1913-14 (https://www.bounder.friardale.co.uk/Results/1912.htm, https://www.bounder.friardale.co.uk/Results/1913.htm, https://www.lfchistory.net/games/3920). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -480036,11 +480040,12 @@
     "id": "joe-crozier-1865",
     "firstName": "Joe",
     "lastName": "Crozier",
-    "born": "1865",
+    "born": "1889-12-04",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1912.htm"
+      "https://www.bounder.friardale.co.uk/Results/1912.htm",
+      "https://en.wikipedia.org/wiki/Joe_Crozier_(footballer,_born_1889)"
     ],
     "notes": "R-549: printed in the line-up(s) at middlesbrough in 1912-13 (https://www.bounder.friardale.co.uk/Results/1912.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -482795,12 +482800,13 @@
     "id": "joe-crozier-bradford-park-avenue-1865",
     "firstName": "Joe",
     "lastName": "Crozier",
-    "born": "1865",
+    "born": "1889-12-04",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1914.htm",
-      "https://www.lfchistory.net/games/4032"
+      "https://www.lfchistory.net/games/4032",
+      "https://en.wikipedia.org/wiki/Joe_Crozier_(footballer,_born_1889)"
     ],
     "notes": "R-554: placed at bradford-park-avenue in 1914-15 by a fetched page (https://www.bounder.friardale.co.uk/Results/1914.htm, https://www.lfchistory.net/games/4032). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -483353,11 +483359,12 @@
     "id": "billy-baker-1865",
     "firstName": "Billy",
     "lastName": "Baker",
-    "born": "1865",
+    "born": "1890-11-06",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "http://footballandthefirstworldwar.org/derby-county-squad-191415/"
+      "http://footballandthefirstworldwar.org/derby-county-squad-191415/",
+      "https://en.wikipedia.org/wiki/Billy_Baker_(footballer,_born_1890)"
     ],
     "notes": "R-554: placed at derby-county in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/derby-county-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -496073,12 +496080,13 @@
     "id": "jack-lees-1865",
     "firstName": "Jack",
     "lastName": "Lees",
-    "born": "1865",
+    "born": "1892-07-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://en.wikipedia.org/wiki/Jack_Lees_(footballer)"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at preston-north-end in 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510022,11 +510030,12 @@
     "id": "alf-widdowson-notts-county-1865",
     "firstName": "Alf",
     "lastName": "Widdowson",
-    "born": "1865",
+    "born": "1900-09-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://en.wikipedia.org/wiki/Alf_Widdowson"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at notts-county in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -517707,11 +517716,12 @@
     "id": "frank-brett-northampton-town-1865",
     "firstName": "Frank",
     "lastName": "Brett",
-    "born": "1865",
+    "born": "1899-03-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Frank_Brett"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -517731,11 +517741,12 @@
     "id": "ralph-hoten-northampton-town-1865",
     "firstName": "Ralph",
     "lastName": "Hoten",
-    "born": "1865",
+    "born": "1896-12-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Ralph_Hoten"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -517743,11 +517754,12 @@
     "id": "len-hammond-northampton-town-1865",
     "firstName": "Len",
     "lastName": "Hammond",
-    "born": "1865",
+    "born": "1901-09-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Len_Hammond_(footballer)"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at northampton-town in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -525006,11 +525018,12 @@
     "id": "george-hebden-queens-park-rangers-1865",
     "firstName": "George",
     "lastName": "Hebden",
-    "born": "1865",
+    "born": "1900-06-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Hebden_(footballer)"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -525090,11 +525103,12 @@
     "id": "adam-plunkett-queens-park-rangers-1865",
     "firstName": "Adam",
     "lastName": "Plunkett",
-    "born": "1865",
+    "born": "1903-03-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Adam_Plunkett"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -525150,11 +525164,12 @@
     "id": "joe-spottiswood-queens-park-rangers-1865",
     "firstName": "Joe",
     "lastName": "Spottiswood",
-    "born": "1865",
+    "born": "1893-03-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Spottiswood"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
