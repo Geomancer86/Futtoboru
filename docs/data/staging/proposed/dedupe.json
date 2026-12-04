@@ -18093,5 +18093,38 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1900-09-01 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "billy-hole-1897",
+    "drop": "billy-hole-swansea-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://en.wikipedia.org/wiki/Billy_Hole"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-11-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "horace-cope-1899",
+    "drop": "horace-cope-notts-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://en.wikipedia.org/wiki/Horace_Cope"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-05-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "cyril-hunter-1898",
+    "drop": "cyril-hunter-south-shields-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Cyril_Hunter"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-02-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

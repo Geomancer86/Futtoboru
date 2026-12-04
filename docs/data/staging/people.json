@@ -100282,9 +100282,10 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=134",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=135",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=136",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.bounder.friardale.co.uk/Results/1925.htm"
     ],
-    "notes": "R-110: Wales caps in the Home Championship 1919-20 to 1920-21 (1): 9 Apr 1921 v Ireland (Vetch Field, Swansea) for Swansea Town. Name as printed: Billy Hole. Clubs named in the cap sources: Swansea Town. Birth 1897-11-01 from Wikidata (https://www.wikidata.org/wiki/Q23991269, SPARQL, exact name + footballer); identification by name, club and era. | R-131: Wales XI in 8 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 13 Mar 1922 v England (Anfield, Liverpool) for Swansea Town; 5 Mar 1923 v England (Ninian Park, Cardiff) for Swansea Town; 14 Apr 1923 v Ireland (The Racecourse, Wrexham) for Swansea Town; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Swansea Town; 14 Nov 1927 v England (Turf Moor, Burnley) for Swansea Town; 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Swansea Town; 27 Oct 1928 v Scotland (Ibrox Park, Glasgow) for Swansea Town; 17 Nov 1928 v England (Vetch Field, Swansea) for Swansea Town. Name as printed: Billy Hole. Clubs named: Swansea Town."
+    "notes": "R-110: Wales caps in the Home Championship 1919-20 to 1920-21 (1): 9 Apr 1921 v Ireland (Vetch Field, Swansea) for Swansea Town. Name as printed: Billy Hole. Clubs named in the cap sources: Swansea Town. Birth 1897-11-01 from Wikidata (https://www.wikidata.org/wiki/Q23991269, SPARQL, exact name + footballer); identification by name, club and era. | R-131: Wales XI in 8 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 13 Mar 1922 v England (Anfield, Liverpool) for Swansea Town; 5 Mar 1923 v England (Ninian Park, Cardiff) for Swansea Town; 14 Apr 1923 v Ireland (The Racecourse, Wrexham) for Swansea Town; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Swansea Town; 14 Nov 1927 v England (Turf Moor, Burnley) for Swansea Town; 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Swansea Town; 27 Oct 1928 v Scotland (Ibrox Park, Glasgow) for Swansea Town; 17 Nov 1928 v England (Vetch Field, Swansea) for Swansea Town. Name as printed: Billy Hole. Clubs named: Swansea Town. Merged duplicate billy-hole-swansea-town-1865. R-580: full name as printed on a fetched page placing him at swansea-town in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "laurence-abrams-1889",
@@ -107768,9 +107769,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
-      "https://www.wikidata.org/wiki/Q58815590"
+      "https://www.wikidata.org/wiki/Q58815590",
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://en.wikipedia.org/wiki/Horace_Cope"
     ],
-    "notes": "R-116: birth 1899-05-24 from Wikidata (https://www.wikidata.org/wiki/Q58815590, matched by exact name and club in his club list); born Treeton. Nationality defaults to England unless a page prints one."
+    "notes": "R-116: birth 1899-05-24 from Wikidata (https://www.wikidata.org/wiki/Q58815590, matched by exact name and club in his club list); born Treeton. Nationality defaults to England unless a page prints one. Merged duplicate horace-cope-notts-county-1865. R-575: full name as printed on a fetched page placing him at notts-county in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "dave-halliday-1901",
@@ -126770,11 +126773,12 @@
     "id": "ebor-reed-1865",
     "firstName": "Ebor",
     "lastName": "Reed",
-    "born": "1865",
+    "born": "1899-11-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Ebor_Reed"
     ],
     "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1925-26 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
   },
@@ -509381,9 +509385,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q18715764",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Cyril_Hunter"
     ],
-    "notes": "R-573: Wikidata P54 statement at brentford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-02-08 from Wikidata (Q18715764); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1898-02-08 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at brentford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-02-08 from Wikidata (Q18715764); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1898-02-08 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate cyril-hunter-south-shields-1865. R-575: full name as printed on a fetched page placing him at south-shields in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "bill-inglis-1899",
@@ -512900,12 +512906,13 @@
     "id": "noah-burton-nottingham-forest-1865",
     "firstName": "Noah",
     "lastName": "Burton",
-    "born": "1865",
+    "born": "1896-12-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1922.htm",
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://en.wikipedia.org/wiki/Noah_Burton"
     ],
     "notes": "R-573: full name as printed on a fetched page placing him at nottingham-forest in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-575: full name as printed on a fetched page placing him at nottingham-forest in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -514204,11 +514211,12 @@
     "id": "haydn-kemp-notts-county-1865",
     "firstName": "Haydn",
     "lastName": "Kemp",
-    "born": "1865",
+    "born": "1897-01-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://en.wikipedia.org/wiki/Haydn_Kemp"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at notts-county in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -514252,18 +514260,6 @@
     "id": "lew-price-notts-county-1865",
     "firstName": "Lew",
     "lastName": "Price",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
-    ],
-    "notes": "R-575: full name as printed on a fetched page placing him at notts-county in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "horace-cope-notts-county-1865",
-    "firstName": "Horace",
-    "lastName": "Cope",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -515097,11 +515093,12 @@
     "id": "frank-froggatt-sheffield-wednesday-1865",
     "firstName": "Frank",
     "lastName": "Froggatt",
-    "born": "1865",
+    "born": "1898-03-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Frank_Froggatt"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at sheffield-wednesday in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -516042,11 +516039,12 @@
     "id": "john-mccolgan-portsmouth-1865",
     "firstName": "John",
     "lastName": "McColgan",
-    "born": "1865",
+    "born": "1898-01-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/John_McColgan"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at portsmouth in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -516066,11 +516064,12 @@
     "id": "harry-foxall-portsmouth-1865",
     "firstName": "Harry",
     "lastName": "Foxall",
-    "born": "1865",
+    "born": "1901-11-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Harry_Foxall"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at portsmouth in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -516212,11 +516211,12 @@
     "id": "tommy-bleakley-hull-city-1865",
     "firstName": "Tommy",
     "lastName": "Bleakley",
-    "born": "1865",
+    "born": "1893-05-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://en.wikipedia.org/wiki/Tommy_Bleakley"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at hull-city in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -516609,18 +516609,6 @@
     "id": "jim-metcalf-south-shields-1865",
     "firstName": "Jim",
     "lastName": "Metcalf",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
-    ],
-    "notes": "R-575: full name as printed on a fetched page placing him at south-shields in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "cyril-hunter-south-shields-1865",
-    "firstName": "Cyril",
-    "lastName": "Hunter",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -518097,11 +518085,12 @@
     "id": "jack-prior-sunderland-1865",
     "firstName": "Jack",
     "lastName": "Prior",
-    "born": "1865",
+    "born": "1904-07-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://en.wikipedia.org/wiki/Jack_Prior"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at sunderland in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -523556,11 +523545,12 @@
     "id": "tommy-hodgson-west-ham-united-1865",
     "firstName": "Tommy",
     "lastName": "Hodgson",
-    "born": "1865",
+    "born": "1903-01-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://en.wikipedia.org/wiki/Tommy_Hodgson"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at west-ham-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -524008,11 +523998,12 @@
     "id": "walter-hoyland-sheffield-united-1865",
     "firstName": "Walter",
     "lastName": "Hoyland",
-    "born": "1865",
+    "born": "1901-08-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://en.wikipedia.org/wiki/Walter_Hoyland"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sheffield-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -524951,18 +524942,6 @@
     "id": "albert-langford-swansea-town-1865",
     "firstName": "Albert",
     "lastName": "Langford",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1925.htm"
-    ],
-    "notes": "R-580: full name as printed on a fetched page placing him at swansea-town in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "billy-hole-swansea-town-1865",
-    "firstName": "Billy",
-    "lastName": "Hole",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -526267,11 +526246,12 @@
     "id": "lachlan-mcpherson-swansea-town-1865",
     "firstName": "Lachlan",
     "lastName": "McPherson",
-    "born": "1865",
+    "born": "1900-07-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players",
+      "https://en.wikipedia.org/wiki/Lachlan_McPherson"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at swansea-town in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -526931,12 +526911,13 @@
     "id": "hedley-bailey-rotherham-united-1865",
     "firstName": "Hedley",
     "lastName": "Bailey",
-    "born": "1865",
+    "born": "1895-06-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5467",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5489"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5489",
+      "https://en.wikipedia.org/wiki/Hedley_Bailey"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at rotherham-united in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -527426,12 +527407,13 @@
     "id": "arthur-seabrook-halifax-town-1865",
     "firstName": "Arthur",
     "lastName": "Seabrook",
-    "born": "1865",
+    "born": "1895-10-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5473",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5494"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5494",
+      "https://en.wikipedia.org/wiki/Arthur_Seabrook"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at halifax-town in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -527592,12 +527574,13 @@
     "id": "harold-schofield-bradford-park-avenue-1865",
     "firstName": "Harold",
     "lastName": "Schofield",
-    "born": "1865",
+    "born": "1903-05-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5475",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5496"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5496",
+      "https://en.wikipedia.org/wiki/Harold_Schofield"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at bradford-park-avenue in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -527983,12 +527966,13 @@
     "id": "harry-wait-walsall-1865",
     "firstName": "Harry",
     "lastName": "Wait",
-    "born": "1865",
+    "born": "1891-11-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5487",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502",
+      "https://en.wikipedia.org/wiki/Harry_Wait"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at walsall in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -528061,12 +528045,13 @@
     "id": "harry-alcock-walsall-1865",
     "firstName": "Harry",
     "lastName": "Alcock",
-    "born": "1865",
+    "born": "1905",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5487",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502",
+      "https://en.wikipedia.org/wiki/Harry_Alcock"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at walsall in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -528594,9 +528579,9 @@
     "id": "jack-nock-wrexham-1865",
     "firstName": "Jack",
     "lastName": "Nock",
-    "born": "1865",
+    "born": "1899",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5463",
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5464",
@@ -528640,7 +528625,8 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5503",
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5504",
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5505",
-      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5506"
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5506",
+      "https://en.wikipedia.org/wiki/Jack_Nock"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at wrexham in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
@@ -529666,11 +529652,12 @@
     "id": "hugh-richmond-queens-park-rangers-1865",
     "firstName": "Hugh",
     "lastName": "Richmond",
-    "born": "1865",
+    "born": "1895",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Hugh_Richmond"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },

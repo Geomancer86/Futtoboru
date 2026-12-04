@@ -1200,3 +1200,4 @@
 - 2026-12-04 · MERGE (research) · R-589 @ ff79754a · Scottish 1925-32; 4 duplicate placeholders repointed (validate 0 errors, validate.py 0, pytest subset 258); branch deleted (D49). CLAIM R-594 1925-26 start-squad births.
 - 2026-12-04 · MERGE (research) · R-594 @ 028ca8e4 · 219 births + 88 merges in the 1925-26 start squads (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-595 1925-26 births from articles.
 - 2026-12-04 · MERGE (research) · R-593 @ 0d751468 · Scottish 1932-39 (Hearts v Rangers 1936-37 decided 5-2 by the Rangers page; validate 0 errors, validate.py 0, pytest subset 302); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-595 @ b4e04311 · 21 births (validate 0 errors, age check 0); branch deleted (D49).

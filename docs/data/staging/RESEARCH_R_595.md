@@ -31,3 +31,8 @@ Category passes were not possible (the fetch tool truncates the 500-name lists),
 1. Decide a looser rule for the ~55 "Listed, not written" men (the staged name is a nickname or short form of a printed full name; each has a printed birth and a career box covering 1925-26).
 2. Foreign clubs from their own Wikipedia squad pages.
 3. Common names via "(footballer, born YYYY)" titles, year taken from a club squad page.
+
+## Fold (R-595, 2026-12-04)
+- `incoming/R-595/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 42 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
