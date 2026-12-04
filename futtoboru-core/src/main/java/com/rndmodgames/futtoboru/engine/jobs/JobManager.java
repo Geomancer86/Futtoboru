@@ -415,7 +415,13 @@ public class JobManager {
             // JOB-02: the club's pick, unless another club's secretary who weighs more applies
             Person pick = clubStaffManager.pickCandidate(club, profession,
                     random().fork("staff-appointment:" + job.getId()));
-            Person mover = pick != null ? secretaryMoves().fill(club, profession,
+            // CAREER-03: the club weighs the player's secretary too, though he did not apply
+            SecretaryMoves moves = secretaryMoves();
+            if (Approaches.approach(this, currentGame, clubStaffManager, moves, club, profession,
+                    SecretaryMoves.pickWeight(currentGame, club, pick), "opening:" + job.getId()) != null) {
+                continue; // the post waits for his answer
+            }
+            Person mover = pick != null ? moves.fill(club, profession,
                     SecretaryMoves.pickWeight(currentGame, club, pick), "opening:" + job.getId()) : null;
             Person candidate = mover != null ? mover : pick;
             if (candidate != null) {
@@ -439,9 +445,17 @@ public class JobManager {
         int moved = 0;
         for (Club club : clubs.values()) {
             for (Profession profession : clubStaffManager.getVacantPositions(club)) {
-                if (getOpenOpening(club, profession) == null && secretaryMoves().fill(club, profession,
-                        SecretaryMoves.pickWeight(currentGame, club, null),
-                        "vacancy:" + club.getId() + ":" + today.toLocalDate()) != null) {
+                if (getOpenOpening(club, profession) != null) {
+                    continue;
+                }
+                SecretaryMoves moves = secretaryMoves();
+                String key = "vacancy:" + club.getId() + ":" + today.toLocalDate();
+                int weight = SecretaryMoves.pickWeight(currentGame, club, null);
+                // CAREER-03: the player's secretary is weighed first (the club holds the post for his answer)
+                if (Approaches.approach(this, currentGame, clubStaffManager, moves, club, profession, weight, key) != null) {
+                    continue;
+                }
+                if (moves.fill(club, profession, weight, key) != null) {
                     moved++;
                 }
             }
@@ -789,6 +803,69 @@ public class JobManager {
         return offer;
     }
 
+    /**
+     * CAREER-03: a club writes to a man who did not apply: an offer with an approach letter in his inbox.
+     *
+     * @param whyKey language key of why they want him, {@code whyArg} its argument
+     * @return the offer (the live one if the club wrote already)
+     */
+    JobOffer makeApproach(JobOpening opening, Person candidate, String whyKey, String whyArg) {
+        if (opening == null || candidate == null || currentGame == null) {
+            return null;
+        }
+        JobOffer live = liveOffer(opening, candidate);
+        if (live != null) {
+            return live;
+        }
+        JobOffer offer = new JobOffer(opening, candidate);
+        offer.setId(nextId());
+        offer.setOfferDate(currentGame.getGameDate());
+        offer.setExpirationDate(currentGame.getGameDate().plusDays(JobConstants.OFFER_EXPIRATION_DAYS));
+        offer.setApproach(true);
+        offer.setWhyKey(whyKey);
+        offer.setWhyArg(whyArg);
+        currentGame.getPendingOffers().add(offer);
+        candidate.getPendingOfferIds().add(offer.getId());
+        sendOfferNotification(candidate, offer);
+        Club club = currentGame.getClubById(opening.getClubId());
+        approachMade(club, offer);
+        Log.info(Log.ENGINE_JOBS, "JobManager", "Approach: " + (club != null ? club.getName() : "?") + " write to "
+                + candidate.getName());
+        return offer;
+    }
+
+    /** CAREER-06 hook: the club's letter has gone to the player (his committee may hear of it). Nothing yet. */
+    void approachMade(Club club, JobOffer offer) {
+        // CAREER-06: the committee's reaction (match, grumble, wish well) goes here
+    }
+
+    /** @return true when {@code person} was ever offered the post of {@code opening} (any status, a counter-offer aside) */
+    boolean hasEverBeenOffered(JobOpening opening, Person person) {
+        for (JobOffer offer : currentGame.getPendingOffers()) {
+            if (offer != null && !offer.isCounterOffer() && opening.getId().equals(offer.getJobOpeningId())
+                    && person.getId() != null && person.getId().equals(offer.getRecipientId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * CAREER-03: "Ask for time": a live approach (once) is held {@link JobConstants#OFFER_EXPIRATION_DAYS} days longer;
+     * the club waits (its post stays held while the offer is live).
+     *
+     * @return the new last day to answer, or null (not an approach, already asked, or not live)
+     */
+    public LocalDateTime askForTime(JobOffer offer) {
+        if (offer == null || !offer.isApproach() || offer.isTimeAsked() || !isLive(offer)
+                || offer.getExpirationDate() == null) {
+            return null;
+        }
+        offer.setTimeAsked(true);
+        offer.setExpirationDate(offer.getExpirationDate().plusDays(JobConstants.OFFER_EXPIRATION_DAYS));
+        return offer.getExpirationDate();
+    }
+
     /** @return true for an offer still to be answered (pending or being negotiated, not lapsed) */
     private boolean isLive(JobOffer offer) {
         return offer != null && !offer.isCounterOffer()
@@ -934,6 +1011,10 @@ public class JobManager {
             }
         }
 
+        // CAREER-03: a move mid-career: his old club is remembered (it advertises the post the next day, AI men fill it)
+        if (recipient.getCurrentClubId() != null && !recipient.getCurrentClubId().equals(club.getId())) {
+            recipient.setPreviousClubId(recipient.getCurrentClubId());
+        }
         // hired (leaving any post at his old club), the opening filled
         fillOpening(jobOpening, club, profession, recipient);
         offer.setStatus(OfferStatus.ACCEPTED);
@@ -1059,6 +1140,12 @@ public class JobManager {
             .orElse(null);
     }
 
+    /** CAREER-03: the "why" line of an approach ("Your name came up through your work for Preston"), or "" */
+    public static String approachWhy(JobOffer offer) {
+        return offer != null && offer.isApproach() && offer.getWhyKey() != null
+                ? LanguageModLoader.format(offer.getWhyKey(), offer.getWhyArg()) : "";
+    }
+
     /**
      * Send offer notification to inbox
      */
@@ -1085,9 +1172,18 @@ public class JobManager {
         message.setCategory(MessageCategory.JOB);
         message.setPriority(MessagePriority.NORMAL);
         message.setMessageType("JOB_OFFER");
-        message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
-        message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
-                club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+        if (offer.isApproach()) {
+            // CAREER-03: a plain approach letter through the committee, with why they want him and the day to answer by
+            message.setTitle(LanguageModLoader.format("approach_title", club.getName()));
+            message.setPlainTextMessage(LanguageModLoader.format("approach_letter", club.getName(),
+                    Money.format(offer.getSalary()), offer.getContractLengthMonths(), approachWhy(offer),
+                    offer.getExpirationDate().toLocalDate().format(
+                            java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", java.util.Locale.ENGLISH))));
+        } else {
+            message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
+            message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
+                    club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+        }
         message.setIsRead(false);
         message.setIsDeleted(false);
 

@@ -181,7 +181,7 @@ public final class WeeklyPaper {
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
-                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
+                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
@@ -930,7 +930,8 @@ public final class WeeklyPaper {
             }
         }
         return surname == null ? null
-                : t("secretary_move_line", surname, clubName(pick.getFromClub()), clubName(pick.getToClub()));
+                : t(pick.isApproached() ? "secretary_poach_line" : "secretary_move_line", surname,
+                        clubName(pick.getFromClub()), clubName(pick.getToClub()));
     }
 
     /** The meeting outcome of the week at another club (lowest club id on a tie). */
