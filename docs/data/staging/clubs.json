@@ -74199,9 +74199,11 @@
     "name": "Caergwrle Wanderers",
     "country": "wales",
     "sources": [
-      "https://www.rsssf.org/tablesw/wal1898.html"
+      "https://www.rsssf.org/tablesw/wal1898.html",
+      "https://www.wrexhamafcarchive.co.uk/headtohead.php?id=398"
     ],
-    "notes": "R-494: Caergwrle Wanderers, as printed on the Welsh Cup pages (Welsh Cup 1897-98 (R1,R2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+    "notes": "R-494: Caergwrle Wanderers, as printed on the Welsh Cup pages (Welsh Cup 1897-98 (R1,R2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. R-495: Wrexham AFC Archive head-to-head page prints Formed 1892, Ceased 1899; no town printed. Appears in the 1897-98 Welsh Cup ties (RSSSF, R-491). confidence unverified.",
+    "founded": 1892
   },
   {
     "id": "carnarvon-ironopolis",

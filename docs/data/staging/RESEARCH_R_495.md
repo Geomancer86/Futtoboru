@@ -11,3 +11,9 @@ Ids 380-450 are mostly English and 20th-century opponents; none of the other no-
 
 ## Next
 1. Walk ids 1-379 and 451+ for Welsh Cup opponents; low yield expected.
+
+## Fold (R-495, 2026-12-04)
+- `incoming/R-495/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `caergwrle-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
