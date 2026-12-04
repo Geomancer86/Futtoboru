@@ -1,0 +1,38 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdeen,queens-park,2,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,airdrieonians,st-johnstone,7,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arthurlie,motherwell,0,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,bathgate,arbroath,2,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,cowdenbeath,6th-galloway-rv,2,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1905-01-28,dumfries-fc,celtic,1,2,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Celtic_F.C._season
+R1,1905-01-28,dundee,heart-of-midlothian,1,3,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Heart_of_Midlothian_F.C._season
+R1,1905-01-28,hibernian,partick-thistle,1,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Hibernian_F.C._season
+R1,,kilmarnock,beith,2,2,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,kirkcaldy-united,crieff-morrisonians,3,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,lochgelly-united,inverness-caledonian,5,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,greenock-morton,renton,2,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,stranraer-fc,3,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1905-01-28,rangers,ayr-parkhouse,2,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Rangers_F.C._season
+R1,,st-mirren,clyde,1,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,leith-athletic,4,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,beith,kilmarnock,3,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,motherwell,arthurlie,1,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,1905-02-04,partick-thistle,hibernian,4,2,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Hibernian_F.C._season
+R2,,aberdeen,bathgate,1,1,,,"https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;marked ""Game abandoned"" on the page; replayed; tie's own date is not printed (the page prints the round's first-match date only)"
+R2,,airdrieonians,port-glasgow-athletic,3,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,beith,cowdenbeath,4,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1905-02-11,celtic,lochgelly-united,3,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Celtic_F.C._season
+R2,,kirkcaldy-united,partick-thistle,0,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1905-02-11,greenock-morton,rangers,0,6,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Rangers_F.C._season
+R2,,motherwell,third-lanark,0,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1905-02-11,st-mirren,heart-of-midlothian,2,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Heart_of_Midlothian_F.C._season
+R2r,,aberdeen,bathgate,6,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1905-02-25,celtic,partick-thistle,3,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Celtic_F.C._season
+QF,1905-02-25,rangers,beith,5,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Rangers_F.C._season
+QF,,st-mirren,airdrieonians,0,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,third-lanark,aberdeen,4,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QFr,,airdrieonians,st-mirren,3,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+SF,1905-03-25,celtic,rangers,0,2,30000,"Celtic Park, Glasgow","https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;marked abandoned at 80 minutes for a crowd disturbance, result stood; date printed on the page"
+SF,1905-03-25,third-lanark,airdrieonians,2,1,14000,"Cathkin Park, Glasgow",https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;date printed on the page
+F,1905-04-08,third-lanark,rangers,0,0,54000,Hampden Park,https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;referee T. Robertson; date printed on the page
+Fr,1905-04-15,third-lanark,rangers,3,1,30000,Hampden Park,"https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Cup;referee J. Deans; Wilson 2, Johnston (Third Lanark); Smith (Rangers); date printed on the page"

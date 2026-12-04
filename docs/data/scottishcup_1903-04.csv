@@ -1,0 +1,42 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,abercorn,maxwelltown-volunteers,2,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,albion-rovers,kilwinning-eglinton,2,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,alloa-athletic,aberdeen,2,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,ayr,st-mirren,0,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,celtic,stanley,,,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;walkover; Celtic advanced (it plays the next round); the page prints ""Walkover"" and does not say which side scratched; date not printed"
+R1,,clyde,arbroath,2,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1904-01-23,dundee,queens-park,3,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Dundee_F.C._season
+R1,1904-01-23,hibernian,airdrieonians,2,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Hibernian_F.C._season
+R1,,greenock-morton,6th-galloway-rv,8,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,motherwell,partick-thistle,2,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,nithsdale-wanderers,kilmarnock,2,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,leith-athletic,1,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1904-01-23,rangers,heart-of-midlothian,3,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Rangers_F.C._season
+R1,,st-bernards,west-calder-swifts,1,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-johnstone,hearts-of-beath,2,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,newton-stewart,,,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;walkover; Third Lanark advanced (it plays the next round); the page prints ""Walkover"" and does not say which side scratched; date not printed"
+R1r,,arbroath,clyde,4,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,kilmarnock,nithsdale-wanderers,1,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,maxwelltown-volunteers,abercorn,1,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,west-calder-swifts,st-bernards,3,3,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r2,,abercorn,maxwelltown-volunteers,2,1,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;printed under the heading ""Second round replays (first set)"" on the page; the winners play the second round, so read as first-round second replays; tie's own date is not printed (the page prints the round's first-match date only)"
+R1r2,,kilmarnock,nithsdale-wanderers,2,1,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;printed under the heading ""Second round replays (first set)"" on the page; read as a first-round second replay; tie's own date is not printed (the page prints the round's first-match date only)"
+R1r2,,st-bernards,west-calder-swifts,2,0,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;printed under the heading ""Second round replays (first set)"" on the page; read as a first-round second replay; tie's own date is not printed (the page prints the round's first-match date only)"
+R2,1904-02-13,dundee,abercorn,4,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Dundee_F.C._season
+R2,1904-02-06,hibernian,rangers,1,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Rangers_F.C._season
+R2,,kilmarnock,albion-rovers,2,2,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,leith-athletic,motherwell,3,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,greenock-morton,arbroath,2,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1904-02-13,st-bernards,celtic,0,4,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Celtic_F.C._season
+R2,,st-mirren,st-johnstone,4,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,third-lanark,alloa-athletic,3,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,albion-rovers,kilmarnock,0,1,,,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;printed under the heading ""Second round replay (second set)"" on the page; tie's own date is not printed (the page prints the round's first-match date only)"
+QF,1904-02-20,celtic,dundee,1,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Celtic_F.C._season
+QF,,leith-athletic,greenock-morton,1,3,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1904-02-20,st-mirren,rangers,0,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Rangers_F.C._season
+QF,,third-lanark,kilmarnock,3,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QFr,1904-02-27,dundee,celtic,0,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Celtic_F.C._season
+QFr2,1904-03-05,celtic,dundee,5,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Celtic_F.C._season
+SF,1904-03-19,celtic,third-lanark,2,1,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Celtic_F.C._season
+SF,1904-03-05,rangers,greenock-morton,3,0,,,https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Rangers_F.C._season
+F,1904-04-16,celtic,rangers,3,2,64472,Hampden Park,"https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Cup;referee not printed; Quinn 3 (Celtic), Speedie 2 (Rangers); date printed on the page"
