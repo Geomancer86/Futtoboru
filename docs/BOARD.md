@@ -39,6 +39,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TRAVEL-01: D60 P5: travel plans for away matches (train/brake, same day/overnight; cost vs freshness; AI policy) | WORKSTATION | `ws/TRAVEL-01` | 2026-12-04 |
 | UX-01: D60 P4: forward navigation + breadcrumb over NavigationHistory | WORKSTATION | `ws/UX-01` | 2026-12-04 |
 | SCO-1890: D60 P2: Scotland 1890 - second league live: per-country rollover, callers wired by competition country, Scottish League 1890-91 + SFA, Scottish clubs | WORKSTATION | `ws/SCO-1890` | 2026-12-04 |
+| MC-05: D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league | WORKSTATION | `ws/MC-05` | 2026-12-04 |
 | TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)

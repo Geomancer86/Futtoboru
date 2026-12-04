@@ -1139,3 +1139,4 @@
 - 2026-12-04 · MERGE · UX-D9a @ 9b8c745f5 · watch screen full-time panel: scorers with minutes, links to clubs/men, Next button, O-orders hint Branch deleted (D49).
 - 2026-12-04 · MERGE · MC-03 @ 8a4a95a70 · per-country season calendars (inverted southern seasons, own rollover/founding as data); ScriptsLoader uses each edition's country Branch deleted (D49).
 - 2026-12-04 · CLAIM · SCO-1890 · D60 P2: Scotland 1890 - second league live: per-country rollover, callers wired by competition country, Scottish League 1890-91 + SFA, Scottish clubs
+- 2026-12-04 · CLAIM · MC-05 · D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league
