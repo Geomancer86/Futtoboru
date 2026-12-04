@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1906-09-01,ardwick,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-01,aston-villa,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-09-01,bristol-city,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-01,liverpool,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-09-01,middlesbrough,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-09-01,newcastle-united,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-09-03,derby-county,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-03,everton,ardwick,9,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-03,sheffield-wednesday,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-09-03,stoke,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-09-08,blackburn-rovers,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-09-08,everton,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-09-08,newton-heath,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-08,sheffield-wednesday,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-08,small-heath,newcastle-united,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-09-08,sunderland,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-09-10,aston-villa,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-09-10,liverpool,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-09-15,ardwick,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-15,aston-villa,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-09-15,liverpool,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-09-15,newcastle-united,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-09-15,sheffield-united,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-17,everton,notts-county,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-09-22,derby-county,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-22,everton,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-09-22,newton-heath,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-22,royal-arsenal,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-09-22,small-heath,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-09-22,sunderland,bristol-city,3,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-09-29,aston-villa,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-09-29,liverpool,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-09-29,middlesbrough,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-09-29,newcastle-united,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-09-29,newton-heath,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-09-29,notts-county,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-10-06,ardwick,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-10-06,bury,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-10-06,everton,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-10-06,royal-arsenal,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-10-06,sheffield-wednesday,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-10-06,stoke,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-10-06,sunderland,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-10-13,aston-villa,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-10-13,bolton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-10-13,liverpool,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-10-13,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-10-13,newton-heath,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-10-13,notts-county,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-10-20,ardwick,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-10-20,bury,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-10-20,everton,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-10-20,middlesbrough,newcastle-united,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-10-20,sunderland,newton-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-10-27,aston-villa,middlesbrough,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-10-27,bolton-wanderers,everton,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-10-27,liverpool,ardwick,5,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-10-27,newcastle-united,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-10-27,newton-heath,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-10-27,stoke,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-11-03,ardwick,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-11-03,derby-county,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-11-03,everton,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-11-03,middlesbrough,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-11-03,preston-north-end,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-11-03,sunderland,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-11-10,aston-villa,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-11-10,liverpool,preston-north-end,6,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-11-10,newton-heath,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-11-10,notts-county,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-11-10,stoke,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-11-10,sunderland,derby-county,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-11-17,ardwick,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-11-17,derby-county,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-11-17,everton,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-11-17,newcastle-united,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-11-17,sheffield-wednesday,newton-heath,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-11-17,small-heath,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-11-24,bolton-wanderers,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-11-24,bristol-city,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-11-24,liverpool,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-11-24,newton-heath,bury,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-11-24,sunderland,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-01,ardwick,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-01,aston-villa,bristol-city,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-01,derby-county,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-12-01,everton,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-01,newcastle-united,notts-county,4,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-01,royal-arsenal,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-08,bristol-city,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-12-08,everton,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-08,newton-heath,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-08,notts-county,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-08,sheffield-united,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-08,stoke,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-12-08,sunderland,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-15,ardwick,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-12-15,aston-villa,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-15,bury,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-15,liverpool,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-12-15,newcastle-united,bolton-wanderers,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-15,preston-north-end,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-15,royal-arsenal,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-22,bolton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-22,everton,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-22,newton-heath,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-22,sheffield-united,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-12-22,sunderland,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-24,aston-villa,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-25,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-12-25,blackburn-rovers,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-25,bury,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-25,middlesbrough,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1906-12-25,newton-heath,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-26,ardwick,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1906-12-26,aston-villa,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-26,liverpool,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1906-12-26,stoke,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1906-12-29,blackburn-rovers,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1906-12-29,everton,middlesbrough,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1906-12-29,newton-heath,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1906-12-29,royal-arsenal,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-01-01,bolton-wanderers,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-01-01,everton,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-01-01,newcastle-united,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-01-01,newton-heath,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-01-02,ardwick,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-01-05,ardwick,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-01-05,aston-villa,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-01-05,liverpool,blackburn-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-01-05,newcastle-united,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-01-05,notts-county,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-01-05,preston-north-end,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-01-19,bury,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-01-19,everton,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-01-19,newton-heath,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-01-19,small-heath,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-01-19,sunderland,liverpool,5,5,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-01-26,ardwick,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-01-26,aston-villa,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-01-26,bolton-wanderers,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-01-26,bristol-city,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-01-26,liverpool,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-01-26,newcastle-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-02-02,newcastle-united,newton-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-02-09,aston-villa,sheffield-wednesday,8,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-02-09,bristol-city,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-02-09,liverpool,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-02-09,newcastle-united,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-02-09,newton-heath,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-02-09,preston-north-end,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-02-09,sheffield-united,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-02-13,sunderland,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-02-16,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-02-16,blackburn-rovers,newton-heath,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-02-16,bury,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-02-16,sheffield-wednesday,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-02-16,sunderland,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-02-23,aston-villa,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-02-23,newcastle-united,middlesbrough,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-02-23,newton-heath,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-03-02,ardwick,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-02,everton,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-03-02,middlesbrough,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-03-02,preston-north-end,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-03-02,small-heath,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-03-02,sunderland,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-04,sheffield-united,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-03-09,blackburn-rovers,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-09,bristol-city,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-11,stoke,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-03-16,ardwick,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-16,derby-county,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-16,everton,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-03-16,newcastle-united,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-03-16,preston-north-end,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-03-16,royal-arsenal,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-03-20,sunderland,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-23,aston-villa,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-03-23,liverpool,newcastle-united,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-03-23,sheffield-united,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-23,sunderland,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-25,newton-heath,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-29,everton,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-03-29,newcastle-united,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-03-29,preston-north-end,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-29,small-heath,ardwick,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-30,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-03-30,aston-villa,liverpool,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-03-30,bury,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-03-30,everton,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-03-30,newcastle-united,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-04-01,liverpool,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-04-01,newcastle-united,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-04-01,royal-arsenal,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-04-01,sunderland,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-06,bristol-city,aston-villa,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-04-06,liverpool,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-04-06,newton-heath,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-04-06,notts-county,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-04-06,small-heath,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-04-06,sunderland,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-08,blackburn-rovers,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-04-10,everton,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-04-10,newton-heath,sheffield-wednesday,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-04-13,ardwick,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-04-13,aston-villa,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-04-13,derby-county,everton,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+1907-04-13,liverpool,bristol-city,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-04-13,middlesbrough,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-04-13,newcastle-united,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-04-13,sheffield-wednesday,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-17,liverpool,middlesbrough,2,4,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-04-20,blackburn-rovers,ardwick,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html
+1907-04-20,bolton-wanderers,newcastle-united,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.NewcastleUnited.html
+1907-04-20,notts-county,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-04-20,sheffield-united,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-04-20,sunderland,bury,3,5,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-22,newton-heath,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterUnited.html
+1907-04-24,sunderland,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-27,ardwick,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.ManchesterCity.html https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Sunderland.html
+1907-04-27,aston-villa,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.AstonVilla.html
+1907-04-27,liverpool,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Liverpool.html
+1907-04-27,sheffield-wednesday,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1906-07/ClubResults/1906-07.Everton.html
+,blackburn-rovers,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,derby-county,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,blackburn-rovers,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,sheffield-united,6,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bolton-wanderers,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,sheffield-united,3,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bristol-city,stoke,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,bury,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,blackburn-rovers,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,bristol-city,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,sheffield-united,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,derby-county,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,royal-arsenal,5,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,sheffield-wednesday,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,middlesbrough,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,bristol-city,2,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,notts-county,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,bury,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,preston-north-end,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,royal-arsenal,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-united,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,sheffield-wednesday,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,bolton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,small-heath,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,bristol-city,0,3,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,middlesbrough,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+,stoke,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League

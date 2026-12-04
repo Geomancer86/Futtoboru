@@ -1,0 +1,94 @@
+[
+  {
+    "id": "fa-1906-fifth-qualifying-round",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1906-09-01",
+    "effective": "1906-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1906-fifth-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+    ],
+    "notes": "R-535: Wikipedia 1906-07 FA Cup: the fifth qualifying round was reintroduced for 1906-07 and \"reduced the number of potential non-league challengers in the main draw from 24 to 12\". Burton United, Burslem Port Vale and Glossop (League clubs) entered at that round. Only the season is printed (the preliminary round was Sat 22 September 1906, the fifth qualifying round Sat 8 December 1906); the day here is a placeholder. News only."
+  },
+  {
+    "id": "fa-1906-amateur-cup-holders-bye",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1906-09-01",
+    "effective": "1906-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1906-amateur-cup-holders-bye",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+    ],
+    "notes": "R-535: Wikipedia 1906-07 FA Cup: Oxford City, as FA Amateur Cup holders, received a bye to the first round proper, a bye the page calls new this season (summarised from the page); the tie was Oxford City 0-3 Bury on 12 January 1907. Year only; the day is a placeholder. News only."
+  },
+  {
+    "id": "press-1907-players-union-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-02",
+    "effective": "1907-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-players-union-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association"
+    ],
+    "notes": "R-535: Wikipedia (Professional Footballers' Association): the Players' Union (AFPTU) was formed on 2 December 1907; in 1909 the FA withdrew its recognition and banned affiliated players before 1909-10 (the page; not a staged rule). The page does not print the founders or the meeting place. News only."
+  },
+  {
+    "id": "press-1908-first-charity-shield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-09-01",
+    "effective": "1908-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-first-charity-shield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Community_Shield"
+    ],
+    "notes": "R-535: Wikipedia (FA Community Shield): the FA Charity Shield was first played in 1908, Manchester United (Football League champions) v Queens Park Rangers (Southern League champions), both games at Stamford Bridge: a 1-1 draw and a 4-0 replay won by United (the only Shield needing a replay). Created to replace the Sheriff of London Charity Shield. Year only: the day, crowd and exact season (the page says the 1908-09 season) are not printed; the day here is a placeholder. News only."
+  }
+]
