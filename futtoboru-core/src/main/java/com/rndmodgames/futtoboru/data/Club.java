@@ -468,6 +468,17 @@ public class Club implements Serializable {
         this.secondSheet = secondSheet;
     }
 
+    /** XI2-FR: second-eleven friendlies arranged (and the last few called off or played); optional in saves */
+    private List<ReserveFriendly> reserveFriendlies = new ArrayList<>();
+
+    /** XI2-FR: the club's arranged second-eleven friendlies (never null; old saves have none). */
+    public List<ReserveFriendly> getReserveFriendlies() {
+        if (reserveFriendlies == null) {
+            reserveFriendlies = new ArrayList<>();
+        }
+        return reserveFriendlies;
+    }
+
     /** RES-01: the second eleven's last matches (never null). */
     public List<ReserveResult> getReserveResults() {
         if (reserveResults == null) {

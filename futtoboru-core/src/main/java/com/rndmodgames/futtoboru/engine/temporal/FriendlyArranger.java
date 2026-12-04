@@ -838,7 +838,7 @@ public class FriendlyArranger {
     }
 
     /** True when {@code club} has an unplayed match other than {@code except} on {@code day}. */
-    static boolean hasMatchOn(Club club, LocalDate day, Match except) {
+    public static boolean hasMatchOn(Club club, LocalDate day, Match except) {
         if (club.getScheduledMatches() == null) {
             return false;
         }

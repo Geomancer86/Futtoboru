@@ -80,6 +80,17 @@ public class ReserveResult implements Serializable {
         return i >= 0 && i < marks.size() ? marks.get(i) : null;
     }
 
+    /** XI2-FR: true when this was a friendly the secretary (or an AI club's secretary) arranged; absent in older saves */
+    private boolean friendly;
+
+    public boolean isFriendly() {
+        return friendly;
+    }
+
+    public void setFriendly(boolean friendly) {
+        this.friendly = friendly;
+    }
+
     public String getOpponentName() {
         return opponentName;
     }

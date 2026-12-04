@@ -468,8 +468,9 @@ public final class SecondEleven {
         }
         if (inSeason(day)) {
             for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
-                if (club.getId() == null || busy.contains(club.getId()) || inCompetition.contains(club.getId())) {
-                    continue;
+                if (club.getId() == null || busy.contains(club.getId()) || inCompetition.contains(club.getId())
+                        || ReserveFriendlies.openOn(club, day) != null) {
+                    continue; // XI2-FR: a friendly arranged for today takes the place of the local side
                 }
                 TeamSheet sheet = pick(game, club, TeamSheets.peek(club), day);
                 if (men(game, club, sheet, day) >= MIN_MEN) {
@@ -547,6 +548,12 @@ public final class SecondEleven {
      */
     static Played playAgainst(SaveGame game, Club club, TeamSheet sheet, String side, boolean home, double par,
             LocalDate day, RandomSource root, TrainingRules rules) {
+        return playAgainst(game, club, sheet, side, home, par, day, root, rules, STANDARD);
+    }
+
+    /** XI2-FR: as above, on the given money terms (an arranged friendly's gate and costs). */
+    static Played playAgainst(SaveGame game, Club club, TeamSheet sheet, String side, boolean home, double par,
+            LocalDate day, RandomSource root, TrainingRules rules, Terms terms) {
         RandomSource rng = root.fork("reserve:local:result:" + day + ":" + club.getId());
         double sum = 0;
         int n = 0;
@@ -561,7 +568,7 @@ public final class SecondEleven {
         double edge = (n == 0 ? par : sum / n) - par;
         int gf = goals(rng.fork("for"), LOCAL_GOALS + LOCAL_EDGE * edge);
         int ga = goals(rng.fork("against"), LOCAL_GOALS - LOCAL_EDGE * edge);
-        after(club, sheet, gf, ga, null, home, day, root, rules);
+        after(club, sheet, gf, ga, null, home, day, root, rules, terms);
         last(club).setOpponentName(side);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, club, home, side, day, root);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.localStandout(game, club, home, side, day, root);
@@ -571,13 +578,19 @@ public final class SecondEleven {
     /** Plays one reserve match on the instant result and books what follows. */
     static Played play(SaveGame game, Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet, LocalDate day,
             RandomSource root, TrainingRules rules) {
+        return play(game, home, homeSheet, away, awaySheet, day, root, rules, STANDARD);
+    }
+
+    /** XI2-FR: as above, on the given money terms (an arranged friendly's gate and costs). */
+    static Played play(SaveGame game, Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet, LocalDate day,
+            RandomSource root, TrainingRules rules, Terms terms) {
         String key = "reserve:" + day + ":" + home.getId() + "-" + away.getId();
         LocalDateTime kickOff = day.atTime(15, 0);
         MatchWeather weather = MatchWeather.of(root, day, MatchWeather.groundOf(home));
         MatchFixture fixture = new MatchFixture(key, home, away, kickOff, weather, false, homeSheet, awaySheet);
         MatchOutcome outcome = new InstantMatchEngine().play(fixture, root.fork(key));
-        after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, root, rules);
-        after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, root, rules);
+        after(home, homeSheet, outcome.homeGoals(), outcome.awayGoals(), away, true, day, root, rules, terms);
+        after(away, awaySheet, outcome.awayGoals(), outcome.homeGoals(), home, false, day, root, rules, terms);
         // RES-01b: a man on trial plays in his club's second eleven
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, home, true, away.getName(), day,
                 root);
@@ -586,8 +599,29 @@ public final class SecondEleven {
         return new Played(home, away, homeSheet, awaySheet, outcome.homeGoals(), outcome.awayGoals());
     }
 
+    /** XI2-FR: what a reserve match costs and brings: the home gate, the host's costs, the visitors' travel. */
+    record Terms(BigDecimal gate, BigDecimal hostCost, BigDecimal travel, boolean friendly) {
+    }
+
+    /** the League reserve match of a Saturday: the small gate and travel above */
+    static final Terms STANDARD = new Terms(HOME_GATE, BigDecimal.ZERO, AWAY_TRAVEL, false);
+
+    private static void spend(Club club, BigDecimal amount, LocalDateTime at) {
+        if (club.getClubBalance() == null || amount == null || amount.signum() <= 0) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(club.getId(),
+                at, at, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
+        e.setTravelExpenses(amount);
+        e.calculateTotal();
+        club.addExpense(e);
+        club.setClubBalance(club.getClubBalance().subtract(amount));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(amount));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(amount));
+    }
+
     private static void after(Club club, TeamSheet sheet, int goalsFor, int goalsAgainst, Club opponent, boolean home,
-            LocalDate day, RandomSource root, TrainingRules rules) {
+            LocalDate day, RandomSource root, TrainingRules rules, Terms terms) {
         Map<Long, Player> squad = TeamSheets.squadById(club);
         // RES-02: every man gets his mark (before the game counts for his match fitness: a rusty man plays below it)
         List<Integer> marks = new ArrayList<>();
@@ -611,22 +645,17 @@ public final class SecondEleven {
         if (club.getClubBalance() != null) {
             LocalDateTime at = day.atTime(17, 0);
             if (home) {
-                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club, HOME_GATE, at);
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club, terms.gate(), at);
+                spend(club, terms.hostCost(), at);
             } else {
-                com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(
-                        club.getId(), at, at, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
-                e.setTravelExpenses(AWAY_TRAVEL);
-                e.calculateTotal();
-                club.addExpense(e);
-                club.setClubBalance(club.getClubBalance().subtract(AWAY_TRAVEL));
-                club.setSeasonExpenditure(club.getSeasonExpenditure().add(AWAY_TRAVEL));
-                club.setMonthExpenditure(club.getMonthExpenditure().add(AWAY_TRAVEL));
+                spend(club, terms.travel(), at);
             }
         }
         List<ReserveResult> results = club.getReserveResults();
         ReserveResult result = new ReserveResult(day.atTime(15, 0), opponent != null ? opponent.getId() : null, home,
                 goalsFor, goalsAgainst, sheet.selectedIds());
         result.setMarks(marks);
+        result.setFriendly(terms.friendly());
         results.add(result);
         while (results.size() > KEEP_RESULTS) {
             results.remove(0);

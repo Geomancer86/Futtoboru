@@ -368,6 +368,11 @@ public class TeamSheetEditor extends VisTable {
                     onChange.run();
                 }
             }).withGame(game)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+            // XI2-FR: friendlies for the second eleven (arrange, cancel, how the reserves looked)
+            if (game != null && game.getGameDate() != null) {
+                row();
+                add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+            }
         }
     }
 

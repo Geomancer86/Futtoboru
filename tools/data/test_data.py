@@ -139,7 +139,7 @@ def test_removed_record_keeps_its_number_reserved(pack):
     edit(pack / "core" / "people.json", drop)
     edit(pack / "core" / "seasons" / "1888-89" / "squads.json",
          lambda d: [sq.update(players=[p for p in sq["players"] if p != "fred-dewhurst-1863"],
-                              positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
+                              positions={k: v for k, v in sq.get("positions", {}).items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"},
                               ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"},
                               footballIq={k: v for k, v in sq.get("footballIq", {}).items()

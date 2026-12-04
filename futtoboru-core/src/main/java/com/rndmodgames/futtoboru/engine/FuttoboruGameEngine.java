@@ -871,6 +871,11 @@ public class FuttoboruGameEngine {
                             current.toLocalDate(), Futtoboru.randomOf(gameInstance),
                             com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
                                     gameInstance.getSession().database()));
+            // XI2-FR: then the second-eleven friendlies arranged for today (the secretary's and the AI clubs')
+            played = new java.util.ArrayList<>(played);
+            played.addAll(com.rndmodgames.futtoboru.engine.team.ReserveFriendlies.playDay(
+                    gameInstance.getCurrentGame(), current.toLocalDate(), Futtoboru.randomOf(gameInstance),
+                    com.rndmodgames.futtoboru.engine.training.TrainingRules.of(gameInstance.getSession().database())));
             Club mine = gameInstance.getCurrentGame().getCurrentClub();
             for (com.rndmodgames.futtoboru.engine.team.SecondEleven.Played p : played) {
                 if (mine != null && (p.home() == mine || p.away() == mine)) {
@@ -1085,6 +1090,9 @@ public class FuttoboruGameEngine {
         // D31 / G-12a: the AI clubs fix their friendlies (Mondays of the playing season), before the clashes check
         step("friendlies.ai", () -> new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance)
                 .arrangeAiFriendlies());
+        // XI2-FR (D31): the AI clubs arrange second-eleven friendlies (Mondays), by the rules of the player's screen
+        step("reserves.friendlies.ai", () -> com.rndmodgames.futtoboru.engine.team.ReserveFriendlies.arrangeAi(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
         // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
         step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
         // PRICE-AI: when the player hands the gate to his committee, it prices his coming home matches for his chosen
