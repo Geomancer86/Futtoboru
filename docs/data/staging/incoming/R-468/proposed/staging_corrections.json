@@ -1,0 +1,891 @@
+[
+  {
+    "kind": "person",
+    "id": "reuben-crowther-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Reuben Crowther among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jack-edwards-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Jack Edwards among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-gillespie-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints John Gillespie among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-henderson-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints James Henderson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "joe-kirkland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Joe Kirkland among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "barney-lee-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Barney Lee among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-mcnaughton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints George McNaughton among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jack-ostler-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Jack Ostler among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "walter-park-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Walter Park among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jonathan-white-bury-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Bury_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 bury season squad table prints Jonathan White among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "mitchell-calvey-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints Mitchell Calvey among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-hutchinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints George Hutchinson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-mann-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints George Mann among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-mcbride-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints James McBride among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-sharples-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints James Sharples among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "henry-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints Henry Smith among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "harry-tompkinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 ardwick season squad table prints Harry Tompkinson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-hynd-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints John Hynd among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "robert-mcdermid-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Robert McDermid among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "thomas-rogers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Thomas Rogers among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "thomas-rendell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Thomas Rendell among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "charles-dickson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Charles Dickson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "richard-hedley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Richard Hedley among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "patrick-o-brien-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 newcastle-united season squad table prints Patrick O'Brien among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "eric-regan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 burslem-port-vale season squad table prints Eric Regan among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "frederick-marple-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 burslem-port-vale season squad table prints Frederick Marple among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "charlie-mason-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 burslem-port-vale season squad table prints Charlie Mason among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "walter-wilson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1894-95 burslem-port-vale season squad table prints Walter Wilson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-harper-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 ardwick season squad table prints James Harper among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-millar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 ardwick season squad table prints John Millar among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "bert-read-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 ardwick season squad table prints Bert Read among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-henderson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints John Henderson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-warburton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints John Warburton among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-adams-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints George Adams among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "william-miller-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints William Miller among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "malcolm-lennox-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints Malcolm Lennox among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-logan-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints James Logan among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-mcdonald-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 newcastle-united season squad table prints John McDonald among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-fallows-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 burslem-port-vale season squad table prints John Fallows among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-downie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 burslem-port-vale season squad table prints James Downie among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-kirkham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 burslem-port-vale season squad table prints James Kirkham among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "danny-simpson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1895-96 burslem-port-vale season squad table prints Danny Simpson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "charlie-jowett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 liverpool season squad table prints Charlie Jowett among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "thomas-stewart-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 newcastle-united season squad table prints Thomas Stewart among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-white-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 newcastle-united season squad table prints John White among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-connell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 newcastle-united season squad table prints John Connell among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-palmer-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 everton season squad table prints John Palmer among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "peter-meechan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 everton season squad table prints Peter Meechan among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-meiklejohn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 everton season squad table prints George Meiklejohn among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "william-maley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 everton season squad table prints William Maley among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "henry-foster-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints Henry Foster among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-gunn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints John Gunn among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tom-mcconnell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints Tom McConnell among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "william-paterson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints William Paterson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jim-platt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints Jim Platt among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-robinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints George Robinson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "david-tait-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints David Tait among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-tonge-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1896-97 ardwick season squad table prints James Tonge among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jim-lockley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 newcastle-united season squad table prints Jim Lockley among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "john-allan-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 newcastle-united season squad table prints John Allan among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ronald-allan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 newcastle-united season squad table prints Ronald Allan among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tommy-chappell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 ardwick season squad table prints Tommy Chappell among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "buxton-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 ardwick season squad table prints Buxton Smith among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "thomas-read-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 ardwick season squad table prints Thomas Read among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "frank-wilson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 blackpool season squad table prints Frank Wilson among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jack-leadbetter-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 blackpool season squad table prints Jack Leadbetter among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "james-banks-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
+    ],
+    "notes": "R-468: the Wikipedia 1897-98 blackpool season squad table prints James Banks among the club's players; birth not printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "walter-hill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Hill_(footballer)"
+    ],
+    "notes": "R-468: the Wikipedia article puts Walter Hill (English, date of birth unknown) at Sheffield United, joined summer 1891, league registration kept until summer 1899, 16 appearances, last match February 1896; no birth printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tom-mclintock-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McLintock"
+    ],
+    "notes": "R-468: the Wikipedia article (Thomas McLintock, born Maybole, Scotland) lists Burnley 233 league apps; the List of Burnley players prints 'Tom McLintock, Scotland, FB, 1893-1903, 254 apps'; no birth date printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "willie-tatham-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Tatham"
+    ],
+    "notes": "R-468: the Wikipedia article (William Tatham, goalkeeper, born Burnley) lists Burnley 1895-97 (45 league apps), Bolton Wanderers 1897-98 (2) and Burnley 1898-1901; no birth date printed, year stays the 1865 placeholder. The staged Bolton id is the same man (dedupe).",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "angus-mcinnes-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angus_McInnes"
+    ],
+    "notes": "R-468: the Wikipedia article (Scottish inside forward) lists Burnley 1897-99 (6 apps) and 1902-03; no birth date printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "angus-mcinnes-burnley-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angus_McInnes"
+    ],
+    "notes": "R-468: the article gives Scotland as his birthplace and calls him a Scottish player; the staged England was the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ellis-hargreaves-burnley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ellis_Hargreaves"
+    ],
+    "notes": "R-468: the Wikipedia article (English footballer) lists Burnley 1896-97 (1 app), Tottenham 1897-98, Darwen 1898-99; no birth printed, year stays the 1865 placeholder.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "dick-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Smith_(footballer,_died_1909)",
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players"
+    ],
+    "notes": "R-468: the Wikipedia article (Richard Smith, born Halliwell, died 18 Nov 1909) says he started at Newton Heath in 1894; the Manchester United players list prints 'Dick Smith, England, forward, 1894-1898, 1900, 101 apps'; no birth printed, year stays the 1865 placeholder. The article is inconsistent on the spells (infobox Heywood Central 1894-98).",
+    "applied": false
+  }
+]
