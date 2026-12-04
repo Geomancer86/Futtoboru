@@ -1,0 +1,50 @@
+[
+  {
+    "id": "will-west-burton-swifts-1865",
+    "firstName": "Will",
+    "lastName": "West",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    ],
+    "notes": "R-509: named in the All-time Appearances table of the footballfacts.co.uk Burton Swifts page with the printed span 1892-98. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
+  },
+  {
+    "id": "joe-dewey-burton-swifts-1865",
+    "firstName": "Joe",
+    "lastName": "Dewey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    ],
+    "notes": "R-509: named in the All-time Appearances table of the footballfacts.co.uk Burton Swifts page with the printed span 1892-94, 1896-97. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
+  },
+  {
+    "id": "frank-mcginnes-port-vale-1865",
+    "firstName": "Frank",
+    "lastName": "McGinnes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php"
+    ],
+    "notes": "R-509: named in the All-time Goalscorers table of the footballfacts.co.uk Port Vale page with the printed span 1889-92. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
+  },
+  {
+    "id": "billy-reynolds-port-vale-1865",
+    "firstName": "Billy",
+    "lastName": "Reynolds",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php"
+    ],
+    "notes": "R-509: named in the All-time Goalscorers table of the footballfacts.co.uk Port Vale page with the printed span 1882-92. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
+  }
+]
