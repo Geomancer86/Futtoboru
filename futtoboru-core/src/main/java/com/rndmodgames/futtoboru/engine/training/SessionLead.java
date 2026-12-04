@@ -65,6 +65,78 @@ public final class SessionLead {
     /** placeholder (D30): spirits a meddler's souring takes from each fit man */
     public static final double SOUR_SPIRITS = 0.8;
 
+    private static final String G = "session-lead";
+
+    /** TR-1: captain-scale-min (data, else {@link #CAPTAIN_SCALE_MIN}) */
+    public static double captainScaleMin() {
+        return TrainingTuning.num(G, "captain-scale-min", CAPTAIN_SCALE_MIN);
+    }
+
+    /** TR-1: captain-scale-max (data, else {@link #CAPTAIN_SCALE_MAX}) */
+    public static double captainScaleMax() {
+        return TrainingTuning.num(G, "captain-scale-max", CAPTAIN_SCALE_MAX);
+    }
+
+    /** TR-1: respect-at (data, else {@link #RESPECT_AT}) */
+    public static double respectAt() {
+        return TrainingTuning.num(G, "respect-at", RESPECT_AT);
+    }
+
+    /** TR-1: leadership-default (data, else {@link #LEADERSHIP_DEFAULT}) */
+    public static double leadershipDefault() {
+        return TrainingTuning.num(G, "leadership-default", LEADERSHIP_DEFAULT);
+    }
+
+    /** TR-1: captain-spirits (data, else {@link #CAPTAIN_SPIRITS}) */
+    public static double captainSpirits() {
+        return TrainingTuning.num(G, "captain-spirits", CAPTAIN_SPIRITS);
+    }
+
+    /** TR-1: trainer-away (data, else {@link #TRAINER_AWAY}) */
+    public static double trainerAway() {
+        return TrainingTuning.num(G, "trainer-away", TRAINER_AWAY);
+    }
+
+    /** TR-1: own-visit (data, else {@link #OWN_VISIT}) */
+    public static double ownVisit() {
+        return TrainingTuning.num(G, "own-visit", OWN_VISIT);
+    }
+
+    /** TR-1: visit-effort (data, else {@link #VISIT_EFFORT}) */
+    public static double visitEffort() {
+        return TrainingTuning.num(G, "visit-effort", VISIT_EFFORT);
+    }
+
+    /** TR-1: visit-minutes (data, else {@link #VISIT_MINUTES}) */
+    public static float visitMinutes() {
+        return (float) TrainingTuning.num(G, "visit-minutes", VISIT_MINUTES);
+    }
+
+    /** TR-1: meddler-below (data, else {@link #MEDDLER_BELOW}) */
+    public static double meddlerBelow() {
+        return TrainingTuning.num(G, "meddler-below", MEDDLER_BELOW);
+    }
+
+    /** TR-1: meddle-chance (data, else {@link #MEDDLE_CHANCE}) */
+    public static double meddleChance() {
+        return TrainingTuning.num(G, "meddle-chance", MEDDLE_CHANCE);
+    }
+
+    /** TR-1: overrule-share (data, else {@link #OVERRULE_SHARE}) */
+    public static double overruleShare() {
+        return TrainingTuning.num(G, "overrule-share", OVERRULE_SHARE);
+    }
+
+    /** TR-1: overruled-effort (data, else {@link #OVERRULED_EFFORT}) */
+    public static double overruledEffort() {
+        return TrainingTuning.num(G, "overruled-effort", OVERRULED_EFFORT);
+    }
+
+    /** TR-1: sour-spirits (data, else {@link #SOUR_SPIRITS}) */
+    public static double sourSpirits() {
+        return TrainingTuning.num(G, "sour-spirits", SOUR_SPIRITS);
+    }
+
     /** how a committee man's visit went */
     public enum Visit {
         NONE, WELCOME, SOURED, OVERRULED
@@ -123,18 +195,18 @@ public final class SessionLead {
 
     /** @return the man's leadership (3..23; the default when none is recorded) */
     public static double leadershipOf(Player p) {
-        return p != null && p.getLeadership() != null ? p.getLeadership() : LEADERSHIP_DEFAULT;
+        return p != null && p.getLeadership() != null ? p.getLeadership() : leadershipDefault();
     }
 
     /** @return the captain's session scale by his leadership (always under the trainer's best) */
     public static double captainScale(Player captain) {
         double f = Math.max(0, Math.min(1, (leadershipOf(captain) - Training.SKILL_MIN) / (double) Training.SKILL_SPAN));
-        return CAPTAIN_SCALE_MIN + (CAPTAIN_SCALE_MAX - CAPTAIN_SCALE_MIN) * f;
+        return captainScaleMin() + (captainScaleMax() - captainScaleMin()) * f;
     }
 
     /** @return true when the men respect him */
     public static boolean respects(Player captain) {
-        return leadershipOf(captain) >= RESPECT_AT;
+        return leadershipOf(captain) >= respectAt();
     }
 
     // --------------------------------------------------------------------------------------------------- the day
@@ -164,12 +236,12 @@ public final class SessionLead {
         }
         ClubTraining t = Training.of(club);
         Person trainer = StaffRoles.trainerOf(game, club);
-        boolean away = trainer != null && unit(game, club, day, "away") < TRAINER_AWAY;
+        boolean away = trainer != null && unit(game, club, day, "away") < trainerAway();
         boolean handed = t.isCaptainDay(weekday(day));
         Player captain = handed || trainer == null || away ? captainOf(club) : null;
         double scale = captain != null ? captainScale(captain) : Double.NaN;
         boolean respected = captain != null && respects(captain);
-        double spirits = captain == null ? 0 : respected ? CAPTAIN_SPIRITS : -CAPTAIN_SPIRITS;
+        double spirits = captain == null ? 0 : respected ? captainSpirits() : -captainSpirits();
         double effort = 1;
         Visit visit = Visit.NONE;
         boolean invited = false;
@@ -181,15 +253,15 @@ public final class SessionLead {
         }
         if (member != null) {
             visit = Visit.WELCOME;
-            effort += VISIT_EFFORT;
-            if (member.getPatience() < MEDDLER_BELOW && unit(game, club, day, "meddle") < MEDDLE_CHANCE) {
-                if (captain == null && trainer != null && unit(game, club, day, "overrule") < OVERRULE_SHARE) {
+            effort += visitEffort();
+            if (member.getPatience() < meddlerBelow() && unit(game, club, day, "meddle") < meddleChance()) {
+                if (captain == null && trainer != null && unit(game, club, day, "overrule") < overruleShare()) {
                     visit = Visit.OVERRULED;
-                    effort = OVERRULED_EFFORT;
+                    effort = overruledEffort();
                 } else {
                     visit = Visit.SOURED;
                     effort = 1;
-                    spirits -= SOUR_SPIRITS;
+                    spirits -= sourSpirits();
                 }
             }
         }
@@ -220,7 +292,7 @@ public final class SessionLead {
         List<CommitteeMember> members = club.getCommittee().getMembers();
         for (int i = 0; i < members.size(); i++) {
             CommitteeMember m = members.get(i);
-            if (m != null && unit(game, club, day, "visit" + i) < OWN_VISIT * (0.5 + (1 - m.getPatience()))) {
+            if (m != null && unit(game, club, day, "visit" + i) < ownVisit() * (0.5 + (1 - m.getPatience()))) {
                 return m;
             }
         }
@@ -229,7 +301,7 @@ public final class SessionLead {
 
     /** @return true when this man meddles (little patience) */
     public static boolean meddles(CommitteeMember m) {
-        return m != null && m.getPatience() < MEDDLER_BELOW;
+        return m != null && m.getPatience() < meddlerBelow();
     }
 
     // ----------------------------------------------------------------------------------------------- the words

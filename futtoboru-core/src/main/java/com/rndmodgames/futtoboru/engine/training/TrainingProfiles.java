@@ -52,9 +52,82 @@ public final class TrainingProfiles {
     /** placeholder (D30): a careful club rests this many points of mean condition sooner, a hard club this many later */
     static final double CAREFUL_EARLY = 8;
     static final double HARD_LATE = 12;
-    /** placeholder (D30): fatigue points: careful rests this much sooner, hard this much later than Fatigue.AI_RECOVER */
+    /** placeholder (D30): fatigue points: careful rests this much sooner, hard this much later than Fatigue.aiRecover() */
     static final double CAREFUL_FATIGUE = 12;
     static final double HARD_FATIGUE = 12;
+
+    private static final String G = "profiles";
+
+    /** TR-1: jitter (data, else {@link #JITTER}) */
+    static double jitter() {
+        return TrainingTuning.num(G, "jitter", JITTER);
+    }
+
+    /** TR-1: poor-pounds (data, else {@link #POOR_POUNDS}) */
+    static double poorPounds() {
+        return TrainingTuning.num(G, "poor-pounds", POOR_POUNDS);
+    }
+
+    /** TR-1: hard-week (data, else {@link #HARD_WEEK}) */
+    static double hardWeek() {
+        return TrainingTuning.num(G, "hard-week", HARD_WEEK);
+    }
+
+    /** TR-1: careful-week (data, else {@link #CAREFUL_WEEK}) */
+    static double carefulWeek() {
+        return TrainingTuning.num(G, "careful-week", CAREFUL_WEEK);
+    }
+
+    /** TR-1: thrifty-week (data, else {@link #THRIFTY_WEEK}) */
+    static double thriftyWeek() {
+        return TrainingTuning.num(G, "thrifty-week", THRIFTY_WEEK);
+    }
+
+    /** TR-1: hard-purse (data, else {@link #HARD_PURSE}) */
+    static double hardPurse() {
+        return TrainingTuning.num(G, "hard-purse", HARD_PURSE);
+    }
+
+    /** TR-1: careful-purse (data, else {@link #CAREFUL_PURSE}) */
+    static double carefulPurse() {
+        return TrainingTuning.num(G, "careful-purse", CAREFUL_PURSE);
+    }
+
+    /** TR-1: thrifty-purse (data, else {@link #THRIFTY_PURSE}) */
+    static double thriftyPurse() {
+        return TrainingTuning.num(G, "thrifty-purse", THRIFTY_PURSE);
+    }
+
+    /** TR-1: careful-early (data, else {@link #CAREFUL_EARLY}) */
+    static double carefulEarly() {
+        return TrainingTuning.num(G, "careful-early", CAREFUL_EARLY);
+    }
+
+    /** TR-1: hard-late (data, else {@link #HARD_LATE}) */
+    static double hardLate() {
+        return TrainingTuning.num(G, "hard-late", HARD_LATE);
+    }
+
+    /** TR-1: careful-fatigue (data, else {@link #CAREFUL_FATIGUE}) */
+    static double carefulFatigue() {
+        return TrainingTuning.num(G, "careful-fatigue", CAREFUL_FATIGUE);
+    }
+
+    /** TR-1: hard-fatigue (data, else {@link #HARD_FATIGUE}) */
+    static double hardFatigue() {
+        return TrainingTuning.num(G, "hard-fatigue", HARD_FATIGUE);
+    }
+
+    /** TR-1: the weekdays (0 = Monday) a thrifty club hands to its captain (data: captain-day-0..6 = 1, else the code's) */
+    static List<Integer> thriftyCaptainDays() {
+        List<Integer> out = new java.util.ArrayList<>();
+        for (int d = 0; d < 7; d++) {
+            if (TrainingTuning.num(G, "captain-day-" + d, THRIFTY_CAPTAIN_DAYS.contains(d) ? 1 : 0) > 0.5) {
+                out.add(d);
+            }
+        }
+        return out;
+    }
 
     private TrainingProfiles() {
     }
@@ -98,7 +171,7 @@ public final class TrainingProfiles {
             }
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        double poor = balance.doubleValue() < POOR_POUNDS ? 0.5 : 0;
+        double poor = balance.doubleValue() < poorPounds() ? 0.5 : 0;
         double[] s = scores(physical, mental, patience, generosity, poor);
         long seed = game != null && game.getSeed() != null ? game.getSeed() : 0L;
         RandomSource rng = RandomSource.seeded(seed).fork("training-profile:" + club.getId() + ":"
@@ -106,7 +179,7 @@ public final class TrainingProfiles {
         int best = 0;
         double bestScore = Double.NEGATIVE_INFINITY;
         for (int i = 0; i < s.length; i++) {
-            double v = s[i] + (rng.nextDouble() - 0.5) * 2 * JITTER;
+            double v = s[i] + (rng.nextDouble() - 0.5) * 2 * jitter();
             if (v > bestScore) {
                 bestScore = v;
                 best = i;
@@ -130,7 +203,7 @@ public final class TrainingProfiles {
             t.setProfile(choose(game, club), id);
             t.getCaptainDays().clear();
             if (THRIFTY.equals(t.getProfile())) {
-                for (int d : THRIFTY_CAPTAIN_DAYS) {
+                for (int d : thriftyCaptainDays()) {
                     t.setCaptainDay(d, true);
                 }
             }
@@ -142,14 +215,14 @@ public final class TrainingProfiles {
 
     /** @return the week-away chance times of the profile (1 without one) */
     public static double weekTimes(String profile) {
-        return HARD.equals(profile) ? HARD_WEEK : CAREFUL.equals(profile) ? CAREFUL_WEEK
-                : THRIFTY.equals(profile) ? THRIFTY_WEEK : 1;
+        return HARD.equals(profile) ? hardWeek() : CAREFUL.equals(profile) ? carefulWeek()
+                : THRIFTY.equals(profile) ? thriftyWeek() : 1;
     }
 
     /** @return the regime purse times of the profile (1 without one) */
     public static double purseTimes(String profile) {
-        return HARD.equals(profile) ? HARD_PURSE : CAREFUL.equals(profile) ? CAREFUL_PURSE
-                : THRIFTY.equals(profile) ? THRIFTY_PURSE : 1;
+        return HARD.equals(profile) ? hardPurse() : CAREFUL.equals(profile) ? carefulPurse()
+                : THRIFTY.equals(profile) ? thriftyPurse() : 1;
     }
 
     /** @return the kinds of regime this profile does not spend on (the neutral method stays) */
@@ -177,10 +250,10 @@ public final class TrainingProfiles {
         if (profile == null) {
             return base;
         }
-        boolean worn = condition < pivot || fatigue >= Fatigue.AI_RECOVER;
+        boolean worn = condition < pivot || fatigue >= Fatigue.aiRecover();
         if (HARD.equals(profile)) {
             if (Training.RECOVERY.equals(base)) {
-                boolean wornBadly = condition < pivot - HARD_LATE / 2 || fatigue >= Fatigue.AI_RECOVER + HARD_FATIGUE;
+                boolean wornBadly = condition < pivot - hardLate() / 2 || fatigue >= Fatigue.aiRecover() + hardFatigue();
                 if (!wornBadly) {
                     return Training.ERA_WEEK; // rests only when worn
                 }
@@ -194,7 +267,7 @@ public final class TrainingProfiles {
                 return base;
             }
             if (Training.ERA_WEEK.equals(base) && hasRecovery
-                    && (condition < pivot + CAREFUL_EARLY || fatigue >= Fatigue.AI_RECOVER - CAREFUL_FATIGUE)) {
+                    && (condition < pivot + carefulEarly() || fatigue >= Fatigue.aiRecover() - carefulFatigue())) {
                 return Training.RECOVERY; // rest first
             }
         }

@@ -336,6 +336,13 @@ staging pack first, D42). The code keeps its own defaults (`codeDefaults()`) and
 season; a test pins the shipped values to those defaults. Validators: known group, id form, eras without overlap or
 gap from 1888 to 1891 (`VicesTuning`, `validate.py` `check_vice_tuning`).
 
+`training/tuning.json` (TR-1, spec `training_tuning`, no runtime ids): the same shape as `health/tuning.json` for the
+numbers of training: `group` (`venues`, `arrivals`, `methods`, `regime`, `fatigue`, `session-lead`, `profiles`), `key`,
+`value`, an optional `text` (a district id, where the value is only a marker), era `from`..`to`, `id` =
+`<group>-<key>-<from>`. All `placeholder` (D30). `TrainingTuning` loads it; the code keeps its constants as defaults
+and uses them when no entry covers the season; a test pins the shipped values to those defaults. Validator:
+`check_training_tuning` (the same id, era and 1888-91 coverage rules as the vice tuning).
+
 `internationals/home_championship.json` (CALL-UP, D44, spec `international_match`, no runtime ids): one record per
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
