@@ -624736,5 +624736,29 @@
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_in_English_football"
     ],
     "notes": "R-538: Wikipedia 1911-12 in English football: \"In March,\" Justice A. T. Lawrence \"established the legality of the football league's retain-and-transfer system\" (the Kingaby case; the page prints no day, and the year is the season page's March, 1912). The page names no club or fee. News only."
+  },
+  {
+    "id": "press-1912-aston-villa-10-0-the-wednesday",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1912-10-05",
+    "effective": "1912-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-aston-villa-10-0-the-wednesday",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League",
+      "https://www.footballsite.co.uk/Statistics/Seasons/1912-13/ClubResults/1912-13.AstonVilla.html"
+    ],
+    "notes": "R-540: Aston Villa 10-0 The Wednesday, Sat 5 October 1912 (First Division, Villa at home): the Wikipedia 1912-13 League page prints it as both the biggest home win and the highest-scoring match of the season (date 5 October 1912); the footballsite Aston Villa page prints Sat Oct 5, home, 10-0. Villa finished 2nd (50 points, 86 goals for), The Wednesday 3rd. Crowd, scorers and venue name are not printed on the pages read here. News only."
   }
 ]

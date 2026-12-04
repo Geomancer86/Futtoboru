@@ -41,3 +41,12 @@ No crowds for league rows (footballsite prints none); crowds only for the two fi
 1. A source for the 1912-13 Second Division results (club season pages on Wikipedia or a reprint of the fixtures).
 2. Remaining dates from stevesfootballstats.uk or club pages once found.
 3. Qualifying rounds and proper-round crowds for 1905-1914; AGM days from a free printed source.
+
+## Fold (R-540, 2026-12-04)
+- `incoming/R-540/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
