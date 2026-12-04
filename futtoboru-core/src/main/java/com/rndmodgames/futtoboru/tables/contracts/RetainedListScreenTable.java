@@ -148,6 +148,14 @@ public class RetainedListScreenTable extends VisTable {
             capLine.setColor(UiTheme.color("text.secondary"));
             this.add(capLine).left().row();
         }
+        // RULE-FEE: from 1893-94 a League club holds the men it retains (retain and transfer)
+        if (com.rndmodgames.futtoboru.engine.contracts.ContractManager.retainsAtRollover(save, currentClub, season)) {
+            VisLabel retain = new VisLabel(text("fee_retain_line"));
+            retain.setName("retain-rule");
+            retain.setWrap(true);
+            retain.setColor(UiTheme.color("text.secondary"));
+            this.add(retain).left().width(UiTheme.size("text.wrap")).row();
+        }
 
         VisLabel hint = new VisLabel(text("retained_open_hint"));
         hint.setWrap(true);

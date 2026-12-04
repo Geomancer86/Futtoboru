@@ -597,12 +597,15 @@ public class ContractManager {
                     }
                     answer(club, p, c, season, day);
                 }
-                if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
+                boolean held = heldByRetain(g, club, c, season);
+                if (c.getRetain() == PlayerContract.Retain.RETAINED
+                        && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start);
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
-                        summary.stayed.add(settledLine(name(p), c, byCommittee.contains(c)));
+                        summary.stayed.add(held ? LanguageModLoader.format("fee_held_line", name(p))
+                                : settledLine(name(p), c, byCommittee.contains(c)));
                     }
                 } else {
                     leave(g, club, p, c);
@@ -754,6 +757,23 @@ public class ContractManager {
         }
         c.setIsActive(true);
         return c;
+    }
+
+    /**
+     * RULE-FEE (retain and transfer, from the rollover of May 1894): a League club's professional it retained who
+     * refused its terms is held, not freed: he cannot join another League club without its consent to a fee, so he
+     * signs the terms offered (placeholder, D30: ACT-01 sources no detail; leaving League football is not modelled).
+     * Every club alike (D31). Never before 1893-94.
+     */
+    public static boolean heldByRetain(SaveGame g, Club club, PlayerContract c, int season) {
+        return c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == PlayerContract.Answer.DECLINED
+                && !c.isAmateur() && retainsAtRollover(g, club, season);
+    }
+
+    /** RULE-FEE: true when {@code club} holds the men it retains at the rollover closing {@code season} (a League club, from 1893-94) */
+    public static boolean retainsAtRollover(SaveGame g, Club club, int season) {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season) && g != null
+                && club != null && ContractBand.LEAGUE.equals(leagueStanding(g, club, season + 1, true));
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
