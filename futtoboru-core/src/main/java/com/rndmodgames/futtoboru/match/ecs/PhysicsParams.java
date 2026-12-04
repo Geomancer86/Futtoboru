@@ -62,6 +62,14 @@ public final class PhysicsParams {
      */
     public double windDriftShare = 0.35;
     /**
+     * PITCH-01b: a sloping ground. A man running straight downhill reaches {@code 1 + slopeRunGain * grade} of his top
+     * speed (uphill {@code 1 - ...}); a shot struck straight downhill leaves the foot {@code 1 + slopeShotGain * grade}
+     * as hard (along the slope's cosine in between). With the steepest fall in the ground file (1.5 m over 112 yd,
+     * grade ~0.015) that is ~2 % in running and ~1.5 % in a shot. Placeholders (D30) until a sourced figure; 0 turns
+     * the slope off.
+     */
+    public double slopeRunGain = 1.5, slopeShotGain = 1.0;
+    /**
      * A-10 wind (FUT-03, option C, wind first): slow gusts on top of the day's wind. The speed the ball feels is the
      * base times {@code 1 + windGustShare * (0.6 sin(2 pi t / windGustPeriodAS + a) + 0.4 sin(2 pi t / windGustPeriodBS
      * + b))}, the phases drawn once on the match's {@code "weather"} fork. The kicker allows for the day's wind (the
@@ -344,6 +352,7 @@ public final class PhysicsParams {
         require(thinksPerCycle > 0 && thinksPerCycle <= thinkEveryTicks, "thinks per cycle");
         require(gravity > 0 && airDensity >= 0, "gravity/air");
         require(windDriftShare >= 0 && windDriftShare <= 1, "wind drift share");
+        require(slopeRunGain >= 0 && slopeRunGain <= 5 && slopeShotGain >= 0 && slopeShotGain <= 5, "slope gains");
         require(windGustShare >= 0 && windGustShare < 1 && windGustPeriodAS > 0 && windGustPeriodBS > 0, "wind gusts");
         require(ballRadiusM > 0 && ballDryMassKg > 0, "ball size/mass");
         require(ballDragCoefficient >= 0 && ballMagnusLiftSlope >= 0, "ball aero");

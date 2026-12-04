@@ -153,9 +153,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
         com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().at(date);
-        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
-                .forSeason(year, com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
-                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
+        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
@@ -172,15 +170,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = sides[0];
         Eleven away = sides[1];
         MatchToss toss = tossOf(fixture, rng);
+        boolean[] bare = bareOf(fixture); // PITCH-01b: the ground's wear at kick-off, kept in the snapshot
         // F-16 (D31): AI clubs give a half-time talk; the orders are kept so "watch again" replays the same match
         TickProfile profile = unwatchedProfile(fixture);
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
         while (!live.finished()) {
             live.tick();
         }
-        return outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng);
+        return outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare);
     }
 
     @Override
@@ -189,14 +188,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = sides[0];
         Eleven away = sides[1];
         MatchToss toss = tossOf(fixture, rng);
+        boolean[] bare = bareOf(fixture); // PITCH-01b: the ground's wear at kick-off, kept in the snapshot
         TickProfile profile = watchedProfile();
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         // F-16: as headless, both sides get the AI's talk at the break (the manager's assistant); a pick made in the
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
         return new WatchedMatch(live,
-                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng));
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare));
     }
 
     /**
@@ -209,17 +209,18 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = sides[0];
         Eleven away = sides[1];
         MatchToss toss = tossOf(fixture, rng);
-        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss), rng);
+        boolean[] bare = bareOf(fixture); // PITCH-01b: the ground's wear at kick-off, kept in the snapshot
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
             live.command(c);
         }
         return new WatchedMatch(live,
-                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng));
+                () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare));
     }
 
     private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
             List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture,
-            TickProfile profile, MatchToss toss, RandomSource rng) {
+            TickProfile profile, MatchToss toss, RandomSource rng, boolean[] bare) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -251,7 +252,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
-                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null,
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style, bare), r.stats(),
+                null,
                 null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r));
     }
 
@@ -339,22 +341,107 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return com.rndmodgames.futtoboru.engine.random.SplittableRandomSource.mix64(key ^ 0x6772_6f75_6e64L); // "ground"
     }
 
+    /**
+     * PITCH-01b: the ground the fixture is played at: the neutral venue when it has one ({@link MatchFixture#venue}),
+     * else the home club's. Null when neither is known.
+     */
+    static com.rndmodgames.futtoboru.data.Stadium groundOf(MatchFixture fixture) {
+        com.rndmodgames.futtoboru.data.Stadium venue = null;
+        if (fixture.neutral() && fixture.venue() != null && !fixture.venue().isBlank()) {
+            try {
+                venue = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(fixture.venue());
+            } catch (RuntimeException noDatabase) {
+                venue = null; // no grounds loaded (a bare test fixture): the home club's ground
+            }
+        }
+        return venue != null ? venue : fixture.home() == null ? null : fixture.home().getStadium();
+    }
+
+    /**
+     * PITCH-01b: the pitch of the fixture's ground ({@link com.rndmodgames.futtoboru.engine.grounds.GroundPitches},
+     * PITCH-01a's file): size, slope and turf. The engine plays on it and the viewer draws it, so both are the same
+     * size. {@link com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch#DEFAULT} for a ground with no entry.
+     */
+    public static com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch pitchOf(MatchFixture fixture) {
+        com.rndmodgames.futtoboru.data.Stadium ground = groundOf(fixture);
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = ground == null ? null
+                : com.rndmodgames.futtoboru.engine.grounds.GroundPitches.shared().pitch(ground.getDataId());
+        return p == null ? com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch.DEFAULT : p;
+    }
+
+    /** PITCH-01b: the engine's ground for the fixture: its pitch's size under the Laws and kit of its season. */
+    public static com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitchParams(MatchFixture fixture) {
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = pitchOf(fixture);
+        int year = fixture.kickOff() == null ? 1888 : Math.max(1888, seasonStartYear(fixture.kickOff()));
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(year, p.lengthYd(), p.widthYd());
+    }
+
+    /**
+     * PITCH-01b: the ground's fall along the pitch, m per m, positive toward the EAST goal. The viewer draws the town
+     * end on the right (+x, EAST), so a pitch that "slopes to the town end" falls toward EAST.
+     */
+    static double slopeGrade(com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p) {
+        double grade = p.signedFallM() / (p.lengthYd() * com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.YARD);
+        return Math.max(-EcsMatchInput.MAX_SLOPE_GRADE, Math.min(EcsMatchInput.MAX_SLOPE_GRADE, grade));
+    }
+
+    /** PITCH-01b: a grass cell this worn (WEAR-01's 0..1) plays as bare ground; placeholder (D30). */
+    static final double BARE_WEAR = 0.5;
+
+    /**
+     * PITCH-01b: the wear at which a cell of this turf plays bare: {@link #BARE_WEAR} on ordinary grass, sooner on
+     * rough turf that wears faster, later on a cricket or lawn square ({@code GroundPitches.Surface} wear, placeholder).
+     */
+    static double bareAt(com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Surface turf) {
+        double grass = com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Surface.GRASS.wear();
+        return BARE_WEAR / (0.5 + 0.5 * turf.wear() / grass);
+    }
+
+    /**
+     * PITCH-01b: which cells of the ground are worn bare at kick-off ({@code PatchPitch} grid): as the fixture's
+     * snapshot recorded them for a match already played (so "watch again" plays the same ground), else from the
+     * ground's season wear now ({@link com.rndmodgames.futtoboru.engine.grounds.Turf#cells}). Null (the A-10 layout)
+     * for a snapshot from before PITCH-01b or a club with no ground.
+     */
+    static boolean[] bareOf(MatchFixture fixture) {
+        if (fixture.engineSnapshot() != null) {
+            EngineSnapshot.Decoded d = EngineSnapshot.decode(fixture.engineSnapshot());
+            if (d != null) {
+                return d.bare();
+            }
+        }
+        com.rndmodgames.futtoboru.data.Stadium ground = groundOf(fixture);
+        if (ground == null) {
+            return null;
+        }
+        float[] wear = com.rndmodgames.futtoboru.engine.grounds.Turf.cells(ground);
+        double at = bareAt(pitchOf(fixture).surface());
+        boolean[] bare = new boolean[wear.length];
+        for (int k = 0; k < wear.length; k++) {
+            bare[k] = wear[k] >= at;
+        }
+        return bare;
+    }
+
     /** The engine's input for the fixture with these two sides, on a still day with the engine's own coin. */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
-        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams size = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
-                .forSeason(Math.max(1888, seasonStartYear(fixture.kickOff())),
-                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
-                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
-        // A-10: the day's surface with the home ground's patches (worn goalmouths, hollows, crowns)
-        // WEAR-01: the ground's season wear (engine.grounds.Turf.cells, same grid) is NOT fed in here: results, StateHash
-        // and goldens stay as they are. PITCH-01 can blend it into the patches for the sim later; the viewer reads it today.
+        return input(fixture, home, away, bareOf(fixture));
+    }
+
+    /** As {@link #input(MatchFixture, Eleven, Eleven)} with the ground's bare cells {@code bare} (null: A-10 layout). */
+    static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, boolean[] bare) {
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch pitch = pitchOf(fixture);
+        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams size = pitchParams(fixture);
+        // A-10: the day's surface with the home ground's patches (hollows, crowns); PITCH-01b: the cells WEAR-01's turf
+        // has worn bare are worn too (mud on a wet day), on top of the goalmouths and centre; the ground's own size
+        // and slope
         com.rndmodgames.futtoboru.match.ecs.PitchConditions ground = com.rndmodgames.futtoboru.match.ecs.PatchPitch.of(
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
-                size.lengthM() / 2, size.widthM() / 2);
+                size.lengthM() / 2, size.widthM() / 2, bare);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.book),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book),
-                fixture.neutral(), home.attendance);
+                fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch));
     }
 
     /**
@@ -363,7 +450,12 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * fixture has the same toss whichever engine plays it.
      */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, MatchToss toss) {
-        return input(fixture, home, away).withWind(windOf(fixture.weather()), tossOf(toss))
+        return input(fixture, home, away, toss, bareOf(fixture));
+    }
+
+    /** As {@link #input(MatchFixture, Eleven, Eleven, MatchToss)} on a ground with these bare cells (PITCH-01b). */
+    static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, MatchToss toss, boolean[] bare) {
+        return input(fixture, home, away, bare).withWind(windOf(fixture.weather()), tossOf(toss))
                 .withAbandon(fixture.abandonAtMinute());
     }
 
