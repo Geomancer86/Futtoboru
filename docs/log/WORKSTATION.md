@@ -1286,3 +1286,4 @@
 - 2026-12-04 · MERGE (research) · R-704 @ 67e63df4 · 23 money rows 1888-99 (placed directly; validate 0 errors); branch deleted (D49). CLAIM R-709 ground fixes.
 - 2026-12-04 · MERGE (research) · R-705 @ bca37826 · 8 births 1892-94 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-708 (re-count first).
 - 2026-12-04 · MERGE (research) · R-706 @ a48855bc · regional pool 1892-94, 24 rows (validate 0 errors); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-709 @ ee5e52a2 · 1893-94 ground fixes (validate 0 errors); branch deleted (D49). CLAIM R-710 Scottish 1892-94 births + positions.

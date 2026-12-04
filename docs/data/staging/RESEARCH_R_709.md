@@ -13,3 +13,17 @@ Sources read through the fetch tool (a small model summarised each page): unveri
 
 ## Not an anomaly
 - (7) Liverpool: the 1893-94 season page prints 2 Sep 1893 as the first League match, AWAY at Ironopolis' Paradise Ground (1,500, 2-0), and 9 Sep 1893 as the first home match v Lincoln at Anfield (5,000, 4-0). The staged Paradise note ("first League match 2 Sep played here") is correct; R-703's reading of a conflict was a misreading. Source https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season.
+
+## Fold (R-709, 2026-12-04)
+- `incoming/R-709/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 8 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `crewe-alexandra` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `rotherham-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)
