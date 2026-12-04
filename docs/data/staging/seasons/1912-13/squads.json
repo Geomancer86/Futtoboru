@@ -1261,9 +1261,19 @@
       "andrew-gibson-1890",
       "billy-scott-1882",
       "george-law-1885",
-      "jimmy-robertson-leeds-city-1880"
+      "jimmy-robertson-leeds-city-1880",
+      "charlie-copeland-1865",
+      "stan-cubberley-1865",
+      "mick-foley-1865",
+      "billy-mcleod-leeds-city-1865",
+      "joe-enright-1865",
+      "fred-croot-leeds-city-1865",
+      "tom-broughton-1865",
+      "simpson-bainbridge-1865",
+      "arthur-price-1865",
+      "tony-hogg-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1912-13/1912-13%20Bury%20(h).php"
   },
   {
     "club": "grimsby-town",
@@ -1275,9 +1285,12 @@
       "pip-rippon-1888",
       "tommy-lonsdale-1892",
       "tommy-mayson-1886",
-      "tony-arrowsmith-1865"
+      "tony-arrowsmith-1865",
+      "william-blanchard-1865",
+      "jimmy-gordon-grimsby-town-1865",
+      "thomas-rippon-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
   },
   {
     "club": "lincoln-city",
@@ -1303,9 +1316,17 @@
       "tim-coleman-1881",
       "archie-gray-1878",
       "jimmy-torrance-1889",
-      "wilf-nixon-1882"
+      "wilf-nixon-1882",
+      "jimmy-sharp-royal-arsenal-1865",
+      "arthur-collins-1865",
+      "ted-charlton-1865",
+      "fred-mavin-1865",
+      "alf-marshall-1865",
+      "willie-walker-1865",
+      "wattie-white-fulham-1865",
+      "arthur-reynolds-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
   },
   {
     "club": "wolverhampton-wanderers",
@@ -1319,9 +1340,11 @@
       "jack-needham-1865",
       "jackery-jones-1865",
       "sammy-brooks-1890",
-      "teddy-peers-1886"
+      "teddy-peers-1886",
+      "ted-collins-1865",
+      "george-hedley-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
   },
   {
     "club": "bury",
@@ -1330,9 +1353,21 @@
       "bob-perry-1893",
       "samuel-marsh-1879",
       "tommy-greaves-1865",
-      "teddy-bullen-1865"
+      "teddy-bullen-1865",
+      "tom-kay-1865",
+      "billy-humphreys-1865",
+      "tom-millington-1865",
+      "chris-duffy-bury-1865",
+      "tom-mcdonald-1865",
+      "bob-heap-1865",
+      "billy-peake-bury-1865",
+      "bill-fenner-1865",
+      "john-brown-bury-1865",
+      "philip-prior-1865",
+      "george-brooks-bury-1865",
+      "george-foot-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bury_F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "hull-city",
@@ -1381,9 +1416,11 @@
       "george-douglas-leicester-fosse-1893",
       "sam-currie-1889",
       "teddy-king-1865",
-      "henry-sparrow-1889"
+      "henry-sparrow-1889",
+      "shirley-hubbard-1865",
+      "tommy-benfield-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
   },
   {
     "club": "bristol-city",
@@ -1409,9 +1446,12 @@
       "grenville-morris-1877",
       "joe-mercer-1865",
       "stanley-allan-1886",
-      "joe-ford-1865"
+      "joe-ford-1865",
+      "jack-armstrong-1865",
+      "tommy-gibson-1865",
+      "john-derrick-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
   },
   {
     "club": "glossop-north-end",
@@ -1447,9 +1487,12 @@
       "levy-thorpe-1865",
       "peter-quinn-1892",
       "wilf-gillow-1892",
-      "william-fiske-1885"
+      "william-fiske-1885",
+      "john-charles-1865",
+      "jimmy-connor-1865",
+      "bob-crewdson-1865"
     ],
-    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad."
+    "notes": "R-549: men a fetched page places at this club in 1912-13 (Wikidata P54 full statements with a span covering the season); not a full squad. R-559: men a fetched page places at this club in 1912-13 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._players"
   },
   {
     "club": "preston-north-end",

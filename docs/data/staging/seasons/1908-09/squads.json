@@ -545,9 +545,11 @@
       "frank-cannon-1865",
       "percy-skilton-1865",
       "alf-gittins-1865",
-      "billy-barnes-1865"
+      "billy-barnes-1865",
+      "john-mcdonald-queens-park-rangers-1865",
+      "archie-mitchell-1865"
     ],
-    "notes": "R-89: ten of the eleven QPR men of the Charity Shield replay (29 Aug 1908, Stamford Bridge, lost 0-4 to Manchester United); the eleventh (J. MacNaught, initial only; the page printed Fred Pentland in the first match) is left out. Not the season squad. Source: https://en.wikipedia.org/wiki/1908_FA_Charity_Shield"
+    "notes": "R-89: ten of the eleven QPR men of the Charity Shield replay (29 Aug 1908, Stamford Bridge, lost 0-4 to Manchester United); the eleventh (J. MacNaught, initial only; the page printed Fred Pentland in the first match) is left out. Not the season squad. Source: https://en.wikipedia.org/wiki/1908_FA_Charity_Shield R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players"
   },
   {
     "club": "aberdeen",
@@ -804,9 +806,17 @@
       "jimmy-hogan-bolton-wanderers-1882",
       "joe-smith-1889-2",
       "sam-greenhalgh-1865",
-      "tommy-barber-1865"
+      "tommy-barber-1865",
+      "sam-marsh-1865",
+      "marshall-mcewan-1865-2",
+      "william-robinson-bolton-wanderers-1865",
+      "jackie-owen-1865",
+      "john-slater-bolton-wanderers-1865",
+      "billy-hunter-1885",
+      "ernie-whiteside-1865",
+      "james-mcclarence-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "bradford-city",
@@ -1048,9 +1058,22 @@
       "harry-bromage-leeds-city-1879",
       "jack-white-1865",
       "jimmy-gemmell-1880",
-      "tom-mcallister-1881"
+      "tom-mcallister-1881",
+      "billy-bates-1865",
+      "david-murray-1865-2",
+      "tom-morris-leeds-city-1865",
+      "willie-mcdonald-1865",
+      "david-dougal-1865",
+      "jimmy-burnett-1865",
+      "tom-rodger-leeds-city-1865",
+      "fred-croot-leeds-city-1865",
+      "tom-naisby-1865",
+      "jimmy-kennedy-1883",
+      "dickie-guy-1865",
+      "billy-mcleod-leeds-city-1865",
+      "stan-cubberley-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Blackpool%20(h).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1908-09/1908-09%20Oldham%20Athletic%20(a-fac).php"
   },
   {
     "club": "leicester-fosse",
@@ -1089,9 +1112,12 @@
       "harry-grundy-1881",
       "henry-mccann-1887",
       "richard-hood-1865",
-      "wattie-wilson-1879"
+      "wattie-wilson-1879",
+      "william-watson-1865-2",
+      "james-saunders-1865",
+      "george-nisbet-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "middlesbrough",
@@ -1346,8 +1372,10 @@
       "kenneth-hunt-1884",
       "sid-corfield-1883",
       "tommy-lunn-1865",
-      "wally-radford-1865"
+      "wally-radford-1865",
+      "ted-collins-1865",
+      "george-hedley-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1908-09 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1908-09 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
   }
 ]

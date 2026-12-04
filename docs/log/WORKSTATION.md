@@ -1162,3 +1162,4 @@
 - 2026-12-04 · MERGE (research) · R-556 @ 3f9d3144 · 32 new-country clubs + 102 id notes (one name-only tie removed; validate 0 errors); branch deleted (D49). CLAIM R-559 short Second Division squads 1907-14.
 - 2026-12-04 · MERGE (research) · R-558 @ 0f35b6ba · 55 national/showpiece events 1905-15 (validate 0 errors); branch deleted (D49). CLAIM R-560 Scottish squads 1905-15.
 - 2026-12-04 · MERGE (research) · R-557 @ e48964b5 · 78 births + 16 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-561 Scottish births from articles.
+- 2026-12-04 · MERGE (research) · R-559 @ 07d345c3 · short Second Division squads 1907-14 (21 men, ~150 placements; validate 0 errors, age check 0); branch deleted (D49). CLAIM R-562 FA Cup qualifying + county cups 1905-15.

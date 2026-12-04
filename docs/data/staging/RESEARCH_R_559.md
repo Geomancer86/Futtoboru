@@ -53,3 +53,45 @@ Method of R-549: nickname forenames (Jock, Tosh, Jackery) and initials left out;
 ## Next
 1. Stockport, Chesterfield, Gainsborough, Glossop, Clapton Orient, Barnsley, Bradford PA: no free page prints spans or line-ups; try Wikipedia player articles of the clubs' categories (infobox spans) one by one, or the Football League Players' Records 1888-1939 if a free copy exists.
 2. Births for the 1865 placeholders (Wikidata P54 for the Wikipedia-listed men).
+
+## Fold (R-559, 2026-12-04)
+- `incoming/R-559/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1908-09/squads.json`: 0 new, 0 identical, 5 differing, 5 squads unioned
+- `seasons/1909-10/squads.json`: 0 new, 0 identical, 7 differing, 7 squads unioned
+- `seasons/1912-13/squads.json`: 0 new, 0 identical, 8 differing, 8 squads unioned
+- `seasons/1913-14/squads.json`: 0 new, 0 identical, 8 differing, 8 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1907-08/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `bristol-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907-08/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `lincoln-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `queens-park-rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `blackpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `oldham-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `blackpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912-13/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `fulham` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `bury` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `hull-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913-14/squads.json: `leeds-city` differs from the top-level record (top-level kept, sources/notes merged)

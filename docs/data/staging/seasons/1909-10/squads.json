@@ -706,9 +706,12 @@
       "jack-parkinson-1865",
       "sid-hoad-1865",
       "walter-miller-1885",
-      "william-fiske-1885"
+      "william-fiske-1885",
+      "jimmy-connor-1865",
+      "bob-crewdson-1865",
+      "edward-threlfall-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://en.wikipedia.org/wiki/1909%E2%80%9310_Blackpool_F.C._season, https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://en.wikipedia.org/wiki/1909%E2%80%9310_Blackpool_F.C._season, https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._players"
   },
   {
     "club": "bolton-wanderers",
@@ -922,9 +925,15 @@
       "harry-brown-1883",
       "jimmy-sharp-royal-arsenal-1865",
       "pat-flanagan-1889",
-      "robert-dalrymple-1880"
+      "robert-dalrymple-1880",
+      "jack-fryer-1865",
+      "arthur-collins-1865",
+      "ted-charlton-1865",
+      "fred-mavin-1865",
+      "alf-marshall-1865",
+      "willie-walker-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Fulham_F.C._players"
   },
   {
     "club": "gainsborough-trinity",
@@ -961,9 +970,11 @@
       "harry-leonard-1886",
       "sidney-wheelhouse-1888",
       "tom-coxon-1865-2",
-      "tommy-lonsdale-1892"
+      "tommy-lonsdale-1892",
+      "william-blanchard-1865",
+      "jimmy-gordon-grimsby-town-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
   },
   {
     "club": "hull-city",
@@ -994,9 +1005,17 @@
       "haydn-price-leeds-city-1883",
       "hugh-roberts-1882",
       "jack-white-1865",
-      "tom-mcallister-1881"
+      "tom-mcallister-1881",
+      "tom-morris-leeds-city-1865",
+      "stan-cubberley-1865",
+      "billy-mcleod-leeds-city-1865",
+      "george-ackerley-1865",
+      "fred-croot-leeds-city-1865",
+      "david-dougal-1865",
+      "jimmy-gemmell-1880",
+      "herbert-pickard-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1909-10/1909-10%20Barnsley%20(a).php;https://ozwhitelufc.net.au/leeds_stats/leeds_city_team_details/Teamsheet_byseason/1909-10/1909-10%20Blackpool%20(h).php"
   },
   {
     "club": "leicester-fosse",
@@ -1009,9 +1028,12 @@
       "sam-currie-1889",
       "syd-owen-1885",
       "teddy-king-1865",
-      "william-goldie-1878"
+      "william-goldie-1878",
+      "horace-bailey-1881",
+      "shirley-hubbard-1865",
+      "arthur-randle-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
   },
   {
     "club": "lincoln-city",
@@ -1114,9 +1136,15 @@
       "joe-donnachie-1885",
       "robert-carmichael-1885",
       "tommy-broad-1887",
-      "william-cope-1865-2"
+      "william-cope-1865-2",
+      "jimmy-fay-1865",
+      "james-hamilton-1865-5",
+      "jimmy-hodson-1865",
+      "billy-cook-1865",
+      "bill-montgomery-oldham-athletic-1865",
+      "stan-miller-1865"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "preston-north-end",
@@ -1284,9 +1312,10 @@
       "jesse-pennington-1883",
       "joe-dorsett-1865",
       "sid-bowser-1865",
-      "ted-pheasant-1877"
+      "ted-pheasant-1877",
+      "sammy-timmins-1865-2"
     ],
-    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/"
+    "notes": "R-542: men a fetched page places at this club in 1909-10 (lfchistory.net Liverpool game pages, bounder.friardale.co.uk Chelsea season page, Wikidata full P54 statements); not a full squad. Sources: https://query.wikidata.org/ R-559: men a fetched page places at this club in 1909-10 (Wikipedia list career span covering the season, or a printed line-up of the season); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players"
   },
   {
     "club": "wolverhampton-wanderers",
