@@ -1,0 +1,189 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1890-09-06,kelvinside-athletic,glasgow-hibernian,1,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,rutherglen,cambuslang-st-brides,6,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,airdrieonians,cowlairs,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,royal-albert,motherwell,5,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,carrington,albion-rovers,1,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,uddingston,hamilton-harp,6,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,motherwell-shamrock,fairfield-droylsden,3,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,northern-glasgow,clydesdale,5,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;protested; protest by Clydesdale upheld and replay ordered (note A)
+R1,1890-09-06,clyde,whitefield,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,celtic,rangers,1,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,battlefield,third-lanark,1,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,burnbank-swifts,united-abstainers,13,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,thistle-glasgow,queens-park,3,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,hamilton-academical,linthouse,0,8,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,maryhill,southern-athletic,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,cambuslang,glasgow-wanderers,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,wishaw-thistle,partick-thistle,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,cartha,carfin-shamrock,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Cartha scratched, Carfin Shamrock advanced (note B); date not printed"
+R1,,whifflet-shamrock,summerton-athletic,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Whifflet Shamrock scratched, Summerton Athletic advanced (note C); date not printed"
+R1r,1890-09-13,glasgow-hibernian,kelvinside-athletic,5,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1r,1890-09-20,northern-glasgow,clydesdale,7,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,greenock-morton,ayr-athletic,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,neilston,bute-rangers,7,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,stevenston-thistle,stewarton-cunninghame,9,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,kilmarnock,annbank,4,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,maybole,hurlford,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,saltcoats-victoria,lochwinnoch,4,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,cathcart,pollokshaws-harp,5,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,dalry,pollokshaws,5,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,mauchline,kilmarnock-athletic,1,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,arthurlie,st-mirren,2,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,ayr-parkhouse,kilbirnie,6,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,greenock-abstainers,newmilns,0,13,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,port-glasgow-athletic,monkcastle,0,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,abercorn,irvine,8,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,carlton,lugar-boswell,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Lugar Boswell scratched, Carlton advanced (note D); date not printed"
+R1,,lanemark,dykebar,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Dykebar scratched, Lanemark advanced (note E); date not printed"
+R1,,ayr,kilbarchan,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Kilbarchan scratched, Ayr advanced (note F); date not printed"
+R1r,1890-09-13,annbank,kilmarnock,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,denny,alva,0,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,campsie,laurieston,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,slamannan,gairdoch,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,dumbarton,smithston-hibs,8,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,kirkintilloch-athletic,clydebank,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,old-kilpatrick,jamestown,1,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,clackmannan,milton-of-campsie,9,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,campsie-hibernians,clydebank-athletic,3,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,tillicoultry,dalmuir-thistle,1,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,camelon,alloa-athletic,4,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,kilsyth-wanderers,renton,2,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,union,grasshopper-club-zurich,12,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,methlan-park,kings-park,1,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,bridge-of-allan,southfield-rangers,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,east-stirlingshire,grangemouth,8,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,dunipace,vale-of-leven-wanderers,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Dunipace scratched, Vale of Leven Wanderers advanced (note G); date not printed"
+R1,,stenhousemuir,vale-of-leven,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Stenhousemuir scratched, Vale of Leven advanced (note H); date not printed"
+R1,,vale-of-bannock,falkirk,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Vale of Bannock scratched, Falkirk advanced (note I); date not printed"
+R1r,1890-09-13,clydebank,kirkintilloch-athletic,4,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,bathgate-rovers,dunfermline-athletic,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,kirkcaldy-wanderers,hibernian,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,heart-of-midlothian,raith-rovers,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,burntisland-thistle,bonnyrigg-rose-athletic,4,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,cowdenbeath,linlithgow-athletic,10,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,st-bernards,adventurers,7,0,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;void: St Bernard's disqualified, Adventurers advanced (note J)"
+R1,1890-09-06,leith-athletic,armadale,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,penicuik-athletic,champfleurie,5,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,mossend-swifts,lassodie,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Lassodie scratched, Mossend Swifts advanced (note K); date not printed"
+R1,,boness,blairadam,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Blairadam scratched, Bo'ness advanced (note L); date not printed"
+R1,,broxburn,west-calder,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; West Calder scratched, Broxburn advanced (note M); date not printed"
+R1,1890-09-06,forfar-athletic,dundee-our-boys,2,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,wanderers,arbroath,3,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,montrose,broughty,7,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,brechin,kirriemuir,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,dundee-harp,lochee,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Lochee scratched, Dundee Harp advanced (note N); date not printed"
+R1,,dundee-east-end,strathmore,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Strathmore scratched, Dundee East End advanced (note O); date not printed"
+R1r,1890-09-13,arbroath,wanderers,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,st-johnstone,coupar-angus,2,2,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;abandoned after a dispute over St Johnstone's second goal; Coupar Angus disqualified, St Johnstone advanced (note P)"
+R1,1890-09-06,fair-city-athletic,dunblane,7,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,crieff,vale-of-atholl,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Vale of Atholl scratched, Crieff advanced (note Q); date not printed"
+R1,1890-09-06,caledonian,victoria-united,2,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,orion,aberdeen-1881,1,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,inverness-thistle,inverness-caledonian,2,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,annan,dumfries-wanderers,2,8,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,mid-annandale,rising-thistle,16,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,douglas-rovers,5th-kirkcudbright-rv,0,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,dumfries,newton-stewart-athletic,9,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,,stranraer-fc,moffat,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Moffat scratched, Stranraer advanced (note R); date not printed"
+R1,1890-09-06,inveraray,lochgilphead,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R1,1890-09-06,oban,oban-rangers,3,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,broxburn,clackmannan,5,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,camelon,alva,2,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,bridge-of-allan,vale-of-leven,1,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,clydebank-athletic,kilsyth-wanderers,3,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,dalmuir-thistle,cowdenbeath,5,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,campsie,east-stirlingshire,4,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,jamestown,mossend-swifts,2,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,slamannan,clydebank,5,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;protested; protest by Clydebank upheld and replay ordered (note S)
+R2,1890-09-27,hibernian,dumbarton,1,9,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,leith-athletic,falkirk,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,penicuik-athletic,methlan-park,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,bathgate-rovers,union,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-10-11,boness,bellstane-birds,7,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,,heart-of-midlothian,burntisland-thistle,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Burntisland Thistle scratched, Heart of Midlothian advanced to the third round (note T); date not printed"
+R2,,adventurers,vale-of-leven-wanderers,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Vale of Leven Wanderers disqualified, Adventurers advanced to the third round (note U); date not printed"
+R2r,1890-10-04,east-stirlingshire,campsie,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2r,1890-10-11,clydebank,slamannan,5,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,beith,cambuslang,2,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,celtic,carfin-shamrock,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,fairfield-droylsden,royal-albert,2,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,st-mirren,albion-rovers,5,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,queens-park,northern-glasgow,5,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,newmilns,uddingston,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,burnbank-swifts,stevenston-thistle,2,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;protested; protest by Stevenston Thistle upheld and replay ordered (note X)
+R2,1890-09-27,linthouse,maryhill,7,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,greenock-morton,neilston,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,clyde,hurlford,4,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,rutherglen,ayr,1,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,wishaw-thistle,glasgow-hibernian,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,saltcoats-victoria,lanemark,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,third-lanark,kilmarnock-athletic,8,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,ayr-parkhouse,summerton-athletic,1,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,monkcastle,dalry,4,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,airdrieonians,annbank,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,abercorn,cathcart,12,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,,carlton,glengowan,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Carlton scratched, Glengowan advanced to the third round (note Y); date not printed"
+R2r,1890-10-04,carfin-shamrock,celtic,1,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2r,1890-10-04,uddingston,newmilns,5,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2r,1890-10-11,burnbank-swifts,stevenston-thistle,3,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,crieff,fair-city-athletic,0,11,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,kirriemuir,montrose,0,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,dundee-east-end,st-johnstone,4,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,dundee-harp,arbroath,1,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,aberdeen-1881,caledonian,8,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,,inverness-caledonian,portland-lybster,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Portland Lybster scratched, Inverness Caledonian advanced to the third round (note V); date not printed"
+R2,1890-09-27,5th-kirkcudbright-rv,mid-annandale,9,1,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;abandoned after Mid-Annandale walked off in protest, result allowed to stand (note W)"
+R2,1890-09-27,dumfries-wanderers,dumfries,6,5,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R2,1890-09-27,inveraray,oban,4,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,airdrieonians,glengowan,8,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,linthouse,abercorn,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,monkcastle,burnbank-swifts,1,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,queens-park,uddingston,6,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,third-lanark,summerton-athletic,8,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,greenock-morton,inveraray,10,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,royal-albert,saltcoats-victoria,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,wishaw-thistle,celtic,2,6,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,cambuslang,st-mirren,1,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,clyde,ayr,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,edinburgh-university,cowdenbeath,3,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,dumbarton,clydebank,6,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,kilsyth-wanderers,vale-of-leven,1,8,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,heart-of-midlothian,methlan-park,3,0,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;moved from Tynecastle Park to Meggatland to coincide with the Edinburgh International Exhibition (note A, paraphrased)"
+R3,1890-10-18,leith-athletic,adventurers,12,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,bathgate-rovers,broxburn,6,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,east-stirlingshire,camelon,3,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,boness,mossend-swifts,1,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,dundee-our-boys,dundee-east-end,4,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,montrose,fair-city-athletic,4,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,1890-10-18,inverness-caledonian,aberdeen-1881,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3,,dumfries-wanderers,stranraer-fc,,,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;walkover; Stranraer scratched, Dumfries Wanderers advanced to the fourth round (note B); date not printed"
+R3r,1890-10-25,camelon,east-stirlingshire,6,10,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R3r,1890-10-25,mossend-swifts,boness,9,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,edinburgh-university,queens-park,0,7,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,5th-kirkcudbright-rv,arbroath,6,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,montrose,third-lanark,0,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,dundee-our-boys,celtic,1,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,ayr,heart-of-midlothian,3,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,airdrieonians,st-mirren,1,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,abercorn,bathgate-rovers,8,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,dumbarton,mossend-swifts,7,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,greenock-morton,dumfries-wanderers,6,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,royal-albert,burnbank-swifts,1,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,leith-athletic,vale-of-leven,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R4,1890-11-08,east-stirlingshire,inverness-caledonian,2,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R5,1890-11-29,heart-of-midlothian,greenock-morton,5,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R5,1890-11-29,celtic,royal-albert,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R5,1890-12-06,dumbarton,5th-kirkcudbright-rv,8,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R5,1890-12-06,st-mirren,queens-park,2,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+R5r,1890-12-06,royal-albert,celtic,0,4,,,"https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;abandoned due to crowd trouble, replay ordered (note C)"
+R5r2,1890-12-13,celtic,royal-albert,2,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup;played at a neutral venue (note D)
+QF,1890-12-20,leith-athletic,abercorn,2,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+QF,1890-12-20,dumbarton,celtic,3,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+QF,1890-12-20,east-stirlingshire,heart-of-midlothian,1,3,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+QF,1891-01-10,third-lanark,queens-park,1,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+QFr,1891-01-17,queens-park,third-lanark,2,2,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+QFr2,1891-01-24,queens-park,third-lanark,1,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+SF,1891-01-17,dumbarton,abercorn,3,1,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+SF,1891-01-31,third-lanark,heart-of-midlothian,1,4,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
+F,1891-02-07,heart-of-midlothian,dumbarton,1,0,,,https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup
