@@ -1167,3 +1167,4 @@
 - 2026-12-04 · MERGE (research) · R-561 @ f68f32b5 · 54 Scottish births; Frank Pearson pair merged by page (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-564 Pack D 1919-21.
 - 2026-12-04 · MERGE (research) · R-560 @ 3ec74ef8 · 426 Scottish men 1905-15 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-565 Pack D 1921-23.
 - 2026-12-04 · MERGE (research) · R-563 @ 3ab96d94 · Pack D 1915-16 wartime + pack_ready to 1924-25 (validate 0 errors, validate.py 0, pytest 344 in lane); branch deleted (D49). CLAIM R-566 wartime 1916-19.
+- 2026-12-04 · HOLD (research) · R-564 @ cc766c4c pushed; fold waits for R-566 (1916-19) — a 1915-16 → 1919-20 gap fails seasons contiguity.
