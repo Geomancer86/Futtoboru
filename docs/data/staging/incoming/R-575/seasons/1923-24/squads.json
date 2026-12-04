@@ -39,9 +39,13 @@
       "johnny-mcintyre-blackburn-rovers-1865",
       "ted-harper-blackburn-rovers-1865",
       "jack-byers-blackburn-rovers-1865",
-      "william-malcolm-blackburn-rovers-1865"
+      "william-malcolm-blackburn-rovers-1865",
+      "austen-campbell-1901",
+      "fred-smith-1901",
+      "george-ritchie-1904",
+      "jack-roscamp-1901"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "tottenham-hotspur",
@@ -55,9 +59,22 @@
       "alex-lindsay-tottenham-hotspur-1865",
       "charlie-handley-tottenham-hotspur-1865",
       "jimmy-dimmock-1900",
-      "andy-thompson-tottenham-hotspur-1865"
+      "andy-thompson-tottenham-hotspur-1865",
+      "billy-sage-1893",
+      "bob-mcdonald-1895",
+      "buchanan-sharp-1894",
+      "cecil-poynton-1901",
+      "fred-barnett-1896",
+      "harry-hargreaves-1896",
+      "harry-lowe-1886",
+      "jack-elkes-1894",
+      "jimmy-ross-1895",
+      "jimmy-skinner-1898",
+      "john-duffus-1901",
+      "sammy-brooks-1890",
+      "sid-white-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "aston-villa",
@@ -128,9 +145,12 @@
       "billy-ellis-sunderland-1865",
       "james-oakley-sunderland-1865",
       "billy-clunas-sunderland-1865",
-      "billy-grimshaw-sunderland-1865"
+      "billy-grimshaw-sunderland-1865",
+      "jack-rogers-1895",
+      "john-paterson-1896",
+      "michael-gilhooley-1896"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "west-ham-united",
@@ -179,9 +199,15 @@
       "victor-fox-middlesbrough-1865",
       "jackie-carr-1865",
       "george-elliott-1889",
-      "sandy-cochrane-middlesbrough-1865"
+      "sandy-cochrane-middlesbrough-1865",
+      "alex-bosomworth-1904",
+      "allan-bottrill-1905",
+      "bert-smith-1890",
+      "billy-bottrill-1903",
+      "charlie-slade-1891",
+      "george-carr-1899"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "preston-north-end",
@@ -196,7 +222,7 @@
       "jimmy-ferris-preston-north-end-1865",
       "george-harrison-preston-north-end-1865"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "burnley",
@@ -339,9 +365,12 @@
       "bobby-irvine-everton-1865",
       "jack-cock-everton-1865",
       "wilf-chadwick-everton-1865",
-      "alec-troup-everton-1865"
+      "alec-troup-everton-1865",
+      "frank-parry-1898",
+      "fred-forbes-1894",
+      "neil-mcbain-1895"
     ],
-    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1923.htm"
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) ; https://www.bounder.friardale.co.uk/Results/1923.htm"
   },
   {
     "club": "west-bromwich-albion",
@@ -552,6 +581,188 @@
       "tom-brittleton-1882",
       "tommy-broad-1887",
       "vic-rouse-1897"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "brentford",
+    "players": [
+      "arthur-isaac-1902",
+      "bert-gower-1899",
+      "bill-inglis-1899",
+      "billy-clayson-1897",
+      "bobby-hughes-1892",
+      "charles-alton-1891",
+      "cyril-hunter-1898",
+      "george-kell-1896",
+      "gordon-johnstone-1900",
+      "harry-williams-1898",
+      "henry-parkinson-1899",
+      "james-kerr-1894",
+      "john-pearson-1896",
+      "philip-allen-1902",
+      "richard-parker-1902",
+      "roland-james-1897",
+      "sidney-mulford-1896",
+      "thomas-howarth-1879",
+      "tom-garnish-1900",
+      "william-young-1892"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "albert-purdy-1899",
+      "albert-richards-1903",
+      "alfred-bowers-1895",
+      "arthur-hutchins-1890",
+      "baden-herod-1900",
+      "bert-goodman-1890",
+      "charlie-hannaford-1896",
+      "freddy-wood-1889",
+      "george-armitage-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "exeter-city",
+    "players": [
+      "alf-matthews-1901",
+      "andy-flynn-1895",
+      "ellis-crompton-1886",
+      "henry-bailey-1897",
+      "tommy-gallogley-1890",
+      "wilfred-lievesley-1902"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "new-brompton",
+    "players": [
+      "bill-seddon-1901",
+      "dick-edmed-1904",
+      "freddie-fox-1898",
+      "george-needham-1894",
+      "jack-cartmell-1890",
+      "joe-craddock-1902",
+      "joe-north-1895",
+      "tommy-hall-1891",
+      "wally-barnard-1898",
+      "wally-battiste-1892"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "merthyr-town",
+    "players": [
+      "bert-turner-1899",
+      "bill-arblaster-1900",
+      "ernest-turner-1898",
+      "evan-abraham-1899"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "newport-county",
+    "players": [
+      "billy-charlton-1900",
+      "jack-nicholls-1898",
+      "jimmy-carney-1891",
+      "percival-whitton-1892",
+      "tom-white-1896"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "albert-sturgess-1882",
+      "ernest-williamson-1890",
+      "james-short-1896",
+      "jimmy-banks-1893",
+      "richard-field-1891"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "aberdare-athletic",
+    "players": [
+      "arthur-metcalf-1889",
+      "bert-young-1899",
+      "joe-duckworth-1898",
+      "percy-brooke-1893"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "albert-fairclough-1891",
+      "alex-torrance-1901",
+      "andy-smailes-1896",
+      "bert-neesam-1892",
+      "bill-pocock-1884",
+      "billy-nesbitt-1891",
+      "charles-sutherland-1898",
+      "dick-hughes-1902",
+      "ernie-glenn-1902",
+      "frank-vallis-1896",
+      "fred-hawley-1890",
+      "james-crumley-1890",
+      "jimmy-drinnan-1906",
+      "johnny-paul-1904",
+      "laurie-banfield-1889"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "george-benson-1893",
+      "len-hill-1899",
+      "shirley-abbott-1889",
+      "tom-mcgovern-1888",
+      "william-chalmers-1907",
+      "william-waller-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "reading",
+    "players": [
+      "alf-messer-1900",
+      "george-irwin-1891",
+      "george-sayles-1899",
+      "sam-jennings-1898",
+      "ted-thorpe-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "southend-united",
+    "players": [
+      "billy-goodwin-1892",
+      "billy-middleton-1893",
+      "ernie-edwards-1892",
+      "george-davies-1900",
+      "james-hodge-1891",
+      "jimmy-maidment-1901",
+      "tom-sayles-1892"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "watford",
+    "players": [
+      "billy-poole-1902",
+      "fred-foxall-1898",
+      "fred-gregory-1886",
+      "fred-horsman-1889",
+      "fred-pagnam-1891",
+      "harry-anstiss-1899",
+      "jimmy-stephenson-1894",
+      "vincent-white-1897"
     ],
     "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   },
@@ -842,6 +1053,380 @@
       "stuart-mcmillan-1896",
       "tom-phillipson-1898",
       "val-gregory-1888"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "chesterfield-fc",
+    "players": [
+      "arnold-birch-1891",
+      "arthur-bacon-1905",
+      "frank-sharp-1899",
+      "harold-crockford-1893",
+      "horace-henshall-1889",
+      "jack-lane-1898",
+      "john-fisher-1897",
+      "ollie-thompson-1900",
+      "stewart-littlewood-1905",
+      "walker-hampson-1889",
+      "william-shaw-1897",
+      "willis-edwards-1903"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "darlington",
+    "players": [
+      "andy-greig-1893",
+      "bert-burridge-1898",
+      "bill-hooper-1894",
+      "billy-robinson-1903",
+      "david-brown-1887",
+      "george-malcolm-1889",
+      "hughie-dickson-1895",
+      "jack-andrews-1898",
+      "jack-o-donnell-1897",
+      "martin-joyce-1900",
+      "norman-creek-1898",
+      "thompson-kirkham-1901",
+      "tommy-greaves-1892",
+      "tommy-winship-1890",
+      "walter-creasor-1902"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "albert-sissons-1903",
+      "billy-boardman-1895",
+      "billy-palmer-1888",
+      "harold-jacklin-1897",
+      "sam-cowan-1901",
+      "tom-keetley-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "george-affleck-1888",
+      "harry-kitching-1905",
+      "jack-bradford-1895",
+      "john-boylen-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "rochdale",
+    "players": [
+      "albert-smith-1887",
+      "albert-whitehurst-1898",
+      "billy-tompkinson-1895",
+      "david-parkes-1892",
+      "jack-peart-1888",
+      "jimmy-bissett-1898",
+      "joe-clark-1890"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "rotherham-county",
+    "players": [
+      "james-ellison-1901",
+      "joe-scott-1900",
+      "joey-williams-1902"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "accrington-stanley",
+    "players": [
+      "curtis-booth-1891",
+      "george-page-1898",
+      "james-donnelly-1899",
+      "robert-duffus-1891"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "halifax-town",
+    "players": [
+      "ben-wheelhouse-1902",
+      "bert-humpish-1902",
+      "bob-wilde-1900",
+      "ellis-hall-1889",
+      "ernie-dixon-1901",
+      "george-parkin-1903",
+      "jackie-foster-1903",
+      "james-moore-1891",
+      "percy-oldacre-1892"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "alf-jewett-1899",
+      "archie-kean-1894",
+      "archie-roe-1893",
+      "arthur-atkin-1893",
+      "eddie-dwane-1896",
+      "frederick-grocott-1900",
+      "george-greaves-1897",
+      "harry-pringle-1900",
+      "harry-sillito-1901",
+      "jack-kendall-1905",
+      "jim-mackey-1897",
+      "levy-thorpe-1889"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "tranmere-rovers",
+    "players": [
+      "george-jackson-1893",
+      "harry-littlehales-1901",
+      "james-robinson-1898",
+      "jimmy-moreton-1891",
+      "johnny-campbell-1894",
+      "sammy-beswick-1903",
+      "stan-sayer-1895",
+      "tom-stuart-1893"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "walsall",
+    "players": [
+      "albert-groves-1886",
+      "alf-dolphin-1890",
+      "eddie-cameron-1895",
+      "harry-beck-1901",
+      "lewis-bedford-1899",
+      "teddy-groves-1900"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "wrexham",
+    "players": [
+      "alfred-jones-1900",
+      "billy-harrison-1886",
+      "frank-blew-1902",
+      "ralph-lenney-1895",
+      "tom-griffiths-1906",
+      "tommy-boyle-1886"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "ashington",
+    "players": [
+      "alex-rainnie-1891",
+      "bill-gardner-1893",
+      "bill-watson-1899",
+      "ernest-kidd-1900",
+      "george-thompson-1895",
+      "james-price-1896",
+      "tommy-griffiths-1902",
+      "william-relph-1900"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "barrow",
+    "players": [
+      "frank-alford-1901",
+      "james-phizacklea-1898",
+      "jim-sullivan-1904",
+      "norman-wharton-1903"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "bradford-park-avenue",
+    "players": [
+      "andy-mccluggage-1900",
+      "david-howie-1886",
+      "ernald-scattergood-1887",
+      "george-mclean-1897",
+      "harry-peel-1900",
+      "jonah-wilcox-1894"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "arthur-moss-1887",
+      "chris-harrington-1892",
+      "ernest-perry-1891",
+      "frank-hodges-1891",
+      "george-albinson-1897",
+      "harry-wootton-1896",
+      "john-carruthers-1900",
+      "laurence-lunn-1896"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "durham-city",
+    "players": [
+      "dicky-merritt-1897",
+      "fred-robson-1892",
+      "jackie-mordue-1886",
+      "joe-robson-1899",
+      "lewis-botto-1898"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "hartlepools-united",
+    "players": [
+      "alf-young-1900",
+      "charlie-dixon-1891",
+      "percy-sutcliffe-1889"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "new-brighton",
+    "players": [
+      "allan-mathieson-1897",
+      "jimmy-jones-1889",
+      "matthew-burton-1897",
+      "sam-spencer-1902",
+      "samuel-challinor-1890",
+      "teddy-glover-1902"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "southport-central",
+    "players": [
+      "billy-clarkson-1891",
+      "joe-bainbridge-1888"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "wigan-borough",
+    "players": [
+      "albert-harrison-1904",
+      "alex-hunter-1895",
+      "arthur-welsby-1902",
+      "billy-glover-1896",
+      "harry-fare-1896",
+      "james-mcgrahan-1898",
+      "len-armitage-1899",
+      "peter-cowper-1902",
+      "sam-currie-1889"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "billy-hayes-1895",
+      "billy-jones-1881",
+      "eddie-fuller-1900",
+      "fred-brown-1895",
+      "james-hopkins-1901"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "bristol-rovers",
+    "players": [
+      "ernie-whatmore-1900",
+      "harold-rose-1900",
+      "harry-armitage-1901",
+      "jack-price-1900",
+      "james-lofthouse-1894",
+      "jerry-morgan-1897",
+      "jesse-whatley-1895",
+      "jimmy-haydon-1901",
+      "jimmy-walton-1904",
+      "wilf-phillips-1895"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "arthur-roe-1892",
+      "bobby-anderson-1897",
+      "george-butcher-1890",
+      "joseph-till-1895",
+      "syd-hoar-1895"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "albert-collins-1899",
+      "alf-amos-1893",
+      "alf-oakes-1901",
+      "jack-fort-1888",
+      "leonard-graham-1901",
+      "richard-hill-1893"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "northampton-town",
+    "players": [
+      "bob-hewison-1889",
+      "edmund-wood-1903",
+      "george-gray-1894",
+      "louis-page-1899"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "plymouth-argyle",
+    "players": [
+      "bert-batten-1898",
+      "bert-fishwick-1899",
+      "bob-preston-1900",
+      "fred-cosgrove-1896",
+      "fred-craig-1893",
+      "harry-raymond-1887",
+      "jack-fowler-1899",
+      "jack-leslie-1901",
+      "jimmy-dickinson-1899",
+      "jimmy-logan-1893",
+      "joe-little-1902",
+      "moses-russell-1888",
+      "patsy-corcoran-1893",
+      "percy-cherrett-1899"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "bert-bellamy-1896",
+      "bobby-booth-1890",
+      "gilbert-brookes-1895",
+      "harry-deacon-1900",
+      "jack-bradshaw-1892",
+      "joe-roulson-1891",
+      "leonard-thompson-1901",
+      "wilfred-milne-1899",
+      "willie-davies-1900"
+    ],
+    "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "danny-bew-1896",
+      "harold-fleming-1887",
+      "tober-weston-1888",
+      "wally-dickinson-1895"
     ],
     "notes": "R-575: men a fetched page places at this club in 1923-24; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
   }

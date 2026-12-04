@@ -7440,6 +7440,1434 @@
     "notes": "R-575: Wikidata P54 statement at stoke covering 1924-25; birth 1904-12-06 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
+    "id": "albert-gilbert-1892",
+    "firstName": "Albert",
+    "lastName": "Gilbert",
+    "born": "1892-02-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1892-02-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-isaac-1902",
+    "firstName": "Arthur",
+    "lastName": "Isaac",
+    "born": "1902-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1902-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-gower-1899",
+    "firstName": "Bert",
+    "lastName": "Gower",
+    "born": "1899-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1899-03-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-inglis-1899",
+    "firstName": "Bill",
+    "lastName": "Inglis",
+    "born": "1899-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1899-09-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-broadbent-1901",
+    "firstName": "Billy",
+    "lastName": "Broadbent",
+    "born": "1901-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1901-11-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-clayson-1897",
+    "firstName": "Billy",
+    "lastName": "Clayson",
+    "born": "1897-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1897-07-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-alton-1891",
+    "firstName": "Charles",
+    "lastName": "Alton",
+    "born": "1891-12-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1891-12-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cyril-hunter-1898",
+    "firstName": "Cyril",
+    "lastName": "Hunter",
+    "born": "1898-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1898-02-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "edward-shepherd-1903",
+    "firstName": "Edward",
+    "lastName": "Shepherd",
+    "born": "1903-05-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1903-05-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "edwin-cooke-1903",
+    "firstName": "Edwin",
+    "lastName": "Cooke",
+    "born": "1903-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1903-02-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-henderson-1900",
+    "firstName": "Frank",
+    "lastName": "Henderson",
+    "born": "1900-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1900-10-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-kell-1896",
+    "firstName": "George",
+    "lastName": "Kell",
+    "born": "1896-07-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1896-07-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gordon-johnstone-1900",
+    "firstName": "Gordon",
+    "lastName": "Johnstone",
+    "born": "1900-04-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1900-04-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-williams-1898",
+    "firstName": "Harry",
+    "lastName": "Williams",
+    "born": "1898-07-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1898-07-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "henry-parkinson-1899",
+    "firstName": "Henry",
+    "lastName": "Parkinson",
+    "born": "1899-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1899-04-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-kerr-1894",
+    "firstName": "James",
+    "lastName": "Kerr",
+    "born": "1894-11-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1894-11-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-walton-1904",
+    "firstName": "Jimmy",
+    "lastName": "Walton",
+    "born": "1904-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1904-12-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-pearson-1896",
+    "firstName": "John",
+    "lastName": "Pearson",
+    "born": "1896-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1896-03-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "philip-allen-1902",
+    "firstName": "Philip",
+    "lastName": "Allen",
+    "born": "1902-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1902-11-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "richard-parker-1902",
+    "firstName": "Richard",
+    "lastName": "Parker",
+    "born": "1902-07-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1902-07-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "roland-james-1897",
+    "firstName": "Roland",
+    "lastName": "James",
+    "born": "1897-05-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1897-05-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ronald-rowe-1902",
+    "firstName": "Ronald",
+    "lastName": "Rowe",
+    "born": "1902-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1902-10-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sidney-mulford-1896",
+    "firstName": "Sidney",
+    "lastName": "Mulford",
+    "born": "1896-11-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1896-11-23 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-garnish-1900",
+    "firstName": "Tom",
+    "lastName": "Garnish",
+    "born": "1900-05-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1900-05-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-cain-1892",
+    "firstName": "Tommy",
+    "lastName": "Cain",
+    "born": "1892-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1892-11-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "vivian-rowe-1901",
+    "firstName": "Vivian",
+    "lastName": "Rowe",
+    "born": "1901-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1901-02-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-relph-1900",
+    "firstName": "William",
+    "lastName": "Relph",
+    "born": "1900-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1924-25; birth 1900-01-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-young-1892",
+    "firstName": "William",
+    "lastName": "Young",
+    "born": "1892-08-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brentford covering 1923-24; birth 1892-08-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-purdy-1899",
+    "firstName": "Albert",
+    "lastName": "Purdy",
+    "born": "1899-03-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1899-03-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-richards-1903",
+    "firstName": "Albert",
+    "lastName": "Richards",
+    "born": "1903-07-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1903-07-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alfred-bowers-1895",
+    "firstName": "Alfred",
+    "lastName": "Bowers",
+    "born": "1895-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1895-05-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-hutchins-1890",
+    "firstName": "Arthur",
+    "lastName": "Hutchins",
+    "born": "1890-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1890-09-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "baden-herod-1900",
+    "firstName": "Baden",
+    "lastName": "Herod",
+    "born": "1900-05-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1900-05-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-goodman-1890",
+    "firstName": "Bert",
+    "lastName": "Goodman",
+    "born": "1890-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1890-09-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-hannaford-1896",
+    "firstName": "Charlie",
+    "lastName": "Hannaford",
+    "born": "1896-01-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1896-01-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "freddy-wood-1889",
+    "firstName": "Freddy",
+    "lastName": "Wood",
+    "born": "1889-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1923-24; birth 1889-09-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "henry-allen-1896",
+    "firstName": "Henry",
+    "lastName": "Allen",
+    "born": "1896-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1924-25; birth 1896-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-beby-1907",
+    "firstName": "Jack",
+    "lastName": "Beby",
+    "born": "1907-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at charlton-athletic covering 1924-25; birth 1907-08-23 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-matthews-1901",
+    "firstName": "Alf",
+    "lastName": "Matthews",
+    "born": "1901-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1923-24; birth 1901-04-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-flynn-1895",
+    "firstName": "Andy",
+    "lastName": "Flynn",
+    "born": "1895-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1923-24; birth 1895-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ellis-crompton-1886",
+    "firstName": "Ellis",
+    "lastName": "Crompton",
+    "born": "1886-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1923-24; birth 1886-07-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-appleyard-1900",
+    "firstName": "George",
+    "lastName": "Appleyard",
+    "born": "1900-05-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1924-25; birth 1900-05-31 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "henry-bailey-1897",
+    "firstName": "Henry",
+    "lastName": "Bailey",
+    "born": "1897-12-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1923-24; birth 1897-12-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-gallogley-1890",
+    "firstName": "Tommy",
+    "lastName": "Gallogley",
+    "born": "1890-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at exeter-city covering 1923-24; birth 1890-04-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-sykes-1902",
+    "firstName": "Arthur",
+    "lastName": "Sykes",
+    "born": "1902-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1924-25; birth 1902-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-berry-1904",
+    "firstName": "Bill",
+    "lastName": "Berry",
+    "born": "1904-08-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1924-25; birth 1904-08-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-butler-1897",
+    "firstName": "Charlie",
+    "lastName": "Butler",
+    "born": "1897-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1924-25; birth 1897-10-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-edmed-1904",
+    "firstName": "Dick",
+    "lastName": "Edmed",
+    "born": "1904-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1904-02-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-marshall-1904",
+    "firstName": "Frank",
+    "lastName": "Marshall",
+    "born": "1904-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1924-25; birth 1904-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-brown-1895",
+    "firstName": "Fred",
+    "lastName": "Brown",
+    "born": "1895-06-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1924-25; birth 1895-06-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-needham-1894",
+    "firstName": "George",
+    "lastName": "Needham",
+    "born": "1894-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1894-04-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-cartmell-1890",
+    "firstName": "Jack",
+    "lastName": "Cartmell",
+    "born": "1890-08-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1890-08-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-craddock-1902",
+    "firstName": "Joe",
+    "lastName": "Craddock",
+    "born": "1902-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1902-08-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-north-1895",
+    "firstName": "Joe",
+    "lastName": "North",
+    "born": "1895-09-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1895-09-23 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-hall-1891",
+    "firstName": "Tommy",
+    "lastName": "Hall",
+    "born": "1891-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1891-09-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wally-barnard-1898",
+    "firstName": "Wally",
+    "lastName": "Barnard",
+    "born": "1898-10-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1898-10-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wally-battiste-1892",
+    "firstName": "Wally",
+    "lastName": "Battiste",
+    "born": "1892-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brompton covering 1923-24; birth 1892-06-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-arblaster-1900",
+    "firstName": "Bill",
+    "lastName": "Arblaster",
+    "born": "1900-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at merthyr-town covering 1923-24; birth 1900-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernest-turner-1898",
+    "firstName": "Ernest",
+    "lastName": "Turner",
+    "born": "1898-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at merthyr-town covering 1923-24; birth 1898-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "evan-abraham-1899",
+    "firstName": "Evan",
+    "lastName": "Abraham",
+    "born": "1899-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at merthyr-town covering 1923-24; birth 1899-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-sillito-1901",
+    "firstName": "Harry",
+    "lastName": "Sillito",
+    "born": "1901-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at merthyr-town covering 1924-25; birth 1901-07-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-drinnan-1906",
+    "firstName": "Jimmy",
+    "lastName": "Drinnan",
+    "born": "1906-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at merthyr-town covering 1924-25; birth 1906-05-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-charlton-1900",
+    "firstName": "Billy",
+    "lastName": "Charlton",
+    "born": "1900-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at newport-county covering 1923-24; birth 1900-10-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-mckenzie-1903",
+    "firstName": "Fred",
+    "lastName": "McKenzie",
+    "born": "1903-11-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at newport-county covering 1924-25; birth 1903-11-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-carney-1891",
+    "firstName": "Jimmy",
+    "lastName": "Carney",
+    "born": "1891-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at newport-county covering 1923-24; birth 1891-12-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-maidment-1901",
+    "firstName": "Jimmy",
+    "lastName": "Maidment",
+    "born": "1901-09-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at newport-county covering 1924-25; birth 1901-09-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percival-whitton-1892",
+    "firstName": "Percival",
+    "lastName": "Whitton",
+    "born": "1892-01-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at newport-county covering 1923-24; birth 1892-01-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "daniel-mckinney-1898",
+    "firstName": "Daniel",
+    "lastName": "McKinney",
+    "born": "1898-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at norwich-city covering 1924-25; birth 1898-11-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-duffus-1901",
+    "firstName": "John",
+    "lastName": "Duffus",
+    "born": "1901-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at norwich-city covering 1924-25; birth 1901-05-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "richard-field-1891",
+    "firstName": "Richard",
+    "lastName": "Field",
+    "born": "1891-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at norwich-city covering 1923-24; birth 1891-08-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-young-1899",
+    "firstName": "Bert",
+    "lastName": "Young",
+    "born": "1899-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at aberdare-athletic covering 1923-24; birth 1899-09-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-duckworth-1898",
+    "firstName": "Joe",
+    "lastName": "Duckworth",
+    "born": "1898-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at aberdare-athletic covering 1923-24; birth 1898-04-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-thomson-1896",
+    "firstName": "John",
+    "lastName": "Thomson",
+    "born": "1896-07-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at aberdare-athletic covering 1924-25; birth 1896-07-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-brooke-1893",
+    "firstName": "Percy",
+    "lastName": "Brooke",
+    "born": "1893-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at aberdare-athletic covering 1923-24; birth 1893-05-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-fairclough-1891",
+    "firstName": "Albert",
+    "lastName": "Fairclough",
+    "born": "1891-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1891-10-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-torrance-1901",
+    "firstName": "Alex",
+    "lastName": "Torrance",
+    "born": "1901-09-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1901-09-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-smailes-1896",
+    "firstName": "Andy",
+    "lastName": "Smailes",
+    "born": "1896-05-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1896-05-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-pocock-1884",
+    "firstName": "Bill",
+    "lastName": "Pocock",
+    "born": "1884-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1884-02-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-nesbitt-1891",
+    "firstName": "Billy",
+    "lastName": "Nesbitt",
+    "born": "1891-11-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1891-11-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-sutherland-1898",
+    "firstName": "Charles",
+    "lastName": "Sutherland",
+    "born": "1898-02-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1898-02-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-hughes-1902",
+    "firstName": "Dick",
+    "lastName": "Hughes",
+    "born": "1902-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1902-08-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-glenn-1902",
+    "firstName": "Ernie",
+    "lastName": "Glenn",
+    "born": "1902-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1902-04-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-vallis-1896",
+    "firstName": "Frank",
+    "lastName": "Vallis",
+    "born": "1896-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1896-05-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-hawley-1890",
+    "firstName": "Fred",
+    "lastName": "Hawley",
+    "born": "1890-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1890-07-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-crumley-1890",
+    "firstName": "James",
+    "lastName": "Crumley",
+    "born": "1890-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1890-07-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "johnny-paul-1904",
+    "firstName": "Johnny",
+    "lastName": "Paul",
+    "born": "1904-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1923-24; birth 1904-01-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-bell-1906",
+    "firstName": "Tommy",
+    "lastName": "Bell",
+    "born": "1906-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-city covering 1924-25; birth 1906-11-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-bolam-1896",
+    "firstName": "Bob",
+    "lastName": "Bolam",
+    "born": "1896-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1924-25; birth 1896-02-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-benson-1893",
+    "firstName": "George",
+    "lastName": "Benson",
+    "born": "1893-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1893-06-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-brown-1897",
+    "firstName": "Harry",
+    "lastName": "Brown",
+    "born": "1897-09-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1924-25; birth 1897-09-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-moore-1891",
+    "firstName": "James",
+    "lastName": "Moore",
+    "born": "1891-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1924-25; birth 1891-09-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "len-hill-1899",
+    "firstName": "Len",
+    "lastName": "Hill",
+    "born": "1899-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1899-02-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "shirley-abbott-1889",
+    "firstName": "Shirley",
+    "lastName": "Abbott",
+    "born": "1889-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1889-02-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-mcgovern-1888",
+    "firstName": "Tom",
+    "lastName": "McGovern",
+    "born": "1888-11-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1888-11-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-chalmers-1907",
+    "firstName": "William",
+    "lastName": "Chalmers",
+    "born": "1907-07-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1907-07-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-waller-1898",
+    "firstName": "William",
+    "lastName": "Waller",
+    "born": "1898-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at queens-park-rangers covering 1923-24; birth 1898-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-messer-1900",
+    "firstName": "Alf",
+    "lastName": "Messer",
+    "born": "1900-03-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1923-24; birth 1900-03-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-irwin-1891",
+    "firstName": "George",
+    "lastName": "Irwin",
+    "born": "1891-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1923-24; birth 1891-01-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-sayles-1899",
+    "firstName": "George",
+    "lastName": "Sayles",
+    "born": "1899-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1923-24; birth 1899-03-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-higginbotham-1894",
+    "firstName": "Harry",
+    "lastName": "Higginbotham",
+    "born": "1894-07-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1924-25; birth 1894-07-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sam-jennings-1898",
+    "firstName": "Sam",
+    "lastName": "Jennings",
+    "born": "1898-12-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1923-24; birth 1898-12-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-braithwaite-1902",
+    "firstName": "Ted",
+    "lastName": "Braithwaite",
+    "born": "1902-12-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1924-25; birth 1902-12-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-thorpe-1898",
+    "firstName": "Ted",
+    "lastName": "Thorpe",
+    "born": "1898-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at reading covering 1923-24; birth 1898-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-goodwin-1892",
+    "firstName": "Billy",
+    "lastName": "Goodwin",
+    "born": "1892-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1923-24; birth 1892-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-middleton-1893",
+    "firstName": "Billy",
+    "lastName": "Middleton",
+    "born": "1893-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1923-24; birth 1893-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "elias-macdonald-1898",
+    "firstName": "Elias",
+    "lastName": "MacDonald",
+    "born": "1898-04-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1924-25; birth 1898-04-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-edwards-1892",
+    "firstName": "Ernie",
+    "lastName": "Edwards",
+    "born": "1892-02-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1923-24; birth 1892-02-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-watkins-1898",
+    "firstName": "Ernie",
+    "lastName": "Watkins",
+    "born": "1898-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1924-25; birth 1898-04-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-bissett-1887",
+    "firstName": "George",
+    "lastName": "Bissett",
+    "born": "1887-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1924-25; birth 1887-01-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-phillips-1903",
+    "firstName": "Jack",
+    "lastName": "Phillips",
+    "born": "1903-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1924-25; birth 1903-05-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-donnelly-1899",
+    "firstName": "James",
+    "lastName": "Donnelly",
+    "born": "1899-12-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1924-25; birth 1899-12-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-hodge-1891",
+    "firstName": "James",
+    "lastName": "Hodge",
+    "born": "1891-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southend-united covering 1923-24; birth 1891-07-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-poole-1902",
+    "firstName": "Billy",
+    "lastName": "Poole",
+    "born": "1902-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1902-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-gregory-1886",
+    "firstName": "Fred",
+    "lastName": "Gregory",
+    "born": "1886-10-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1886-10-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-horsman-1889",
+    "firstName": "Fred",
+    "lastName": "Horsman",
+    "born": "1889-12-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1889-12-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-anstiss-1899",
+    "firstName": "Harry",
+    "lastName": "Anstiss",
+    "born": "1899-08-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1899-08-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-stephenson-1894",
+    "firstName": "Jimmy",
+    "lastName": "Stephenson",
+    "born": "1894-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1894-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "peter-ronald-1889",
+    "firstName": "Peter",
+    "lastName": "Ronald",
+    "born": "1889-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1924-25; birth 1889-11-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "vincent-white-1897",
+    "firstName": "Vincent",
+    "lastName": "White",
+    "born": "1897-10-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at watford covering 1923-24; birth 1897-10-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
     "id": "albert-rawson-1896",
     "firstName": "Albert",
     "lastName": "Rawson",
@@ -7522,18 +8950,6 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at clapton-orient covering 1923-24; birth 1894-03-01 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "harry-higginbotham-1894",
-    "firstName": "Harry",
-    "lastName": "Higginbotham",
-    "born": "1894-07-27",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at clapton-orient covering 1923-24; birth 1894-07-27 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
     "id": "jimmy-archibald-1892",
@@ -7716,18 +9132,6 @@
     "notes": "R-575: Wikidata P54 statement at southampton covering 1923-24; birth 1902-07-03 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "elias-macdonald-1898",
-    "firstName": "Elias",
-    "lastName": "MacDonald",
-    "born": "1898-04-11",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at southampton covering 1923-24; birth 1898-04-11 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "ernie-king-1903",
     "firstName": "Ernie",
     "lastName": "King",
@@ -7884,18 +9288,6 @@
     "notes": "R-575: Wikidata P54 statement at stockport-county covering 1923-24; birth 1903-12-31 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "frank-henderson-1900",
-    "firstName": "Frank",
-    "lastName": "Henderson",
-    "born": "1900-10-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at stockport-county covering 1923-24; birth 1900-10-01 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jack-wilson-1897",
     "firstName": "Jack",
     "lastName": "Wilson",
@@ -7918,18 +9310,6 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at stockport-county covering 1924-25; birth 1903-12-28 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "roland-james-1897",
-    "firstName": "Roland",
-    "lastName": "James",
-    "born": "1897-05-04",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at stockport-county covering 1924-25; birth 1897-05-04 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
     "id": "wilf-woodcock-1892",
@@ -7990,18 +9370,6 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at bradford-city covering 1923-24; birth 1891-03-29 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "daniel-mckinney-1898",
-    "firstName": "Daniel",
-    "lastName": "McKinney",
-    "born": "1898-11-09",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at bradford-city covering 1923-24; birth 1898-11-09 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
     "id": "eddie-lloyd-1902",
@@ -8170,18 +9538,6 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at bradford-city covering 1923-24; birth 1896-01-01 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "ted-braithwaite-1902",
-    "firstName": "Ted",
-    "lastName": "Braithwaite",
-    "born": "1902-12-12",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at bradford-city covering 1923-24; birth 1902-12-12 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
     "id": "watty-shirlaw-1902",
@@ -9324,18 +10680,6 @@
     "notes": "R-575: Wikidata P54 statement at south-shields covering 1924-25; birth 1892-08-31 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "bob-bolam-1896",
-    "firstName": "Bob",
-    "lastName": "Bolam",
-    "born": "1896-02-28",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at south-shields covering 1923-24; birth 1896-02-28 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jim-metcalfe-1898",
     "firstName": "Jim",
     "lastName": "Metcalfe",
@@ -9360,18 +10704,6 @@
     "notes": "R-575: Wikidata P54 statement at wolverhampton-wanderers covering 1923-24; birth 1898-12-14 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "george-bissett-1887",
-    "firstName": "George",
-    "lastName": "Bissett",
-    "born": "1887-01-25",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
-    ],
-    "notes": "R-575: Wikidata P54 statement at wolverhampton-wanderers covering 1923-24; birth 1887-01-25 from Wikidata; nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "patrick-bradley-1901",
     "firstName": "Patrick",
     "lastName": "Bradley",
@@ -9394,5 +10726,2441 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-575: Wikidata P54 statement at wolverhampton-wanderers covering 1923-24; birth 1898-10-31 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "archie-kean-1894",
+    "firstName": "Archie",
+    "lastName": "Kean",
+    "born": "1894-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at blackburn-rovers covering 1924-25; birth 1894-09-30 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-ritchie-1904",
+    "firstName": "George",
+    "lastName": "Ritchie",
+    "born": "1904-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at blackburn-rovers covering 1923-24; birth 1904-01-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-mckinnell-1893",
+    "firstName": "Jimmy",
+    "lastName": "McKinnell",
+    "born": "1893-03-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at blackburn-rovers covering 1924-25; birth 1893-03-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-parry-1898",
+    "firstName": "Frank",
+    "lastName": "Parry",
+    "born": "1898-06-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at everton covering 1923-24; birth 1898-06-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-forbes-1894",
+    "firstName": "Fred",
+    "lastName": "Forbes",
+    "born": "1894-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at everton covering 1923-24; birth 1894-08-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-kendall-1905",
+    "firstName": "Jack",
+    "lastName": "Kendall",
+    "born": "1905-10-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at everton covering 1924-25; birth 1905-10-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-o-donnell-1897",
+    "firstName": "Jack",
+    "lastName": "O'Donnell",
+    "born": "1897-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at everton covering 1924-25; birth 1897-03-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "neil-mcbain-1895",
+    "firstName": "Neil",
+    "lastName": "McBain",
+    "born": "1895-11-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at everton covering 1923-24; birth 1895-11-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-bosomworth-1904",
+    "firstName": "Alex",
+    "lastName": "Bosomworth",
+    "born": "1904-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at middlesbrough covering 1923-24; birth 1904-09-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "allan-bottrill-1905",
+    "firstName": "Allan",
+    "lastName": "Bottrill",
+    "born": "1905-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at middlesbrough covering 1923-24; birth 1905-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-slade-1891",
+    "firstName": "Charlie",
+    "lastName": "Slade",
+    "born": "1891-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at middlesbrough covering 1923-24; birth 1891-01-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-carr-1899",
+    "firstName": "George",
+    "lastName": "Carr",
+    "born": "1899-01-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at middlesbrough covering 1923-24; birth 1899-01-19 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-coxford-1901",
+    "firstName": "Jack",
+    "lastName": "Coxford",
+    "born": "1901-07-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at sunderland covering 1924-25; birth 1901-07-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-rogers-1895",
+    "firstName": "Jack",
+    "lastName": "Rogers",
+    "born": "1895-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at sunderland covering 1923-24; birth 1895-06-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-scott-1901",
+    "firstName": "Joe",
+    "lastName": "Scott",
+    "born": "1901-03-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at sunderland covering 1924-25; birth 1901-03-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-paterson-1896",
+    "firstName": "John",
+    "lastName": "Paterson",
+    "born": "1896-12-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at sunderland covering 1923-24; birth 1896-12-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-lindsay-1896",
+    "firstName": "Alex",
+    "lastName": "Lindsay",
+    "born": "1896-11-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1924-25; birth 1896-11-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-sage-1893",
+    "firstName": "Billy",
+    "lastName": "Sage",
+    "born": "1893-11-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1893-11-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "buchanan-sharp-1894",
+    "firstName": "Buchanan",
+    "lastName": "Sharp",
+    "born": "1894-11-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1894-11-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cecil-poynton-1901",
+    "firstName": "Cecil",
+    "lastName": "Poynton",
+    "born": "1901-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1901-08-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-barnett-1896",
+    "firstName": "Fred",
+    "lastName": "Barnett",
+    "born": "1896-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1896-04-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-hargreaves-1896",
+    "firstName": "Harry",
+    "lastName": "Hargreaves",
+    "born": "1896-03-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1896-03-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-lowe-1886",
+    "firstName": "Harry",
+    "lastName": "Lowe",
+    "born": "1886-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1886-08-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-ross-1895",
+    "firstName": "Jimmy",
+    "lastName": "Ross",
+    "born": "1895-12-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1895-12-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-skinner-1898",
+    "firstName": "Jimmy",
+    "lastName": "Skinner",
+    "born": "1898-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1898-10-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sid-white-1899",
+    "firstName": "Sid",
+    "lastName": "White",
+    "born": "1899-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1899-02-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arnold-birch-1891",
+    "firstName": "Arnold",
+    "lastName": "Birch",
+    "born": "1891-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1891-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-bacon-1905",
+    "firstName": "Arthur",
+    "lastName": "Bacon",
+    "born": "1905-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1905-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-sharp-1899",
+    "firstName": "Frank",
+    "lastName": "Sharp",
+    "born": "1899-04-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1899-04-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-fisher-1897",
+    "firstName": "John",
+    "lastName": "Fisher",
+    "born": "1897-08-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1897-08-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ollie-thompson-1900",
+    "firstName": "Ollie",
+    "lastName": "Thompson",
+    "born": "1900-05-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1900-05-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "stewart-littlewood-1905",
+    "firstName": "Stewart",
+    "lastName": "Littlewood",
+    "born": "1905-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1905-01-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walker-hampson-1889",
+    "firstName": "Walker",
+    "lastName": "Hampson",
+    "born": "1889-07-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at chesterfield-fc covering 1923-24; birth 1889-07-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-greig-1893",
+    "firstName": "Andy",
+    "lastName": "Greig",
+    "born": "1893-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1893-10-19 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-burridge-1898",
+    "firstName": "Bert",
+    "lastName": "Burridge",
+    "born": "1898-03-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1898-03-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-hooper-1894",
+    "firstName": "Bill",
+    "lastName": "Hooper",
+    "born": "1894-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1894-11-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-robinson-1903",
+    "firstName": "Billy",
+    "lastName": "Robinson",
+    "born": "1903-08-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1903-08-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-brown-1887",
+    "firstName": "David",
+    "lastName": "Brown",
+    "born": "1887-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1887-11-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "hughie-dickson-1895",
+    "firstName": "Hughie",
+    "lastName": "Dickson",
+    "born": "1895-07-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1895-07-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-andrews-1898",
+    "firstName": "Jack",
+    "lastName": "Andrews",
+    "born": "1898-05-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1898-05-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "martin-joyce-1900",
+    "firstName": "Martin",
+    "lastName": "Joyce",
+    "born": "1900-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1900-01-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thompson-kirkham-1901",
+    "firstName": "Thompson",
+    "lastName": "Kirkham",
+    "born": "1901-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1901-12-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-ruddy-1902",
+    "firstName": "Tom",
+    "lastName": "Ruddy",
+    "born": "1902-03-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1924-25; birth 1902-03-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-greaves-1892",
+    "firstName": "Tommy",
+    "lastName": "Greaves",
+    "born": "1892-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1892-03-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-winship-1890",
+    "firstName": "Tommy",
+    "lastName": "Winship",
+    "born": "1890-07-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1890-07-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-creasor-1902",
+    "firstName": "Walter",
+    "lastName": "Creasor",
+    "born": "1902-10-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1902-10-31 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-sissons-1903",
+    "firstName": "Albert",
+    "lastName": "Sissons",
+    "born": "1903-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at doncaster-rovers covering 1923-24; birth 1903-07-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-boardman-1895",
+    "firstName": "Billy",
+    "lastName": "Boardman",
+    "born": "1895-10-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at doncaster-rovers covering 1923-24; birth 1895-10-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harold-keetley-1903",
+    "firstName": "Harold",
+    "lastName": "Keetley",
+    "born": "1903-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at doncaster-rovers covering 1924-25; birth 1903-04-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-buckley-1903",
+    "firstName": "Jack",
+    "lastName": "Buckley",
+    "born": "1903-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at doncaster-rovers covering 1924-25; birth 1903-11-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-keetley-1898",
+    "firstName": "Tom",
+    "lastName": "Keetley",
+    "born": "1898-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at doncaster-rovers covering 1923-24; birth 1898-11-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-kitching-1905",
+    "firstName": "Harry",
+    "lastName": "Kitching",
+    "born": "1905-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at grimsby-town covering 1923-24; birth 1905-08-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-bradford-1895",
+    "firstName": "Jack",
+    "lastName": "Bradford",
+    "born": "1895-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at grimsby-town covering 1923-24; birth 1895-04-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-cooper-1899",
+    "firstName": "Joe",
+    "lastName": "Cooper",
+    "born": "1899-01-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at grimsby-town covering 1924-25; birth 1899-01-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-boylen-1898",
+    "firstName": "John",
+    "lastName": "Boylen",
+    "born": "1898-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at grimsby-town covering 1923-24; birth 1898-03-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-whitehurst-1898",
+    "firstName": "Albert",
+    "lastName": "Whitehurst",
+    "born": "1898-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rochdale covering 1923-24; birth 1898-06-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-oxley-1899",
+    "firstName": "Billy",
+    "lastName": "Oxley",
+    "born": "1899-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rochdale covering 1924-25; birth 1899-12-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-tompkinson-1895",
+    "firstName": "Billy",
+    "lastName": "Tompkinson",
+    "born": "1895-06-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rochdale covering 1923-24; birth 1895-06-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-bissett-1898",
+    "firstName": "Jimmy",
+    "lastName": "Bissett",
+    "born": "1898-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rochdale covering 1923-24; birth 1898-06-19 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "levy-thorpe-1889",
+    "firstName": "Levy",
+    "lastName": "Thorpe",
+    "born": "1889-11-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rochdale covering 1924-25; birth 1889-11-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-ellison-1901",
+    "firstName": "James",
+    "lastName": "Ellison",
+    "born": "1901-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rotherham-county covering 1923-24; birth 1901-03-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-scott-1900",
+    "firstName": "Joe",
+    "lastName": "Scott",
+    "born": "1900-07-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at rotherham-county covering 1923-24; birth 1900-07-06 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-blackadder-1899",
+    "firstName": "Bill",
+    "lastName": "Blackadder",
+    "born": "1899-01-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1924-25; birth 1899-01-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "curtis-booth-1891",
+    "firstName": "Curtis",
+    "lastName": "Booth",
+    "born": "1891-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1923-24; birth 1891-10-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-page-1898",
+    "firstName": "George",
+    "lastName": "Page",
+    "born": "1898-11-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1923-24; birth 1898-11-30 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-martin-1903",
+    "firstName": "Jack",
+    "lastName": "Martin",
+    "born": "1903-07-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1924-25; birth 1903-07-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-walmsley-1903",
+    "firstName": "John",
+    "lastName": "Walmsley",
+    "born": "1903-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1924-25; birth 1903-04-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "robert-duffus-1891",
+    "firstName": "Robert",
+    "lastName": "Duffus",
+    "born": "1891-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at accrington-stanley covering 1923-24; birth 1891-02-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ben-wheelhouse-1902",
+    "firstName": "Ben",
+    "lastName": "Wheelhouse",
+    "born": "1902-09-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1902-09-23 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-wilde-1900",
+    "firstName": "Bob",
+    "lastName": "Wilde",
+    "born": "1900-09-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1900-09-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "donald-duckett-1894",
+    "firstName": "Donald",
+    "lastName": "Duckett",
+    "born": "1894-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1924-25; birth 1894-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ellis-hall-1889",
+    "firstName": "Ellis",
+    "lastName": "Hall",
+    "born": "1889-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1889-06-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-parkin-1903",
+    "firstName": "George",
+    "lastName": "Parkin",
+    "born": "1903-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1903-08-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jackie-foster-1903",
+    "firstName": "Jackie",
+    "lastName": "Foster",
+    "born": "1903-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1903-03-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-oldacre-1892",
+    "firstName": "Percy",
+    "lastName": "Oldacre",
+    "born": "1892-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at halifax-town covering 1923-24; birth 1892-10-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-jewett-1899",
+    "firstName": "Alf",
+    "lastName": "Jewett",
+    "born": "1899-11-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1899-11-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-sissons-1901",
+    "firstName": "Bill",
+    "lastName": "Sissons",
+    "born": "1901-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1924-25; birth 1901-02-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bob-fenwick-1894",
+    "firstName": "Bob",
+    "lastName": "Fenwick",
+    "born": "1894-09-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1924-25; birth 1894-09-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "eddie-dwane-1896",
+    "firstName": "Eddie",
+    "lastName": "Dwane",
+    "born": "1896-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1896-07-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frederick-grocott-1900",
+    "firstName": "Frederick",
+    "lastName": "Grocott",
+    "born": "1900-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1900-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-greaves-1897",
+    "firstName": "George",
+    "lastName": "Greaves",
+    "born": "1897-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1897-06-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-pringle-1900",
+    "firstName": "Harry",
+    "lastName": "Pringle",
+    "born": "1900-04-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1900-04-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-mackey-1897",
+    "firstName": "Jim",
+    "lastName": "Mackey",
+    "born": "1897-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1923-24; birth 1897-11-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "richard-rushton-1902",
+    "firstName": "Richard",
+    "lastName": "Rushton",
+    "born": "1902-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1924-25; birth 1902-09-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-moore-1895",
+    "firstName": "William",
+    "lastName": "Moore",
+    "born": "1895-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at lincoln-city covering 1924-25; birth 1895-08-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-briggs-1900",
+    "firstName": "Arthur",
+    "lastName": "Briggs",
+    "born": "1900-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1924-25; birth 1900-05-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-jackson-1893",
+    "firstName": "George",
+    "lastName": "Jackson",
+    "born": "1893-06-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1893-06-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-smith-1902",
+    "firstName": "George",
+    "lastName": "Smith",
+    "born": "1902-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1924-25; birth 1902-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-littlehales-1901",
+    "firstName": "Harry",
+    "lastName": "Littlehales",
+    "born": "1901-08-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1901-08-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-robinson-1898",
+    "firstName": "James",
+    "lastName": "Robinson",
+    "born": "1898-01-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1898-01-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-moreton-1891",
+    "firstName": "Jimmy",
+    "lastName": "Moreton",
+    "born": "1891-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1891-09-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "johnny-campbell-1894",
+    "firstName": "Johnny",
+    "lastName": "Campbell",
+    "born": "1894-10-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1894-10-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sammy-beswick-1903",
+    "firstName": "Sammy",
+    "lastName": "Beswick",
+    "born": "1903-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1903-03-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "stan-sayer-1895",
+    "firstName": "Stan",
+    "lastName": "Sayer",
+    "born": "1895-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1895-02-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-stuart-1893",
+    "firstName": "Tom",
+    "lastName": "Stuart",
+    "born": "1893-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1893-10-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-dolphin-1890",
+    "firstName": "Alf",
+    "lastName": "Dolphin",
+    "born": "1890-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1923-24; birth 1890-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-smith-1901",
+    "firstName": "George",
+    "lastName": "Smith",
+    "born": "1901-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1924-25; birth 1901-06-06 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-beck-1901",
+    "firstName": "Harry",
+    "lastName": "Beck",
+    "born": "1901-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1923-24; birth 1901-02-21 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "lewis-bedford-1899",
+    "firstName": "Lewis",
+    "lastName": "Bedford",
+    "born": "1899-05-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1923-24; birth 1899-05-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sid-bowser-1891",
+    "firstName": "Sid",
+    "lastName": "Bowser",
+    "born": "1891-04-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1924-25; birth 1891-04-06 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "teddy-groves-1900",
+    "firstName": "Teddy",
+    "lastName": "Groves",
+    "born": "1900-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at walsall covering 1923-24; birth 1900-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alfred-jones-1900",
+    "firstName": "Alfred",
+    "lastName": "Jones",
+    "born": "1900-01-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wrexham covering 1923-24; birth 1900-01-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-harrison-1886",
+    "firstName": "Billy",
+    "lastName": "Harrison",
+    "born": "1886-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wrexham covering 1923-24; birth 1886-12-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-blew-1902",
+    "firstName": "Frank",
+    "lastName": "Blew",
+    "born": "1902-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wrexham covering 1923-24; birth 1902-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ralph-lenney-1895",
+    "firstName": "Ralph",
+    "lastName": "Lenney",
+    "born": "1895-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wrexham covering 1923-24; birth 1895-01-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-boyle-1886",
+    "firstName": "Tommy",
+    "lastName": "Boyle",
+    "born": "1886-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wrexham covering 1923-24; birth 1886-01-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-rainnie-1891",
+    "firstName": "Alex",
+    "lastName": "Rainnie",
+    "born": "1891-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1891-06-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-gardner-1893",
+    "firstName": "Bill",
+    "lastName": "Gardner",
+    "born": "1893-06-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1893-06-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-watson-1899",
+    "firstName": "Bill",
+    "lastName": "Watson",
+    "born": "1899-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1899-03-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernest-kidd-1900",
+    "firstName": "Ernest",
+    "lastName": "Kidd",
+    "born": "1900-05-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1900-05-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-thompson-1895",
+    "firstName": "George",
+    "lastName": "Thompson",
+    "born": "1895-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1895-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-price-1896",
+    "firstName": "James",
+    "lastName": "Price",
+    "born": "1896-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1896-04-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ralph-ridley-1904",
+    "firstName": "Ralph",
+    "lastName": "Ridley",
+    "born": "1904-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1924-25; birth 1904-04-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-ferguson-1895",
+    "firstName": "Ted",
+    "lastName": "Ferguson",
+    "born": "1895-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1924-25; birth 1895-08-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-griffiths-1902",
+    "firstName": "Tommy",
+    "lastName": "Griffiths",
+    "born": "1902-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at ashington covering 1923-24; birth 1902-06-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-alford-1901",
+    "firstName": "Frank",
+    "lastName": "Alford",
+    "born": "1901-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at barrow covering 1923-24; birth 1901-05-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jim-sullivan-1904",
+    "firstName": "Jim",
+    "lastName": "Sullivan",
+    "born": "1904-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at barrow covering 1923-24; birth 1904-11-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "norman-wharton-1903",
+    "firstName": "Norman",
+    "lastName": "Wharton",
+    "born": "1903-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at barrow covering 1923-24; birth 1903-07-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "andy-mccluggage-1900",
+    "firstName": "Andy",
+    "lastName": "McCluggage",
+    "born": "1900-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bradford-park-avenue covering 1923-24; birth 1900-09-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charles-cook-1898",
+    "firstName": "Charles",
+    "lastName": "Cook",
+    "born": "1898-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bradford-park-avenue covering 1924-25; birth 1898-06-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "david-howie-1886",
+    "firstName": "David",
+    "lastName": "Howie",
+    "born": "1886-07-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bradford-park-avenue covering 1923-24; birth 1886-07-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jonah-wilcox-1894",
+    "firstName": "Jonah",
+    "lastName": "Wilcox",
+    "born": "1894-01-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bradford-park-avenue covering 1923-24; birth 1894-01-19 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "chris-harrington-1892",
+    "firstName": "Chris",
+    "lastName": "Harrington",
+    "born": "1892-03-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1892-03-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernest-perry-1891",
+    "firstName": "Ernest",
+    "lastName": "Perry",
+    "born": "1891-11-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1891-11-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-hodges-1891",
+    "firstName": "Frank",
+    "lastName": "Hodges",
+    "born": "1891-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1891-01-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-albinson-1897",
+    "firstName": "George",
+    "lastName": "Albinson",
+    "born": "1897-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1897-02-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-wootton-1896",
+    "firstName": "Harry",
+    "lastName": "Wootton",
+    "born": "1896-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1896-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-carruthers-1900",
+    "firstName": "John",
+    "lastName": "Carruthers",
+    "born": "1900-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1900-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dicky-merritt-1897",
+    "firstName": "Dicky",
+    "lastName": "Merritt",
+    "born": "1897-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1923-24; birth 1897-07-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-robson-1892",
+    "firstName": "Fred",
+    "lastName": "Robson",
+    "born": "1892-05-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1923-24; birth 1892-05-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jackie-mordue-1886",
+    "firstName": "Jackie",
+    "lastName": "Mordue",
+    "born": "1886-12-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1923-24; birth 1886-12-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-robson-1899",
+    "firstName": "Joe",
+    "lastName": "Robson",
+    "born": "1899-10-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1923-24; birth 1899-10-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-gurkin-1895",
+    "firstName": "John",
+    "lastName": "Gurkin",
+    "born": "1895-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1924-25; birth 1895-09-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "lewis-botto-1898",
+    "firstName": "Lewis",
+    "lastName": "Botto",
+    "born": "1898-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at durham-city covering 1923-24; birth 1898-07-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-young-1900",
+    "firstName": "Alf",
+    "lastName": "Young",
+    "born": "1900-11-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at hartlepools-united covering 1923-24; birth 1900-11-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-dixon-1891",
+    "firstName": "Charlie",
+    "lastName": "Dixon",
+    "born": "1891-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at hartlepools-united covering 1923-24; birth 1891-07-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-richardson-1901",
+    "firstName": "George",
+    "lastName": "Richardson",
+    "born": "1901-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at hartlepools-united covering 1924-25; birth 1901-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-sutcliffe-1889",
+    "firstName": "Percy",
+    "lastName": "Sutcliffe",
+    "born": "1889-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at hartlepools-united covering 1923-24; birth 1889-07-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "allan-mathieson-1897",
+    "firstName": "Allan",
+    "lastName": "Mathieson",
+    "born": "1897-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1923-24; birth 1897-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bill-lacey-1889",
+    "firstName": "Bill",
+    "lastName": "Lacey",
+    "born": "1889-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1924-25; birth 1889-09-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "matthew-burton-1897",
+    "firstName": "Matthew",
+    "lastName": "Burton",
+    "born": "1897-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1923-24; birth 1897-02-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sam-spencer-1902",
+    "firstName": "Sam",
+    "lastName": "Spencer",
+    "born": "1902-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1923-24; birth 1902-01-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "samuel-challinor-1890",
+    "firstName": "Samuel",
+    "lastName": "Challinor",
+    "born": "1890-04-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1923-24; birth 1890-04-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-wade-1901",
+    "firstName": "Ted",
+    "lastName": "Wade",
+    "born": "1901-09-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1924-25; birth 1901-09-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "teddy-glover-1902",
+    "firstName": "Teddy",
+    "lastName": "Glover",
+    "born": "1902-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at new-brighton covering 1923-24; birth 1902-04-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-clarkson-1891",
+    "firstName": "Billy",
+    "lastName": "Clarkson",
+    "born": "1891-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southport-central covering 1923-24; birth 1891-09-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-bellis-1904",
+    "firstName": "George",
+    "lastName": "Bellis",
+    "born": "1904-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at southport-central covering 1924-25; birth 1904-06-08 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-harrison-1904",
+    "firstName": "Albert",
+    "lastName": "Harrison",
+    "born": "1904-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1923-24; birth 1904-02-15 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-ferguson-1903",
+    "firstName": "Alex",
+    "lastName": "Ferguson",
+    "born": "1903-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1924-25; birth 1903-08-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-dickinson-1906",
+    "firstName": "Billy",
+    "lastName": "Dickinson",
+    "born": "1906-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1924-25; birth 1906-02-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-glover-1896",
+    "firstName": "Billy",
+    "lastName": "Glover",
+    "born": "1896-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1923-24; birth 1896-10-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-fare-1896",
+    "firstName": "Harry",
+    "lastName": "Fare",
+    "born": "1896-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1923-24; birth 1896-05-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-mcgrahan-1898",
+    "firstName": "James",
+    "lastName": "McGrahan",
+    "born": "1898-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1923-24; birth 1898-03-03 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "peter-cowper-1902",
+    "firstName": "Peter",
+    "lastName": "Cowper",
+    "born": "1902-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at wigan-borough covering 1923-24; birth 1902-09-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-jones-1881",
+    "firstName": "Billy",
+    "lastName": "Jones",
+    "born": "1881-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brighton-and-hove-albion covering 1923-24; birth 1881-03-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "eddie-fuller-1900",
+    "firstName": "Eddie",
+    "lastName": "Fuller",
+    "born": "1900-06-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brighton-and-hove-albion covering 1923-24; birth 1900-06-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-ison-1903",
+    "firstName": "Ernie",
+    "lastName": "Ison",
+    "born": "1903-06-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brighton-and-hove-albion covering 1924-25; birth 1903-06-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-hoyland-1898",
+    "firstName": "Fred",
+    "lastName": "Hoyland",
+    "born": "1898-03-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brighton-and-hove-albion covering 1924-25; birth 1898-03-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-hopkins-1901",
+    "firstName": "James",
+    "lastName": "Hopkins",
+    "born": "1901-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at brighton-and-hove-albion covering 1923-24; birth 1901-07-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-whatmore-1900",
+    "firstName": "Ernie",
+    "lastName": "Whatmore",
+    "born": "1900-04-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1900-04-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harold-rose-1900",
+    "firstName": "Harold",
+    "lastName": "Rose",
+    "born": "1900-03-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1900-03-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-armitage-1901",
+    "firstName": "Harry",
+    "lastName": "Armitage",
+    "born": "1901-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1901-08-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-price-1900",
+    "firstName": "Jack",
+    "lastName": "Price",
+    "born": "1900-06-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1900-06-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-lofthouse-1894",
+    "firstName": "James",
+    "lastName": "Lofthouse",
+    "born": "1894-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1894-03-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jerry-morgan-1897",
+    "firstName": "Jerry",
+    "lastName": "Morgan",
+    "born": "1897-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1897-11-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jesse-whatley-1895",
+    "firstName": "Jesse",
+    "lastName": "Whatley",
+    "born": "1895-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1895-01-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-haydon-1901",
+    "firstName": "Jimmy",
+    "lastName": "Haydon",
+    "born": "1901-05-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1901-05-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wilf-phillips-1895",
+    "firstName": "Wilf",
+    "lastName": "Phillips",
+    "born": "1895-08-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at bristol-rovers covering 1923-24; birth 1895-08-27 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "arthur-roe-1892",
+    "firstName": "Arthur",
+    "lastName": "Roe",
+    "born": "1892-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1923-24; birth 1892-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bobby-anderson-1897",
+    "firstName": "Bobby",
+    "lastName": "Anderson",
+    "born": "1897-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1923-24; birth 1897-02-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-butcher-1890",
+    "firstName": "George",
+    "lastName": "Butcher",
+    "born": "1890-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1923-24; birth 1890-10-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "gilbert-brookes-1895",
+    "firstName": "Gilbert",
+    "lastName": "Brookes",
+    "born": "1895-04-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1924-25; birth 1895-04-02 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joseph-till-1895",
+    "firstName": "Joseph",
+    "lastName": "Till",
+    "born": "1895-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1923-24; birth 1895-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "reg-tricker-1904",
+    "firstName": "Reg",
+    "lastName": "Tricker",
+    "born": "1904-10-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at luton-town covering 1924-25; birth 1904-10-05 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "albert-collins-1899",
+    "firstName": "Albert",
+    "lastName": "Collins",
+    "born": "1899-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at millwall-athletic covering 1923-24; birth 1899-01-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-amos-1893",
+    "firstName": "Alf",
+    "lastName": "Amos",
+    "born": "1893-02-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at millwall-athletic covering 1923-24; birth 1893-02-09 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alf-oakes-1901",
+    "firstName": "Alf",
+    "lastName": "Oakes",
+    "born": "1901-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at millwall-athletic covering 1923-24; birth 1901-07-22 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-parker-1894",
+    "firstName": "Dick",
+    "lastName": "Parker",
+    "born": "1894-09-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at millwall-athletic covering 1924-25; birth 1894-09-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "leonard-graham-1901",
+    "firstName": "Leonard",
+    "lastName": "Graham",
+    "born": "1901-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at millwall-athletic covering 1923-24; birth 1901-08-20 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "edmund-wood-1903",
+    "firstName": "Edmund",
+    "lastName": "Wood",
+    "born": "1903-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at northampton-town covering 1923-24; birth 1903-02-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-gray-1894",
+    "firstName": "George",
+    "lastName": "Gray",
+    "born": "1894-01-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at northampton-town covering 1923-24; birth 1894-01-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-batten-1898",
+    "firstName": "Bert",
+    "lastName": "Batten",
+    "born": "1898-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1898-05-14 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-fishwick-1899",
+    "firstName": "Bert",
+    "lastName": "Fishwick",
+    "born": "1899-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1899-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-sloan-1904",
+    "firstName": "Frank",
+    "lastName": "Sloan",
+    "born": "1904-12-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1924-25; birth 1904-12-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-cosgrove-1896",
+    "firstName": "Fred",
+    "lastName": "Cosgrove",
+    "born": "1896-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1896-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-craig-1893",
+    "firstName": "Fred",
+    "lastName": "Craig",
+    "born": "1893-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1893-01-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-raymond-1887",
+    "firstName": "Harry",
+    "lastName": "Raymond",
+    "born": "1887-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1887-04-04 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-leslie-1901",
+    "firstName": "Jack",
+    "lastName": "Leslie",
+    "born": "1901-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1901-08-17 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-dickinson-1899",
+    "firstName": "Jimmy",
+    "lastName": "Dickinson",
+    "born": "1899-11-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1899-11-11 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-logan-1893",
+    "firstName": "Jimmy",
+    "lastName": "Logan",
+    "born": "1893-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1893-08-10 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-little-1902",
+    "firstName": "Joe",
+    "lastName": "Little",
+    "born": "1902-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1902-01-25 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "patsy-corcoran-1893",
+    "firstName": "Patsy",
+    "lastName": "Corcoran",
+    "born": "1893-06-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1893-06-16 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "percy-cherrett-1899",
+    "firstName": "Percy",
+    "lastName": "Cherrett",
+    "born": "1899-09-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1923-24; birth 1899-09-12 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sammy-black-1905",
+    "firstName": "Sammy",
+    "lastName": "Black",
+    "born": "1905-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at plymouth-argyle covering 1924-25; birth 1905-10-18 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-bellamy-1896",
+    "firstName": "Bert",
+    "lastName": "Bellamy",
+    "born": "1896-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swansea-town covering 1923-24; birth 1896-04-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-bradshaw-1892",
+    "firstName": "Jack",
+    "lastName": "Bradshaw",
+    "born": "1892-06-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swansea-town covering 1923-24; birth 1892-06-28 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-roulson-1891",
+    "firstName": "Joe",
+    "lastName": "Roulson",
+    "born": "1891-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swansea-town covering 1923-24; birth 1891-10-07 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wilfred-milne-1899",
+    "firstName": "Wilfred",
+    "lastName": "Milne",
+    "born": "1899-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swansea-town covering 1923-24; birth 1899-03-24 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "danny-bew-1896",
+    "firstName": "Danny",
+    "lastName": "Bew",
+    "born": "1896-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1896-01-01 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "dick-rowley-1904",
+    "firstName": "Dick",
+    "lastName": "Rowley",
+    "born": "1904-01-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swindon-town covering 1924-25; birth 1904-01-13 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-richardson-1897",
+    "firstName": "Frank",
+    "lastName": "Richardson",
+    "born": "1897-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swindon-town covering 1924-25; birth 1897-01-29 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tober-weston-1888",
+    "firstName": "Tober",
+    "lastName": "Weston",
+    "born": "1888-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1888-02-26 from Wikidata; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "wally-dickinson-1895",
+    "firstName": "Wally",
+    "lastName": "Dickinson",
+    "born": "1895-12-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+    ],
+    "notes": "R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1895-12-22 from Wikidata; nationality unsourced: England used as the staged default."
   }
 ]
