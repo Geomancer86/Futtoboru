@@ -40,3 +40,14 @@ Crowds only for the two finals (50,018 and 72,805). Qualifying rounds are not st
 1. Dates for the Second and Third Divisions from club season pages (Wikipedia 1919-20/1920-21 season pages of Tottenham, Huddersfield, Birmingham, Cardiff, Crystal Palace and others; titles vary).
 2. Pack D 1921-22 and later (Third Division North created 1921).
 3. FA Cup qualifying rounds and proper-round crowds.
+
+## Fold (R-564, 2026-12-04)
+- `incoming/R-564/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `competitions.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

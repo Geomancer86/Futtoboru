@@ -634139,5 +634139,30 @@
       "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
     ],
     "notes": "R-566: Belfast and District League 1918-19 championship play-off, Belfast Celtic 1-0 Linfield, 16 April 1919, scorer printed McKinney, attendance 14,000 (Wikipedia, raw wikitext of the play-off box). Belfast Celtic and Linfield were level on 15 points. Ground not read."
+  },
+  {
+    "id": "league-1920-05-31-leeds-united-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1920-05-31",
+    "effective": "1920-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1920-05-31-leeds-united-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Leeds United, formed 17 October 1919 after Leeds City were disbanded, were elected to the Football League on 31 May 1920 (Wikipedia Leeds United page: \"On 31 May 1920, Leeds United were elected to the Football League\"). The 1919-20 League page says Lincoln City \"was not re-elected to Second Division and Leeds United was elected to replace it\" and that Cardiff City took the second available place; the City Ground list says Lincoln (21st, ninth election) was replaced by Cardiff City. The division is not stated on the Leeds United page; the 1920-21 results place Leeds United in the Second Division. Staged club leeds-united already carries the date in its notes; this is the news event."
   }
 ]

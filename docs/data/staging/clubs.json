@@ -78154,5 +78154,41 @@
       "https://www.rsssf.org/tablese/eng19.html"
     ],
     "notes": "R-566: table-only record. Printed as \"Darlington Forge FC\" in the Northern Victory League 1918-19 (6th of 8, 14 games, 12 points; RSSSF England 1918/19). No page read ties a town, founding year or ground; not linked to the staged `darlington` (a different club, founded 1883)."
+  },
+  {
+    "id": "west-stanley",
+    "name": "West Stanley",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+    ],
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper, reached through the sixth qualifying round (beat Rotherham County there); beat Gillingham 3-1 on 17 January 1920, lost 0-4 at Tottenham Hotspur in round 2 on 31 January 1920 (Tottenham named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+  },
+  {
+    "id": "castleford-town",
+    "name": "Castleford Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+    ],
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); beat Hednesford Town 2-0 on 10 January 1920, lost 2-3 at Bradford (Park Avenue) in round 2 on 31 January 1920 (Bradford named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+  },
+  {
+    "id": "thornycrofts-woolston",
+    "name": "Thornycrofts (Woolston)",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+    ],
+    "notes": "R-564 minimal record: printed name in the 1919-20 FA Cup first round proper (qualifier); drew 0-0 at home with Burnley on 10 January 1920 and lost the replay 0-5 at Burnley on 13 January (Burnley named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
+  },
+  {
+    "id": "eccles-united",
+    "name": "Eccles United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup"
+    ],
+    "notes": "R-564 minimal record: printed name in the 1920-21 FA Cup first round proper (sixth qualifying round winner); lost 1-5 at Southend United on 8 January 1921 (Southend named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder."
   }
 ]
