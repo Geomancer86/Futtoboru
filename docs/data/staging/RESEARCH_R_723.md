@@ -13,3 +13,8 @@ national-football-teams.com (Anubis bot check). Wikipedia: list pages for Man Ci
 
 ## Next
 Ardwick, Royal Arsenal, Lincoln, Burton Swifts, Darwen and Small Heath remain mostly uncovered; they need club history pages or match reports with positions.
+
+## Fold (R-723, 2026-12-04)
+- `incoming/R-723/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-723.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
