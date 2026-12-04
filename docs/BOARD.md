@@ -26,6 +26,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
 | TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
 | TAC-CAL: Tactics Core calibration pass after TAC-08/11 (ECS grown readings 4.06 g/g, H/D/A 56.3/17.2/26.5) | WORKSTATION | `ws/TAC-CAL` | 2026-12-04 |
+| ENG-SIDE: ECS side factors: fatigue/rust (TR-3a) and drink/illness form dips (VH-4b) reach the ECS engine, not only instant; CAL check | WORKSTATION | `ws/ENG-SIDE` | 2026-12-04 |
 | VH-6b (vices audit, VH-6 rest): health rumours (a hidden cough, a bad leg) through VH-6a's observers and letter with the same three answers; a hidden knock let be may worsen; shared rate limit with drink rumours; AI the same; no new lever (D57) | BOOK3PRO | `b3/VH-6b` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
