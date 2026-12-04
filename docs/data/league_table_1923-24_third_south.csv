@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1923-24,1,portsmouth,42,24,11,7,87,30,59,champions; promoted,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,2,plymouth-argyle,42,23,9,10,70,34,55,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,3,millwall-athletic,42,22,10,10,64,38,54,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,4,swansea-town,42,22,8,12,60,48,52,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,5,brighton-and-hove-albion,42,21,9,12,68,37,51,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,6,swindon-town,42,17,13,12,58,44,47,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,7,luton-town,42,16,14,12,50,44,46,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,8,northampton-town,42,17,11,14,64,47,45,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,9,bristol-rovers,42,15,13,14,52,46,43,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,10,newport-county,42,17,9,16,56,64,43,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,11,norwich-city,42,16,8,18,60,59,40,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,12,aberdare-athletic,42,12,14,16,45,58,38,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,13,merthyr-town,42,11,16,15,45,65,38,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,14,charlton-athletic,42,11,15,16,38,45,37,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,15,new-brompton,42,12,13,17,43,58,37,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,16,exeter-city,42,15,7,20,37,52,37,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,17,brentford,42,14,8,20,54,71,36,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,18,reading,42,13,9,20,51,57,35,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,19,southend-united,42,12,10,20,53,84,34,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,20,watford,42,9,15,18,45,54,33,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,21,afc-bournemouth,42,11,11,20,40,65,33,re-election,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,22,queens-park-rangers,42,11,9,22,37,77,31,re-election,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
