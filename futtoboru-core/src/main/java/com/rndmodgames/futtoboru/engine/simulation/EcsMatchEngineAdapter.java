@@ -419,7 +419,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch pitch = pitchOf(fixture);
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams size = pitchParams(fixture);
         // A-10: the day's surface with the home ground's patches (hollows, crowns); PITCH-01b: the cells WEAR-01's turf
-        // has worn bare are the worn ones (bare earth turns to mud on a wet day), and the ground's own size and slope
+        // has worn bare are worn too (mud on a wet day), on top of the goalmouths and centre; the ground's own size
+        // and slope
         com.rndmodgames.futtoboru.match.ecs.PitchConditions ground = com.rndmodgames.futtoboru.match.ecs.PatchPitch.of(
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
                 size.lengthM() / 2, size.widthM() / 2, bare);

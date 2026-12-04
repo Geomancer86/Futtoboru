@@ -65,8 +65,8 @@ public final class PatchPitch implements PitchConditions {
     /**
      * PITCH-01b: as {@link #of(PitchConditions, long, double, double)} on a ground whose season wear is known:
      * {@code bare[r * COLS + c]} says which cells are worn bare (WEAR-01's {@code Turf}, same grid). Those cells are
-     * the WORN ones, wherever they are; the rest keep the ground's hollows, crowns and firm turf. Null: the A-10
-     * layout (goalmouths and centre worn).
+     * WORN too, wherever they are; the rest keep the A-10 layout (goalmouths and centre worn by play, hollows,
+     * crowns, firm turf). Null: the A-10 layout alone.
      */
     public static PitchConditions of(PitchConditions day, long groundSeed, double halfLength, double halfWidth,
             boolean[] bare) {
@@ -110,15 +110,14 @@ public final class PatchPitch implements PitchConditions {
 
     /**
      * PITCH-01b: the cell layout of a ground with its season's wear: a bare cell is WORN, any other is the A-10
-     * layout's hollow, crown or firm turf (its goalmouths and centre count as firm until they are worn bare).
+     * layout's (whose goalmouths and centre are always worn by play: a fresh pitch keeps them, CAL-E's calibration
+     * was made on them).
      */
     public static Patch[] layout(long groundSeed, boolean[] bare) {
         Patch[] out = layout(groundSeed);
         for (int k = 0; k < out.length; k++) {
             if (bare[k]) {
                 out[k] = Patch.WORN;
-            } else if (out[k] == Patch.WORN) {
-                out[k] = Patch.FIRM;
             }
         }
         return out;

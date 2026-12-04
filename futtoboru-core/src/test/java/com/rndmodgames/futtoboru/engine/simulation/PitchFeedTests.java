@@ -113,8 +113,11 @@ class PitchFeedTests {
         double fy = -32 + 2.5 * cellW;
         assertEquals(PatchPitch.Patch.WORN, patched.patchAt(fx, fy));
         assertEquals(Surface.MUDDY, ground.surfaceAt(fx, fy), "a bare cell is mud on a wet day");
-        // the fresh EAST goalmouth is not worn (before PITCH-01b every goalmouth was)
-        assertNotEquals(PatchPitch.Patch.WORN, patched.patchAt(50 - cellL / 2, 0));
+        // the goalmouths stay worn by play however fresh the turf; a fresh ordinary cell keeps the A-10 layout
+        assertEquals(PatchPitch.Patch.WORN, patched.patchAt(50 - cellL / 2, 0));
+        int fresh = 2 * PatchPitch.COLS + 5;
+        assertEquals(PatchPitch.layout(42)[fresh], PatchPitch.layout(42, bare)[fresh]);
+        assertNotEquals(PatchPitch.Patch.WORN, PatchPitch.layout(42)[field], "the worn field cell is the turf's doing");
         // and mud slows the ball and the runners and tires them more than wet turf
         PhysicsParams p = new PhysicsParams();
         assertTrue(p.surface(Surface.MUDDY).rollDrag > p.surface(Surface.WET).rollDrag);
