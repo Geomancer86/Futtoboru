@@ -1291,3 +1291,4 @@
 - 2026-12-04 · MERGE (research) · R-708 · 1925-26 gate count 34→55 of 88 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-712.
 - 2026-12-04 · MERGE (research) · R-710 @ 65de9e8e · Scottish 1892-94: 13 births, 37 positions (validate 0 errors, age check 0); branch deleted (D49). Gate counts: 1898-99 7 short, 1919-20 18 short, 1925-26 33 short. CLAIM R-713, R-714.
 - 2026-12-04 · MERGE (research) · R-711 · Swindon 1919-20 → 16; six Southern League clubs at the free-source ceiling (validate 0 errors); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-714 @ ede3af1d · Gordon removed from Hearts 1892-93, Smellie merged (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-715 ratings evidence gaps (RAT-E1).

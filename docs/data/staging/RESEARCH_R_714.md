@@ -25,3 +25,8 @@
 - Staged `jimmy-millar-1871` 1871-02-10 equals Wikipedia (b. 10 Feb 1871 Annbank; Sunderland 1890-96, Rangers 1896-1900)
   and the londonhearts Scotland players-by-birth page (James Millar, Rangers: 10/2/1871). The 1870-03-02 noted in
   RESEARCH_1891-92 was the site's separate "Jimmy Miller" entry; two sources agree on 1871-02-10.
+
+## Fold (R-714, 2026-12-04)
+- `incoming/R-714/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

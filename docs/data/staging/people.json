@@ -10932,9 +10932,10 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
       "https://en.wikipedia.org/wiki/Bob_Smellie",
-      "https://londonhearts.com/scores/games/189602221.html"
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://en.wikipedia.org/wiki/1890_Scottish_Cup_final"
     ],
-    "notes": "Full name as sourced: Robert Smellie. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 4 Apr 1891 v England (1-2, Blackburn). Cap 3 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park. Merged duplicate robert-j-smellie-1865-2. R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder).",
+    "notes": "Full name as sourced: Robert Smellie. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 13 Apr 1889 v England (3-2, London); 4 Apr 1891 v England (1-2, Blackburn). Cap 3 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park. Merged duplicate robert-j-smellie-1865-2. R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder). Merged duplicate bob-smellie-1865. R-68: name as printed on the Wikipedia page (1890_Scottish_Cup_final) for queens-park; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged.",
     "knownAs": "Bob Smellie"
   },
   {
@@ -44943,18 +44944,6 @@
       "https://en.wikipedia.org/wiki/Tom_Maley"
     ],
     "notes": "R-68: name as printed on the Wikipedia page (1889_Scottish_Cup_final) for celtic; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
-  },
-  {
-    "id": "bob-smellie-1865",
-    "firstName": "Bob",
-    "lastName": "Smellie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890_Scottish_Cup_final"
-    ],
-    "notes": "R-68: name as printed on the Wikipedia page (1890_Scottish_Cup_final) for queens-park; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
   },
   {
     "id": "james-mcara-1865",
