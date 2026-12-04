@@ -29,3 +29,7 @@ Result: 0 cells filled in every file. No CSV, table or source cell was touched.
 ## Next
 - Alliance dates need a dated source for the clubs without season pages (Wikipedia, footballsite and thecityground are exhausted for Newton Heath, Small Heath, Stoke, Ardwick, Forest).
 - Crowds for league and FA Cup rows need club season pages not yet read (R-421 404 list), not footballsite.
+
+## Fold (R-476, 2026-12-03)
+- `incoming/R-476/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
