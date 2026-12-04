@@ -9,6 +9,7 @@ import java.util.function.UnaryOperator;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -37,6 +38,7 @@ public final class SaveMigrations {
         STEPS.put(3, SaveMigrations::addFootballIq);
         // SAVE-RED: v4 -> v5 changes no field; the load switches a v4 career to the ECS engine (EngineSwitch)
         STEPS.put(4, UnaryOperator.identity());
+        STEPS.put(5, SaveMigrations::addTactics);
     }
 
     private SaveMigrations() {
@@ -217,6 +219,47 @@ public final class SaveMigrations {
             p.addChild("footballIq", new JsonValue((long) value));
         }
         return root;
+    }
+
+    /**
+     * v5 -> v6 (TAC-01): every club with a standing team sheet gets a tactic library of one tactic, the plain tactic of
+     * that sheet ({@code Tactic.fromLegacy}: its shape, and the "dribbling" passing game for a dribbling side), id
+     * {@code default}, in force, and the sheet carries a copy of it. The sheet's shape and style stay as saved (they are
+     * what the tactic derives), so the club plays exactly as before. Frozen match sheets are left as they are (a sheet
+     * without a tactic plays the plain tactic of its shape and style). No dice.
+     */
+    static JsonValue addTactics(JsonValue root) {
+        for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+            JsonValue sheet = c.get("teamSheet");
+            if (sheet == null || !sheet.isObject() || c.has("tactics")) {
+                continue;
+            }
+            String shape = sheet.has("shape") && sheet.get("shape").isString() ? sheet.getString("shape") : null;
+            boolean dribbling = "DRIBBLING".equals(sheet.getString("style", null));
+            JsonValue list = new JsonValue(JsonValue.ValueType.array);
+            list.addChild(legacyTactic(shape, dribbling));
+            c.addChild("tactics", list);
+            c.addChild("activeTacticId", new JsonValue(Tactic.DEFAULT_ID));
+            if (!sheet.has("tactic")) {
+                sheet.addChild("tactic", legacyTactic(shape, dribbling));
+            }
+        }
+        return root;
+    }
+
+    /** The JSON of {@code Tactic.fromLegacy(DEFAULT_ID, shape, style, null)}. */
+    private static JsonValue legacyTactic(String shape, boolean dribbling) {
+        JsonValue t = new JsonValue(JsonValue.ValueType.object);
+        t.addChild("id", new JsonValue(Tactic.DEFAULT_ID));
+        if (shape != null) {
+            t.addChild("shape", new JsonValue(shape));
+        }
+        if (dribbling) {
+            JsonValue settings = new JsonValue(JsonValue.ValueType.object);
+            settings.addChild(Tactic.PASSING, new JsonValue("dribbling"));
+            t.addChild("settings", settings);
+        }
+        return t;
     }
 
     private static void put(JsonValue o, String field, String value) {

@@ -1,0 +1,217 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.util.Collections;
+import java.util.Map;
+import java.util.Objects;
+import java.util.TreeMap;
+
+/**
+ * TAC-01 (Tactics Core): a named way of playing, chosen from the period option catalogue
+ * ({@code gamedata/core/tactics/options.json}, read by {@code engine.tactics.TacticCatalogue}): a {@link TeamShape},
+ * one step per catalogue setting ("passing" -> "longShort", "backs" -> "playUp"...) and at most one note per kind of
+ * place ({@link Position} -> place-note id). A club keeps a library of them ({@link Club#getTactics()}); its team sheet
+ * carries the one in force ({@link TeamSheet#getTactic()}), frozen with the sheet at kick-off.
+ *
+ * <p><b>Sparse.</b> Only the settings the secretary changed are stored: a setting missing from {@link #getSettings()}
+ * plays the catalogue's default step, which is today's behaviour. So the default tactic is a 2-3-5 with no settings and
+ * plays bit for bit as before TAC-01, and a catalogue that later adds a setting needs no save change.
+ *
+ * <p>Plain ids and strings only (no game objects): plain state in the save; maps are {@link TreeMap}s so the save text
+ * keeps one order.
+ */
+public class Tactic implements Serializable {
+
+    private static final long serialVersionUID = -3815542766220913861L;
+
+    /** The id of the tactic a club starts with (and the one an old save's sheet becomes). */
+    public static final String DEFAULT_ID = "default";
+
+    /** The setting ids the model itself knows (the catalogue holds the rest). */
+    public static final String PASSING = "passing";
+
+    /** The passing steps that play the old {@link ClubStyle#DRIBBLING} (the others play combination). */
+    private static final String DRIBBLING_STEP = "dribbling", LONG_RUSHES_STEP = "longRushes";
+
+    private String id;
+    /** The name the secretary gave; null = the default name ({@code tac_default_name}). */
+    private String name;
+    private TeamShape shape = TeamShape.TWO_THREE_FIVE;
+    /** setting id -> step id; a setting not here plays the catalogue default. */
+    private TreeMap<String, String> settings = new TreeMap<>();
+    /** {@link Position#name()} -> place-note id (optional, one per kind of place). */
+    private TreeMap<String, String> notes = new TreeMap<>();
+    /** When it was made (game date); optional. */
+    private LocalDateTime created;
+
+    public Tactic() {
+    }
+
+    public Tactic(String id, String name, TeamShape shape, LocalDateTime created) {
+        this.id = id;
+        this.name = name;
+        this.shape = shape != null ? shape : TeamShape.TWO_THREE_FIVE;
+        this.created = created;
+    }
+
+    /**
+     * The tactic that plays exactly what a pre-TAC-01 sheet played: its shape and, for a dribbling side, the
+     * "dribbling" passing game (combination is the catalogue default, so nothing is stored for it).
+     */
+    public static Tactic fromLegacy(String id, TeamShape shape, ClubStyle style, LocalDateTime created) {
+        Tactic t = new Tactic(id, null, shape, created);
+        if (style == ClubStyle.DRIBBLING) {
+            t.settings.put(PASSING, DRIBBLING_STEP);
+        }
+        return t;
+    }
+
+    /** @return an independent copy */
+    public Tactic copy() {
+        Tactic c = new Tactic(id, name, getShape(), created);
+        c.settings = new TreeMap<>(settingsMap());
+        c.notes = new TreeMap<>(notesMap());
+        return c;
+    }
+
+    /**
+     * The {@link ClubStyle} the old code paths (the ECS brains, the instant style fit, the reports) read: dribbling
+     * for "dribbling" and "longRushes", combination for every other passing game (and the default).
+     */
+    public ClubStyle legacyStyle() {
+        String passing = getStep(PASSING);
+        return DRIBBLING_STEP.equals(passing) || LONG_RUSHES_STEP.equals(passing) ? ClubStyle.DRIBBLING
+                : ClubStyle.COMBINATION;
+    }
+
+    /**
+     * Sets the passing game to the old style: "dribbling" for {@link ClubStyle#DRIBBLING}, the default (combination)
+     * otherwise; a passing game that already plays that style is kept ("longShort" stays for combination).
+     */
+    public void setLegacyStyle(ClubStyle style) {
+        if (style == null || legacyStyle() == style) {
+            return;
+        }
+        setStep(PASSING, style == ClubStyle.DRIBBLING ? DRIBBLING_STEP : null);
+    }
+
+    /** @return the step chosen for {@code setting}, or null when it plays the catalogue default */
+    public String getStep(String setting) {
+        return settingsMap().get(setting);
+    }
+
+    /** Chooses {@code step} for {@code setting}; null goes back to the catalogue default. */
+    public void setStep(String setting, String step) {
+        if (setting == null) {
+            return;
+        }
+        if (step == null) {
+            settingsMap().remove(setting);
+        } else {
+            settingsMap().put(setting, step);
+        }
+    }
+
+    /** @return the chosen steps (setting id -> step id), read-only, in id order */
+    public Map<String, String> getSettings() {
+        return Collections.unmodifiableMap(settingsMap());
+    }
+
+    /** @return the note for places of this position, or null */
+    public String getNote(Position position) {
+        return position == null ? null : notesMap().get(position.name());
+    }
+
+    /** Sets the note for places of {@code position}; null clears it. */
+    public void setNote(Position position, String noteId) {
+        if (position == null) {
+            return;
+        }
+        if (noteId == null) {
+            notesMap().remove(position.name());
+        } else {
+            notesMap().put(position.name(), noteId);
+        }
+    }
+
+    /** @return the place notes (position name -> note id), read-only, in name order */
+    public Map<String, String> getNotes() {
+        return Collections.unmodifiableMap(notesMap());
+    }
+
+    /** True when nothing but the shape is chosen (every setting plays its default, no notes). */
+    public boolean isPlain() {
+        return settingsMap().isEmpty() && notesMap().isEmpty();
+    }
+
+    private TreeMap<String, String> settingsMap() {
+        if (settings == null) {
+            settings = new TreeMap<>();
+        }
+        return settings;
+    }
+
+    private TreeMap<String, String> notesMap() {
+        if (notes == null) {
+            notes = new TreeMap<>();
+        }
+        return notes;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public TeamShape getShape() {
+        return shape != null ? shape : TeamShape.TWO_THREE_FIVE;
+    }
+
+    public void setShape(TeamShape shape) {
+        this.shape = shape;
+    }
+
+    public LocalDateTime getCreated() {
+        return created;
+    }
+
+    public void setCreated(LocalDateTime created) {
+        this.created = created;
+    }
+
+    /** Same id, name, shape, settings, notes and date. */
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof Tactic t)) {
+            return false;
+        }
+        return Objects.equals(id, t.id) && Objects.equals(name, t.name) && getShape() == t.getShape()
+                && settingsMap().equals(t.settingsMap()) && notesMap().equals(t.notesMap())
+                && Objects.equals(created, t.created);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id, name, getShape(), settingsMap(), notesMap(), created);
+    }
+
+    @Override
+    public String toString() {
+        return "Tactic " + id + " " + getShape().label() + " " + settingsMap() + " notes " + notesMap();
+    }
+}

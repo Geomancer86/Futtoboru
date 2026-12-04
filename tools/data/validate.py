@@ -1860,6 +1860,270 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
                    "INSIDE_LEFT", "LEFT_WING"]
 
 
+TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
+                    "INSIDE_LEFT", "LEFT_WING")
+TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN")
+TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
+TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
+TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
+TACTIC_SOURCE_TAGS = ("H", "M", "L")
+
+
+def check_tactics_options(data, where: str, rep: Report, root: Path | None = None):
+    """TAC-01 (Tactics Core): tactics/options.json, the one option catalogue every match engine compiles. Groups,
+    settings of 2-4 steps with a listed default, and per step a label, a 'what it does' and a counter text key, a source
+    (H/M/L + ref), an optional era gate, an `instant` block (attack / defence multipliers within the cap, a variance,
+    conditional factors) and an `ecs` block (known knob deltas, known plans). A default step is neutral (today's
+    behaviour: multipliers exactly 1, no knob); any other step changes something (or says in `note` where its effect
+    lives). The seven in-match instructions each map to exactly one step. Counters name real steps and are not
+    neutral; no counter fires between two default steps. Same rules as TacticCatalogue.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "sources", "notes", "instantCap", "knobs", "groups", "settings",
+                     "placeNotes", "counters"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    cap = data.get("instantCap")
+    if not is_num(cap) or not 0 < cap <= 0.2:
+        rep.error(where, "`instantCap` must be a number in (0, 0.2]")
+        cap = 0.2
+    knobs = data.get("knobs")
+    if not isinstance(knobs, list) or not all(isinstance(k, str) for k in knobs) or len(set(knobs)) != len(knobs):
+        rep.error(where, "`knobs` must be a list of distinct names")
+        knobs = []
+    knobs = set(knobs)
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+
+    def text_key(v, w, field):
+        if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
+            rep.error(w, f"`{field}` must be a text key `tac_...`")
+        elif english is not None and v not in english:
+            rep.error(w, f"`{field}` `{v}` is not in the language bundles")
+
+    def source(v, w):
+        if not isinstance(v, dict) or v.get("tag") not in TACTIC_SOURCE_TAGS \
+                or not isinstance(v.get("ref"), str) or not v["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}")
+
+    def factors(v, w, extra=("variance", "conditions")):
+        """attack/defence multipliers within the cap; True when both are exactly 1"""
+        if not isinstance(v, dict):
+            rep.error(w, "expected {attack, defence}")
+            return True
+        for k in v:
+            if k not in ("attack", "defence") + tuple(extra):
+                rep.error(w, f"unknown field `{k}`")
+        neutral = True
+        for k in ("attack", "defence"):
+            x = v.get(k)
+            if not is_num(x) or not 1 - cap <= x <= 1 + cap:
+                rep.error(w, f"`{k}` must be a multiplier within 1 +- {cap}")
+            elif x != 1:
+                neutral = False
+        return neutral
+
+    groups = set()
+    for i, g in enumerate(data.get("groups") or []):
+        w = f"{where}.groups[{i}]"
+        if not isinstance(g, dict) or not isinstance(g.get("id"), str):
+            rep.error(w, "a group needs an `id`")
+            continue
+        if g["id"] in groups:
+            rep.error(w, f"duplicate group `{g['id']}`")
+        groups.add(g["id"])
+        text_key(g.get("labelKey"), w, "labelKey")
+    if not groups:
+        rep.error(where, "`groups` must not be empty")
+
+    steps = {}  # "setting:step" -> step record
+    defaults = set()
+    instructions = {}
+    shapes = set()
+    settings = set()
+    for i, s in enumerate(data.get("settings") or []):
+        w = f"{where}.settings[{i}]"
+        if not isinstance(s, dict) or not isinstance(s.get("id"), str):
+            rep.error(w, "a setting needs an `id`")
+            continue
+        sid = s["id"]
+        w = f"{w} `{sid}`"
+        for k in s:
+            if k not in ("id", "group", "labelKey", "default", "steps"):
+                rep.error(w, f"unknown field `{k}`")
+        if sid in settings:
+            rep.error(w, "duplicate setting")
+        settings.add(sid)
+        if s.get("group") not in groups:
+            rep.error(w, f"unknown group `{s.get('group')}`")
+        text_key(s.get("labelKey"), w, "labelKey")
+        st = s.get("steps")
+        if not isinstance(st, list) or not 2 <= len(st) <= 4:
+            rep.error(w, "`steps` must list 2 to 4 steps")
+            st = st if isinstance(st, list) else []
+        ids = [p.get("id") for p in st if isinstance(p, dict)]
+        if s.get("default") in ids:
+            defaults.add(f"{sid}:{s['default']}")
+        else:
+            rep.error(w, f"`default` `{s.get('default')}` is not one of its steps")
+        for j, p in enumerate(st):
+            pw = f"{w}.steps[{j}]"
+            if not isinstance(p, dict) or not isinstance(p.get("id"), str):
+                rep.error(pw, "a step needs an `id`")
+                continue
+            pid = p["id"]
+            pw = f"{pw} `{pid}`"
+            for k in p:
+                if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
+                             "shape", "legacyStyle", "instruction", "note", "instant", "ecs"):
+                    rep.error(pw, f"unknown field `{k}`")
+            ref = f"{sid}:{pid}"
+            if ref in steps:
+                rep.error(pw, "duplicate step")
+            steps[ref] = p
+            for k in ("labelKey", "doesKey", "counterKey"):
+                text_key(p.get(k), pw, k)
+            source(p.get("source"), pw)
+            fr, un = p.get("fromSeason"), p.get("untilSeason")
+            for k, v in (("fromSeason", fr), ("untilSeason", un)):
+                if v is not None and (not is_int(v) or not 1850 <= v <= 2100):
+                    rep.error(pw, f"`{k}` must be a season start year")
+            if is_int(fr) and is_int(un) and fr > un:
+                rep.error(pw, "`fromSeason` is after `untilSeason`")
+            is_default = pid == s.get("default")
+            if is_default and (fr is not None or un is not None):
+                rep.error(pw, "a default step cannot be era-gated (it is the fallback)")
+            if sid == "shape":
+                if p.get("shape") not in TACTIC_SHAPES:
+                    rep.error(pw, f"`shape` must be one of {TACTIC_SHAPES}")
+                elif p["shape"] in shapes:
+                    rep.error(pw, f"shape `{p['shape']}` twice")
+                shapes.add(p.get("shape"))
+            elif "shape" in p:
+                rep.error(pw, "`shape` belongs to the `shape` setting only")
+            if sid == "passing":
+                if p.get("legacyStyle") not in ("COMBINATION", "DRIBBLING"):
+                    rep.error(pw, "a passing step needs `legacyStyle` COMBINATION or DRIBBLING")
+            elif "legacyStyle" in p:
+                rep.error(pw, "`legacyStyle` belongs to the `passing` setting only")
+            ins = p.get("instruction")
+            if ins is not None:
+                if ins not in TACTIC_INSTRUCTIONS:
+                    rep.error(pw, f"unknown instruction `{ins}`")
+                elif ins in instructions:
+                    rep.error(pw, f"instruction `{ins}` already maps to `{instructions[ins]}`")
+                instructions[ins] = ref
+                if is_default:
+                    rep.error(pw, "an instruction cannot map to a default step (it would change nothing)")
+            inst = p.get("instant")
+            neutral = True
+            if not isinstance(inst, dict):
+                rep.error(pw, "needs an `instant` block")
+            else:
+                neutral = factors(inst, f"{pw}.instant")
+                v = inst.get("variance")
+                if not is_num(v) or not -0.1 <= v <= 0.15:
+                    rep.error(f"{pw}.instant", "`variance` must be a number -0.1..0.15")
+                elif v != 0:
+                    neutral = False
+                cond = inst.get("conditions", {})
+                if not isinstance(cond, dict):
+                    rep.error(f"{pw}.instant", "`conditions` must be an object")
+                    cond = {}
+                for c, f in cond.items():
+                    if c not in TACTIC_CONDITIONS:
+                        rep.error(f"{pw}.instant.conditions", f"unknown condition `{c}` {TACTIC_CONDITIONS}")
+                    if not factors(f, f"{pw}.instant.conditions.{c}", ()):
+                        neutral = False
+            ecs = p.get("ecs")
+            if not isinstance(ecs, dict):
+                rep.error(pw, "needs an `ecs` block")
+            else:
+                for k in ecs:
+                    if k not in ("knobs", "plans"):
+                        rep.error(f"{pw}.ecs", f"unknown field `{k}`")
+                kn = ecs.get("knobs")
+                if not isinstance(kn, dict):
+                    rep.error(f"{pw}.ecs", "`knobs` must be an object")
+                    kn = {}
+                for k, v in kn.items():
+                    if k not in knobs:
+                        rep.error(f"{pw}.ecs.knobs", f"unknown knob `{k}`")
+                    if not is_num(v) or v == 0:
+                        rep.error(f"{pw}.ecs.knobs", f"`{k}` must be a non-zero number (a delta)")
+                    else:
+                        neutral = False
+                pl = ecs.get("plans")
+                if pl is not None:
+                    if not isinstance(pl, list) or any(x not in TACTIC_ECS_PLANS for x in pl):
+                        rep.error(f"{pw}.ecs", f"`plans` must list known plans {TACTIC_ECS_PLANS}")
+                    neutral = False
+            if is_default and not neutral:
+                rep.error(pw, "a default step must be neutral (today's behaviour: multipliers 1, variance 0, no knob)")
+            if not is_default and neutral and "note" not in p:
+                rep.error(pw, "a step that is not the default must change something (or say in `note` where its "
+                              "effect lives)")
+    for need in ("shape", "passing"):
+        if need not in settings:
+            rep.error(where, f"the `{need}` setting is required")
+    for ins in TACTIC_INSTRUCTIONS:
+        if ins not in instructions:
+            rep.error(where, f"instruction `{ins}` maps to no step (saved orders could not replay)")
+
+    seen = set()
+    for i, n in enumerate(data.get("placeNotes") or []):
+        w = f"{where}.placeNotes[{i}]"
+        if not isinstance(n, dict) or not isinstance(n.get("id"), str):
+            rep.error(w, "a place note needs an `id`")
+            continue
+        w = f"{w} `{n['id']}`"
+        for k in n:
+            if k not in ("id", "positions", "labelKey", "doesKey", "source", "ecs"):
+                rep.error(w, f"unknown field `{k}`")
+        if n["id"] in seen:
+            rep.error(w, "duplicate place note")
+        seen.add(n["id"])
+        pos = n.get("positions")
+        if not isinstance(pos, list) or not pos or any(x not in TACTIC_POSITIONS for x in pos):
+            rep.error(w, f"`positions` must list positions of {TACTIC_POSITIONS}")
+        text_key(n.get("labelKey"), w, "labelKey")
+        text_key(n.get("doesKey"), w, "doesKey")
+        source(n.get("source"), w)
+        kn = n["ecs"].get("knobs") if isinstance(n.get("ecs"), dict) else None
+        if not isinstance(kn, dict) or not kn:
+            rep.error(w, "needs `ecs.knobs` with at least one knob")
+        else:
+            for k, v in kn.items():
+                if k not in knobs or not is_num(v) or v == 0:
+                    rep.error(f"{w}.ecs.knobs", f"`{k}`: a known knob with a non-zero delta")
+
+    cids = set()
+    for i, c in enumerate(data.get("counters") or []):
+        w = f"{where}.counters[{i}]"
+        if not isinstance(c, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in c:
+            if k not in ("id", "side", "opponent", "attack", "defence", "source"):
+                rep.error(w, f"unknown field `{k}`")
+        if not isinstance(c.get("id"), str) or c["id"] in cids:
+            rep.error(w, "a counter needs a unique `id`")
+        cids.add(c.get("id"))
+        for k in ("side", "opponent"):
+            if c.get(k) not in steps:
+                rep.error(w, f"`{k}` `{c.get(k)}` is not a `setting:step` of the catalogue")
+        if factors({k: c.get(k) for k in ("attack", "defence")}, w, ()):
+            rep.error(w, "a counter must change attack or defence")
+        source(c.get("source"), w)
+        if c.get("side") in defaults and c.get("opponent") in defaults:
+            rep.error(w, "a counter between two default steps would change today's game")
+
+
 def check_engine_brains(data, where: str, rep: Report):
     """B-06H (docs/design/MATCH_AI_HYBRID.md 3.1, 4): engine/brains.json, the phase parameter sets and the brain
     profiles of the match AI: known phases, knobs, roles, plans and utility keys, numbers in range, and every slot line
@@ -2265,6 +2529,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
+                continue
+            if parts[0] == "tactics":
+                if f == "tactics/options.json":
+                    check_tactics_options(data, where, rep, root)
+                else:
+                    rep.error(where, "unknown tactics file (options.json)")
                 continue
             if parts[0] == "engine":
                 if f == "engine/ticks.json":
