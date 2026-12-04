@@ -37,3 +37,8 @@ Victoria United, Strathmore, Johnstone Wanderers, Orion, Fair City Athletic (Nor
 1. Scottish Football Historical Archive pages (sfha.org.uk) if the certificate is ever fixed: Rosebery/Glasgow/other cups finals.
 2. Rosebery Charity Cup finals 1882-88 and 1898-1900 from londonhearts (`scores/str/rose.html`, read to 1892 only; page cut off).
 3. Scottish Midland League 1893-96 and Alliance 1894-97 from the Scottish Football Historical Archive original pages or British Newspaper Archive transcriptions.
+
+## Fold (R-455, 2026-12-03)
+- `incoming/R-455/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
