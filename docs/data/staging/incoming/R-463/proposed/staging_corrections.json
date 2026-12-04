@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "person",
+    "id": "tom-brandon-1867",
+    "field": "born",
+    "old": "1867-10-04",
+    "new": "1867-10-03",
+    "sources": ["https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"],
+    "notes": "R-463: the article prints 'William Thomas Brandon (3 October 1867 - 24 November 1941)'; club path (Blackburn Rovers 1889-91 and 1893-1900) matches the staged record. The staged duplicate tom-brandon-1869 (Wikidata birth 1869-02-26, same article, Blackburn 1893-1900) is left for the dedupe list.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "harry-edwards-1870",
+    "field": "born",
+    "old": "1870-01-01",
+    "new": "1872-09-26",
+    "sources": ["https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"],
+    "notes": "R-463: the article prints Henry Roby Edwards, born 26 September 1872, Birmingham; club path (Leicester Fosse 1893-94, Derby County 1894-95) matches the staged record, which carried the Wikidata year 1870. Id keeps its suffix.",
+    "applied": false
+  }
+]
