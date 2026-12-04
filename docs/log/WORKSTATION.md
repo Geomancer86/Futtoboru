@@ -1109,3 +1109,4 @@
 - 2026-12-04 · MERGE (research) · R-497 @ 89031b84 · 677 crowds + 47 dates (Second Division 1893-97); 3 dates corrected by two agreeing sources; validate.py 0 errors, pytest 28 passed; branch deleted (D49). CLAIM R-500 truncated pages.
 - 2026-12-04 · MERGE (research) · R-500 @ 96bb2967 · no data (site pages end early); branch deleted (D49). Pack A free sources for results/crowds near ceiling too; next Pack A slot held pending a new lead.
 - 2026-12-04 · MERGE (research) · R-499 @ 598770a2 · 73 Scottish players 1893-98; branch deleted (D49). No lanes running: 1888-98 free sources at ceiling; awaiting producer call on Pack B (1898-1905).
+- 2026-12-04 · DECISION · D57 amended (producer, 'keep going as recommended'): research opens Pack B (1898-1905), start season 1898-99. CLAIM R-501 Pack B reference data + pack-ready, R-502 season/history 1898-1901, R-503 1898-99 start squads.
