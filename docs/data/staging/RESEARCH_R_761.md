@@ -22,3 +22,8 @@ Staged countries with no body: Scotland/Wales/Ireland are in R-730; none of the 
 
 ## Next ideas
 1. FIFA statutes and congress dates 1906-1914 from a free primary text (FIFA history pages, archive.org). 2. IFAB 1913 FIFA seat (Wikipedia IFAB, already R-730 sources). 3. Scottish/Welsh/Irish FIFA join/leave dates (SFA, FAW, IFA pages).
+
+## Fold (R-761, 2026-12-04)
+- `incoming/R-761/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/bodies_R-761.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
