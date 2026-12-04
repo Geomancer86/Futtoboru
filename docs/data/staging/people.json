@@ -1116,12 +1116,13 @@
     "id": "jack-eccles-1865",
     "firstName": "Jack",
     "lastName": "Eccles",
-    "born": "1869",
+    "born": "1869-03-31",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/Jack_Eccles"
+      "https://en.wikipedia.org/wiki/Jack_Eccles",
+      "https://www.wikidata.org/wiki/Q6112280"
     ],
     "notes": "Named on the season page; no birth year found, estimated. | R-01b: Wikipedia disambiguation entry: Jack Eccles (1869-1932), English footballer with Stoke; no article text read, club years not checked. id year is a placeholder."
   },
@@ -15271,12 +15272,13 @@
     "id": "john-gillespie-1865-2",
     "firstName": "John",
     "lastName": "Gillespie",
-    "born": "1865",
+    "born": "1872-01-19",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189302041.html",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://www.wikidata.org/wiki/Q19885293"
     ],
     "notes": "R-26: named in a Hearts match page line-up (queens-park, 1892-93); full name as printed, no birth source found (1865 placeholder). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Queen's Park."
   },
@@ -16625,7 +16627,7 @@
     "id": "harry-thickett-1865",
     "firstName": "Harry",
     "lastName": "Thickett",
-    "born": "1872",
+    "born": "1873-03-28",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -16755,18 +16757,6 @@
       "https://www.lfchistory.net/games/4473"
     ],
     "notes": "Rotherham Town, outside left in the Championship Match 2 Apr 1893. No birth year in the source; 1865 placeholder."
-  },
-  {
-    "id": "adrian-capes-1865",
-    "firstName": "Adrian",
-    "lastName": "Capes",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf"
-    ],
-    "notes": "Burton Wanderers forward in the Rest of the League XI, 2 Apr 1893 (scored). No birth year in the source; 1865 placeholder."
   },
   {
     "id": "walter-langton-1865",
@@ -36226,9 +36216,11 @@
       "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)",
       "https://londonhearts.com/scores/games/189408291.html",
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season",
+      "https://www.wikidata.org/wiki/Q450103"
     ],
-    "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865. Merged duplicate willie-maxwell-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 2 Apr 1898 v England (Celtic Park) for Stoke. Merged duplicate billy-maxwell-1865. R-86: name as printed on the 1905-06 page for this club (bristol-city); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong)."
+    "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865. Merged duplicate willie-maxwell-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 2 Apr 1898 v England (Celtic Park) for Stoke. Merged duplicate billy-maxwell-1865. R-86: name as printed on the 1905-06 page for this club (bristol-city); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong). Merged duplicate william-maxwell-dundee-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1893-94."
   },
   {
     "id": "edward-proctor-1865",
@@ -453931,18 +453923,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1893-94."
   },
   {
-    "id": "william-maxwell-dundee-1865",
-    "firstName": "William",
-    "lastName": "Maxwell",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1893-94."
-  },
-  {
     "id": "bill-mckie-dundee-1865",
     "firstName": "Bill",
     "lastName": "McKie",
@@ -453958,11 +453938,12 @@
     "id": "george-mcnaughton-dundee-1865",
     "firstName": "George",
     "lastName": "McNaughton",
-    "born": "1865",
+    "born": "1872-01-11",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season",
+      "https://www.wikidata.org/wiki/Q55422909"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1893-94."
   },
@@ -453994,11 +453975,12 @@
     "id": "archie-brash-st-mirren-1865",
     "firstName": "Archie",
     "lastName": "Brash",
-    "born": "1865",
+    "born": "1873-01-18",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://cairterscorner.com/2022/04/26/1893-94/"
+      "https://cairterscorner.com/2022/04/26/1893-94/",
+      "https://www.wikidata.org/wiki/Q4786628"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://cairterscorner.com/2022/04/26/1893-94/ (name as printed, nickname forms kept). Seen in: st-mirren 1893-94."
   },
@@ -456218,9 +456200,11 @@
       "https://en.wikipedia.org/wiki/Adrian_Capes",
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Port_Vale_F.C._season",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_Burslem_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Stoke_F.C._season",
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
+      "https://www.wikidata.org/wiki/Q4684920"
     ],
-    "notes": "R-503: Wikidata P54 span (full statement, club list holds burton-swifts) covering 1898-99; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default. Merged duplicate adrian-capes-1865-2. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate adrian-capes-1865-3. R-86: name as printed on the 1905-06 page for this club (stoke); birth not given, placeholder 1865; nationality from the page flag."
+    "notes": "R-503: Wikidata P54 span (full statement, club list holds burton-swifts) covering 1898-99; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default. Merged duplicate adrian-capes-1865-2. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate adrian-capes-1865-3. R-86: name as printed on the 1905-06 page for this club (stoke); birth not given, placeholder 1865; nationality from the page flag. Merged duplicate adrian-capes-1865. Burton Wanderers forward in the Rest of the League XI, 2 Apr 1893 (scored). No birth year in the source; 1865 placeholder."
   },
   {
     "id": "george-warren-1880",

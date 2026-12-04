@@ -18522,5 +18522,27 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1905-08-04 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "adrian-capes-1873",
+    "drop": "adrian-capes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
+      "https://www.wikidata.org/wiki/Q4684920"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1873-04-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "william-maxwell-1865-2",
+    "drop": "william-maxwell-dundee-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season",
+      "https://www.wikidata.org/wiki/Q450103"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1876-09-21 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
