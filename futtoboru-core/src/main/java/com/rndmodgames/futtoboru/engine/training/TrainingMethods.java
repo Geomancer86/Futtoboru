@@ -101,7 +101,9 @@ public final class TrainingMethods {
         m.put(ROADS, List.of(
                 new Method("walks", ROADS, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
                 new Method("long-walks", ROADS, 1880, 0, 0, 0, -0.3, 1.3, 1.15, 1.1, 1, 6),
-                new Method("runs", ROADS, 1880, 0, 0, 0.3, -0.5, 1.2, 1.25, 1.3, 1, 12)));
+                new Method("runs", ROADS, 1880, 0, 0, 0.3, -0.5, 1.2, 1.25, 1.3, 1, 12),
+                // TR-7a placeholders (D30, for the research review): the drill of the gymnasts, from the 1890s
+                new Method("swedish-drill", ROADS, 1891, 6, 0, 0.2, -0.3, 1.35, 1.3, 1.2, 1, 10)));
         m.put(BALL, List.of(
                 new Method("ball-little", BALL, 1880, 0, 0, 0, 0, 0.8, 0.7, 0.8, 1, 3),
                 new Method("ball-some", BALL, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
@@ -109,10 +111,14 @@ public final class TrainingMethods {
         m.put(BATHS, List.of(
                 new Method("baths-none", BATHS, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
                 new Method("brine-baths", BATHS, 1880, 12, 0.8, 0, 0.2, 1, 1, 1, 1, 6),
-                new Method("turkish-baths", BATHS, 1880, 36, 1.4, 0, 0.3, 1, 1, 1, 1, 14)));
+                new Method("turkish-baths", BATHS, 1880, 36, 1.4, 0, 0.3, 1, 1, 1, 1, 14),
+                // TR-7a placeholder (D30): the rubbing-down by a masseur
+                new Method("massage", BATHS, 1890, 20, 1.0, 0.1, 0.2, 1, 1, 1, 1, 8)));
         m.put(TABLE, List.of(
                 new Method("table-plain", TABLE, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
-                new Method("table-trainers", TABLE, 1880, 18, 0.5, 0, 0.2, 1, 1, 1, 1, 9)));
+                new Method("table-trainers", TABLE, 1880, 18, 0.5, 0, 0.2, 1, 1, 1, 1, 9),
+                // TR-7a placeholder (D30): the dietary rules of the 'scientific' trainer
+                new Method("scientific-diet", TABLE, 1893, 24, 0.8, 0.1, 0.2, 1.05, 1.05, 1, 1, 13)));
         m.put(DRINK, List.of(
                 new Method("drink-allowed", DRINK, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
                 new Method("temperance", DRINK, 1880, 0, 0.4, 0.1, -0.6, 1, 1, 1, 0.4, 6)));
@@ -136,7 +142,18 @@ public final class TrainingMethods {
         return null;
     }
 
-    /** @return the methods of that kind the era has in that year */
+    /** @return the methods of that kind that have reached this club by that year (TR-7a: later the further it is) */
+    public static List<Method> available(Club club, String kind, int year) {
+        List<Method> out = new ArrayList<>();
+        for (Method m : of(kind)) {
+            if (MethodArrivals.has(club, m, year)) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /** @return the methods of that kind the era has in that year (where they began; no district lag) */
     public static List<Method> available(String kind, int year) {
         List<Method> out = new ArrayList<>();
         for (Method m : of(kind)) {
@@ -161,13 +178,13 @@ public final class TrainingMethods {
     public static Method methodOf(Club club, String kind, int year) {
         ClubTraining t = club != null ? club.getTraining() : null;
         Method m = t != null ? byId(t.getRegime().get(kind)) : null;
-        return m != null && kind.equals(m.kind()) && year >= m.from() ? m : neutral(kind);
+        return m != null && kind.equals(m.kind()) && MethodArrivals.has(club, m, year) ? m : neutral(kind);
     }
 
     /** The secretary sets a method (its kind is the key); false when the era does not have it yet. */
     public static boolean set(Club club, String id, int year) {
         Method m = byId(id);
-        if (m == null || year < m.from()) {
+        if (m == null || !MethodArrivals.has(club, m, year)) {
             return false;
         }
         ClubTraining t = Training.of(club);
@@ -379,6 +396,15 @@ public final class TrainingMethods {
     /** TR-6a: as {@link #advise(SaveGame, Club, int, long)}, skipping {@code skip} kinds (the neutral method stays). */
     public static Map<String, String> advise(SaveGame game, Club club, int year, long purseWeeklyPence,
             java.util.Set<String> skip) {
+        return advise(game, club, year, purseWeeklyPence, skip, null);
+    }
+
+    /**
+     * TR-7a: as above for an AI club of {@code profile}, which takes a method up only {@link MethodArrivals#delay}
+     * years after it has reached the club (null: the player's advice, every open method counts).
+     */
+    public static Map<String, String> advise(SaveGame game, Club club, int year, long purseWeeklyPence,
+            java.util.Set<String> skip, String profile) {
         Map<String, String> out = new LinkedHashMap<>();
         boolean trainer = StaffRoles.trainerOf(game, club) != null;
         int men = squadSize(club);
@@ -387,9 +413,10 @@ public final class TrainingMethods {
             Method best = neutral(kind);
             if (trainer && !skip.contains(kind)) {
                 double bestValue = value(best);
-                for (Method m : available(kind, year)) {
+                for (Method m : available(club, kind, year)) {
                     long cost = (long) m.costPence() * men;
-                    if (m == best || !knows(game, club, m) || cost > left) {
+                    if (m == best || !knows(game, club, m) || cost > left
+                            || !MethodArrivals.adopted(club, m, year, profile)) {
                         continue;
                     }
                     double v = value(m);
@@ -415,7 +442,7 @@ public final class TrainingMethods {
         double balance = club.getClubBalance() != null ? club.getClubBalance().doubleValue() : 0;
         // FIX-AIDEBT3: a pound is 240 pence (it was reckoned at 100, a purse of 0.42 % of the balance)
         return advise(game, club, year, Math.max(0, Math.round(balance * PENCE_A_POUND * AI_PURSE_SHARE
-                * TrainingProfiles.purseTimes(profile))), TrainingProfiles.skipKinds(profile));
+                * TrainingProfiles.purseTimes(profile))), TrainingProfiles.skipKinds(profile), profile);
     }
 
     /** AI clubs: the regime is the trainer's advice within the purse (the player's own rules, D31). */
