@@ -108,6 +108,23 @@ public class FinancesScreenTable extends VisTable {
                 calculateMatchIncomeStats(club, Match.CUP_MATCH));
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
                 calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH));
+        // FIX-INCOME (playtest 4 Dec, bug 6): the rows add up to the total: tickets already sold for a home match
+        // still to come, and any match of another kind, were in the total but in no row
+        BigDecimal[] rest = aheadAndOther(club);
+        if (rest[1].signum() != 0) {
+            category(income, LanguageModLoader.getValue("finances_other_matches"));
+            amount(income, rest[1], null);
+            amount(income, "-", null);
+            amount(income, "-", null);
+            income.row();
+        }
+        if (rest[0].signum() != 0) {
+            category(income, LanguageModLoader.getValue("finances_tickets_ahead"));
+            amount(income, rest[0], null);
+            amount(income, "-", null);
+            amount(income, "-", null);
+            income.row();
+        }
         totalRow(income, LanguageModLoader.getValue("finances_total_match_income"),
                 calculateMatchDayIncome(club), null, 4);
         this.add(income).left().pad(gap).row();
@@ -721,6 +738,38 @@ public class FinancesScreenTable extends VisTable {
     /**
      * Calculate total match day income for current season
      */
+    /**
+     * FIX-INCOME: this season's match income the type rows leave out: [0] tickets sold for home matches still to come,
+     * [1] played matches of no league, cup or friendly type. With the rows they make {@link #calculateMatchDayIncome}.
+     */
+    BigDecimal[] aheadAndOther(Club club) {
+        BigDecimal ahead = BigDecimal.ZERO;
+        BigDecimal other = BigDecimal.ZERO;
+        List<MatchIncome> matchIncomes = club.getMatchIncomes();
+        if (matchIncomes == null) {
+            return new BigDecimal[] { ahead, other };
+        }
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        LocalDateTime now = currentGame.getGameDate();
+        for (MatchIncome income : matchIncomes) {
+            if (income.getMatchDate() == null || income.getMatchDate().isBefore(seasonStart)
+                    || income.getTicketRevenue() == null) {
+                continue;
+            }
+            if (now != null && income.getMatchDate().isAfter(now)) {
+                ahead = ahead.add(income.getTicketRevenue());
+                continue;
+            }
+            Integer type = income.getMatchType();
+            boolean typed = type != null && (type == Match.LEAGUE_MATCH || type == Match.CUP_MATCH
+                    || type == Match.FRIENDLY_MATCH);
+            if (!typed || income.getMatchId() == null) {
+                other = other.add(income.getTicketRevenue());
+            }
+        }
+        return new BigDecimal[] { ahead, other };
+    }
+
     private BigDecimal calculateMatchDayIncome(Club club) {
         BigDecimal total = BigDecimal.ZERO;
         List<MatchIncome> matchIncomes = club.getMatchIncomes();

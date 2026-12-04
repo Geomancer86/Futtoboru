@@ -139,6 +139,40 @@ class FinancesScreenLayoutTest extends BaseTest {
         return screen;
     }
 
+    private static com.rndmodgames.futtoboru.data.MatchIncome income(long id, int type, LocalDateTime at, String pounds) {
+        com.rndmodgames.futtoboru.data.MatchIncome i = new com.rndmodgames.futtoboru.data.MatchIncome();
+        i.setMatchId(id);
+        i.setMatchType(type);
+        i.setMatchDate(at);
+        i.setTicketRevenue(new BigDecimal(pounds));
+        i.setAttendance(1000);
+        return i;
+    }
+
+    /** FIX-INCOME (playtest 4 Dec, bug 6): tickets sold ahead for the next home match get their own row; rows add up. */
+    @Test
+    void theMatchDayRowsAddUpToTheTotal() {
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "125.32"));
+        club.getMatchIncomes().add(income(2L, com.rndmodgames.futtoboru.data.Match.FRIENDLY_MATCH,
+                LocalDateTime.of(1888, 9, 22, 15, 0), "10.13"));
+        club.getMatchIncomes().add(income(3L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 10, 13, 15, 0), "15.73")); // after the game date (6 Oct): sold ahead
+        Stage stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            BigDecimal[] rest = screen.aheadAndOther(club);
+            assertEquals(0, new BigDecimal("15.73").compareTo(rest[0]), "sold ahead");
+            assertEquals(0, BigDecimal.ZERO.compareTo(rest[1]), "nothing of another kind");
+            assertTrue(text(screen).contains(LanguageModLoader.getValue("finances_tickets_ahead")), "the row shows");
+            assertFalse(text(screen).contains(LanguageModLoader.getValue("finances_other_matches")),
+                    "no empty other row");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void theHeadLineReadsSoundWithStarsAndWhyAtTwoSizes() {
         for (float[] size : SIZES) {
