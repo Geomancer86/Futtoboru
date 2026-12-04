@@ -96,7 +96,20 @@ public final class EraSchedule {
 
     /** Puts one event in the schedule: in force on {@code date}, or pending (held out) when {@code date} is null. */
     public static void schedule(SaveGame game, String eventId, LocalDate date) {
+        if (isDated(eventId)) {
+            return; // W-08: an E event (a war) is never in the schedule
+        }
         game.getEraSchedule().put(eventId, date == null ? PENDING : date.toString());
+    }
+
+    /** W-08: true when the event is class E in the loaded era data (it happens on its day, never scheduled). */
+    public static boolean isDated(String eventId) {
+        for (com.rndmodgames.futtoboru.system.data.EraProfile.Event e : EraRules.loadedProfile().events()) {
+            if (e.id().equals(eventId)) {
+                return "E".equals(e.activation());
+            }
+        }
+        return false;
     }
 
     /** Writes one ledger line: {@code eventId} came into force on {@code date}, {@code how}. */

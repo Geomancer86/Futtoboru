@@ -200,7 +200,7 @@ SPECS = {
                   "requires": ("strs", False), "confidence": ("enum:era_confidence", True),
                   "sources": ("strs", True), "notes": ("str", False),
                   "activation": ("enum:era_activation", False), "earliest": ("any", False),
-                  "pressure": ("any", False), "coded": ("bool", False)},
+                  "pressure": ("any", False), "coded": ("bool", False), "affordability": ("str", False)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
