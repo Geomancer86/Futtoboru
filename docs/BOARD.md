@@ -25,6 +25,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-05: Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines | WORKSTATION | `ws/TAC-05` | 2026-12-04 |
 | TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
 | TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
+| SAVE-FIX-ECS (GAP-1.0d, fixture half): a fixture save from a world on ECS from the start (seeded bot career to mid-1889) in SaveFixturesLoadAllTests: loads, plays on, round-trips, its last snapshot replays; fix anything that fails | BOOK3PRO | `b3/SAVE-FIX-ECS` | 2026-12-04 |
+| VH-4b (vices audit, VH-4 rest): vices/health into form (drinker's wobble, return-from-illness dip) and the accounts (medical line, wages abed, fines as income), the 1889-90 influenza wave as an era epidemic; AI the same; no new lever (D57) | BOOK3PRO | `b3/VH-4b` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
