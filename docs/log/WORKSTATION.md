@@ -1140,3 +1140,4 @@
 - 2026-12-04 · MERGE · MC-03 @ 8a4a95a70 · per-country season calendars (inverted southern seasons, own rollover/founding as data); ScriptsLoader uses each edition's country Branch deleted (D49).
 - 2026-12-04 · CLAIM · SCO-1890 · D60 P2: Scotland 1890 - second league live: per-country rollover, callers wired by competition country, Scottish League 1890-91 + SFA, Scottish clubs
 - 2026-12-04 · CLAIM · MC-05 · D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league
+- 2026-12-04 · MERGE · ERA-94 @ 9a4e0b7fc · Pack A laws epoch: 1895 referee full control (sourced; brief said 1894), 1902 penalty area by match date, nets by match date, keeper own-half handling pinned; CAL-E 5/5; ecs-0.45 Branch deleted (D49).
