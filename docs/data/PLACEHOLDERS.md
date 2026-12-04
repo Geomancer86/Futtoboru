@@ -204,7 +204,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionManager.java` | 78, 80, 82, 84, 97, 99, 296, 906, 916 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/SecondDivision.java` | 39, 41, 45, 61 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/TestMatches.java` | 44, 51, 67, 427, 483 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/TestMatches.java` | 44, 51, 69, 581, 637 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 336, 395, 400, 564 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/InstantMatchEngine.java` | 44, 49, 75, 81 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/IntervalWords.java` | 29 |

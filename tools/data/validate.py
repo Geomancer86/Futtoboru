@@ -129,6 +129,9 @@ READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
 ERA_KINDS = {"rule", "equipment", "ball", "authority"}
 ERA_AUTHORITIES = {"ifab", "fa", "football-league", "press"}
+ERA_ACTIVATIONS = {"Q", "V", "T", "E", "S"}  # W-02, WORLD_SETTINGS section 2
+ERA_PRESSURES = {"injuries", "scoring", "crowd-safety", "solvency", "wages", "league-size", "discipline",
+                 "officiating-disputes", "time-wasting", "fixture-congestion", "competitiveness"}
 ERA_CONFIDENCE = {"verified", "unverified", "disputed", "placeholder"}  # placeholder: a gameplay step (D30)
 ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
@@ -166,7 +169,7 @@ BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBund
 # name>, map:<record spec name> (an object: id -> record), obj:<record spec name> (one nested object),
 # shares:<kind> (an object: id of that kind -> a share 0..1)
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
-         "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE,
+         "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
          "position": POSITIONS, "position_source": POSITION_SOURCES, "data_confidence": DATA_CONFIDENCE,
@@ -195,7 +198,9 @@ SPECS = {
                   "dateCertainty": ("enum:era_certainty", False), "scope": ("obj:era_scope", False),
                   "effects": ("list:era_effect", True), "message": ("obj:era_message", True),
                   "requires": ("strs", False), "confidence": ("enum:era_confidence", True),
-                  "sources": ("strs", True), "notes": ("str", False)},
+                  "sources": ("strs", True), "notes": ("str", False),
+                  "activation": ("enum:era_activation", False), "earliest": ("any", False),
+                  "pressure": ("any", False), "coded": ("bool", False)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
@@ -1918,6 +1923,16 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                     rep.error(f"{ew}.sources[{j}]", "expected an http(s) link")
             if isinstance(ev.get("sources"), list) and not ev["sources"]:
                 rep.error(ew, "needs at least one source")
+            # W-02 activation fields
+            act = ev.get("activation", "E")
+            if "earliest" in ev and ev["earliest"] is not None and parse_date(ev["earliest"]) is None:
+                rep.error(f"{ew}.earliest", "must be null or a calendar date yyyy-mm-dd")
+            if "pressure" in ev and ev["pressure"] is not None and ev["pressure"] not in ERA_PRESSURES:
+                rep.error(f"{ew}.pressure", f"unknown pressure word `{ev['pressure']}` (allowed: {', '.join(sorted(ERA_PRESSURES))})")
+            if act == "T" and ev.get("earliest") is None:
+                rep.error(ew, "a technology (T) event needs `earliest`")
+            if act == "V" and ev.get("coded") is True and not ev.get("pressure"):
+                rep.error(ew, "a coded votable (V) event needs a `pressure`")
             for r in ev.get("requires") or []:
                 pending_requires.append((ew, eid, r))
             # effects
