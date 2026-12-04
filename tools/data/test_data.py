@@ -1302,3 +1302,49 @@ def test_training_tuning_must_cover_the_first_and_last_seasons(pack):
         d[0]["to"] = 1889
     edit(_training_tuning(pack), early_end)
     assert "no value after season 1889" in errors(pack)
+
+
+# GRD-01 (D61 F4): a ground through time
+def _ground(pack, fn):
+    edit(pack / "core" / "grounds.json", lambda d: fn(d[0]))
+    return errors(pack)
+
+
+def test_ground_history_valid_and_optional(pack):
+    assert errors(pack) == ""  # no history anywhere in the shipped grounds loads unchanged
+    ok = _ground(pack, lambda g: g.update({
+        "capacityHistory": [{"from": 1890, "capacity": 15000, "confidence": "placeholder"},
+                            {"from": 1895, "capacity": 20000, "confidence": "high", "sources": ["https://example.org/x"]}],
+        "works": [{"date": "1892-05", "kind": "stand", "places": 4000, "confidence": "placeholder"}],
+        "recordGate": {"date": "1893-03-04", "attendance": 18000, "confidence": "placeholder"},
+        "closed": {"date": "1920", "successor": "kennington-oval", "confidence": "placeholder"}}))
+    assert ok == ""
+
+
+def test_ground_history_capacity_rules(pack):
+    out = _ground(pack, lambda g: g.update({"capacityHistory": [
+        {"from": 1895, "capacity": 20000, "confidence": "placeholder"},
+        {"from": 1890, "capacity": 0, "confidence": "high"}]}))
+    assert "is not after the entry before" in out
+    assert "must be more than 0" in out
+    assert "needs a source, or confidence `placeholder`" in out
+
+
+def test_ground_history_dates_and_successor(pack):
+    out = _ground(pack, lambda g: g.update({
+        "works": [{"date": "1899", "confidence": "placeholder"}, {"date": "1892-05", "confidence": "placeholder"},
+                  {"date": "1870", "confidence": "placeholder"}],
+        "closed": {"date": "1890", "successor": "wembley", "confidence": "placeholder"}}))
+    assert "is before the work before it" in out
+    assert "is before the ground opened (1875)" in out
+    assert "is before the works or record gate" in out
+    assert "unknown ground `wembley`" in out
+    out = _ground(pack, lambda g: g.update({"closed": {"date": "1920", "successor": g["id"],
+                                                        "confidence": "placeholder"}}))
+    assert "can't succeed itself" in out
+
+
+def test_ground_history_unknown_field_and_missing_confidence(pack):
+    out = _ground(pack, lambda g: g.update({"recordGate": {"date": "1888", "attendance": 5, "attendence": 5}}))
+    assert "unknown field `attendence`" in out
+    assert "missing field `confidence`" in out

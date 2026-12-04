@@ -289,7 +289,18 @@ public class GameData {
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
-                "sources", "strs!", "notes", "str");
+                "sources", "strs!", "notes", "str",
+                // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
+                "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
+                "closed", "obj:ground_closed");
+        spec("ground_capacity", "from", "int!", "capacity", "int!", "confidence", "enum:data_confidence!", "sources",
+                "strs", "notes", "str");
+        spec("ground_work", "date", "date!", "kind", "str", "name", "str", "places", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs", "notes", "str");
+        spec("ground_record", "date", "date!", "attendance", "int!", "confidence", "enum:data_confidence!", "sources",
+                "strs", "notes", "str");
+        spec("ground_closed", "date", "date!", "successor", "ref:ground", "confidence", "enum:data_confidence!",
+                "sources", "strs", "notes", "str");
         spec("person", "id", "str!", "firstName", "str!", "lastName", "str!", "born", "date!", "country",
                 "ref:country!", "confidence", "enum:confidence!", "sources", "strs!", "notes", "str",
                 "birthArea", "ref:area", "nicknames", "list:nickname", "knownAs", "str",
@@ -1813,6 +1824,15 @@ public class GameData {
             }
             break;
         }
+        case "ground_capacity":
+        case "ground_work":
+        case "ground_record":
+        case "ground_closed":
+            checkGroundFact(v, specName, where);
+            break;
+        case "ground":
+            checkGroundHistory(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -1827,6 +1847,80 @@ public class GameData {
         }
         default:
             break;
+        }
+    }
+
+    /** GRD-01: a history fact needs a source or the `placeholder` confidence; numbers are above zero. */
+    private void checkGroundFact(JsonValue v, String specName, String where) {
+        JsonValue src = v.get("sources");
+        boolean sourced = src != null && src.isArray() && src.size > 0;
+        if (!sourced && !"placeholder".equals(v.getString("confidence", null))) {
+            report.error(where, "needs a source, or confidence `placeholder` (D30)");
+        }
+        String[] keys = "ground_capacity".equals(specName) ? new String[] { "capacity" }
+                : "ground_record".equals(specName) ? new String[] { "attendance" }
+                : "ground_work".equals(specName) ? new String[] { "places" } : new String[0];
+        for (String k : keys) {
+            JsonValue n = v.get(k);
+            if (n != null && n.isLong() && n.asLong() <= 0) {
+                report.error(where + "." + k, "must be more than 0");
+            }
+        }
+    }
+
+    /** GRD-01: the dates and seasons of one ground's history run forwards; a successor is another ground. */
+    private void checkGroundHistory(JsonValue v, String where) {
+        JsonValue caps = v.get("capacityHistory");
+        long prev = Long.MIN_VALUE;
+        int i = 0;
+        for (JsonValue c = caps != null && caps.isArray() ? caps.child : null; c != null; c = c.next, i++) {
+            JsonValue from = c.isObject() ? c.get("from") : null;
+            if (from != null && from.isLong()) {
+                if (from.asLong() <= prev) {
+                    report.error(where + ".capacityHistory[" + i + "].from",
+                            from.asLong() + " is not after the entry before (seasons must be in order)");
+                }
+                prev = from.asLong();
+            }
+        }
+        long opened = v.has("opened") && v.get("opened").isLong() ? v.get("opened").asLong() : Long.MIN_VALUE;
+        String last = null;
+        JsonValue works = v.get("works");
+        i = 0;
+        for (JsonValue w = works != null && works.isArray() ? works.child : null; w != null; w = w.next, i++) {
+            String d = w.isObject() ? w.getString("date", null) : null;
+            if (d == null || !DATE_RE.matcher(d).matches()) {
+                continue;
+            }
+            if (last != null && d.compareTo(last) < 0) {
+                report.error(where + ".works[" + i + "].date", "`" + d + "` is before the work before it (`" + last + "`)");
+            }
+            last = last == null || d.compareTo(last) > 0 ? d : last;
+            if (opened != Long.MIN_VALUE && Long.parseLong(d.substring(0, 4)) < opened) {
+                report.error(where + ".works[" + i + "].date", "`" + d + "` is before the ground opened (" + opened + ")");
+            }
+        }
+        JsonValue gate = v.get("recordGate");
+        String gateDate = gate != null && gate.isObject() ? gate.getString("date", null) : null;
+        if (gateDate != null && DATE_RE.matcher(gateDate).matches()) {
+            last = last == null || gateDate.compareTo(last) > 0 ? gateDate : last;
+            if (opened != Long.MIN_VALUE && Long.parseLong(gateDate.substring(0, 4)) < opened) {
+                report.error(where + ".recordGate.date", "`" + gateDate + "` is before the ground opened (" + opened + ")");
+            }
+        }
+        JsonValue closed = v.get("closed");
+        String closedDate = closed != null && closed.isObject() ? closed.getString("date", null) : null;
+        if (closedDate != null && DATE_RE.matcher(closedDate).matches()) {
+            if (last != null && closedDate.substring(0, 4).compareTo(last.substring(0, 4)) < 0) {
+                report.error(where + ".closed.date", "`" + closedDate + "` is before the works or record gate (`" + last + "`)");
+            }
+            if (opened != Long.MIN_VALUE && Long.parseLong(closedDate.substring(0, 4)) < opened) {
+                report.error(where + ".closed.date", "`" + closedDate + "` is before the ground opened (" + opened + ")");
+            }
+            String id = v.getString("id", null);
+            if (id != null && id.equalsIgnoreCase(closed.getString("successor", ""))) {
+                report.error(where + ".closed.successor", "a ground can't succeed itself");
+            }
         }
     }
 

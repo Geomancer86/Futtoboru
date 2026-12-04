@@ -259,7 +259,19 @@ SPECS = {
     "ground": {"id": ("str", True), "name": ("str", True), "opened": ("int", False),
                "capacity": ("int", False), "value": ("num", False), "description": ("str", False),
                "landValue": ("num", False), "ownedByClub": ("bool", False), "annualRent": ("num", False),
-               "sources": ("strs", True), "notes": ("str", False)},
+               "sources": ("strs", True), "notes": ("str", False),
+               # GRD-01 (D61 F4): a ground through time (DATA_MODEL.md "Grounds through time"); all optional
+               "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
+               "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False)},
+    "ground_capacity": {"from": ("int", True), "capacity": ("int", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", False), "notes": ("str", False)},
+    "ground_work": {"date": ("date", True), "kind": ("str", False), "name": ("str", False), "places": ("int", False),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", False), "notes": ("str", False)},
+    "ground_record": {"date": ("date", True), "attendance": ("int", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", False), "notes": ("str", False)},
+    "ground_closed": {"date": ("date", True), "successor": ("ref:ground", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", False),
+                      "notes": ("str", False)},
     "person": {"id": ("str", True), "firstName": ("str", True), "lastName": ("str", True), "born": ("date", True),
                "country": ("ref:country", True), "confidence": ("enum:confidence", True), "sources": ("strs", True),
                "notes": ("str", False),
@@ -662,9 +674,70 @@ def check_link_sources(rec: dict, where: str, rep: Report):
         rep.error(f"{where}.sources", "empty (every institution and link needs a source)")
 
 
+GROUND_FACTS = {"ground_capacity": "capacity", "ground_work": "places", "ground_record": "attendance",
+                "ground_closed": None}
+
+
+def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):
+    """GRD-01: a ground history fact has a source, or the `placeholder` confidence (D30); its figure is above 0."""
+    src = rec.get("sources")
+    if not (isinstance(src, list) and any(isinstance(x, str) and x.strip() for x in src)) \
+            and rec.get("confidence") != "placeholder":
+        rep.error(where, "needs a source, or confidence `placeholder` (D30)")
+    key = GROUND_FACTS[spec_name]
+    if key and is_int(rec.get(key)) and rec[key] <= 0:
+        rep.error(f"{where}.{key}", "must be more than 0")
+
+
+def check_ground_history(rec: dict, where: str, rep: Report):
+    """GRD-01: seasons and dates of one ground run forwards (works in order, nothing before it opened, closure after
+    the works and the record gate); a successor is another ground (that it exists is the reference check)."""
+    prev = None
+    for i, c in enumerate(rec.get("capacityHistory") or []):
+        f = c.get("from") if isinstance(c, dict) else None
+        if is_int(f):
+            if prev is not None and f <= prev:
+                rep.error(f"{where}.capacityHistory[{i}].from", f"{f} is not after the entry before (seasons must be in order)")
+            prev = f
+    opened = rec.get("opened") if is_int(rec.get("opened")) else None
+
+    def ok(d):
+        return isinstance(d, str) and DATE_RE.match(d)
+
+    last = None
+    for i, w in enumerate(rec.get("works") or []):
+        d = w.get("date") if isinstance(w, dict) else None
+        if not ok(d):
+            continue
+        if last is not None and d < last:
+            rep.error(f"{where}.works[{i}].date", f"`{d}` is before the work before it (`{last}`)")
+        last = max(last, d) if last else d
+        if opened is not None and int(d[:4]) < opened:
+            rep.error(f"{where}.works[{i}].date", f"`{d}` is before the ground opened ({opened})")
+    gate = rec.get("recordGate")
+    gd = gate.get("date") if isinstance(gate, dict) else None
+    if ok(gd):
+        last = gd if last is None or gd > last else last
+        if opened is not None and int(gd[:4]) < opened:
+            rep.error(f"{where}.recordGate.date", f"`{gd}` is before the ground opened ({opened})")
+    closed = rec.get("closed")
+    cd = closed.get("date") if isinstance(closed, dict) else None
+    if ok(cd):
+        if last is not None and cd[:4] < last[:4]:
+            rep.error(f"{where}.closed.date", f"`{cd}` is before the works or record gate (`{last}`)")
+        if opened is not None and int(cd[:4]) < opened:
+            rep.error(f"{where}.closed.date", f"`{cd}` is before the ground opened ({opened})")
+        if isinstance(rec.get("id"), str) and rec["id"].lower() == str(closed.get("successor", "")).lower():
+            rep.error(f"{where}.closed.successor", "a ground can't succeed itself")
+
+
 def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
     """P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in GameData)."""
-    if spec_name == "day_rule":
+    if spec_name in GROUND_FACTS:
+        check_ground_fact(rec, spec_name, where, rep)
+    elif spec_name == "ground":
+        check_ground_history(rec, where, rep)
+    elif spec_name == "day_rule":
         anchors = [k for k in ("onOrAfter", "onOrBefore") if rec.get(k) is not None]
         if len(anchors) != 1:
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
