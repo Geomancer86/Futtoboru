@@ -24,3 +24,9 @@ R-534 left the page's long form out, so each pair has ONE staged id (nothing to 
 1. 443 placeholder men: Scottish clubs (154) need club season pages / londonhearts (Wikidata yields nil); lfchistory-only English men (Chelsea 14, Hull 16, Blackpool 19) need Wikipedia article reads under their full names (Wikidata labels often long form: Billy -> William).
 2. Variant-name pass: Wikidata label forms differ (Tom/Thomas Niblo, Dicky/Dickie Bond, Sid/Sidney Corfield, Jimmy/James McCormick, Dusty/Ernie Rhodes): needs a page printing both forms.
 3. Unresolved Jack Bell (Barnsley) and Dick-type Wikidata items with two birth statements (John Tait Robertson).
+
+## Fold (R-536, 2026-12-04)
+- `incoming/R-536/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

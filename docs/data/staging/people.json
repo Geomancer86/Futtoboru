@@ -2862,9 +2862,10 @@
       "https://en.wikipedia.org/wiki/Jack_Bell_(footballer,_born_1868)",
       "https://query.wikidata.org/",
       "https://www.lfchistory.net/games/4147",
-      "https://www.lfchistory.net/games/4128"
+      "https://www.lfchistory.net/games/4128",
+      "https://www.lfchistory.net/games/4277"
     ],
-    "notes": "John Watson Bell, born Dumbarton; Dumbarton 1888-93 (20 League goals in 1890-91), then Everton. The Wikipedia title says 1869 but the page gives 6 October 1868. Birth date from his own Wikipedia page. | R-11: Scotland caps in the 1888-92 Home Championship (2): 29 Mar 1890 v Ireland (4-1, Belfast); 2 Apr 1892 v England (1-4, Glasgow). Debut for Scotland on 29 Mar 1890. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (8): 4 Apr 1896 v England (Celtic Park) for Everton; 3 Apr 1897 v England (Crystal Palace) for Everton; 2 Apr 1898 v England (Celtic Park) for Everton; 18 Mar 1899 v Wales (Racecourse Ground) for Celtic; 25 Mar 1899 v Ireland (Celtic Park) for Celtic; 8 Apr 1899 v England (Villa Park) for Celtic; 3 Feb 1900 v Wales (Pittodrie) for Celtic; 7 Apr 1900 v England (Celtic Park) for Celtic. Merged duplicate jack-bell-1869. R-409: Wikidata P54 span everton 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Bell_(footballer,_born_1868)). Merged duplicate jack-bell-everton-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "John Watson Bell, born Dumbarton; Dumbarton 1888-93 (20 League goals in 1890-91), then Everton. The Wikipedia title says 1869 but the page gives 6 October 1868. Birth date from his own Wikipedia page. | R-11: Scotland caps in the 1888-92 Home Championship (2): 29 Mar 1890 v Ireland (4-1, Belfast); 2 Apr 1892 v England (1-4, Glasgow). Debut for Scotland on 29 Mar 1890. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (8): 4 Apr 1896 v England (Celtic Park) for Everton; 3 Apr 1897 v England (Crystal Palace) for Everton; 2 Apr 1898 v England (Celtic Park) for Everton; 18 Mar 1899 v Wales (Racecourse Ground) for Celtic; 25 Mar 1899 v Ireland (Celtic Park) for Celtic; 8 Apr 1899 v England (Villa Park) for Celtic; 3 Feb 1900 v Wales (Pittodrie) for Celtic; 7 Apr 1900 v England (Celtic Park) for Celtic. Merged duplicate jack-bell-1869. R-409: Wikidata P54 span everton 1893-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jack_Bell_(footballer,_born_1868)). Merged duplicate jack-bell-everton-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate jack-bell-preston-north-end-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for preston-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "john-mcleod-1866",
@@ -47253,9 +47254,11 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=68",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
-      "http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html"
+      "http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html",
+      "https://www.lfchistory.net/games/4263",
+      "https://en.wikipedia.org/wiki/Matt_Reilly_(footballer)"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). R-61: capped for Ireland in the Home Championship 1892-93 to 1899-1900 (1): 17 Mar 1900 v England (Lansdowne Road). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (1): 22 Mar 1902 v England (Balmoral Showgrounds, Belfast). R-67: birth 1874-03-22 per http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html (Matthew Michael Reilly, born Donnybrook, Dublin)."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). R-61: capped for Ireland in the Home Championship 1892-93 to 1899-1900 (1): 17 Mar 1900 v England (Lansdowne Road). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (1): 22 Mar 1902 v England (Balmoral Showgrounds, Belfast). R-67: birth 1874-03-22 per http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html (Matthew Michael Reilly, born Donnybrook, Dublin). Merged duplicate matt-reilly-notts-county-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "harry-johnson-1876",
@@ -50139,15 +50142,16 @@
     "id": "jack-parkinson-1865-2",
     "firstName": "Jack",
     "lastName": "Parkinson",
-    "born": "1865",
+    "born": "1883-09-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=106",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=95",
-      "https://www.englandstats.com/matches.php?mid=107"
+      "https://www.englandstats.com/matches.php?mid=107",
+      "https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1883)"
     ],
     "notes": "R-70: 1899-1900 Liverpool squad table (First Division, 10th, 33 points; manager Tom Watson). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (jack-parkinson-1865). | R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Liverpool; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Liverpool."
   },
@@ -51691,9 +51695,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Albert_Jones_(footballer,_born_1883)"
+      "https://en.wikipedia.org/wiki/Albert_Jones_(footballer,_born_1883)",
+      "https://www.lfchistory.net/games/4263"
     ],
-    "notes": "R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (2): 27 Mar 1905 v England (Anfield, Liverpool) for Nottingham Forest; 19 Mar 1906 v England (Cardiff Arms Park, Cardiff) for Notts County. Birth: 1883-02-06 per https://en.wikipedia.org/wiki/Albert_Jones_(footballer,_born_1883)."
+    "notes": "R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (2): 27 Mar 1905 v England (Anfield, Liverpool) for Nottingham Forest; 19 Mar 1906 v England (Cardiff Arms Park, Cardiff) for Notts County. Birth: 1883-02-06 per https://en.wikipedia.org/wiki/Albert_Jones_(footballer,_born_1883). Merged duplicate albert-jones-notts-county-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "albert-shepherd-1885",
@@ -53747,9 +53752,10 @@
       "https://www.wikidata.org/wiki/Q4799549",
       "https://en.wikipedia.org/wiki/Arthur_Lockett",
       "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
+      "https://www.lfchistory.net/games/4277"
     ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate arthur-lockett-1877. R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Stoke. Birth: 1877-03-11 per https://en.wikipedia.org/wiki/Arthur_Lockett. Merged duplicate arthur-lockett-1865-2. R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
+    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate arthur-lockett-1877. R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Stoke. Birth: 1877-03-11 per https://en.wikipedia.org/wiki/Arthur_Lockett. Merged duplicate arthur-lockett-1865-2. R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used. Merged duplicate arthur-lockett-preston-north-end-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for preston-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "mart-watkins-1865",
@@ -54188,19 +54194,6 @@
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "charlie-aston-1865",
-    "firstName": "Charlie",
-    "lastName": "Aston",
-    "born": "1875",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/Charlie_Aston"
-    ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
-  },
-  {
     "id": "bobby-templeton-1865-2",
     "firstName": "Bobby",
     "lastName": "Templeton",
@@ -54229,9 +54222,10 @@
       "https://www.londonhearts.com/scores/games/190910021.html",
       "https://www.londonhearts.com/scores/games/191009171.html",
       "https://www.londonhearts.com/scores/games/191109161.html",
-      "https://www.londonhearts.com/scores/games/191210261.html"
+      "https://www.londonhearts.com/scores/games/191210261.html",
+      "https://www.lfchistory.net/games/4246"
     ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate bobby-templeton-1865. R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: newcastle-united 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): robert-templeton-1865. Merged duplicate robert-templeton-1865. R-26: named in a Hearts match page line-up (clyde, 1892-93); full name as printed, no birth source found (1865 placeholder). | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (5): 3 May 1902 v England (Villa Park, Birmingham) for Aston Villa; 9 Mar 1903 v Wales (Cardiff Arms Park, Cardiff) for Newcastle United; 4 Apr 1903 v England (Bramall Lane, Sheffield) for Newcastle United; 9 Apr 1904 v England (Celtic Park, Glasgow) for Newcastle United; 6 Mar 1905 v Wales (Racecourse Ground, Wrexham) for Arsenal. | R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (6): 14 Mar 1908 v Ireland (Dalymount Park, Dublin) for Kilmarnock; 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Kilmarnock; 2 Apr 1910 v England (Hampden Park, Glasgow) for Kilmarnock; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Kilmarnock; 23 Mar 1912 v England (Hampden Park, Glasgow) for Kilmarnock; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Kilmarnock. Merged duplicate robert-templeton-1865-2. R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham). Merged duplicate robert-templeton-1865-3. R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham)."
+    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate bobby-templeton-1865. R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: newcastle-united 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): robert-templeton-1865. Merged duplicate robert-templeton-1865. R-26: named in a Hearts match page line-up (clyde, 1892-93); full name as printed, no birth source found (1865 placeholder). | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (5): 3 May 1902 v England (Villa Park, Birmingham) for Aston Villa; 9 Mar 1903 v Wales (Cardiff Arms Park, Cardiff) for Newcastle United; 4 Apr 1903 v England (Bramall Lane, Sheffield) for Newcastle United; 9 Apr 1904 v England (Celtic Park, Glasgow) for Newcastle United; 6 Mar 1905 v Wales (Racecourse Ground, Wrexham) for Arsenal. | R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (6): 14 Mar 1908 v Ireland (Dalymount Park, Dublin) for Kilmarnock; 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Kilmarnock; 2 Apr 1910 v England (Hampden Park, Glasgow) for Kilmarnock; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Kilmarnock; 23 Mar 1912 v England (Hampden Park, Glasgow) for Kilmarnock; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Kilmarnock. Merged duplicate robert-templeton-1865-2. R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham). Merged duplicate robert-templeton-1865-3. R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham). Merged duplicate bobby-templeton-royal-arsenal-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "chris-mann-1865",
@@ -56547,9 +56541,13 @@
       "https://en.wikipedia.org/wiki/Irvine_Thornley",
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=90",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=87"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=87",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season",
+      "https://www.lfchistory.net/games/4273"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester City. Clubs named in the cap sources: Manchester City. Birth from his Wikipedia page; identification by name, club and era."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester City. Clubs named in the cap sources: Manchester City. Birth from his Wikipedia page; identification by name, club and era. Merged duplicate irvine-thornley-1865. R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). Merged duplicate irvine-thornley-ardwick-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for ardwick in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "tadger-stewart-1865",
@@ -58988,21 +58986,6 @@
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
   {
-    "id": "irvine-thornley-1865",
-    "firstName": "Irvine",
-    "lastName": "Thornley",
-    "born": "1883-12-06",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Irvine_Thornley"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
-  },
-  {
     "id": "billy-lyon-1865",
     "firstName": "Billy",
     "lastName": "Lyon",
@@ -61187,19 +61170,6 @@
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1904-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "john-dick-1865",
-    "firstName": "John",
-    "lastName": "Dick",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
-      "https://www.londonhearts.com/scores/games/190610271.html"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth."
-  },
-  {
     "id": "jimmy-jackson-1865-2",
     "firstName": "Jimmy",
     "lastName": "Jackson",
@@ -61479,19 +61449,6 @@
       "https://www.lfchistory.net/games/4152"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
-  },
-  {
-    "id": "andy-davidson-1865",
-    "firstName": "Andy",
-    "lastName": "Davidson",
-    "born": "1878-02-24",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players",
-      "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "abraham-jones-1865",
@@ -78147,9 +78104,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/Charlie_Hewitt_(footballer)"
+      "https://en.wikipedia.org/wiki/Charlie_Hewitt_(footballer)",
+      "https://www.lfchistory.net/games/4275"
     ],
-    "notes": "R-89: name as printed on the 1907-08 page for this club (liverpool); birth not given, placeholder 1865; nationality not checked (England by default)."
+    "notes": "R-89: name as printed on the 1907-08 page for this club (liverpool); birth not given, placeholder 1865; nationality not checked (England by default). Merged duplicate charlie-hewitt-middlesbrough-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "sam-hignett-1865",
@@ -78211,9 +78169,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
       "https://www.wikidata.org/wiki/Q5337134",
-      "https://en.wikipedia.org/wiki/Edgar_Bluff"
+      "https://en.wikipedia.org/wiki/Edgar_Bluff",
+      "https://www.lfchistory.net/games/4283"
     ],
-    "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
+    "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default). Merged duplicate edgar-bluff-sheffield-united-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "alonzo-drake-1865",
@@ -78225,9 +78184,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
       "https://www.wikidata.org/wiki/Q4734551",
-      "https://en.wikipedia.org/wiki/Alonzo_Drake"
+      "https://en.wikipedia.org/wiki/Alonzo_Drake",
+      "https://www.lfchistory.net/games/4205"
     ],
-    "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
+    "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default). Merged duplicate alonzo-drake-sheffield-united-1865. R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "john-higgins-1865",
@@ -82788,9 +82748,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.londonhearts.com/scores/games/191011121.html",
-      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)",
+      "https://www.lfchistory.net/games/4280"
     ],
-    "notes": "R-88: named in a printed line-up of londonhearts.com match pages (hamilton-academical; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth."
+    "notes": "R-88: named in a printed line-up of londonhearts.com match pages (hamilton-academical; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. Merged duplicate william-black-everton-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "matthew-eglinton-1865",
@@ -84996,9 +84957,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/David_Willis_(English_footballer)"
+      "https://en.wikipedia.org/wiki/David_Willis_(English_footballer)",
+      "https://www.lfchistory.net/games/4269"
     ],
-    "notes": "R-92: named on 1911_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1911_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). Merged duplicate david-willis-sunderland-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "george-jobey-1865",
@@ -87437,9 +87399,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season",
       "https://www.wikidata.org/wiki/Q504527",
-      "https://en.wikipedia.org/wiki/Andy_Ducat"
+      "https://en.wikipedia.org/wiki/Andy_Ducat",
+      "https://www.lfchistory.net/games/4266"
     ],
-    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. Merged duplicate andy-ducat-royal-arsenal-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "andy-mclachlan-1865",
@@ -120829,14 +120792,17 @@
     "id": "john-dick-1877",
     "firstName": "John",
     "lastName": "Dick",
-    "born": "1877-01-29",
+    "born": "1876-01-29",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876)",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
+      "https://www.londonhearts.com/scores/games/190610271.html",
+      "https://www.lfchistory.net/games/4246"
     ],
-    "notes": "R-122: Scottish manager of Sparta Prague in the 1927 and 1930 Mitropa Cup finals; the Wikipedia article title says born 1876, Wikidata 1877-01-29 (Wikidata date used). Not proven to be the staged placeholder john-dick-1865. Birth from Wikidata (query.wikidata.org, exact en label) and the cited article. Born in Eaglesham (Wikidata)."
+    "notes": "R-122: Scottish manager of Sparta Prague in the 1927 and 1930 Mitropa Cup finals; the Wikipedia article title says born 1876, Wikidata 1877-01-29 (Wikidata date used). Not proven to be the staged placeholder john-dick-1865. Birth from Wikidata (query.wikidata.org, exact en label) and the cited article. Born in Eaglesham (Wikidata). Merged duplicate john-dick-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. Merged duplicate john-dick-royal-arsenal-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "robert-coppee-1895",
@@ -462764,9 +462730,10 @@
     "sources": [
       "https://www.lfchistory.net/games/4239",
       "https://en.wikipedia.org/wiki/Charlie_Aston",
-      "https://www.wikidata.org/wiki/Q5084459"
+      "https://www.wikidata.org/wiki/Q5084459",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season"
     ],
-    "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for burton-united in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for burton-united in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate charlie-aston-1865. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
     "id": "orlando-evans-burton-united-1865",
@@ -463585,11 +463552,12 @@
     "id": "alec-hellewell-barnsley-1865",
     "firstName": "Alec",
     "lastName": "Hellewell",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4228"
+      "https://www.lfchistory.net/games/4228",
+      "https://en.wikipedia.org/wiki/Alec_Hellewell"
     ],
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for barnsley in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -464103,11 +464071,12 @@
     "id": "billy-banner-chesterfield-town-1865",
     "firstName": "Billy",
     "lastName": "Banner",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4214"
+      "https://www.lfchistory.net/games/4214",
+      "https://en.wikipedia.org/wiki/Billy_Banner"
     ],
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for chesterfield-town in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -464766,21 +464735,6 @@
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "andrew-davidson-middlesbrough-1865",
-    "firstName": "Andrew",
-    "lastName": "Davidson",
-    "born": "1878-02-24",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4152",
-      "https://www.lfchistory.net/games/4167",
-      "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)",
-      "https://www.wikidata.org/wiki/Q4756765"
-    ],
-    "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "james-robertson-middlesbrough-1865",
     "firstName": "James",
     "lastName": "Robertson",
@@ -464842,20 +464796,6 @@
       "https://www.lfchistory.net/games/4121",
       "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
       "https://www.wikidata.org/wiki/Q20807304"
-    ],
-    "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "william-agnew-newcastle-united-1865",
-    "firstName": "William",
-    "lastName": "Agnew",
-    "born": "1879-12-16",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4153",
-      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)",
-      "https://www.wikidata.org/wiki/Q2577792"
     ],
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -465058,21 +464998,6 @@
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4156"
-    ],
-    "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "ernest-needham-sheffield-united-1865",
-    "firstName": "Ernest",
-    "lastName": "Needham",
-    "born": "1873-01-21",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4156",
-      "https://www.lfchistory.net/games/4123",
-      "https://en.wikipedia.org/wiki/Ernest_Needham",
-      "https://www.wikidata.org/wiki/Q3057106"
     ],
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467061,12 +466986,13 @@
     "id": "jimmy-moir-blackburn-rovers-1865",
     "firstName": "Jimmy",
     "lastName": "Moir",
-    "born": "1865",
+    "born": "1879-11-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4094",
-      "https://www.lfchistory.net/games/4195"
+      "https://www.lfchistory.net/games/4195",
+      "https://en.wikipedia.org/wiki/Jimmy_Moir_(footballer)"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for blackburn-rovers in 1900-01; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467317,12 +467243,13 @@
     "id": "tommy-mcdermott-everton-1865",
     "firstName": "Tommy",
     "lastName": "McDermott",
-    "born": "1865",
+    "born": "1878-01-12",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4184",
-      "https://www.lfchistory.net/games/4208"
+      "https://www.lfchistory.net/games/4208",
+      "https://en.wikipedia.org/wiki/Tommy_McDermott_(footballer,_born_1878)"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467502,12 +467429,13 @@
     "id": "billy-bradshaw-blackburn-rovers-1865",
     "firstName": "Billy",
     "lastName": "Bradshaw",
-    "born": "1865",
+    "born": "1884-04-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4195",
-      "https://www.lfchistory.net/games/4211"
+      "https://www.lfchistory.net/games/4211",
+      "https://en.wikipedia.org/wiki/Billy_Bradshaw_(footballer)"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for blackburn-rovers in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467515,12 +467443,13 @@
     "id": "george-smith-blackburn-rovers-1865",
     "firstName": "George",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1879-07-01",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4195",
-      "https://www.lfchistory.net/games/4211"
+      "https://www.lfchistory.net/games/4211",
+      "https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1879)"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for blackburn-rovers in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467613,11 +467542,12 @@
     "id": "ernie-rhodes-sunderland-1865",
     "firstName": "Ernie",
     "lastName": "Rhodes",
-    "born": "1865",
+    "born": "1888-10-06",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4199"
+      "https://www.lfchistory.net/games/4199",
+      "https://en.wikipedia.org/wiki/Ernie_Rhodes"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467686,12 +467616,13 @@
     "id": "samuel-aitken-middlesbrough-1865",
     "firstName": "Samuel",
     "lastName": "Aitken",
-    "born": "1865",
+    "born": "1878-05-19",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.lfchistory.net/games/4203",
-      "https://www.lfchistory.net/games/4209"
+      "https://www.lfchistory.net/games/4209",
+      "https://en.wikipedia.org/wiki/Samuel_Aitken"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -467806,26 +467737,15 @@
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "alonzo-drake-sheffield-united-1865",
-    "firstName": "Alonzo",
-    "lastName": "Drake",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4205"
-    ],
-    "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "andy-mccombie-newcastle-united-1865",
     "firstName": "Andy",
     "lastName": "McCombie",
-    "born": "1865",
+    "born": "1876-06-30",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4206"
+      "https://www.lfchistory.net/games/4206",
+      "https://en.wikipedia.org/wiki/Andy_McCombie"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -468573,14 +468493,18 @@
     "id": "andrew-davidson-1878",
     "firstName": "Andrew",
     "lastName": "Davidson",
-    "born": "1878",
+    "born": "1878-02-24",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q4756765",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players",
+      "https://www.lfchistory.net/games/4152",
+      "https://www.lfchistory.net/games/4167"
     ],
-    "notes": "R-524: Wikidata P54 full statement (club list holds middlesbrough) with span 1900-1906, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-524: Wikidata P54 full statement (club list holds middlesbrough) with span 1900-1906, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default. Merged duplicate andy-davidson-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate andrew-davidson-middlesbrough-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "joe-cassidy-1872-middlesbrough",
@@ -468630,9 +468554,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q20807635",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Alf_Gilson"
     ],
-    "notes": "R-524: Wikidata P54 full statement (club list holds bristol-city) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-524: Wikidata P54 full statement (club list holds bristol-city) with span 1903-1904, birth from Wikidata. Name as the Wikidata label prints it. Nationality unsourced: England used as the staged default. Merged duplicate alf-gilson-clapton-orient-1865. R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for clapton-orient in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "harry-digweed-1878",
@@ -469979,11 +469905,12 @@
     "id": "alan-haig-brown-clapton-orient-1865",
     "firstName": "Alan",
     "lastName": "Haig-Brown",
-    "born": "1865",
+    "born": "1877-09-06",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Alan_Haig-Brown_(footballer)"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for clapton-orient in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470000,18 +469927,6 @@
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "albert-jones-notts-county-1865",
-    "firstName": "Albert",
-    "lastName": "Jones",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4263"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "albert-pemble-stockport-county-1865",
     "firstName": "Albert",
     "lastName": "Pemble",
@@ -470022,18 +469937,6 @@
       "https://www.bounder.friardale.co.uk/Results/1905.htm"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for stockport-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "alf-gilson-clapton-orient-1865",
-    "firstName": "Alf",
-    "lastName": "Gilson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
-    ],
-    "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for clapton-orient in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "alf-wood-derby-county-1865",
@@ -470120,18 +470023,6 @@
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for glossop-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "andy-ducat-royal-arsenal-1865",
-    "firstName": "Andy",
-    "lastName": "Ducat",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4266"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "archie-hubbard-1883",
     "firstName": "Archie",
     "lastName": "Hubbard",
@@ -470160,11 +470051,12 @@
     "id": "arthur-griffiths-notts-county-1865",
     "firstName": "Arthur",
     "lastName": "Griffiths",
-    "born": "1865",
+    "born": "1879-03-16",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4276"
+      "https://www.lfchistory.net/games/4276",
+      "https://en.wikipedia.org/wiki/Arthur_Griffiths_(footballer,_born_1879)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470179,18 +470071,6 @@
       "https://www.lfchistory.net/games/4281"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for wolverhampton-wanderers in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "arthur-lockett-preston-north-end-1865",
-    "firstName": "Arthur",
-    "lastName": "Lockett",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4277"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for preston-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "arthur-waters-stockport-county-1865",
@@ -470353,11 +470233,12 @@
     "id": "billy-mccracken-newcastle-united-1865",
     "firstName": "Billy",
     "lastName": "McCracken",
-    "born": "1865",
+    "born": "1883-01-29",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4279"
+      "https://www.lfchistory.net/games/4279",
+      "https://en.wikipedia.org/wiki/Bill_McCracken"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470377,11 +470258,12 @@
     "id": "billy-scott-everton-1865",
     "firstName": "Billy",
     "lastName": "Scott",
-    "born": "1865",
+    "born": "1882-05-17",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4280"
+      "https://www.lfchistory.net/games/4280",
+      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470408,18 +470290,6 @@
       "https://www.lfchistory.net/games/4275"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "bobby-templeton-royal-arsenal-1865",
-    "firstName": "Bobby",
-    "lastName": "Templeton",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4246"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "charles-battles-burton-united-1865",
@@ -470508,18 +470378,6 @@
     "notes": "R-534: Wikidata Q5084465 full P54 statement lists burton-united with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate charlie-axcell-1865. R-86: name as printed on the 1906-07 page for this club (stoke); birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "charlie-hewitt-middlesbrough-1865",
-    "firstName": "Charlie",
-    "lastName": "Hewitt",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4275"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "chris-young-1886",
     "firstName": "Chris",
     "lastName": "Young",
@@ -470568,18 +470426,6 @@
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for glossop-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "david-willis-sunderland-1865",
-    "firstName": "David",
-    "lastName": "Willis",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4269"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "david-wilson-bradford-city-1884",
     "firstName": "David",
     "lastName": "Wilson",
@@ -470595,11 +470441,12 @@
     "id": "dick-hegarty-stockport-county-1865",
     "firstName": "Dick",
     "lastName": "Hegarty",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Dick_Hegarty"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for stockport-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470647,11 +470494,12 @@
     "id": "douglas-hardcastle-derby-county-1865",
     "firstName": "Douglas",
     "lastName": "Hardcastle",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4271"
+      "https://www.lfchistory.net/games/4271",
+      "https://en.wikipedia.org/wiki/Douglas_Hardcastle"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for derby-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470666,18 +470514,6 @@
       "https://www.lfchistory.net/games/4278"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for bury in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "edgar-bluff-sheffield-united-1865",
-    "firstName": "Edgar",
-    "lastName": "Bluff",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4283"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "edgar-chadwick-glossop-north-end-1869",
@@ -470746,11 +470582,12 @@
     "id": "edwin-bardsley-stockport-county-1865",
     "firstName": "Edwin",
     "lastName": "Bardsley",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Edwin_Bardsley"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for stockport-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470879,11 +470716,12 @@
     "id": "fred-lessons-nottingham-forest-1865",
     "firstName": "Fred",
     "lastName": "Lessons",
-    "born": "1865",
+    "born": "1883-08-30",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4274"
+      "https://www.lfchistory.net/games/4274",
+      "https://en.wikipedia.org/wiki/Fred_Lessons"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for nottingham-forest in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470915,11 +470753,12 @@
     "id": "fred-robinson-grimsby-town-1865",
     "firstName": "Fred",
     "lastName": "Robinson",
-    "born": "1865",
+    "born": "1881",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Fred_Robinson_(footballer,_born_1881)"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for grimsby-town in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -470965,11 +470804,12 @@
     "id": "fred-taylor-gainsborough-trinity-1865",
     "firstName": "Fred",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Fred_Taylor_(footballer,_born_1884)"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for gainsborough-trinity in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471097,11 +470937,12 @@
     "id": "george-padley-grimsby-town-1865",
     "firstName": "George",
     "lastName": "Padley",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/George_Padley"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for grimsby-town in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471281,11 +471122,12 @@
     "id": "harry-makepeace-everton-1865",
     "firstName": "Harry",
     "lastName": "Makepeace",
-    "born": "1865",
+    "born": "1881-08-22",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4251"
+      "https://www.lfchistory.net/games/4251",
+      "https://en.wikipedia.org/wiki/Harry_Makepeace"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471375,18 +471217,6 @@
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for bury in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "irvine-thornley-ardwick-1865",
-    "firstName": "Irvine",
-    "lastName": "Thornley",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4273"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for ardwick in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "jack-bell-barnsley-1865",
     "firstName": "Jack",
     "lastName": "Bell",
@@ -471397,18 +471227,6 @@
       "https://www.bounder.friardale.co.uk/Results/1905.htm"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for barnsley in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "jack-bell-preston-north-end-1865",
-    "firstName": "Jack",
-    "lastName": "Bell",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4277"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for preston-north-end in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "jack-butler-1877",
@@ -471510,11 +471328,12 @@
     "id": "james-bigden-royal-arsenal-1865",
     "firstName": "James",
     "lastName": "Bigden",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4266"
+      "https://www.lfchistory.net/games/4266",
+      "https://en.wikipedia.org/wiki/James_Bigden"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471630,11 +471449,12 @@
     "id": "james-raine-newcastle-united-1865",
     "firstName": "James",
     "lastName": "Raine",
-    "born": "1865",
+    "born": "1886-03-03",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4279"
+      "https://www.lfchistory.net/games/4279",
+      "https://en.wikipedia.org/wiki/James_Raine_(footballer)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471738,11 +471558,12 @@
     "id": "jimmy-sharp-royal-arsenal-1865",
     "firstName": "Jimmy",
     "lastName": "Sharp",
-    "born": "1865",
+    "born": "1880-10-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4266"
+      "https://www.lfchistory.net/games/4266",
+      "https://en.wikipedia.org/wiki/Jimmy_Sharp"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471860,18 +471681,6 @@
     "notes": "R-534: Wikidata Q6227819 full P54 statement lists glossop-north-end with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "john-dick-royal-arsenal-1865",
-    "firstName": "John",
-    "lastName": "Dick",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4246"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "john-dixon-gainsborough-trinity-1865",
     "firstName": "John",
     "lastName": "Dixon",
@@ -471911,11 +471720,12 @@
     "id": "john-westwood-gainsborough-trinity-1865",
     "firstName": "John",
     "lastName": "Westwood",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/John_Westwood_(footballer)"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for gainsborough-trinity in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -471983,11 +471793,12 @@
     "id": "joseph-schofield-stockport-county-1865",
     "firstName": "Joseph",
     "lastName": "Schofield",
-    "born": "1865",
+    "born": "1881",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1905.htm"
+      "https://www.bounder.friardale.co.uk/Results/1905.htm",
+      "https://en.wikipedia.org/wiki/Joseph_Schofield"
     ],
     "notes": "R-534: full name as printed in the line-up on https://www.bounder.friardale.co.uk/Results/1905.htm for stockport-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -472014,18 +471825,6 @@
       "https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/"
     ],
     "notes": "R-534: full name as printed in the line-up on https://theoszone.com/lineups/1905-06-chesterfield-town-v-clapton-orient-league-division-two/ for clapton-orient in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "matt-reilly-notts-county-1865",
-    "firstName": "Matt",
-    "lastName": "Reilly",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4263"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "miles-chadwick-blackburn-rovers-1865",
@@ -472297,11 +472096,12 @@
     "id": "ted-juggins-wolverhampton-wanderers-1865",
     "firstName": "Ted",
     "lastName": "Juggins",
-    "born": "1865",
+    "born": "1882-06-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4281"
+      "https://www.lfchistory.net/games/4281",
+      "https://en.wikipedia.org/wiki/Ted_Juggins"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for wolverhampton-wanderers in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -472357,11 +472157,12 @@
     "id": "thomas-mckenzie-sunderland-1865",
     "firstName": "Thomas",
     "lastName": "McKenzie",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4269"
+      "https://www.lfchistory.net/games/4269",
+      "https://en.wikipedia.org/wiki/Thomas_McKenzie_(footballer)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -472417,11 +472218,12 @@
     "id": "tom-wolstenholme-bolton-wanderers-1865",
     "firstName": "Tom",
     "lastName": "Wolstenholme",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4264"
+      "https://www.lfchistory.net/games/4264",
+      "https://en.wikipedia.org/wiki/Tom_Wolstenholme"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for bolton-wanderers in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
@@ -472573,37 +472375,29 @@
     "id": "william-agnew-middlesbrough-1865",
     "firstName": "William",
     "lastName": "Agnew",
-    "born": "1865",
+    "born": "1879-12-16",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4275"
+      "https://www.lfchistory.net/games/4275",
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)",
+      "https://www.lfchistory.net/games/4153",
+      "https://www.wikidata.org/wiki/Q2577792"
     ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate william-agnew-newcastle-united-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for newcastle-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "william-bartlett-sheffield-wednesday-1865",
     "firstName": "William",
     "lastName": "Bartlett",
-    "born": "1865",
+    "born": "1878-04-13",
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/4272"
+      "https://www.lfchistory.net/games/4272",
+      "https://en.wikipedia.org/wiki/William_Bartlett_(footballer)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-wednesday in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "william-black-everton-1865",
-    "firstName": "William",
-    "lastName": "Black",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4280"
-    ],
-    "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "william-bradshaw-burton-united-1882",

@@ -317,7 +317,7 @@
       "bert-lipsham-1865",
       "albert-talbot-lewis-sheffield-united-1865",
       "bernard-wilkinson-1878",
-      "ernest-needham-sheffield-united-1865",
+      "ernest-needham-1873",
       "herbert-winterhalder-sheffield-united-1865",
       "herbert-chapman-1878",
       "billy-wilkinson-sheffield-united-1865",
@@ -720,7 +720,7 @@
       "andrew-ramsay-1865-2",
       "david-smith-1865-3",
       "abraham-jones-1865",
-      "andrew-davidson-middlesbrough-1865",
+      "andrew-davidson-1878",
       "james-robertson-middlesbrough-1865",
       "bob-watson-middlesbrough-1865",
       "willie-macaulay-middlesbrough-1865",
@@ -738,7 +738,7 @@
     "players": [
       "matt-kingsley-1865",
       "tommy-davidson-newcastle-united-1865",
-      "william-agnew-newcastle-united-1865",
+      "william-agnew-middlesbrough-1865",
       "alex-caie-1865",
       "andrew-aitken-1865",
       "jack-carr-1865",
@@ -1007,7 +1007,7 @@
       "tommy-arkesden-1878",
       "harry-digweed-1878",
       "jack-sheffield-1879",
-      "charlie-aston-1865"
+      "charlie-aston-burton-united-1865"
     ],
     "notes": "R-524: men placed at burton-united in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16003818, https://www.wikidata.org/wiki/Q16030762, https://www.wikidata.org/wiki/Q22087144, https://www.wikidata.org/wiki/Q4786726, https://www.wikidata.org/wiki/Q5084459, https://www.wikidata.org/wiki/Q6244754, https://www.wikidata.org/wiki/Q7819183)"
   },

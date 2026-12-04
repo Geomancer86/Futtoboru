@@ -189628,5 +189628,556 @@
       "https://www.lfchistory.net/games/4278"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-ducat-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Ducat"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Arsenal F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-mccombie-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-06-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McCombie"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Newcastle United F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-gilson-clapton-orient-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-06-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Gilson"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Leyton Orient F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-haig-brown-clapton-orient-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-09-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Haig-Brown_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Leyton Orient F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alonzo-drake-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alonzo_Drake"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sheffield United F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-jones-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-02-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Jones_(footballer,_born_1883)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Notts County F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-scott-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-05-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Everton F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lockett-preston-north-end-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Preston North End F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-griffiths-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-03-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Griffiths_(footballer,_born_1879)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Notts County F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-mccracken-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-01-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_McCracken"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Newcastle United F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-bradshaw-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-04-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Bradshaw_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-willis-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-07-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Willis_(English_footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sunderland A.F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-hewitt-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-04-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Hewitt_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Middlesbrough F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Arsenal F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edwin-bardsley-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edwin_Bardsley"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Stockport County F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1883-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "douglas-hardcastle-derby-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Douglas_Hardcastle"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Derby County F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-robinson-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Robinson_(footballer,_born_1881)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Grimsby Town F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1881-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dick-hegarty-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Hegarty"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Stockport County F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1885-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edgar-bluff-sheffield-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-03-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Bluff"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sheffield United F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernie-rhodes-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-10-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Rhodes"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sunderland A.F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-lessons-nottingham-forest-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-08-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Lessons"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Nottingham Forest F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-padley-grimsby-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Padley"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Grimsby Town F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-smith-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-07-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1879)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-taylor-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Taylor_(footballer,_born_1884)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1884-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-makepeace-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-08-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Makepeace"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Everton F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-bigden-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bigden"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Arsenal F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1880-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-parkinson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-09-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1883)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Liverpool F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-parkinson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Parkinson_(footballer,_born_1883)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-raine-newcastle-united-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Raine_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Newcastle United F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-moir-blackburn-rovers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-11-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Moir_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Blackburn Rovers F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-sharp-royal-arsenal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-10-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Sharp"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Arsenal F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-schofield-stockport-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Schofield"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Stockport County F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1881-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matt-reilly-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-03-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Reilly_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Notts County F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-westwood-gainsborough-trinity-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Westwood_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Gainsborough Trinity F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1886-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "samuel-aitken-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-05-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Aitken"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Middlesbrough F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mckenzie-sunderland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_McKenzie_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sunderland A.F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1883-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-wolstenholme-bolton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Wolstenholme"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Bolton Wanderers F.C.) on his Wikipedia article; Wikidata label equals the staged name. Year only (Wikidata gives 1882-01-01).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-mcdermott-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-01-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_McDermott_(footballer,_born_1878)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Everton F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-juggins-wolverhampton-wanderers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-06-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Juggins"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Wolverhampton Wanderers F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-black-everton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-05-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Everton F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-agnew-middlesbrough-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-12-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Middlesbrough F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-bartlett-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Bartlett_(footballer)"
+    ],
+    "notes": "R-536: birth from Wikidata full P54 statement (club Sheffield Wednesday F.C.) on his Wikipedia article; Wikidata label equals the staged name.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-hellewell-barnsley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Hellewell"
+    ],
+    "notes": "R-536: the article (title Alec Hellewell) prints the full name Alexander Hellewell, b. 1880 Sheffield, Barnsley 1899-1910; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-banner-chesterfield-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Banner"
+    ],
+    "notes": "R-536: the article (title Billy Banner) prints the full name William Henry Banner, b. 1878 Barnsley, Chesterfield Town 1901-03 and 1904-08; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-dick-1877",
+    "field": "born",
+    "old": "1877-01-29",
+    "new": "1876-01-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876)"
+    ],
+    "notes": "R-536: the article infobox prints 29 January 1876, Eaglesham (Wikidata says 1877-01-29); Woolwich Arsenal 1898-1912. Id stays.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-davidson-1878",
+    "field": "born",
+    "old": "1878",
+    "new": "1878-02-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Davidson_(footballer)"
+    ],
+    "notes": "R-536: the article prints Andrew Crawford Davidson, b. 24 February 1878 Auchinleck, Middlesbrough 1900-06 (the two other staged Davidson ids already carry this date).",
+    "applied": true
   }
 ]

@@ -519,7 +519,7 @@
       "billie-gillespie-1865",
       "lot-jones-1882",
       "billy-meredith-1874",
-      "irvine-thornley-1865",
+      "irvine-thornley-1883",
       "sandy-turnbull-1865-2",
       "samuel-ashworth-1865",
       "robert-davidson-1865-2",
@@ -793,7 +793,6 @@
       "billy-foulke-1865",
       "peter-boyle-1876",
       "harry-johnson-sheffield-united-1865",
-      "ernest-needham-sheffield-united-1865",
       "alf-common-1880",
       "archie-annan-sheffield-united-1865",
       "william-clay-sheffield-united-1865",
@@ -801,7 +800,7 @@
       "billy-parker-sheffield-united-1865",
       "jimmy-donnelly-sheffield-united-1865",
       "frank-edgeley-sheffield-united-1865",
-      "alonzo-drake-sheffield-united-1865"
+      "alonzo-drake-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4189, https://www.lfchistory.net/games/4205). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "bramall-lane"
@@ -877,7 +876,7 @@
   {
     "club": "royal-arsenal",
     "players": [
-      "john-dick-1865",
+      "john-dick-1877",
       "jimmy-jackson-1865-2",
       "archie-cross-1865",
       "james-ashcroft-1878",
@@ -886,7 +885,6 @@
       "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
-      "john-dick-1877",
       "jimmy-ashcroft-1878",
       "william-bradshaw-1882",
       "harry-thorpe-1880-royal-arsenal",
@@ -968,7 +966,7 @@
     "players": [
       "andrew-ramsay-1865-2",
       "david-smith-1865-3",
-      "andy-davidson-1865",
+      "andrew-davidson-1878",
       "joe-cassidy-1872",
       "abraham-jones-1865",
       "tim-williamson-1884",
@@ -976,7 +974,6 @@
       "sam-aitken-1865",
       "joe-blackett-middlesbrough-1865",
       "samuel-aitken-middlesbrough-1865",
-      "andrew-davidson-middlesbrough-1865",
       "andy-mcguigan-middlesbrough-1865",
       "robert-atherton-middlesbrough-1865",
       "sandy-brown-middlesbrough-1865",
