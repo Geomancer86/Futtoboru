@@ -37,9 +37,13 @@
       "billy-watson-1865-2",
       "george-richardson-1865",
       "frank-mann-1891",
-      "sam-taylor-1865",
-      "jack-swann-1865",
-      "ernie-islip-1892"
+      "sam-taylor-1893",
+      "jack-swann-1893",
+      "ernie-islip-1892",
+      "seth-king-1897",
+      "jim-baker-1891",
+      "ralph-shields-1892",
+      "ted-davis-1865"
     ],
     "notes": "R-98: the final XI of the 24 April 1920 FA Cup final only (not a squad list); manager Ambrose Langley; Second Division runners-up. Source: https://en.wikipedia.org/wiki/1920_FA_Cup_final",
     "ground": "leeds-road"
@@ -229,14 +233,15 @@
       "max-woosnam-1865",
       "herbert-tyler-1865",
       "joe-dorsett-1888",
-      "dick-crawshaw-1865",
-      "joby-godfrey-ardwick-1865",
+      "dick-crawshaw-1898",
+      "joby-godfrey-1894",
       "horace-barnes-1865",
       "billy-murphy-1865",
       "tommy-browell-1865",
       "sammy-sharp-1865",
-      "tommy-broad-1865",
-      "tommy-johnson-1901"
+      "tommy-broad-1887",
+      "tommy-johnson-1901",
+      "jack-allen-1865"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -269,7 +274,7 @@
       "levy-thorpe-blackburn-rovers-1865",
       "frank-reilly-blackburn-rovers-1865",
       "billy-bradshaw-blackburn-rovers-1865",
-      "roy-faulkner-1865",
+      "roy-faulkner-1897",
       "danny-shea-1865",
       "norman-rodgers-blackburn-rovers-1865",
       "ernest-hawksworth-1865",
@@ -277,8 +282,16 @@
       "richard-walmsley-1865",
       "john-kerr-1865",
       "percy-dawson-blackburn-rovers-1865",
-      "joe-duckworth-1865",
-      "ernest-brooks-1865"
+      "joe-duckworth-1898",
+      "ernest-brooks-1865",
+      "billy-dennis-1896",
+      "jimmy-leaver-1898",
+      "joe-eddleston-1896",
+      "bert-ralphs-1896",
+      "edgar-chadwick-1891",
+      "harry-dennison-1894",
+      "alfred-robinson-1888",
+      "percy-smith-1865"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -316,10 +329,12 @@
       "frank-roberts-bolton-wanderers-1893",
       "joe-smith-1889-2",
       "ted-vizard-1865",
-      "frank-drabble-1865",
+      "frank-drabble-1888",
       "jimmy-hodson-bolton-wanderers-1865",
       "andrew-watson-1865",
-      "billy-herbert-bolton-wanderers-1865"
+      "billy-herbert-1888",
+      "sammy-sharp-1896",
+      "billy-jennings-1893"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -333,7 +348,7 @@
       "george-waddell-1888",
       "dickie-bond-bradford-city-1865",
       "joe-marsh-1865",
-      "ernie-goldthorpe-1865",
+      "ernie-goldthorpe-1898",
       "oscar-fox-1865",
       "peter-logan-1865",
       "jimmy-mcilvenny-1892",
@@ -344,7 +359,11 @@
       "craig-brown-1865",
       "robert-wilde-1865",
       "peter-quinn-1865",
-      "horace-norton-1865"
+      "horace-norton-1896",
+      "jack-hebden-1900",
+      "cecil-kilborn-1902",
+      "harold-walden-1865",
+      "donald-duckett-1894"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -352,16 +371,18 @@
     "club": "bradford-park-avenue",
     "players": [
       "sam-blackham-bradford-park-avenue-1865",
-      "wally-dickinson-1865",
+      "wally-dickinson-1895",
       "david-howie-1886",
       "tommy-little-1893",
-      "david-mclean-bradford-park-avenue-1865",
+      "david-mclean-preston-north-end-1865",
       "tommy-loughran-1865",
       "jimmy-bauchop-bradford-park-avenue-1886",
       "bobby-turnbull-1865",
       "ernald-scattergood-1887",
       "jack-mccandless-bradford-park-avenue-1865",
-      "teddy-howling-bradford-park-avenue-1865"
+      "teddy-howling-bradford-park-avenue-1865",
+      "tom-keetley-1898",
+      "george-waite-1894"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read) R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad."
   },
@@ -382,7 +403,9 @@
       "dick-lindley-burnley-1865",
       "bertie-freeman-burnley-1865",
       "george-thompson-1865",
-      "richard-cragg-1865"
+      "richard-cragg-1891",
+      "billy-clarkson-1891",
+      "james-twiss-1897"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -417,7 +440,7 @@
       "george-dale-chelsea-1865",
       "bob-whittingham-1865",
       "harry-wilding-1865",
-      "john-browning-chelsea-1865",
+      "john-browning-1865",
       "owen-marshall-1865",
       "harry-ford-1865",
       "harold-brittan-1894",
@@ -428,8 +451,9 @@
       "joseph-spottiswood-1865",
       "charlie-freeman-1887",
       "james-gallon-1865",
-      "buchanan-sharp-1865",
-      "john-lee-1865"
+      "buchanan-sharp-1894",
+      "john-lee-1865",
+      "stuart-mcmillan-1896"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm"
   },
@@ -447,7 +471,9 @@
       "jimmy-lyons-1865",
       "harry-leonard-1886",
       "noah-burton-1865",
-      "alf-quantrill-derby-county-1897"
+      "alf-quantrill-derby-county-1897",
+      "george-needham-1894",
+      "james-bagshaw-1885"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -470,7 +496,8 @@
       "jack-page-everton-1865",
       "william-brown-everton-1865",
       "george-jones-1865",
-      "joe-clennell-1889"
+      "joe-clennell-1889",
+      "john-maconnachie-1885"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -555,13 +582,18 @@
       "reuben-butler-1865",
       "george-elliott-1889",
       "tommy-urwin-middlesbrough-1865",
-      "joe-davison-1865",
+      "joe-davison-1897",
       "walter-tinsley-1891",
       "walter-holmes-middlesbrough-1865",
       "william-ellerington-1865",
       "robert-pender-1865",
       "tom-storey-middlesbrough-1865",
-      "evan-lloyd-1865"
+      "evan-lloyd-1865",
+      "wally-clark-1896",
+      "alonzo-poulton-1890",
+      "charlie-dixon-1891",
+      "peter-donaghy-1898",
+      "jack-marshall-1892"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -597,19 +629,23 @@
   {
     "club": "newton-heath",
     "players": [
-      "jack-mew-1865",
-      "charlie-moore-1865",
-      "jack-silcock-1865",
+      "jack-mew-1889",
+      "charlie-moore-1898",
+      "jack-silcock-1898",
       "jack-grimwood-1865",
       "clarrie-hilditch-1865",
       "arthur-whalley-1865",
       "billy-meredith-1874",
-      "frank-hodges-newton-heath-1865",
+      "frank-hodges-1891",
       "wilf-woodcock-1892",
-      "james-robinson-1865",
-      "tommy-meehan-1865",
-      "fred-hopkin-1865",
-      "joseph-spence-1865"
+      "james-robinson-1898",
+      "tommy-meehan-1896",
+      "fred-hopkin-1895",
+      "joseph-spence-1865",
+      "george-albinson-1897",
+      "george-bissett-1887",
+      "walter-spratt-1892",
+      "cyril-barlow-1889"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -649,17 +685,18 @@
       "tom-jones-oldham-athletic-1865",
       "charles-hemsley-1865",
       "arthur-gee-1865",
-      "george-wall-oldham-athletic-1865",
+      "george-wall-1885",
       "arthur-wolstenholme-1889",
       "joe-dougherty-1865",
       "george-burrows-1865",
-      "bill-hooper-oldham-athletic-1865",
+      "bill-hooper-1894",
       "dan-hooper-1865",
       "bill-goodwin-oldham-athletic-1865",
       "william-bradbury-oldham-athletic-1865",
       "jack-tatton-1865",
       "ted-taylor-1887",
-      "billy-cook-oldham-athletic-1865"
+      "billy-cook-oldham-athletic-1865",
+      "alf-dolphin-1890"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -673,18 +710,22 @@
       "george-dawson-preston-north-end-1865",
       "jack-tatton-preston-north-end-1865",
       "roland-woodhouse-preston-north-end-1865",
-      "tommy-roberts-preston-north-end-1865",
+      "tommy-roberts-burnley-1865",
       "billy-halligan-1865",
       "simpson-bainbridge-preston-north-end-1865",
       "arthur-causer-preston-north-end-1865",
-      "edward-holdsworth-preston-north-end-1865"
+      "edward-holdsworth-preston-north-end-1865",
+      "stan-davies-west-bromwich-albion-1865",
+      "billy-hayes-1895",
+      "billy-mercer-1896",
+      "frederick-osborn-1889"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
   {
     "club": "royal-arsenal",
     "players": [
-      "ernest-williamson-1865",
+      "ernest-williamson-1890",
       "joe-shaw-royal-arsenal-1865",
       "frank-bradshaw-1884",
       "jack-butler-1894",
@@ -697,7 +738,11 @@
       "clem-voysey-1865",
       "dick-burgess-1865",
       "billy-blyth-1895",
-      "freddie-groves-royal-arsenal-1865"
+      "freddie-groves-royal-arsenal-1865",
+      "joe-north-1895",
+      "james-hopkins-1901",
+      "arthur-hutchins-1890",
+      "tom-whittaker-1898"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },
@@ -794,13 +839,20 @@
       "jackie-mordue-1886",
       "dick-parker-1865",
       "barney-travers-1865",
-      "tommy-allen-1865",
+      "tommy-allen-1897",
       "james-dempster-1865",
       "john-johnston-sunderland-1865",
       "george-ardley-1865",
-      "joe-kasher-1865",
+      "joe-kasher-1894",
       "john-page-1865",
-      "billy-moore-sunderland-1894"
+      "billy-moore-sunderland-1894",
+      "john-haggan-1896",
+      "dick-hughes-1902",
+      "victor-shore-1897",
+      "jack-jones-1891",
+      "billy-ellis-1895",
+      "henry-martin-1891",
+      "ernie-england-1901"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://www.bounder.friardale.co.uk/Results/1919.htm, https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
   },

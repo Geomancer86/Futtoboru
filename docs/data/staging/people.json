@@ -13377,19 +13377,6 @@
     "notes": "Defender; Sheffield United 1892-93 (32 apps). No birth year found, so 1865 is an estimate (placeholder). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 9 Mar 1895 v Ireland (County Cricket Ground) for Sheffield United; 8 Apr 1899 v Scotland (Villa Park) for Liverpool."
   },
   {
-    "id": "richard-williams-1865",
-    "firstName": "Richard",
-    "lastName": "Williams",
-    "born": "1866-04-17",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
-      "https://en.wikipedia.org/wiki/Richard_Williams_(English_footballer)"
-    ],
-    "notes": "Goalkeeper; Everton 1892-93 (11 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Wikipedia lists him as ENG; not core dick-williams-1866 (Wales), identity unchecked."
-  },
-  {
     "id": "robert-cameron-1865",
     "firstName": "Robert",
     "lastName": "Cameron",
@@ -55026,9 +55013,11 @@
       "https://www.londonhearts.com/scotland/games/19140228.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=107",
       "https://www.londonhearts.com/scores/games/191309151.html",
-      "https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)"
+      "https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.wikidata.org/wiki/Q6223603"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-11-29 per https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-11-29 per https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888). Merged duplicate john-browning-chelsea-1865. R-571: full name as printed on a fetched page placing him at chelsea in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "william-jennings-1865",
@@ -86225,30 +86214,6 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; outside-left, Aston Villa; not the winger billy-dorrell-1865."
   },
   {
-    "id": "sam-taylor-1865",
-    "firstName": "Sam",
-    "lastName": "Taylor",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
-    ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-forward, Huddersfield Town (Sammy Taylor, 35 goals, Second Division top scorer 1919-20)."
-  },
-  {
-    "id": "jack-swann-1865",
-    "firstName": "Jack",
-    "lastName": "Swann",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
-    ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; inside-left, Huddersfield Town."
-  },
-  {
     "id": "adolfo-heisinger-1898",
     "firstName": "Adolfo",
     "lastName": "Heisinger",
@@ -91067,9 +91032,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Dick_Crawshaw",
-      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q5272794"
     ],
-    "notes": "R-104: birth 1898-09-21 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Crawshaw; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+    "notes": "R-104: birth 1898-09-21 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Crawshaw; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season. Merged duplicate dick-crawshaw-1865. R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "dick-forshaw-1895",
@@ -91236,9 +91204,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Fred_Hopkin",
-      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q10379931"
     ],
-    "notes": "R-104: birth 1895-09-23 from Wikidata (SPARQL, exact name + club in his club list), article Fred_Hopkin; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+    "notes": "R-104: birth 1895-09-23 from Wikidata (SPARQL, exact name + club in his club list), article Fred_Hopkin; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season. Merged duplicate fred-hopkin-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "fred-titmuss-1898",
@@ -91970,9 +91943,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Tommy_Allen_(footballer,_born_1897)",
-      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q7819166"
     ],
-    "notes": "R-104: birth 1897-05-01 from Wikidata (SPARQL, exact name + club in his club list), article Tommy_Allen_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+    "notes": "R-104: birth 1897-05-01 from Wikidata (SPARQL, exact name + club in his club list), article Tommy_Allen_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season. Merged duplicate tommy-allen-1865. R-571: full name as printed on a fetched page placing him at sunderland in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tommy-clay-1865",
@@ -117571,9 +117547,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q2903097",
-      "https://www.rsssf.org/tablese/eng-intres20.html"
+      "https://www.rsssf.org/tablese/eng-intres20.html",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-128: England international; birth 1890-05-24 from Wikidata (https://www.wikidata.org/wiki/Q2903097, member of the England national football team, label \"Ernest Williamson\"), born Murton. RSSSF prints him as \"Ernest Williamson\" (Arsenal 1923). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list."
+    "notes": "R-128: England international; birth 1890-05-24 from Wikidata (https://www.wikidata.org/wiki/Q2903097, member of the England national football team, label \"Ernest Williamson\"), born Murton. RSSSF prints him as \"Ernest Williamson\" (Arsenal 1923). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list. Merged duplicate ernest-williamson-1865. R-571: full name as printed on a fetched page placing him at royal-arsenal in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "eric-keen-1910",
@@ -117907,9 +117887,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q2262276",
-      "https://www.rsssf.org/tablese/eng-intres20.html"
+      "https://www.rsssf.org/tablese/eng-intres20.html",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-128: England international; birth 1898-01-15 from Wikidata (https://www.wikidata.org/wiki/Q2262276, member of the England national football team, label \"Jack Silcock\"), born Wigan. RSSSF prints him as \"Jack Silcock\" (Manchester United 1921, Manchester United 1923) (RSSSF prints both \"Jack Silcock\" and \"John Silcock\"). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list."
+    "notes": "R-128: England international; birth 1898-01-15 from Wikidata (https://www.wikidata.org/wiki/Q2262276, member of the England national football team, label \"Jack Silcock\"), born Wigan. RSSSF prints him as \"Jack Silcock\" (Manchester United 1921, Manchester United 1923) (RSSSF prints both \"Jack Silcock\" and \"John Silcock\"). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list. Merged duplicate jack-silcock-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jimmy-hampson-1906",
@@ -118076,9 +118060,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q4309756",
-      "https://www.rsssf.org/tablese/eng-intres20.html"
+      "https://www.rsssf.org/tablese/eng-intres20.html",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-128: England international; birth 1889-03-30 from Wikidata (https://www.wikidata.org/wiki/Q4309756, member of the England national football team, label \"Jack Mew\"), born Sunderland. RSSSF prints him as \"John Mew\" (Manchester United 1920). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list."
+    "notes": "R-128: England international; birth 1889-03-30 from Wikidata (https://www.wikidata.org/wiki/Q4309756, member of the England national football team, label \"Jack Mew\"), born Sunderland. RSSSF prints him as \"John Mew\" (Manchester United 1920). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list. Merged duplicate jack-mew-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "john-townrow-1901",
@@ -118441,9 +118429,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7819697",
-      "https://www.rsssf.org/tablese/eng-intres20.html"
+      "https://www.rsssf.org/tablese/eng-intres20.html",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-128: England international; birth 1896-08-01 from Wikidata (https://www.wikidata.org/wiki/Q7819697, member of the England national football team, label \"Tommy Meehan\"), born Harpurhey. RSSSF prints him as \"Thomas Meehan\" (Chelsea 1923). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list."
+    "notes": "R-128: England international; birth 1896-08-01 from Wikidata (https://www.wikidata.org/wiki/Q7819697, member of the England national football team, label \"Tommy Meehan\"), born Harpurhey. RSSSF prints him as \"Thomas Meehan\" (Chelsea 1923). Nationality England (capped); match of name to Wikidata by surname, birth period and England cap list, not by his club list. Merged duplicate tommy-meehan-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tom-waring-1906",
@@ -466836,9 +466828,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q7819254"
+      "https://www.wikidata.org/wiki/Q7819254",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-534: Wikidata Q7819254 full P54 statement lists west-bromwich-albion with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-534: Wikidata Q7819254 full P54 statement lists west-bromwich-albion with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate tommy-broad-1865. R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tommy-callaghan-1886",
@@ -472163,9 +472157,13 @@
       "https://www.lfchistory.net/games/4430",
       "https://www.wikidata.org/wiki/Q3018424",
       "https://www.lfchistory.net/games/3889",
-      "https://www.lfchistory.net/games/3907"
+      "https://www.lfchistory.net/games/3907",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-542: printed in the line-up(s) at preston-north-end in 1909-10 (https://bounder.friardale.co.uk/Results/1909.htm, https://www.lfchistory.net/games/4410, https://www.lfchistory.net/games/4430). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate david-mclean-sheffield-wednesday-1865. R-545: printed in the line-up(s) at sheffield-wednesday in 1911-12 (https://www.lfchistory.net/games/3889, https://www.lfchistory.net/games/3907). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-542: printed in the line-up(s) at preston-north-end in 1909-10 (https://bounder.friardale.co.uk/Results/1909.htm, https://www.lfchistory.net/games/4410, https://www.lfchistory.net/games/4430). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate david-mclean-sheffield-wednesday-1865. R-545: printed in the line-up(s) at sheffield-wednesday in 1911-12 (https://www.lfchistory.net/games/3889, https://www.lfchistory.net/games/3907). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate david-mclean-bradford-park-avenue-1865. R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "davie-walker-1865",
@@ -481452,9 +481450,11 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q5486293",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/Frank_Drabble"
+      "https://en.wikipedia.org/wiki/Frank_Drabble",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-549: Wikidata P54 full statement (club list holds bradford-park-avenue) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default."
+    "notes": "R-549: Wikidata P54 full statement (club list holds bradford-park-avenue) with a span covering 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Merged duplicate frank-drabble-1865. R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "herbert-leavey-1886",
@@ -491599,12 +491599,13 @@
     "lastName": "Woosnam",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q1894347"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -491624,43 +491625,18 @@
     "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "dick-crawshaw-1865",
-    "firstName": "Dick",
-    "lastName": "Crawshaw",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "joby-godfrey-ardwick-1865",
-    "firstName": "Joby",
-    "lastName": "Godfrey",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "billy-murphy-1865",
     "firstName": "Billy",
     "lastName": "Murphy",
-    "born": "1865",
+    "born": "1893-05-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q4913079"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -491678,19 +491654,6 @@
       "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "tommy-broad-1865",
-    "firstName": "Tommy",
-    "lastName": "Broad",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jack-thompson-aston-villa-1865",
@@ -491818,28 +491781,16 @@
     "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "roy-faulkner-1865",
-    "firstName": "Roy",
-    "lastName": "Faulkner",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "danny-shea-1865",
     "firstName": "Danny",
     "lastName": "Shea",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q5220817"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -491901,19 +491852,6 @@
     "id": "john-kerr-1865",
     "firstName": "John",
     "lastName": "Kerr",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "joe-duckworth-1865",
-    "firstName": "Joe",
-    "lastName": "Duckworth",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -492068,27 +492006,15 @@
     "lastName": "Vizard",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q869503"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "frank-drabble-1865",
-    "firstName": "Frank",
-    "lastName": "Drabble",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jimmy-hodson-bolton-wanderers-1865",
@@ -492115,21 +492041,6 @@
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "billy-herbert-bolton-wanderers-1865",
-    "firstName": "Billy",
-    "lastName": "Herbert",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "sandy-doolan-1865",
@@ -492178,19 +492089,6 @@
     "id": "joe-marsh-1865",
     "firstName": "Joe",
     "lastName": "Marsh",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "ernie-goldthorpe-1865",
-    "firstName": "Ernie",
-    "lastName": "Goldthorpe",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -492266,52 +492164,9 @@
     "notes": "R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "horace-norton-1865",
-    "firstName": "Horace",
-    "lastName": "Norton",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "sam-blackham-bradford-park-avenue-1865",
     "firstName": "Sam",
     "lastName": "Blackham",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "wally-dickinson-1865",
-    "firstName": "Wally",
-    "lastName": "Dickinson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "david-mclean-bradford-park-avenue-1865",
-    "firstName": "David",
-    "lastName": "McLean",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -492396,25 +492251,13 @@
     "id": "george-thompson-1865",
     "firstName": "George",
     "lastName": "Thompson",
-    "born": "1865",
+    "born": "1895",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at burnley in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "richard-cragg-1865",
-    "firstName": "Richard",
-    "lastName": "Cragg",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q5545180"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at burnley in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -492496,26 +492339,15 @@
     "id": "harry-wilding-1865",
     "firstName": "Harry",
     "lastName": "Wilding",
-    "born": "1865",
+    "born": "1894-06-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q5673360"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "john-browning-chelsea-1865",
-    "firstName": "John",
-    "lastName": "Browning",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tommy-baxter-1865",
@@ -492533,12 +492365,13 @@
     "id": "jack-cock-1865",
     "firstName": "Jack",
     "lastName": "Cock",
-    "born": "1865",
+    "born": "1893-11-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q3805562"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -492565,19 +492398,6 @@
       "https://www.bounder.friardale.co.uk/Results/1919.htm"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "buchanan-sharp-1865",
-    "firstName": "Buchanan",
-    "lastName": "Sharp",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "john-lee-1865",
@@ -492743,10 +492563,11 @@
     "lastName": "Mayson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q7819663"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at everton in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493039,19 +492860,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at middlesbrough in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "joe-davison-1865",
-    "firstName": "Joe",
-    "lastName": "Davison",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at middlesbrough in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "walter-holmes-middlesbrough-1865",
     "firstName": "Walter",
     "lastName": "Holmes",
@@ -493083,14 +492891,15 @@
     "id": "robert-pender-1865",
     "firstName": "Robert",
     "lastName": "Pender",
-    "born": "1865",
+    "born": "1891-11-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q20712600"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at middlesbrough in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493214,49 +493023,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at newcastle-united in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jack-mew-1865",
-    "firstName": "Jack",
-    "lastName": "Mew",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "charlie-moore-1865",
-    "firstName": "Charlie",
-    "lastName": "Moore",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "jack-silcock-1865",
-    "firstName": "Jack",
-    "lastName": "Silcock",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jack-grimwood-1865",
     "firstName": "Jack",
     "lastName": "Grimwood",
@@ -493275,64 +493041,6 @@
     "id": "clarrie-hilditch-1865",
     "firstName": "Clarrie",
     "lastName": "Hilditch",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "frank-hodges-newton-heath-1865",
-    "firstName": "Frank",
-    "lastName": "Hodges",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "james-robinson-1865",
-    "firstName": "James",
-    "lastName": "Robinson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "tommy-meehan-1865",
-    "firstName": "Tommy",
-    "lastName": "Meehan",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "fred-hopkin-1865",
-    "firstName": "Fred",
-    "lastName": "Hopkin",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -493637,21 +493345,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "george-wall-oldham-athletic-1865",
-    "firstName": "George",
-    "lastName": "Wall",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "joe-dougherty-1865",
     "firstName": "Joe",
     "lastName": "Dougherty",
@@ -493668,19 +493361,6 @@
     "id": "george-burrows-1865",
     "firstName": "George",
     "lastName": "Burrows",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "bill-hooper-oldham-athletic-1865",
-    "firstName": "Bill",
-    "lastName": "Hooper",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -493722,14 +493402,15 @@
     "id": "william-bradbury-oldham-athletic-1865",
     "firstName": "William",
     "lastName": "Bradbury",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q10465207"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493844,30 +493525,16 @@
     "notes": "R-571: full name as printed on a fetched page placing him at preston-north-end in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-roberts-preston-north-end-1865",
-    "firstName": "Tommy",
-    "lastName": "Roberts",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at preston-north-end in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "billy-halligan-1865",
     "firstName": "Billy",
     "lastName": "Halligan",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q10493196"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at preston-north-end in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493913,21 +493580,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at preston-north-end in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "ernest-williamson-1865",
-    "firstName": "Ernest",
-    "lastName": "Williamson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at royal-arsenal in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "bert-white-1865",
     "firstName": "Bert",
     "lastName": "White",
@@ -493961,14 +493613,15 @@
     "id": "joe-toner-1865",
     "firstName": "Joe",
     "lastName": "Toner",
-    "born": "1865",
+    "born": "1894-03-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q2899870"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at royal-arsenal in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -494500,19 +494153,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at sunderland in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-allen-1865",
-    "firstName": "Tommy",
-    "lastName": "Allen",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at sunderland in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "james-dempster-1865",
     "firstName": "James",
     "lastName": "Dempster",
@@ -494552,21 +494192,6 @@
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at sunderland in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "joe-kasher-1865",
-    "firstName": "Joe",
-    "lastName": "Kasher",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
-    ],
-    "notes": "R-571: full name as printed on a fetched page placing him at sunderland in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "john-page-1865",
@@ -498360,9 +497985,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7372794",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at south-shields covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1897-08-05 from Wikidata (Q7372794); nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at south-shields covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1897-08-05 from Wikidata (Q7372794); nationality unsourced: England used as the staged default. Merged duplicate roy-faulkner-1865. R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "jack-galbraith-clapton-orient-1898",
@@ -498648,9 +498275,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7324945",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at stockport-county covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1891-01-21 from Wikidata (Q7324945); nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at stockport-county covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1891-01-21 from Wikidata (Q7324945); nationality unsourced: England used as the staged default. Merged duplicate richard-cragg-1865. R-571: full name as printed on a fetched page placing him at burnley in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "wilf-woodcock-1892",
@@ -498715,9 +498344,13 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=87",
       "https://www.englandstats.com/matches.php?mid=92",
       "https://en.wikipedia.org/wiki/George_Wall",
-      "https://www.lfchistory.net/games/4218"
+      "https://www.lfchistory.net/games/4218",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-573: Wikidata P54 statement at rochdale covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1885-02-20 from Wikidata (Q2028098); nationality unsourced: England used as the staged default. Merged duplicate george-wall-1865. R-79: England caps in the Home Championship 1906-07 to 1913-14 (7): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester United; 15 Feb 1908 v Ireland (Solitude, Belfast) for Manchester United; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Manchester United; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Manchester United; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Manchester United; 23 Mar 1912 v Scotland (Hampden Park, Glasgow) for Manchester United; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. Birth (1885-02-20) per https://en.wikipedia.org/wiki/George_Wall (R-85). Merged duplicate george-wall-barnsley-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for barnsley in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+    "notes": "R-573: Wikidata P54 statement at rochdale covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1885-02-20 from Wikidata (Q2028098); nationality unsourced: England used as the staged default. Merged duplicate george-wall-1865. R-79: England caps in the Home Championship 1906-07 to 1913-14 (7): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester United; 15 Feb 1908 v Ireland (Solitude, Belfast) for Manchester United; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Manchester United; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Manchester United; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Manchester United; 23 Mar 1912 v Scotland (Hampden Park, Glasgow) for Manchester United; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. Birth (1885-02-20) per https://en.wikipedia.org/wiki/George_Wall (R-85). Merged duplicate george-wall-barnsley-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for barnsley in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs. Merged duplicate george-wall-oldham-athletic-1865. R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "david-parkes-rochdale-1892",
@@ -498931,9 +498564,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q10453702",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at tranmere-rovers covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-01-08 from Wikidata (Q10453702); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1898-01-08 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at tranmere-rovers covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-01-08 from Wikidata (Q10453702); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at tranmere-rovers covering 1923-24; birth 1898-01-08 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate james-robinson-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "albert-turner-1901",
@@ -499233,9 +498868,13 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/Frank_Hodges_(footballer)"
+      "https://en.wikipedia.org/wiki/Frank_Hodges_(footballer)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-573: Wikidata P54 statement at wigan-borough covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1891-01-20 from Wikidata (Q5487275); nationality unsourced: England used as the staged default. Merged duplicate frank-hodges-1865. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed. R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1891-01-20 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at wigan-borough covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1891-01-20 from Wikidata (Q5487275); nationality unsourced: England used as the staged default. Merged duplicate frank-hodges-1865. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed. R-575: Wikidata P54 statement at crewe-alexandra covering 1923-24; birth 1891-01-20 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate frank-hodges-newton-heath-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "fred-woodward-1899",
@@ -499300,9 +498939,13 @@
       "https://www.wikidata.org/wiki/Q4912700",
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
-      "https://bounder.friardale.co.uk/Results/1911.htm"
+      "https://bounder.friardale.co.uk/Results/1911.htm",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-573: Wikidata P54 statement at wigan-borough covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1888-08-12 from Wikidata (Q4912700); nationality unsourced: England used as the staged default. Merged duplicate billy-herbert-1865. R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. Merged duplicate billy-herbert-glossop-north-end-1865. R-545: printed in the line-up(s) at glossop-north-end in 1911-12 (https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at wigan-borough covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1888-08-12 from Wikidata (Q4912700); nationality unsourced: England used as the staged default. Merged duplicate billy-herbert-1865. R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. Merged duplicate billy-herbert-glossop-north-end-1865. R-545: printed in the line-up(s) at glossop-north-end in 1911-12 (https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate billy-herbert-bolton-wanderers-1865. R-571: full name as printed on a fetched page placing him at bolton-wanderers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "sam-currie-wigan-borough-1889",
@@ -500065,9 +499708,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6115407",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
     ],
-    "notes": "R-573: Wikidata P54 statement at leeds-united covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1893-07-10 from Wikidata (Q6115407); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at leeds-united covering 1923-24; birth 1893-07-10 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at leeds-united covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1893-07-10 from Wikidata (Q6115407); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at leeds-united covering 1923-24; birth 1893-07-10 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate jack-swann-1865. Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; inside-left, Huddersfield Town."
   },
   {
     "id": "harold-jacklin-leeds-united-1897",
@@ -501291,9 +500935,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6210615",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-573: Wikidata P54 statement at stoke covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-01-14 from Wikidata (Q6210615); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at stoke covering 1923-24; birth 1894-01-14 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at stoke covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-01-14 from Wikidata (Q6210615); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at stoke covering 1923-24; birth 1894-01-14 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate joe-kasher-1865. R-571: full name as printed on a fetched page placing him at sunderland in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "sam-spencer-1902",
@@ -501627,9 +501275,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7408239",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
     ],
-    "notes": "R-573: Wikidata P54 statement at sheffield-wednesday covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1893-09-17 from Wikidata (Q7408239); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at sheffield-wednesday covering 1923-24; birth 1893-09-17 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at sheffield-wednesday covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1893-09-17 from Wikidata (Q7408239); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at sheffield-wednesday covering 1923-24; birth 1893-09-17 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate sam-taylor-1865. Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-forward, Huddersfield Town (Sammy Taylor, 35 goals, Second Division top scorer 1919-20)."
   },
   {
     "id": "wally-dickinson-1895",
@@ -501640,9 +501289,13 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q7963336",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-573: Wikidata P54 statement at sheffield-wednesday covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1895-12-22 from Wikidata (Q7963336); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1895-12-22 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at sheffield-wednesday covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1895-12-22 from Wikidata (Q7963336); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at swindon-town covering 1923-24; birth 1895-12-22 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate wally-dickinson-1865. R-571: full name as printed on a fetched page placing him at bradford-park-avenue in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "fred-kean-sheffield-wednesday-1898",
@@ -504727,9 +504380,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6206886",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at merthyr-town covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-01-08 from Wikidata (Q6206886); nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at merthyr-town covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-01-08 from Wikidata (Q6206886); nationality unsourced: England used as the staged default. Merged duplicate joby-godfrey-ardwick-1865. R-571: full name as printed on a fetched page placing him at ardwick in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "ernest-turner-1898",
@@ -505529,9 +505184,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q19519909",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at brentford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1896-09-15 from Wikidata (Q19519909); nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at brentford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1896-09-15 from Wikidata (Q19519909); nationality unsourced: England used as the staged default. Merged duplicate horace-norton-1865. R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "william-young-1892",
@@ -506111,9 +505768,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q6209604",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at aberdare-athletic covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-04-29 from Wikidata (Q6209604); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at aberdare-athletic covering 1923-24; birth 1898-04-29 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at aberdare-athletic covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1898-04-29 from Wikidata (Q6209604); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at aberdare-athletic covering 1923-24; birth 1898-04-29 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate joe-duckworth-1865. R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "ernie-blenkinsop-hull-city-1902",
@@ -506361,9 +506020,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q16010006",
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
     ],
-    "notes": "R-573: Wikidata P54 statement at darlington covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-11-14 from Wikidata (Q16010006); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1894-11-14 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-573: Wikidata P54 statement at darlington covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1894-11-14 from Wikidata (Q16010006); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at darlington covering 1923-24; birth 1894-11-14 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate bill-hooper-oldham-athletic-1865. R-571: full name as printed on a fetched page placing him at oldham-athletic in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "tommy-greaves-1892",
@@ -514273,9 +513934,13 @@
     "sources": [
       "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
       "https://www.wikidata.org/wiki/Q7819810",
-      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/"
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
-    "notes": "R-575: full name as printed on a fetched page placing him at burnley in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate tommy-roberts-leicester-fosse-1865. R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+    "notes": "R-575: full name as printed on a fetched page placing him at burnley in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate tommy-roberts-leicester-fosse-1865. R-554: placed at leicester-fosse in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate tommy-roberts-preston-north-end-1865. R-571: full name as printed on a fetched page placing him at preston-north-end in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "alex-fergus-burnley-1865",
@@ -516370,9 +516035,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q3436435"
     ],
-    "notes": "R-575: Wikidata P54 statement at newton-heath covering 1923-24; birth 1898-06-03 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-575: Wikidata P54 statement at newton-heath covering 1923-24; birth 1898-06-03 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate charlie-moore-1865. R-571: full name as printed on a fetched page placing him at newton-heath in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "charlie-radford-1900",
@@ -516406,9 +516074,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q10402233"
     ],
-    "notes": "R-575: Wikidata P54 statement at newton-heath covering 1923-24; birth 1898-06-08 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-575: Wikidata P54 statement at newton-heath covering 1923-24; birth 1898-06-08 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate ernie-goldthorpe-1865. R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "frank-mann-1891",
@@ -516675,9 +516346,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.wikidata.org/wiki/Q6209405"
     ],
-    "notes": "R-575: Wikidata P54 statement at portsmouth covering 1923-24; birth 1897-07-06 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-575: Wikidata P54 statement at portsmouth covering 1923-24; birth 1897-07-06 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate joe-davison-1865. R-571: full name as printed on a fetched page placing him at middlesbrough in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "alan-grenyer-1892",
@@ -516908,9 +516582,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
+      "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)",
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.wikidata.org/wiki/Q4982586"
     ],
-    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1894-11-02 from Wikidata; nationality unsourced: England used as the staged default."
+    "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1894-11-02 from Wikidata; nationality unsourced: England used as the staged default. Merged duplicate buchanan-sharp-1865. R-571: full name as printed on a fetched page placing him at chelsea in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
     "id": "cecil-poynton-1901",
@@ -584347,5 +584024,78 @@
       "https://en.wikipedia.org/wiki/Tom_Adey"
     ],
     "notes": "R-712: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at swindon-town covers 1925-26 (span not extended); birth 1901-02-22 as printed. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-jennings-1893",
+    "firstName": "Billy",
+    "lastName": "Jennings",
+    "born": "1893-02-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q869553"
+    ],
+    "notes": "R-713: Wikidata P54 statement bolton-wanderers 1912-1930 (full statement, exact label 'Billy Jennings') covers 1919-20; birth 1893-02-25 as printed (one value). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cyril-barlow-1889",
+    "firstName": "Cyril",
+    "lastName": "Barlow",
+    "born": "1889-01-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1148555"
+    ],
+    "notes": "R-713: Wikidata P54 statement newton-heath 1919-1923 (full statement, exact label 'Cyril Barlow') covers 1919-20; birth 1889-01-22 as printed (one value). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-marshall-1892",
+    "firstName": "Jack",
+    "lastName": "Marshall",
+    "born": "1892-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113891"
+    ],
+    "notes": "R-713: Wikidata P54 statement middlesbrough 1919-1923 (full statement, exact label 'Jack Marshall') covers 1919-20; birth 1892-04-24 as printed (one value). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-mercer-1896",
+    "firstName": "Billy",
+    "lastName": "Mercer",
+    "born": "1896-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913021"
+    ],
+    "notes": "R-713: Wikidata P54 statement preston-north-end 1919-1924 (full statement, exact label 'Billy Mercer') covers 1919-20; birth 1896-03-14 as printed (one value). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frederick-osborn-1889",
+    "firstName": "Frederick",
+    "lastName": "Osborn",
+    "born": "1889-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5498491"
+    ],
+    "notes": "R-713: Wikidata P54 statement preston-north-end 1913-1920 (full statement, exact label 'Frederick Osborn') covers 1919-20; birth 1889-11-10 as printed (one value). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "richard-williams-1866",
+    "firstName": "Richard",
+    "lastName": "Williams",
+    "born": "1866-04-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Williams_(English_footballer)",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+    ],
+    "notes": "R-713: name Richard Williams as printed in the first sentence; infobox career row 1895–1899 Luton Town covers 1898-99 (span not extended); birth 1866-04-17 as printed. Nationality unsourced: England used as the staged default. Merged duplicate richard-williams-1865. Goalkeeper; Everton 1892-93 (11 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Wikipedia lists him as ENG; not core dick-williams-1866 (Wales), identity unchecked."
   }
 ]
