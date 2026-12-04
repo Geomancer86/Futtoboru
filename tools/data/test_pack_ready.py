@@ -258,3 +258,88 @@ def test_r541_1914_15_facup_progression_is_exact():
             winners.add(last["home_id"] if hg > ag else last["away_id"])
         prev_winners = winners
     assert prev_winners == {"sheffield-united"}
+
+
+SCOT_TABLES = {
+    "1905-06": """celtic 24 1 5 76 19
+heart-of-midlothian 18 7 5 64 27
+airdrieonians 15 8 7 53 31
+rangers 15 7 8 58 48
+partick-thistle 15 6 9 44 40
+third-lanark 16 2 12 62 38
+dundee 11 12 7 40 33
+st-mirren 13 5 12 41 37
+greenock-morton 10 6 14 35 54
+motherwell 9 8 13 50 64
+hibernian 10 5 15 35 40
+aberdeen 8 8 14 37 49
+falkirk 9 5 16 53 69
+port-glasgow-athletic 6 8 16 38 68
+kilmarnock 8 4 18 46 68
+queens-park 5 4 21 41 88""",
+    "1906-07": """celtic 23 9 2 80 30
+dundee 18 12 4 53 26
+rangers 19 7 8 69 33
+airdrieonians 18 6 10 59 44
+falkirk 17 7 10 73 58
+third-lanark 15 9 10 57 48
+st-mirren 12 13 9 50 44
+clyde 15 6 13 47 52
+heart-of-midlothian 11 13 10 46 43
+motherwell 12 9 13 45 48
+hibernian 10 10 14 40 49
+aberdeen 10 10 14 48 55
+greenock-morton 11 6 17 41 50
+partick-thistle 9 8 17 40 60
+queens-park 9 6 19 51 66
+port-glasgow-athletic 7 7 20 30 67
+kilmarnock 8 5 21 40 72
+hamilton-academical 8 5 21 40 64""",
+}
+
+
+@pytest.mark.parametrize("season", ["1905-06", "1906-07"])
+def test_r541_scottish_division_one_grid_reproduces_the_printed_table(season):
+    """R-541: every club's W D L GF GA from the grid equals the printed row; the one known gap is 1905-06 Aberdeen/Falkirk."""
+    results = _rows(DATA / f"scottish_results_{season}.csv")
+    table = SCOT_TABLES[season]
+    n = len(table.splitlines())
+    assert len(results) == n * (n - 1)
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    calc = pack_ready.table_from_results(results)
+    gap = []
+    for line in table.splitlines():
+        club, w, d, lo, gf, ga = line.split()
+        want = [2 * (n - 1), int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)]
+        if calc[club] != want:
+            gap.append(club)
+            assert calc[club][:4] == want[:4] and calc[club][4] == want[4] - 1 and calc[club][5] == want[5] - 1, club
+    assert gap == (["aberdeen", "falkirk"] if season == "1905-06" else [])
+    dated = [r["date"] for r in results if r["date"]]
+    y1 = int(season[:4])
+    assert dated and all(f"{y1}-08-01" <= d <= f"{y1 + 1}-05-31" for d in dated)
+
+
+@pytest.mark.parametrize("season,winner", [("1905-06", "heart-of-midlothian"), ("1906-07", "celtic")])
+def test_r541_scottish_cup_progression_is_exact(season, winner):
+    rows = _rows(DATA / f"scottishcup_{season}.csv")
+    prev = None
+    for rnd, size in (("R1", 16), ("R2", 8), ("QF", 4), ("SF", 2), ("F", 1)):
+        ties = {}
+        for r in rows:
+            code = r["round"]
+            base = "F" if code == "F" else code.split("r")[0]
+            if base == rnd:
+                ties.setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+        assert len(ties) == size, rnd
+        clubs = set().union(*ties)
+        if prev is not None:
+            assert clubs == prev, rnd
+        winners = set()
+        for t in ties.values():
+            last = t[-1]
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            assert hg != ag, (rnd, last["home_id"])
+            winners.add(last["home_id"] if hg > ag else last["away_id"])
+        prev = winners
+    assert prev == {winner}

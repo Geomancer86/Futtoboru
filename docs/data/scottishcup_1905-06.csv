@@ -1,0 +1,41 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdeen,dunfermline,3,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,airdrieonians,maxwelltown-volunteers,9,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arbroath,boness,1,4,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1906-01-27,arthurlie,rangers,1,7,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+R1,,beith,inverness-thistle,2,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1906-01-27,dundee,celtic,1,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season
+R1,,falkirk,hibernian,1,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,forfar-athletic,queens-park,0,4,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1906-01-27,heart-of-midlothian,nithsdale-wanderers,4,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+R1,,kilmarnock,clyde,2,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,leith-athletic,partick-thistle,1,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,greenock-morton,lochgelly-united,4,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,motherwell,hamilton-academical,2,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,dunblane,6,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-mirren,black-watch,7,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,galston,5,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1906-02-10,aberdeen,rangers,2,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season
+R2,1906-02-10,beith,heart-of-midlothian,0,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season
+R2,1906-02-10,celtic,boness,3,0,,,"https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season;club page prints ""Bo'ness"""
+R2,,hibernian,partick-thistle,1,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,kilmarnock,port-glasgow-athletic,2,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,queens-park,airdrieonians,1,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,st-mirren,greenock-morton,3,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,third-lanark,hamilton-academical,2,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,hamilton-academical,third-lanark,1,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,partick-thistle,hibernian,1,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,port-glasgow-athletic,kilmarnock,0,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r2,,hibernian,partick-thistle,2,1,,,"https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);the page also prints an identical second-round ""third replay"" Hibernian 2-1 Partick Thistle, left out as a duplicate of this decided tie"
+R2r2,,port-glasgow-athletic,kilmarnock,0,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r3,,port-glasgow-athletic,kilmarnock,1,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);third replay
+QF,,airdrieonians,st-mirren,0,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1906-02-24,celtic,heart-of-midlothian,1,2,,,"https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Celtic_F.C._season https://en.wikipedia.org/wiki/1905%E2%80%9306_Heart_of_Midlothian_F.C._season;club pages label it ""Third round"""
+QF,,hibernian,third-lanark,2,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1906-03-10,port-glasgow-athletic,rangers,1,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;date:https://en.wikipedia.org/wiki/1905%E2%80%9306_Rangers_F.C._season;Rangers page prints 10 March 1906; the page round date is 24 February
+QFr,,st-mirren,airdrieonians,2,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+SF,1906-03-31,port-glasgow-athletic,heart-of-midlothian,0,2,,Clune Park,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;Hearts page prints Tynecastle Park for the venue; main page Clune Park kept
+SF,1906-03-31,st-mirren,third-lanark,1,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup
+SFr,1906-04-14,third-lanark,st-mirren,0,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup
+SFr2,1906-04-21,third-lanark,st-mirren,1,0,,Ibrox Stadium,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup
+F,1906-04-28,heart-of-midlothian,third-lanark,1,0,30000,Ibrox Stadium,https://en.wikipedia.org/wiki/1905%E2%80%9306_Scottish_Cup;Hearts page prints Hampden Park for the venue; main page Ibrox kept; goal George Wilson 81st minute
