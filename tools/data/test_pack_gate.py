@@ -1,0 +1,110 @@
+"""PACK-GATE: gate conditions measured on a tiny fixture staging/core, never the real data."""
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import pack_gate  # noqa: E402
+
+SEASON = "1892-93"
+
+
+def _w(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data), encoding="utf-8")
+
+
+def _fixture(tmp_path: Path, positions=False, economy=False):
+    staging = tmp_path / "docs" / "data" / "staging"
+    core_root = tmp_path / "gamedata"
+    men = [f"man{i}-1865" for i in range(12)]
+    people = [{"id": m, "firstName": "A", "lastName": str(i), "born": "1865-05-%02d" % (i + 1) if i < 8 else "1865",
+               "country": "england", "confidence": "unverified" if i < 11 else "placeholder",
+               "sources": ["http://x"]} for i, m in enumerate(men)]
+    _w(staging / "people.json", people)
+    _w(staging / "clubs.json", [{"id": "blackburn-rovers", "name": "Blackburn Rovers"}])
+    _w(staging / "grounds.json", [{"id": "ewood", "name": "Ewood", "capacity": 20000}])
+    _w(staging / "places.json", [{"id": "blackburn", "name": "Blackburn"}])
+    _w(staging / "seasons" / SEASON / "squads.json", [{"club": "blackburn-rovers", "ground": "ewood", "players": men}])
+    _w(staging / "seasons" / SEASON / "season.json", {"editions": [
+        {"id": "football-league-1892-93", "competition": "football-league", "participants": ["blackburn-rovers"]}]})
+    _w(staging / "era" / "events.json", [
+        {"id": "r1", "kind": "rule", "effective": "1892-09-01", "effects": [{"param": "p"}]},
+        {"id": "r2", "kind": "rule", "effective": "1892-10-01", "effects": []},
+        {"id": "r3", "kind": "rule", "effective": "1895-01-01", "effects": []},
+        {"id": "a1", "kind": "authority", "effective": "1892-10-01", "effects": []}])
+    if positions:
+        _w(staging / "proposed" / "positions_R-601.json",
+           [{"person": m, "season": SEASON, "club": "blackburn-rovers", "position": "forward"} for m in men])
+    if economy:
+        _w(staging / "proposed" / "economy_R-604.json", [{"season": SEASON, "club": "league", "item": "wage", "amount": "10s"}])
+    return staging, core_root
+
+
+def test_thresholds_cover_the_d61_table():
+    t = pack_gate.THRESHOLDS
+    assert (t["G2.births"]["L1"], t["G2.births"]["L2"], t["G2.births"]["L3"]) == (50, 70, 85)
+    assert (t["G2.positions"]["L1"], t["G2.positions"]["L2"], t["G2.positions"]["L3"]) == (60, 90, 100)
+    assert (t["G2.placeholder"]["L1"], t["G2.placeholder"]["L2"], t["G2.placeholder"]["L3"]) == (10, 3, 0)
+    assert (t["G1.capacity"]["L1"], t["G1.capacity"]["L2"]) == (80, 100)
+    assert t["G2.sourced"]["L1"] == 99 and t["G3.rules"]["L3"] == 100
+
+
+def test_exact_birth_and_placeholder_rules():
+    assert pack_gate.exact_birth({"born": "1865-05-02"})
+    assert not pack_gate.exact_birth({"born": "1865"})
+    assert not pack_gate.exact_birth({"born": "1865-01-01"})
+    assert pack_gate.is_placeholder({"id": "x-1865", "born": "1865", "confidence": "unverified"})
+    assert pack_gate.is_placeholder({"id": "y-1870", "born": "1870-02-02", "confidence": "placeholder"})
+    # a legacy -1865 id whose birth was corrected is not a placeholder
+    assert not pack_gate.is_placeholder({"id": "john-gillespie-1865", "born": "1873", "confidence": "unverified"})
+    assert not pack_gate.is_placeholder({"id": "y-1870", "born": "1870-02-02", "confidence": "unverified"})
+
+
+def test_town_present_matches_prefix():
+    places = [{"id": "blackburn", "name": "Blackburn"}]
+    assert pack_gate.town_present("blackburn-rovers", "Blackburn Rovers", places)
+    assert not pack_gate.town_present("bolton-wanderers", "Bolton Wanderers", places)
+
+
+def test_measure_on_fixture(tmp_path):
+    staging, core_root = _fixture(tmp_path)
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G1.grounds"] == 100.0 and m["G1.capacity"] == 100.0 and m["G1.towns"] == 100.0
+    assert m["G2.births"] == round(100 * 8 / 12, 1)
+    assert m["G2.placeholder"] == round(100 * 4 / 12, 1)  # the 4 year-only -1865 men, one of them also marked placeholder
+    assert m["G2.positions"] == 0.0 and m["G2.economy"] == 0
+    assert m["G3.rules"] == 50.0 and m["_detail"]["rule_events"] == 2  # 1895 rule and the authority event are outside
+
+
+def test_optional_files_raise_positions_and_economy(tmp_path):
+    staging, core_root = _fixture(tmp_path, positions=True, economy=True)
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G2.positions"] == 100.0 and m["G2.economy"] == 1
+
+
+def test_levels_and_fail_without_data(tmp_path):
+    staging, core_root = _fixture(tmp_path, positions=True, economy=True)
+    res = pack_gate.evaluate(SEASON, staging, core_root)
+    by = {c["key"]: c for c in res["conditions"]}
+    assert by["G2.positions"]["pass"] == {"L1": True, "L2": True, "L3": True}
+    assert by["G3.rules"]["pass"]["L1"] is False  # one of two rule events has no effects
+    assert res["gates"]["G3"] == "none" and res["level"] == "none"
+    assert by["G1.men14"]["pass"]["L1"] is None  # not required at L1
+
+
+def test_empty_staging_reaches_nothing_and_renders(tmp_path):
+    res = pack_gate.evaluate(SEASON, tmp_path / "s", tmp_path / "c")
+    assert res["level"] == "none"
+    text = "\n".join(pack_gate.render(res, "L1"))
+    assert "highest level reached: none" in text and "FAIL" in text
+    assert pack_gate.summary_line(res).startswith(SEASON)
+
+
+def test_main_json_and_all(tmp_path, capsys):
+    staging, core_root = _fixture(tmp_path)
+    assert pack_gate.main([SEASON, "--json", "--staging", str(staging), "--core-root", str(core_root)]) == 0
+    assert json.loads(capsys.readouterr().out)["season"] == SEASON
+    assert pack_gate.main(["--all", "--staging", str(staging), "--core-root", str(core_root)]) == 0
+    assert len(capsys.readouterr().out.strip().splitlines()) == len(pack_gate.pack_ready.SEASONS)

@@ -1,0 +1,256 @@
+"""PACK-GATE (ROADMAP D61, foundation track F10): `python tools/data/pack_gate.py <season> [--level L1|L2|L3]`.
+
+A Sonar-style quality gate for one season pack: gates G1 (completeness), G2 (accuracy and sources), G3 (rules).
+Each condition prints its measured value, the thresholds of L1/L2/L3, PASS/FAIL and the highest level reached.
+Reuses pack_ready.season_report for what it already measures; adds positions, exact births, placeholders, grounds
+and capacity, club towns, season economy and coded era rule events. Optional proposed files (R-601..R-604) are read
+when present; absence counts as 0%. Writes nothing.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import pack_ready  # noqa: E402
+
+REPO = HERE.parent.parent
+STAGING = REPO / "docs" / "data" / "staging"
+CORE_ROOT = REPO / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
+LEVELS = ["L1", "L2", "L3"]
+
+# Thresholds (ROADMAP D61 gate table). "min": measured >= value; "max": measured <= value. None = not required at that level.
+# Economy is a level, not a percent: 0 = inherit (the era baseline), 1 = sourced for the season.
+THRESHOLDS = {
+    "G1.core":        {"op": "min", "unit": "%", "L1": 100, "L2": 100, "L3": 100},    # participants in core
+    "G1.blockers":    {"op": "max", "unit": "n", "L1": 0, "L2": 0, "L3": 0},          # pack-ready blockers
+    "G1.men11":       {"op": "min", "unit": "%", "L1": None, "L2": 100, "L3": 100},   # clubs with >=11 sourced men (L1: generator fills)
+    "G1.men14":       {"op": "min", "unit": "%", "L1": None, "L2": None, "L3": 100},  # clubs with >=14 sourced men
+    "G1.grounds":     {"op": "min", "unit": "%", "L1": 90, "L2": 100, "L3": 100},     # clubs with a ground
+    "G1.capacity":    {"op": "min", "unit": "%", "L1": 80, "L2": 100, "L3": 100},     # clubs with a ground capacity
+    "G1.towns":       {"op": "min", "unit": "%", "L1": 90, "L2": 100, "L3": 100},     # club towns present in places
+    "G2.sourced":     {"op": "min", "unit": "%", "L1": 99, "L2": 99, "L3": 99},       # squad men sourced
+    "G2.placeholder": {"op": "max", "unit": "%", "L1": 10, "L2": 3, "L3": 0},         # placeholder men
+    "G2.births":      {"op": "min", "unit": "%", "L1": 50, "L2": 70, "L3": 85},       # exact birth dates
+    "G2.positions":   {"op": "min", "unit": "%", "L1": 60, "L2": 90, "L3": 100},      # men with a position
+    "G2.economy":     {"op": "min", "unit": "lvl", "L1": 0, "L2": 1, "L3": 1},        # 0 inherit, 1 sourced
+    "G3.rules":       {"op": "min", "unit": "%", "L1": 100, "L2": 100, "L3": 100},    # rule events coded (effects non-empty)
+}
+LABELS = {
+    "G1.core": "participants in core", "G1.blockers": "pack-ready blockers",
+    "G1.men11": "clubs with >=11 sourced men", "G1.men14": "clubs with >=14 sourced men",
+    "G1.grounds": "clubs with a ground", "G1.capacity": "clubs with ground capacity",
+    "G1.towns": "club towns present in places", "G2.sourced": "squad men sourced",
+    "G2.placeholder": "placeholder men", "G2.births": "exact birth dates",
+    "G2.positions": "men with a position", "G2.economy": "season economy", "G3.rules": "era rule events coded",
+}
+ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
+
+
+def _json(path: Path, default):
+    return pack_ready._json(path, default)
+
+
+def _pct(n: int, d: int) -> float:
+    return round(100.0 * n / d, 1) if d else 0.0
+
+
+def _norm(d) -> str:
+    """A date `YYYY[-MM[-DD]]` as a sortable `YYYY-MM-DD` (missing parts are 01)."""
+    parts = str(d or "").split("-")
+    parts += ["01"] * (3 - len(parts))
+    return "-".join(parts[:3])
+
+
+def window(season: str) -> tuple[str, str]:
+    y = int(season[:4])
+    return f"{y}-07-01", f"{y + 1}-06-30"
+
+
+def _rows(path: Path) -> list:
+    d = _json(path, [])
+    return d if isinstance(d, list) else []
+
+
+def exact_birth(p: dict) -> bool:
+    """A full date that is not the `-01-01` year-only fill."""
+    b = p.get("born")
+    return isinstance(b, str) and len(b) == 10 and not b.endswith("-01-01")
+
+
+def is_placeholder(p: dict) -> bool:
+    # The birth decides, not the id: many "-1865" ids already carry a corrected real birth (e.g. 1873) and keep the
+    # old suffix; a man is a placeholder only if marked so or his birth is still the bare 1865 placeholder year.
+    b = str(p.get("born") or "")
+    return p.get("confidence") == "placeholder" or b == "1865"
+
+
+def town_present(club: str, name: str, places: list[dict]) -> bool:
+    """A place whose id equals the club id, or whose id or name opens the club id or name (`blackburn`)."""
+    nm = (name or "").lower()
+    for pl in places:
+        pid = str(pl.get("id", ""))
+        if not pid:
+            continue
+        if pid == club or club.startswith(pid + "-") or nm.startswith(str(pl.get("name", "")).lower() + " "):
+            return True
+    return False
+
+
+def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
+    """The measured values of every condition for one season, plus a few detail counts."""
+    core = core_root / "core"
+    rep = pack_ready.season_report(season, staging, core_root)
+    members = rep.get("members") or []
+    squads = _rows(staging / "seasons" / season / "squads.json") or _rows(core / "seasons" / season / "squads.json")
+    by_club = {s.get("club"): s for s in squads if isinstance(s, dict)}
+    people = {p.get("id"): p for p in _rows(core / "people.json") + _rows(staging / "people.json") if isinstance(p, dict)}
+    proposed = staging / "proposed"
+
+    men: list[str] = []
+    for c in members:
+        men += list((by_club.get(c) or {}).get("players") or [])
+    uniq = list(dict.fromkeys(men))
+    known = [people[m] for m in uniq if m in people]
+    pos_rows = {r.get("person") for r in _rows(proposed / "positions_R-601.json")
+                if isinstance(r, dict) and r.get("season") in (season, None) and r.get("position")}
+    with_pos = sum(1 for m in uniq if m in pos_rows or (people.get(m) or {}).get("position"))
+    n = len(uniq)
+    clubs_n = len(members)
+    c11 = sum(1 for _c, _n, s in rep["squads"] if s >= 11)
+    c14 = sum(1 for _c, _n, s in rep["squads"] if s >= 14)
+
+    grounds = {g.get("id"): g for g in _rows(core / "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
+    gh = {r.get("ground") for r in _rows(proposed / "ground_history_R-603.json")
+          if isinstance(r, dict) and r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
+    gids = {c: (by_club.get(c) or {}).get("ground") for c in members}
+    has_ground = sum(1 for g in gids.values() if g and g in grounds)
+    has_cap = sum(1 for g in gids.values()
+                  if g and (isinstance((grounds.get(g) or {}).get("capacity"), (int, float)) or g in gh))
+
+    places = _rows(staging / "places.json") + _rows(core / "places.json")
+    clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
+    towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places))
+
+    # economy: sourced rows inside the season window (era money proposals, R-604), else inherited from the era baseline
+    lo, hi = window(season)
+    econ = 0
+    for f in sorted(proposed.glob("era_money_R-*.json")) if proposed.exists() else []:
+        d = _json(f, {})
+        evs = d.get("proposedEvents") if isinstance(d, dict) else d
+        for e in evs if isinstance(evs, list) else []:
+            if isinstance(e, dict) and lo <= _norm(e.get("effective") or e.get("announced")) <= hi:
+                econ += 1
+    econ += sum(1 for r in _rows(proposed / "economy_R-604.json") if isinstance(r, dict) and r.get("season") == season)
+
+    events = _rows(staging / "era" / "events.json") + _rows(core / "era" / "events.json")
+    rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
+             and lo <= _norm(e.get("effective") or e.get("announced")) <= hi]
+    coded = sum(1 for e in rules if e.get("effects"))
+
+    placeholders = sum(1 for p in known if is_placeholder(p)) + (n - len(known))
+    return {
+        "G1.core": _pct(clubs_n - len(rep["missing_in_core"]), clubs_n),
+        "G1.blockers": len(rep["blockers"]),
+        "G1.men11": _pct(c11, len(rep["squads"])), "G1.men14": _pct(c14, len(rep["squads"])),
+        "G1.grounds": _pct(has_ground, clubs_n), "G1.capacity": _pct(has_cap, clubs_n),
+        "G1.towns": _pct(towns, clubs_n),
+        "G2.sourced": _pct(sum(s for _c, _n, s in rep["squads"]), sum(nn for _c, nn, _s in rep["squads"])),
+        "G2.placeholder": _pct(placeholders, n),
+        "G2.births": _pct(sum(1 for p in known if exact_birth(p)), n),
+        "G2.positions": _pct(with_pos, n),
+        "G2.economy": 1 if econ else 0,
+        "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
+        "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_rows": econ},
+    }
+
+
+def passes(key: str, value, level: str):
+    t = THRESHOLDS[key].get(level)
+    if t is None:
+        return None
+    return value >= t if THRESHOLDS[key]["op"] == "min" else value <= t
+
+
+def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
+    m = measure(season, staging, core_root)
+    conds = [{"key": key, "gate": key.split(".")[0], "label": LABELS[key], "measured": m[key],
+              "thresholds": {lv: THRESHOLDS[key][lv] for lv in LEVELS},
+              "pass": {lv: passes(key, m[key], lv) for lv in LEVELS}} for key in THRESHOLDS]
+
+    def reached(cs) -> int:
+        n = 0
+        for lv in LEVELS:
+            if all(c["pass"][lv] is not False for c in cs):
+                n += 1
+            else:
+                break
+        return n
+
+    gates = {g: reached([c for c in conds if c["gate"] == g]) for g in ("G1", "G2", "G3")}
+    low = min(gates.values())
+    return {"season": season, "conditions": conds, "gates": {g: f"L{v}" if v else "none" for g, v in gates.items()},
+            "level": f"L{low}" if low else "none", "detail": m["_detail"]}
+
+
+def _fmt(key: str, v) -> str:
+    if v is None:
+        return "-"
+    sym = ">=" if THRESHOLDS[key]["op"] == "min" else "<="
+    u = THRESHOLDS[key]["unit"]
+    if u == "lvl":
+        return f"{sym}{ECONOMY_NAMES.get(v, v)}"
+    return f"{sym}{v:g}{'%' if u == '%' else ''}"
+
+
+def render(res: dict, level: str = "L3") -> list[str]:
+    g = res["gates"]
+    out = [f"== {res['season']}: level {res['level']} (G1 {g['G1']}, G2 {g['G2']}, G3 {g['G3']}); status checks {level} ==",
+           f"{'gate':<4} {'condition':<30} {'measured':>10} {'L1':>11} {'L2':>11} {'L3':>11}  status"]
+    for c in res["conditions"]:
+        k, mv = c["key"], c["measured"]
+        u = THRESHOLDS[k]["unit"]
+        shown = ECONOMY_NAMES[mv] if u == "lvl" else f"{mv:g}{'%' if u == '%' else ''}"
+        ok = c["pass"][level]
+        status = "-" if ok is None else ("PASS" if ok else "FAIL")
+        out.append(f"{c['gate']:<4} {c['label']:<30} {shown:>10} "
+                   + " ".join(f"{_fmt(k, c['thresholds'][lv]):>11}" for lv in LEVELS) + f"  {status}")
+    out.append(f"highest level reached: {res['level']}")
+    return out
+
+
+def summary_line(res: dict) -> str:
+    g = res["gates"]
+    return f"{res['season']:<10} {res['level']:<5} G1 {g['G1']:<5} G2 {g['G2']:<5} G3 {g['G3']}"
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("season", nargs="?", help="a season of pack_ready.SEASONS, e.g. 1892-93")
+    ap.add_argument("--level", choices=LEVELS, default="L3", help="level the status column checks (default L3)")
+    ap.add_argument("--all", action="store_true", help="one summary line per season")
+    ap.add_argument("--json", action="store_true", help="machine output")
+    ap.add_argument("--staging", type=Path, default=STAGING)
+    ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
+    a = ap.parse_args(argv)
+    if a.all:
+        seasons = pack_ready.SEASONS
+    elif a.season in pack_ready.SEASONS:
+        seasons = [a.season]
+    else:
+        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]} or --all")
+    results = [evaluate(s, a.staging, a.core_root) for s in seasons]
+    if a.json:
+        print(json.dumps(results if a.all else results[0], indent=2))
+    elif a.all:
+        print("\n".join(summary_line(r) for r in results))
+    else:
+        print("\n".join(render(results[0], a.level)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
