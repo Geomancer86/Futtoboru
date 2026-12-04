@@ -28,6 +28,8 @@ public final class EraSchedule {
         HISTORICAL,
         /** passed by a meeting's vote (Living History) */
         VOTE,
+        /** W-05: carried by custom at the long stop, anchor plus the bound (Living History) */
+        CUSTOM,
         /** picked by the player (Sandbox) */
         SANDBOX;
 

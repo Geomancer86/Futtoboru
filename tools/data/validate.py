@@ -1728,6 +1728,83 @@ def atmo_bound(v, last: bool):
     return datetime.date(*p)
 
 
+def check_bodies(data, where: str, rep: Report):
+    """W-05: era/bodies.json: unique body ids that are era authorities, a meeting day MM-DD, a `from` date, a majority
+    in (0.5, 1], members (id + weight above 0) or memberClubs, seats at least 1, a confidence and a source."""
+    if not isinstance(data, dict) or not isinstance(data.get("bodies"), list):
+        rep.error(where, "expected an object with a `bodies` list")
+        return
+    seen: set = set()
+    for i, b in enumerate(data["bodies"]):
+        w = f"{where}.bodies[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        bid = b.get("id")
+        if bid not in ERA_AUTHORITIES:
+            rep.error(f"{w}.id", f"`{bid}` is not an era authority ({sorted(ERA_AUTHORITIES)})")
+        if bid in seen:
+            rep.error(f"{w}.id", f"duplicate body `{bid}`")
+        seen.add(bid)
+        if not isinstance(b.get("name"), str) or not b["name"].strip():
+            rep.error(f"{w}.name", "required")
+        meets = b.get("meets")
+        try:
+            date(2001, int(str(meets)[0:2]), int(str(meets)[3:5]))
+            ok = isinstance(meets, str) and re.fullmatch(r"\d\d-\d\d", meets) is not None
+        except (ValueError, TypeError):
+            ok = False
+        if not ok:
+            rep.error(f"{w}.meets", "expected a month-day MM-DD")
+        try:
+            date.fromisoformat(str(b.get("from")))
+        except ValueError:
+            rep.error(f"{w}.from", "expected a date yyyy-mm-dd")
+        if not is_num(b.get("majority")) or not 0.5 < b["majority"] <= 1:
+            rep.error(f"{w}.majority", "expected a share above 0.5 and at most 1")
+        members = b.get("members")
+        if members is None and not isinstance(b.get("memberClubs"), str):
+            rep.error(w, "needs `members` or `memberClubs`")
+        if members is not None:
+            if not isinstance(members, list) or not members:
+                rep.error(f"{w}.members", "expected a non-empty list")
+            else:
+                for j, m in enumerate(members):
+                    if not isinstance(m, dict) or not isinstance(m.get("id"), str) or not is_num(m.get("weight")) \
+                            or m["weight"] <= 0:
+                        rep.error(f"{w}.members[{j}]", "expected {id, weight above 0}")
+        if "seats" in b and (not is_int(b["seats"]) or b["seats"] < 1):
+            rep.error(f"{w}.seats", "expected an integer of at least 1")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or not b["sources"]:
+            rep.error(f"{w}.sources", "at least one source")
+
+
+LIVING_HISTORY_SHARES = ("formation", "urgent", "returnBonus", "voteBand", "ownState", "conservatism", "narrowly")
+LIVING_HISTORY_INTS = ("streakMonths", "streakWindow", "streakWindowMonths", "boundSeasons", "lawsPerBodyYear")
+
+
+def check_livinghistory(data, where: str, rep: Report):
+    """W-05: era/livinghistory.json: the meeting constants (shares 0..1, positive integers, formation below urgent)."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in LIVING_HISTORY_SHARES:
+        if not is_num(data.get(k)) or not 0 <= data[k] <= 1:
+            rep.error(f"{where}.{k}", "expected a number 0..1")
+    for k in LIVING_HISTORY_INTS:
+        if not is_int(data.get(k)) or data[k] < 1:
+            rep.error(f"{where}.{k}", "expected an integer of at least 1")
+    if is_num(data.get("formation")) and is_num(data.get("urgent")) and data["formation"] > data["urgent"]:
+        rep.error(where, "formation is above urgent")
+    if is_int(data.get("streakWindowMonths")) and is_int(data.get("streakWindow")) \
+            and data["streakWindowMonths"] > data["streakWindow"]:
+        rep.error(f"{where}.streakWindowMonths", "more months than the window")
+    if data.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+
+
 def check_exhibitions(files: list, rep: Report, refs: list):
     """E-05: era/exhibitions.json: lamp kinds (unique ids, a year range, a lamp count above 0, chances 0..1, a hex
     colour, a source unless estimate/placeholder) and the rules (months 1..12, weekdays 1..7, a failure mix of
@@ -2967,8 +3044,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_atmo.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
+                elif f == "era/bodies.json":
+                    check_bodies(data, where, rep)
+                elif f == "era/livinghistory.json":
+                    check_livinghistory(data, where, rep)
                 else:
-                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json)")
+                    rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
+                                     "bodies.json, livinghistory.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)

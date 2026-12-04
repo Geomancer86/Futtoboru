@@ -289,6 +289,11 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> eraLedger = new java.util.TreeMap<>();
     /** W-04: the pressure ledger, word to its last monthly levels (0-100, comma separated, oldest first); empty = not written. */
     private java.util.Map<String, String> pressureLedger = new java.util.TreeMap<>();
+    /**
+     * W-05: the meeting log, "{@code yyyy-mm-dd body}" to that meeting's motions ("{@code id=passed 3/4;id=failed
+     * 1/4}"); empty in Historical and older saves (optional). Read through {@code engine.era.Meetings}.
+     */
+    private java.util.Map<String, String> meetingLog = new java.util.TreeMap<>();
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -467,6 +472,18 @@ public class SaveGame implements Serializable {
 
     public void setEraSchedule(java.util.Map<String, String> eraSchedule) {
         this.eraSchedule = eraSchedule;
+    }
+
+    /** W-05: the meeting log (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getMeetingLog() {
+        if (meetingLog == null) {
+            meetingLog = new java.util.TreeMap<>();
+        }
+        return meetingLog;
+    }
+
+    public void setMeetingLog(java.util.Map<String, String> meetingLog) {
+        this.meetingLog = meetingLog;
     }
 
     /** W-03: the era ledger (never null; empty in Historical and older saves) */

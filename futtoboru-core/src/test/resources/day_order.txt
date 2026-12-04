@@ -23,6 +23,7 @@ matches.compute?
 # finishDay: today's outcomes, then date + 1 and every daily system on the new date
 matches.apply
 reserves.play
+era.meetings
 era.announce
 injuries.recover
 injuries.influenza

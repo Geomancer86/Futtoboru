@@ -627,6 +627,12 @@ public class GameData {
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
     private ExhibitionKinds exhibitions = ExhibitionKinds.EMPTY;
+    /** W-05: era/bodies.json of every pack and the last era/livinghistory.json, parsed after them. */
+    private final List<String> bodyFiles = new ArrayList<>();
+    private final List<String> bodyWhere = new ArrayList<>();
+    private String livingHistoryFile;
+    private String livingHistoryWhere;
+    private LivingHistoryData livingHistory;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -1328,13 +1334,26 @@ public class GameData {
         } else if (f.equals("era/exhibitions.json")) {
             exhibitionFiles.add(text);
             exhibitionWhere.add(where);
+        } else if (f.equals("era/bodies.json")) {
+            bodyFiles.add(text);
+            bodyWhere.add(where);
+        } else if (f.equals("era/livinghistory.json")) {
+            livingHistoryFile = text;
+            livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json)");
+                    + "era/exhibitions.json, era/bodies.json, era/livinghistory.json)");
         }
     }
 
     private void buildEra() {
+        if (!bodyFiles.isEmpty() || livingHistoryFile != null) {
+            try {
+                livingHistory = LivingHistoryData.parse(bodyFiles, livingHistoryFile);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", bodyWhere) + " " + livingHistoryWhere, "living history: " + e.getMessage());
+            }
+        }
         if (!exhibitionFiles.isEmpty()) {
             try {
                 exhibitions = ExhibitionKinds.parse(exhibitionFiles);
@@ -1394,6 +1413,11 @@ public class GameData {
      */
     public EraProfile era() {
         return era;
+    }
+
+    /** W-05: the Living History bodies and meeting constants of the loaded packs, or null when none loaded. */
+    public LivingHistoryData livingHistory() {
+        return livingHistory;
     }
 
     /** E-05: the exhibition lamp kinds and rules; empty (no exhibition is ever offered) when absent or failed to load. */
