@@ -42,3 +42,7 @@ Table checks in code (`pack_ready.table_from_results` vs the printed table: P W 
 1. 1899-1900 Second Division dates (footballsite pages, 8 clubs) and the remaining undated rows with a second source.
 2. `season.json` + `history.json` for 1898-99 and 1899-1900 (League editions with participants, test matches 1898, re-election of Loughborough/Luton).
 3. 1900-01 .. 1904-05 reference CSVs (tools already accept the seasons).
+
+## Fold (R-501, 2026-12-04)
+- `incoming/R-501/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
