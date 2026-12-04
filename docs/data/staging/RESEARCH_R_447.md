@@ -26,3 +26,10 @@ Argentine tables 1893-97, Belgian First Division tables 1895-96 to 1897-98, Dutc
 1. Dutch club histories (Victoria Rotterdam, Celeritas, Go Ahead Wageningen, RC en VV) via RSSSF/nl Wikipedia correct titles; settle Koninklijke HFC vs HFC Haarlem in the champions list.
 2. German regional championships 1893-98 (Berlin, Hamburg-Altona, Southern Germany) from de Wikipedia season pages.
 3. Danish KBU Copenhagen championship tables from da Wikipedia.
+
+## Fold (R-447, 2026-12-03)
+- `incoming/R-447/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `vitesse-arnhem` differs from the top-level record (top-level kept, sources/notes merged)

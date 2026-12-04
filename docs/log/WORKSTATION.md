@@ -1038,3 +1038,4 @@
 - 2026-12-03 · MERGE (research) · R-437 @ 1f38236e · 34 moves 1889-94, Smillie/Smellie split; branch deleted (D49). CLAIM R-442 county cups 1888-93.
 - 2026-12-03 · MERGE (research) · R-440 @ 3002b4bd (Alliance squads, thin), R-441 @ 57f4965c (Pack A newcomers: Bury, Blackpool, Loughborough to ≥ 11), R-442 @ 15360c56 (75 county cup finals 1888-93); branches deleted (D49). CLAIM R-443 Scottish squads, R-444 Pack A short newcomers, R-445 identity audit.
 - 2026-12-03 · MERGE (research) · R-445 @ 3010f9f0 (10 dedupes), R-444 @ 64d13eb5 (Pack A short newcomers), R-443 @ 88409b88 (Scottish squads, thin); branches deleted (D49). CLAIM R-446 Scottish sources + Irish squads, R-447 Pack A new countries.
+- 2026-12-03 · MERGE (research) · R-447 @ c3609581 · Dutch/Argentine tables 1893-98, 4 Dutch clubs; branch deleted (D49). CLAIM R-449 Germany/Denmark/Dutch clubs 1893-98.
