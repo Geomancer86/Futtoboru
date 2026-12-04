@@ -25,6 +25,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-SWEEP: ScreenSweepTest red: team sheet tactics column overflow (Understanding/Familiarity/Tactic cards) + COUNTRY screen shows PERSON_DETAILS | WORKSTATION | `ws/FIX-SWEEP` | 2026-12-04 |
 | TAC-05: Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines | WORKSTATION | `ws/TAC-05` | 2026-12-04 |
 | TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
+| TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
