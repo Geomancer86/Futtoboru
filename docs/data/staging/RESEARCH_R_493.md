@@ -44,3 +44,7 @@ Wikipedia's 1890 final page now heads the blocks correctly (Blackburn first), as
 - Northumberland 1889: Wikipedia prints only the winner; nufc.com prints three East End v Elswick lines (23 Mar 0-0, 6 Apr void, 13 Apr 3-2, last in bold, never the word "final"); East End 1888-89 Wikipedia page 404.
 - Durham 1891-93: Wikipedia Durham Challenge Cup prints winners only; no second source for the forum dates and scores.
 - stevesfootballstats has no county-cup pages; footballsite and Everton Chronicles were not reached for these rows.
+
+## Fold (R-493, 2026-12-04)
+- `incoming/R-493/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
