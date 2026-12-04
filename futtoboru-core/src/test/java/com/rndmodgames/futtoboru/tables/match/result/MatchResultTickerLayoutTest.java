@@ -792,7 +792,11 @@ class MatchResultTickerLayoutTest extends BaseTest {
      */
     @Test
     void theResultHeaderCarriesTheClubLinksTheGroundLineAndLinkedScorersAndFits() {
-        boolean linked = application.getGameEngine() != null && application.getGameEngine().getMainMenuManager() != null;
+        // a real menu manager, so EntityLink is built (without one the names fall back to plain labels)
+        com.rndmodgames.futtoboru.menu.MainMenuManager menu = new com.rndmodgames.futtoboru.menu.MainMenuManager(
+                application, world.game, new com.kotcrab.vis.ui.widget.VisTable(), null);
+        application.getGameEngine().setMainMenuManager(menu);
+        boolean linked = true;
         for (float[] size : SIZES) {
             Stage stage = stage();
             try {
@@ -835,6 +839,23 @@ class MatchResultTickerLayoutTest extends BaseTest {
         assertNull(MatchResultScreenTable.scorerOf(home, null));
         home.getPlayers().get(1).getPerson().setLastname("Goodall"); // two Goodalls: not told apart, no link
         assertNull(MatchResultScreenTable.scorerOf(home, "Goodall"));
+        // the fallback: two Goodalls on the books are plain text, the unambiguous away scorer stays a link
+        application.getGameEngine().setMainMenuManager(new com.rndmodgames.futtoboru.menu.MainMenuManager(
+                application, world.game, new com.kotcrab.vis.ui.widget.VisTable(), null));
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = screen(stage, SIZES[0], false);
+            int links = 0;
+            for (Actor a : named(screen, "result-scorer")) {
+                String t = ((Label) a).getText().toString();
+                boolean link = a instanceof com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+                assertEquals(!t.contains("Goodall"), link, t);
+                links += link ? 1 : 0;
+            }
+            assertEquals(1, links);
+        } finally {
+            stage.dispose();
+        }
         assertEquals("Deepdale. Rain. Gate 7,000.", MatchResultScreenTable.groundLine("Deepdale", "Rain", "7,000"));
         assertEquals("Deepdale. Rain.", MatchResultScreenTable.groundLine("Deepdale", "Rain", null));
         assertEquals("Deepdale. Gate 7,000.", MatchResultScreenTable.groundLine("Deepdale", null, "7,000"));
