@@ -51,6 +51,8 @@ public class AuthorityScreenTable extends VisTable {
     private static final String ROLE_KEY = "authority_role_";
     private static final String RULE_KEY = "authority_rule_";
     private static final String APPLIES_KEY = "authority_applies_";
+    /** W-06: the name of the Meeting card (headless tests find it). */
+    public static final String MEETING_CARD_NAME = "authority-meeting-card";
     /** the suffixes of an era event's message keys */
     private static final String TITLE = ".title";
     private static final String BODY = ".body";
@@ -111,6 +113,14 @@ public class AuthorityScreenTable extends VisTable {
 
         section(text("authority_your_club"));
         content.add(clubDealings(club)).growX().padLeft(pad()).row();
+
+        com.rndmodgames.futtoboru.engine.era.MeetingCard card = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
+        if (card != null) { // W-06: the next meeting, its motions in words + stars, the last result (none in Sandbox)
+            section(text("authority_meeting_card"));
+            VisTable cardTable = meetingCard(card);
+            cardTable.setName(MEETING_CARD_NAME);
+            content.add(cardTable).growX().padLeft(pad()).row();
+        }
 
         section(text("authority_circulars"));
         content.add(circulars(era, today)).growX().padLeft(pad()).row();
@@ -236,6 +246,49 @@ public class AuthorityScreenTable extends VisTable {
                 String when = m.getMessageTime() != null ? GameFormat.mediumDate(m.getMessageTime().toLocalDate()) + "  " : "";
                 t.add(new VisLabel(when + (m.getTitle() != null ? m.getTitle() : ""))).row();
             }
+        }
+        return t;
+    }
+
+    private static String bodyName(String id) {
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b = com.rndmodgames.futtoboru.engine.era.Meetings
+                .data().body(id);
+        return b == null ? id : b.name();
+    }
+
+    /** W-06: the Meeting card: next meeting, the motions before it (words + stars, D46), the last result. */
+    private VisTable meetingCard(com.rndmodgames.futtoboru.engine.era.MeetingCard card) {
+        VisTable t = new VisTable();
+        t.defaults().left();
+        if (card.next() == null) {
+            t.add(CompetitionUi.dim(text("authority_meeting_none_next"))).row();
+        } else {
+            t.add(new VisLabel(LanguageModLoader.format("authority_meeting_next", card.bodyName(),
+                    GameFormat.mediumDate(card.next())))).row();
+            t.add(sub(text("authority_meeting_motions"))).padTop(UiTheme.space("xs")).row();
+            if (card.motions().isEmpty()) {
+                t.add(CompetitionUi.dim(text("authority_meeting_no_motions"))).row();
+            }
+            for (com.rndmodgames.futtoboru.engine.era.Delegate.Item it : card.motions()) {
+                VisTable row = new VisTable();
+                VisLabel title = wrapped(new VisLabel(it.title()));
+                row.add(title).width(UiTheme.size("col.wide")).left().padRight(pad());
+                row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                        text(it.reading().levelKey()), it.reading().rating(), null, it.urgent())).left();
+                t.add(row).left().row();
+            }
+            if (card.ceremonial()) {
+                t.add(CompetitionUi.dim(text("authority_meeting_ceremonial"))).row();
+            }
+        }
+        t.add(sub(card.lastDate() == null ? text("authority_meeting_no_last")
+                : LanguageModLoader.format("authority_meeting_last", bodyName(card.lastBody()),
+                        GameFormat.mediumDate(card.lastDate())))).padTop(UiTheme.space("xs")).row();
+        for (com.rndmodgames.futtoboru.engine.era.Minutes.Entry e : card.lastResult()) {
+            VisLabel line = wrapped(new VisLabel(LanguageModLoader.format("authority_meeting_last_line",
+                    com.rndmodgames.futtoboru.engine.era.Delegate.titleOf(e.eventId()),
+                    com.rndmodgames.futtoboru.engine.era.Minutes.outcomeText(e))));
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().row();
         }
         return t;
     }
