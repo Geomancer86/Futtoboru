@@ -633652,5 +633652,492 @@
       "https://www.rsssf.org/tabless/scotcuphistfull.html"
     ],
     "notes": "R-568: Scottish Cup final 1919-20, Hampden Park, Glasgow, 17 April 1920: Kilmarnock 3-2 Albion Rovers (95,000), Kilmarnock's first Scottish Cup. Scorers: Kilmarnock Culley, Shortt, Smith (the page gives surnames only, no first name for Smith, no minutes); Albion Rovers Watson, Hillhouse. Referee and managers not on the page. Kilmarnock: Tom Blair; Tom Hamilton, Dave Gibson; John Bagan, Mattha Shortt, Robert Neave; Johnny McNaught, Mattha Smith, Jack Smith, Willie Culley, Malcolm McPhail. Albion Rovers (a Division One club since 1919): Joe Short; Robert Penman, John Bell; James Wilson, John Black, Andrew Ford; Bill Ribchester, James White, Jock White, Guy Watson, Willie Hillhouse. Route (RSSSF dated list): Kilmarnock beat Alloa Athletic 2-0, Queen's Park 4-1, Armadale 2-1 and, in the semi-final at Hampden Park on 27 March, Morton 3-2; Albion Rovers beat Aberdeen 2-1 in the quarter-final, then drew 1-1 and 0-0 with Rangers at Celtic Park and won the second replay 2-0 on 7 April."
+  },
+  {
+    "id": "press-1917-lancashire-tables-1916-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-lancashire-tables-1916-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "R-566: Football League Lancashire Section 1916-17, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1916-17.csv). liverpool first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. lancashire principal: 1 liverpool P30 W19 D8 L3 62-26 46; 2 stockport-county P30 W18 D7 L5 61-31 43; 3 stoke P30 W16 D7 L7 64-36 39; 4 ardwick P30 W14 D9 L7 49-29 37; 5 everton P30 W15 D7 L8 62-41 37; 6 burnley P30 W15 D4 L11 73-56 34; 7 newton-heath P30 W13 D6 L11 48-54 32; 8 rochdale P30 W12 D5 L13 47-54 29; 9 southport-central P30 W10 D8 L12 40-43 28; 10 bolton-wanderers P30 W9 D6 L15 59-65 24; 11 blackburn-rovers P30 W10 D4 L16 52-66 24; 12 preston-north-end P30 W8 D7 L15 47-65 23; 13 bury P30 W7 D8 L15 40-63 22; 14 oldham-athletic P30 W8 D6 L16 36-65 22; 15 burslem-port-vale P30 W7 D7 L16 50-60 21; 16 blackpool P30 W6 D7 L17 44-80 19 | lancashire subsidiary a: 1 rochdale P6 W5 D1 L0 15-6 11; 2 bolton-wanderers P6 W3 D0 L3 12-12 6; 3 oldham-athletic P6 W2 D1 L3 9-8 5; 4 bury P6 W1 D0 L5 6-16 2 | lancashire subsidiary b: 1 everton P6 W4 D1 L1 16-5 9; 2 stockport-county P6 W2 D3 L1 6-10 7; 3 liverpool P6 W2 D1 L3 13-10 5; 4 southport-central P6 W1 D1 L4 5-15 3 | lancashire subsidiary c: 1 burnley P6 W4 D1 L1 14-9 9; 2 preston-north-end P6 W2 D2 L2 8-7 6; 3 blackpool P6 W2 D1 L3 10-12 5; 4 blackburn-rovers P6 W2 D0 L4 11-15 4 | lancashire subsidiary d: 1 newton-heath P6 W4 D0 L2 15-9 8; 2 stoke P6 W3 D0 L3 11-6 6; 3 burslem-port-vale P6 W2 D1 L3 9-12 5; 4 ardwick P6 W2 D1 L3 3-11 5"
+  },
+  {
+    "id": "press-1917-midland-tables-1916-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-midland-tables-1916-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "R-566: Football League Midland Section 1916-17, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1916-17.csv). leeds-city first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. midland principal: 1 leeds-city P30 W18 D10 L2 68-29 46; 2 barnsley P30 W15 D8 L7 65-41 38; 3 small-heath P30 W14 D9 L7 56-38 37; 4 huddersfield-town P30 W15 D6 L9 41-31 36; 5 bradford-park-avenue P30 W14 D6 L10 51-32 34; 6 nottingham-forest P30 W14 D5 L11 57-39 33; 7 notts-county P30 W13 D6 L11 47-52 32; 8 bradford-city P30 W12 D7 L11 41-41 31; 9 rotherham-county P30 W12 D6 L12 53-52 30; 10 sheffield-united P30 W11 D7 L12 43-47 29; 11 hull-city P30 W10 D7 L13 36-57 27; 12 chesterfield-town P30 W11 D4 L15 59-62 26; 13 sheffield-wednesday P30 W9 D6 L15 36-48 24; 14 grimsby-town P30 W8 D6 L16 38-71 22; 15 leicester-fosse P30 W6 D7 L17 29-53 19; 16 lincoln-city P30 W5 D6 L19 38-65 16 | midland subsidiary a: 1 bradford-park-avenue P6 W3 D2 L1 10-5 8; 2 huddersfield-town P6 W3 D1 L2 6-4 7; 3 leeds-city P6 W2 D2 L2 8-7 6; 4 bradford-city P6 W0 D3 L3 5-13 3 | midland subsidiary b: 1 sheffield-united P6 W4 D0 L2 12-7 8; 2 sheffield-wednesday P6 W2 D2 L2 12-12 6; 3 barnsley P6 W1 D3 L2 8-9 5; 4 rotherham-county P6 W2 D1 L3 9-13 5 | midland subsidiary c: 1 small-heath P6 W3 D2 L1 17-12 8; 2 leicester-fosse P6 W4 D0 L2 12-12 8; 3 nottingham-forest P6 W1 D2 L3 12-14 4; 4 notts-county P6 W1 D2 L3 9-12 4 | midland subsidiary d: 1 chesterfield-town P6 W4 D0 L2 15-16 8; 2 grimsby-town P6 W2 D2 L2 12-11 6; 3 hull-city P6 W2 D2 L2 13-12 6; 4 lincoln-city P6 W1 D2 L3 11-12 4"
+  },
+  {
+    "id": "press-1917-london-tables-1916-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-london-tables-1916-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "R-566: London Combination 1916-17, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1916-17.csv). west-ham-united first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. london principal: 1 west-ham-united P40 W30 D5 L5 110-45 65; 2 millwall-athletic P40 W26 D6 L8 85-48 58; 3 chelsea P40 W24 D5 L11 93-48 53; 4 tottenham-hotspur P40 W24 D5 L11 112-64 53; 5 royal-arsenal P40 W19 D10 L11 62-47 48; 6 fulham P40 W21 D3 L16 102-63 45; 7 luton-town P39 W20 D3 L16 101-82 43; 8 crystal-palace P38 W14 D7 L17 68-72 35; 9 southampton P39 W13 D8 L18 57-80 34; 10 queens-park-rangers P39 W10 D9 L20 48-86 29; 11 watford P39 W8 D9 L22 69-115 25; 12 brentford P40 W9 D7 L24 56-99 25; 13 portsmouth P40 W9 D4 L27 58-117 22; 14 clapton-orient P40 W6 D7 L27 49-104 19"
+  },
+  {
+    "id": "press-1917-scottish-tables-1916-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-scottish-tables-1916-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League"
+    ],
+    "notes": "R-566: Scottish League Division One 1916-17, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1916-17.csv). celtic first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. scottish league: 1 celtic P38 W27 D10 L1 79-17 64; 2 greenock-morton P38 W24 D6 L8 72-39 54; 3 rangers P38 W24 D5 L9 68-32 53; 4 airdrieonians P38 W21 D8 L9 71-38 50; 5 third-lanark P38 W19 D11 L8 53-37 49; 6 kilmarnock P38 W18 D7 L13 69-46 43; 7 st-mirren P38 W15 D10 L13 49-43 40; 8 motherwell P38 W16 D6 L16 57-59 38; 9 dumbarton P38 W12 D11 L15 56-73 35; 10 partick-thistle P38 W14 D7 L17 44-43 35; 11 hamilton-academical P38 W13 D9 L16 54-73 35; 12 clyde P38 W10 D14 L14 41-53 34; 13 falkirk P38 W12 D10 L16 58-57 34; 14 heart-of-midlothian P38 W14 D4 L20 44-59 32; 15 ayr-united P38 W12 D7 L19 47-59 31; 16 dundee P38 W13 D4 L21 58-71 30; 17 hibernian P38 W10 D10 L18 57-72 30; 18 queens-park P38 W11 D7 L20 56-81 29; 19 raith-rovers P38 W8 D7 L23 42-91 23; 20 aberdeen P38 W7 D7 L24 36-68 21"
+  },
+  {
+    "id": "press-1917-belfast-tables-1916-17",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-belfast-tables-1916-17",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League"
+    ],
+    "notes": "R-566: Belfast and District League 1916-17, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1916-17.csv). glentoran first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. belfast district: 1 glentoran P10 W7 D3 L0 28-16 17; 2 distillery P10 W5 D4 L1 23-14 14; 3 linfield P10 W5 D3 L2 19-12 13; 4 cliftonville P10 W3 D3 L4 9-10 9; 5 glenavon P10 W1 D2 L7 13-28 4; 6 belfast-united P10 W0 D3 L7 7-19 3 Season dates (infobox): 9 September to 18 November 1916."
+  },
+  {
+    "id": "press-1918-lancashire-tables-1917-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-lancashire-tables-1917-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "R-566: Football League Lancashire Section 1917-18, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1917-18.csv). stoke first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. Championship Final printed: Leeds City 2-0 0-1 Stoke (Leeds won 2-1 on aggregate). lancashire principal: 1 stoke P30 W22 D4 L4 109-27 48; 2 liverpool P30 W21 D6 L3 101-26 48; 3 everton P30 W19 D6 L5 92-36 44; 4 ardwick P30 W15 D8 L7 57-28 38; 5 stockport-county P30 W17 D3 L10 59-32 37; 6 rochdale P30 W14 D9 L7 78-51 37; 7 bolton-wanderers P30 W13 D4 L13 68-70 30; 8 newton-heath P30 W11 D8 L11 45-49 30; 9 oldham-athletic P30 W11 D6 L13 50-59 28; 10 preston-north-end P30 W12 D3 L15 38-53 27; 11 burslem-port-vale P30 W9 D8 L13 47-58 26; 12 blackpool P30 W10 D5 L15 46-70 25; 13 southport-central P30 W8 D6 L16 33-69 22; 14 bury P30 W8 D5 L17 46-64 21; 15 burnley P30 W5 D4 L21 32-104 14; 16 blackburn-rovers P30 W2 D1 L27 22-127 5 | lancashire subsidiary a: 1 liverpool P6 W5 D0 L1 24-7 10; 2 everton P6 W5 D0 L1 19-7 10; 3 stockport-county P6 W2 D0 L4 6-13 4; 4 southport-central P6 W0 D0 L6 1-23 0 | lancashire subsidiary b: 1 ardwick P6 W4 D1 L1 11-4 9; 2 newton-heath P6 W3 D1 L2 6-7 7; 3 stoke P6 W2 D2 L2 10-5 6; 4 burslem-port-vale P6 W1 D0 L5 4-15 2 | lancashire subsidiary c: 1 preston-north-end P6 W4 D1 L1 10-8 9; 2 blackpool P6 W4 D0 L2 18-9 8; 3 burnley P6 W2 D1 L3 10-11 5; 4 blackburn-rovers P6 W1 D0 L5 3-13 2 | lancashire subsidiary d: 1 bolton-wanderers P6 W3 D1 L2 11-9 7; 2 oldham-athletic P6 W3 D1 L2 9-9 7; 3 rochdale P6 W3 D0 L3 13-8 6; 4 bury P6 W1 D2 L3 8-15 4"
+  },
+  {
+    "id": "press-1918-midland-tables-1917-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-midland-tables-1917-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "R-566: Football League Midland Section 1917-18, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1917-18.csv). leeds-city first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. Championship Final printed: Leeds City 2-0 0-1 Stoke (Leeds won 2-1 on aggregate). midland principal: 1 leeds-city P28 W23 D1 L4 75-23 47; 2 sheffield-united P28 W20 D1 L7 66-27 41; 3 small-heath P28 W14 D6 L8 59-38 34; 4 hull-city P28 W15 D4 L9 67-50 34; 5 nottingham-forest P28 W13 D4 L11 41-28 30; 6 bradford-park-avenue P28 W13 D4 L11 40-29 30; 7 leicester-fosse P28 W13 D3 L12 52-43 29; 8 huddersfield-town P28 W12 D2 L14 49-46 26; 9 rotherham-county P28 W8 D9 L11 42-52 25; 10 notts-county P28 W7 D9 L12 43-54 23; 11 sheffield-wednesday P28 W9 D5 L14 45-59 23; 12 grimsby-town P28 W5 D11 L12 24-62 21; 13 bradford-city P28 W8 D4 L16 34-55 20; 14 lincoln-city P28 W7 D5 L16 25-62 19; 15 barnsley P28 W8 D2 L18 40-74 18 | midland subsidiary a: 1 grimsby-town P6 W4 D1 L1 13-3 9; 2 hull-city P6 W3 D2 L1 12-9 8; 3 lincoln-city P6 W3 D1 L2 11-8 7; 4 gainsborough-trinity P6 W0 D0 L6 3-19 0 | midland subsidiary b: 1 notts-county P6 W4 D0 L2 19-9 8; 2 small-heath P6 W2 D2 L2 6-9 6; 3 leicester-fosse P6 W2 D1 L3 6-10 5; 4 nottingham-forest P6 W2 D1 L3 4-7 5 | midland subsidiary c: 1 sheffield-wednesday P6 W3 D2 L1 15-8 8; 2 barnsley P6 W3 D1 L2 14-12 7; 3 sheffield-united P6 W2 D1 L3 9-12 5; 4 rotherham-county P6 W1 D2 L3 4-10 4 | midland subsidiary d: 1 leeds-city P6 W3 D2 L1 8-6 8; 2 huddersfield-town P6 W3 D1 L2 13-11 7; 3 bradford-city P6 W1 D4 L1 8-8 6; 4 bradford-park-avenue P6 W1 D1 L4 8-12 3"
+  },
+  {
+    "id": "press-1918-london-tables-1917-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-london-tables-1917-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng18.html"
+    ],
+    "notes": "R-566: London Combination 1917-18, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1917-18.csv). chelsea first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. london principal: 1 chelsea P36 W21 D8 L7 82-39 50; 2 west-ham-united P36 W20 D9 L7 103-51 49; 3 fulham P36 W20 D7 L9 75-60 47; 4 tottenham-hotspur P36 W22 D2 L12 86-56 46; 5 royal-arsenal P36 W16 D5 L15 76-57 37; 6 brentford P36 W16 D3 L17 81-94 35; 7 crystal-palace P36 W13 D4 L19 54-83 30; 8 queens-park-rangers P36 W14 D2 L20 20-48 30; 9 millwall-athletic P36 W12 D4 L20 52-74 28; 10 clapton-orient P36 W2 D4 L30 34-104 8"
+  },
+  {
+    "id": "press-1918-scottish-tables-1917-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-scottish-tables-1917-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League"
+    ],
+    "notes": "R-566: Scottish League Division One 1917-18, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1917-18.csv). rangers first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. scottish league: 1 rangers P34 W25 D6 L3 66-24 56; 2 celtic P34 W24 D7 L3 66-26 55; 3 kilmarnock P34 W19 D5 L10 69-41 43; 4 greenock-morton P34 W17 D9 L8 53-42 43; 5 motherwell P34 W16 D9 L9 70-51 41; 6 partick-thistle P34 W14 D12 L8 51-37 40; 7 dumbarton P34 W13 D8 L13 48-49 34; 8 queens-park P34 W14 D6 L14 64-63 34; 9 clydebank P34 W14 D5 L15 55-56 33; 10 heart-of-midlothian P34 W14 D4 L16 41-58 32; 11 st-mirren P34 W11 D7 L16 42-50 29; 12 hamilton-academical P34 W11 D6 L17 52-63 28; 13 third-lanark P34 W10 D7 L17 56-62 27; 14 falkirk P34 W9 D9 L16 38-58 27; 15 airdrieonians P34 W10 D6 L18 46-58 26; 16 hibernian P34 W8 D9 L17 42-57 25; 17 clyde P34 W9 D2 L23 37-72 20; 18 ayr-united P34 W5 D9 L20 32-61 19"
+  },
+  {
+    "id": "press-1918-belfast-tables-1917-18",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-belfast-tables-1917-18",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League"
+    ],
+    "notes": "R-566: Belfast and District League 1917-18, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1917-18.csv). linfield first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. belfast district: 1 linfield P10 W8 D2 L0 30-5 18; 2 glentoran P10 W7 D2 L1 18-5 16; 3 distillery P10 W4 D2 L4 14-14 10; 4 belfast-united P10 W2 D2 L6 11-17 6; 5 cliftonville P10 W1 D4 L5 9-16 6; 6 glenavon P10 W2 D0 L8 5-30 4 Season dates (infobox): 8 September to 17 November 1917."
+  },
+  {
+    "id": "press-1919-lancashire-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-lancashire-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: Football League Lancashire Section 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). everton first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. Championship Final printed: Nottingham Forest 0-0 1-0 Everton (Forest won 1-0 on aggregate). lancashire principal: 1 everton P30 W27 D2 L1 108-26 56; 2 stoke P30 W20 D3 L7 84-36 43; 3 liverpool P30 W19 D4 L7 82-33 42; 4 bolton-wanderers P30 W15 D6 L9 58-58 36; 5 ardwick P30 W15 D3 L12 57-36 33; 6 southport-central P30 W15 D3 L12 49-53 33; 7 preston-north-end P30 W12 D6 L12 41-51 30; 8 stockport-county P30 W11 D7 L12 48-52 29; 9 newton-heath P30 W11 D5 L14 51-50 27; 10 rochdale P30 W11 D5 L14 56-61 27; 11 blackpool P30 W10 D5 L15 45-61 25; 12 burslem-port-vale P30 W10 D4 L16 39-77 24; 13 burnley P30 W10 D3 L17 54-76 23; 14 bury P30 W7 D6 L17 27-58 20; 15 oldham-athletic P30 W7 D4 L19 39-62 18; 16 blackburn-rovers P30 W5 D4 L21 35-83 14 | lancashire subsidiary a: 1 blackpool P6 W3 D2 L1 13-7 8; 2 burnley P6 W3 D1 L2 15-8 7; 3 preston-north-end P6 W3 D1 L2 6-7 7; 4 blackburn-rovers P6 W0 D2 L4 6-18 2 | lancashire subsidiary b: 1 oldham-athletic P6 W5 D0 L1 17-4 10; 2 bolton-wanderers P6 W5 D0 L1 16-9 10; 3 rochdale P6 W1 D0 L5 5-13 2; 4 bury P6 W1 D0 L5 4-16 2 | lancashire subsidiary c: 1 ardwick P6 W5 D1 L0 14-4 11; 2 stoke P6 W2 D2 L2 9-10 6; 3 newton-heath P6 W2 D0 L4 9-14 4; 4 burslem-port-vale P6 W1 D1 L4 9-13 3 | lancashire subsidiary d: 1 liverpool P6 W4 D2 L0 13-6 10; 2 stockport-county P6 W3 D1 L2 7-6 7; 3 southport-central P6 W2 D0 L4 9-12 4; 4 everton P6 W1 D1 L4 5-10 3"
+  },
+  {
+    "id": "press-1919-midland-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-midland-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: Football League Midland Section 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). nottingham-forest first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. Championship Final printed: Nottingham Forest 0-0 1-0 Everton (Forest won 1-0 on aggregate). midland principal: 1 nottingham-forest P30 W18 D6 L6 59-31 42; 2 small-heath P30 W20 D1 L9 72-36 41; 3 notts-county P30 W16 D9 L5 65-38 41; 4 leeds-city P30 W17 D4 L9 53-38 38; 5 bradford-park-avenue P30 W15 D7 L8 53-41 37; 6 huddersfield-town P30 W13 D8 L9 45-45 34; 7 hull-city P30 W12 D7 L11 48-42 31; 8 sheffield-united P30 W12 D6 L12 56-47 30; 9 coventry-city P30 W13 D4 L13 55-59 30; 10 leicester-fosse P30 W13 D3 L14 53-53 29; 11 sheffield-wednesday P30 W11 D6 L13 49-49 28; 12 lincoln-city P30 W10 D4 L16 38-59 24; 13 bradford-city P30 W9 D4 L17 48-56 22; 14 barnsley P30 W9 D3 L18 45-79 21; 15 grimsby-town P30 W7 D6 L17 40-69 20; 16 rotherham-county P30 W2 D8 L20 23-60 12 | midland subsidiary a: 1 sheffield-united P6 W5 D1 L0 14-3 11; 2 sheffield-wednesday P6 W3 D1 L2 11-10 7; 3 barnsley P6 W1 D1 L4 13-18 3; 4 rotherham-county P6 W1 D1 L4 11-18 3 | midland subsidiary b: 1 small-heath P6 W5 D0 L1 13-7 10; 2 leicester-fosse P6 W3 D0 L3 10-13 6; 3 notts-county P6 W2 D0 L4 13-13 4; 4 nottingham-forest P6 W2 D0 L4 7-10 4 | midland subsidiary c: 1 bradford-park-avenue P6 W3 D2 L1 13-6 8; 2 huddersfield-town P6 W2 D3 L1 7-4 7; 3 leeds-city P6 W3 D0 L3 10-9 6; 4 bradford-city P6 W1 D1 L4 4-15 3 | midland subsidiary d: 1 hull-city P6 W4 D0 L2 11-7 8; 2 coventry-city P6 W3 D2 L1 7-6 8; 3 grimsby-town P6 W2 D1 L3 8-10 5; 4 lincoln-city P6 W1 D1 L4 6-9 3"
+  },
+  {
+    "id": "press-1919-london-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-london-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: London Combination 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). brentford first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. london principal: 1 brentford P36 W20 D9 L7 94-46 49; 2 royal-arsenal P36 W20 D5 L11 85-56 45; 3 west-ham-united P36 W17 D7 L12 65-51 41; 4 fulham P36 W17 D6 L13 70-55 40; 5 queens-park-rangers P36 W16 D7 L13 69-60 39; 6 chelsea P36 W13 D11 L12 70-53 37; 7 crystal-palace P36 W14 D6 L16 66-73 34; 8 tottenham-hotspur P36 W13 D8 L15 52-72 34; 9 millwall-athletic P36 W10 D9 L17 50-67 29; 10 clapton-orient P36 W3 D6 L27 35-123 12"
+  },
+  {
+    "id": "press-1919-victory-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-victory-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566: Victory Leagues 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). west-bromwich-albion first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. midland victory: 1 west-bromwich-albion P6 W3 D1 L2 12-5 7; 2 derby-county P6 W3 D1 L2 11-9 7; 3 wolverhampton-wanderers P6 W2 D3 L1 9-9 7; 4 aston-villa P6 W1 D1 L4 9-18 3 | northern victory: 1 middlesbrough P14 W10 D1 L3 29-12 21; 2 sunderland P14 W8 D2 L4 32-20 18; 3 south-shields P14 W5 D5 L4 27-25 15; 4 scotswood P14 W5 D4 L5 29-24 14; 5 newcastle-united P14 W5 D4 L5 21-23 14; 6 darlington-forge P14 W5 D2 L7 15-27 12; 7 hartlepools-united P14 W5 D1 L8 34-34 11; 8 durham-city P14 W2 D3 L9 8-30 7"
+  },
+  {
+    "id": "press-1919-scottish-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-scottish-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Football_League"
+    ],
+    "notes": "R-566: Scottish League Division One 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). celtic first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. scottish league: 1 celtic P34 W26 D6 L2 71-22 58; 2 rangers P34 W26 D5 L3 86-16 57; 3 greenock-morton P34 W18 D11 L5 76-40 47; 4 partick-thistle P34 W17 D7 L10 62-43 41; 5 motherwell P34 W14 D10 L10 51-40 38; 6 ayr-united P34 W15 D8 L11 62-53 38; 7 heart-of-midlothian P34 W14 D9 L11 59-52 37; 8 kilmarnock P34 W14 D7 L13 61-59 35; 9 queens-park P34 W15 D5 L14 59-57 35; 10 st-mirren P34 W10 D12 L12 43-55 32; 11 clydebank P34 W12 D8 L14 54-65 32; 12 third-lanark P34 W11 D9 L14 60-62 31; 13 airdrieonians P34 W9 D11 L14 45-54 29; 14 hamilton-academical P34 W11 D5 L18 49-75 27; 15 dumbarton P34 W7 D8 L19 31-58 22; 16 clyde P34 W7 D6 L21 45-75 20; 17 falkirk P34 W6 D8 L20 46-73 20; 18 hibernian P34 W5 D3 L26 30-91 13"
+  },
+  {
+    "id": "press-1919-belfast-tables-1918-19",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-belfast-tables-1918-19",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
+    ],
+    "notes": "R-566: Belfast and District League 1918-19, tables as printed (checked in code: P = W+D+L, Pts = 2W+D, goals for = against in each; exceptions are noted in docs/data/wartime_tables_1918-19.csv). belfast-celtic first in the first table listed. Dated to the season (no closing day printed). Club ids as staged. belfast district: 1 belfast-celtic P10 W7 D1 L2 15-7 15; 2 linfield P10 W7 D1 L2 15-8 15; 3 glentoran P10 W5 D1 L4 11-9 11; 4 distillery P10 W2 D4 L4 11-12 8; 5 belfast-united P10 W2 D2 L6 12-19 6; 6 cliftonville P10 W1 D3 L6 7-16 5 Season dates (infobox): 7 September 1918 to 16 April 1919."
+  },
+  {
+    "id": "press-1919-0322-scotland-v-ireland-victory-international",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-03-22",
+    "effective": "1919-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-0322-scotland-v-ireland-victory-international",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victory_Internationals"
+    ],
+    "notes": "R-566: Victory International (unofficial), Scotland 2-1 Ireland, Ibrox Park, 1919-03-22. Date, score and ground as printed on Wikipedia \"Victory Internationals\"; no crowd, scorers or line-ups read."
+  },
+  {
+    "id": "press-1919-0419-ireland-v-scotland-victory-international",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-19",
+    "effective": "1919-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-0419-ireland-v-scotland-victory-international",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victory_Internationals"
+    ],
+    "notes": "R-566: Victory International (unofficial), Ireland 0-0 Scotland, Windsor Park, Belfast, 1919-04-19. Date, score and ground as printed on Wikipedia \"Victory Internationals\"; no crowd, scorers or line-ups read."
+  },
+  {
+    "id": "press-1919-0426-england-v-scotland-victory-international",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-26",
+    "effective": "1919-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-0426-england-v-scotland-victory-international",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victory_Internationals"
+    ],
+    "notes": "R-566: Victory International (unofficial), England 2-2 Scotland, Goodison Park, 1919-04-26. Date, score and ground as printed on Wikipedia \"Victory Internationals\"; no crowd, scorers or line-ups read."
+  },
+  {
+    "id": "press-1919-0503-scotland-v-england-victory-international",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-05-03",
+    "effective": "1919-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-0503-scotland-v-england-victory-international",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victory_Internationals"
+    ],
+    "notes": "R-566: Victory International (unofficial), Scotland 3-4 England, Hampden Park, 1919-05-03. Date, score and ground as printed on Wikipedia \"Victory Internationals\"; no crowd, scorers or line-ups read."
+  },
+  {
+    "id": "press-1919-0416-belfast-district-playoff-celtic-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-16",
+    "effective": "1919-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-0416-belfast-district-playoff-celtic-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Belfast_%26_District_League"
+    ],
+    "notes": "R-566: Belfast and District League 1918-19 championship play-off, Belfast Celtic 1-0 Linfield, 16 April 1919, scorer printed McKinney, attendance 14,000 (Wikipedia, raw wikitext of the play-off box). Belfast Celtic and Linfield were level on 15 points. Ground not read."
   }
 ]

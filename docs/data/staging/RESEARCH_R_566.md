@@ -23,3 +23,16 @@ Events: 15 table events (Lancashire, Midland, London, Victory Leagues 1918-19, S
 - No free page read prints a dated football decision tied to the 11 Nov 1918 armistice, the League's plan for 1918-19 or a "Victory Cup"; none staged (Wikipedia 1917-18 and 1918-19 in English football print no dates).
 - Scottish and Belfast grids have no dates or crowds; section results, players' pay, guest players, Gold Cup / City Cup, London Combination subsidiary tournaments 1916-17..1918-19 not read.
 - Two wartime clubs (Scotswood, Darlington Forge) lack towns; Scottish squads for the three seasons not started.
+
+## Fold (R-566, 2026-12-04)
+- `incoming/R-566/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `competitions.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916-17/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916-17/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917-18/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917-18/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918-19/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918-19/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

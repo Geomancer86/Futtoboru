@@ -1171,3 +1171,4 @@
 - 2026-12-04 · CLAIM (research) · R-567 Pack D 1923-25.
 - 2026-12-04 · HOLD (research) · R-565 @ e35d52b7 pushed; fold after R-566 + R-564 (contiguity). CLAIM R-568 Scottish 1919-22.
 - 2026-12-04 · MERGE (research) · R-568 @ 66f13755 · Scottish 1919-22 (validate 0 errors, validate.py 0); branch deleted (D49). CLAIM R-569 Irish League + Free State 1919-25.
+- 2026-12-04 · MERGE (research) · R-566 @ fd525ea6 · Pack D wartime 1916-19 (validate 0 errors); branch deleted (D49). Next: fold held R-564, R-565.
