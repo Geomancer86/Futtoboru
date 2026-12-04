@@ -57,6 +57,9 @@ public final class ReplyMarks {
         if (FriendlyArranger.MESSAGE_INVITATION.equals(type)) {
             return !stillProposed(game, m.getActionData()) || counterPending(game, m.getActionData()); // FC-01b: a counter is a reply for now
         }
+        if (com.rndmodgames.futtoboru.engine.cup.CharityCups.MSG_INVITATION.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.cup.CharityCups.answered(game, m); // CHARITY-01: accept / decline
+        }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
                 if (m.getId() != null && m.getId().equals(a.getLetter())) {

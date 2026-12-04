@@ -177,6 +177,9 @@ public class MatchResultRecorder {
         com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee.book(game, match, homeClub, awayClub);
 
         Club manager = game.getCurrentClub();
+        // CHARITY-01: a charity cup tie: the home club pays its own costs, the gate went to the charity
+        com.rndmodgames.futtoboru.engine.cup.CharityCups.afterMatch(game,
+                gameInstance.getSession().database().getGameData(), messageManager, match, homeClub, awayClub);
         // D36-8b: a place the committee changed at kick-off is named in a letter (before the result's own letters)
         if (messageManager != null && manager != null) {
             Message night = com.rndmodgames.futtoboru.engine.team.TeamSheets.committeeNightLetter(game, match, manager);
@@ -186,7 +189,9 @@ public class MatchResultRecorder {
         }
 
         // G-13: a friendly between two AI clubs sends no result letter (dozens a week would bury the inbox)
-        boolean aiFriendly = match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
+        boolean aiFriendly = match.getMatchType() != null
+                && (match.getMatchType() == Match.FRIENDLY_MATCH
+                        || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharityMatch(match)) // CHARITY-01
                 && (manager == null || manager.getId() == null
                         || (!manager.getId().equals(homeClub.getId()) && !manager.getId().equals(awayClub.getId())));
         if (messageManager != null && !aiFriendly) {

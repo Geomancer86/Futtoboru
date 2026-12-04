@@ -24,6 +24,9 @@ public class AdmissionChoice implements Serializable {
     private Integer ticketSeason;
     private Integer ticketHolders;
     private Integer ticketPence;
+    /** CHARITY-01: whether the holders of {@link #ticketSeason} are also admitted to home cup / friendly matches (era flags at the sale). */
+    private Boolean ticketsCup;
+    private Boolean ticketsFriendly;
     /** PRICE-AI: the goal the committee prices home gates for when it is handed the gate ({@code fill_ground}/{@code best_gate}); null = none chosen. */
     private String pricingGoal;
 
@@ -98,6 +101,20 @@ public class AdmissionChoice implements Serializable {
         this.ticketSeason = season;
         this.ticketHolders = holders;
         this.ticketPence = pence;
+    }
+
+    public boolean isTicketsCup() {
+        return Boolean.TRUE.equals(ticketsCup);
+    }
+
+    public boolean isTicketsFriendly() {
+        return Boolean.TRUE.equals(ticketsFriendly);
+    }
+
+    /** CHARITY-01: the matches besides the League's the booked tickets admit their holders to. */
+    public void setTicketAdmits(boolean cup, boolean friendly) {
+        this.ticketsCup = cup;
+        this.ticketsFriendly = friendly;
     }
 
     /** PRICE-AI: the committee's pricing goal when the gate is handed to it, or null when none is chosen. */
