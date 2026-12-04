@@ -78267,5 +78267,1256 @@
       "https://en.wikipedia.org/wiki/1924%E2%80%9325_FAI_Cup"
     ],
     "notes": "R-569: Cork Bohemians, as printed on the 1924-25 FAI Cup page (first round, lost 3-5 to Athlone Town on 10 January 1925). Placeholder: no club page read; name as printed (Cork from the name only). confidence placeholder."
+  },
+  {
+    "id": "aber-valley",
+    "name": "Aber Valley",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Aber Valley, as printed in the CSV sources (rows: welshcup 1923-24 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "aberaman",
+    "name": "Aberaman",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Aberaman, as printed in the CSV sources (rows: welshcup 1921-22 (2); welshcup 1922-23 (3); welshcup 1923-24 (2); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "abercarn",
+    "name": "Abercarn",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Abercarn, as printed in the CSV sources (rows: welshcup 1920-21 (2); welshcup 1921-22 (1); welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "aberdare-amateurs",
+    "name": "Aberdare Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Aberdare Amateurs, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "aberpergwm",
+    "name": "Aberpergwm",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Aberpergwm, as printed in the CSV sources (rows: welshcup 1923-24 (1); welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "abertridwr",
+    "name": "Abertridwr",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Abertridwr, as printed in the CSV sources (rows: welshcup 1922-23 (6)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "aberystwyth-university-college",
+    "name": "Aberystwyth Unv. Coll.",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Aberystwyth Unv. Coll., as printed in the CSV sources (rows: welshcup 1920-21 (4); welshcup 1921-22 (2); welshcup 1922-23 (2); welshcup 1923-24 (1); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "acrefair",
+    "name": "Acrefair",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Acrefair, as printed in the CSV sources (rows: welshcup 1923-24 (1); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "arbroath-athletic",
+    "name": "Arbroath Athletic",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Arbroath Athletic, as printed in the CSV sources (rows: scottishcup 1922-23 (1); scottishcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "argoed",
+    "name": "Argoed",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Argoed, as printed in the CSV sources (rows: welshcup 1922-23 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bala-comrades",
+    "name": "Bala Comrades",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Bala Comrades, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-comrades",
+    "name": "Bangor Comrades",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Bangor Comrades, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-railway",
+    "name": "Bangor Railway",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Bangor Railway, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-railway-institute",
+    "name": "Bangor Railway Institute",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Bangor Railway Institute, as printed in the CSV sources (rows: welshcup 1919-20 (4)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-town",
+    "name": "Bangor Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Bangor Town, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bangor-uc",
+    "name": "Bangor UC",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Bangor UC, as printed in the CSV sources (rows: welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bargoed",
+    "name": "Bargoed",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Bargoed, as printed in the CSV sources (rows: welshcup 1920-21 (2); welshcup 1921-22 (3); welshcup 1922-23 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bargoed-bl",
+    "name": "Bargoes BL",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Bargoes BL, as printed in the CSV sources (rows: welshcup 1923-24 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bargoed-rbl",
+    "name": "Bargoed RBL",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Bargoed RBL, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "barmouth-comrades",
+    "name": "Barmouth Comrades",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Barmouth Comrades, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "barry-town",
+    "name": "Barry Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Barry Town, as printed in the CSV sources (rows: welshcup 1920-21 (6); welshcup 1921-22 (4); welshcup 1922-23 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "berwick-rangers",
+    "name": "Berwick Rangers",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Berwick Rangers, as printed in the CSV sources (rows: scottishcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "blackwood-town",
+    "name": "Blackwood Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Blackwood Town, as printed in the CSV sources (rows: welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "breadalbane",
+    "name": "Breadalbane",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Breadalbane, as printed in the CSV sources (rows: scottishcup 1922-23 (1); scottishcup 1923-24 (1); scottishcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bridgend",
+    "name": "Bridgend",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Bridgend, as printed in the CSV sources (rows: welshcup 1920-21 (2); welshcup 1921-22 (6); welshcup 1922-23 (1); welshcup 1923-24 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "bridgend-town",
+    "name": "Bridgend Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Bridgend Town, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "broughton-ds",
+    "name": "Broughton DS",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Broughton DS, as printed in the CSV sources (rows: welshcup 1920-21 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "broughton-dsands",
+    "name": "Broughton DS&S",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Broughton DS&S, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "brymbo-and-green-united",
+    "name": "Brymbo & Green United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Brymbo & Green United, as printed in the CSV sources (rows: welshcup 1922-23 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "brymbo-green",
+    "name": "Brymbo Green",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Brymbo Green, as printed in the CSV sources (rows: welshcup 1920-21 (4); welshcup 1921-22 (6); welshcup 1923-24 (2); welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "buckley-athletic",
+    "name": "Buckley Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Buckley Athletic, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "buckley-comrades",
+    "name": "Buckley Comrades",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Buckley Comrades, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "buckley-united",
+    "name": "Buckley United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Buckley United, as printed in the CSV sources (rows: welshcup 1920-21 (3); welshcup 1921-22 (4); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "builth-wells",
+    "name": "Builth Wells",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Builth Wells, as printed in the CSV sources (rows: welshcup 1919-20 (2); welshcup 1920-21 (1); welshcup 1923-24 (2); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caernarvon",
+    "name": "Caernarvon",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Caernarvon, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (2); welshcup 1922-23 (1); welshcup 1923-24 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caernarvon-town",
+    "name": "Caernarvon Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Caernarvon Town, as printed in the CSV sources (rows: welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "caersws-cwr",
+    "name": "Caersws CWR",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Caersws CWR, as printed in the CSV sources (rows: welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-albion",
+    "name": "Cardiff Albion",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Cardiff Albion, as printed in the CSV sources (rows: welshcup 1919-20 (1); welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-amateurs",
+    "name": "Cardiff Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Cardiff Amateurs, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-bohemians",
+    "name": "Cardiff Bohemians",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Cardiff Bohemians, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (4)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-camerons",
+    "name": "Cardiff Camerons",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Cardiff Camerons, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (2); welshcup 1923-24 (3); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-city-res",
+    "name": "Cardiff City Res.",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Cardiff City Res., as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-civil-service",
+    "name": "Cardiff Civil Service",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Cardiff Civil Service, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cardiff-harlequins",
+    "name": "Cardiff Harlequins",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Cardiff Harlequins, as printed in the CSV sources (rows: welshcup 1919-20 (1); welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "chepstow",
+    "name": "Chepstow",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Chepstow, as printed in the CSV sources (rows: welshcup 1919-20 (3); welshcup 1920-21 (2); welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "civil-service-strollers",
+    "name": "Civil Service Strollers",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Civil Service Strollers, as printed in the CSV sources (rows: scottishcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "coldstream",
+    "name": "Coldstream",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Coldstream, as printed in the CSV sources (rows: scottishcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "colwyn-bay",
+    "name": "Colwyn Bay",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Colwyn Bay, as printed in the CSV sources (rows: welshcup 1919-20 (2); welshcup 1920-21 (2); welshcup 1921-22 (2); welshcup 1922-23 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "colwyn-bay-swifts",
+    "name": "Colwyn Bay Swifts",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Colwyn Bay Swifts, as printed in the CSV sources (rows: welshcup 1923-24 (5); welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "connahs-quay",
+    "name": "Connahs Quay",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Connahs Quay, as printed in the CSV sources (rows: welshcup 1919-20 (2); welshcup 1920-21 (6); welshcup 1921-22 (6); welshcup 1922-23 (1); welshcup 1923-24 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "conwy",
+    "name": "Conwy",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Conwy, as printed in the CSV sources (rows: welshcup 1919-20 (4); welshcup 1920-21 (1); welshcup 1921-22 (3); welshcup 1922-23 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "courtaulds",
+    "name": "Courtaulds",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Courtaulds, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (3); welshcup 1923-24 (3); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "crichtons-athletic",
+    "name": "Crichton's Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Crichton's Athletic, as printed in the CSV sources (rows: welshcup 1920-21 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cross-keys",
+    "name": "Cross Keys",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Cross Keys, as printed in the CSV sources (rows: welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cwm-town",
+    "name": "Cwm Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Cwm Town, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cwmbach",
+    "name": "Cwmbach",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Cwmbach, as printed in the CSV sources (rows: welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "cwmcarn",
+    "name": "Cwmcarn",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Cwmcarn, as printed in the CSV sources (rows: welshcup 1922-23 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "dalbeattie-star",
+    "name": "Dalbeattie Star",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Dalbeattie Star, as printed in the CSV sources (rows: scottishcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "dawley",
+    "name": "Dawley",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Dawley, as printed in the CSV sources (rows: welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder."
+  },
+  {
+    "id": "dolgellau",
+    "name": "Dolgellau",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Dolgellau, as printed in the CSV sources (rows: welshcup 1920-21 (4); welshcup 1921-22 (2); welshcup 1922-23 (1); welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "dunkeld-and-birnam",
+    "name": "Dunkeld and Birnam",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Dunkeld and Birnam, as printed in the CSV sources (rows: scottishcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "ewloe-green",
+    "name": "Ewloe Green",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Ewloe Green, as printed in the CSV sources (rows: welshcup 1921-22 (2); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "flint-town",
+    "name": "Flint Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Flint Town, as printed in the CSV sources (rows: welshcup 1921-22 (2); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "forden",
+    "name": "Forden",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Forden, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "garth-and-trevor-united",
+    "name": "Garth and Trevor United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Garth and Trevor United, as printed in the CSV sources (rows: welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gorseinon",
+    "name": "Gorseinon",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Gorseinon, as printed in the CSV sources (rows: welshcup 1921-22 (1); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "graessers",
+    "name": "Graessers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Graessers, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "graessers-monsanto",
+    "name": "Graessers Monsanto",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Graessers Monsanto, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1923-24 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "gwenfro",
+    "name": "Gwenfro",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Gwenfro, as printed in the CSV sources (rows: welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "hirwaun",
+    "name": "Hirwaun",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Hirwaun, as printed in the CSV sources (rows: welshcup 1922-23 (1); welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holyhead",
+    "name": "Holyhead",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Holyhead, as printed in the CSV sources (rows: welshcup 1920-21 (4); welshcup 1921-22 (1); welshcup 1922-23 (2); welshcup 1923-24 (2); welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "holyhead-railway-institute",
+    "name": "Holyhead Railway Inst.",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Holyhead Railway Inst., as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llanfairfechan",
+    "name": "Llanfairfechan",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Llanfairfechan, as printed in the CSV sources (rows: welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llangollen",
+    "name": "Llangollen",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Llangollen, as printed in the CSV sources (rows: welshcup 1922-23 (1); welshcup 1923-24 (3); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llanhileth",
+    "name": "Llanhileth",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Llanhileth, as printed in the CSV sources (rows: welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llay-hall",
+    "name": "Llay Hall",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Llay Hall, as printed in the CSV sources (rows: welshcup 1919-20 (1); welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "llay-main",
+    "name": "Llay Main",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Llay Main, as printed in the CSV sources (rows: welshcup 1923-24 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "lovells-athletic",
+    "name": "Lovell's Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Lovell's Athletic, as printed in the CSV sources (rows: welshcup 1921-22 (2); welshcup 1923-24 (4); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "machynnleth",
+    "name": "Machynnleth",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Machynnleth, as printed in the CSV sources (rows: welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "merthyr-ymca",
+    "name": "Merthyr YMCA",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Merthyr YMCA, as printed in the CSV sources (rows: welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "moorpark",
+    "name": "Moorpark",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: Moorpark, as printed in the CSV sources (rows: scottishcup 1922-23 (1); scottishcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "mynydd-isa",
+    "name": "Mynydd Isa",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Mynydd Isa, as printed in the CSV sources (rows: welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "new-broughton",
+    "name": "New Broughton",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: New Broughton, as printed in the CSV sources (rows: welshcup 1920-21 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "newtown-albion",
+    "name": "Newtown Albion",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Newtown Albion, as printed in the CSV sources (rows: welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "oakdale",
+    "name": "Oakdale",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Oakdale, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (2); welshcup 1923-24 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "oakengates",
+    "name": "Oakengates",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Oakengates, as printed in the CSV sources (rows: welshcup 1921-22 (6); welshcup 1922-23 (1); welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder."
+  },
+  {
+    "id": "ogwen-valley",
+    "name": "Ogwen Valley",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Ogwen Valley, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1); welshcup 1922-23 (2); welshcup 1923-24 (4)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "oswestry-comrades",
+    "name": "Oswestry Comrades",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Oswestry Comrades, as printed in the CSV sources (rows: welshcup 1919-20 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder."
+  },
+  {
+    "id": "oswestry-town",
+    "name": "Oswestry Town",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Oswestry Town, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1); welshcup 1922-23 (5); welshcup 1923-24 (7); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no founding year stated; country from the town named (Shropshire, England). confidence placeholder."
+  },
+  {
+    "id": "pembroke-dock",
+    "name": "Pembroke Dock",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Pembroke Dock, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1); welshcup 1922-23 (3); welshcup 1923-24 (3); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "pengam",
+    "name": "Pengam",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Pengam, as printed in the CSV sources (rows: welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "penmaenmawr",
+    "name": "Penmenmawr",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html",
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Penmenmawr, as printed in the CSV sources (rows: welshcup 1922-23 (1); welshcup 1923-24 (5); welshcup 1924-25 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "penrhiwceiber",
+    "name": "Penrhiwceiber",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Penrhiwceiber, as printed in the CSV sources (rows: welshcup 1923-24 (1); welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "penrhyn-quarry",
+    "name": "Penrhyn Quarry",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Penrhyn Quarry, as printed in the CSV sources (rows: welshcup 1924-25 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "pentre",
+    "name": "Pentre",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Pentre, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "pentre-united",
+    "name": "Pentre United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Pentre United, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "penycae",
+    "name": "Penycae",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Penycae, as printed in the CSV sources (rows: welshcup 1923-24 (4)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "pontllanfraith",
+    "name": "Pontllanfraith",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Pontllanfraith, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "porth-amateurs",
+    "name": "Porth Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Porth Amateurs, as printed in the CSV sources (rows: welshcup 1923-24 (3); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "powells-athletic",
+    "name": "Powell's Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Powell's Athletic, as printed in the CSV sources (rows: welshcup 1920-21 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rhosrobin",
+    "name": "Rhosrobin",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html",
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Rhosrobin, as printed in the CSV sources (rows: welshcup 1919-20 (1); welshcup 1920-21 (4); welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rhosymedre",
+    "name": "Rhosymedre",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Rhosymedre, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rhosymedre-druids",
+    "name": "Rhosymedre Druids",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html",
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Rhosymedre Druids, as printed in the CSV sources (rows: welshcup 1921-22 (4); welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "risca",
+    "name": "Risca",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Risca, as printed in the CSV sources (rows: welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "risca-town",
+    "name": "Risca Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Risca Town, as printed in the CSV sources (rows: welshcup 1923-24 (3); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "saltney-united",
+    "name": "Saltney United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Saltney United, as printed in the CSV sources (rows: welshcup 1919-20 (4)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "sealand-tenants",
+    "name": "Sealand Tenants",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Sealand Tenants, as printed in the CSV sources (rows: welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "shotton",
+    "name": "Shotton",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Shotton, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "shotton-institute",
+    "name": "Shotton Institute",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Shotton Institute, as printed in the CSV sources (rows: welshcup 1921-22 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "shotton-town",
+    "name": "Shotton Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Shotton Town, as printed in the CSV sources (rows: welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "st-andrews-university",
+    "name": "St Andrews University",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-570: St Andrews University, as printed in the CSV sources (rows: scottishcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "stansty",
+    "name": "Stansty",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Stansty, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "summerhill-united",
+    "name": "Summerhill United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Summerhill United, as printed in the CSV sources (rows: welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "swansea-amateurs",
+    "name": "Swansea Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html",
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "notes": "R-570: Swansea Amateurs, as printed in the CSV sources (rows: welshcup 1923-24 (4); welshcup 1924-25 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "talywain",
+    "name": "Talywain",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Talywain, as printed in the CSV sources (rows: welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "trecynon",
+    "name": "Trecynon",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Trecynon, as printed in the CSV sources (rows: welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "treherbert",
+    "name": "Treherbert",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Treherbert, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tryddyn-lodge",
+    "name": "Tryddyn Lodge",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Tryddyn Lodge, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tylorstown",
+    "name": "Tylorstown",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Tylorstown, as printed in the CSV sources (rows: welshcup 1923-24 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tywyn",
+    "name": "Towyn",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "notes": "R-570: Towyn, as printed in the CSV sources (rows: welshcup 1922-23 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "tywyn-rovers",
+    "name": "Tywyn Rovers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Tywyn Rovers, as printed in the CSV sources (rows: welshcup 1920-21 (2); welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "vron",
+    "name": "Vron",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Vron, as printed in the CSV sources (rows: welshcup 1919-20 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "waen-llwyd",
+    "name": "Waen Llwyd",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "notes": "R-570: Waen Llwyd, as printed in the CSV sources (rows: welshcup 1919-20 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wellington-st-george",
+    "name": "Wellington St George",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Wellington St George, as printed in the CSV sources (rows: welshcup 1920-21 (5)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wrexham-civil-service",
+    "name": "Wrexham Civil Service",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Wrexham Civil Service, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wrexham-comrades",
+    "name": "Wrexham Comrades",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "notes": "R-570: Wrexham Comrades, as printed in the CSV sources (rows: welshcup 1920-21 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wrexham-cs",
+    "name": "Wrexham CS",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "notes": "R-570: Wrexham CS, as printed in the CSV sources (rows: welshcup 1923-24 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "ystalafera",
+    "name": "Ystayfera",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html",
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "notes": "R-570: Ystayfera, as printed in the CSV sources (rows: welshcup 1920-21 (1); welshcup 1921-22 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
   }
 ]

@@ -200187,5 +200187,280 @@
     ],
     "notes": "PM (R-561 fold): birth as printed in the article (career box: Preston 1901-02, Man City 1903-05, Chelsea 1905-06, Hull 1906-07).",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1920-04-30",
+    "new": "1920-04-21",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1920-04-30",
+    "new": "1920-04-21",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1919-20 final: Cardiff City beat Wrexham 2-1 (the Racecourse Ground, Wrexham). Cardiff City: second Welsh Cup. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,618. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1919-20 final: Cardiff City beat Wrexham 2-1 (the Racecourse Ground, Wrexham). Cardiff City: second Welsh Cup. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,618. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). R-570: RSSSF https://www.rsssf.org/tablesw/wal1920.html prints the final Wrexham 1-2 Cardiff City on 21 April 1920 at the Racecourse Ground, Wrexham, attendance 6,618 (equal to the attendance above); event dated by that day.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1920.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1921-04-30",
+    "new": "1921-04-28",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1921-04-30",
+    "new": "1921-04-28",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1920-21 final: Wrexham beat Pontypridd 3-1 after a 1-1 draw (drawn at Ninian Park, Cardiff; replay at Gay Meadow, Shrewsbury). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000 (draw), 8,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1920-21 final: Wrexham beat Pontypridd 3-1 after a 1-1 draw (drawn at Ninian Park, Cardiff; replay at Gay Meadow, Shrewsbury). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000 (draw), 8,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). R-570: RSSSF https://www.rsssf.org/tablesw/wal1921.html prints the draw on 16 April 1921 at Ninian Park, Cardiff (7,000) and the replay on 28 April 1921 at Gay Meadow, Shrewsbury (8,000), Wrexham 3-1 Pontypridd; event dated by the deciding match (28 April).",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1921.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1922-04-30",
+    "new": "1922-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1922-04-30",
+    "new": "1922-05-04",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1921-22 final: Cardiff City beat Ton Pentre 2-0 at Taff Vale Park, Pontypridd (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1921-22 final: Cardiff City beat Ton Pentre 2-0 at Taff Vale Park, Pontypridd (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1922.html prints the final Ton Pentre 0-2 Cardiff City on 4 May 1922 at Taff Vale Park, Pontypridd (printed 'Parkl'), attendance 8,000; event dated by that day.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1922.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-welsh-cup-final-cardiff-city",
+    "field": "announced",
+    "old": "1923-04-30",
+    "new": "1923-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-welsh-cup-final-cardiff-city",
+    "field": "effective",
+    "old": "1923-04-30",
+    "new": "1923-05-03",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-welsh-cup-final-cardiff-city",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-welsh-cup-final-cardiff-city",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1922-23 final: Cardiff City beat Aberdare Athletic 3-2 at Vetch Field, Swansea (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1922-23 final: Cardiff City beat Aberdare Athletic 3-2 at Vetch Field, Swansea (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1923.html prints the final Aberdare 2-3 Cardiff City on 3 May 1923 at the Vetch Field, Swansea, attendance 8,000; event dated by that day.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1923.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1924-04-30",
+    "new": "1924-05-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1924-04-30",
+    "new": "1924-05-01",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1923-24 final: Wrexham beat Merthyr Town 1-0 in a replay at the Racecourse Ground, Wrexham (8,000), after a 2-2 draw with Merthyr Town at Taff Vale Park, Pontypridd (4,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1923-24 final: Wrexham beat Merthyr Town 1-0 in a replay at the Racecourse Ground, Wrexham (8,000), after a 2-2 draw with Merthyr Town at Taff Vale Park, Pontypridd (4,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1924.html prints the draw (2-2) on 30 April 1924 at Taff Vale Park, Pontypridd (4,000; the note above says 4,500) and the replay on 1 May 1924 at the Racecourse Ground, Wrexham (8,000), Wrexham 1-0 Merthyr Town; event dated by the replay (1 May).",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1924.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1925-04-30",
+    "new": "1925-04-29",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1925-04-30",
+    "new": "1925-04-29",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-131: Welsh Cup 1924-25 final: Wrexham beat Fflint 3-1 at Racecourse Ground, Wrexham (attendance 6,565). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known).",
+    "new": "R-131: Welsh Cup 1924-25 final: Wrexham beat Fflint 3-1 at Racecourse Ground, Wrexham (attendance 6,565). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1925.html prints the final Wrexham 3-1 Flint (the note above: Fflint) on 29 April 1925 at the Racecourse Ground, Wrexham, attendance 6,565; event dated by that day.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1925.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-scottish-cup-final-airdrieonians-hibernian",
+    "field": "notes",
+    "old": "R-105: Scottish Cup final 1923-24, Ibrox Park, 19 April 1924: Airdrieonians 2-0 Hibernian (59,218), Willie Russell 4' and 37'; referee T. Dougray; Airdrie's only Scottish Cup. Airdrieonians (manager Willie Orr): Jock Ewart; Alex Dick, George McQueen; Tom Preston, Jock McDougall, Bob Bennie; James Reid, Willie Russell, Hughie Gallacher, Bob McPhail, Jimmy Somerville. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, William Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 22 March: Airdrie 2-1 Falkirk at Celtic Park (30,000); Hibernian 0-0 Aberdeen at Dens Park, 0-0 aet (26 March) and 1-0 (9 April, second replay). Airdrie beat Ayr United 1-1, 0-0, 1-0 and Hibernian beat Kilmarnock 2-2, 1-1, 2-1 in the fourth round.",
+    "new": "R-105: Scottish Cup final 1923-24, Ibrox Park, 19 April 1924: Airdrieonians 2-0 Hibernian (59,218), Willie Russell 4' and 37'; referee T. Dougray; Airdrie's only Scottish Cup. Airdrieonians (manager Willie Orr): Jock Ewart; Alex Dick, George McQueen; Tom Preston, Jock McDougall, Bob Bennie; James Reid, Willie Russell, Hughie Gallacher, Bob McPhail, Jimmy Somerville. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, William Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 22 March: Airdrie 2-1 Falkirk at Celtic Park (30,000); Hibernian 0-0 Aberdeen at Dens Park, 0-0 aet (26 March) and 1-0 (9 April, second replay). Airdrie beat Ayr United 1-1, 0-0, 1-0 and Hibernian beat Kilmarnock 2-2, 1-1, 2-1 in the fourth round. R-570: RSSSF https://www.rsssf.org/tabless/scotcuphistfull.html prints the 1923-24 quarter-final as Hibernian 2-2 Partick Thistle, 1-1 aet (replay), 2-1 (second replay at Celtic Park), not Kilmarnock; Kilmarnock lost 0-1 to Ayr United in the second round. The scores above are the Hibernian ties as RSSSF prints them against Partick Thistle.",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "applied": true
   }
 ]

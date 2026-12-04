@@ -37565,9 +37565,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1924_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1924_Scottish_Cup_final",
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
     ],
-    "notes": "R-105: Scottish Cup final 1923-24, Ibrox Park, 19 April 1924: Airdrieonians 2-0 Hibernian (59,218), Willie Russell 4' and 37'; referee T. Dougray; Airdrie's only Scottish Cup. Airdrieonians (manager Willie Orr): Jock Ewart; Alex Dick, George McQueen; Tom Preston, Jock McDougall, Bob Bennie; James Reid, Willie Russell, Hughie Gallacher, Bob McPhail, Jimmy Somerville. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, William Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 22 March: Airdrie 2-1 Falkirk at Celtic Park (30,000); Hibernian 0-0 Aberdeen at Dens Park, 0-0 aet (26 March) and 1-0 (9 April, second replay). Airdrie beat Ayr United 1-1, 0-0, 1-0 and Hibernian beat Kilmarnock 2-2, 1-1, 2-1 in the fourth round."
+    "notes": "R-105: Scottish Cup final 1923-24, Ibrox Park, 19 April 1924: Airdrieonians 2-0 Hibernian (59,218), Willie Russell 4' and 37'; referee T. Dougray; Airdrie's only Scottish Cup. Airdrieonians (manager Willie Orr): Jock Ewart; Alex Dick, George McQueen; Tom Preston, Jock McDougall, Bob Bennie; James Reid, Willie Russell, Hughie Gallacher, Bob McPhail, Jimmy Somerville. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, William Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 22 March: Airdrie 2-1 Falkirk at Celtic Park (30,000); Hibernian 0-0 Aberdeen at Dens Park, 0-0 aet (26 March) and 1-0 (9 April, second replay). Airdrie beat Ayr United 1-1, 0-0, 1-0 and Hibernian beat Kilmarnock 2-2, 1-1, 2-1 in the fourth round. R-570: RSSSF https://www.rsssf.org/tabless/scotcuphistfull.html prints the 1923-24 quarter-final as Hibernian 2-2 Partick Thistle, 1-1 aet (replay), 2-1 (second replay at Celtic Park), not Kilmarnock; Kilmarnock lost 0-1 to Ayr United in the second round. The scores above are the Hibernian ties as RSSSF prints them against Partick Thistle."
   },
   {
     "id": "press-1925-scottish-cup-final-celtic-dundee",
@@ -38152,9 +38153,9 @@
     "id": "press-1920-welsh-cup-final-cardiff-city",
     "kind": "authority",
     "authority": "press",
-    "announced": "1920-04-30",
-    "effective": "1920-04-30",
-    "dateCertainty": "season",
+    "announced": "1920-04-21",
+    "effective": "1920-04-21",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -38167,17 +38168,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1920.html"
     ],
-    "notes": "R-105: Welsh Cup 1919-20 final: Cardiff City beat Wrexham 2-1 (the Racecourse Ground, Wrexham). Cardiff City: second Welsh Cup. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,618. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1919-20 final: Cardiff City beat Wrexham 2-1 (the Racecourse Ground, Wrexham). Cardiff City: second Welsh Cup. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,618. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). R-570: RSSSF https://www.rsssf.org/tablesw/wal1920.html prints the final Wrexham 1-2 Cardiff City on 21 April 1920 at the Racecourse Ground, Wrexham, attendance 6,618 (equal to the attendance above); event dated by that day."
   },
   {
     "id": "press-1921-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1921-04-30",
-    "effective": "1921-04-30",
-    "dateCertainty": "season",
+    "announced": "1921-04-28",
+    "effective": "1921-04-28",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -38190,9 +38192,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1921.html"
     ],
-    "notes": "R-105: Welsh Cup 1920-21 final: Wrexham beat Pontypridd 3-1 after a 1-1 draw (drawn at Ninian Park, Cardiff; replay at Gay Meadow, Shrewsbury). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000 (draw), 8,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1920-21 final: Wrexham beat Pontypridd 3-1 after a 1-1 draw (drawn at Ninian Park, Cardiff; replay at Gay Meadow, Shrewsbury). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000 (draw), 8,000 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). R-570: RSSSF https://www.rsssf.org/tablesw/wal1921.html prints the draw on 16 April 1921 at Ninian Park, Cardiff (7,000) and the replay on 28 April 1921 at Gay Meadow, Shrewsbury (8,000), Wrexham 3-1 Pontypridd; event dated by the deciding match (28 April)."
   },
   {
     "id": "press-1904-welsh-league-founded",
@@ -72444,9 +72447,9 @@
     "id": "press-1922-welsh-cup-final-cardiff-city",
     "kind": "authority",
     "authority": "press",
-    "announced": "1922-04-30",
-    "effective": "1922-04-30",
-    "dateCertainty": "season",
+    "announced": "1922-05-04",
+    "effective": "1922-05-04",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -72459,17 +72462,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1922.html"
     ],
-    "notes": "R-131: Welsh Cup 1921-22 final: Cardiff City beat Ton Pentre 2-0 at Taff Vale Park, Pontypridd (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known)."
+    "notes": "R-131: Welsh Cup 1921-22 final: Cardiff City beat Ton Pentre 2-0 at Taff Vale Park, Pontypridd (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1922.html prints the final Ton Pentre 0-2 Cardiff City on 4 May 1922 at Taff Vale Park, Pontypridd (printed 'Parkl'), attendance 8,000; event dated by that day."
   },
   {
     "id": "press-1923-welsh-cup-final-cardiff-city",
     "kind": "authority",
     "authority": "press",
-    "announced": "1923-04-30",
-    "effective": "1923-04-30",
-    "dateCertainty": "season",
+    "announced": "1923-05-03",
+    "effective": "1923-05-03",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -72482,17 +72486,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1923.html"
     ],
-    "notes": "R-131: Welsh Cup 1922-23 final: Cardiff City beat Aberdare Athletic 3-2 at Vetch Field, Swansea (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known)."
+    "notes": "R-131: Welsh Cup 1922-23 final: Cardiff City beat Aberdare Athletic 3-2 at Vetch Field, Swansea (attendance 8,000). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1923.html prints the final Aberdare 2-3 Cardiff City on 3 May 1923 at the Vetch Field, Swansea, attendance 8,000; event dated by that day."
   },
   {
     "id": "press-1924-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1924-04-30",
-    "effective": "1924-04-30",
-    "dateCertainty": "season",
+    "announced": "1924-05-01",
+    "effective": "1924-05-01",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -72505,17 +72510,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1924.html"
     ],
-    "notes": "R-131: Welsh Cup 1923-24 final: Wrexham beat Merthyr Town 1-0 in a replay at the Racecourse Ground, Wrexham (8,000), after a 2-2 draw with Merthyr Town at Taff Vale Park, Pontypridd (4,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known)."
+    "notes": "R-131: Welsh Cup 1923-24 final: Wrexham beat Merthyr Town 1-0 in a replay at the Racecourse Ground, Wrexham (8,000), after a 2-2 draw with Merthyr Town at Taff Vale Park, Pontypridd (4,500). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1924.html prints the draw (2-2) on 30 April 1924 at Taff Vale Park, Pontypridd (4,000; the note above says 4,500) and the replay on 1 May 1924 at the Racecourse Ground, Wrexham (8,000), Wrexham 1-0 Merthyr Town; event dated by the replay (1 May)."
   },
   {
     "id": "press-1925-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1925-04-30",
-    "effective": "1925-04-30",
-    "dateCertainty": "season",
+    "announced": "1925-04-29",
+    "effective": "1925-04-29",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -72528,9 +72534,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1925.html"
     ],
-    "notes": "R-131: Welsh Cup 1924-25 final: Wrexham beat Fflint 3-1 at Racecourse Ground, Wrexham (attendance 6,565). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known)."
+    "notes": "R-131: Welsh Cup 1924-25 final: Wrexham beat Fflint 3-1 at Racecourse Ground, Wrexham (attendance 6,565). Source: the table of https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals read through the fetch tool's summary (first 100,000 of 159,702 characters, which covers the rows); the day, scorers and line-ups are not on that page and it has no separate article for this final. Event dated 30 April of the closing year as the earlier finals are (day not known). R-570: RSSSF https://www.rsssf.org/tablesw/wal1925.html prints the final Wrexham 3-1 Flint (the note above: Fflint) on 29 April 1925 at the Racecourse Ground, Wrexham, attendance 6,565; event dated by that day."
   },
   {
     "id": "press-1926-welsh-cup-final-ebbw-vale",
@@ -638197,5 +638204,79 @@
       "https://en.wikipedia.org/wiki/Estonia_national_football_team_results_(1920%E2%80%931940)"
     ],
     "notes": "R-572: Estonia 1-4 Poland, friendly, Kalevi staadion, Tallinn, attendance 4,000. Printed dates differ: the Poland page prints 30 September 1923 (the day the Estonia and Finland pages put Estonia 2-1 Finland in Tallinn), the Estonia page prints 25 September 1923. Neither exact day is used; month certainty only. Unverified, no scorers read."
+  },
+  {
+    "id": "press-1923-scottish-tables-1922-23",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-04-30",
+    "effective": "1923-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-scottish-tables-1922-23",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Scottish_Division_Two"
+    ],
+    "notes": "R-570: Scottish League 1922-23, divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw computed by the page; wins = losses in each division). Division One (champions Rangers): 1 rangers P38 W23 D9 L6 67-29 55; 2 airdrieonians P38 W20 D10 L8 58-38 50; 3 celtic P38 W19 D8 L11 52-39 46; 4 falkirk P38 W14 D17 L7 44-32 45; 5 aberdeen P38 W15 D12 L11 46-34 42; 6 st-mirren P38 W15 D12 L11 54-44 42; 7 dundee P38 W17 D7 L14 51-45 41; 8 hibernian P38 W17 D7 L14 45-40 41; 9 raith-rovers P38 W13 D13 L12 31-43 39; 10 ayr-united P38 W13 D12 L13 43-44 38; 11 partick-thistle P38 W14 D9 L15 51-48 37; 12 heart-of-midlothian P38 W11 D15 L12 51-50 37; 13 motherwell P38 W13 D10 L15 59-60 36; 14 greenock-morton P38 W12 D11 L15 44-47 35; 15 kilmarnock P38 W14 D7 L17 57-66 35; 16 clyde P38 W12 D9 L17 36-44 33; 17 third-lanark P38 W11 D8 L19 40-59 30; 18 hamilton-academical P38 W11 D7 L20 43-59 29; 19 albion-rovers P38 W8 D10 L20 38-64 26; 20 alloa-athletic P38 W6 D11 L21 27-52 23. Division Two (champions Queen's Park): 1 queens-park P38 W24 D9 L5 73-31 57; 2 clydebank P38 W21 D10 L7 69-29 52; 3 st-johnstone P38 W19 D12 L7 60-39 50; 4 dumbarton P38 W17 D8 L13 61-40 42; 5 bathgate P38 W16 D9 L13 67-55 41; 6 armadale P38 W15 D11 L12 63-52 41; 7 boness P38 W12 D17 L9 48-46 41; 8 broxburn-united P38 W14 D12 L12 42-45 40; 9 east-fife P38 W16 D7 L15 48-42 39; 10 lochgelly-united P38 W16 D5 L17 41-64 37; 11 cowdenbeath P38 W16 D6 L16 56-52 38; 12 kings-park P38 W14 D6 L18 46-59 34; 13 dunfermline-athletic P38 W11 D11 L16 46-44 33; 14 stenhousemuir P38 W13 D7 L18 53-67 33; 15 forfar-athletic P38 W13 D7 L18 53-73 33; 16 johnstone P38 W13 D6 L19 41-62 32; 17 vale-of-leven P38 W11 D8 L19 50-59 30; 18 st-bernards P38 W8 D15 L15 39-50 31; 19 east-stirlingshire P38 W10 D8 L20 48-69 28; 20 arbroath P38 W8 D12 L18 45-71 28. Division Two has no results grid on the page (table only); its markup carries points adjustments of -2 for St Johnstone, Cowdenbeath and St Bernard's (read through the fetch summary; the page says 2 points deducted), so those clubs' printed points are 2W + D less 2 and the Pts above are before the adjustment; positions as printed. Division Three began in 1923-24. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1924-scottish-tables-1923-24",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-04-30",
+    "effective": "1924-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-scottish-tables-1923-24",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Scottish_Division_Two",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Scottish_Division_Three"
+    ],
+    "notes": "R-570: Scottish League 1923-24, divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw computed by the page; wins = losses in each division). Division One (champions Rangers): 1 rangers P38 W25 D9 L4 72-22 59; 2 airdrieonians P38 W20 D10 L8 72-46 50; 3 celtic P38 W17 D12 L9 56-33 46; 4 raith-rovers P38 W18 D7 L13 56-38 43; 5 dundee P38 W15 D13 L10 70-57 43; 6 st-mirren P38 W15 D12 L11 53-45 42; 7 hibernian P38 W15 D11 L12 66-52 41; 8 partick-thistle P38 W15 D9 L14 58-55 39; 9 heart-of-midlothian P38 W14 D10 L14 61-50 38; 10 motherwell P38 W15 D7 L16 58-63 37; 11 greenock-morton P38 W16 D5 L17 48-54 37; 12 hamilton-academical P38 W15 D6 L17 52-57 36; 13 aberdeen P38 W13 D10 L15 37-41 36; 14 ayr-united P38 W12 D10 L16 38-60 34; 15 falkirk P38 W13 D6 L19 46-53 32; 16 kilmarnock P38 W12 D8 L18 48-65 32; 17 queens-park P38 W11 D9 L18 43-60 31; 18 third-lanark P38 W11 D8 L19 54-78 30; 19 clyde P38 W10 D9 L19 40-70 29; 20 clydebank P38 W10 D5 L23 42-71 25. Division Two (champions St Johnstone): 1 st-johnstone P38 W22 D12 L4 79-31 56; 2 cowdenbeath P38 W23 D9 L6 78-33 55; 3 bathgate P38 W16 D12 L10 58-49 44; 4 stenhousemuir P38 W16 D11 L11 58-45 43; 5 albion-rovers P38 W15 D12 L11 67-53 42; 6 kings-park P38 W16 D10 L12 67-57 42; 7 dunfermline-athletic P38 W14 D11 L13 52-46 39; 8 johnstone P38 W16 D7 L15 60-56 39; 9 dundee-united P38 W12 D15 L11 41-41 39; 10 dumbarton P38 W17 D5 L16 55-56 39; 11 armadale P38 W16 D6 L16 56-63 38; 12 east-fife P38 W14 D9 L15 54-47 37; 13 boness P38 W13 D11 L14 45-53 37; 14 forfar-athletic P38 W14 D7 L17 42-67 35; 15 broxburn-united P38 W13 D8 L17 50-56 34; 16 alloa-athletic P38 W14 D6 L18 44-53 34; 17 arbroath P38 W12 D8 L18 49-51 32; 18 st-bernards P38 W11 D10 L17 49-54 32; 19 vale-of-leven P38 W11 D9 L18 41-67 31; 20 lochgelly-united P38 W4 D4 L30 21-86 12. Division Three: 1 arthurlie P30 W21 D5 L4 59-24 47; 2 east-stirlingshire P30 W17 D8 L5 63-36 42; 3 queen-of-the-south P30 W14 D10 L6 64-31 38; 4 montrose P30 W15 D6 L9 60-48 36; 5 dykehead P30 W16 D1 L13 55-41 33; 6 nithsdale-wanderers P30 W13 D7 L10 42-35 33; 7 beith P30 W14 D4 L12 49-41 32; 8 mid-annandale P30 W13 D5 L12 59-48 31; 9 royal-albert P30 W12 D4 L14 44-53 28; 10 dumbarton-harp P30 W10 D8 L12 40-51 28; 11 solway-star P30 W9 D9 L12 42-48 27; 12 clackmannan P30 W10 D7 L13 37-54 27; 13 galston P30 W11 D3 L16 53-70 25; 14 peebles-rovers P30 W7 D8 L15 43-56 22; 15 helensburgh P30 W5 D7 L18 46-72 17; 16 brechin-city P30 W4 D6 L20 28-76 14. Division Two table prints GF 1066 and GA 1064 (the page's own figures, re-read in the raw wikitext; kept as printed). Division Three: Arthurlie champions, Arthurlie and East Stirlingshire promoted; results grid in docs/data/scottish_results_1923-24_third.csv (reproduces all 16 rows). Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "press-1925-scottish-tables-1924-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-04-30",
+    "effective": "1925-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-scottish-tables-1924-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Scottish_Division_Two",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Scottish_Division_Three"
+    ],
+    "notes": "R-570: Scottish League 1924-25, divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw computed by the page; wins = losses in each division). Division One (champions Rangers): 1 rangers P38 W25 D10 L3 76-26 60; 2 airdrieonians P38 W25 D7 L6 85-31 57; 3 hibernian P38 W22 D8 L8 78-43 52; 4 celtic P38 W18 D8 L12 77-44 44; 5 cowdenbeath P38 W16 D10 L12 76-65 42; 6 st-mirren P38 W18 D5 L15 66-63 41; 7 partick-thistle P38 W14 D10 L14 60-61 38; 8 dundee P38 W14 D8 L16 47-54 36; 9 raith-rovers P38 W14 D8 L16 53-61 36; 10 heart-of-midlothian P38 W12 D11 L15 64-68 35; 11 st-johnstone P38 W12 D11 L15 57-72 35; 12 kilmarnock P38 W12 D9 L17 53-64 33; 13 hamilton-academical P38 W15 D3 L20 50-63 33; 14 greenock-morton P38 W12 D9 L17 46-69 33; 15 aberdeen P38 W11 D10 L17 46-56 32; 16 falkirk P38 W12 D8 L18 44-54 32; 17 queens-park P38 W11 D9 L18 50-72 31; 18 motherwell P38 W10 D10 L18 54-63 30; 19 ayr-united P38 W11 D8 L19 43-65 30; 20 third-lanark P38 W11 D8 L19 53-84 30. Division Two (champions Dundee United): 1 dundee-united P38 W20 D10 L8 58-44 50; 2 clydebank P38 W20 D8 L10 65-42 48; 3 clyde P38 W20 D7 L11 72-39 47; 4 alloa-athletic P38 W17 D11 L10 57-41 45; 5 arbroath P38 W16 D10 L12 47-46 42; 6 boness P38 W16 D9 L13 71-48 41; 7 broxburn-united P38 W16 D9 L13 48-54 41; 8 dumbarton P38 W15 D10 L13 45-44 40; 9 east-fife P38 W17 D5 L16 66-58 39; 10 kings-park P38 W15 D8 L15 54-46 38; 11 stenhousemuir P38 W15 D7 L16 51-58 37; 12 arthurlie P38 W14 D8 L16 56-60 36; 13 dunfermline-athletic P38 W14 D7 L17 62-57 35; 14 albion-rovers P38 W15 D5 L18 58-64 35; 15 armadale P38 W15 D5 L18 55-62 35; 16 bathgate P38 W12 D10 L16 58-74 34; 17 st-bernards P38 W14 D4 L20 52-71 32; 18 east-stirlingshire P38 W11 D8 L19 58-72 30; 19 johnstone P38 W12 D4 L22 53-85 28; 20 forfar-athletic P38 W10 D7 L21 46-67 27. Division Three: 1 nithsdale-wanderers P30 W18 D7 L5 81-40 43; 2 queen-of-the-south P30 W17 D6 L7 67-32 40; 3 solway-star P30 W15 D10 L5 41-28 40; 4 vale-of-leven P30 W17 D4 L9 61-43 38; 5 lochgelly-united P30 W15 D4 L11 59-41 34; 6 leith-athletic P30 W13 D5 L12 48-42 31; 7 helensburgh P30 W12 D7 L11 68-60 31; 8 peebles-rovers P30 W12 D7 L11 64-57 31; 9 royal-albert P30 W9 D8 L13 48-61 26; 10 clackmannan P30 W10 D6 L14 35-48 26; 11 galston P30 W10 D6 L14 39-70 26; 12 dykehead P29 W7 D11 L11 30-47 25; 13 beith P30 W9 D6 L15 62-74 24; 14 brechin-city P29 W9 D4 L16 51-61 22; 15 mid-annandale P30 W7 D7 L16 47-70 21; 16 montrose P30 W8 D4 L18 39-66 20. Division One: the printed rows of St Mirren, Dundee, Heart of Midlothian, St Johnstone and Queen's Park differ from the page's results grid by one result each in W/D/L and goals (page inconsistency, grid kept in the CSV). Division Two has no results grid. Division Three: Dumbarton Harp resigned after 17 matches and their record was expunged (no row); one fixture, Dykehead v Brechin City, was not played (29 games each); Nithsdale Wanderers champions, Nithsdale Wanderers and Queen of the South promoted. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
   }
 ]

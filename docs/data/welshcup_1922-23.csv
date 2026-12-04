@@ -1,0 +1,102 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R2,,northern-nomads,coedpoeth,,,,,https://www.rsssf.org/tablesw/wal1923.html;printed o/w (walkover); Coedpoeth advance
+R2,,broughton-dsands,ruthin,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,dolgellau,barmouth,1,4,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,pwllheli,portmadoc,1,4,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,welshpool,newtown,3,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,forden,llanfyllin,1,5,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,aberystwyth-university-college,machynlleth,6,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,cardiff-camerons,cardiff-bohemians,2,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,gorseinon,cardiff-corinthians,1,6,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Corseinon', read as Gorseinon"
+R2,,argoed,pengam,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,cardiff-albions,cardiff-amateurs,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,risca,cwmcarn,1,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,talywain,rhiwderin,1,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R2,,llanbradach,hirwaun,,,,,https://www.rsssf.org/tablesw/wal1923.html;printed w/o (walkover); Llanbradach advance
+R2,,abertridwr,trecynon,3,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R2r,,broughton-dsands,ruthin,0,4,,,https://www.rsssf.org/tablesw/wal1923.html
+R2r,,cardiff-camerons,cardiff-bohemians,2,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,conwy,caernarvon,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,penmaenmawr,llandudno-fc,1,4,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Penmenmawr', read as Penmaenmawr"
+R3,,flint-town,colwyn-bay,1,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,denbigh,bangor,1,1,,,"https://www.rsssf.org/tablesw/wal1923.html;printed inconsistency kept: tie drawn, no further match printed"
+R3,,courtaulds,holywell,3,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,buckley-united,brymbo-and-green-united,0,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,oakengates,shrewsbury-town,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,coedpoeth,oak-alyn-rovers,2,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,chirk,whitchurch,2,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,ogwen-valley,connahs-quay,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,llangollen,oswestry-town,0,6,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,rhosymedre-druids,ruthin,2,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,gresford,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,rhyl-1900,holyhead,0,0,,,https://www.rsssf.org/tablesw/wal1923.html;printed inconsistency kept: winner is not in the following printed rounds (holyhead);printed inconsistency kept: loser plays in a later printed round (rhyl-1900)
+R3,,ewloe-green,wellington-town,2,6,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,welshpool,llanfyllin,1,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,montgomery,llanidloes,0,6,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,rhayader,llandrindod-wells-fc,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,knighton,builth,3,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,tywyn,barmouth,0,4,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,portmadoc,aberystwyth-university-college,1,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,rhymney,barry-town,1,1,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Rhymncy', read as Rhymney"
+R3,,ebbw-vale,caerau,4,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,mardy,llanelli,0,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,pembroke-dock,porth,3,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,aberaman,llanbradach,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,bargoed,new-tredegar,3,1,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'New Tradegar', read as New Tredegar"
+R3,,cardiff-corinthians,bridgend,1,0,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Beridgend', read as Bridgend"
+R3,,caerphilly,abertillery,1,0,,,https://www.rsssf.org/tablesw/wal1923.html;printed: Abertillery won protest; advance=abertillery;page note [Abertillery won protest]
+R3,,argoed,abertridwr,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,cardiff-bohemians,cardiff-albions,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R3,,rhiwderin,cwmcarn,2,3,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Rhwiderin', read as Rhiwderin"
+R3r,,denbigh,bangor,2,2,,,"https://www.rsssf.org/tablesw/wal1923.html;printed inconsistency kept: tie drawn, no further match printed"
+R3r,,coedpoeth,oak-alyn-rovers,2,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R3r,,rhyl-1900,holyhead,0,1,,,https://www.rsssf.org/tablesw/wal1923.html;printed inconsistency kept: winner is not in the following printed rounds (holyhead);printed inconsistency kept: loser plays in a later printed round (rhyl-1900)
+R3r,,rhymney,barry-town,2,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R3r,,cardiff-bohemians,cardiff-albions,0,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,ogwen-valley,shrewsbury-town,0,5,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,courtaulds,brymbo-and-green-united,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,llandudno-fc,colwyn-bay,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,ruthin,conwy,2,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,chirk,denbigh,1,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,rhyl-1900,oak-alyn-rovers,3,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,wellington-town,oswestry-town,1,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,portmadoc,barmouth,2,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,llandrindod-wells-fc,knighton,1,5,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,welshpool,llanidloes,2,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,abertridwr,cardiff-albions,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,bargoed,llanelli,2,6,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,ebbw-vale,cardiff-corinthians,2,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,pembroke-dock,cwmcarn,2,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R4,,abertillery,aberaman,0,9,,,https://www.rsssf.org/tablesw/wal1923.html
+R4r,,courtaulds,brymbo-and-green-united,0,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R4r,,portmadoc,barmouth,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R4r,,abertridwr,cardiff-albions,0,1,,,https://www.rsssf.org/tablesw/wal1923.html;printed: Albions retired from the competition; advance=abertridwr;page note [Albions retired from the competition]
+R4r2,,portmadoc,barmouth,4,2,,,https://www.rsssf.org/tablesw/wal1923.html
+RX,,ruthin,welshpool,1,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,oswestry-town,shrewsbury-town,3,1,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Shrewsbuty Town', read as Shrewsbury Town"
+R5,,ruthin,portmadoc,1,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,knighton,brymbo-and-green-united,2,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,llanelli,ebbw-vale,3,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,chirk,colwyn-bay,1,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,rhos,rhyl-1900,1,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,abertridwr,pembroke-dock,3,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R5,,rhymney,aberaman,3,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,rhymney,cardiff-city,2,7,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,llanelli,swansea-town,2,3,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,aberdare-athletic,ton-pentre,10,2,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,newport-county,pontypridd,4,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,colwyn-bay,rhyl-1900,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,merthyr-town,abertridwr,4,1,,,"https://www.rsssf.org/tablesw/wal1923.html;printed 'Abertriwr', read as Abertridwr"
+R6,,wrexham,brymbo-and-green-united,5,0,,,https://www.rsssf.org/tablesw/wal1923.html
+R6,,oswestry-town,ruthin,4,1,,,https://www.rsssf.org/tablesw/wal1923.html
+R6r,,colwyn-bay,rhyl-1900,0,1,,,https://www.rsssf.org/tablesw/wal1923.html
+QF,,merthyr-town,rhyl-1900,0,0,,,https://www.rsssf.org/tablesw/wal1923.html
+QF,,wrexham,aberdare-athletic,1,1,,,https://www.rsssf.org/tablesw/wal1923.html
+QF,,cardiff-city,oswestry-town,10,0,,,https://www.rsssf.org/tablesw/wal1923.html
+QF,,swansea-town,newport-county,4,2,,,https://www.rsssf.org/tablesw/wal1923.html
+QFr,,merthyr-town,rhyl-1900,0,1,,,https://www.rsssf.org/tablesw/wal1923.html
+QFr,,wrexham,aberdare-athletic,0,4,,,https://www.rsssf.org/tablesw/wal1923.html
+SF,,cardiff-city,swansea-town,3,2,,Cardiff,https://www.rsssf.org/tablesw/wal1923.html
+SF,,aberdare-athletic,rhyl-1900,1,1,,Shrewsbury,https://www.rsssf.org/tablesw/wal1923.html
+SFr,,aberdare-athletic,rhyl-1900,1,0,,Shrewsbury,https://www.rsssf.org/tablesw/wal1923.html
+F,1923-05-03,aberdare-athletic,cardiff-city,2,3,8000,"Vetch Field, Swansea","https://www.rsssf.org/tablesw/wal1923.html;date, venue and crowd as printed on the round header"

@@ -1178,3 +1178,4 @@
 - 2026-12-04 · MERGE (research) · R-569 @ 4c0eab0f · Irish + Free State 1919-25 (validate 0 errors, validate.py 0, pytest subset 171); branch deleted (D49). CLAIM R-572 new countries 1915-25.
 - 2026-12-04 · MERGE (research) · R-572 @ 60be05d5 · 165 new-country events 1915-25 (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-571 · pack_ready takeover/pins + 424 men 1919-21 (validate 0 errors, age check 0, pytest subset 188); branch deleted (D49). CLAIM R-573 squads 1919-23.
+- 2026-12-04 · MERGE (research) · R-570 @ 691ca5d2 · Scottish 1922-25 + Welsh Cup 1919-25 (test conflict resolved; validate 0 errors, validate.py 0, pytest subset 213); branch deleted (D49). Opening PACK E (D56: 1925-39). CLAIM R-574 1925-26 foundation, R-575 squads 1923-25.

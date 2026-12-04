@@ -1278,3 +1278,415 @@ def test_r569_irish_free_state_competitions_are_staged():
         if p.exists():
             found |= {c["id"] for c in json.loads(p.read_text(encoding="utf-8"))}
     assert {"league-of-ireland", "fai-cup"} <= found
+
+# ---- R-570 ----
+# Scottish League 1922-23 to 1924-25 (Wikipedia season pages), Scottish Cup 1922-23 to 1924-25 (RSSSF), Welsh Cup 1919-20 to 1924-25 (RSSSF).
+SCOT_DIV1_R570 = {
+    "1922-23": """rangers 23 9 6 67 29
+airdrieonians 20 10 8 58 38
+celtic 19 8 11 52 39
+falkirk 14 17 7 44 32
+aberdeen 15 12 11 46 34
+st-mirren 15 12 11 54 44
+dundee 17 7 14 51 45
+hibernian 17 7 14 45 40
+raith-rovers 13 13 12 31 43
+ayr-united 13 12 13 43 44
+partick-thistle 14 9 15 51 48
+heart-of-midlothian 11 15 12 51 50
+motherwell 13 10 15 59 60
+greenock-morton 12 11 15 44 47
+kilmarnock 14 7 17 57 66
+clyde 12 9 17 36 44
+third-lanark 11 8 19 40 59
+hamilton-academical 11 7 20 43 59
+albion-rovers 8 10 20 38 64
+alloa-athletic 6 11 21 27 52""",
+    "1923-24": """rangers 25 9 4 72 22
+airdrieonians 20 10 8 72 46
+celtic 17 12 9 56 33
+raith-rovers 18 7 13 56 38
+dundee 15 13 10 70 57
+st-mirren 15 12 11 53 45
+hibernian 15 11 12 66 52
+partick-thistle 15 9 14 58 55
+heart-of-midlothian 14 10 14 61 50
+motherwell 15 7 16 58 63
+greenock-morton 16 5 17 48 54
+hamilton-academical 15 6 17 52 57
+aberdeen 13 10 15 37 41
+ayr-united 12 10 16 38 60
+falkirk 13 6 19 46 53
+kilmarnock 12 8 18 48 65
+queens-park 11 9 18 43 60
+third-lanark 11 8 19 54 78
+clyde 10 9 19 40 70
+clydebank 10 5 23 42 71""",
+    "1924-25": """rangers 25 10 3 76 26
+airdrieonians 25 7 6 85 31
+hibernian 22 8 8 78 43
+celtic 18 8 12 77 44
+cowdenbeath 16 10 12 76 65
+st-mirren 18 5 15 66 63
+partick-thistle 14 10 14 60 61
+dundee 14 8 16 47 54
+raith-rovers 14 8 16 53 61
+heart-of-midlothian 12 11 15 64 68
+st-johnstone 12 11 15 57 72
+kilmarnock 12 9 17 53 64
+hamilton-academical 15 3 20 50 63
+greenock-morton 12 9 17 46 69
+aberdeen 11 10 17 46 56
+falkirk 12 8 18 44 54
+queens-park 11 9 18 50 72
+motherwell 10 10 18 54 63
+ayr-united 11 8 19 43 65
+third-lanark 11 8 19 53 84""",
+}
+# Printed rows the grid does not reproduce (club -> W D L GF GA from the grid). 1924-25: the printed rows of five clubs differ by one
+# result each from the page's own results grid (cells re-read in the raw wikitext, kept as printed); the printed totals balance.
+SCOT_DIV1_GAPS_R570 = {
+    "1924-25": {"st-mirren": (19, 4, 15, 66, 62), "dundee": (14, 9, 15, 48, 54), "heart-of-midlothian": (11, 12, 15, 64, 69),
+                "st-johnstone": (11, 11, 16, 56, 73), "queens-park": (12, 8, 18, 50, 71)},
+}
+
+
+@pytest.mark.parametrize("season", list(SCOT_DIV1_R570))
+def test_r570_scottish_division_one_grid_reproduces_the_printed_table(season):
+    """R-570: 20 clubs, 380 matches; every printed row is rebuilt from the grid except the listed known gaps."""
+    results = _rows(DATA / f"scottish_results_{season}.csv")
+    assert len(results) == 380 and len({(r["home_id"], r["away_id"]) for r in results}) == 380
+    calc = pack_ready.table_from_results(results)
+    table = SCOT_DIV1_R570[season].splitlines()
+    assert len(table) == 20 and set(calc) == {line.split()[0] for line in table}
+    gaps = SCOT_DIV1_GAPS_R570.get(season, {})
+    for line in table:
+        club, w, d, lo, gf, ga = line.split()
+        assert int(w) + int(d) + int(lo) == 38
+        if club in gaps:
+            assert calc[club][1:6] == list(gaps[club]), club
+        else:
+            assert calc[club] == [38, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+    assert sum(int(x.split()[4]) for x in table) == sum(int(x.split()[5]) for x in table)
+
+
+@pytest.mark.parametrize("season,champion,points", [("1922-23", "rangers", 55), ("1923-24", "rangers", 59), ("1924-25", "rangers", 60)])
+def test_r570_scottish_division_one_champions_match_the_staged_events(season, champion, points):
+    calc = pack_ready.table_from_results(_rows(DATA / f"scottish_results_{season}.csv"))
+    best = max(calc, key=lambda c: calc[c][6])
+    assert best == champion and calc[champion][6] == points
+
+
+# Division Two (no grid printed) and Division Three 1924-25 (no grid): printed tables, checked for balance; Division Three 1923-24 has a grid.
+SCOT_TABLES_R570 = {
+    "d2_1922-23": """queens-park 24 9 5 73 31
+clydebank 21 10 7 69 29
+st-johnstone 19 12 7 60 39
+dumbarton 17 8 13 61 40
+bathgate 16 9 13 67 55
+armadale 15 11 12 63 52
+boness 12 17 9 48 46
+broxburn-united 14 12 12 42 45
+east-fife 16 7 15 48 42
+lochgelly-united 16 5 17 41 64
+cowdenbeath 16 6 16 56 52
+kings-park 14 6 18 46 59
+dunfermline-athletic 11 11 16 46 44
+stenhousemuir 13 7 18 53 67
+forfar-athletic 13 7 18 53 73
+johnstone 13 6 19 41 62
+vale-of-leven 11 8 19 50 59
+st-bernards 8 15 15 39 50
+east-stirlingshire 10 8 20 48 69
+arbroath 8 12 18 45 71""",
+    "d2_1923-24": """st-johnstone 22 12 4 79 31
+cowdenbeath 23 9 6 78 33
+bathgate 16 12 10 58 49
+stenhousemuir 16 11 11 58 45
+albion-rovers 15 12 11 67 53
+kings-park 16 10 12 67 57
+dunfermline-athletic 14 11 13 52 46
+johnstone 16 7 15 60 56
+dundee-united 12 15 11 41 41
+dumbarton 17 5 16 55 56
+armadale 16 6 16 56 63
+east-fife 14 9 15 54 47
+boness 13 11 14 45 53
+forfar-athletic 14 7 17 42 67
+broxburn-united 13 8 17 50 56
+alloa-athletic 14 6 18 44 53
+arbroath 12 8 18 49 51
+st-bernards 11 10 17 49 54
+vale-of-leven 11 9 18 41 67
+lochgelly-united 4 4 30 21 86""",
+    "d2_1924-25": """dundee-united 20 10 8 58 44
+clydebank 20 8 10 65 42
+clyde 20 7 11 72 39
+alloa-athletic 17 11 10 57 41
+arbroath 16 10 12 47 46
+boness 16 9 13 71 48
+broxburn-united 16 9 13 48 54
+dumbarton 15 10 13 45 44
+east-fife 17 5 16 66 58
+kings-park 15 8 15 54 46
+stenhousemuir 15 7 16 51 58
+arthurlie 14 8 16 56 60
+dunfermline-athletic 14 7 17 62 57
+albion-rovers 15 5 18 58 64
+armadale 15 5 18 55 62
+bathgate 12 10 16 58 74
+st-bernards 14 4 20 52 71
+east-stirlingshire 11 8 19 58 72
+johnstone 12 4 22 53 85
+forfar-athletic 10 7 21 46 67""",
+    "d3_1924-25": """nithsdale-wanderers 18 7 5 81 40
+queen-of-the-south 17 6 7 67 32
+solway-star 15 10 5 41 28
+vale-of-leven 17 4 9 61 43
+lochgelly-united 15 4 11 59 41
+leith-athletic 13 5 12 48 42
+helensburgh 12 7 11 68 60
+peebles-rovers 12 7 11 64 57
+royal-albert 9 8 13 48 61
+clackmannan 10 6 14 35 48
+galston 10 6 14 39 70
+dykehead 7 11 11 30 47
+beith 9 6 15 62 74
+brechin-city 9 4 16 51 61
+mid-annandale 7 7 16 47 70
+montrose 8 4 18 39 66""",
+    "d3_1923-24": """arthurlie 21 5 4 59 24
+east-stirlingshire 17 8 5 63 36
+queen-of-the-south 14 10 6 64 31
+montrose 15 6 9 60 48
+dykehead 16 1 13 55 41
+nithsdale-wanderers 13 7 10 42 35
+beith 14 4 12 49 41
+mid-annandale 13 5 12 59 48
+royal-albert 12 4 14 44 53
+dumbarton-harp 10 8 12 40 51
+solway-star 9 9 12 42 48
+clackmannan 10 7 13 37 54
+galston 11 3 16 53 70
+peebles-rovers 7 8 15 43 56
+helensburgh 5 7 18 46 72
+brechin-city 4 6 20 28 76""",
+}
+# (clubs, games each, GF, GA): the 1923-24 Division Two page prints GF 1066 and GA 1064 (re-read in the raw wikitext, kept as printed);
+# Division Three 1924-25: Dykehead v Brechin City was not played (29 games each for the two), Dumbarton Harp's expunged record has no row.
+SCOT_TABLE_SHAPE_R570 = {"d2_1922-23": (20, 38, 1049, 1049), "d2_1923-24": (20, 38, 1066, 1064), "d2_1924-25": (20, 38, 1132, 1132),
+                         "d3_1923-24": (16, 30, 784, 784), "d3_1924-25": (16, 30, 840, 840)}
+
+
+@pytest.mark.parametrize("key", list(SCOT_TABLES_R570))
+def test_r570_scottish_lower_division_printed_tables_are_consistent(key):
+    rows = [x.split() for x in SCOT_TABLES_R570[key].splitlines()]
+    n, games, gf, ga = SCOT_TABLE_SHAPE_R570[key]
+    assert len(rows) == n
+    for club, w, d, lo, f, a in rows:
+        want = 29 if key == "d3_1924-25" and club in ("dykehead", "brechin-city") else games
+        assert int(w) + int(d) + int(lo) == want, club
+    assert sum(int(r[1]) for r in rows) == sum(int(r[3]) for r in rows)
+    assert (sum(int(r[4]) for r in rows), sum(int(r[5]) for r in rows)) == (gf, ga)
+    if key.startswith("d2"):  # no grid printed for Division Two in these seasons: no results CSV
+        assert not (DATA / f"scottish_results_{key[3:]}_second.csv").exists()
+
+
+def test_r570_scottish_division_three_1923_24_grid_reproduces_the_printed_table():
+    results = _rows(DATA / "scottish_results_1923-24_third.csv")
+    assert len(results) == 240 and len({(r["home_id"], r["away_id"]) for r in results}) == 240
+    calc = pack_ready.table_from_results(results)
+    table = SCOT_TABLES_R570["d3_1923-24"].splitlines()
+    assert set(calc) == {line.split()[0] for line in table}
+    for line in table:
+        club, w, d, lo, gf, ga = line.split()
+        assert calc[club] == [30, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+
+
+CUP_R570 = {  # season: winner, final date, final crowd, rows
+    "1922-23": ("celtic", "1923-03-31", "82000", 76),
+    "1923-24": ("airdrieonians", "1924-04-19", "59218", 83),
+    "1924-25": ("celtic", "1925-04-11", "75317", 78),
+}
+
+
+@pytest.mark.parametrize("season", list(CUP_R570))
+def test_r570_scottish_cup_progression_and_final(season):
+    """R-570: RSSSF dated list; 32+16+8+4+2+1 ties, every tie is decided and each winner is in the next round."""
+    import re
+    winner, fdate, crowd, nrows = CUP_R570[season]
+    rows = _rows(DATA / f"scottishcup_{season}.csv")
+    assert len(rows) == nrows
+    ties = {}
+    for r in rows:
+        base = re.sub(r"r\d?$", "", r["round"])
+        ties.setdefault(base, {}).setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+    assert {k: len(v) for k, v in ties.items()} == {"R1": 32, "R2": 16, "R3": 8, "QF": 4, "SF": 2, "F": 1}
+    won = {}
+    for base, d in ties.items():
+        w = set()
+        for t in d.values():
+            hg, ag = int(t[-1]["home_goals"]), int(t[-1]["away_goals"])
+            assert hg != ag, t[-1]
+            w.add(t[-1]["home_id"] if hg > ag else t[-1]["away_id"])
+        won[base] = w
+    order = ["R1", "R2", "R3", "QF", "SF", "F"]
+    for a, b in zip(order, order[1:]):
+        assert won[a] <= set().union(*ties[b]), (a, won[a] - set().union(*ties[b]))
+        assert len(won[a]) == len(ties[b]) * 2
+    assert won["F"] == {winner}
+    final = ties["F"][next(iter(ties["F"]))][0]
+    assert final["date"] == fdate and final["attendance"] == crowd
+
+
+def test_r570_scottish_cup_rows_are_sane():
+    for season in CUP_R570:
+        y2 = int(season[:4]) + 1
+        for r in _rows(DATA / f"scottishcup_{season}.csv"):
+            assert r["home_id"] != r["away_id"]
+            if r["date"]:
+                assert f"{y2}-01-01" <= r["date"] <= f"{y2}-04-30", r
+
+
+# ---- Welsh Cup 1919-20 to 1924-25 ----
+WELSH_R570 = {  # season: rows, final(s) (round, date, venue, crowd, winner)
+    "1919-20": (72, [("F", "1920-04-21", "Racecourse Ground, Wrexham", "6618")], "cardiff-city"),
+    "1920-21": (118, [("F", "1921-04-16", "Ninian Park, Cardiff", "7000"), ("Fr", "1921-04-28", "Gay Meadow, Shrewsbury", "8000")], "wrexham"),
+    "1921-22": (123, [("F", "1922-05-04", "Taff Vale Park, Pontypridd", "8000")], "cardiff-city"),
+    "1922-23": (101, [("F", "1923-05-03", "Vetch Field, Swansea", "8000")], "cardiff-city"),
+    "1923-24": (115, [("F", "1924-04-30", "Taff Vale Park, Pontypridd", "4000"), ("Fr", "1924-05-01", "Racecourse Ground, Wrexham", "8000")], "wrexham"),
+    "1924-25": (77, [("F", "1925-04-29", "Racecourse Ground, Wrexham", "6565")], "wrexham"),
+}
+WELSH_ORDER_R570 = {
+    "1919-20": ["RP1", "R1", "R2", "R3", "QF", "SF", "F"],
+    "1920-21": ["RP1", "RP2", "R1", "R2", "R3", "QF", "SF", "F"],
+    "1921-22": ["RP0", "RP2", "RP3", "R1", "R2", "R3", "QF", "SF", "F"],
+    "1922-23": ["R2", "R3", "R4", "RX", "R5", "R6", "QF", "SF", "F"],
+    "1923-24": ["RP0", "RP1", "RQ1", "RQ2", "R1", "RX", "R2", "R3", "R4", "QF", "SF", "F"],
+    "1924-25": ["RQ3", "RQ5", "RQ6", "R2", "R3", "R4", "R5", "QF", "SF", "F"],
+}
+# Rounds the page prints with "all other clubs byes" (a winner may skip the next printed round).
+WELSH_BYES_R570 = {"1921-22": {"RP0"}, "1922-23": {"R3", "R4"}, "1923-24": {"RP0", "RP1", "RQ1", "RQ2", "R1"}, "1924-25": {"RQ3", "RQ5", "RQ6"}}
+# Printed inconsistencies kept (noted on the rows): (kind, club, round).
+WELSH_BREAKS_R570 = {
+    "1919-20": [("winner-absent-from-next", "builth-wells", "R1"), ("loser-plays-later", "llandrindod-wells-fc", "R1")],
+    "1920-21": [],
+    "1921-22": [("winner-absent-from-next", "montgomery", "RP0"), ("loser-plays-later", "buckley-united", "RP0")],
+    "1922-23": [("winner-absent-from-next", "holyhead", "R3"), ("loser-plays-later", "rhyl-1900", "R3"), ("unresolved-draw", "R3", ("bangor", "denbigh"))],
+    "1923-24": [("winner-absent-from-next", "oakdale", "RP1"), ("loser-plays-later", "colwyn-bay-swifts", "RP1"), ("loser-plays-later", "rhymney", "RP1"),
+                ("winner-absent-from-next", "swansea-amateurs", "RQ2"), ("loser-plays-later", "llanbradach", "RQ2")],
+    "1924-25": [],
+}
+
+
+def _welsh_breaks_r570(season, rows):
+    import re
+    ties = {}
+    for r in rows:
+        base = re.sub(r"r\d?$", "", r["round"])
+        ties.setdefault((base, frozenset((r["home_id"], r["away_id"]))), []).append(r)
+    win, lose, draws = {}, {}, []
+    for (base, pair), ms in ties.items():
+        last = ms[-1]
+        adv = re.search(r"advance=([a-z0-9-]+)", last["source"])
+        wo = re.search(r"printed (w/o|o/w) \(walkover\)", last["source"])
+        if adv:
+            w = adv.group(1)
+        elif last["home_goals"] == "":
+            if not wo:
+                continue  # abandoned, no result
+            w = last["home_id"] if wo.group(1) == "w/o" else last["away_id"]
+        else:
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            if hg == ag:
+                draws.append((base, tuple(sorted(pair))))
+                continue
+            w = last["home_id"] if hg > ag else last["away_id"]
+        win.setdefault(base, set()).add(w)
+        lose.setdefault(base, set()).add([c for c in pair if c != w][0])
+    present = {}
+    for (base, pair) in ties:
+        present.setdefault(base, set()).update(pair)
+    rounds = [b for b in WELSH_ORDER_R570[season] if b in present]
+    out = []
+    for i, b in enumerate(rounds[:-1]):
+        later = set().union(*[present[x] for x in rounds[i + 1:]])
+        nxt = present[rounds[i + 1]]
+        if rounds[i + 1] == "RX" and i + 2 < len(rounds):
+            nxt = nxt | present[rounds[i + 2]]
+        if b in WELSH_BYES_R570.get(season, set()):
+            nxt = later
+        out += [("winner-absent-from-next", c, b) for c in sorted(win.get(b, ())) if c not in nxt]
+        out += [("loser-plays-later", c, b) for c in sorted(lose.get(b, ())) if c in later]
+    out += [("unresolved-draw",) + d for d in sorted(draws)]
+    return out
+
+
+@pytest.mark.parametrize("season", list(WELSH_R570))
+def test_r570_welsh_cup_progression_and_final(season):
+    """R-570: the winner of every tie appears in the next printed round and the loser does not, except the printed inconsistencies
+    listed (each is noted on its rows)."""
+    nrows, finals, champion = WELSH_R570[season]
+    rows = _rows(DATA / f"welshcup_{season}.csv")
+    assert len(rows) == nrows
+    assert sorted(_welsh_breaks_r570(season, rows)) == sorted(WELSH_BREAKS_R570[season])
+    kept = [r for r in rows if "inconsistency kept" in r["source"]]
+    assert len(kept) >= len(WELSH_BREAKS_R570[season])
+    for rnd, date, venue, crowd in finals:
+        row = next(r for r in rows if r["round"] == rnd)
+        assert (row["date"], row["venue"], row["attendance"]) == (date, venue, crowd)
+    last = next(r for r in rows if r["round"] == finals[-1][0])
+    hg, ag = int(last["home_goals"]), int(last["away_goals"])
+    assert (last["home_id"] if hg > ag else last["away_id"]) == champion
+
+
+def test_r570_welsh_cup_walkovers_abandoned_and_dates():
+    import re
+    for season in WELSH_R570:
+        y1 = int(season[:4])
+        for r in _rows(DATA / f"welshcup_{season}.csv"):
+            assert r["home_id"] != r["away_id"]
+            if r["home_goals"] == "":
+                assert re.search(r"printed (w/o|o/w) \(walkover\)|printed abd|advance=", r["source"]), r
+            if r["date"]:
+                assert f"{y1 + 1}-03-01" <= r["date"] <= f"{y1 + 1}-05-31", r
+
+
+def test_r570_welsh_cup_final_events_are_dated_by_the_corrections():
+    """The six staged final events carry the printed day: as correction rows (until applied) or in the staged event itself."""
+    import json
+    stg = DATA / "staging"
+    corr = []
+    for p in (stg / "proposed" / "staging_corrections.json", stg / "incoming" / "R-570" / "proposed" / "staging_corrections.json"):
+        if p.exists():
+            corr += json.loads(p.read_text(encoding="utf-8"))
+    events = {e["id"]: e for e in json.loads((stg / "era" / "events.json").read_text(encoding="utf-8"))}
+    want = {"press-1920-welsh-cup-final-cardiff-city": "1920-04-21", "press-1921-welsh-cup-final-wrexham": "1921-04-28",
+            "press-1922-welsh-cup-final-cardiff-city": "1922-05-04", "press-1923-welsh-cup-final-cardiff-city": "1923-05-03",
+            "press-1924-welsh-cup-final-wrexham": "1924-05-01", "press-1925-welsh-cup-final-wrexham": "1925-04-29"}
+    for eid, day in want.items():
+        ev = events[eid]
+        news = {c["field"]: c["new"] for c in corr if c.get("id") == eid and "R-570" in json.dumps(c.get("new", "")) or
+                (c.get("id") == eid and c.get("field") in ("announced", "effective", "dateCertainty") and c.get("new") in (day, "day"))}
+        assert (ev["announced"], ev["effective"], ev["dateCertainty"]) == (day, day, "day") or (
+            news.get("announced") == day and news.get("effective") == day and news.get("dateCertainty") == "day"), eid
+
+
+def test_r570_every_csv_id_has_a_club_record():
+    """Each club id in the new CSVs has a record in staging, the R-570 incoming folder (until folded) or core."""
+    import json
+    ids = set()
+    for pat in ("scottishcup_192[234]-*.csv", "welshcup_19[12][0-9]-*.csv"):
+        for p in DATA.glob(pat):
+            if p.stem.split("_")[1] in WELSH_R570 or p.stem.split("_")[1] in CUP_R570:
+                for r in _rows(p):
+                    ids |= {r["home_id"], r["away_id"]}
+    for p in DATA.glob("scottish_results_192[234]-*.csv"):
+        for r in _rows(p):
+            ids |= {r["home_id"], r["away_id"]}
+    have = set()
+    for p in (DATA / "staging" / "clubs.json", DATA / "staging" / "incoming" / "R-570" / "clubs.json", CORE_ROOT / "core" / "clubs.json"):
+        if p.exists():
+            d = json.loads(p.read_text(encoding="utf-8"))
+            have |= {c["id"] for c in (d if isinstance(d, list) else d.get("clubs", []))}
+    assert not (ids - have), sorted(ids - have)

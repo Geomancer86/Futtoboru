@@ -1,0 +1,73 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP1,,rhyl-1900,denbigh-town,5,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,colwyn-bay,conwy,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,bangor-comrades,bangor-railway-institute,2,3,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,barmouth-comrades,aberystwyth-town,2,3,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,machynlleth,newtown,0,8,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,vron,eclusham-white-star,1,2,,,"https://www.rsssf.org/tablesw/wal1920.html;printed 'Exclusham White Star', read as Eclusham White Star"
+RP1,,brymbo-institute,rhosrobin,5,2,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,oswestry-comrades,llay-hall,1,0,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,rhos,chirk,5,2,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,barry,cardiff-harlequins,4,0,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,cardiff-corinthians,cardiff-albion,2,0,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,milford-town,newport-barbarians,2,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,mid-rhondda,aberaman-athletic,6,0,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,mardy,aberdare-amateurs,2,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,porth-athletic,bargoed-town,0,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,caerphilly,ton-pentre,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,waen-llwyd,rhiwderin,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,rogerstone,ebbw-vale,1,3,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1,,cwm-town,chepstow,,,,,https://www.rsssf.org/tablesw/wal1920.html;printed o/w (walkover); Chepstow advance;page note [Cwm did not show]
+RP1,,abertillery,ynysddu,4,1,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1r,,colwyn-bay,conwy,2,3,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1r,,caerphilly,ton-pentre,1,5,,,https://www.rsssf.org/tablesw/wal1920.html
+RP1r,,waen-llwyd,rhiwderin,1,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,conwy,rhyl-1900,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,bangor-railway-institute,bangor-town,,,,,https://www.rsssf.org/tablesw/wal1920.html;printed w/o (walkover); Bangor Railway Institute advance;page note [Bangor Town did not exist at the time]
+R1,,aberystwyth-town,newtown,4,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,llanfyllin,welshpool,3,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,rhayader,llanidloes,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,llandrindod-wells-fc,builth-wells,1,0,,,https://www.rsssf.org/tablesw/wal1920.html;page note [replay ordered];printed inconsistency kept: winner is not in the following printed rounds (builth-wells);printed inconsistency kept: loser plays in a later printed round (llandrindod-wells-fc)
+R1,,brymbo-institute,oswestry-comrades,,,,,https://www.rsssf.org/tablesw/wal1920.html;printed abd (abandoned) abandoned at 2-1 due to darkness; to be replayed
+R1,,rhos,eclusham-white-star,5,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,pentre-united,saltney-united,1,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,northern-nomads,connahs-quay,1,2,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,barry,milford-town,5,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,caerau,cardiff-corinthians,3,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,mid-rhondda,bargoed-town,2,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,ton-pentre,mardy,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,rhiwderin,ebbw-vale,0,5,,,https://www.rsssf.org/tablesw/wal1920.html
+R1,,chepstow,abertillery,4,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R1r,,conwy,rhyl-1900,0,7,,,https://www.rsssf.org/tablesw/wal1920.html
+R1r,,rhayader,llanidloes,0,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R1r,,llandrindod-wells-fc,builth-wells,0,3,,,https://www.rsssf.org/tablesw/wal1920.html;printed inconsistency kept: winner is not in the following printed rounds (builth-wells);printed inconsistency kept: loser plays in a later printed round (llandrindod-wells-fc)
+R1r,,brymbo-institute,oswestry-comrades,3,2,,,https://www.rsssf.org/tablesw/wal1920.html
+R1r,,ton-pentre,mardy,1,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R1r2,,rhayader,llanidloes,0,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,bangor-railway-institute,rhyl-1900,3,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,aberystwyth-town,llanfyllin,4,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,llanidloes,llandrindod-wells-fc,3,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,brymbo-institute,rhos,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,connahs-quay,saltney-united,2,4,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,caerau,barry,,,,,https://www.rsssf.org/tablesw/wal1920.html;printed abd (abandoned) abandoned at 1-0; to be replayed
+R2,,mardy,mid-rhondda,0,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R2,,chepstow,ebbw-vale,3,9,,,https://www.rsssf.org/tablesw/wal1920.html
+R2r,,brymbo-institute,rhos,1,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R2r,,caerau,barry,0,3,,,https://www.rsssf.org/tablesw/wal1920.html
+R2r,,mardy,mid-rhondda,0,5,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,cardiff-city,merthyr-town,5,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,rhos,wrexham,1,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,saltney-united,bangor-railway-institute,1,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,pontypridd,barry,0,1,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,swansea-town,mid-rhondda,3,2,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,chester,tranmere-rovers,,,,,https://www.rsssf.org/tablesw/wal1920.html;printed w/o (walkover); Chester advance
+R3,,ebbw-vale,llanelli,2,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R3,,llanidloes,aberystwyth-town,3,0,,,https://www.rsssf.org/tablesw/wal1920.html
+R3r,,rhos,wrexham,0,2,,,https://www.rsssf.org/tablesw/wal1920.html
+QF,,wrexham,saltney-united,4,1,,,https://www.rsssf.org/tablesw/wal1920.html
+QF,,ebbw-vale,llanidloes,3,0,,,https://www.rsssf.org/tablesw/wal1920.html
+QF,,cardiff-city,chester,5,0,,,https://www.rsssf.org/tablesw/wal1920.html
+QF,,barry,swansea-town,0,1,,,https://www.rsssf.org/tablesw/wal1920.html
+SF,,wrexham,ebbw-vale,1,0,,Wrexham,https://www.rsssf.org/tablesw/wal1920.html
+SF,,cardiff-city,swansea-town,2,1,,Cardiff,https://www.rsssf.org/tablesw/wal1920.html
+F,1920-04-21,wrexham,cardiff-city,1,2,6618,"Racecourse Ground, Wrexham","https://www.rsssf.org/tablesw/wal1920.html;date, venue and crowd as printed on the round header"
