@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDateTime;
+import java.util.Comparator;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.RegistrationsData.Row;
 import com.rndmodgames.futtoboru.tables.recruitment.RegistrationsData.Section;
+import com.rndmodgames.futtoboru.tables.widgets.SortableList;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -35,6 +37,16 @@ public class RegistrationsScreenTable extends VisTable {
     private final Futtoboru game;
     private MainMenuManager menuManager;
     private Club currentClub;
+    /** UX-02: sort by man, club or date and filter by words, one setting for all four blocks */
+    private final SortableList<Row> sorter = new SortableList<>(List.of(
+            SortableList.Column.<Row>of("man", "regs_sort_man", Comparator.comparing(Row::man, String.CASE_INSENSITIVE_ORDER)),
+            SortableList.Column.<Row>of("other", "regs_sort_other", Comparator.comparing(Row::other, String.CASE_INSENSITIVE_ORDER)),
+            SortableList.Column.<Row>of("date", "regs_sort_date",
+                    Comparator.comparing(Row::date, Comparator.nullsLast(Comparator.naturalOrder())))),
+            r -> r.man() + " " + r.other());
+    private VisTable blocks;
+    private SaveGame shownSave;
+    private LocalDateTime shownToday;
 
     public RegistrationsScreenTable(Game parent) {
         super(true);
@@ -66,14 +78,37 @@ public class RegistrationsScreenTable extends VisTable {
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
 
         VisTable content = new VisTable(true);
+        blocks = new VisTable(true);
+        shownSave = save;
+        shownToday = today;
+        content.add(blocks).left().row();
+        VisScrollPane scroll = UiScroll.vertical(content);
+        scroll.setFadeScrollBars(false);
+        // UX-02: the filter field and headings are outside the rebuilt blocks, so the field keeps focus
+        this.add(sorter.filterBar(this::renderBlocks)).left().row();
+        VisTable heads = new VisTable(true);
+        this.add(heads).left().row();
+        headings = heads;
+        this.add(scroll).grow().row();
+        this.align(Align.top);
+        renderBlocks();
+    }
+
+    private VisTable headings;
+
+    private void renderBlocks() {
+        headings.clear();
+        headings.add(sorter.heading("man", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
+        headings.add(sorter.heading("other", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
+        headings.add(sorter.heading("date", this::renderBlocks)).left().minWidth(UiTheme.size("col.wide"));
+        blocks.clear();
+        SaveGame save = shownSave;
+        LocalDateTime today = shownToday;
+        VisTable content = blocks;
         block(content, save, today, Section.REGISTRATIONS, "regs_heading_registrations", "regs_none_registrations");
         block(content, save, today, Section.APPROACHES, "regs_heading_approaches", "regs_none_approaches");
         block(content, save, today, Section.OFFERS, "regs_heading_offers", "regs_none_offers");
         block(content, save, today, Section.TRIPS, "regs_heading_trips", "regs_none_trips");
-        VisScrollPane scroll = UiScroll.vertical(content);
-        scroll.setFadeScrollBars(false);
-        this.add(scroll).grow().row();
-        this.align(Align.top);
     }
 
     private void block(VisTable content, SaveGame save, LocalDateTime today, Section section, String headingKey,
@@ -81,9 +116,10 @@ public class RegistrationsScreenTable extends VisTable {
         VisLabel h = new VisLabel(text(headingKey));
         h.setColor(UiTheme.color("text.heading"));
         content.add(h).left().padTop(UiTheme.space("lg")).row();
-        List<Row> rows = RegistrationsData.rows(save, currentClub, section, today);
+        List<Row> all = RegistrationsData.rows(save, currentClub, section, today);
+        List<Row> rows = sorter.view(all);
         if (rows.isEmpty()) {
-            VisLabel none = new VisLabel(text(noneKey));
+            VisLabel none = new VisLabel(all.isEmpty() ? text(noneKey) : text("list_filter_none"));
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().row();
             return;
