@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.DelegationPolicy;
 import com.rndmodgames.futtoboru.data.FixtureOffer;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
@@ -462,10 +463,14 @@ public class FriendlyArranger {
             return fixed;
         }
         Club player = g.getCurrentClub();
+        // DELEG-EXT (playtest 2026-12-03): when the player hands friendlies to the committee, his club seeks a friendly
+        // into its fixture gaps on the same path the AI clubs do (settled at once, no inbox), instead of being invited
+        boolean playerDelegates = player != null && friendliesDelegated(g, player);
         RandomSource random = Futtoboru.randomOf(app).fork("ai-friendlies:" + day);
         List<Club> seekers = new ArrayList<>();
         for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
-            if (club.getId() == null || (player != null && club.getId().equals(player.getId()))
+            if (club.getId() == null
+                    || (player != null && club.getId().equals(player.getId()) && !playerDelegates)
                     || club.getStadium() == null || club.getStadium().getCapacity() == null
                     || club.getPlayers() == null || club.getPlayers().size() < 11
                     || hasMatchOn(club, day, null) || hasProposalOn(club, day)) {
@@ -478,7 +483,9 @@ public class FriendlyArranger {
             }
         }
         java.util.Collections.shuffle(seekers, random.asRandom());
-        invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
+        if (!playerDelegates) {
+            invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
+        }
         while (seekers.size() >= 2) {
             Club own = seekers.remove(0);
             int pick = 0;
@@ -669,6 +676,26 @@ public class FriendlyArranger {
                 if (m != null && sameDay(m, day) && club.getId().equals(otherClubId(m, other))) {
                     return true;
                 }
+            }
+        }
+        return false;
+    }
+
+    /**
+     * DELEG-EXT: true when {@code club} has a standing policy handing its friendlies to a deputy — the same policy the
+     * inbox toggle writes for a friendly invitation ({@link #MESSAGE_INVITATION}), which both auto-answers invitations
+     * and (here) auto-arranges friendlies into the club's gaps. Read straight off the save so no inbox code is pulled
+     * in and the AI path stays on the one resolver (D31).
+     */
+    public static boolean friendliesDelegated(SaveGame g, Club club) {
+        if (g == null || club == null || club.getId() == null || g.getDelegationPolicies() == null) {
+            return false;
+        }
+        for (DelegationPolicy p : g.getDelegationPolicies()) {
+            if (p != null && p.isEnabled() && club.getId().equals(p.getClubId())
+                    && DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(p.getScope())
+                    && MESSAGE_INVITATION.equals(p.getKey())) {
+                return true;
             }
         }
         return false;

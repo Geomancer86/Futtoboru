@@ -754,7 +754,7 @@ public class ContractManager {
                 } else {
                     p = localMan(g, club, season, locals++, day);
                 }
-                sign(g, club, p, band, season, start);
+                sign(g, club, p, band, season, start, random());
                 signed++;
             }
         }
@@ -783,7 +783,7 @@ public class ContractManager {
             } else {
                 p = localMan(g, club, season, locals++, day);
             }
-            sign(g, club, p, band, season, start); // tried on, so the next man fills what is still missing
+            sign(g, club, p, band, season, start, random()); // tried on, so the next man fills what is still missing
             men.add(p);
             lines.add(LanguageModLoader.format("contracts_summary_signed", name(p),
                     p.getPosition() != null ? LanguageModLoader.getValue(p.getPosition().labelKey()) : "",
@@ -818,18 +818,36 @@ public class ContractManager {
      */
     public int answerProposal(java.util.Collection<Long> struck, boolean byCommittee) {
         SaveGame g = game();
+        List<String> done = signProposed(g, struck, random());
+        Club club = g != null ? g.getCurrentClub() : null;
+        if (byCommittee && club != null && !done.isEmpty()) {
+            letter(club, MESSAGE_SIGNING_DONE, LanguageModLoader.getValue("contracts_proposal_lapsed_title"),
+                    LanguageModLoader.format("contracts_proposal_lapsed_body", lines(done, "")), false);
+        }
+        return done.size();
+    }
+
+    /**
+     * DELEG-EXT: the signing core of {@link #answerProposal}, static so a delegate's chooser can engage the committee's
+     * proposed men off the one path (D31). Signs every proposed man not in {@code struck} (null: none) who is still a
+     * free agent, clears the proposal, and returns the line of each man signed (for the follow-up letter, if any). No
+     * new draw: {@link #sign} forks {@code root} by season, club and man.
+     *
+     * @return one summary line per man actually signed (empty when none)
+     */
+    public static List<String> signProposed(SaveGame g, java.util.Collection<Long> struck, RandomSource root) {
         com.rndmodgames.futtoboru.data.SigningProposal proposal = g != null ? g.getProposedSignings() : null;
+        List<String> done = new ArrayList<>();
         if (proposal == null) {
-            return 0;
+            return done;
         }
         g.setProposedSignings(null);
         Club club = g.getCurrentClub();
         if (club == null || club.getId() == null || !club.getId().equals(proposal.getClub())) {
-            return 0; // he left the club: the men stay in the pool
+            return done; // he left the club: the men stay in the pool
         }
-        ContractBand band = bandOf(club, proposal.getSeason());
+        ContractBand band = bandOf(g, club, proposal.getSeason());
         LocalDateTime start = ContractCalendar.nextSeasonStart(proposal.getSeason() - 1);
-        List<String> done = new ArrayList<>();
         for (int i = 0; i < proposal.getPlayers().size(); i++) {
             Long id = proposal.getPlayers().get(i);
             if (struck != null && struck.contains(id)) {
@@ -846,14 +864,71 @@ public class ContractManager {
                 continue; // another club engaged him meanwhile
             }
             removeSame(g.getFreeAgents(), p);
-            sign(g, club, p, band, proposal.getSeason(), start);
+            sign(g, club, p, band, proposal.getSeason(), start, root);
             done.add(i < proposal.getLines().size() ? proposal.getLines().get(i) : name(p));
         }
-        if (byCommittee && !done.isEmpty()) {
-            letter(club, MESSAGE_SIGNING_DONE, LanguageModLoader.getValue("contracts_proposal_lapsed_title"),
-                    LanguageModLoader.format("contracts_proposal_lapsed_body", lines(done, "")), false);
+        return done;
+    }
+
+    /**
+     * DELEG-EXT: the men of a club's pending signing proposal the club can afford within its means and the era wage cap
+     * (the band's season maximum), cheapest-first; the rest are returned as the set to strike. Deterministic: it reads
+     * means, the running wage bill and each man's asking wage, no draw. Used by the contract delegate's chooser so the
+     * committee answers a {@code SIGNING_PROPOSAL} by rule (D31).
+     *
+     * @return the player ids to strike (not sign); empty when the whole proposal fits
+     */
+    public static java.util.Set<Long> unaffordable(SaveGame g, Club club,
+            com.rndmodgames.futtoboru.data.SigningProposal proposal, LocalDate day) {
+        java.util.Set<Long> struck = new java.util.LinkedHashSet<>();
+        if (g == null || club == null || proposal == null || proposal.getPlayers().isEmpty()) {
+            return struck;
         }
-        return done.size();
+        ContractBand band = bandOf(g, club, proposal.getSeason());
+        BigDecimal cap = band != null ? band.getSeasonWageMax() : null;
+        BigDecimal means = StartingTerms.engagingMeans(g, club, proposal.getSeason(), day);
+        BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
+        // weigh the men cheapest-first (stable by id on a tie) so the club keeps as many as it can afford
+        List<Player> men = new ArrayList<>();
+        java.util.Map<Long, BigDecimal> wage = new java.util.HashMap<>();
+        for (Long id : proposal.getPlayers()) {
+            Player p = freeAgentById(g, id);
+            if (p == null) {
+                continue;
+            }
+            BigDecimal w = ContractTerms.askingWage(p, band, day);
+            if (cap != null && w != null && w.compareTo(cap) > 0) {
+                w = cap; // within the era wage cap: never offered above the band's season maximum
+            }
+            men.add(p);
+            wage.put(id, w != null ? w : BigDecimal.ZERO);
+        }
+        men.sort(java.util.Comparator.comparing((Player p) -> wage.get(idOf(p)))
+                .thenComparing(ContractManager::idOf));
+        for (Player p : men) {
+            BigDecimal w = wage.get(idOf(p));
+            if (room == null) {
+                continue; // an amateur club with no means engages them all as amateurs (sign handles the terms)
+            }
+            if (ContractBand.shillings(room) < ContractBand.shillings(w)) {
+                struck.add(idOf(p)); // the club cannot carry his wage this season
+            } else {
+                room = room.subtract(w);
+            }
+        }
+        return struck;
+    }
+
+    private static Player freeAgentById(SaveGame g, Long id) {
+        if (id == null || g.getFreeAgents() == null) {
+            return null;
+        }
+        for (Player f : g.getFreeAgents()) {
+            if (f != null && id.equals(idOf(f))) {
+                return f;
+            }
+        }
+        return null;
     }
 
     private static boolean needsMen(Club club, ContractBand band) {
@@ -926,13 +1001,18 @@ public class ContractManager {
     }
 
     /** Signs him for the season on his asking terms (a professional by the band's share, some with summer pay). */
-    private void sign(SaveGame g, Club club, Player p, ContractBand band, int season, LocalDateTime start) {
+    /**
+     * DELEG-EXT: static so a delegate's chooser ({@code engine/inbox/InboxDelegate}) can engage a proposed man off the
+     * one path, with the game's own seeded {@code root} (no new draw: the stream is named by season, club and man).
+     */
+    static void sign(SaveGame g, Club club, Player p, ContractBand band, int season, LocalDateTime start,
+            RandomSource root) {
         com.rndmodgames.futtoboru.data.recruitment.Candidate known =
                 com.rndmodgames.futtoboru.engine.recruitment.Perception.candidateOf(g, p);
         if (known != null) {
             g.getCandidates().remove(known); // SQD-01: a released man engaged by the committee leaves the pool too
         }
-        RandomSource rng = random().fork("contracts:sign:" + season + ":" + club.getId() + ":" + idOf(p));
+        RandomSource rng = root.fork("contracts:sign:" + season + ":" + club.getId() + ":" + idOf(p));
         boolean professional = band.getProfessionalShare() > 0 && rng.nextDouble() < band.getProfessionalShare();
         // FIX-DEBT (D31): what the ground and last year's books let the club pay; a club with no room left for even
         // the least wage engages him as an amateur (expenses only)
