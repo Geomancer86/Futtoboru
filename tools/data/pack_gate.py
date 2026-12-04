@@ -73,6 +73,8 @@ def window(season: str) -> tuple[str, str]:
 
 def _rows(path: Path) -> list:
     d = _json(path, [])
+    if isinstance(d, dict) and isinstance(d.get("rows"), list):  # sidecars written as {"_comment": ..., "rows": [...]}
+        return d["rows"]
     return d if isinstance(d, list) else []
 
 
@@ -129,7 +131,8 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         men += list((by_club.get(c) or {}).get("players") or [])
     uniq = list(dict.fromkeys(men))
     known = [people[m] for m in uniq if m in people]
-    pos_rows = {r.get("person") for r in _rows(proposed / "positions_R-701.json")
+    # every positions sidecar: R-701 wrote positions_1892-94.json, R-710 positions_1892-94_scot.json (the old name stays read)
+    pos_rows = {r.get("person") for f in sorted(proposed.glob("positions_*.json")) for r in _rows(f)
                 if isinstance(r, dict) and r.get("season") in (season, None) and r.get("position")}
     with_pos = sum(1 for m in uniq if m in pos_rows or (people.get(m) or {}).get("position"))
     rd = _json(proposed / "ratings_RAT-E1.json", {})

@@ -119,3 +119,14 @@ def test_main_json_and_all(tmp_path, capsys):
     assert json.loads(capsys.readouterr().out)["season"] == SEASON
     assert pack_gate.main(["--all", "--staging", str(staging), "--core-root", str(core_root)]) == 0
     assert len(capsys.readouterr().out.strip().splitlines()) == len(pack_gate.pack_ready.SEASONS)
+
+
+def test_rows_reads_wrapped_sidecars(tmp_path):
+    """R-701/R-710 positions are {"_comment", "rows"}; the gate read them as empty (0% positions) before 2026-12-04."""
+    f = tmp_path / "positions_1892-94.json"
+    f.write_text(json.dumps({"_comment": "x", "rows": [{"person": "a", "season": "1892-93", "position": "goalkeeper"}]}),
+                 encoding="utf-8")
+    assert pack_gate._rows(f) == [{"person": "a", "season": "1892-93", "position": "goalkeeper"}]
+    g = tmp_path / "plain.json"
+    g.write_text(json.dumps([{"person": "b"}]), encoding="utf-8")
+    assert pack_gate._rows(g) == [{"person": "b"}]
