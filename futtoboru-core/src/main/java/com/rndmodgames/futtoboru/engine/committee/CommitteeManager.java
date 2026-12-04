@@ -67,6 +67,8 @@ public final class CommitteeManager {
 
     public static final String MSG_EXPECTATIONS = "COMMITTEE_EXPECTATIONS";
     public static final String MSG_PRAISE = "COMMITTEE_PRAISE";
+    /** RIV-01b: the letter of a derby week */
+    public static final String MSG_DERBY = "COMMITTEE_DERBY";
     public static final String MSG_WARNING = "COMMITTEE_WARNING";
     public static final String MSG_FINAL_WARNING = "COMMITTEE_FINAL_WARNING";
     public static final String MSG_RELIEVED = "COMMITTEE_RELIEVED";
@@ -162,6 +164,9 @@ public final class CommitteeManager {
         if (c.getLastReview() == null) {
             c.setLastReview(today);
         }
+        if (ours && messages != null) {
+            derbyLetter(game, club, c, today, messages); // RIV-01b
+        }
         if (ChronoUnit.DAYS.between(c.getLastReview(), today) < REVIEW_DAYS) {
             return;
         }
@@ -172,7 +177,8 @@ public final class CommitteeManager {
             return; // nobody to judge
         }
         List<CommitteeMover> movers = new ArrayList<>();
-        int delta = weeklyDelta(club, league, c, from, today, tables, movers);
+        int delta = weeklyDelta(club, league, c, from, today, tables, movers,
+                m -> com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m));
         // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
         delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
@@ -488,6 +494,15 @@ public final class CommitteeManager {
      */
     static int weeklyDelta(Club club, League league, ClubCommittee c, LocalDateTime from, LocalDateTime to,
             Map<Long, List<Club>> tables, List<CommitteeMover> movers) {
+        return weeklyDelta(club, league, c, from, to, tables, movers, null);
+    }
+
+    /**
+     * RIV-01b: as above, a match {@code derby} says is against a rival (never a friendly) weighs more: a win lifts the
+     * confidence by {@code derby-win-weight} more, a defeat costs {@code derby-defeat-weight} more. AI clubs the same.
+     */
+    static int weeklyDelta(Club club, League league, ClubCommittee c, LocalDateTime from, LocalDateTime to,
+            Map<Long, List<Club>> tables, List<CommitteeMover> movers, java.util.function.Predicate<Match> derby) {
         double up = 0;
         double down = 0;
         for (Match m : club.getPlayedMatches()) {
@@ -498,13 +513,24 @@ public final class CommitteeManager {
             boolean home = club.getId().equals(m.getHomeClubId());
             int margin = home ? m.getHomeGoals() - m.getAwayGoals() : m.getAwayGoals() - m.getHomeGoals();
             int weight = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? 1 : 3;
+            boolean rival = derby != null && weight > 1 && derby.test(m);
             if (margin > 0) {
                 up += weight;
                 mover(movers, to, CommitteeMover.WIN, true, weight, m.getId());
+                if (rival) {
+                    int extra = derbyRule(CommitteeNight.DERBY_WIN_WEIGHT);
+                    up += extra;
+                    mover(movers, to, CommitteeMover.DERBY_WIN, true, extra, m.getId());
+                }
             } else if (margin < 0) {
                 down += weight + (margin <= -4 ? 2 : 0);
                 mover(movers, to, margin <= -4 ? CommitteeMover.HEAVY_DEFEAT : CommitteeMover.DEFEAT, false,
                         weight + (margin <= -4 ? 2 : 0), m.getId());
+                if (rival) {
+                    int extra = derbyRule(CommitteeNight.DERBY_DEFEAT_WEIGHT);
+                    down += extra;
+                    mover(movers, to, CommitteeMover.DERBY_DEFEAT, false, extra, m.getId());
+                }
             }
         }
         // the League place against the target
@@ -924,6 +950,43 @@ public final class CommitteeManager {
 
     private static double round2(double v) {
         return Math.round(v * 100) / 100.0;
+    }
+
+    private static int derbyRule(String rule) {
+        return (int) Math.round(CommitteeNight.rules().get(rule));
+    }
+
+    /**
+     * RIV-01b: the letter of a derby week, to the player's secretary: {@code derby-letter-days} before a derby of his
+     * club's it says what the town expects and how the terraces feel. Once per derby (it is sent on that one day).
+     */
+    static void derbyLetter(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, MessageManager messages) {
+        if (club.getScheduledMatches() == null || club.getId() == null) {
+            return;
+        }
+        long ahead = derbyRule(CommitteeNight.DERBY_LETTER_DAYS);
+        for (Match m : club.getScheduledMatches()) {
+            if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed())
+                    || ChronoUnit.DAYS.between(today.toLocalDate(), m.getMatchDateTime().toLocalDate()) != ahead
+                    || (m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH)
+                    || !com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m)) {
+                continue;
+            }
+            boolean home = club.getId().equals(m.getHomeClubId());
+            Long rivalId = home ? m.getAwayClubId() : m.getHomeClubId();
+            Club rival = rivalId == null ? null : game.getClubById(rivalId);
+            if (rival == null) {
+                continue;
+            }
+            Person secretary = person(game, c.getSecretaryId());
+            int mood = com.rndmodgames.futtoboru.engine.fans.Supporters.of(club).getMood();
+            messages.deliverMessage(letter(game, club, c, MSG_DERBY, today, "msg_committee_derby_title",
+                    "msg_committee_derby_text", secretary != null ? fullName(secretary) : "", rival.getName(),
+                    GameFormat.mediumDate(m.getMatchDateTime().toLocalDate()),
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.fans.Supporters.bandKey(mood)),
+                    LanguageModLoader.getValue(home ? "msg_derby_at_home" : "msg_derby_away")));
+            return;
+        }
     }
 
     static Person person(SaveGame game, Long id) {

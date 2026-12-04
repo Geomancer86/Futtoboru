@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.matchday.OppositionWatch;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers;
+import com.rndmodgames.futtoboru.engine.fans.Derbies;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
@@ -705,7 +706,8 @@ public class MatchPreviewScreenTable extends VisTable {
                     LanguageModLoader.getValue(last.tookKey())))).colspan(2).left().padBottom(UiTheme.space("xs"))
                     .row();
         }
-        for (String kind : DressingRoomWord.KINDS) {
+        SaveGame save = game.getSession().getGame();
+        for (String kind : DressingRoomWord.kindsFor(Derbies.isDerby(save, match))) { // RIV-01b: "for the town" on a derby
             String label = LanguageModLoader.getValue(DressingRoomWord.nameKey(kind));
             if (kind.equals(chosen)) {
                 label += " " + LanguageModLoader.getValue("word_chosen");
@@ -715,7 +717,7 @@ public class MatchPreviewScreenTable extends VisTable {
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (DressingRoomWord.choose(match, mine, kind)) {
+                    if (DressingRoomWord.chooseIn(save, match, mine, kind)) {
                         wordOpen = false;
                         updateDynamicComponents();
                     }

@@ -42,6 +42,10 @@ public final class CommitteeNight {
     public static final String NEW_POST_DAYS = "new-post-days";
     public static final String MIN_GAIN = "min-gain";
     public static final String NEW_SEASON_DAYS = "new-season-days";
+    /** RIV-01b: extra confidence weight of a win over / defeat by a rival, and the days ahead the derby letter comes. */
+    public static final String DERBY_WIN_WEIGHT = "derby-win-weight";
+    public static final String DERBY_DEFEAT_WEIGHT = "derby-defeat-weight";
+    public static final String DERBY_LETTER_DAYS = "derby-letter-days";
 
     private static GameData cachedFor;
     private static Map<String, Double> cached;
@@ -59,6 +63,9 @@ public final class CommitteeNight {
         m.put(NEW_POST_DAYS, 30.0);
         m.put(MIN_GAIN, 1.0);
         m.put(NEW_SEASON_DAYS, 30.0);
+        m.put(DERBY_WIN_WEIGHT, 2.0);
+        m.put(DERBY_DEFEAT_WEIGHT, 3.0);
+        m.put(DERBY_LETTER_DAYS, 3.0);
         return m;
     }
 
