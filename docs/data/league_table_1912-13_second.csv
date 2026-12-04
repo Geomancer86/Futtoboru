@@ -10,10 +10,10 @@ season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
 1912-13,9,fulham,38,17,5,16,65,55,39,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
 1912-13,10,wolverhampton-wanderers,38,14,10,14,56,54,38,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
 1912-13,11,bury,38,15,8,15,53,57,38,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
-1912-13,12,hull-city,38,15,6,17,60,55,36,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
+1912-13,12,hull-city,38,15,6,17,60,56,36,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League SRC:https://www.rsssf.org/engpaul/FLA/1912-13.html SRC:https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._seasons NOTE R-551: GA 56 (RSSSF home 19 + away 37 and the Wikipedia season list; the Football League page raw printed 55)
 1912-13,13,bradford-park-avenue,38,14,8,16,60,60,36,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
 1912-13,14,clapton-orient,38,10,14,14,34,47,34,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
-1912-13,15,leicester-fosse,38,13,7,18,49,65,33,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
+1912-13,15,leicester-fosse,38,13,7,18,50,65,33,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League SRC:https://www.rsssf.org/engpaul/FLA/1912-13.html SRC:https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._seasons NOTE R-551: GF 50 (RSSSF home 34 + away 16 and the Wikipedia season list; the Football League page raw printed 49)
 1912-13,16,bristol-city,38,9,15,14,46,72,33,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
 1912-13,17,nottingham-forest,38,12,8,18,58,59,32,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League
 1912-13,18,glossop-north-end,38,12,8,18,49,68,32,,SRC:https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League

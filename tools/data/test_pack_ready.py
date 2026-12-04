@@ -371,7 +371,7 @@ clyde 19 4 11 56 32
 heart-of-midlothian 16 8 10 54 40
 partick-thistle 16 8 10 47 40
 greenock-morton 14 9 11 44 44
-falkirk 15 6 13 46 33
+falkirk 15 6 13 46 43
 dundee 13 9 12 52 41
 aberdeen 14 7 13 44 44
 airdrieonians 12 8 14 40 41
@@ -406,8 +406,8 @@ queens-park 5 3 26 34 88""",
 
 @pytest.mark.parametrize("season", ["1910-11", "1911-12", "1912-13"])
 def test_r544_scottish_division_one_grid_reproduces_the_printed_table(season):
-    """R-544: every club's W D L GF GA from the grid equals the printed row; the one gap is the printed 1911-12
-    Falkirk GA 33 (the printed table's GF 815 and GA 805 do not balance; the grid gives 43 and balances)."""
+    """R-544: every club's W D L GF GA from the grid equals the printed row. R-551: Falkirk GA 43 decided (RSSSF
+    prints 17 + 26 and the grid gives 43), so the table has no gap."""
     results = _rows(DATA / f"scottish_results_{season}.csv")
     table = SCOT_TABLES_544[season]
     n = len(table.splitlines())
@@ -420,7 +420,7 @@ def test_r544_scottish_division_one_grid_reproduces_the_printed_table(season):
         want = [2 * (n - 1), int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)]
         if calc[club] != want:
             gaps[club] = [c - x for c, x in zip(calc[club], want)]
-    assert gaps == ({"falkirk": [0, 0, 0, 0, 0, 10, 0]} if season == "1911-12" else {})
+    assert gaps == {}
     assert sum(int(r["home_goals"]) + int(r["away_goals"]) for r in results) == sum(
         int(line.split()[4]) for line in table.splitlines())
     dated = [r["date"] for r in results if r["date"]]
@@ -744,3 +744,15 @@ def test_r548_irish_cup_1910_11_final_and_1911_12_split():
     n_sf = {frozenset((r["home_id"], r["away_id"])) for r in new if r["round"] == "N-SF"}
     assert set().union(*n_sf) == {"belfast-celtic", "distillery", "glentoran", "cliftonville"}
     assert len([r for r in rows if r["round"] == "R2"]) == 5
+
+
+def test_r551_decided_conflicts_are_in_the_files():
+    """R-551: 1908-09 Partick 0-2 Motherwell (Statto), 1912-13 Second Hull GA 56 / Leicester GF 50 (RSSSF), Derby 1-1 Grimsby."""
+    rows = _rows(DATA / "scottish_results_1908-09.csv")
+    r = next(x for x in rows if x["home_id"] == "partick-thistle" and x["away_id"] == "motherwell")
+    assert (r["home_goals"], r["away_goals"]) == ("0", "2")
+    table = {x["club_id"]: x for x in _rows(DATA / "league_table_1912-13_second.csv")}
+    assert table["hull-city"]["ga"] == "56" and table["leicester-fosse"]["gf"] == "50"
+    assert sum(int(x["gf"]) for x in table.values()) == sum(int(x["ga"]) for x in table.values())
+    d = next(x for x in _rows(DATA / "results_1914-15_second.csv") if x["home_id"] == "derby-county" and x["away_id"] == "grimsby-town")
+    assert (d["home_goals"], d["away_goals"]) == ("1", "1") and "derived" not in d["source"]

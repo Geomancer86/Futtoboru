@@ -214,7 +214,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,partick-thistle,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
 ,partick-thistle,hibernian,1,5,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
 ,partick-thistle,kilmarnock,1,4,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
-,partick-thistle,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
+,partick-thistle,motherwell,0,2,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One SRC:https://www.statto.com/football/stats/results/1908-12-12/partick-thistle-v-motherwell/ NOTE R-551: Wikipedia grid cell reads 2-0; Statto prints Partick Thistle 0-2 Motherwell on 12 Dec 1908; the RSSSF and Wikipedia tables (Motherwell GF47 GA73, Partick GF38 GA102) both reproduce with 0-2. Date not staged
 ,partick-thistle,port-glasgow-athletic,1,3,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
 ,partick-thistle,queens-park,1,2,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
 ,partick-thistle,rangers,0,6,,SRC:https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One
