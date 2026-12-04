@@ -1,0 +1,41 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1912-02-03,annandale,peterhead-fc,2,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date 3 February printed in the extra column of the RSSSF line
+R1,,broxburn-athletic,beith,6,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,1912-01-27,celtic,dunfermline-athletic,1,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Celtic_F.C._season;round date 27 January; Celtic page prints 27 January
+R1,,clyde,abercorn,2,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,1912-01-20,east-stirlingshire,dumbarton,3,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;RSSSF prints ""20 jan"" in the extra column (a week before the round date 27 January); kept as printed"
+R1,,falkirk,kings-park,2,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,1912-01-27,heart-of-midlothian,hibernian,0,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Heart_of_Midlothian_F.C._season;Hearts page prints 27 January
+R1,,kilmarnock,hamilton-academical,1,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,,leith-athletic,ayr-united,3,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,,greenock-morton,clachnacuddin,2,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;RSSSF prints ""Inverness Clachnacuddin""; staged club `clachnacuddin` (Inverness, founded 1885); tie's own date is not printed (RSSSF prints the round date only)"
+R1,,partick-thistle,dundee,2,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,,raith-rovers,airdrieonians,0,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,1912-01-27,rangers,stenhousemuir,3,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Rangers_F.C._season;Rangers page prints 27 January (as its round 2)
+R1,,st-johnstone,motherwell,0,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,,st-mirren,aberdeen,3,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1,,third-lanark,renton,5,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1r,1912-02-10,aberdeen,st-mirren,4,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date 10 February printed in the extra column of the RSSSF line
+R1r,,airdrieonians,raith-rovers,3,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1r,,dundee,partick-thistle,3,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1r,,hibernian,heart-of-midlothian,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;RSSSF: ""match void""; the replay round is dated 3 February; no tie date; kept as a row so the repeat is visible"
+R1r,,kings-park,falkirk,1,6,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R1r2,1912-02-10,hibernian,heart-of-midlothian,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Heart_of_Midlothian_F.C._season;RSSSF ""Repeat Replay 1st Round"" 10 February; Hearts page prints 10 February at Easter Road"
+R1r3,1912-02-14,heart-of-midlothian,hibernian,3,1,,Ibrox Park,"https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Heart_of_Midlothian_F.C._season;RSSSF ""2nd Replay 1st Round"" 14 February, Ibrox; Hearts page agrees"
+R2,1912-02-17,annandale,aberdeen,0,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date 17 February printed in the extra column of the RSSSF line
+R2,,broxburn-athletic,third-lanark,1,6,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R2,1912-02-10,celtic,east-stirlingshire,3,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Celtic_F.C._season;Celtic page prints 10 February
+R2,1912-02-10,clyde,rangers,3,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Rangers_F.C._season;RSSSF marks ""aband"" (meaning not explained); Rangers page prints 10 February, Rangers 1-3 away"
+R2,,falkirk,greenock-morton,0,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R2,1912-02-24,heart-of-midlothian,dundee,2,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;date 24 February printed in the extra column of the RSSSF line; the Hearts page prints 1-0 for 24 February (score conflict, RSSSF kept)"
+R2,,leith-athletic,kilmarnock,0,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R2,,motherwell,airdrieonians,5,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+R2r,1912-02-17,greenock-morton,falkirk,3,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;the only tie in the RSSSF replay round (dated 17 February)
+QF,1912-02-24,aberdeen,celtic,2,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Celtic_F.C._season;Celtic page prints 24 February at Pittodrie
+QF,,kilmarnock,clyde,1,6,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+QF,1912-03-09,greenock-morton,heart-of-midlothian,0,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Heart_of_Midlothian_F.C._season;RSSSF round date 24 February; the Hearts page prints 9 March at Cappielow
+QF,,third-lanark,motherwell,3,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;tie's own date is not printed (RSSSF prints the round date only)
+QFr,1912-03-09,celtic,aberdeen,2,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Celtic_F.C._season;the only tie in the RSSSF replay round (9 March); Celtic page agrees
+SF,1912-03-30,celtic,heart-of-midlothian,3,0,40000,Ibrox Park,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Scottish_Cup;https://www.rsssf.org/tabless/scotcuphistfull.html;date, venue and crowd printed on the Wikipedia page (RSSSF round date 9 March, own date 30 March); date:https://en.wikipedia.org/wiki/1911%E2%80%9312_Celtic_F.C._season https://en.wikipedia.org/wiki/1911%E2%80%9312_Heart_of_Midlothian_F.C._season"
+SF,1912-03-09,clyde,third-lanark,3,1,30000,Hampden Park,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Scottish_Cup;https://www.rsssf.org/tabless/scotcuphistfull.html;date and crowd printed on the Wikipedia page, venue from RSSSF"
+F,1912-04-06,celtic,clyde,2,0,50000,Ibrox Park,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Scottish_Cup;https://en.wikipedia.org/wiki/1912_Scottish_Cup_final;https://www.rsssf.org/tabless/scotcuphistfull.html;date, venue, crowd and referee T. Dougray printed on the page"
