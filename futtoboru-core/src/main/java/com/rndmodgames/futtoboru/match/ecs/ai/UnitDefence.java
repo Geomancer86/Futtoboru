@@ -21,12 +21,15 @@ final class UnitDefence {
 
     private final AiContext c;
     private final MarkingDuties table;
+    /** ERA-25: the duties of a side playing a third back (brains.json {@code markingThirdBack}). */
+    private final MarkingDuties thirdBackTable;
     private long key = Long.MIN_VALUE;
     private boolean[] taken = new boolean[0];
 
     UnitDefence(AiContext c) {
         this.c = c;
         this.table = c.p.brains.marking();
+        this.thirdBackTable = c.p.brains.markingThirdBack();
     }
 
     /** Once a tick: rebuilds {@link AiContext#duty} when a shape, a slot or a man's state changed. */
@@ -56,6 +59,12 @@ final class UnitDefence {
         TeamTacticsComponent mine = c.tactics[t];
         TeamTacticsComponent theirs = c.tactics[1 - t];
         java.util.Arrays.fill(taken, false);
+        // ERA-25: a side with a third back: he takes their centre forward, then its own table (backs on the wingers)
+        boolean thirdBack = mine.knobs().thirdBack() && thirdBackTable.size() > 0;
+        MarkingDuties table = thirdBack ? thirdBackTable : this.table;
+        if (thirdBack) {
+            stopperDuty(t, mine, theirs);
+        }
         double share = table.lateralShare;
         for (int e = 0; e < table.size(); e++) {
             int pos = table.position(e);
@@ -81,7 +90,9 @@ final class UnitDefence {
                         if (j < 0 || taken[j]) {
                             continue;
                         }
-                        double gap = Math.abs(ms.lateral() + ts.lateral()); // his spot mirrored: -lateral
+                        double lateral = thirdBack && ms.position() == com.rndmodgames.futtoboru.data.Position.FULL_BACK
+                                ? ms.lateral() * (1 + OffBallRole.THIRD_BACK_WIDEN) : ms.lateral(); // ERA-25: wider
+                        double gap = Math.abs(lateral + ts.lateral()); // his spot mirrored: -lateral
                         if (gap <= bestGap) {
                             bestGap = gap;
                             best = j;
@@ -92,6 +103,42 @@ final class UnitDefence {
                         taken[best] = true;
                     }
                 }
+            }
+        }
+    }
+
+    /** ERA-25: the third back (the centre-half slot) takes the opposing centre forward nearest the middle. */
+    private void stopperDuty(int t, TeamTacticsComponent mine, TeamTacticsComponent theirs) {
+        for (int slot = mine.hasKeeper() ? 1 : 0; slot < mine.size; slot++) {
+            Shape.Slot ms = mine.slot(slot);
+            if (ms.position() != com.rndmodgames.futtoboru.data.Position.HALF_BACK
+                    || Math.abs(ms.lateral()) >= OffBallRole.CENTRE_LATERAL) {
+                continue;
+            }
+            int i = man(t, mine, slot);
+            if (i < 0 || c.duty[i] >= 0) {
+                continue;
+            }
+            int best = -1;
+            double bestGap = Double.POSITIVE_INFINITY;
+            for (int os = theirs.hasKeeper() ? 1 : 0; os < theirs.size; os++) {
+                Shape.Slot ts = theirs.slot(os);
+                if (ts.position() != com.rndmodgames.futtoboru.data.Position.CENTRE_FORWARD) {
+                    continue;
+                }
+                int j = man(1 - t, theirs, os);
+                if (j < 0 || taken[j]) {
+                    continue;
+                }
+                double gap = Math.abs(ms.lateral() + ts.lateral());
+                if (gap < bestGap) {
+                    bestGap = gap;
+                    best = j;
+                }
+            }
+            if (best >= 0) {
+                c.duty[i] = best;
+                taken[best] = true;
             }
         }
     }
@@ -115,6 +162,7 @@ final class UnitDefence {
         for (int t = 0; t < 2; t++) {
             TeamTacticsComponent tc = c.tactics[t];
             k = k * 31 + tc.shape.ordinal();
+            k = k * 31 + (tc.knobs().thirdBack() ? 1 : 0); // ERA-25: the third back's duties
             k = k * 31 + tc.offMask;
             k = k * 31 + tc.passengerMask;
             for (int s = 0; s < tc.size; s++) {

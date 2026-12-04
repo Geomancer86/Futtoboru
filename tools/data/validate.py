@@ -2026,7 +2026,7 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING")
-TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX")
+TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M")
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -2516,30 +2516,32 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "confidence", "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
-    marking = data.get("marking")
-    if marking is not None:
-        w = f"{where} marking"
-        if not isinstance(marking, dict):
-            rep.error(w, "expected an object")
-        else:
-            for k in marking:
-                if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
-                    rep.error(w, f"unknown field `{k}`")
-            if "lateralShare" in marking:
-                num(marking["lateralShare"], 0.01, 2, w, "lateralShare")
-            duties = marking.get("duties", {})
-            if not isinstance(duties, dict):
-                rep.error(w, "`duties` must map positions to lists of opposing positions")
+    # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
+    for block in ("marking", "markingThirdBack"):
+        marking = data.get(block)
+        if marking is not None:
+            w = f"{where} {block}"
+            if not isinstance(marking, dict):
+                rep.error(w, "expected an object")
             else:
-                for pos, takes in duties.items():
-                    if pos not in BRAIN_POSITIONS:
-                        rep.error(w, f"unknown position `{pos}` (one of {BRAIN_POSITIONS})")
-                    if not isinstance(takes, list) or not all(t in BRAIN_POSITIONS for t in takes):
-                        rep.error(w, f"duties.{pos} must be a list of {BRAIN_POSITIONS}")
-            if "confidence" in marking and marking["confidence"] not in DATA_CONFIDENCE:
-                rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+                for k in marking:
+                    if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
+                        rep.error(w, f"unknown field `{k}`")
+                if "lateralShare" in marking:
+                    num(marking["lateralShare"], 0.01, 2, w, "lateralShare")
+                duties = marking.get("duties", {})
+                if not isinstance(duties, dict):
+                    rep.error(w, "`duties` must map positions to lists of opposing positions")
+                else:
+                    for pos, takes in duties.items():
+                        if pos not in BRAIN_POSITIONS:
+                            rep.error(w, f"unknown position `{pos}` (one of {BRAIN_POSITIONS})")
+                        if not isinstance(takes, list) or not all(t in BRAIN_POSITIONS for t in takes):
+                            rep.error(w, f"duties.{pos} must be a list of {BRAIN_POSITIONS}")
+                if "confidence" in marking and marking["confidence"] not in DATA_CONFIDENCE:
+                    rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
     phases = data.get("phases", {})
     if not isinstance(phases, dict):
         rep.error(where, "`phases` must map team phases to knob sets")

@@ -205,7 +205,7 @@ class TacticSheetTests {
         assertEquals(TacticFiles.REFUSE_NOTE, TacticFiles.fromJson(head
                 + "\"notes\":{\"GOALKEEPER\":\"middleEarly\"}}", CAT, 1888, DAY).refusedKey());
         assertEquals(TacticFiles.REFUSE_SHAPE, TacticFiles.fromJson(
-                "{\"format\":\"futtoboru-tactic\",\"version\":1,\"shape\":\"wm\"}", CAT, 1888, DAY).refusedKey());
+                "{\"format\":\"futtoboru-tactic\",\"version\":1,\"shape\":\"diamond\"}", CAT, 1888, DAY).refusedKey());
         assertEquals(TacticFiles.REFUSE_FORMAT, TacticFiles.fromJson("{\"name\":\"x\"}", CAT, 1888, DAY).refusedKey());
         assertEquals(TacticFiles.REFUSE_CATALOGUE, TacticFiles.fromJson(
                 "{\"format\":\"futtoboru-tactic\",\"version\":1,\"catalogue\":99}", CAT, 1888, DAY).refusedKey());

@@ -245,7 +245,9 @@ class MatchEngineContractTests {
             sheet.reshape(shape);
             sheet.setStyle(ClubStyle.COMBINATION);
             EcsMatchEngineAdapter.Eleven xi = EcsMatchEngineAdapter.Eleven.of(sheet, f.home(), f);
-            assertEquals(shape.label(), xi.sheet.shape().label());
+            // ERA-25: an 1888 fixture plays the W-M (from 1926-27) as the 2-3-5, the same men in the same places
+            assertEquals(shape == TeamShape.W_M ? TeamShape.TWO_THREE_FIVE.label() : shape.label(),
+                    xi.sheet.shape().label());
             assertEquals(TeamStyle.COMBINATION, xi.style);
             for (int s = 0; s < TeamShape.SLOTS; s++) {
                 assertEquals(shape.slot(s), xi.sheet.players().get(s).position(), shape + " slot " + s);

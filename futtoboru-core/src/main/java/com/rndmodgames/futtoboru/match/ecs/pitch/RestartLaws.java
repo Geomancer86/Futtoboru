@@ -46,6 +46,27 @@ public record RestartLaws(boolean goalDirectFromCorner, boolean goalDirectFromGo
                 DEFAULT_CORNER_SPOT_YD);
     }
 
+    /**
+     * ERA-25: the rules of the day from the era data ({@code EraProfile.at(date)}): {@code rules.goalFromCorner}
+     * (1924), {@code rules.goalFromGoalKick} (none from 1890), {@code rules.directFreeKicks} (1903) and
+     * {@code rules.offsideFromThrowIn} (none from 1920); the rest as {@link #forSeason}. A parameter the pack lacks keeps
+     * the season's value. On every 1888-89 day this equals {@code forSeason(1888)}.
+     */
+    public static RestartLaws fromEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era,
+            int seasonStartYear) {
+        RestartLaws s = forSeason(seasonStartYear);
+        return new RestartLaws(flag(era, "rules.goalFromCorner", s.goalDirectFromCorner),
+                flag(era, "rules.goalFromGoalKick", s.goalDirectFromGoalKick), s.goalDirectFromThrowIn,
+                s.goalDirectFromKickOff, flag(era, "rules.directFreeKicks", s.goalDirectFromFreeKick),
+                flag(era, "rules.offsideFromThrowIn", s.offsideFromThrowIn), s.offsideFromCorner, s.offsideFromGoalKick,
+                s.offsideFromKickOff, s.throwInTwoHandsOverhead, s.goalKickSpotYd, s.cornerSpotYd);
+    }
+
+    private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,
+            boolean otherwise) {
+        return era.has(param) ? era.getBoolean(param) : otherwise;
+    }
+
     /** Whether the taker of {@code type} may score without another player touching the ball. */
     public boolean goalDirectFrom(RestartType type) {
         switch (type) {

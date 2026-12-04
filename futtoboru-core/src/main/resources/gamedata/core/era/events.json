@@ -884,7 +884,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://spartacus-educational.com/Fgoalkeeper.htm"
-    ]
+    ],
+    "notes": "ERA-25: the ECS engine reads rules.keeperHandling from the day's era data (ActionSystem.handsAllowed): anywhere in his own half until 31 August 1912, only inside his own penalty area from 1 September 1912."
+  },
+  {
+    "id": "ifab-1913-ten-yards",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1913-06-01",
+    "effective": "1913-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.restartDistanceYd",
+        "op": "set",
+        "value": 10
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1913-ten-yards",
+      "priority": "NORMAL"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Free_kick_(association_football)"
+    ],
+    "notes": "ERA-25: the distance opponents must retreat from a free kick rose from six yards (1873) to ten yards in 1913 (Free kick, History). The ECS engine reads it for free kicks and corners (RulesProfile.restartDistanceYd); the Laws extended ten yards to the corner kick in 1914 (not split here)."
   },
   {
     "id": "league-1915-war-suspension",

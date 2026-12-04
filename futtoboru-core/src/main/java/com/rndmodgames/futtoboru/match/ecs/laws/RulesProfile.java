@@ -24,14 +24,19 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              free kicks 1903), offside from throw-ins (until 1920), corners and goal kicks (never)
  * @param refereeFullControl    ERA-94: the referee stops play for an infringement nobody appealed, and no shout need
  *                              reach him (IFAB June 1895: the appeal struck from Laws 12 and 14; H). False until 1895-96
+ * @param restartDistanceYd     B-13 / ERA-25: how near the ball the other side may stand at a free kick or corner, yards:
+ *                              six from 1873, ten from 1913 (IFAB 1913; Free kick history, M)
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
-        RestartLaws restartLaws, boolean refereeFullControl) {
+        RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd) {
 
     public RulesProfile {
         if (offsideOpponents < 1 || offsideOpponents > 3) {
             throw new IllegalArgumentException("offside opponents must be 1..3: " + offsideOpponents);
+        }
+        if (!(restartDistanceYd > 0)) {
+            throw new IllegalArgumentException("restart distance must be positive: " + restartDistanceYd);
         }
         if (keeperHandling == null || restartLaws == null) {
             throw new IllegalArgumentException("keeper handling and restart laws are required");
@@ -42,13 +47,16 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
     public static RulesProfile forSeason(int seasonStartYear) {
         int y = seasonStartYear;
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
-                y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895);
+                y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
+                y >= 1913 ? 10 : 6);
     }
 
     /**
      * The Laws from an era profile (G-11: {@code EraProfile.at(date)}). Only parameters whose meaning matches are
-     * read; the restart laws still come from the season. TODO (era names not yet mapped): rules.offsideFromThrowIn
-     * and goalFromCorner/goalFromGoalKick/directFreeKicks (RestartLaws), keeperHandlingPurpose, keeperSteps,
+     * read. ERA-25: the restart laws come from the day too ({@link RestartLaws#fromEra}: goal direct from a free kick
+     * 1903, no offside from a throw-in 1920, goal direct from a corner 1924), and the ten yards of 1913
+     * (rules.restartDistanceYd; a pack without it keeps the season's). TODO (era names not yet mapped):
+     * keeperHandlingPurpose, keeperSteps,
      * refereeActsWithoutAppeal (refereeFullControl is read), refereeFreeKickWithoutAppeal, refereeDecisionFinal, advantage, maxSubstitutes,
      * minutes, addedTime, and all of ball.* / kit.* (grams vs kg in PhysicsParams).
      */
@@ -59,7 +67,9 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 era.getBoolean("rules.penaltyKick"), era.getBoolean("rules.keeperChargeProtected"),
                 "PENALTY_AREA".equals(era.getString("rules.keeperHandling")) ? KeeperHandling.PENALTY_AREA
                         : KeeperHandling.OWN_HALF,
-                RestartLaws.forSeason(seasonStartYear), era.getBoolean("rules.refereeFullControl"));
+                RestartLaws.fromEra(era, seasonStartYear), era.getBoolean("rules.refereeFullControl"),
+                era.has("rules.restartDistanceYd") ? era.getDouble("rules.restartDistanceYd")
+                        : seasonStartYear >= 1913 ? 10 : 6);
     }
 
     /** 1888-89, the starting season. */
@@ -83,14 +93,6 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
 
     public boolean goalDirectFromGoalKick() {
         return restartLaws.goalDirectFromGoalKick();
-    }
-
-    /**
-     * B-13: how near the ball the other side may stand at a free kick or corner, yards: six until 1913, ten after
-     * (IFAB 1913; M).
-     */
-    public double restartDistanceYd() {
-        return seasonStartYear >= 1913 ? 10 : 6;
     }
 
     /**

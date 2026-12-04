@@ -20,6 +20,12 @@ final class OffBallRole {
     /** TAC-03 (placeholder D30): the offside line's step, metres per unit of noise, and its beat in ticks. */
     static final double LINE_NOISE_M = 10;
     static final long LINE_BEAT_TICKS = 60;
+    /**
+     * ERA-25 (placeholder D30): with a third back the full backs' width grows by this share (2-3-5 backs at a quarter of
+     * half the width go out to about 0.45, toward the wingers they now mark; Herbert Chapman, Wikipedia: "the
+     * full-backs pushed wider").
+     */
+    static final double THIRD_BACK_WIDEN = 0.8;
 
     private final AiContext c;
     private final AiParams p;
@@ -41,7 +47,7 @@ final class OffBallRole {
         }
         anchor(i, slot, true, pc.ballX, pc.ballY);
         int s = tc.attackSign;
-        Position.Line line = tc.slot(slot).position().getLine();
+        Position.Line line = c.lineOf(c.side[i], slot); // ERA-25: a third back stays home like the backs
         double tx = c.ax;
         double ty = c.ay;
         double dBall = AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY);
@@ -329,6 +335,16 @@ final class OffBallRole {
      * with the ball, spread across and pulled toward the ball; kept inside the pitch and in line order. The shape knobs
      * are those of his side's current team phase (B-06H S1-03, {@code brains.json} phases).
      */
+    /** ERA-25: the kick-off depth of the side's full backs (the first back slot), else {@code otherwise}. */
+    private static double backDepth(TeamTacticsComponent tc, double otherwise) {
+        for (int s = 0; s < tc.size; s++) {
+            if (tc.slot(s).position() == Position.FULL_BACK) {
+                return tc.slot(s).depth();
+            }
+        }
+        return otherwise;
+    }
+
     /** TAC-08: the across drift of the anchor being built (a confusion spell), metres. */
     private double confusedDy;
 
@@ -343,6 +359,15 @@ final class OffBallRole {
         double byT = s * ballY;
         double baseX = -hl + Math.min(sl.depth(), 1) * hl;
         Position.Line line = sl.position().getLine();
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        boolean centreHalf = line == Position.Line.HALF && Math.abs(sl.lateral()) < CENTRE_LATERAL;
+        boolean thirdBack = tk.thirdBack();
+        boolean stopper = centreHalf && thirdBack;
+        if (stopper) {
+            // ERA-25: the third back (1925): the centre-half plays in the back line, level with the full backs
+            line = Position.Line.BACK;
+            baseX = -hl + Math.min(backDepth(tc, sl.depth()), 1) * hl;
+        }
         double[] k = c.knobsOf(i);
         double x;
         double lo;
@@ -358,12 +383,12 @@ final class OffBallRole {
             // B-17: the line height ordered ("backs up to halfway" / "stay home") and the captain's stance
             x += tc.instruction.lineBiasM() + c.p.stanceLineM * c.phases[c.side[i]].stance;
         }
-        TacticKnobs tk = c.tacticOf(c.side[i]);
-        boolean centreHalf = line == Position.Line.HALF && Math.abs(sl.lateral()) < CENTRE_LATERAL;
         if (!tk.neutral() && line != Position.Line.GOAL) {
             // TAC-03: the tactic's line height in this phase ("stay home" / "play up for offside")
             x += tk.lineBias(c.phaseOf(i));
-            if (centreHalf) {
+            if (stopper) {
+                // ERA-25: the third back holds the line; "watch the centre forward" and pushing up do not apply
+            } else if (centreHalf) {
                 x += tk.of(TacticKnobs.Knob.CENTRE_HALF_DEPTH_M, sl.position()); // "watch the centre forward"
             } else if (line == Position.Line.HALF && attacking) {
                 x += tk.of(TacticKnobs.Knob.PUSH_ATTACK_M, sl.position()); // wing halves "push up"
@@ -419,6 +444,9 @@ final class OffBallRole {
                 : k[BrainProfiles.K_SPREAD_DRIBBLING]) + tc.instruction.spreadBias() : k[BrainProfiles.K_SPREAD_DEFEND];
         if (!tk.neutral() && line == Position.Line.HALF && !centreHalf) {
             spread *= 1 + tk.of(TacticKnobs.Knob.WING_HALF_WIDTH, sl.position()); // TAC-03 wing halves' width
+        }
+        if (thirdBack && line == Position.Line.BACK && !stopper) {
+            spread *= 1 + THIRD_BACK_WIDEN; // ERA-25: with a third back the full backs go out to the wingers
         }
         double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT + confusedDy;
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);

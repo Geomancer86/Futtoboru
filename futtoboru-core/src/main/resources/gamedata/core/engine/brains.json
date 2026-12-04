@@ -13,6 +13,16 @@
     "sources": [],
     "notes": "B-08 (FUT-03 'team and era', option A): marking duties when the other side has the ball. Each position takes the first opposing position of its list that stands on its own side of the field (the opponent's kick-off spot, mirrored, within lateralShare of half the width of his own) and is not taken yet; halves first, then backs. The 2-3-5 reading here (wing halves on the wingers, the centre half on the centre forward, full backs on the inside forwards) is the usual account of the pyramid; which line took the wing men in 1888 is research for lane T (D30 placeholder)."
   },
+  "markingThirdBack": {
+    "lateralShare": 0.45,
+    "duties": {
+      "HALF_BACK": ["INSIDE_RIGHT", "INSIDE_LEFT", "CENTRE_FORWARD"],
+      "FULL_BACK": ["RIGHT_WING", "LEFT_WING", "CENTRE_FORWARD", "INSIDE_RIGHT", "INSIDE_LEFT"]
+    },
+    "confidence": "placeholder",
+    "sources": ["https://en.wikipedia.org/wiki/Herbert_Chapman", "https://en.wikipedia.org/wiki/Formation_(association_football)"],
+    "notes": "ERA-25: the duties of a side playing the third back (tactics: centreHalf thirdBack, shape W-M). The centre-half, dropped between the backs, takes the centre forward first (engine rule); then the wing halves take the inside forwards and the full backs, pushed wider (their spots read 1.8 times as wide here), the wingers: the usual account of the stopper system after the 1925 offside law (Chapman's Arsenal, Newcastle's centre-half). D30 placeholder."
+  },
   "phases": {
     "BUILD_UP": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
     "FINAL_THIRD": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},

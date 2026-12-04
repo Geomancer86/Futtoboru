@@ -27,7 +27,10 @@ final class AiReading {
         this.p = c.p;
     }
 
-    /** Team-frame x of the offside line from i's beliefs: the third-last opponent, or the ball if it is further. */
+    /**
+     * Team-frame x of the offside line from i's beliefs: the n-th last opponent of the day's law (the third-last until
+     * 1925, the second-last after; ERA-25), or the ball if it is further, never behind halfway from 1907.
+     */
     double onsideLine(int i) {
         PerceptionComponent pc = c.perception[i];
         int s = c.tactics[c.side[i]].attackSign;
@@ -51,8 +54,15 @@ final class AiReading {
             }
         }
         double ball = s * pc.ballX;
-        double line = cc > -AiGeometry.INF ? cc : c.hl;
-        return Math.max(line, ball);
+        // ERA-25: the n-th last opponent of the day's law (3 until 1925, then 2); 1888-89 reads the third as before
+        int n = c.world.params().rules.offsideOpponents();
+        double nth = n >= 3 ? cc : n == 2 ? b : a;
+        double line = nth > -AiGeometry.INF ? nth : c.hl;
+        line = Math.max(line, ball);
+        if (c.world.params().rules.offsideOwnHalfExempt() && line < 0) {
+            line = 0; // ERA-25: from 1907 nobody is offside in his own half, so the line is never behind halfway
+        }
+        return line;
     }
 
     /** A-07: the lagged snapshot's source (null: the present truth, for worlds without perception). */

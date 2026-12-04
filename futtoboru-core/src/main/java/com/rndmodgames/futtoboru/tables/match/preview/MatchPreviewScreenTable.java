@@ -512,7 +512,12 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         };
         shapeBox.setName(ORDERS_SHAPE_NAME);
-        shapeBox.setItems(TeamShape.values());
+        // ERA-25: only the shapes the laws of the day allow (the W-M from 1926-27), and the sheet's own
+        java.time.LocalDateTime shapeDay = game.getSession().getGame().getGameDate();
+        shapeBox.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
+                shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay) : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game.getSession().getGame()),
+                sheet.getShape()));
         shapeBox.setSelected(sheet.getShape());
         UiTooltips.tip(shapeBox, sheet.getShape().tipKey());
         shapeBox.addListener(new ChangeListener() {

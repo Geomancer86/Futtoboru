@@ -44,7 +44,21 @@ public enum Shape {
             new Slot(Position.FULL_BACK, 0.38, 0),
             new Slot(Position.HALF_BACK, 0.58, -0.50), new Slot(Position.HALF_BACK, 0.58, 0), new Slot(Position.HALF_BACK, 0.58, 0.50),
             new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.INSIDE_RIGHT, 1, -0.40), new Slot(Position.CENTRE_FORWARD, 1, -0.12),
-            new Slot(Position.CENTRE_FORWARD, 1, 0.12), new Slot(Position.INSIDE_LEFT, 1, 0.40), new Slot(Position.LEFT_WING, 1, 0.80)));
+            new Slot(Position.CENTRE_FORWARD, 1, 0.12), new Slot(Position.INSIDE_LEFT, 1, 0.40), new Slot(Position.LEFT_WING, 1, 0.80))),
+
+    /**
+     * ERA-25: the W-M (3-2-2-3), Chapman's Arsenal after the 1925 offside law (Formation (association football); Herbert
+     * Chapman, Wikipedia; M): the 2-3-5's men in the same slots, the centre-half dropped between the backs (the third
+     * back; his tactic's {@code thirdBack} knob makes him a back in play), the wing halves pulled in to make the square
+     * with the inside forwards, who play behind the three in front. Spots D, placeholder (D30). Not an in-match order
+     * ({@link #inMatchOrder()}): a side starts in it from its tactic.
+     */
+    W_M("3-2-2-3", 8, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.FULL_BACK, 0.30, -0.25), new Slot(Position.FULL_BACK, 0.30, 0.25),
+            new Slot(Position.HALF_BACK, 0.50, -0.35), new Slot(Position.HALF_BACK, 0.30, 0), new Slot(Position.HALF_BACK, 0.50, 0.35),
+            new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.INSIDE_RIGHT, 0.75, -0.30), new Slot(Position.CENTRE_FORWARD, 1, 0),
+            new Slot(Position.INSIDE_LEFT, 0.75, 0.30), new Slot(Position.LEFT_WING, 1, 0.80)));
 
     /** One place in a shape. */
     public record Slot(Position position, double depth, double lateral) {
@@ -61,6 +75,14 @@ public enum Shape {
         this.label = label;
         this.kicker = kicker;
         this.slots = slots;
+    }
+
+    /**
+     * ERA-25: whether the shape is offered as an order during a match (the period shapes); the W-M is a side's shape
+     * from its tactic, not a reshuffle the captain makes at a dead ball.
+     */
+    public boolean inMatchOrder() {
+        return this != W_M;
     }
 
     /** "2-3-5". */

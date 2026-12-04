@@ -165,12 +165,15 @@ def test_a_default_step_cannot_need_the_engine(pack):
     assert any("cannot be era-gated" in e for e in errors)
 
 
-def test_the_later_era_steps_are_data_only_and_gated():
+def test_the_later_era_steps_are_gated():
     data = json.loads((ROOT / FILE).read_text(encoding="utf-8"))
     later = {("centreHalf", "thirdBack"): 1925, ("backs", "offsideTrap"): 1907,
              ("setPieces", "freeKickSpecialist"): 1903, ("shape", "wm"): 1926}
     for (setting, sid), season in later.items():
         p = step(data, setting, sid)
         assert p["fromSeason"] == season and p["gateKey"].startswith("tac_why_"), sid
-    assert step(data, "centreHalf", "thirdBack")["needsEngine"] is True
+    # ERA-25: the engine plays the third back, the W-M and the free-kick specialist now
+    for setting, sid in (("centreHalf", "thirdBack"), ("shape", "wm"), ("setPieces", "freeKickSpecialist")):
+        assert not step(data, setting, sid).get("needsEngine", False), sid
+    assert step(data, "shape", "wm")["shape"] == "W_M"
     assert step(data, "rushKeeper", "always")["untilSeason"] == 1891

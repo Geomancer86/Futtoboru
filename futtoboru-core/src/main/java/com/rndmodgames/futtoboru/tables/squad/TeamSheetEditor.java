@@ -682,7 +682,13 @@ public class TeamSheetEditor extends VisTable {
                 return shape.label();
             }
         };
-        box.setItems(TeamShape.values());
+        // ERA-25: only the shapes the laws of the day allow (the W-M from 1926-27), and the sheet's own
+        java.time.LocalDate shapeDay = lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
+                ? game.getGameDate().toLocalDate() : null;
+        box.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
+                shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay.atStartOfDay())
+                        : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game), sheet.getShape()));
         box.setSelected(sheet.getShape());
         UiTooltips.tip(box, sheet.getShape().tipKey());
         box.addListener(new ChangeListener() {
