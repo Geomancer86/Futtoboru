@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.OfferStatus;
+import com.rndmodgames.futtoboru.engine.schedule.FixtureTags;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** U-04c: the Home dashboard data, read from a small hand-built game (no GL, no database). */
@@ -127,6 +128,17 @@ class HomeDashboardTests {
         assertEquals(Match.CUP_MATCH, fixture.matchType());
         assertEquals("FA Cup", fixture.competition());
         assertEquals(7, fixture.daysUntil());
+        // SCHED-TAGS: a cup tie reads "Cup"; the hand-built clubs have no data id, so no derby is derived
+        assertEquals(List.of(FixtureTags.Tag.CUP), fixture.tags());
+    }
+
+    @Test
+    void aLeagueFixtureCarriesNoTags() {
+        employ();
+        preston.getScheduledMatches().add(match(8, preston, bolton, TODAY.plusDays(3), Match.LEAGUE_MATCH, 10L));
+        HomeDashboard.Fixture fixture = HomeDashboard.of(game).getNextFixture();
+        assertEquals(Match.LEAGUE_MATCH, fixture.matchType());
+        assertTrue(fixture.tags().isEmpty(), "a plain league game is neither a cup tie nor a derby");
     }
 
     @Test
