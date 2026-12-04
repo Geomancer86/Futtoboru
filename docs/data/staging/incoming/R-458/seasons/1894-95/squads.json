@@ -1,0 +1,225 @@
+[
+  {
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. arthur-wharton-1865: text: in 1894",
+    "moves": [
+      {
+        "person": "jack-peden-1863",
+        "from": "newton-heath",
+        "to": "sheffield-united",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Jack_Peden"
+      },
+      {
+        "person": "arthur-wharton-1865",
+        "from": "rotherham-town",
+        "to": "sheffield-united",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Arthur_Wharton"
+      }
+    ]
+  },
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bob-howarth-1865: infobox 1891-94 Everton, 1894-99 Preston | fred-nidd-1869: infobox boundary only",
+    "moves": [
+      {
+        "person": "bob-howarth-1865",
+        "from": "everton",
+        "to": "preston-north-end",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Bob_Howarth"
+      },
+      {
+        "person": "fred-nidd-1869",
+        "from": "everton",
+        "to": "preston-north-end",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Fred_Nidd"
+      }
+    ]
+  },
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-mcinnes-1869: infobox 1893-94 Third Lanark, 1894-96 Everton",
+    "moves": [
+      {
+        "person": "tom-mcinnes-1869",
+        "from": "third-lanark",
+        "to": "everton",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+      }
+    ]
+  },
+  {
+    "club": "ardwick",
+    "ground": "hyde-road",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. wally-mcreddie-1871: end of the 1893-94 season; no month | alexander-rowan-1865: infobox boundary | pat-finnerhan-1872: close season 1894; no month",
+    "moves": [
+      {
+        "person": "wally-mcreddie-1871",
+        "from": "stoke",
+        "to": "ardwick",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Wally_McReddie"
+      },
+      {
+        "person": "alexander-rowan-1865",
+        "from": "burton-swifts",
+        "to": "ardwick",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Alexander_Rowan"
+      },
+      {
+        "person": "pat-finnerhan-1872",
+        "from": "northwich-victoria",
+        "to": "ardwick",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Pat_Finnerhan"
+      }
+    ]
+  },
+  {
+    "club": "southampton",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alf-littlehales-1867: infobox boundary",
+    "moves": [
+      {
+        "person": "alf-littlehales-1867",
+        "from": "stoke",
+        "to": "southampton",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Alf_Littlehales"
+      }
+    ]
+  },
+  {
+    "club": "burton-swifts",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary",
+    "moves": [
+      {
+        "person": "robert-crone-1870",
+        "from": "west-bromwich-albion",
+        "to": "burton-swifts",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Bob_Crone"
+      }
+    ]
+  },
+  {
+    "club": "burton-wanderers",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. billy-draycott-1865: infobox boundary",
+    "moves": [
+      {
+        "person": "billy-draycott-1865",
+        "from": "stoke",
+        "to": "burton-wanderers",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Billy_Draycott"
+      }
+    ]
+  },
+  {
+    "club": "grimsby-town",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-stott-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1870",
+    "moves": [
+      {
+        "person": "jimmy-stott-1865",
+        "from": "liverpool",
+        "to": "grimsby-town",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Stott"
+      }
+    ]
+  },
+  {
+    "club": "notts-county",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-chadburn-1873: infobox boundary",
+    "moves": [
+      {
+        "person": "jack-chadburn-1873",
+        "from": "lincoln-city",
+        "to": "notts-county",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Jack_Chadburn"
+      }
+    ]
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-taylor-1872: text: in 1894",
+    "moves": [
+      {
+        "person": "jack-taylor-1872",
+        "from": "dumbarton",
+        "to": "st-mirren",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)"
+      }
+    ]
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "town-ground-nottingham",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. fred-forman-1873: text: in 1894",
+    "moves": [
+      {
+        "person": "fred-forman-1873",
+        "from": "derby-county",
+        "to": "nottingham-forest",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Fred_Forman"
+      }
+    ]
+  },
+  {
+    "club": "darwen",
+    "ground": "barley-bank",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-townley-1866: infobox boundary",
+    "moves": [
+      {
+        "person": "william-townley-1866",
+        "from": "blackburn-rovers",
+        "to": "darwen",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/William_Townley"
+      }
+    ]
+  },
+  {
+    "club": "gainsborough-trinity",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-pumfrey-1873: text: in 1894",
+    "moves": [
+      {
+        "person": "bernard-pumfrey-1873",
+        "from": "small-heath",
+        "to": "gainsborough-trinity",
+        "date": "1894",
+        "source": "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
+      }
+    ]
+  }
+]

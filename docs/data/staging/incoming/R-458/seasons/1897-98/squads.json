@@ -1,0 +1,84 @@
+[
+  {
+    "club": "walsall",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "caesar-jenkyns-1866",
+        "from": "newton-heath",
+        "to": "walsall",
+        "date": "1897-11",
+        "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns"
+      }
+    ]
+  },
+  {
+    "club": "celtic",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-reynolds-1865: infobox boundary",
+    "moves": [
+      {
+        "person": "jack-reynolds-1865",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+      }
+    ]
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "jack-chadburn-1873",
+        "from": "notts-county",
+        "to": "wolverhampton-wanderers",
+        "date": "1897-10",
+        "source": "https://en.wikipedia.org/wiki/Jack_Chadburn"
+      }
+    ]
+  },
+  {
+    "club": "southampton",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: 1897 close season | bob-brown-1869: infobox boundary",
+    "moves": [
+      {
+        "person": "tom-nicol-1870",
+        "from": "blackburn-rovers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Tom_Nicol"
+      },
+      {
+        "person": "bob-brown-1869",
+        "from": "burton-wanderers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1869)"
+      }
+    ]
+  },
+  {
+    "club": "rangers",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: text: joined Rangers in 1897",
+    "moves": [
+      {
+        "person": "bobby-neil-1865",
+        "from": "liverpool",
+        "to": "rangers",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Neil"
+      }
+    ]
+  }
+]
