@@ -5206,5 +5206,80 @@
       "count": 255500,
       "year": 1925
     }
+  },
+  {
+    "id": "heanor",
+    "name": "Heanor",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heanor",
+      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+    ],
+    "notes": "R-706: Derbyshire (Amber Valley); home of Heanor Town, FA Cup first round 1893-94. Population not read (1891 figure not on the page).",
+    "lat": 53.014,
+    "lon": -1.354
+  },
+  {
+    "id": "grantham",
+    "name": "Grantham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grantham",
+      "https://en.wikipedia.org/wiki/Grantham_Rovers_F.C."
+    ],
+    "notes": "R-706: Lincolnshire market town; home of Grantham Rovers (Midland League 1891-97, Harlaxton Road). Population not read.",
+    "lat": 52.918,
+    "lon": -0.638
+  },
+  {
+    "id": "fleetwood",
+    "name": "Fleetwood",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood",
+      "https://en.wikipedia.org/wiki/Fleetwood_Rangers_F.C."
+    ],
+    "notes": "R-706: Coastal town, Lancashire; Fleetwood Rangers (Lancashire League, Copse Ground). Population not read.",
+    "lat": 53.922,
+    "lon": -3.012
+  },
+  {
+    "id": "whitby",
+    "name": "Whitby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitby",
+      "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+    ],
+    "notes": "R-706: North Yorkshire seaside town, port; Whitby (Streaneshalch FC, founded October 1880) joined the Northern League in 1893. 1891 population 13,414 read from a garbled census table, not staged.",
+    "lat": 54.4867,
+    "lon": -0.6156
+  },
+  {
+    "id": "north-skelton",
+    "name": "North Skelton",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Skelton",
+      "https://en.wikipedia.org/wiki/North_Skelton_Rovers_F.C."
+    ],
+    "notes": "R-706: Village in Redcar and Cleveland, North Yorkshire; North Skelton Rovers joined the Northern League in 1893-94 (ground 'at North Skelton', unnamed). Population not stated.",
+    "lat": 54.557,
+    "lon": -0.985
   }
 ]

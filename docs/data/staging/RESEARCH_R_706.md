@@ -29,3 +29,15 @@ Reading: professional from 1895, earlier status not printed, left unknown. Darli
 - Several grounds are undated on the page (Stockton, Chesnut Grove, Harlaxton Road, Copse, Dallow Lane): treated as the ground of the era without proof.
 - Midland League and Lancashire League 1892-94 member lists, and the FA Cup qualifying rounds, are not on any free page read: membership of many clubs per season is therefore partial.
 - Clubs not covered: Bootle, Ardwick, Casuals, Marlow, Shankhouse, Mexborough, Staveley, Hucknall, Kidderminster and the smaller Lancashire League sides (Chorley, Horwich, Clitheroe, Haydock, Prescot, Earlestown, Ashton North End, Oswaldtwistle Rovers, Heywood Central, Higher Walton).
+
+## Fold (R-706, 2026-12-04)
+- `incoming/R-706/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/regional_pool_1892-94_R-706.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 2 new, 0 identical, 3 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - text/es/history.json: club `middlesbrough-ironopolis` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `newcastle-east-end` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `luton-town` differs (the longer text kept, sources unioned)
