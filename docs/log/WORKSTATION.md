@@ -1105,3 +1105,4 @@
 - 2026-12-04 · CLAIM · FIX-SWEEP · ScreenSweepTest red: team sheet tactics column overflow (Understanding/Familiarity/Tactic cards) + COUNTRY screen shows PERSON_DETAILS
 - 2026-12-04 · MERGE · FIX-SWEEP @ 3d99ea20c · ScreenSweepTest green: team sheet overflow was RES-01 SecondElevenCard (~850 px) in the left column -> now spans both columns; COUNTRY->PERSON_DETAILS was the deliberate no-country redirect, sweep now selects the owner's country. Branch deleted (D49).
 - 2026-12-04 · CLAIM · TAC-05 · Tactics Core TAC-05 (pulled forward past D57): captain's book - 3 tactics + triggers, armband captain adherence, replaces StandingOrder, both engines
+- 2026-12-04 · CLAIM · TAC-08 · Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass
