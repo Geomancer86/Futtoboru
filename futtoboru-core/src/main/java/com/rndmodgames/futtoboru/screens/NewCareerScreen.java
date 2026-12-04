@@ -583,6 +583,19 @@ public class NewCareerScreen implements Screen {
         engineHint.setName("engine-hint");
         engineHint.setWrap(true);
         shareWidth(content.add(engineHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // TAC-13: the anachronism option lifts the era gates of the tactic steps (off by default; labelled everywhere)
+        content.add(caption("newcareer_anachronism")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
+                .row();
+        final VisCheckBox anachronism = new VisCheckBox(text("newcareer_anachronism_on"));
+        anachronism.setName("anachronism-choice");
+        anachronism.setProgrammaticChangeEvents(false);
+        anachronism.setChecked(choices.anachronism());
+        anachronism.addListener(changed(() -> pickAnachronism(anachronism.isChecked())));
+        content.add(anachronism).left().row();
+        Label anachronismHint = new Label(text("newcareer_anachronism_hint"), skin.smallDimStyle);
+        anachronismHint.setName("anachronism-hint");
+        anachronismHint.setWrap(true);
+        shareWidth(content.add(anachronismHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -638,6 +651,14 @@ public class NewCareerScreen implements Screen {
         if (engineWhy != null) {
             engineWhy.setText(text(engineWhyKey(choices.ecsEngine())));
         }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** TAC-13: the anachronism option ticked or cleared (tactic steps outside their era; fixed once the career begins) */
+    void pickAnachronism(boolean on) {
+        choices.anachronism(on);
         if (summary != null) {
             refresh();
         }
@@ -972,6 +993,13 @@ public class NewCareerScreen implements Screen {
                     text(MatchEngine.ECS.equals(engineId) ? "match_engine_new" : "match_engine_classic"));
             Label badge = new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle);
             badge.setName("engine-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
+        // TAC-13: the anachronism option, badged when on
+        if (choices.anachronism()) {
+            summaryRow("newcareer_sum_anachronism", text("newcareer_anachronism_on"));
+            Label badge = new Label(text("newcareer_sum_badge_anachronism"), skin.smallAccentStyle);
+            badge.setName("anachronism-badge");
             summary.add(badge).colspan(2).left().row();
         }
         // NG-WORLD (DIV-02): the world seed; a typed one is a non-default choice

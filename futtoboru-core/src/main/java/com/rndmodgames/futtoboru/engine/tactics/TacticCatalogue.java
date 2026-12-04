@@ -69,7 +69,8 @@ public final class TacticCatalogue {
     /** One notched step of a setting. */
     public record Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
             Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
-            TeamInstruction instruction, Instant instant, Ecs ecs) {
+            TeamInstruction instruction, Instant instant, Ecs ecs, String eraFrom, String eraUntil, String gateKey,
+            boolean needsEngine) {
 
         /** "setting:step", the form the counter table and the ordinal map use. */
         public String ref() {
@@ -80,6 +81,11 @@ public final class TacticCatalogue {
         public boolean allowedIn(int seasonStart) {
             return (fromSeason == null || seasonStart >= fromSeason)
                     && (untilSeason == null || seasonStart <= untilSeason);
+        }
+
+        /** TAC-13: true when the step has an era gate (a first or last season). */
+        public boolean eraGated() {
+            return fromSeason != null || untilSeason != null;
         }
     }
 
@@ -306,7 +312,8 @@ public final class TacticCatalogue {
                 p.has("untilSeason") && !p.get("untilSeason").isNull() ? p.getInt("untilSeason") : null,
                 shape != null ? TeamShape.valueOf(shape) : null, style != null ? ClubStyle.valueOf(style) : null,
                 instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
-                new Ecs(knobs(ecs, knobs, setting + ":" + id), plans));
+                new Ecs(knobs(ecs, knobs, setting + ":" + id), plans), p.getString("eraFrom", null),
+                p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false));
     }
 
     private static Map<String, Double> knobs(JsonValue ecs, List<String> known, String where) {

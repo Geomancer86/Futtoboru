@@ -36,7 +36,7 @@ public final class TacticCompiler {
 
     /** Reason keys of a fallback ({0}: the season, {1}: the step played). */
     public static final String REASON_UNTIL = "tac_gate_until", REASON_FROM = "tac_gate_from",
-            REASON_UNKNOWN = "tac_gate_unknown";
+            REASON_UNKNOWN = "tac_gate_unknown", REASON_ENGINE = "tac_gate_engine";
 
     private TacticCompiler() {
     }
@@ -61,8 +61,9 @@ public final class TacticCompiler {
         Map<String, double[]> conditions = new TreeMap<>();
         Map<String, Double> knobs = new TreeMap<>();
         Set<String> plans = null;
+        List<String> anachronisms = new ArrayList<>();
         for (Setting setting : catalogue.settings()) {
-            Step step = chosen(t, setting, catalogue, ctx.season(), fallbacks);
+            Step step = chosen(t, setting, catalogue, ctx, fallbacks, anachronisms);
             steps.put(setting.id(), step.id());
             TacticCatalogue.Instant in = step.instant();
             attack *= scaled(in.attack(), adherence);
@@ -102,12 +103,13 @@ public final class TacticCompiler {
         }
         return new TacticEffect(t.getId(), steps, fallbacks, capped(attack, cap), capped(defence, cap), variance,
                 conds, knobs, plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity,
-                cohesion, adherence);
+                cohesion, adherence, anachronisms);
     }
 
     /** The step a setting plays: the tactic's choice, else the default; unknown or era-gated -> default + reason. */
-    private static Step chosen(Tactic t, Setting setting, TacticCatalogue catalogue, int season,
-            List<TacticEffect.Fallback> fallbacks) {
+    private static Step chosen(Tactic t, Setting setting, TacticCatalogue catalogue, TacticContext ctx,
+            List<TacticEffect.Fallback> fallbacks, List<String> anachronisms) {
+        int season = ctx.season();
         Step def = setting.defaultStep();
         String wanted;
         Step step;
@@ -121,14 +123,15 @@ public final class TacticCompiler {
             }
             step = setting.step(wanted);
         }
-        if (step == null) {
-            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), REASON_UNKNOWN, season));
+        // TAC-13: the era (and the engine) decide in one place, TacticEra
+        TacticEra.Check check = TacticEra.checkStep(setting, wanted, step, season, ctx.anachronism());
+        if (!check.allowed()) {
+            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), check.reasonKey(), season,
+                    check.gateSeason(), check.whyKey()));
             return def;
         }
-        if (!step.allowedIn(season)) {
-            String reason = step.untilSeason() != null && season > step.untilSeason() ? REASON_UNTIL : REASON_FROM;
-            fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), reason, season));
-            return def;
+        if (check.anachronism()) {
+            anachronisms.add(step.ref());
         }
         return step;
     }
