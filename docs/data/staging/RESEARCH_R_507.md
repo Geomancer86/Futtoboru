@@ -42,3 +42,7 @@ Final attendances 63,102 / 61,374 / 101,117 as printed. Second replays reuse the
 1. Fill undated rows and crowds from stevesfootballstats.uk season pages (1902-03..1904-05) and footballsite pages of the remaining clubs once they exist.
 2. FA Cup qualifying rounds and crowds of the proper rounds.
 3. 1905-06 onward (20-club divisions).
+
+## Fold (R-507, 2026-12-04)
+- `incoming/R-507/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

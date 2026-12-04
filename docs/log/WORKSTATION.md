@@ -1114,3 +1114,4 @@
 - 2026-12-04 · MERGE (research) · R-501 @ efa4f386 (Pack B reference data 1898-1900, pack-ready to 1904-05; pytest tools/data 268 passed), R-503 @ d29233e7 (1898-99 squads, 24/36 clubs ≥ 11; 10 dedupes); branches deleted (D49). CLAIM R-505 short 1898-99 clubs, R-506 reference data 1900-02.
 - 2026-12-04 · MERGE (research) · R-504 @ a9e7594a · Pack B season/history 1901-05; branch deleted (D49). CLAIM R-507 reference data 1902-05.
 - 2026-12-04 · MERGE (research) · R-506 @ f4470722 · Pack B reference data 1900-02; branch deleted (D49). CLAIM R-508 Pack B newcomer squads.
+- 2026-12-04 · MERGE (research) · R-505 @ 1e34563e (1898-99 short clubs, 4 more to ≥ 11), R-507 @ d041ce5e (Pack B reference data 1902-05; validate.py 0 errors, pytest 49 passed); branches deleted (D49). New free source footballfacts → 1888-93 lane resumes. CLAIM R-509 1888-93 squads (footballfacts), R-510 Pack B short clubs + crowds.
