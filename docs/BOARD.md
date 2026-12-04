@@ -34,7 +34,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | MC-01: D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB | WORKSTATION | `ws/MC-01` | 2026-12-04 |
 | UX-02: D60 P4: sortable/filterable table helper, wired to the main list screens | WORKSTATION | `ws/UX-02` | 2026-12-04 |
 | RIV-01: D60 P5: derby days - sourced rivalries, crowd/takings/spirits, paper build-up, AI same | WORKSTATION | `ws/RIV-01` | 2026-12-04 |
-| VH-6b (vices audit, VH-6 rest): health rumours (a hidden cough, a bad leg) through VH-6a's observers and letter with the same three answers; a hidden knock let be may worsen; shared rate limit with drink rumours; AI the same; no new lever (D57) | BOOK3PRO | `b3/VH-6b` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
