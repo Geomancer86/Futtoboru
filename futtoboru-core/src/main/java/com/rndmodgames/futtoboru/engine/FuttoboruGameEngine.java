@@ -896,6 +896,15 @@ public class FuttoboruGameEngine {
         LocalDateTime newDate = current.plusDays(1);
         gameInstance.getCurrentGame().setGameDate(newDate);
 
+        // W-05: Living History bodies meet on their day; a law they carry is announced now (the past year's window:
+        // its announcement moved with its date; ids already sent are skipped). Historical and Sandbox return at once.
+        step("era.meetings", () -> {
+            SaveGame g = gameInstance.getCurrentGame();
+            if (!com.rndmodgames.futtoboru.engine.era.Meetings.daily(g, newDate.toLocalDate(),
+                    Futtoboru.randomOf(gameInstance)).isEmpty()) {
+                eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
+            }
+        });
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
                 newDate.toLocalDate()));
