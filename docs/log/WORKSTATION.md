@@ -1182,3 +1182,6 @@
 - 2026-12-04 · NOTE · CAL-R1 pushed (ws/CAL-R1 @ e59b76d4e, advisory CalibrationRealism: table spread, scorelines, attendance); merge held while develop is red (DEV #407: SCO-1890 core-club fallout, D60 PM)- 2026-12-04 · MERGE · SCO-1890b @ 353d77f1f · Scotland data completed: positions, places, smoke, pitches/stands, kits (5 sourced, 6 uncertain), laterClubs keeps 1888-89 rating at 35; staging dedup of promoted records; ScottishSeasonBotTest bound back to 5 Branch deleted (D49).
 - 2026-12-04 · MERGE · CHARITY-01 @ a8e960e02 · local charity cups (Birmingham, Wharncliffe, Lancashire placeholder; gate to charity; invitation letter; AI rule) + season-ticket extras Branch deleted (D49).
 - 2026-12-04 · MERGE · ERA-25 @ c4ddf7664 · laws 1903-1925 from the match day, AiReading offside line fixed for 1925, W-M / third back / free-kick specialist playable in ECS; ecs-0.46 Branch deleted (D49).
+
+- 2026-12-04 · CLAIM · RULE-DIV · D61 F6 divisions/promotion one source (Opus)
+- 2026-12-04 · CLAIM · WORLD-D · D61 F9 design: world settings (docs)
