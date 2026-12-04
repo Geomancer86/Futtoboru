@@ -18,6 +18,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TR-IND (D60 P5): individual training on the TR-2 grid — a man's own work for N weeks (sprints, ball practice, rest a weak leg, walking cure), forecast in words + stars, limits; AI the same | BOOK3PRO | `b3/TR-IND` | 2026-12-04 |
 | W-01: D63 world mode key + presets (Historical / Living History / Sandbox), badge, RealismPreset LIVING + SANDBOX | WORKSTATION | `ws/W-01` | 2026-12-04 |
 | W-02: D63 activation fields on EraProfile.Event at load + Historical bit-identical guard | WORKSTATION | `ws/W-02` | 2026-12-04 |
+| RAT-E1: D62 tools/data/ratings_from_evidence.py from evidence_R-702 (RATINGS_FROM_EVIDENCE §7) | WORKSTATION | `ws/RAT-E1` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
@@ -30,7 +31,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
 |---|---|---|---|
-| RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
+| RAT-E1 (claimed WS) | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

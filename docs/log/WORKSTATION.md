@@ -1192,3 +1192,4 @@
 - 2026-12-04 · NOTE · CAL-R1 merged by the D60 PM (batch with SCO-1890b, CHARITY-01, ERA-25); BOOK3PRO did RULE-WAGE + GRD-01 and holds RULE-FEE + PLACE-01; RAT-E1 waits on R-702
 - 2026-12-04 · DECISION · D63 world settings (WORLD_SETTINGS §11): 1-9 recommended, 10 GB-1 now; cards W-01..W-07 + W-13 on BOARD
 - 2026-12-04 · CLAIM · W-01, W-02 (D63)
+- 2026-12-04 · CLAIM · RAT-E1 (D62; R-702 folded on research, 337 evidence rows)
