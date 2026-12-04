@@ -13,6 +13,14 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
  */
 final class OffBallRole {
 
+    /** TAC-03 (placeholder D30): a centre half's slot is within this share of half the width of the middle. */
+    static final double CENTRE_LATERAL = 0.15;
+    /** TAC-03 (placeholder D30): the duty radius grows by this share per unit of marking weight ordered. */
+    static final double COMBINED_DUTY_GAIN = 2.0;
+    /** TAC-03 (placeholder D30): the offside line's step, metres per unit of noise, and its beat in ticks. */
+    static final double LINE_NOISE_M = 10;
+    static final long LINE_BEAT_TICKS = 60;
+
     private final AiContext c;
     private final AiParams p;
 
@@ -154,7 +162,7 @@ final class OffBallRole {
         boolean protectedKeeper = c.world.params().rules.keeperChargeProtected();
         boolean gathering = protectedKeeper ? dBallKeeper < 1.5 : dBallKeeper < p.rushChargeM && pc.ballZ > 0.3;
         BodyComponent b = c.body[i];
-        if (gathering && AiGeometry.dist(b.x, b.y, kx, ky) < p.chargeRangeM * 2) {
+        if (gathering && AiGeometry.dist(b.x, b.y, kx, ky) < p.chargeRangeM * 2 + keeperChargeM(i)) {
             c.move[i].charge = true;
             c.move[i].toward(b.x, b.y, kx, ky, c.sprint(i));
             return;
@@ -176,12 +184,27 @@ final class OffBallRole {
         PerceptionComponent pc = c.perception[i];
         double kx = pc.x(holder);
         double ky = pc.y(holder);
-        if (AiGeometry.dist(b.x, b.y, kx, ky) > p.rushChargeM) {
+        if (AiGeometry.dist(b.x, b.y, kx, ky) > p.rushChargeM + keeperChargeM(i)) {
             return false;
         }
         c.move[i].charge = true;
         c.move[i].toward(b.x, b.y, kx, ky, c.sprint(i));
         return true;
+    }
+
+    /**
+     * TAC-03 "Rush the keeper" (and the centre forward's "charge the keeper" note): metres added to the range a rusher
+     * charges the keeper from (0 for the default tactic; never below a body's reach).
+     */
+    private double keeperChargeM(int i) {
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        if (tk.neutral()) {
+            return 0;
+        }
+        TeamTacticsComponent tc = c.tactics[c.side[i]];
+        int s = tc.slotOf[c.body[i].slot];
+        Position at = s == TeamTacticsComponent.NO_SLOT ? null : tc.slot(s).position();
+        return Math.max(-p.chargeRangeM, tk.of(TacticKnobs.Knob.CHARGE_KEEPER_RANGE, at));
     }
 
     void defend(int i, int slot) {
@@ -210,7 +233,11 @@ final class OffBallRole {
             double weight = Math.min(1, c.knobsOf(i)[BrainProfiles.K_MARK_WEIGHT]
                     + tc.instruction.markWeightBias()); // B-17: "every man to his man"
             int duty = i < c.duty.length ? c.duty[i] : -1;
-            if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= p.dutyRadiusM) {
+            TacticKnobs tk = c.tacticOf(c.side[i]);
+            // TAC-03 "Combined (man for man)": each man follows his duty man further from his place
+            double dutyRadius = tk.neutral() ? p.dutyRadiusM
+                    : p.dutyRadiusM * (1 + COMBINED_DUTY_GAIN * Math.max(0, tk.value(TacticKnobs.Knob.MARK_WEIGHT)));
+            if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= dutyRadius) {
                 mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
                 weight = p.dutyWeight;
                 c.brain[i].roleTarget = duty;
@@ -228,6 +255,29 @@ final class OffBallRole {
                         * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
                 tx = ax + (mx - ax) * w;
                 ty = ay + (my - ay) * w;
+            }
+        }
+        if (line == Position.Line.FORWARD) {
+            TacticKnobs tk = c.tacticOf(c.side[i]);
+            double shadow = tk.neutral() ? 0 : tk.of(TacticKnobs.Knob.SHADOW_WEIGHT, tc.slot(slot).position());
+            if (shadow > 0) {
+                // TAC-03 place note "shadow the centre half": he stays on the man nearest his place
+                int near = -1;
+                double nd = p.markRadiusM;
+                for (int j = 0; j < c.cached; j++) {
+                    if (c.side[j] != c.side[i] && c.onField(j)) {
+                        double d = AiGeometry.dist(ax, ay, pc.x(j), pc.y(j));
+                        if (d < nd) {
+                            nd = d;
+                            near = j;
+                        }
+                    }
+                }
+                if (near >= 0) {
+                    double w = AiGeometry.clamp01(shadow);
+                    tx += (pc.x(near) - tx) * w;
+                    ty += (pc.y(near) - ty) * w;
+                }
             }
         }
         if (p.sense) {
@@ -294,6 +344,23 @@ final class OffBallRole {
             // B-17: the line height ordered ("backs up to halfway" / "stay home") and the captain's stance
             x += tc.instruction.lineBiasM() + c.p.stanceLineM * c.phases[c.side[i]].stance;
         }
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        boolean centreHalf = line == Position.Line.HALF && Math.abs(sl.lateral()) < CENTRE_LATERAL;
+        if (!tk.neutral() && line != Position.Line.GOAL) {
+            // TAC-03: the tactic's line height in this phase ("stay home" / "play up for offside")
+            x += tk.lineBias(c.phaseOf(i));
+            if (centreHalf) {
+                x += tk.of(TacticKnobs.Knob.CENTRE_HALF_DEPTH_M, sl.position()); // "watch the centre forward"
+            } else if (line == Position.Line.HALF && attacking) {
+                x += tk.of(TacticKnobs.Knob.PUSH_ATTACK_M, sl.position()); // wing halves "push up"
+            }
+            double noise = tk.value(TacticKnobs.Knob.OFFSIDE_LINE_NOISE);
+            if (line == Position.Line.BACK && !attacking && noise != 0) {
+                // the line steps up for offside in fits and starts (deterministic, no draws): -1..1 x noise x 10 m
+                long beat = c.world.tickCount() / LINE_BEAT_TICKS + slot * 3L;
+                x += ((beat % 5) - 2) / 2.0 * noise * LINE_NOISE_M;
+            }
+        }
         switch (line) {
             case GOAL:
                 lo = -hl + 0.5;
@@ -321,6 +388,9 @@ final class OffBallRole {
         }
         double spread = attacking ? (tc.style == TeamStyle.COMBINATION ? k[BrainProfiles.K_SPREAD_COMBINATION]
                 : k[BrainProfiles.K_SPREAD_DRIBBLING]) + tc.instruction.spreadBias() : k[BrainProfiles.K_SPREAD_DEFEND];
+        if (!tk.neutral() && line == Position.Line.HALF && !centreHalf) {
+            spread *= 1 + tk.of(TacticKnobs.Knob.WING_HALF_WIDTH, sl.position()); // TAC-03 wing halves' width
+        }
         double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT;
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;

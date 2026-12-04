@@ -32,6 +32,11 @@ public final class AthleteComponent implements Component, HashedComponent {
     public double reserve = 1;
     /** In goal: may handle ({@link #isKeeper()}). */
     private boolean keeper;
+    /**
+     * TAC-03: factor on the match reserve's drain from his side's tactic (effort, hustling, closing down); 1 for the
+     * default tactic. Set by the AI from the tactic in force, which is hashed on the side's tactics.
+     */
+    public double drainScale = 1;
 
     private AthleteComponent(Position position, double topSpeed, double accel, double decel, double turnStanding,
             double turnAtTop, double strength01, double balance01, double capacity, double recovery,

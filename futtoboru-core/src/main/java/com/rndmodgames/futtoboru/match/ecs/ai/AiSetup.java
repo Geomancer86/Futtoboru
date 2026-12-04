@@ -32,13 +32,20 @@ public final class AiSetup {
     /**
      * One side's choices before the match. {@code lineup}: ENG-NVN, a small side's places (null: the shape's eleven).
      */
-    public record Side(Shape shape, TeamStyle style, int[] penaltyOrder, Lineup lineup) {
+    public record Side(Shape shape, TeamStyle style, int[] penaltyOrder, Lineup lineup,
+            java.util.List<TacticKnobs> tactics) {
 
         public Side {
             if (shape == null || style == null) {
                 throw new IllegalArgumentException("shape and style are required");
             }
             penaltyOrder = penaltyOrder == null ? new int[0] : penaltyOrder.clone();
+            tactics = tactics == null ? java.util.List.of() : java.util.List.copyOf(tactics);
+        }
+
+        /** The default tactic (TAC-03: every knob neutral). */
+        public Side(Shape shape, TeamStyle style, int[] penaltyOrder, Lineup lineup) {
+            this(shape, style, penaltyOrder, lineup, null);
         }
 
         /** Eleven in the shape's places. */
@@ -71,9 +78,11 @@ public final class AiSetup {
         }
         TeamTacticsComponent h = new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends, home.lineup());
         h.penaltyOrder = home.penaltyOrder();
+        h.setTactics(home.tactics().toArray(new TacticKnobs[0])); // TAC-03
         world.spawn(SpawnRole.TEAM).add(h).add(new TeamPhaseComponent(Team.HOME.ordinal()));
         TeamTacticsComponent a = new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends, away.lineup());
         a.penaltyOrder = away.penaltyOrder();
+        a.setTactics(away.tactics().toArray(new TacticKnobs[0])); // TAC-03
         world.spawn(SpawnRole.TEAM).add(a).add(new TeamPhaseComponent(Team.AWAY.ordinal()));
         Entity ball = balls.get(0);
         if (ball.getComponent(PossessionComponent.class) == null) {

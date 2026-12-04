@@ -162,6 +162,9 @@ class TacticCoreTest {
     void everyOldShapeAndStyleCompilesNeutralAndNoCounterFires() {
         List<TacticEffect> effects = new ArrayList<>();
         for (TeamShape shape : TeamShape.values()) {
+            if (!shape.usualPick()) {
+                continue; // TAC-03: the one-back 1-3-6 is new (an old sheet never had it) and not neutral
+            }
             for (ClubStyle style : ClubStyle.values()) {
                 TacticEffect e = TacticCompiler.compile(Tactic.fromLegacy("d", shape, style, null),
                         TacticContext.neutral(1888));

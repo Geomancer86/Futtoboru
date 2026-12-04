@@ -139,7 +139,9 @@ public final class InstantMatchEngine implements MatchEngine {
         away.form = awayRandom;
 
         // MATCH-04: the toss, on its own fork (the other draws are untouched); mud lowers both sides' goals
-        MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"));
+        // TAC-03: each captain's toss order (captainDecides, the default, leaves the draw bit for bit)
+        MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"), home.tactic.step("toss"),
+                away.tactic.step("toss"));
         double ground = surface == Surface.MUDDY ? MUD_GOALS : 1.0;
 
         // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)

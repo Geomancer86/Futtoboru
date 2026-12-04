@@ -67,6 +67,20 @@ final class AiContext {
     /** The phase's extra chasers and per-think run start chance, by phase ordinal. */
     final int[] extraChasers = new int[TeamPhase.values().length];
     final double[] runStartByPhase = new double[TeamPhase.values().length];
+    /**
+     * TAC-03: each side's phase knobs with its tactic's deltas ({@link TacticKnobs#phaseDelta}), by team ordinal then
+     * phase ordinal; for a neutral tactic the rows are {@link #knobs}' own arrays (bit for bit as before).
+     */
+    final double[][][] teamKnobs = new double[2][][];
+    /** TAC-03: each side's extra chasers by phase (the phase's own plus the tactic's). */
+    final int[][] teamChasers = new int[2][];
+    /** TAC-03: the tactic each side's {@link #teamKnobs} were built from (rebuilt when it changes). */
+    private final TacticKnobs[] builtFor = new TacticKnobs[2];
+    private final double[][][] ownKnobs = new double[2][TeamPhase.values().length][BrainProfiles.KNOBS.size()];
+    private final int[][] ownChasers = new int[2][TeamPhase.values().length];
+
+    /** TAC-03 (placeholder D30): share of cruising pace per unit of reserve spend ordered. */
+    static final double EFFORT_PACE = 0.3;
 
     int cached = -1;
     int cachedTeams = -1;
@@ -156,6 +170,10 @@ final class AiContext {
             extraChasers[ph.ordinal()] = (int) Math.round(knobs[ph.ordinal()][BrainProfiles.K_EXTRA_CHASERS]);
             runStartByPhase[ph.ordinal()] = world.params().perThink(knobs[ph.ordinal()][BrainProfiles.K_RUN_START]);
         }
+        for (int t = 0; t < 2; t++) {
+            teamKnobs[t] = knobs;
+            teamChasers[t] = extraChasers;
+        }
         this.phaseLimits = new TeamPhase.Limits(secondsToTicks(p.thirdHoldS), secondsToTicks(p.lostBallS),
                 secondsToTicks(p.pressHoldS), secondsToTicks(p.pressGiveUpS), hl / 3, p.finalThirdHystM, p.pressDeepM);
         this.confirmTicks = secondsToTicks(p.possessionConfirmS);
@@ -182,7 +200,7 @@ final class AiContext {
 
     /** The shape knobs of side {@code team}'s current phase (S1-03). */
     double[] knobs(int team) {
-        return knobs[phases[team].phase];
+        return teamKnobs[team][phases[team].phase];
     }
 
     /**
@@ -196,7 +214,51 @@ final class AiContext {
 
     /** B-19 V8: the shape knobs of the phase player i acts on. */
     double[] knobsOf(int i) {
-        return knobs[phaseOf(i)];
+        return teamKnobs[side[i]][phaseOf(i)];
+    }
+
+    /** TAC-03: the extra chasers of the phase player i acts on, with his side's tactic. */
+    int chasersOf(int i) {
+        return teamChasers[side[i]][phaseOf(i)];
+    }
+
+    /** TAC-03: side {@code team}'s tactic in force (its orders' step included). */
+    TacticKnobs tacticOf(int team) {
+        return tactics[team].knobs();
+    }
+
+    /**
+     * TAC-03: rebuilds a side's phase knobs when its tactic in force changed (an order at a dead ball): the
+     * {@code brains.json} knobs plus the tactic's phase deltas. A neutral tactic uses the shared arrays themselves.
+     * No allocation (the side's own arrays are made once).
+     */
+    void syncTactics() {
+        for (int t = 0; t < 2; t++) {
+            TacticKnobs tk = tactics[t].knobs();
+            if (tk == builtFor[t]) {
+                continue;
+            }
+            builtFor[t] = tk;
+            double drain = tk.neutral() ? 1 : Math.max(0.1, 1 + tk.value(TacticKnobs.Knob.FATIGUE_RATE));
+            for (int i = 0; i < cached; i++) {
+                if (side[i] == t) {
+                    athlete[i].drainScale = drain; // TAC-03: effort, hustle and closing down tire the men
+                }
+            }
+            if (tk.neutral()) {
+                teamKnobs[t] = knobs;
+                teamChasers[t] = extraChasers;
+                continue;
+            }
+            for (int ph = 0; ph < knobs.length; ph++) {
+                for (int k = 0; k < knobs[ph].length; k++) {
+                    ownKnobs[t][ph][k] = knobs[ph][k] + tk.phaseDelta(ph, k);
+                }
+                ownChasers[t][ph] = (int) Math.round(ownKnobs[t][ph][BrainProfiles.K_EXTRA_CHASERS]);
+            }
+            teamKnobs[t] = ownKnobs[t];
+            teamChasers[t] = ownChasers[t];
+        }
     }
 
     /** Player j's resolved brain profile (S1-07): from {@link BrainComponent#profile}, set by {@link #profiles}. */
@@ -210,15 +272,23 @@ final class AiContext {
      * changes slot); -1 (the engine defaults) off the field or when no profile serves him. Once per tick, no draws.
      */
     void profiles() {
+        syncTactics();
         BrainProfiles brains = p.brains;
+        for (int t = 0; t < 2; t++) {
+            styleKey[t] = brains.styleIndex(tactics[t].brainStyle(), tactics[t].style.ordinal());
+        }
         for (int i = 0; i < cached; i++) {
             TeamTacticsComponent tc = tactics[side[i]];
             int k = body[i].slot;
             int slot = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
             brain[i].profile = slot == TeamTacticsComponent.NO_SLOT ? -1
-                    : brains.indexOf(tc.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
+                    : brains.indexOf(tc.slot(slot).position().getLine().ordinal(), styleKey[side[i]],
+                            tc.style.ordinal());
         }
     }
+
+    /** TAC-03: each side's brain style index this tick ({@link BrainProfiles#styleIndex}). */
+    private final int[] styleKey = new int[2];
 
     /** B-06H IQ-07: player i's effective Football sense and band for this think, into {@link #senseEff}. */
     void sense(int i) {
@@ -510,6 +580,12 @@ final class AiContext {
     double cruise(int i) {
         AthleteComponent a = athlete[i];
         double loss = 0.25 * (1 - a.reserve) * (1 - p.determinationPaceGain * (skill[i].determination - 0.5));
+        TacticKnobs tk = tactics[side[i]].knobs();
+        if (!tk.neutral()) {
+            // TAC-03 effort: "all out" runs nearer the top pace off the ball, "easy" saves the legs
+            double spend = tk.value(TacticKnobs.Knob.RESERVE_SPEND);
+            return Math.min(a.topSpeed, a.topSpeed * cruiseShare * (1 - loss) * (1 + EFFORT_PACE * spend));
+        }
         return a.topSpeed * cruiseShare * (1 - loss);
     }
 
@@ -593,6 +669,8 @@ final class AiContext {
                 member[side[i]][k] = i;
             }
         }
+        builtFor[0] = null;
+        builtFor[1] = null;
         cached = n;
         cachedTeams = teams.size();
         syncKeepers(0);

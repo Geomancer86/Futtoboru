@@ -21,6 +21,9 @@ import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
  */
 final class KeeperRole {
 
+    /** TAC-03 (placeholder D30): a long-kicking keeper's punt goes this much further per unit of throw weight off. */
+    static final double PUNT_GAIN = 0.4;
+
     private final AiContext c;
     private final AiReading r;
     private final AiParams p;
@@ -99,11 +102,17 @@ final class KeeperRole {
                 best = j;
             }
         }
-        if (best >= 0) {
+        // TAC-03 "Keeper's ball: kick long" (and the "fist it out" note): a throw only to a man well free, else a
+        // longer punt (the default tactic: unchanged)
+        TacticKnobs tk = c.tacticOf(c.side[h]);
+        double w = tk.neutral() ? 0 : tk.of(TacticKnobs.Knob.KEEPER_THROW_WEIGHT,
+                com.rndmodgames.futtoboru.data.Position.GOALKEEPER);
+        if (best >= 0 && (w >= 0 || bestScore >= -w)) {
             c.act[h].set(ActionIntent.THROW_IN, pc.x(best), pc.y(best), 0, 0.6, c.armTicks);
         } else {
             double ty = b.y >= 0 ? c.hw * 0.5 : -c.hw * 0.5;
-            c.act[h].set(ActionIntent.CLEAR, c.clearX(b.x + s * 50, s), ty, 0, 1, c.armTicks);
+            double reach = w < 0 ? 50 * (1 - PUNT_GAIN * w) : 50;
+            c.act[h].set(ActionIntent.CLEAR, c.clearX(b.x + s * reach, s), ty, 0, 1, c.armTicks);
         }
     }
 

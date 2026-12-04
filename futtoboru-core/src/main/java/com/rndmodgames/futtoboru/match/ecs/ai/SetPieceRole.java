@@ -146,6 +146,8 @@ final class SetPieceRole implements BtLeaves.Host {
      */
     private int ratedTaker(BtTree tree, int team, TeamTacticsComponent tc) {
         PlayStateComponent play = c.play;
+        TacticKnobs tk = tc.knobs();
+        boolean bestKicker = !tk.neutral() && tk.value(TacticKnobs.Knob.CORNER_TAKER_HALF_BACK) < 0;
         int pick = -1;
         double bestU = -1;
         double bestD = AiGeometry.INF;
@@ -155,7 +157,10 @@ final class SetPieceRole implements BtLeaves.Host {
                 continue;
             }
             int slot = tc.slotOf[k];
-            if (slot == TeamTacticsComponent.NO_SLOT || !inPool(tree, tc.slot(slot).position().getLine())) {
+            Position.Line line = slot == TeamTacticsComponent.NO_SLOT ? null : tc.slot(slot).position().getLine();
+            // TAC-03 "Corners and throws: best kicker": any outfielder by the tree's rating, not only its lines
+            boolean anyLine = bestKicker && line != null && line != Position.Line.GOAL;
+            if (line == null || !anyLine && !inPool(tree, line)) {
                 continue;
             }
             double d = AiGeometry.dist(c.body[j].x, c.body[j].y, play.restartX, play.restartY);

@@ -33,7 +33,18 @@ public enum Shape {
             new Slot(Position.HALF_BACK, 0.60, -0.35), new Slot(Position.HALF_BACK, 0.60, 0.35),
             new Slot(Position.RIGHT_WING, 1, -0.85), new Slot(Position.INSIDE_RIGHT, 1, -0.50), new Slot(Position.CENTRE_FORWARD, 1, -0.20),
             new Slot(Position.CENTRE_FORWARD, 1, 0), new Slot(Position.CENTRE_FORWARD, 1, 0.20), new Slot(Position.INSIDE_LEFT, 1, 0.50),
-            new Slot(Position.LEFT_WING, 1, 0.85)));
+            new Slot(Position.LEFT_WING, 1, 0.85))),
+
+    /**
+     * TAC-03: one back, three halves and six forwards, the back playing up to catch the forwards offside: tried, but it
+     * "never took firm root" (Shearman 1888, p.348). Rare and risky; never an AI committee's pick.
+     */
+    ONE_THREE_SIX("1-3-6", 7, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.FULL_BACK, 0.38, 0),
+            new Slot(Position.HALF_BACK, 0.58, -0.50), new Slot(Position.HALF_BACK, 0.58, 0), new Slot(Position.HALF_BACK, 0.58, 0.50),
+            new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.INSIDE_RIGHT, 1, -0.40), new Slot(Position.CENTRE_FORWARD, 1, -0.12),
+            new Slot(Position.CENTRE_FORWARD, 1, 0.12), new Slot(Position.INSIDE_LEFT, 1, 0.40), new Slot(Position.LEFT_WING, 1, 0.80)));
 
     /** One place in a shape. */
     public record Slot(Position position, double depth, double lateral) {
