@@ -1063,3 +1063,4 @@
 - 2026-12-03 · MERGE (research) · R-478 @ 73205613 · 1 crowd filled, 10 conflicts listed (validate.py 0 errors); branch deleted (D49). 1888-93 facts slot held: free sources at ceiling, D57 split change asked of the producer.
 - 2026-12-03 · MERGE (research) · R-475 @ 890fc887 · Scottish Cup 1888-93 CSVs, 977 ties (validate.py 0 errors); branch deleted (D49). CLAIM R-479 Irish/Welsh Cup rounds; second facts slot still held (D57 call pending).
 - 2026-12-03 · MERGE (research) · R-472 @ f7d897f2 · 2,885 Pack A goalscorer rows; 68 undated 1893-98 League results dated from the pages (validate.py 0 errors, pytest 28 passed); branch deleted (D49). CLAIM R-480 Pack A scorers check + extend.
+- 2026-12-03 · MERGE (research) · R-479 @ 00e21c91 · Irish/Welsh Cup 1888-93 CSVs; Welsh 1893 final dated 3 Apr (RSSSF); branch deleted (D49). CLAIM R-481 cup clubs' records.

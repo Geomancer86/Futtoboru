@@ -37593,9 +37593,9 @@
     "id": "press-1893-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1893-04-30",
-    "effective": "1893-04-30",
-    "dateCertainty": "season",
+    "announced": "1893-04-03",
+    "effective": "1893-04-03",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37608,9 +37608,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1893.html"
     ],
-    "notes": "R-105: Welsh Cup 1892-93 final: Wrexham beat Chirk AAA 2-1 (the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1892-93 final: Wrexham beat Chirk AAA 2-1 (the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-479): RSSSF prints the final on 3 Apr 1893 (Easter Monday); the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1894-welsh-cup-final-chirk",

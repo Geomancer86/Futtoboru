@@ -46,3 +46,7 @@ Possible same clubs kept apart: `limavady` (staged `limavady-united` note says t
 - A second source for the Irish Cup (RSSSF Ireland cup pages, Irish FA histories) and for early-round dates; the Wikipedia pages print none.
 - Resolve conflicts 1 and 7, the Welsh 1892-93 final date in the staged event, and the Irish 1891-92 crowd.
 - Club records for the Irish and Welsh minor clubs above, starting with those reaching the quarter-finals.
+
+## Fold (R-479, 2026-12-03)
+- `incoming/R-479/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
