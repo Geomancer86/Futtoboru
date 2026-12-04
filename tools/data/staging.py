@@ -97,6 +97,11 @@ def key_of(rec):
     if "person" in rec and "season" in rec and "standing" not in rec:
         return ("person-season", rec.get("person"), rec.get("club"), rec.get("season"),
                 rec.get("nameAsPrinted") or rec.get("name") or rec.get("printedName"))
+    # An economy evidence row (economy_R-*.json) is one item of one club in one season; keyed by club alone the fold kept
+    # one row per club (R-732 lost an Everton row; R-704 had to be placed by hand, 2026-12-04).
+    if "item" in rec and "season" in rec:
+        return ("economy-item", rec.get("season"), rec.get("club"), rec.get("item"),
+                json.dumps(rec.get("printed"), ensure_ascii=False))
     return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 

@@ -1305,3 +1305,4 @@
 - 2026-12-04 · MERGE (research) · R-727 @ e63b01ab · 27 evidence rows; ratings 1892-93 153, 1893-94 178 (validate 0 errors); branch deleted (D49). Lanes raised to 5 (producer). CLAIM R-730..R-732.
 - 2026-12-04 · MERGE (research) · R-729 · 0 births, 8 conflicts listed (free sources exhausted for pilot exact births); branch deleted (D49). CLAIM R-733.
 - 2026-12-04 · MERGE (research) · R-730 @ 28a39c82 · 20 governing bodies 1888-1900 (15 invented dates cut back to the printed year; validate 0 errors); branch deleted (D49). CLAIM R-734.
+- 2026-12-04 · MERGE (research) · R-728 @ 9b0a078a + R-732 @ 222c896e · 128 Wikidata positions (52.5% / 56.5%); economy 0 items; TOOL staging.key_of keys economy rows by item (+test), R-732 file restored (validate 0 errors); branches deleted (D49). CLAIM R-735, R-736.

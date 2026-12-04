@@ -194,3 +194,14 @@ def test_person_season_sidecar_rows_keep_one_row_per_man():
     unnamed = [{"person": None, "club": "stoke", "season": "1893-94", "nameAsPrinted": n} for n in ("Alf Underwood", "Jack Proctor")]
     assert k(unnamed[0]) != k(unnamed[1])
     assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"
+
+
+def test_economy_item_rows_keep_one_row_per_item():
+    """R-732 fold (2026-12-04): two Everton 1892-93 economy rows (wage offer, bonus limit) were keyed by club alone and
+    one was lost. Each (season, club, item, printed) is its own row."""
+    k = fi.staging.key_of
+    a = {"season": "1892-93", "club": "everton", "item": "wage-offer", "printed": "£2 per week"}
+    b = {"season": "1892-93", "club": "everton", "item": "bonus-limit", "printed": "£10"}
+    c = {"season": "1893-94", "club": "everton", "item": "wage-offer", "printed": "£2 per week"}
+    assert len({k(a), k(b), k(c)}) == 3
+    assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"

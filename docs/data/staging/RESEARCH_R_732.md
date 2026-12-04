@@ -15,3 +15,9 @@ Read: bluecorrespondent.co.uk Everton diary (1892-93 Aug-Mar, May; 1893-94 Aug-D
 
 ## Rebuild
 economy_build.py reads only `proposed/economy_R-704.json`. If a later lane stages real league rows (club `league`, item `wage-min`, `wage-max`, `admission`, `prize-money`), the fold must append them to `proposed/economy_R-704.json`, then run `python tools/data/economy_build.py --all`; G2.economy comes from `pack_gate.py`. With the R-732 rows folded in, 1892-93 and 1893-94 league provenance is unchanged, so G2.economy = 0.
+
+## Fold (R-732, 2026-12-04)
+- `incoming/R-732/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_R-732.json`: 3 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/economy_R-732.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)

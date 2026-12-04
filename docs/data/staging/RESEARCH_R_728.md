@@ -14,3 +14,8 @@ Branch `ws/R-R-728`, 2026-12-04. Output: `proposed/positions_R-728.json` (R-723 
 
 ## Dead
 None hit; query.wikidata.org answered through the fetch tool; some large result sets were cut at 100 000 characters and read on with `offset` (the last Wikidata group, Darwen..Rotherham, was read only to its first 100 000 characters).
+
+## Fold (R-728, 2026-12-04)
+- `incoming/R-728/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-728.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
