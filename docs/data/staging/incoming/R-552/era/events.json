@@ -1,0 +1,2662 @@
+[
+ {
+  "id": "press-1910-0505-denmark-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-05-05",
+  "effective": "1910-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-0505-denmark-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Denmark v England Amateurs, 1910-05-05, Kjobenhavns Boldklub's ground, Copenhagen, friendly, 2-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1911-1021-england-amateurs-denmark",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-10-21",
+  "effective": "1911-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-1021-england-amateurs-denmark",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "England Amateurs v Denmark, 1911-10-21, Park Royal Stadium, London, friendly, 3-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-0525-denmark-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-05-25",
+  "effective": "1913-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-0525-denmark-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Denmark v Sweden, 1913-05-25, Idraetsparken, Copenhagen, friendly, 8-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-1005-sweden-denmark",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-10-05",
+  "effective": "1913-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-1005-sweden-denmark",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Denmark, 1913-10-05, Stockholm Olympic Stadium, friendly, 0-10 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0517-denmark-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-05-17",
+  "effective": "1914-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0517-denmark-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Denmark v Netherlands, 1914-05-17, Kobenhavns Idraetspark, Copenhagen, friendly, 4-3 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0605-denmark-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-06-05",
+  "effective": "1914-06-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0605-denmark-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Denmark v England Amateurs, 1914-06-05, Idraetsparken, Copenhagen, friendly, 3-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1915-0606-denmark-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-06-06",
+  "effective": "1915-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-0606-denmark-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Denmark v Sweden, 1915-06-06, Idraetspark, Copenhagen, friendly, 2-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1915-0919-denmark-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-09-19",
+  "effective": "1915-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-0919-denmark-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Denmark v Norway, 1915-09-19, Kobenhavns Idraetspark, Copenhagen, friendly, 8-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1915-1031-sweden-denmark",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-10-31",
+  "effective": "1915-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-1031-sweden-denmark",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Denmark, 1915-10-31, Stockholm Olympic Stadium, friendly, 0-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1908-0712-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-07-12",
+  "effective": "1908-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-0712-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1908-07-12, Idrottsplatsen (Tegelbruksangen), Gothenburg, friendly (first international of both), 11-3 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1910-0911-norway-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-09-11",
+  "effective": "1910-09-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-0911-norway-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Norway v Sweden, 1910-09-11, Frogner, Kristiania, friendly, 0-4 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1911-0917-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-09-17",
+  "effective": "1911-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-0917-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1911-09-17, Rasunda IP, Solna, friendly, 4-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1912-0616-norway-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-16",
+  "effective": "1912-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0616-norway-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Norway v Sweden, 1912-06-16, Frogner, Kristiania, friendly, 1-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1912-1103-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-11-03",
+  "effective": "1912-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-1103-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1912-11-03, Valhalla IP, Gothenburg, friendly, 4-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-0608-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-06-08",
+  "effective": "1913-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-0608-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1913-06-08, Stockholm Olympic Stadium, friendly, 9-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-0914-russia-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-09-14",
+  "effective": "1913-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-0914-russia-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Russia v Norway, 1913-09-14, Sokolniki Sports Club pitch, Moscow, friendly, 1-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-1026-norway-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-10-26",
+  "effective": "1913-10-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-1026-norway-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Norway v Sweden, 1913-10-26, Bislett Stadion, Kristiania, friendly, 1-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0628-norway-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-06-28",
+  "effective": "1914-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0628-norway-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Norway v Sweden, 1914-06-28, Frogner stadion, Kristiania, friendly, 0-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0712-norway-russia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-07-12",
+  "effective": "1914-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0712-norway-russia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Norway v Russia, 1914-07-12, Frogner stadion, Kristiania, friendly, 1-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-1025-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-10-25",
+  "effective": "1914-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-1025-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1914-10-25, Rasunda IP, Solna, friendly, 7-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1915-0627-norway-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-06-27",
+  "effective": "1915-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-0627-norway-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Norway v Sweden, 1915-06-27, Frogner stadion, Kristiania, friendly, 1-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Venue as printed on the Norway page; the Sweden page's venue field was not read."
+ },
+ {
+  "id": "press-1915-1024-sweden-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-10-24",
+  "effective": "1915-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-1024-sweden-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Norway, 1915-10-24, Stockholm Olympic Stadium, friendly, 5-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1908-0908-sweden-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-09-08",
+  "effective": "1908-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-0908-sweden-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v England Amateurs, 1908-09-08, Walhalla, Gothenburg, friendly (England side), 1-6 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). The Sweden page names the opponent England."
+ },
+ {
+  "id": "press-1909-1106-england-amateurs-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-11-06",
+  "effective": "1909-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-1106-england-amateurs-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "England Amateurs v Sweden, 1909-11-06, Anlaby Road, Kingston upon Hull, friendly (England side), 7-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). The Sweden page names the opponent England."
+ },
+ {
+  "id": "press-1911-1022-finland-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-10-22",
+  "effective": "1911-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-1022-finland-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Finland v Sweden, 1911-10-22, Elaintarha Stadium, Helsinki, friendly (Finland first international), 2-5 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1912-0627-sweden-finland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-27",
+  "effective": "1912-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0627-sweden-finland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Sweden v Finland, 1912-06-27, Rasunda IP, Solna, friendly, 7-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-0504-russia-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-05-04",
+  "effective": "1913-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-0504-russia-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Russia v Sweden, 1913-05-04, Sokolniki Sports Club, Moscow, friendly, 1-4 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0524-sweden-finland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-05-24",
+  "effective": "1914-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0524-sweden-finland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Sweden v Finland, 1914-05-24, Rasunda IP, Solna, friendly, 4-3 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1914-0610-sweden-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-06-10",
+  "effective": "1914-06-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0610-sweden-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v England Amateurs, 1914-06-10, Rasunda IP, Solna, friendly (England side), 1-5 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). The Sweden page names the opponent England."
+ },
+ {
+  "id": "press-1914-0705-sweden-russia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-07-05",
+  "effective": "1914-07-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0705-sweden-russia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Russia, 1914-07-05, Rasunda IP, Solna, friendly, 2-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1907-0401-netherlands-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-04-01",
+  "effective": "1907-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-0401-netherlands-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Netherlands v England Amateurs, 1907-04-01, De Diepput, The Hague, friendly, 1-8 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1907-1221-england-amateurs-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-12-21",
+  "effective": "1907-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-1221-england-amateurs-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "England Amateurs v Netherlands, 1907-12-21, Feethams, Darlington, friendly, 12-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1908-1025-netherlands-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-10-25",
+  "effective": "1908-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-1025-netherlands-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Netherlands v Sweden, 1908-10-25, De Diepput, The Hague, friendly, 5-3 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1909-0412-netherlands-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-04-12",
+  "effective": "1909-04-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-0412-netherlands-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Netherlands v England Amateurs, 1909-04-12, Sportpark Oud-Roosenburgh, Amsterdam, friendly, 0-4 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1909-1211-england-amateurs-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-11",
+  "effective": "1909-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-1211-england-amateurs-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "England Amateurs v Netherlands, 1909-12-11, Stamford Bridge, Fulham, friendly, 9-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1911-0417-netherlands-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-04-17",
+  "effective": "1911-04-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-0417-netherlands-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Netherlands v England Amateurs, 1911-04-17, Sportpark Oud-Roosenburgh, Amsterdam, friendly, 0-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1912-0316-england-amateurs-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-16",
+  "effective": "1912-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0316-england-amateurs-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "England Amateurs v Netherlands, 1912-03-16, Anlaby Road, Hull, friendly, 4-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-0324-netherlands-england-amateurs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-03-24",
+  "effective": "1913-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-0324-netherlands-england-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Netherlands v England Amateurs, 1913-03-24, Sportpark Houtrust, The Hague, friendly, 2-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1913-1115-england-amateurs-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-11-15",
+  "effective": "1913-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-1115-england-amateurs-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "England Amateurs v Netherlands, 1913-11-15, Anlaby Road, Hull, friendly, 2-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read)."
+ },
+ {
+  "id": "press-1912-0629-finland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-29",
+  "effective": "1912-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0629-finland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Finland v Italy, 1912-06-29, Tranebergs Idrottsplats, Stockholm, Olympic first round (a.e.t.), 3-2 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0629-sweden-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-29",
+  "effective": "1912-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0629-sweden-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Sweden v Netherlands, 1912-06-29, Olympic Stadium, Stockholm, Olympic first round (a.e.t.), 3-4 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0630-finland-russia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-30",
+  "effective": "1912-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0630-finland-russia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Finland v Russia, 1912-06-30, Tranebergs Idrottsplats, Stockholm, Olympic quarter-final (a.e.t. on the Finland page), 2-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0630-denmark-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-30",
+  "effective": "1912-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0630-denmark-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Norway_national_football_team_results_(1908%E2%80%931929)"
+  ],
+  "notes": "Denmark v Norway, 1912-06-30, Tranebergs Idrottsplats, Stockholm (Rasunda IP on the Norway page), Olympic quarter-final, 7-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0702-great-britain-finland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-07-02",
+  "effective": "1912-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0702-great-britain-finland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Great Britain v Finland, 1912-07-02, Olympic Stadium, Stockholm, Olympic semi-final, 4-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0702-denmark-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-07-02",
+  "effective": "1912-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0702-denmark-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Denmark_national_football_team_results_(1908%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)"
+  ],
+  "notes": "Denmark v Netherlands, 1912-07-02, Olympic Stadium, Stockholm, Olympic semi-final, 4-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0704-netherlands-finland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-07-04",
+  "effective": "1912-07-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0704-netherlands-finland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Netherlands_national_football_team_results_(1905%E2%80%931919)",
+   "https://en.wikipedia.org/wiki/Finland_national_football_team_results_(1911%E2%80%931939)"
+  ],
+  "notes": "Netherlands v Finland, 1912-07-04, Rasunda, Solna, Olympic bronze medal match, 9-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1912-0701-italy-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-07-01",
+  "effective": "1912-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-0701-italy-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1912_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Italy v Sweden, 1912-07-01, Tranebergs Idrottsplats, Stockholm (Rasunda IP on the Sweden page), Olympic consolation first round, 1-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1912-olympic-football-stockholm."
+ },
+ {
+  "id": "press-1908-1020-great-britain-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-10-20",
+  "effective": "1908-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-1020-great-britain-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Great Britain v Sweden, 1908-10-20, White City, London, Olympic first round, 12-1 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1908-olympic-football-london."
+ },
+ {
+  "id": "press-1908-1022-great-britain-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-10-22",
+  "effective": "1908-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-1022-great-britain-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics"
+  ],
+  "notes": "Great Britain v Netherlands, 1908-10-22, White City, London, Olympic semi-final, 4-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1908-olympic-football-london."
+ },
+ {
+  "id": "press-1908-1023-netherlands-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-10-23",
+  "effective": "1908-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-1023-netherlands-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Sweden_national_football_team_results_(1908%E2%80%931919)"
+  ],
+  "notes": "Netherlands v Sweden, 1908-10-23, White City, London, Olympic bronze medal match, 2-0 (home side first as the page orders the fixture; no attendance, scorers or XI taken from the page read). Part of the Olympic tournament summarised in press-1908-olympic-football-london."
+ },
+ {
+  "id": "press-1905-svenska-masterskapet-orgryte-is",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-12-31",
+  "effective": "1905-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-svenska-masterskapet-orgryte-is",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1905 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Stockholm. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1906-svenska-masterskapet-orgryte-is",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-12-31",
+  "effective": "1906-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-svenska-masterskapet-orgryte-is",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1906 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1907-svenska-masterskapet-orgryte-is",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-12-31",
+  "effective": "1907-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-svenska-masterskapet-orgryte-is",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1907 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1908-svenska-masterskapet-ifk-goteborg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-svenska-masterskapet-ifk-goteborg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1908 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1909-svenska-masterskapet-orgryte-is",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-svenska-masterskapet-orgryte-is",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1909 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1910-svenska-masterskapet-ifk-goteborg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-svenska-masterskapet-ifk-goteborg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1910 (Swedish cup championship, the national title before Allsvenskan 1924-25): IFK Goteborg champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1911-svenska-masterskapet-aik",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-svenska-masterskapet-aik",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1911 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up IFK Uppsala. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1912-svenska-masterskapet-djurgardens-if",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-svenska-masterskapet-djurgardens-if",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1912 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1913-svenska-masterskapet-orgryte-is",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-svenska-masterskapet-orgryte-is",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1913 (Swedish cup championship, the national title before Allsvenskan 1924-25): Orgryte IS champion, runner-up Djurgardens IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1914-svenska-masterskapet-aik",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-svenska-masterskapet-aik",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1914 (Swedish cup championship, the national title before Allsvenskan 1924-25): AIK champion, runner-up Helsingborgs IF. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1915-svenska-masterskapet-djurgardens-if",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-svenska-masterskapet-djurgardens-if",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet"
+  ],
+  "notes": "Svenska Masterskapet 1915 (Swedish cup championship, the national title before Allsvenskan 1924-25): Djurgardens IF champion, runner-up Orgryte IS. The page prints season, winner and runner-up only; no final date, score or venue. No club ids linked (none checked against staged clubs)."
+ },
+ {
+  "id": "press-1905-norwegian-cup-final-odd",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-12-31",
+  "effective": "1905-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-norwegian-cup-final-odd",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1905: Odd 2-1 Akademisk, Gamle Frogner stadion, Kristiania, attendance 3,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1906-norwegian-cup-final-odd",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-12-31",
+  "effective": "1906-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-norwegian-cup-final-odd",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1906: Odd 1-0 Sarpsborg, Gamle Frogner stadion, Kristiania. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1907-norwegian-cup-final-mercantile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-12-31",
+  "effective": "1907-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-norwegian-cup-final-mercantile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1907: Mercantile 3-0 Sarpsborg, Nedre Frednes, Porsgrunn, attendance 4,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1908-norwegian-cup-final-lyn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-norwegian-cup-final-lyn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1908: Lyn 3-2 Odd, Gamle Frogner stadion, Kristiania. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1909-norwegian-cup-final-lyn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-norwegian-cup-final-lyn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1909: Lyn 4-3 (extra time) Odd, Gamle Frogner stadion, Kristiania, attendance 4,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1910-norwegian-cup-final-lyn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-norwegian-cup-final-lyn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1910: Lyn 4-2 Odd, Gamle Frogner stadion, Kristiania, attendance 5,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1911-norwegian-cup-final-lyn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-norwegian-cup-final-lyn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1911: Lyn 5-2 Uraedd, Gamle Frogner stadion, Kristiania, attendance 5,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1912-norwegian-cup-final-mercantile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-norwegian-cup-final-mercantile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1912: Mercantile 6-0 Fram, Gamle Frogner stadion, Kristiania, attendance 2,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1913-norwegian-cup-final-odd",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-norwegian-cup-final-odd",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1913: Odd 2-1 Mercantile, Uraedd stadion, Porsgrunn, attendance 10,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1914-norwegian-cup-final-frigg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-norwegian-cup-final-frigg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1914: Frigg 4-2 Gjovik-Lyn, Frogner stadion, Kristiania, attendance 10,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1915-norwegian-cup-final-odd",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-norwegian-cup-final-odd",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+  ],
+  "notes": "Norwegian Cup (Norgesmesterskapet) final 1915: Odd 2-1 Kvik Fredrikshald, Sarpsborg stadion, Sarpsborg, attendance 6,000. The page prints the year only (no day or month), so the date is the year; no replay marked. No club ids linked."
+ },
+ {
+  "id": "press-1908-finnish-championship-final-unitas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-finnish-championship-final-unitas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1908: Unitas beat PUS 4-1 (result as printed in the champions list; no date or venue printed). Unitas 1908 is the first championship; 1911 HJK 7-1 AIFK is printed as well (HJK first title already staged in press-1911-finland-hjk-first-title)."
+ },
+ {
+  "id": "press-1909-finnish-championship-final-pus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-finnish-championship-final-pus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1909: PUS beat HIFK 4-0 (result as printed in the champions list; no date or venue printed)."
+ },
+ {
+  "id": "press-1910-finnish-championship-final-aifk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-finnish-championship-final-aifk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1910: AIFK beat Reipas 4-2 (result as printed in the champions list; no date or venue printed)."
+ },
+ {
+  "id": "press-1912-finnish-championship-final-hjk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-finnish-championship-final-hjk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1912: HJK beat HIFK 7-1 (result as printed in the champions list; no date or venue printed)."
+ },
+ {
+  "id": "press-1913-finnish-championship-final-kif",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-finnish-championship-final-kif",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1913: KIF beat AIFK 5-3 (result as printed in the champions list; no date or venue printed)."
+ },
+ {
+  "id": "press-1915-finnish-championship-final-kif",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-finnish-championship-final-kif",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1915: KIF beat AIFK 1-0 (result as printed in the champions list; no date or venue printed)."
+ },
+ {
+  "id": "press-1914-finnish-championship-not-played",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-finnish-championship-not-played",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1914: the list prints 'Not played due to World War I.'"
+ },
+ {
+  "id": "press-1911-finnish-championship-final-hjk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-finnish-championship-final-hjk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions"
+  ],
+  "notes": "Finnish championship 1911: HJK beat AIFK 7-1 (result as printed in the champions list; no date or venue printed). The first HJK title is also in press-1911-finland-hjk-first-title."
+ },
+ {
+  "id": "press-1913-landsfodboldturneringen-kb",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-landsfodboldturneringen-kb",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Danish_football_champions"
+  ],
+  "notes": "1912-13 Landsfodboldturneringen (the first Danish national league season): KB (Kjobenhavns Boldklub, first title) champion, runner-up B 1901. The page prints no scores or dates; the season is dated by its second year."
+ },
+ {
+  "id": "press-1914-landsfodboldturneringen-kb",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-landsfodboldturneringen-kb",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Danish_football_champions"
+  ],
+  "notes": "1913-14 Landsfodboldturneringen: KB (second title) champion, runner-up B 93. The page prints no scores or dates; the season is dated by its second year."
+ },
+ {
+  "id": "press-1915-landsfodboldturneringen-not-held",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-landsfodboldturneringen-not-held",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Danish_football_champions"
+  ],
+  "notes": "1914-15 Landsfodboldturneringen: no competition (the page says it was not held because of the war). The page prints no scores or dates; the season is dated by its second year."
+ },
+ {
+  "id": "press-1906-paraguay-primera-guarani",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-12-31",
+  "effective": "1906-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-paraguay-primera-guarani",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1906: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed). 1906 is the first season (Liga Paraguaya)."
+ },
+ {
+  "id": "press-1907-paraguay-primera-guarani",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-12-31",
+  "effective": "1907-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-paraguay-primera-guarani",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1907: Guarani champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1909-paraguay-primera-nacional",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-paraguay-primera-nacional",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1909: Nacional champion, runner-up Libertad (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1910-paraguay-primera-libertad",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-paraguay-primera-libertad",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1910: Libertad champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1911-paraguay-primera-nacional",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-paraguay-primera-nacional",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1911: Nacional champion, runner-up Atlantida (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1912-paraguay-primera-olimpia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-paraguay-primera-olimpia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1912: Olimpia champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1913-paraguay-primera-cerro-porteno",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-paraguay-primera-cerro-porteno",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1913: Cerro Porteno champion, runner-up Sol de America (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1914-paraguay-primera-olimpia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-paraguay-primera-olimpia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1914: Olimpia champion, runner-up Cerro Porteno (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1915-paraguay-primera-cerro-porteno",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-paraguay-primera-cerro-porteno",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1915: Cerro Porteno champion, runner-up Olimpia (champions table of the page; no tables, scores or dates printed)."
+ },
+ {
+  "id": "press-1908-paraguay-no-championship",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-paraguay-no-championship",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "Paraguayan Primera Division 1908: the champions table prints 'No championship held'."
+ },
+ {
+  "id": "press-1905-istanbul-league-hms-imogene-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-12-31",
+  "effective": "1905-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-istanbul-league-hms-imogene-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1904-05: HMS Imogene FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1906-istanbul-league-cadi-keuy-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-12-31",
+  "effective": "1906-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-istanbul-league-cadi-keuy-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1905-06: Cadi-Keuy FC champion, runner-up HMS Imogene FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1907-istanbul-league-cadi-keuy-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-12-31",
+  "effective": "1907-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-istanbul-league-cadi-keuy-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1906-07: Cadi-Keuy FC champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1908-istanbul-league-moda-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-istanbul-league-moda-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1907-08: Moda FC champion, runner-up Cadi-Keuy FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1909-istanbul-league-galatasaray-sk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-istanbul-league-galatasaray-sk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1908-09: Galatasaray SK champion, runner-up Moda FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1910-istanbul-league-galatasaray-sk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-istanbul-league-galatasaray-sk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1909-10: Galatasaray SK champion, runner-up Strugglers FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1911-istanbul-league-galatasaray-sk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-istanbul-league-galatasaray-sk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1910-11: Galatasaray SK champion, runner-up Progress FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1912-istanbul-league-fenerbahce-sk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-istanbul-league-fenerbahce-sk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1911-12: Fenerbahce SK champion, runner-up Rumblers FC (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1914-istanbul-league-fenerbahce-sk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-istanbul-league-fenerbahce-sk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1913-14: Fenerbahce SK champion, runner-up Altinordu Idman Yurdu (champions table; no scores, tables or dates printed). Dated by the season's second year."
+ },
+ {
+  "id": "press-1913-istanbul-league-not-completed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-istanbul-league-not-completed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1912-13: no champion; the page says the season was not completed because of the Balkan Wars."
+ },
+ {
+  "id": "press-1915-istanbul-league-two-leagues",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-istanbul-league-two-leagues",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+  ],
+  "notes": "Istanbul Football League 1914-15 was played as two separate leagues: Galatasaray SK champion (4th title), runner-up Uskudar Anadolu SK; and Fenerbahce SK champion (3rd title), runner-up Turk Idman Ocagi (champions table)."
+ },
+ {
+  "id": "press-1908-mexico-copa-tower-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-12-31",
+  "effective": "1908-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-mexico-copa-tower-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1907-08 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Pachuca beat British Club 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1909-mexico-copa-tower-reforma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-12-31",
+  "effective": "1909-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-mexico-copa-tower-reforma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1908-09 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Reforma beat Pachuca 2-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1911-mexico-copa-tower-british-popo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-31",
+  "effective": "1911-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-mexico-copa-tower-british-popo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1910-11 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): British-Popo beat Reforma 3-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1913-mexico-copa-tower-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-31",
+  "effective": "1913-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-mexico-copa-tower-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1912-13 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat Rovers 3-1 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1914-mexico-copa-tower-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-31",
+  "effective": "1914-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-mexico-copa-tower-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1913-14 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Mexico beat L'Amicale Francaise 2-1 (extra time) (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1915-mexico-copa-tower-espana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-12-31",
+  "effective": "1915-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-mexico-copa-tower-espana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1914-15 (cup of the Liga Mexicana de Football Amateur Association, 1902-1922): Espana beat Rovers 1-0 (list on the Primera Fuerza page; no date or venue printed). Season dated by its second year."
+ },
+ {
+  "id": "press-1910-mexico-copa-tower-reforma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-12-31",
+  "effective": "1910-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-mexico-copa-tower-reforma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1909-10: Reforma won, runner-up Pachuca (score not listed on the Primera Fuerza page)."
+ },
+ {
+  "id": "press-1912-mexico-copa-tower-pachuca-walkover",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-31",
+  "effective": "1912-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-mexico-copa-tower-pachuca-walkover",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Fuerza"
+  ],
+  "notes": "Copa Tower 1911-12: Pachuca beat Reforma by walkover (as printed on the Primera Fuerza page)."
+ }
+]
