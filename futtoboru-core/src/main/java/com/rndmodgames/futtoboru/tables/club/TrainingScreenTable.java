@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.training.SessionLead;
 import com.rndmodgames.futtoboru.engine.team.MatchFitness;
 import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.engine.training.MethodArrivals;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -60,6 +61,7 @@ public class TrainingScreenTable extends VisTable {
     private static final String METHOD = "training_method_";
     private static final String METHOD_KIND = "training_method_kind_";
     private static final String METHOD_WHY = "training_method_why_";
+    private static final String METHOD_LATER = "training_method_later_";
     private static final String BOOKING = "training_booking_";
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
@@ -368,7 +370,7 @@ public class TrainingScreenTable extends VisTable {
         wrap(body, text("training_regime_intro"));
         int men = TrainingMethods.squadSize(club);
         for (String kind : TrainingMethods.KINDS) {
-            List<TrainingMethods.Method> options = TrainingMethods.available(kind, year);
+            List<TrainingMethods.Method> options = TrainingMethods.available(club, kind, year);
             String[] labels = new String[options.size()];
             TrainingMethods.Method now = TrainingMethods.methodOf(club, kind, year);
             int chosen = 0;
@@ -402,6 +404,19 @@ public class TrainingScreenTable extends VisTable {
             whyLabel.setColor(UiTheme.color("text.secondary"));
             body.add(whyLabel).colspan(2).left().width(UiTheme.size("text.wrap"));
             body.row();
+            // TR-7a: a method of a later year is shown locked, with the year it reaches this club and why not yet
+            for (TrainingMethods.Method later : MethodArrivals.locked(club, kind, year)) {
+                String key = keyOf(later.id());
+                VisLabel locked = new VisLabel(LanguageModLoader.format("training_method_locked",
+                        text(METHOD + key), MethodArrivals.arrivalYear(club, later),
+                        MethodArrivals.districtName(game.getSession().database(), MethodArrivals.originOf(later)),
+                        text(METHOD_LATER + key)));
+                locked.setName("locked_" + later.id());
+                locked.setWrap(true);
+                locked.setColor(UiTheme.color("text.secondary"));
+                body.add(locked).colspan(4).left().width(UiTheme.size("text.wrap"));
+                body.row();
+            }
         }
         int cost = TrainingMethods.weekCostPence(club, year);
         wrap(body, LanguageModLoader.format("training_regime_cost", Money.format(Shortlists.pounds(cost)), men));

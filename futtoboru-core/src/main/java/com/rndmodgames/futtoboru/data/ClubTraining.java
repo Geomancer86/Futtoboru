@@ -177,6 +177,29 @@ public class ClubTraining implements Serializable {
         this.profileTrainer = trainerId;
     }
 
+    // TR-7a: the player's club's rival-news memory (optional: an older save reads null)
+    private LocalDateTime rivalNewsOn;
+    private java.util.Map<String, String> rivalNewsSeen; // club id -> ISO date
+
+    /** @return the day the last rival training line ran, or null */
+    public java.time.LocalDate getRivalNewsOn() {
+        return rivalNewsOn != null ? rivalNewsOn.toLocalDate() : null;
+    }
+
+    /** @return the day a rival club's training line last ran, or null */
+    public java.time.LocalDate getRivalNewsOf(Long clubId) {
+        String at = rivalNewsSeen != null ? rivalNewsSeen.get(String.valueOf(clubId)) : null;
+        return at != null ? java.time.LocalDate.parse(at) : null;
+    }
+
+    public void setRivalNews(Long clubId, java.time.LocalDate day) {
+        rivalNewsOn = day.atStartOfDay();
+        if (rivalNewsSeen == null) {
+            rivalNewsSeen = new java.util.HashMap<>();
+        }
+        rivalNewsSeen.put(String.valueOf(clubId), day.toString());
+    }
+
     /** @return pence spent on training since the game began */
     public long getSpentPence() {
         return spentPence != null ? spentPence : 0L;

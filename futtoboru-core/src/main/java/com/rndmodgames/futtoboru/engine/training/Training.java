@@ -439,11 +439,15 @@ public final class Training {
                 TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
             }
             rollWeek(game, club, t, today, rules, messages);
+            if (club == game.getCurrentClub()) {
+                MethodArrivals.deliver(ctx.database(), club, today, messages); // TR-7a: word of a method reaching us
+            }
             if (club != game.getCurrentClub()) {
                 aiWeekAway(game, club, today, root, rules);
             }
             train(game, club, t, today, root, rules, messages);
         }
+        RivalTrainingNews.deliver(game, root, today, messages); // TR-7a: a line on a rival's training, rate-limited
     }
 
     public static LocalDateTime weekStartOf(LocalDateTime day) {
