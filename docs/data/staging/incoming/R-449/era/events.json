@@ -1,0 +1,377 @@
+[
+ {
+  "id": "press-1894-r449-dfucb-berlin-table-1893-94",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-01-01",
+  "effective": "1894-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r449-dfucb-berlin-table-1893-94",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesmeisterschaft_des_DFuCB_1893/94",
+   "https://de.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-_und_Cricket-Bund"
+  ],
+  "notes": "Berlin championship of the Deutscher Fussball- und Cricket-Bund (DFuCB), First Class 1893-94, final table as printed by the de Wikipedia season page, quote column ignored: 1 BTuFC Viktoria 1889 [viktoria-89-berlin] P10 W9 D0 L1 17-5 18 pts; 2 BFC Germania 1888 [bfc-germania-1888] P10 W7 D2 L1 17-7 16 pts; 3 The English FC [bfc-the-english-fc] P10 W4 D2 L4 16-7 10 pts; 4 BTuFC Allemannia 1890 [btufc-allemannia-1890] P9 W3 D1 L5 6-13 7 pts; 5 BFC Stern 1889 [bfc-stern-1889] P9 W2 D1 L6 2-21 5 pts; 6 BFC Frankfurt 1885 [bfc-frankfurt-1885] P10 W0 D0 L10 2-7 0 pts. Viktoria and Germania were level on points before the last matchday; their final game ended 0-0 after 90 minutes, Viktoria led 2-0 in extra time, Germania left the field and the referee abandoned the match and awarded it to Viktoria. Printed footnotes: The English FC left the DFuCB on 7 March 1894 and its unplayed games were counted for the opponents; BFC Frankfurt 1885 withdrew from the championship matches on 9 December 1893 and was excluded on 22 January 1894. Second Class winner BFC Vorwaerts 1890: BFC Tasmania 1890 ranked first in the Second Class table, but at the ordinary Bundestag of 13/14 May 1894 a Tasmania protest to replay a disputed match was rejected after two votes and Vorwaerts was honoured as Second Class winner. The table is checked in code except wins = losses (25 wins against 27 losses: the page counts the unplayed games of the club that left for its opponents, so the printed rows are not a closed set of played matches); P = W+D+L, 2 points a win and 1 a draw, and goals for = goals against (60 each) all pass. No match dates are printed; the date is the season placeholder, as in the earlier Dutch events. Victoria is written Viktoria as the page does; the table lists clubs by the names printed, with the year in the name."
+ },
+ {
+  "id": "press-1895-r449-dfucb-berlin-table-1894-95",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-01-01",
+  "effective": "1895-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-r449-dfucb-berlin-table-1894-95",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesmeisterschaft_des_DFuCB_1894/95",
+   "https://de.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-_und_Cricket-Bund"
+  ],
+  "notes": "Berlin championship of the Deutscher Fussball- und Cricket-Bund (DFuCB), First Class 1894-95, final table as printed by the de Wikipedia season page, quote column ignored: 1 BTuFC Viktoria 1889 [viktoria-89-berlin] P12 W11 D1 L0 34-2 23 pts; 2 BFC Germania 1888 [bfc-germania-1888] P12 W8 D2 L2 20-8 18 pts; 3 BTuFC Allemannia 1890 [btufc-allemannia-1890] P9 W6 D1 L2 10-12 13 pts; 4 BFC Stern 1889 [bfc-stern-1889] P12 W4 D1 L7 20-24 9 pts; 5 BFC Tasmania 1890 [bfc-tasmania-1890] P10 W2 D0 L8 5-42 4 pts; 6 Berliner CC 1883 [berliner-cc-1883] P9 W1 D1 L7 15-15 3 pts; 7 BFC Vorwaerts 1890 [bfc-vorwaerts-90] P8 W1 D0 L7 2-3 2 pts. BFC Tasmania 1890 announced its dissolution by letter at the federation session of 17 June 1895 (printed footnote). Seven clubs in each class; promoted newcomers Tasmania, Berliner CC and Vorwaerts. Second Class winner BTuFC Columbia 1891 Adlershof. Checked in code: P = W+D+L, points = 2W+D, wins = losses and goals for = goals against all pass. No match dates are printed; the date is the season placeholder, as in the earlier Dutch events. Victoria is written Viktoria as the page does; the table lists clubs by the names printed, with the year in the name."
+ },
+ {
+  "id": "press-1896-r449-dfucb-berlin-table-1895-96",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-01-01",
+  "effective": "1896-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-r449-dfucb-berlin-table-1895-96",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesmeisterschaft_des_DFuCB_1895/96",
+   "https://de.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-_und_Cricket-Bund"
+  ],
+  "notes": "Berlin championship of the Deutscher Fussball- und Cricket-Bund (DFuCB), First Class 1895-96, final table as printed by the de Wikipedia season page, quote column ignored: 1 BTuFC Viktoria 1889 [viktoria-89-berlin] P14 W13 D0 L1 44-6 26 pts; 2 BFC Germania 1888 [bfc-germania-1888] P14 W10 D0 L4 28-15 20 pts; 3 BFC Vorwaerts 1890 [bfc-vorwaerts-90] P14 W7 D3 L4 27-22 17 pts; 4 BFC Stern 1889 [bfc-stern-1889] P14 W8 D1 L5 32-29 17 pts; 5 BTuFC Columbia 1891 Adlershof [btufc-columbia-1891-adlershof] P14 W8 D1 L5 14-26 17 pts; 6 BTuFC Allemannia 1890 [btufc-allemannia-1890] P14 W5 D1 L8 9-25 11 pts; 7 BTuFC Normannia 1892 [btufc-normannia-1892] P14 W2 D0 L12 0-27 4 pts; 8 Berliner CC 1883 [berliner-cc-1883] P14 W0 D0 L14 0-4 0 pts. Vorwaerts, Stern and Columbia are level on 17 points (the page prints the order Vorwaerts, Stern, Columbia). Eight clubs in each class; BTuFC Columbia 1891 Adlershof and BTuFC Normannia 1892 promoted. Second Class winner BFuCC Eintracht 1891 (13 W, 0 D, 1 L, 26 points). The page marks defending champion, promoted and relegated clubs by symbols that the fetch did not carry, so relegation is not staged. Checked in code: P = W+D+L, points = 2W+D, wins = losses and goals for = goals against all pass (Normannia 0-27 and Berliner CC 0-4 against-goal figures are fixed by the equal totals, since the extraction prints them with trailing zeros). No match dates are printed; the date is the season placeholder, as in the earlier Dutch events. Victoria is written Viktoria as the page does; the table lists clubs by the names printed, with the year in the name."
+ },
+ {
+  "id": "press-1897-r449-dfucb-berlin-table-1896-97",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-01-01",
+  "effective": "1897-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r449-dfucb-berlin-table-1896-97",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesmeisterschaft_des_DFuCB_1896/97",
+   "https://de.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-_und_Cricket-Bund"
+  ],
+  "notes": "Berlin championship of the Deutscher Fussball- und Cricket-Bund (DFuCB), First Class 1896-97, final table as printed by the de Wikipedia season page, quote column ignored: 1 BTuFC Viktoria 1889 [viktoria-89-berlin] P14 W13 D1 L0 40-13 27 pts; 2 BFC Germania 1888 [bfc-germania-1888] P14 W10 D0 L4 49-28 20 pts; 3 BTuFC Allemannia 1890 [btufc-allemannia-1890] P13 W7 D1 L5 28-12 15 pts; 4 BTuFC Columbia 1891 Adlershof [btufc-columbia-1891-adlershof] P14 W7 D1 L6 25-28 15 pts; 5 BFC Vorwaerts 1890 [bfc-vorwaerts-90] P12 W6 D0 L6 28-27 12 pts; 6 BFuCC Eintracht 1891 [bfucc-eintracht-1891] P14 W4 D3 L7 16-33 11 pts; 7 BFC Stern 1889 [bfc-stern-1889] P13 W4 D0 L9 19-39 8 pts; 8 BFC Hertha 1892 [hertha-bsc] P14 W0 D0 L14 2-27 0 pts. Printed footnotes: BFC Germania withdrew from the DFuCB in September 1897; BFC Stern withdrew before the relegation matches; BFC Hertha 1892 did not appear in the return round and all its games were awarded to the opponents. Relegation final: 23 May 1897 Hertha 5-1 Normannia, Stern v Toscana not played (Stern did not appear), 30 May 1897 Toscana 6-1 Hertha, 6 June 1897 Normannia v Stern not played; Toscana promoted and the First Class was enlarged to ten clubs so Toscana and Hertha both played in it in 1897-98. Cricket: Viktoria champion. Eintracht 1891 and Hertha promoted. Checked in code: P = W+D+L, points = 2W+D, wins = losses and goals for = goals against all pass. No match dates are printed; the date is the season placeholder, as in the earlier Dutch events. Victoria is written Viktoria as the page does; the table lists clubs by the names printed, with the year in the name."
+ },
+ {
+  "id": "press-1898-r449-dfucb-berlin-table-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-05-19",
+  "effective": "1898-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r449-dfucb-berlin-table-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Bundesmeisterschaft_des_DFuCB_1897/98",
+   "https://de.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-_und_Cricket-Bund"
+  ],
+  "notes": "Berlin championship of the Deutscher Fussball- und Cricket-Bund (DFuCB), First Class 1897-98, final table as printed by the de Wikipedia season page, quote column ignored: 1 BFC Vorwaerts 1890 [bfc-vorwaerts-90] P8 W8 D0 L0 53-9 16 pts; 2 BTuFC Columbia 1891 Adlershof [btufc-columbia-1891-adlershof] P8 W4 D0 L4 27-21 8 pts; 3 BFC Belle-Alliance 1897 [bfc-belle-alliance-1897] P8 W4 D0 L4 19-18 8 pts; 4 BFC Hertha 1892 [hertha-bsc] P8 W4 D0 L4 16-25 8 pts; 5 Berliner FC 1893 [berliner-fc-1893] P8 W0 D0 L8 4-46 0 pts. The table is the standing of 19 May 1898 as printed (\"Tabellenstand vom 19. Mai 1898\"), counting only matches among the five remaining clubs: the withdrawal of Viktoria on 20 January 1898 set off a wave of departures (Toscana, Eintracht 1891, Union 1892, Deutschland, Normannia, Tasmania 1890) after BFC Vorwaerts fielded a suspended player; Germania had withdrawn before the season and Allemannia left later in 1898 to run its own Meisterschaft des Nordens. Ten clubs started. Vorwaerts is the DFuCB Berlin champion of 1898 (the page text: considered champion of 1898). Checked in code: P = W+D+L, points = 2W+D, wins = losses and goals for = goals against (119 each) all pass. Victoria is written Viktoria as the page does; the table lists clubs by the names printed, with the year in the name."
+ },
+ {
+  "id": "press-1898-r449-vdb-berlin-table-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-01-01",
+  "effective": "1898-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r449-vdb-berlin-table-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berliner_Fu%C3%9Fballmeisterschaft_des_VBB_1897/98",
+   "https://de.wikipedia.org/wiki/Verband_Deutscher_Ballspielvereine"
+  ],
+  "notes": "Berlin championship of the Verband Deutscher Ballspielvereine (VDB), first season 1897-98 (round begun November 1897), final table as printed by the de Wikipedia season page: 1 BTuFC Britannia 1892 [berliner-sv-1892] P9 W6 D1 L2 47-12 13 pts; 2 BFC Fortuna 1894 [bfc-fortuna-1894] P9 W6 D1 L2 37-7 13 pts; 3 BFC Preussen [bfc-preussen-berlin] P9 W6 D1 L2 29-11 13 pts; 4 FV Brandenburg 92 Berlin [fv-brandenburg-92-berlin] P9 W3 D2 L4 34-25 8 pts; 5 Akademischer BC 1897 Charlottenburg [akademischer-bc-1897-charlottenburg] P5 W1 D1 L3 8-28 3 pts; 6 BSC Argo [bsc-argo-berlin] P9 W0 D0 L9 0-72 0 pts. Britannia, Fortuna and Preussen finished level on 13 points (6 W, 1 D, 2 L each); the page marks the clubs in the Entscheidungsrunde, which by the printed playoff line are Britannia and Preussen: BTuFC Britannia 1892 beat BFC Preussen 4-1 on aggregate (1-0 and 3-1; no playoff dates printed); a footnote (citing Sport im Bild of 20 May 1898) gives 15 May 1898 as the scheduled replay of the second Britannia v Fortuna match. Britannia is the VDB Berlin champion 1897-98 (Berlin champion in the VDB list). Checked in code: P = W+D+L, points = 2W+D, wins = losses and goals for = goals against (155 each) all pass; Akademischer BC played 5 matches only. Britannia 1892 is the staged berliner-sv-1892 (founded 2 July 1892 as BTuFC Britannia 1892). Season placeholder date."
+ },
+ {
+  "id": "press-1897-r449-vdb-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-09-11",
+  "effective": "1897-09-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r449-vdb-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Verband_Deutscher_Ballspielvereine",
+   "https://de.wikipedia.org/wiki/Berliner_Fu%C3%9Fballmeisterschaft_des_VBB_1897/98"
+  ],
+  "notes": "Verband Deutscher Ballspielvereine (VDB, later VBB) founded in Berlin on 11 September 1897 (the VDB and the season 1897-98 page print 11 September; the Liste der Berliner Fussballmeister page prints 1 September). Its first championship round began in November 1897 (Britannia 1892 champion). Founded after a split from the DFuCB; the pages do not print a cause."
+ },
+ {
+  "id": "press-1894-r449-hamburg-altona-bund-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-10-20",
+  "effective": "1894-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r449-hamburg-altona-bund-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hamburg-Altonaer_Fu%C3%9Fball-Bund"
+  ],
+  "notes": "Hamburg-Altonaer Fussball- und Cricket Bund founded on 20 October 1894 (de Wikipedia). In 1894-95 it played only friendly matches because it had no suitable field for league games. A-Klasse champions: 1895-96 and 1896-97 SC Germania 1887 Hamburg [sc-germania-hamburg], 1897-98 Altonaer FC 1893 [altonaer-fc-93]; the A2-Klasse champion of 1897-98 is not known; no tables printed."
+ },
+ {
+  "id": "press-1896-r449-hamburg-altona-champion-1895-96",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-01-01",
+  "effective": "1896-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-r449-hamburg-altona-champion-1895-96",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hamburg-Altonaer_Fu%C3%9Fball-Bund"
+  ],
+  "notes": "Hamburg-Altona championship (A-Klasse) 1895-96: SC Germania 1887 Hamburg [sc-germania-hamburg] champion, as printed in the champions list of the Hamburg-Altonaer Fussball-Bund page. No table, runner-up or dates printed; season placeholder date."
+ },
+ {
+  "id": "press-1897-r449-hamburg-altona-champion-1896-97",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-01-01",
+  "effective": "1897-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r449-hamburg-altona-champion-1896-97",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hamburg-Altonaer_Fu%C3%9Fball-Bund"
+  ],
+  "notes": "Hamburg-Altona championship (A-Klasse) 1896-97: SC Germania 1887 Hamburg [sc-germania-hamburg] champion, as printed in the champions list of the Hamburg-Altonaer Fussball-Bund page. No table, runner-up or dates printed; season placeholder date."
+ },
+ {
+  "id": "press-1898-r449-hamburg-altona-champion-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-01-01",
+  "effective": "1898-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r449-hamburg-altona-champion-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Hamburg-Altonaer_Fu%C3%9Fball-Bund"
+  ],
+  "notes": "Hamburg-Altona championship (A-Klasse) 1897-98: Altonaer FC 1893 [altonaer-fc-93] champion, as printed in the champions list of the Hamburg-Altonaer Fussball-Bund page. No table, runner-up or dates printed; season placeholder date."
+ },
+ {
+  "id": "press-1894-r449-danish-fodboldturneringen-1893-94",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-01-01",
+  "effective": "1894-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r449-danish-fodboldturneringen-1893-94",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Fodboldturneringen"
+  ],
+  "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1893-94: champion AB (Akademisk Boldklub) [akademisk-boldklub], 3rd title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+ },
+ {
+  "id": "press-1895-r449-danish-fodboldturneringen-1894-95",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-01-01",
+  "effective": "1895-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-r449-danish-fodboldturneringen-1894-95",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Fodboldturneringen"
+  ],
+  "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1894-95: champion AB (Akademisk Boldklub) [akademisk-boldklub], 4th title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+ },
+ {
+  "id": "press-1896-r449-danish-fodboldturneringen-1895-96",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-01-01",
+  "effective": "1896-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-r449-danish-fodboldturneringen-1895-96",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Fodboldturneringen"
+  ],
+  "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1895-96: champion AB (Akademisk Boldklub) [akademisk-boldklub], 5th title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+ },
+ {
+  "id": "press-1897-r449-danish-fodboldturneringen-1896-97",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-01-01",
+  "effective": "1897-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r449-danish-fodboldturneringen-1896-97",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Fodboldturneringen"
+  ],
+  "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1896-97: champion KB (Kjobenhavns Boldklub) [kjobenhavns-boldklub], 2nd title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+ },
+ {
+  "id": "press-1898-r449-danish-fodboldturneringen-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-01-01",
+  "effective": "1898-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r449-danish-fodboldturneringen-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://da.wikipedia.org/wiki/Fodboldturneringen"
+  ],
+  "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1897-98: champion KB (Kjobenhavns Boldklub) [kjobenhavns-boldklub], 3rd title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+ }
+]
