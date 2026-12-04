@@ -30,12 +30,15 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.discipline.Temperament;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.injuries.Constitution;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.team.MatchFitness;
@@ -1007,7 +1010,43 @@ public final class Training {
         if (word != null) {
             out.append(' ').append(word);
         }
+        String makeup = makeupLine(game, club, report, p -> MakeupKnown.known(game, p));
+        if (makeup != null) {
+            out.append(' ').append(makeup);
+        }
         return out.toString();
+    }
+
+    /**
+     * TR-6b: one short line a week, in words only, on a man the trainer now knows (VH-3a {@link MakeupKnown}) whose
+     * constitution or temper is worth a word (delicate, none too robust, hardy; warm or quick-tempered); the man
+     * rotates with the week. Null when no known man is worth one, and for any club but the player's.
+     */
+    static String makeupLine(SaveGame game, Club club, TrainingWeekReport report,
+            java.util.function.Predicate<Player> known) {
+        if (game == null || club == null || club != game.getCurrentClub() || club.getPlayers() == null
+                || StaffRoles.trainerOf(game, club) == null) {
+            return null;
+        }
+        List<Player> worth = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null && p.getId() != null && known.test(p)) {
+                int c = Constitution.band(Constitution.of(p));
+                int t = Temperament.band(Temperament.of(p));
+                if (c != 2 || t >= 3) {
+                    worth.add(p);
+                }
+            }
+        }
+        if (worth.isEmpty()) {
+            return null;
+        }
+        worth.sort(java.util.Comparator.comparing(Player::getId));
+        LocalDateTime start = report != null ? report.getWeekStart() : null;
+        int week = start != null ? (int) (start.toLocalDate().toEpochDay() / 7) : 0;
+        Player p = worth.get(Math.floorMod(week, worth.size()));
+        return LanguageModLoader.format("trainer_note_makeup", nameOf(p),
+                LanguageModLoader.getValue(Constitution.wordKey(p)), LanguageModLoader.getValue(Temperament.wordKey(p)));
     }
 
     /**

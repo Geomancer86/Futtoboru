@@ -37,6 +37,9 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 @Tag("slow")
 class TrainingBalanceProbe extends BaseTest {
 
+    /** the purse every variant keeps (a patron tops the balance up each Monday), so a week away is affordable to all */
+    private static final double PURSE = Double.parseDouble(System.getProperty("autotest.purse", "400"));
+
     @AfterAll
     static void finish() {
         DatabaseLoader.resetDatabaseLoaderInstance();
@@ -44,7 +47,7 @@ class TrainingBalanceProbe extends BaseTest {
 
     /** One variant's season. */
     record Row(PlayerBot.TrainingStyle style, int points, int played, int injuries, double fatigue, double condition,
-            double spentPounds) {
+            double spentPounds, int weeksAway, String tries) {
     }
 
     private static Row season(PlayerBot.TrainingStyle style, long seed, String club) {
@@ -66,6 +69,9 @@ class TrainingBalanceProbe extends BaseTest {
                 }
             }
             LocalDate day = run.bot.today();
+            if (PURSE > 0 && day.getDayOfWeek() == DayOfWeek.MONDAY && c.getClubBalance().doubleValue() < PURSE) {
+                c.setClubBalance(java.math.BigDecimal.valueOf(PURSE)); // a patron keeps the purse so the choice is the plan's
+            }
             if (day.getDayOfWeek() == DayOfWeek.MONDAY && day.getMonthValue() != 7 && day.getMonthValue() != 8) {
                 sums[0] += Fatigue.mean(c);
                 sums[1] += Training.meanCondition(c, run.bot.engine().trainingContext().rules());
@@ -90,7 +96,8 @@ class TrainingBalanceProbe extends BaseTest {
         }
         double n = Math.max(1, sums[2]);
         return new Row(style, points, played, hurt.size(), sums[0] / n, sums[1] / n,
-                c.getTraining() != null ? c.getTraining().getSpentPence() / 240.0 : 0);
+                c.getTraining() != null ? c.getTraining().getSpentPence() / 240.0 : 0, run.bot.actions.weeksAway,
+                run.bot.actions.bookTries.toString());
     }
 
     @Test
@@ -98,16 +105,21 @@ class TrainingBalanceProbe extends BaseTest {
         long seed = Long.getLong("autotest.seed", 1888L);
         String club = System.getProperty("autotest.club", "preston-north-end");
         List<Row> rows = new ArrayList<>();
+        String only = System.getProperty("autotest.styles"); // e.g. -Dautotest.styles=hard,light
         for (PlayerBot.TrainingStyle style : PlayerBot.TrainingStyle.values()) {
+            if (only != null && !only.toLowerCase(Locale.ROOT).contains(style.name().toLowerCase(Locale.ROOT))) {
+                continue;
+            }
             rows.add(season(style, seed, club));
         }
         StringBuilder out = new StringBuilder();
-        out.append(String.format(Locale.ROOT, "TR-6a training balance, 1888-89, seed %d, %s, instant result%n", seed, club));
-        out.append(String.format(Locale.ROOT, "%-9s %6s %6s %9s %12s %10s %12s%n", "variant", "points", "played",
-                "injuries", "mean fatigue", "mean cond.", "spent (GBP)"));
+        out.append(String.format(Locale.ROOT, "TR-6a/b training balance, 1888-89, seed %d, %s, instant result%n", seed, club));
+        out.append(String.format(Locale.ROOT, "%-9s %6s %6s %9s %12s %10s %12s %6s  %s%n", "variant", "points",
+                "played", "injuries", "mean fatigue", "mean cond.", "spent (GBP)", "weeks", "bookings"));
         for (Row r : rows) {
-            out.append(String.format(Locale.ROOT, "%-9s %6d %6d %9d %12.1f %10.1f %12.2f%n", r.style(), r.points(),
-                    r.played(), r.injuries(), r.fatigue(), r.condition(), r.spentPounds()));
+            out.append(String.format(Locale.ROOT, "%-9s %6d %6d %9d %12.1f %10.1f %12.2f %6d  %s%n", r.style(),
+                    r.points(), r.played(), r.injuries(), r.fatigue(), r.condition(), r.spentPounds(), r.weeksAway(),
+                    r.tries()));
         }
         Path file = Path.of("target", "training-balance.txt");
         Files.createDirectories(file.getParent());
