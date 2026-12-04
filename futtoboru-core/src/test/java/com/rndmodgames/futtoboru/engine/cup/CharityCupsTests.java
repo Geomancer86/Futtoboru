@@ -186,7 +186,9 @@ class CharityCupsTests extends BaseTest {
         List<Match> ties = new ArrayList<>();
         for (Club c : world.clubs) {
             for (Match m : c.getScheduledMatches()) {
-                if (edition.getId().equals(m.getCompetitionEditionId()) && !ties.contains(m)) {
+                // a later round is held by every entrant until its clubs are known (as in the FA Cup)
+                if (edition.getId().equals(m.getCompetitionEditionId()) && m.getRound() != null && m.getRound() == 1
+                        && !ties.contains(m)) {
                     ties.add(m);
                 }
             }
@@ -237,6 +239,9 @@ class CharityCupsTests extends BaseTest {
         for (Club c : world.clubs) {
             Set<LocalDate> days = new HashSet<>();
             for (Match m : c.getScheduledMatches()) {
+                if (m.getHomeClubId() == null || m.getAwayClubId() == null) {
+                    continue; // a later round held until its clubs are known
+                }
                 assertTrue(days.add(m.getMatchDateTime().toLocalDate()), c.getName() + " twice on " + m.getMatchDateTime());
             }
         }
@@ -269,7 +274,7 @@ class CharityCupsTests extends BaseTest {
         Match tie = null;
         for (Club c : world.clubs) {
             for (Match m : c.getScheduledMatches()) {
-                if (m.getCharity() != null && tie == null) {
+                if (m.getCharity() != null && m.getHomeClubId() != null && m.getAwayClubId() != null && tie == null) {
                     tie = m;
                 }
             }
