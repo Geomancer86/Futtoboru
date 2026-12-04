@@ -1,0 +1,448 @@
+[
+ {
+  "kind": "event",
+  "id": "press-1888-r442-northumberland-senior-cup-final",
+  "field": "announced",
+  "old": "1888-01-01",
+  "new": "1888-03-24",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1888-r442-northumberland-senior-cup-final",
+  "field": "effective",
+  "old": "1888-01-01",
+  "new": "1888-03-24",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1888-r442-northumberland-senior-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1888-r442-northumberland-senior-cup-final",
+  "field": "notes",
+  "old": "Northumberland Senior Cup final 1888: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1888, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+  "new": "Northumberland Senior Cup final 1888: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1888, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season is 1887-88 (list row '1888'). nufc.com page prints '1888 24.03 Ncle West End 6 Shankhouse BW 3 (?)': West End beat Shankhouse Black Watch 6-3 on 24 March 1888; venue not printed; the page marks the line with '(?)'. Runner-up [shankhouse].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1888-r442-northumberland-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+   "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-northumberland-senior-cup-final",
+  "field": "announced",
+  "old": "1889-01-01",
+  "new": "1889-04-13",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-northumberland-senior-cup-final",
+  "field": "effective",
+  "old": "1889-01-01",
+  "new": "1889-04-13",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-northumberland-senior-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-northumberland-senior-cup-final",
+  "field": "notes",
+  "old": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+  "new": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1888-89. nufc.com page prints three East End v Elswick Rangers lines: 23 March 1889 0-0; 6 April 1889 East End 1 Elswick 2 marked 'void'; 13 April 1889 East End 3 Elswick Rangers 2 ('(?)'). Venue not printed. Runner-up [elswick-rangers]. The page does not say which line is the final; the winner row (bold) is the 13 April game, the last of the three.",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-northumberland-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+   "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-northumberland-senior-cup-final",
+  "field": "announced",
+  "old": "1890-01-01",
+  "new": "1890-04-19",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-northumberland-senior-cup-final",
+  "field": "effective",
+  "old": "1890-01-01",
+  "new": "1890-04-19",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-northumberland-senior-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-northumberland-senior-cup-final",
+  "field": "notes",
+  "old": "Northumberland Senior Cup final 1890: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1890, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+  "new": "Northumberland Senior Cup final 1890: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1890, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1889-90. nufc.com page prints '1890 29.03 Ncle West End 3 Rendel 3' and '1890 19.04 Ncle West End 5 Rendel 0': West End beat Rendel 5-0 in the replay on 19 April 1890 (first game 3-3 on 29 March); '(?)' marks; venue not printed. Runner-up [rendel].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-northumberland-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+   "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-northumberland-senior-cup-final",
+  "field": "announced",
+  "old": "1891-01-01",
+  "new": "1891-02-14",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-northumberland-senior-cup-final",
+  "field": "effective",
+  "old": "1891-01-01",
+  "new": "1891-02-14",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-northumberland-senior-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-northumberland-senior-cup-final",
+  "field": "notes",
+  "old": "Northumberland Senior Cup final 1891: Shankhouse Black Watch won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Shankhouse Black Watch [shankhouse]. The Wikipedia table lists the single year 1891, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+  "new": "Northumberland Senior Cup final 1891: Shankhouse Black Watch won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Shankhouse Black Watch [shankhouse]. The Wikipedia table lists the single year 1891, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1890-91. nufc.com page prints Shankhouse BW 0 Rendel 0 and Shankhouse BW 2 Rendel 2 (both undated) then '1891 14.02 Shankhouse BW 5 Rendel 0': Shankhouse Black Watch beat Rendel 5-0 on 14 February 1891 (third game); venue not printed. Runner-up [rendel]. Not a conflict but a warning: Wikipedia 'Elswick Rangers F.C.' says East End beat Elswick 10-2 in the 1890-91 cup (Morpeth Herald 31 Jan 1891, a report date); that is an earlier round.",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-northumberland-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+   "https://www.nufc.com/html/2013-14html/senior-cup-history.html",
+   "https://en.wikipedia.org/wiki/Elswick_Rangers_F.C."
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-northumberland-senior-cup-final",
+  "field": "announced",
+  "old": "1892-01-01",
+  "new": "1892-03-01",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-northumberland-senior-cup-final",
+  "field": "effective",
+  "old": "1892-01-01",
+  "new": "1892-03-01",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-northumberland-senior-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "month",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-northumberland-senior-cup-final",
+  "field": "notes",
+  "old": "Northumberland Senior Cup final 1892: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1892, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+  "new": "Northumberland Senior Cup final 1892: Newcastle West End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle West End [newcastle-west-end]. The Wikipedia table lists the single year 1892, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1891-92. nufc.com page prints '1892 ??.03 Ncle West End 2 Rendel 1': West End beat Rendel 2-1 in March 1892; the day is not printed (1 March is a month marker only). Venue not printed. Runner-up [rendel].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-northumberland-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+   "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-durham-challenge-cup-final",
+  "field": "notes",
+  "old": "Durham Challenge Cup final 1888-89: Sunderland Albion won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Sunderland Albion [sunderland-albion].",
+  "new": "Durham Challenge Cup final 1888-89: Sunderland Albion won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1889 only as a year marker for the 1888-89 season). Clubs: Sunderland Albion [sunderland-albion]. R-461: Durham Challenge Cup 1888-89: Sunderland Albion beat Birtley 3-0 in the final at Bishop Auckland, three second-half goals; a first attempt was abandoned with Albion 2-1 up (Wikipedia 'Sunderland Albion F.C.', citing Newcastle Journal 15 April 1889, a report date, not printed as the match date). The nonleaguematters forum list gives the same 3-0 v Birtley, no date. Date not printed: not set. Runner-up [birtley].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1889-r442-durham-challenge-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+   "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.",
+   "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-durham-challenge-cup-final",
+  "field": "notes",
+  "old": "Durham Challenge Cup final 1889-90: Sunderland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Sunderland [sunderland].",
+  "new": "Durham Challenge Cup final 1889-90: Sunderland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Sunderland [sunderland]. R-461: Durham Challenge Cup 1889-90: Sunderland beat Darlington 2-0, at Stockton (nonleaguematters forum list, posts by 'Karb' 30 Oct 2022 and 'G.F.H.' 12 Sep 2026; no source cited, no date). Unverified. Runner-up [darlington].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-durham-challenge-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+   "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-durham-challenge-cup-final",
+  "field": "announced",
+  "old": "1891-01-01",
+  "new": "1891-03-14",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-durham-challenge-cup-final",
+  "field": "effective",
+  "old": "1891-01-01",
+  "new": "1891-03-14",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-durham-challenge-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-durham-challenge-cup-final",
+  "field": "notes",
+  "old": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington].",
+  "new": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1890-91: Darlington beat Bishop Auckland 8-1, 14 March 1891 (nonleaguematters forum list, post by 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1891-r442-durham-challenge-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+   "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-durham-challenge-cup-final",
+  "field": "announced",
+  "old": "1892-01-01",
+  "new": "1892-03-12",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-durham-challenge-cup-final",
+  "field": "effective",
+  "old": "1892-01-01",
+  "new": "1892-03-12",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-durham-challenge-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-durham-challenge-cup-final",
+  "field": "notes",
+  "old": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland].",
+  "new": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland]. R-461: Durham Challenge Cup 1891-92: Bishop Auckland beat Darlington 2-1, 12 March 1892 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [darlington].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1892-r442-durham-challenge-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+   "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-durham-challenge-cup-final",
+  "field": "announced",
+  "old": "1893-01-01",
+  "new": "1893-04-15",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-durham-challenge-cup-final",
+  "field": "effective",
+  "old": "1893-01-01",
+  "new": "1893-04-15",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-durham-challenge-cup-final",
+  "field": "dateCertainty",
+  "old": "year",
+  "new": "day",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-durham-challenge-cup-final",
+  "field": "notes",
+  "old": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington].",
+  "new": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1892-93: Darlington beat Bishop Auckland 2-1, 15 April 1893 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026, whose row label reads '1882-93', a typo for 1892-93; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-durham-challenge-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+   "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-derbyshire-senior-cup-final",
+  "field": "notes",
+  "old": "Derbyshire Senior Cup final 1889-90: Derby Midland beat Long Eaton Rangers, 3-1 (Derby Midland). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Derby Midland [derby-midland]; Long Eaton Rangers [long-eaton-rangers].",
+  "new": "Derbyshire Senior Cup final 1889-90: Derby Midland beat Long Eaton Rangers, 3-1 (Derby Midland). Crowd not printed. Match date not printed (the staged date is 1 January 1890 only as a year marker for the 1889-90 season). Clubs: Derby Midland [derby-midland]; Long Eaton Rangers [long-eaton-rangers]. R-461: Venue: the Matlock Bridge Cricket Ground, Derby ('The game was played at the Matlock Bridge Cricket Ground', Wikipedia 'Derby Midland F.C.'). The article cites 'Derby Challenge Cup - the final tie', Evening Telegraph 31 March 1890 (a report date, not printed as the match date): date not set.",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1890-r442-derbyshire-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup",
+   "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+  ],
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-nottinghamshire-senior-cup-final",
+  "field": "notes",
+  "old": "Nottinghamshire Senior Cup final 1892-93: Greenhalgh's beat Notts Olympic, 2-1 (Greenhalgh's). Venue as printed: Hucknall. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Greenhalgh's [greenhalghs]; Notts Olympic [notts-olympic]. Winner staged as `greenhalghs` (see 1891-92).",
+  "new": "Nottinghamshire Senior Cup final 1892-93: Greenhalgh's beat Notts Olympic, 2-1 (Greenhalgh's). Venue as printed: Hucknall. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Greenhalgh's [greenhalghs]; Notts Olympic [notts-olympic]. Winner staged as `greenhalghs` (see 1891-92). R-461: Wikipedia 'Notts Olympic F.C.': the final was 'played off on a neutral ground at Hucknall' (cites Mansfield Reporter 31 March 1893, a report date, not the match date): date not set.",
+  "applied": false
+ },
+ {
+  "kind": "event",
+  "id": "press-1893-r442-nottinghamshire-senior-cup-final",
+  "field": "sources",
+  "old": [
+   "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+  ],
+  "new": [
+   "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup",
+   "https://en.wikipedia.org/wiki/Notts_Olympic_F.C."
+  ],
+  "applied": false
+ }
+]
