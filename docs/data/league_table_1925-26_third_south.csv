@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1925-26,1,reading,42,23,11,8,77,52,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,2,plymouth-argyle,42,24,8,10,107,67,56,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,3,millwall-athletic,42,21,11,10,73,39,53,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,4,bristol-city,42,21,9,12,72,51,51,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,5,brighton-and-hove-albion,42,19,9,14,84,73,47,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,6,swindon-town,42,20,6,16,69,64,46,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,7,luton-town,42,18,7,17,80,75,43,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,8,afc-bournemouth,42,17,9,16,75,91,43,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,9,aberdare-athletic,42,17,8,17,74,66,42,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,10,new-brompton,42,17,8,17,53,49,42,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,11,southend-united,42,19,4,19,78,73,42,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,12,northampton-town,42,17,7,18,82,80,41,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,13,crystal-palace,42,19,3,20,75,79,41,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,14,merthyr-town,42,14,11,17,69,75,39,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,15,watford,42,15,9,18,73,89,39,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,16,norwich-city,42,15,9,18,58,73,39,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,17,newport-county,42,14,10,18,64,74,38,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,18,brentford,42,16,6,20,69,94,38,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,19,bristol-rovers,42,15,6,21,66,69,36,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,20,exeter-city,42,15,5,22,72,70,35,,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,21,charlton-athletic,42,11,13,18,48,68,35,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League
+1925-26,22,queens-park-rangers,42,6,9,27,37,84,21,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League

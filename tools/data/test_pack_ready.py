@@ -17,9 +17,9 @@ NEW = ["1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
 
 
 def test_seasons_cover_1889_to_1915():
-    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1924-25" and len(pack_ready.SEASONS) == 36  # R-563: Pack D
+    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1938-39" and len(pack_ready.SEASONS) == 50  # R-563: Pack D, R-574: Pack E
     assert pack_ready.SEASONS[15:17] == ["1904-05", "1905-06"] and pack_ready.SEASONS[25] == "1914-15"
-    assert len(set(pack_ready.SEASONS)) == 36
+    assert len(set(pack_ready.SEASONS)) == 50
     for a, b in zip(pack_ready.SEASONS, pack_ready.SEASONS[1:]):  # consecutive seasons, e.g. 1899-1900 then 1900-01
         assert int(b[:4]) == int(a[:4]) + 1
     assert pack_ready.SEASONS[8] == "1897-98" and pack_ready.SEASONS[9:11] == ["1898-99", "1899-1900"]
@@ -761,7 +761,7 @@ def test_r551_decided_conflicts_are_in_the_files():
 
 # ---- R-563 ----
 def test_r563_seasons_run_to_1924_25_and_the_war_seasons_are_marked():
-    assert pack_ready.SEASONS[-1] == "1924-25" and pack_ready.SEASONS[-11:-6] == ["1914-15", "1915-16", "1916-17", "1917-18", "1918-19"]
+    assert "1924-25" in pack_ready.SEASONS and pack_ready.SEASONS[25:30] == ["1914-15", "1915-16", "1916-17", "1917-18", "1918-19"]  # R-574: Pack E extends the list
     assert pack_ready.WARTIME == ["1915-16", "1916-17", "1917-18", "1918-19"]
 
 

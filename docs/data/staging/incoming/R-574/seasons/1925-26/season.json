@@ -1,0 +1,298 @@
+{
+  "id": "1925-26",
+  "name": "1925-26 Season",
+  "description": "Staged pack for the 1925-26 season, the first under the two-defender offside law: First Division (22 clubs), Second Division (22), Third Division North (22) and Third Division South (22), two clubs relegated from the First, two promoted from the Second, two relegated from the Second to the Third North, the Third champions promoted and the bottom two of each Third Division re-elected (start state stays 1888-89).",
+  "start": "1925-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League",
+    "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1925-26",
+      "competition": "football-league",
+      "name": "1925-26 Football League First Division",
+      "participants": [
+        "huddersfield-town",
+        "royal-arsenal",
+        "sunderland",
+        "bury",
+        "sheffield-united",
+        "aston-villa",
+        "liverpool",
+        "bolton-wanderers",
+        "newton-heath",
+        "newcastle-united",
+        "everton",
+        "blackburn-rovers",
+        "west-bromwich-albion",
+        "small-heath",
+        "tottenham-hotspur",
+        "cardiff-city",
+        "leicester-fosse",
+        "west-ham-united",
+        "leeds-united",
+        "burnley",
+        "ardwick",
+        "notts-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1925-26_first.csv; results in docs/data/results_1925-26_first.csv, dated for the 156 games printed on four club season pages). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united` (formed 1925 from County and Town). Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1925-26",
+      "competition": "football-league-second",
+      "name": "1925-26 Football League Second Division",
+      "participants": [
+        "sheffield-wednesday",
+        "derby-county",
+        "chelsea",
+        "wolverhampton-wanderers",
+        "swansea-town",
+        "blackpool",
+        "oldham-athletic",
+        "burslem-port-vale",
+        "south-shields",
+        "middlesbrough",
+        "portsmouth",
+        "preston-north-end",
+        "hull-city",
+        "southampton",
+        "darlington",
+        "bradford-city",
+        "nottingham-forest",
+        "barnsley",
+        "fulham",
+        "clapton-orient",
+        "stoke",
+        "stockport-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1925-26_second.csv; results in docs/data/results_1925-26_second.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united` (formed 1925 from County and Town). Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-north-1925-26",
+      "competition": "football-league-third-north",
+      "name": "1925-26 Football League Third Division North",
+      "participants": [
+        "grimsby-town",
+        "bradford-park-avenue",
+        "rochdale",
+        "chesterfield-fc",
+        "halifax-town",
+        "hartlepools-united",
+        "tranmere-rovers",
+        "nelson",
+        "ashington",
+        "doncaster-rovers",
+        "crewe-alexandra",
+        "new-brighton",
+        "durham-city",
+        "rotherham-united",
+        "lincoln-city",
+        "coventry-city",
+        "wigan-borough",
+        "accrington-stanley",
+        "wrexham",
+        "southport-central",
+        "walsall",
+        "barrow"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1925-26_third_north.csv; results in docs/data/results_1925-26_third_north.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united` (formed 1925 from County and Town). Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-third-south-1925-26",
+      "competition": "football-league-third-south",
+      "name": "1925-26 Football League Third Division South",
+      "participants": [
+        "reading",
+        "plymouth-argyle",
+        "millwall-athletic",
+        "bristol-city",
+        "brighton-and-hove-albion",
+        "swindon-town",
+        "luton-town",
+        "afc-bournemouth",
+        "aberdare-athletic",
+        "new-brompton",
+        "southend-united",
+        "northampton-town",
+        "crystal-palace",
+        "merthyr-town",
+        "watford",
+        "norwich-city",
+        "newport-county",
+        "brentford",
+        "bristol-rovers",
+        "exeter-city",
+        "charlton-athletic",
+        "queens-park-rangers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+      ],
+      "notes": "22 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1925-26_third_south.csv; results in docs/data/results_1925-26_third_south.csv, undated). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`, Birmingham `small-heath`, Leicester City `leicester-fosse`, Gillingham `new-brompton`, Port Vale `burslem-port-vale`, Southport `southport-central`, Chesterfield `chesterfield-fc`, Bournemouth & Boscombe Athletic `afc-bournemouth`, Millwall `millwall-athletic`, Rotherham United `rotherham-united` (formed 1925 from County and Town). Who sat in the division and how: history.json."
+    },
+    {
+      "id": "fa-cup-1925-26",
+      "competition": "fa-cup",
+      "name": "1925-26 FA Cup",
+      "participants": [
+        "aberdare-athletic",
+        "accrington-stanley",
+        "afc-bournemouth",
+        "ardwick",
+        "aston-villa",
+        "blackburn-rovers",
+        "blackpool",
+        "bolton-wanderers",
+        "boston-town",
+        "bradford-city",
+        "bristol-city",
+        "burnley",
+        "burslem-port-vale",
+        "bury",
+        "cardiff-city",
+        "charlton-athletic",
+        "chelsea",
+        "chesterfield-fc",
+        "chilton-colliery-recreation",
+        "clapton",
+        "clapton-orient",
+        "corinthians",
+        "crystal-palace",
+        "derby-county",
+        "everton",
+        "fulham",
+        "grimsby-town",
+        "huddersfield-town",
+        "hull-city",
+        "leeds-united",
+        "leicester-fosse",
+        "liverpool",
+        "middlesbrough",
+        "millwall-athletic",
+        "new-brighton",
+        "newcastle-united",
+        "newton-heath",
+        "northampton-town",
+        "nottingham-forest",
+        "notts-county",
+        "oldham-athletic",
+        "plymouth-argyle",
+        "portsmouth",
+        "preston-north-end",
+        "reading",
+        "rotherham-united",
+        "royal-arsenal",
+        "sheffield-united",
+        "sheffield-wednesday",
+        "small-heath",
+        "south-shields",
+        "southampton",
+        "southend-united",
+        "southport-central",
+        "stockport-county",
+        "stoke",
+        "sunderland",
+        "swansea-town",
+        "swindon-town",
+        "tottenham-hotspur",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "wigan-borough",
+        "wolverhampton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 45,
+          "confidence": "medium",
+          "notes": "1925-26 is the first season of the modern numbering (the old fifth and sixth qualifying rounds became rounds 1 and 2 proper, the old first round proper became the third). The 64 clubs of round 3 proper were 19 winners of round 2 and 45 entering there: 22 First Division clubs, 18 Second Division clubs, Millwall, Bristol City, Crystal Palace and Plymouth Argyle (Third Division South byes as printed) and Corinthian. Four Second Division clubs (Barnsley, Darlington, Oldham Athletic, Swansea Town) and 40 Third Division clubs entered at round 1 proper (76 clubs: those 44 League clubs, the 25 winners of the fourth qualifying round and seven non-league byes as printed). The exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+        ],
+        "notes": "Round 1 proper Sat 28 November 1925 (76 clubs, 38 ties; a few ties on 1-3 December), R2 12 December, R3 (64 clubs, `properClubs`) 9 January 1926, R4 30 January, R5 20 February, R6 (quarter-finals) 6 March, SF 27 March, F 24 April 1926. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3, 17, 31 Oct and 14 Nov 1925."
+      },
+      "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the 12 clubs that went out in rounds 1 and 2 only are in docs/data/facup_1925-26.csv."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "08-29",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Saturday 29 August 1925 and the last on Saturday 1 May 1926."
+      },
+      "closes": {
+        "onOrBefore": "05-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League",
+        "notes": "The Wikipedia League page prints no season dates; the club season pages read for the dates (Manchester City, Manchester United, Aston Villa, Arsenal) show the first matches on Saturday 29 August 1925 and the last on Saturday 1 May 1926."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+      ],
+      "notes": "R-574: four divisions on one calendar; midweek stays the 1888-89 Wednesday (midweek games on the club pages fall on Mon, Tue, Wed, Thu and Fri around Christmas, Easter and the cup rounds)."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+          "notes": "Extra preliminary round Saturday 5 September 1925 (Wikipedia calendar)."
+        },
+        "firstDraw": {
+          "onOrAfter": "11-23",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The Monday before round 1 proper (23 November 1925) is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-24",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+          "notes": "Bolton Wanderers 1-0 Manchester City, Wembley Stadium, London, Sat 24 April 1926, attendance 91,447 as printed, David Jack 76', referee I. Baker. Semi-finals Sat 27 March 1926: Manchester City 3-0 Manchester United at Bramall Lane, Sheffield; Bolton Wanderers 3-0 Swansea Town at White Hart Lane, London."
+        },
+        "properFrom": "11-28",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup"
+        ],
+        "notes": "R-574: modern numbering from this season: round 1 proper Sat 28 Nov 1925 (76 clubs), R2 12 Dec, R3 9 Jan 1926 (First and Second Division clubs and others enter), R4 30 Jan, R5 20 Feb, R6 6 Mar, SF 27 Mar, F 24 Apr 1926; qualifying rounds from 5 Sep to 14 Nov 1925. The gap between R2 and R3 is four weeks, not the 14 days of `daysBetweenRounds`."
+      }
+    ],
+    "notes": "R-567: league dates from the Wikipedia League page and four club season pages; cup dates from the Wikipedia FA Cup page."
+  }
+}
