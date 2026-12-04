@@ -79938,9 +79938,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
-      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
-    "notes": "R-579: table-only record: Lancaster Town as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+    "notes": "R-579: table-only record: Lancaster Town as printed in the 1928-29 and 1929-30 FA Cup page (docs/data/facup_1928-29.csv, docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Lancaster Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The 1930-31 page links the name to the Lancaster City F.C. article (not read)."
   },
   {
     "id": "horwich-rmi",
@@ -79958,9 +79960,11 @@
     "fullName": "Guildford City",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
-    "notes": "R-579: table-only record: Guildford City as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+    "notes": "R-579: table-only record: Guildford City as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Guildford City as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `guildford` is the Southern League Division Two side of 1895-96; no page read ties it to this one."
   },
   {
     "id": "yeovil-and-petters-united",
@@ -79968,9 +79972,10 @@
     "fullName": "Yeovil & Petter's United",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
-    "notes": "R-579: table-only record: Yeovil & Petter's United as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+    "notes": "R-579: table-only record: Yeovil & Petter's United as printed in the 1928-29 FA Cup page (docs/data/facup_1928-29.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Yeovil & Petter's United as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   },
   {
     "id": "newark-town",
@@ -79978,9 +79983,11 @@
     "fullName": "Newark Town",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
-    "notes": "R-579: table-only record: Newark Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+    "notes": "R-579: table-only record: Newark Town as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Newark Town as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   },
   {
     "id": "margate",
@@ -80008,9 +80015,10 @@
     "fullName": "Manchester Central",
     "country": "england",
     "sources": [
-      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
     ],
-    "notes": "R-579: table-only record: Manchester Central as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+    "notes": "R-579: table-only record: Manchester Central as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year. R-581: table-only record: Manchester Central as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   },
   {
     "id": "barry-1929",
@@ -80041,5 +80049,96 @@
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_FA_Cup"
     ],
     "notes": "R-579: table-only record: Caernarfon Athletic as printed in the 1929-30 FA Cup page (docs/data/facup_1929-30.csv). No club article read; nothing else stated; the id is new because no page read ties an existing same-name record to this club and year."
+  },
+  {
+    "id": "burton-town",
+    "name": "Burton Town",
+    "fullName": "Burton Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Burton Town as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "hayes",
+    "name": "Hayes",
+    "fullName": "Hayes",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Hayes as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "jarrow-fc",
+    "name": "Jarrow",
+    "fullName": "Jarrow",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Jarrow as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `jarrow` is the 1890s side of the 1895-97 qualifying pages; no page read ties it to this one."
+  },
+  {
+    "id": "metropolitan-police",
+    "name": "Metropolitan Police",
+    "fullName": "Metropolitan Police",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Metropolitan Police as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "taunton-town",
+    "name": "Taunton Town",
+    "fullName": "Taunton Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Taunton Town as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "tunbridge-wells-rangers-fc",
+    "name": "Tunbridge Wells Rangers",
+    "fullName": "Tunbridge Wells Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Tunbridge Wells Rangers as printed on the FA Cup pages (1930-31; 1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `tunbridge-wells-rangers` is the Southern League side of 1906-08; no page read ties it to this one."
+  },
+  {
+    "id": "walthamstow-avenue",
+    "name": "Walthamstow Avenue",
+    "fullName": "Walthamstow Avenue",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Walthamstow Avenue as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "wombwell",
+    "name": "Wombwell",
+    "fullName": "Wombwell",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Wombwell as printed on the FA Cup page (1930-31 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era). The staged `wombwell-town` is the 2018 club; no page read ties it to this one."
+  },
+  {
+    "id": "yorkshire-amateur",
+    "name": "Yorkshire Amateur",
+    "fullName": "Yorkshire Amateur",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "R-581: table-only record: Yorkshire Amateur as printed on the FA Cup page (1931-32 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
   }
 ]

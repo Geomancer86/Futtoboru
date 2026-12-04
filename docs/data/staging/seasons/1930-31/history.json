@@ -1,0 +1,213 @@
+[
+  {
+    "id": "history-league-table-1930-31-first",
+    "kind": "other",
+    "date": "1931",
+    "clubs": [
+      "royal-arsenal",
+      "aston-villa",
+      "sheffield-wednesday",
+      "portsmouth",
+      "huddersfield-town",
+      "derby-county",
+      "middlesbrough",
+      "ardwick",
+      "liverpool",
+      "blackburn-rovers",
+      "sunderland",
+      "chelsea",
+      "grimsby-town",
+      "bolton-wanderers",
+      "sheffield-united",
+      "leicester-fosse",
+      "newcastle-united",
+      "west-ham-united",
+      "small-heath",
+      "blackpool",
+      "leeds-united",
+      "newton-heath"
+    ],
+    "summary": "Final 1930-31 First Division table (position, club, points): 1 royal-arsenal 66; 2 aston-villa 59; 3 sheffield-wednesday 52; 4 portsmouth 49; 5 huddersfield-town 48; 6 derby-county 46; 7 middlesbrough 46; 8 ardwick 46; 9 liverpool 42; 10 blackburn-rovers 42; 11 sunderland 41; 12 chelsea 40; 13 grimsby-town 39; 14 bolton-wanderers 39; 15 sheffield-united 38; 16 leicester-fosse 38; 17 newcastle-united 36; 18 west-ham-united 36; 19 small-heath 36; 20 blackpool 32; 21 leeds-united 31; 22 newton-heath 22.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1930-31_first.csv."
+  },
+  {
+    "id": "history-league-table-1930-31-second",
+    "kind": "other",
+    "date": "1931",
+    "clubs": [
+      "everton",
+      "west-bromwich-albion",
+      "tottenham-hotspur",
+      "wolverhampton-wanderers",
+      "burslem-port-vale",
+      "bradford-park-avenue",
+      "preston-north-end",
+      "burnley",
+      "southampton",
+      "bradford-city",
+      "stoke",
+      "oldham-athletic",
+      "bury",
+      "millwall-athletic",
+      "charlton-athletic",
+      "bristol-city",
+      "nottingham-forest",
+      "plymouth-argyle",
+      "barnsley",
+      "swansea-town",
+      "reading",
+      "cardiff-city"
+    ],
+    "summary": "Final 1930-31 Second Division table (position, club, points): 1 everton 61; 2 west-bromwich-albion 54; 3 tottenham-hotspur 51; 4 wolverhampton-wanderers 47; 5 burslem-port-vale 47; 6 bradford-park-avenue 46; 7 preston-north-end 45; 8 burnley 45; 9 southampton 44; 10 bradford-city 44; 11 stoke 44; 12 oldham-athletic 42; 13 bury 41; 14 millwall-athletic 39; 15 charlton-athletic 39; 16 bristol-city 38; 17 nottingham-forest 37; 18 plymouth-argyle 36; 19 barnsley 35; 20 swansea-town 34; 21 reading 30; 22 cardiff-city 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1930-31_second.csv."
+  },
+  {
+    "id": "history-league-table-1930-31-third-north",
+    "kind": "other",
+    "date": "1931",
+    "clubs": [
+      "chesterfield-fc",
+      "lincoln-city",
+      "wrexham",
+      "tranmere-rovers",
+      "southport-central",
+      "hull-city",
+      "stockport-county",
+      "carlisle-united",
+      "south-shields",
+      "wigan-borough",
+      "darlington",
+      "york-city",
+      "accrington-stanley",
+      "rotherham-united",
+      "doncaster-rovers",
+      "barrow",
+      "halifax-town",
+      "crewe-alexandra",
+      "new-brighton",
+      "hartlepools-united",
+      "rochdale",
+      "nelson"
+    ],
+    "summary": "Final 1930-31 Third Division North table (position, club, points): 1 chesterfield-fc 58; 2 lincoln-city 57; 3 wrexham 54; 4 tranmere-rovers 54; 5 southport-central 53; 6 hull-city 50; 7 stockport-county 49; 8 carlisle-united 45; 9 south-shields 45; 10 wigan-borough 43; 11 darlington 42; 12 york-city 42; 13 accrington-stanley 39; 14 rotherham-united 38; 15 doncaster-rovers 37; 16 barrow 37; 17 halifax-town 35; 18 crewe-alexandra 34; 19 new-brighton 33; 20 hartlepools-united 30; 21 rochdale 30; 22 nelson 19.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1930-31_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1930-31-third-south",
+    "kind": "other",
+    "date": "1931",
+    "clubs": [
+      "notts-county",
+      "crystal-palace",
+      "brentford",
+      "brighton-and-hove-albion",
+      "southend-united",
+      "northampton-town",
+      "luton-town",
+      "queens-park-rangers",
+      "fulham",
+      "afc-bournemouth",
+      "torquay-united",
+      "swindon-town",
+      "exeter-city",
+      "coventry-city",
+      "bristol-rovers",
+      "new-brompton",
+      "walsall",
+      "watford",
+      "clapton-orient",
+      "thames-afc",
+      "newport-county",
+      "norwich-city"
+    ],
+    "summary": "Final 1930-31 Third Division South table (position, club, points): 1 notts-county 59; 2 crystal-palace 51; 3 brentford 50; 4 brighton-and-hove-albion 49; 5 southend-united 49; 6 northampton-town 48; 7 luton-town 46; 8 queens-park-rangers 43; 9 fulham 43; 10 afc-bournemouth 43; 11 torquay-united 43; 12 swindon-town 42; 13 exeter-city 42; 14 coventry-city 41; 15 bristol-rovers 40; 16 new-brompton 38; 17 walsall 37; 18 watford 35; 19 clapton-orient 35; 20 thames-afc 34; 21 newport-county 28; 22 norwich-city 28.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1930-31_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1930-31",
+    "kind": "other",
+    "date": "1931-04-25",
+    "clubs": [
+      "west-bromwich-albion",
+      "small-heath"
+    ],
+    "summary": "1930-31 FA Cup final: West Bromwich Albion 2-1 Birmingham, Wembley Stadium, London, Sat 25 April 1931, attendance 92,406 as printed; W. G. Richardson 25' and 58' for West Bromwich Albion, Bradford 57' for Birmingham; referee Arthur H. Kingscott. Semi-finals: Birmingham 2-0 Sunderland (14 March 1931, Elland Road, Leeds, 43,570); West Bromwich Albion 1-0 Everton (14 March, Old Trafford, 75,000).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1930-31.csv (139 rows: round 1 proper 34 ties, 68 clubs; 3 rounds with second replays)."
+  },
+  {
+    "id": "history-promotion-relegation-1931",
+    "kind": "other",
+    "date": "1931",
+    "clubs": [
+      "newton-heath",
+      "leeds-united",
+      "everton",
+      "west-bromwich-albion",
+      "reading",
+      "cardiff-city",
+      "chesterfield-fc",
+      "notts-county"
+    ],
+    "summary": "End of 1930-31 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Leeds United, Manchester United); Second Division champions Everton and second West Bromwich Albion promoted, 21st Reading and 22nd Cardiff City relegated; Third Division North champions Chesterfield and Third Division South champions Notts County promoted; Walsall (South, 17th) transferred to the Third Division North.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1931-third-north",
+    "kind": "re-election",
+    "date": "1931",
+    "clubs": [
+      "rochdale",
+      "nelson",
+      "chester"
+    ],
+    "summary": "1931 re-election, Third Division North, bottom two of 1930-31 (City Ground list): Rochdale (21st, second election) Pass; Nelson (22nd, second election) Fail, replaced by Chester. Nelson's page prints that the club was voted out after a second vote following a tie and that its last League game was a 4-0 defeat to Hull City on 2 May 1931; no vote counts printed. Nelson moved to the Lancashire Combination (the page prints the club ceasing activities on 4 August 1936).",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League",
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. Chester's and Mansfield Town's elections are staged as events (league-1931-new-member-chester, league-1931-new-member-mansfield-town)."
+  },
+  {
+    "id": "history-agm-1931-third-south",
+    "kind": "re-election",
+    "date": "1931",
+    "clubs": [
+      "newport-county",
+      "norwich-city",
+      "mansfield-town"
+    ],
+    "summary": "1931 re-election, Third Division South, bottom two of 1930-31 (City Ground list): Newport County (21st, second election) Fail, replaced by Mansfield Town; Norwich City (22nd, first election) Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]

@@ -1187,3 +1187,4 @@
 - 2026-12-04 · MERGE (research) · R-577 @ 84c944d9 · Pack E 1926-28 (ARS v WHU decided 2-2 by dailyafc; validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-581 Pack E 1930-32.
 - 2026-12-04 · MERGE (research) · R-579 @ 70351d16 · Pack E 1928-30 (exceptions union; 4 duplicate cup clubs repointed; validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-580 @ f7cfd9d9 · 259 men 1925-26, 60/88 clubs ≥ 11 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-582 1925-26 short clubs, R-583 Pack E 1932-34.
+- 2026-12-04 · MERGE (research) · R-581 @ 24b422dc · Pack E 1930-32 (exceptions union; validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-584 FA Cup non-league ids 1926-34.
