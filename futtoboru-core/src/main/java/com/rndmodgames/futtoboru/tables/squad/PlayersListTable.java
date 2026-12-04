@@ -42,6 +42,9 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 public class PlayersListTable extends VisTable {
 
     /** An attribute column: its sort column, heading key, tooltip name and change-calculator name. */
+    /** name prefix of a row's compare button (the tests find it by it) */
+    public static final String COMPARE_ROW = "squad_compare_";
+
     private record Attribute(Column column, String key, String tip, String change, Function<Player, Float> value) {
     }
 
@@ -172,6 +175,7 @@ public class PlayersListTable extends VisTable {
                 nameCell.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).padLeft(UiTheme.space("xs"));
             }
             nameCell.add(noteMark(player)).padLeft(UiTheme.space("xs"));
+            nameCell.add(compareButton(player)).padLeft(UiTheme.space("xs")); // CMP-UI-01
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
             this.add(new VisLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
@@ -190,6 +194,23 @@ public class PlayersListTable extends VisTable {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
         }
+    }
+
+    /** CMP-UI-01: the small "vs" on a row opens "compare with..." for that man */
+    private com.kotcrab.vis.ui.widget.VisTextButton compareButton(Player man) {
+        com.kotcrab.vis.ui.widget.VisTextButton b = new com.kotcrab.vis.ui.widget.VisTextButton(
+                LanguageModLoader.getValue("compare_row_button"));
+        b.setName(COMPARE_ROW + man.getId());
+        UiTooltips.tipText(b, LanguageModLoader.getValue("compare_row_tip"));
+        b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine().getMainMenuManager();
+                com.rndmodgames.futtoboru.tables.recruitment.CompareDialog.open(b.getStage(), game, man,
+                        menu != null ? menu.lastViewedBesides(man) : null);
+            }
+        });
+        return b;
     }
 
     /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
