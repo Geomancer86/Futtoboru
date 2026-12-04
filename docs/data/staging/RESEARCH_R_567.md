@@ -43,3 +43,11 @@ Third Division North is 22 clubs in both seasons (Doncaster Rovers and New Brigh
 1. Third Division dates from club season pages (Wikipedia pages of Darlington, Swansea, Portsmouth, Wolves, Nelson...).
 2. Pack D 1925-26 (offside law change season) and later.
 3. FA Cup qualifying rounds and replay venues.
+
+## Fold (R-567, 2026-12-04)
+- `incoming/R-567/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1923-24/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
