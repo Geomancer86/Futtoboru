@@ -970,6 +970,11 @@ public class FuttoboruGameEngine {
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // PRESS-01: Mondays, press relations drift to nothing; on the first Monday the AI secretaries make their statement
+        step("press.ai", () -> com.rndmodgames.futtoboru.engine.messages.PressRelations.aiWeekly(
+                gameInstance.getCurrentGame(),
+                com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
+                com.rndmodgames.futtoboru.engine.messages.PressRules.current()));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));

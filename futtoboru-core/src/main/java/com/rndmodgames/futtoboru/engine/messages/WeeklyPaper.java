@@ -783,16 +783,26 @@ public final class WeeklyPaper {
         List<String> lines = new ArrayList<>();
         boolean favoured = false;
         boolean needled = false;
+        Club own = game.getCurrentClub();
+        PressRelations.Stance stance = own == null ? PressRelations.Stance.PLAIN
+                : PressRelations.stance(own, paper.id(), PressRules.current());
         for (int i = 0; i < week.size() && !(favoured && needled); i++) {
             Match m = week.get(i);
             MatchFacts f = facts.get(i);
             String home = clubData(m.getHomeClubId());
             String away = clubData(m.getAwayClubId());
-            if (!favoured && (has(paper.favours(), home) || has(paper.favours(), away))) {
-                lines.add(houseLine(m, f, has(paper.favours(), home), false));
+            // PRESS-01: a paper warm to the player's club favours it, one soured against it needles it
+            boolean ownHome = own != null && own.getId() != null && own.getId().equals(m.getHomeClubId());
+            boolean ownAway = own != null && own.getId() != null && own.getId().equals(m.getAwayClubId());
+            boolean fav = has(paper.favours(), home) || has(paper.favours(), away)
+                    || ((ownHome || ownAway) && stance == PressRelations.Stance.SOFT);
+            boolean nee = has(paper.needles(), home) || has(paper.needles(), away)
+                    || ((ownHome || ownAway) && stance == PressRelations.Stance.SHARP);
+            if (!favoured && fav) {
+                addLine(lines, houseLine(m, f, has(paper.favours(), home) || ownHome, false));
                 favoured = true;
-            } else if (!needled && (has(paper.needles(), home) || has(paper.needles(), away))) {
-                lines.add(houseLine(m, f, has(paper.needles(), home), true));
+            } else if (!needled && nee) {
+                addLine(lines, houseLine(m, f, has(paper.needles(), home) || ownHome, true));
                 needled = true;
             }
         }
@@ -816,9 +826,18 @@ public final class WeeklyPaper {
                 : mine > theirs ? (needle ? paper.phrasesNeedleWin() : paper.phrasesWin())
                         : (needle ? paper.phrasesNeedleLoss() : paper.phrasesLoss());
         String phrase = paper.pick(set, Objects.hash(paper.id(), m.getId()));
+        if (phrase.isEmpty()) {
+            return null; // a paper with no house phrase for this outcome says nothing
+        }
         String result = phrase.replace("{0}", club).replace("{1}", String.valueOf(mine)).replace("{2}", other)
                 .replace("{3}", String.valueOf(theirs));
         return t("paper_house_row", result);
+    }
+
+    private static void addLine(List<String> lines, String line) {
+        if (line != null) {
+            lines.add(line);
+        }
     }
 
     private static boolean has(List<String> ids, String id) {

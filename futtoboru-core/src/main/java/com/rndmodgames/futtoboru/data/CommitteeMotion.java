@@ -19,6 +19,12 @@ public class CommitteeMotion implements Serializable {
     public static final String ADVERT = "advert";
     /** Money for a week away before a cup tie. */
     public static final String WEEK_AWAY = "week_away";
+    /** PRESS-01: a change of the admission price (a penny or two on the gate). */
+    public static final String ADMISSION = "admission_price";
+    /** PRESS-01: a rise in the trainer's wage. */
+    public static final String TRAINER_WAGE = "trainer_wage";
+    /** PRESS-01: a friendly against a famous side, the visitors' guarantee paid. */
+    public static final String FAMOUS_FRIENDLY = "famous_friendly";
     /** DIS-03: a stricter scale of fines in the club's rule book. */
     public static final String RULES_STRICTER = "rules_stricter";
     /** DIS-03: a softer scale of fines in the club's rule book. */

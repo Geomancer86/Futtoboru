@@ -145,6 +145,8 @@ public class CommitteeScreenTable extends VisTable {
 
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
         add(motionsCard(currentGame, club, c)).colspan(2).top().left().growX().pad(gap).row();
+        // PRESS-01: what the secretary tells the papers (a statement a week) and how each paper stands to the club
+        add(pressCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
         // DIS-03: the club's rule book (scale of fines, how the men take it, the two rule motions)
         add(rulesCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
         // GRD-03a: who owns the ground (landlord, rent, renewal, the choices)
@@ -204,6 +206,93 @@ public class CommitteeScreenTable extends VisTable {
                 "text.primary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).row();
         motionRow(card, currentGame, club, CommitteeMotion.RULES_STRICTER, now);
         motionRow(card, currentGame, club, CommitteeMotion.RULES_SOFTER, now);
+        return card;
+    }
+
+    /** PRESS-01: the paper the secretary is writing to (its id), null = the paper of the club's own place */
+    private String pressPaperId;
+
+    /**
+     * PRESS-01: the press card: the paper chosen (the club's own by default), how it stands to the club in words + stars
+     * with its stance, and the five statements, each with what it will do (off with its why once a week is used).
+     */
+    private VisTable pressCard(SaveGame currentGame, Club club) {
+        float indent = UiTheme.space("lg");
+        float wide = UiTheme.size("text.wrap.narrow");
+        java.time.LocalDateTime now = currentGame.getGameDate();
+        com.rndmodgames.futtoboru.engine.messages.PressRules rules = com.rndmodgames.futtoboru.engine.messages.PressRules.current();
+        com.rndmodgames.futtoboru.engine.messages.Press press = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getPress();
+        com.rndmodgames.futtoboru.engine.messages.Press.Paper own = com.rndmodgames.futtoboru.engine.messages.WeeklyPaper
+                .paperOf(currentGame, press);
+        com.rndmodgames.futtoboru.engine.messages.Press.Paper chosen = pressPaperId != null && press.byId(pressPaperId) != null
+                ? press.byId(pressPaperId) : own;
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("press_heading"), 2);
+        card.add(Cards.prose(LanguageModLoader.getValue("press_intro"), "text.secondary")).colspan(2).left().width(wide).row();
+        List<com.rndmodgames.futtoboru.engine.messages.Press.Paper> papers = press.all();
+        if (papers.size() > 1) {
+            com.kotcrab.vis.ui.widget.VisSelectBox<String> box = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+            String[] names = new String[papers.size()];
+            int selected = 0;
+            for (int i = 0; i < names.length; i++) {
+                names[i] = papers.get(i).name();
+                selected = papers.get(i).id().equals(chosen.id()) ? i : selected;
+            }
+            box.setItems(names);
+            box.setSelectedIndex(selected);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    pressPaperId = papers.get(box.getSelectedIndex()).id();
+                    updateDynamicComponents();
+                }
+            });
+            VisTable pick = new VisTable();
+            pick.add(new VisLabel(LanguageModLoader.getValue("press_paper_label"))).left().padRight(UiTheme.space("xs"));
+            pick.add(box).left();
+            card.add(pick).colspan(2).left().row();
+        }
+        int relation = com.rndmodgames.futtoboru.engine.messages.PressRelations.relation(club, chosen.id());
+        card.add(Cards.prose(chosen.name() + " - " + chosen.tagline(), "text.primary")).colspan(2).left().width(wide).row();
+        card.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.messages.PressRelations.relationKey(relation)),
+                com.rndmodgames.futtoboru.engine.messages.PressRelations.relationStars(relation),
+                String.valueOf(relation), false)).colspan(2).left().padLeft(indent).row();
+        card.add(Cards.prose(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.messages.PressRelations
+                .stanceKey(com.rndmodgames.futtoboru.engine.messages.PressRelations.stance(club, chosen.id(), rules))),
+                "text.primary")).colspan(2).left().width(wide).padLeft(indent).row();
+        card.add(Cards.prose(LanguageModLoader.getValue("press_relation_why"), "text.secondary")).colspan(2).left()
+                .width(wide).padLeft(indent).row();
+        String why = com.rndmodgames.futtoboru.engine.messages.PressRelations.whyNot(club, now, rules);
+        for (String statement : com.rndmodgames.futtoboru.engine.messages.PressRelations.STATEMENTS) {
+            VisTextButton give = new VisTextButton(LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.messages.PressRelations.statementKey(statement)));
+            give.setDisabled(why != null);
+            give.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (give.isDisabled()) {
+                        return;
+                    }
+                    com.rndmodgames.futtoboru.engine.messages.PressRelations.give(club, chosen, statement,
+                            currentGame.getGameDate(), rules);
+                    updateDynamicComponents();
+                }
+            });
+            card.add(give).colspan(2).left().row();
+            card.add(Cards.prose(LanguageModLoader.getValue(why != null ? why
+                    : com.rndmodgames.futtoboru.engine.messages.PressRelations.statementWhyKey(statement)),
+                    why != null ? "text.secondary" : "text.primary")).colspan(2).left().width(wide).padLeft(indent)
+                    .padBottom(UiTheme.space("sm")).row();
+        }
+        com.rndmodgames.futtoboru.data.PressBook book = club.getCommittee() != null ? club.getCommittee().getPress() : null;
+        if (book != null && book.getLastOn() != null && book.getLastStatement() != null) {
+            com.rndmodgames.futtoboru.engine.messages.Press.Paper last = press.byId(book.getLastPaperId());
+            card.add(Cards.prose(LanguageModLoader.format("press_last_line", GameFormat.mediumDate(book.getLastOn().toLocalDate()),
+                    last != null ? last.name() : "", LanguageModLoader.getValue(
+                            com.rndmodgames.futtoboru.engine.messages.PressRelations.statementKey(book.getLastStatement()))),
+                    "text.secondary")).colspan(2).left().width(wide).row();
+        }
         return card;
     }
 
