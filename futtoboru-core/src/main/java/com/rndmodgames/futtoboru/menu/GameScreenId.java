@@ -65,7 +65,10 @@ public enum GameScreenId {
     REGISTRATIONS(50000),
 
     // UI-LINKS-A (LINK-03): a read-only country/nation page, reached from any nationality link (no menu entry)
-    COUNTRY(50001);
+    COUNTRY(50001),
+
+    // MC-05: the governing bodies, as a tree or one body's page (from the Authority screen and any authority link; no menu entry)
+    AUTHORITIES(50002);
 
     private final int id;
 

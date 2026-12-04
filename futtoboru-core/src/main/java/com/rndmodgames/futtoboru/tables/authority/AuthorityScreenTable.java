@@ -138,6 +138,7 @@ public class AuthorityScreenTable extends VisTable {
         VisTable row = new VisTable(true);
         row.add(button(text("authority_btn_inbox"), GameScreenId.INBOX)).left();
         row.add(button(text("authority_btn_competitions"), GameScreenId.COMPETITIONS)).left();
+        row.add(button(text("authority_btn_bodies"), GameScreenId.AUTHORITIES)).left(); // MC-05
         if (club != null) {
             row.add(button(text("authority_btn_candidates"), GameScreenId.CANDIDATES)).left();
             row.add(button(text("authority_btn_committee"), GameScreenId.COMMITTEE)).left();
