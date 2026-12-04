@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bedford-town",
+    "name": "Bedford Town",
+    "fullName": "Bedford Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Bedford Town as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "birmingham-corporation-tramways",
+    "name": "Birmingham Corporation Tramways",
+    "fullName": "Birmingham Corporation Tramways",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Birmingham Corporation Tramways as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "dinnington-athletic",
+    "name": "Dinnington Athletic",
+    "fullName": "Dinnington Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Dinnington Athletic as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "golders-green",
+    "name": "Golders Green",
+    "fullName": "Golders Green",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Golders Green as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "spennymoor-united",
+    "name": "Spennymoor United",
+    "fullName": "Spennymoor United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Spennymoor United as printed on the FA Cup page (1934-35 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "ferryhill-athletic",
+    "name": "Ferryhill Athletic",
+    "fullName": "Ferryhill Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Ferryhill Athletic as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "kells-united",
+    "name": "Kells United",
+    "fullName": "Kells United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Kells United as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  },
+  {
+    "id": "newport-iow",
+    "name": "Newport (IOW)",
+    "fullName": "Newport (IOW)",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "R-585: table-only record: Newport (IOW) as printed on the FA Cup page (1935-36 in docs/data/facup_<season>.csv). No club article read; nothing else stated. Not linked to any older staged record of a similar name (no page ties name, town and era)."
+  }
+]
