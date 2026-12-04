@@ -1,0 +1,214 @@
+[
+  {
+    "id": "history-league-table-1924-25-first",
+    "kind": "other",
+    "date": "1925",
+    "clubs": [
+      "huddersfield-town",
+      "west-bromwich-albion",
+      "bolton-wanderers",
+      "liverpool",
+      "bury",
+      "newcastle-united",
+      "sunderland",
+      "small-heath",
+      "notts-county",
+      "ardwick",
+      "cardiff-city",
+      "tottenham-hotspur",
+      "west-ham-united",
+      "sheffield-united",
+      "aston-villa",
+      "blackburn-rovers",
+      "everton",
+      "leeds-united",
+      "burnley",
+      "royal-arsenal",
+      "preston-north-end",
+      "nottingham-forest"
+    ],
+    "summary": "Final 1924-25 First Division table (position, club, points): 1 huddersfield-town 58; 2 west-bromwich-albion 56; 3 bolton-wanderers 55; 4 liverpool 50; 5 bury 49; 6 newcastle-united 48; 7 sunderland 48; 8 small-heath 46; 9 notts-county 45; 10 ardwick 43; 11 cardiff-city 43; 12 tottenham-hotspur 42; 13 west-ham-united 42; 14 sheffield-united 39; 15 aston-villa 39; 16 blackburn-rovers 35; 17 everton 35; 18 leeds-united 34; 19 burnley 34; 20 royal-arsenal 33; 21 preston-north-end 26; 22 nottingham-forest 24.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1924-25_first.csv."
+  },
+  {
+    "id": "history-league-table-1924-25-second",
+    "kind": "other",
+    "date": "1925",
+    "clubs": [
+      "leicester-fosse",
+      "newton-heath",
+      "derby-county",
+      "portsmouth",
+      "chelsea",
+      "wolverhampton-wanderers",
+      "southampton",
+      "burslem-port-vale",
+      "south-shields",
+      "hull-city",
+      "clapton-orient",
+      "fulham",
+      "middlesbrough",
+      "sheffield-wednesday",
+      "barnsley",
+      "bradford-city",
+      "blackpool",
+      "oldham-athletic",
+      "stockport-county",
+      "stoke",
+      "crystal-palace",
+      "coventry-city"
+    ],
+    "summary": "Final 1924-25 Second Division table (position, club, points): 1 leicester-fosse 59; 2 newton-heath 57; 3 derby-county 55; 4 portsmouth 48; 5 chelsea 47; 6 wolverhampton-wanderers 46; 7 southampton 44; 8 burslem-port-vale 42; 9 south-shields 41; 10 hull-city 41; 11 clapton-orient 40; 12 fulham 40; 13 middlesbrough 39; 14 sheffield-wednesday 38; 15 barnsley 38; 16 bradford-city 38; 17 blackpool 37; 18 oldham-athletic 37; 19 stockport-county 37; 20 stoke 35; 21 crystal-palace 34; 22 coventry-city 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1924-25_second.csv."
+  },
+  {
+    "id": "history-league-table-1924-25-third-north",
+    "kind": "other",
+    "date": "1925",
+    "clubs": [
+      "darlington",
+      "nelson",
+      "new-brighton",
+      "southport-central",
+      "bradford-park-avenue",
+      "rochdale",
+      "chesterfield-fc",
+      "lincoln-city",
+      "halifax-town",
+      "ashington",
+      "wigan-borough",
+      "grimsby-town",
+      "durham-city",
+      "barrow",
+      "crewe-alexandra",
+      "wrexham",
+      "accrington-stanley",
+      "doncaster-rovers",
+      "walsall",
+      "hartlepools-united",
+      "tranmere-rovers",
+      "rotherham-county"
+    ],
+    "summary": "Final 1924-25 Third Division North table (position, club, points): 1 darlington 58; 2 nelson 53; 3 new-brighton 53; 4 southport-central 51; 5 bradford-park-avenue 50; 6 rochdale 49; 7 chesterfield-fc 45; 8 lincoln-city 44; 9 halifax-town 43; 10 ashington 42; 11 wigan-borough 41; 12 grimsby-town 39; 13 durham-city 39; 14 barrow 39; 15 crewe-alexandra 39; 16 wrexham 38; 17 accrington-stanley 38; 18 doncaster-rovers 38; 19 walsall 37; 20 hartlepools-united 35; 21 tranmere-rovers 32; 22 rotherham-county 21.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1924-25_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1924-25-third-south",
+    "kind": "other",
+    "date": "1925",
+    "clubs": [
+      "swansea-town",
+      "plymouth-argyle",
+      "bristol-city",
+      "swindon-town",
+      "millwall-athletic",
+      "newport-county",
+      "exeter-city",
+      "brighton-and-hove-albion",
+      "northampton-town",
+      "southend-united",
+      "watford",
+      "norwich-city",
+      "new-brompton",
+      "reading",
+      "charlton-athletic",
+      "luton-town",
+      "bristol-rovers",
+      "aberdare-athletic",
+      "queens-park-rangers",
+      "afc-bournemouth",
+      "brentford",
+      "merthyr-town"
+    ],
+    "summary": "Final 1924-25 Third Division South table (position, club, points): 1 swansea-town 57; 2 plymouth-argyle 56; 3 bristol-city 53; 4 swindon-town 51; 5 millwall-athletic 49; 6 newport-county 49; 7 exeter-city 47; 8 brighton-and-hove-albion 46; 9 northampton-town 46; 10 southend-united 43; 11 watford 43; 12 norwich-city 41; 13 new-brompton 40; 14 reading 38; 15 charlton-athletic 38; 16 luton-town 37; 17 bristol-rovers 37; 18 aberdare-athletic 37; 19 queens-park-rangers 36; 20 afc-bournemouth 34; 21 brentford 25; 22 merthyr-town 21.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1924-25_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1924-25",
+    "kind": "other",
+    "date": "1925-04-25",
+    "clubs": [
+      "sheffield-united",
+      "cardiff-city"
+    ],
+    "summary": "1924-25 FA Cup final: Sheffield United 1-0 Cardiff City, Wembley Stadium, London, Sat 25 April 1925 (the page prints the attendance as \"91.763\"); Tunstall 30; referee G. N. Watson. Semi-finals Sat 28 March 1925: Sheffield United 2-0 Southampton at Stamford Bridge, London; Cardiff City 3-1 Blackburn Rovers at Meadow Lane, Nottingham.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1924-25.csv."
+  },
+  {
+    "id": "history-promotion-relegation-1925",
+    "kind": "other",
+    "date": "1925",
+    "clubs": [
+      "preston-north-end",
+      "nottingham-forest",
+      "leicester-fosse",
+      "newton-heath",
+      "crystal-palace",
+      "coventry-city",
+      "darlington",
+      "swansea-town",
+      "tranmere-rovers",
+      "rotherham-county",
+      "brentford",
+      "merthyr-town"
+    ],
+    "summary": "End of 1924-25 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Preston North End, Nottingham Forest); Second Division champions Leicester City and second Manchester United promoted (`newton-heath`), 21st and 22nd Crystal Palace and Coventry City relegated (the page marks the 21st RS and the 22nd RN, i.e. to the South and the North); Third Division North champions Darlington and Third Division South champions Swansea Town promoted; bottom two of the North (Tranmere Rovers, Rotherham County) and of the South (Brentford, Merthyr Town) in re-election places.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1925-third-north",
+    "kind": "re-election",
+    "date": "1925",
+    "clubs": [
+      "tranmere-rovers",
+      "rotherham-county"
+    ],
+    "summary": "1925 re-election, Third Division North, bottom two of 1924-25 (City Ground list): Tranmere Rovers (21st) and Rotherham County (22nd), first elections, Pass; the Wikipedia table marks the 22nd \"Re-elected as Rotherham United\". No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  },
+  {
+    "id": "history-agm-1925-third-south",
+    "kind": "re-election",
+    "date": "1925",
+    "clubs": [
+      "brentford",
+      "merthyr-town"
+    ],
+    "summary": "1925 re-election, Third Division South, bottom two of 1924-25 (City Ground list): Brentford (21st, second election) and Merthyr Town (22nd, first election), Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" while its table marks the bottom two \"Re-elected\"; the City Ground list marks both Pass (kept)."
+  }
+]

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1923-24,1,wolverhampton-wanderers,42,24,15,3,76,27,63,champions; promoted,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,2,rochdale,42,25,12,5,60,26,62,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,3,chesterfield-fc,42,22,10,10,70,39,54,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,4,rotherham-county,42,23,6,13,70,43,52,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,5,bradford-park-avenue,42,21,10,11,69,43,52,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,6,darlington,42,20,8,14,70,53,48,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,7,southport-central,42,16,14,12,44,42,46,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,8,ashington,42,18,8,16,59,61,44,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,9,doncaster-rovers,42,15,12,15,59,53,42,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,10,wigan-borough,42,14,14,14,55,53,42,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,11,grimsby-town,42,14,13,15,49,47,41,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,12,tranmere-rovers,42,13,15,14,51,60,41,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,13,accrington-stanley,42,16,8,18,48,61,40,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,14,halifax-town,42,15,10,17,42,59,40,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,15,durham-city,42,15,9,18,59,60,39,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,16,wrexham,42,10,18,14,37,44,38,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,17,walsall,42,14,8,20,44,59,36,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,18,new-brighton,42,11,13,18,40,53,35,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,19,lincoln-city,42,10,12,20,48,59,32,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,20,crewe-alexandra,42,7,13,22,32,58,27,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,21,hartlepools-united,42,7,11,24,33,70,25,re-election,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-24,22,barrow,42,8,9,25,35,80,25,re-election,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
