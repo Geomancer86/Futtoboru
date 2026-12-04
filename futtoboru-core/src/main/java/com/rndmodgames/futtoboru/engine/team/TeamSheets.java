@@ -31,7 +31,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  *   <li><b>The player's club</b> plays its standing sheet as he left it: men who left the club or are not fit drop
  *       out, and the committee fills empty places from the fit men left (the auto-pick, no dice), then names a
  *       captain if there is none. The standing sheet itself is not changed.</li>
- *   <li><b>An AI club</b> picks again for every match ({@link TeamSelector#bestSheet}: XI, shape, style, captain),
+ *   <li><b>An AI club</b> plays its identity (TAC-11, {@link AiTactics}: the eleven for its usual way of playing, a
+ *       shape for the men available, a counter, a slow change after a poor run); one with no identity picks again
+ *       for every match ({@link TeamSelector#bestSheet}: XI, shape, style, captain),
  *       with a small seeded form per man from {@code fork("teamsheet:" + match + ":" + club)}; the pick becomes its
  *       standing sheet. The same seed and squads give the same sheets, in any order of play.</li>
  *   <li>A club with fewer than eleven fit men plays short: the places it cannot fill stay empty (D7: no
@@ -160,7 +162,7 @@ public final class TeamSheets {
         if (isManaged(club, game)) {
             return standing(club);
         }
-        return aiPick(match, club, root);
+        return aiPick(match, club, game, root);
     }
 
     /**
@@ -257,8 +259,12 @@ public final class TeamSheets {
             // them (the second eleven is then picked from the men left), so a side with eleven fit men fields eleven
             TeamSelector.fillEmpty(frozen, available(club), null);
         } else {
-            frozen = aiPick(match, club, root);
+            AiTactics.Choice choice = aiChoice(match, club, game, root);
+            frozen = choice != null ? choice.sheet() : aiPick(match, club, game, root);
             if (store) {
+                // TAC-11: the variant played is put in force; a slow change of passing game is kept
+                AiTactics.commit(club, choice, match.getMatchDateTime() != null ? match.getMatchDateTime()
+                        : game != null ? game.getGameDate() : null);
                 club.setTeamSheet(frozen.copy());
             }
         }
@@ -268,9 +274,31 @@ public final class TeamSheets {
 
     /** An AI club's pick for {@code match}: seeded per match and club, independent of the order of play. */
     static TeamSheet aiPick(Match match, Club club, RandomSource root) {
+        return aiPick(match, club, null, root);
+    }
+
+    /** An AI club's pick for {@code match} (TAC-11: its identity's way of playing, when it has one). */
+    static TeamSheet aiPick(Match match, Club club, SaveGame game, RandomSource root) {
+        AiTactics.Choice choice = aiChoice(match, club, game, root);
+        if (choice != null) {
+            return choice.sheet();
+        }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
         return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
+    }
+
+    /**
+     * TAC-11: an AI club with an identity: its choice for {@code match} (shape for the men, a counter, a slow change
+     * of passing game) on the same team-sheet stream; null for a club with none (the committee's old rule then).
+     */
+    static AiTactics.Choice aiChoice(Match match, Club club, SaveGame game, RandomSource root) {
+        if (AiTactics.identity(club) == null) {
+            return null;
+        }
+        List<Player> fit = available(club);
+        RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
+        return AiTactics.choose(game, match, club, fit, TeamSelector.form(fit, rng), rng);
     }
 
     /** The match's stream key, as {@code MatchSimulator} builds it. */

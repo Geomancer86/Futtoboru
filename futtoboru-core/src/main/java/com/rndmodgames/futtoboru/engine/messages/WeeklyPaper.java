@@ -178,7 +178,8 @@ public final class WeeklyPaper {
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
-                "paper_else_signing", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
+                "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
+                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words"));
@@ -697,7 +698,7 @@ public final class WeeklyPaper {
         // NP-04: a paper with more appetite for gossip prints more of the same stored lines (never an invented one)
         List<String> lines = new ArrayList<>();
         for (String line : new String[] { lampLine(from), signingLine(own, from), meetingLine(own, from),
-                secretaryMoveLine(from), otherResult(own, week, facts) }) {
+                secretaryMoveLine(from), tacticChangeLine(own, from), otherResult(own, week, facts) }) {
             if (line != null && lines.size() < paper.gossipLines()) {
                 lines.add(line);
             }
@@ -839,6 +840,26 @@ public final class WeeklyPaper {
      * JOB-02: the first AI secretary's move of the week between two clubs (earliest, then lowest man id), from the
      * stored move: "Mr Smith leaves Bolton for Everton; Bolton's committee seeks a secretary."
      */
+    /**
+     * TAC-11: another club that gave up its passing game in the week after a poor run ("Everton are said to have given
+     * up the long-and-short game"); the earliest, then the lowest club id.
+     */
+    private String tacticChangeLine(Club own, LocalDate from) {
+        Club pick = null;
+        for (Club c : game.getAllClubs()) {
+            if (c == null || c.getId() == null || c.getId().equals(own.getId()) || c.getIdentityGivenUp() == null
+                    || !inWeek(c.getIdentityChanged(), from)) {
+                continue;
+            }
+            if (pick == null || c.getIdentityChanged().isBefore(pick.getIdentityChanged())
+                    || c.getIdentityChanged().equals(pick.getIdentityChanged()) && c.getId() < pick.getId()) {
+                pick = c;
+            }
+        }
+        return pick == null ? null
+                : t("paper_else_tactic_change", pick.getName(), t("paper_game_" + pick.getIdentityGivenUp()));
+    }
+
     private String secretaryMoveLine(LocalDate from) {
         com.rndmodgames.futtoboru.data.jobs.SecretaryMove pick = null;
         for (com.rndmodgames.futtoboru.data.jobs.SecretaryMove m : game.getSecretaryMoves()) {

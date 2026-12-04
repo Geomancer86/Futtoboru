@@ -1,0 +1,489 @@
+package com.rndmodgames.futtoboru.engine.team;
+
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.report.TacticLedger;
+import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
+import com.rndmodgames.futtoboru.engine.tactics.ClubIdentities;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCompiler;
+import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEffect;
+import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * TAC-11 (Tactics Core 5.6, producer C11, D31): how an AI club plays. Every AI club keeps an <b>identity</b>, its usual
+ * way of playing, in its tactic library: sourced from the period evidence ({@link ClubIdentities}) or, when none was
+ * found, derived from its eleven at the start (the committee's shape and the style that suits the men). Then, match by
+ * match, by the same rules and the same price as the player's club:
+ * <ol>
+ *   <li><b>Keep the identity.</b> The side plays it every match, so it learns it (familiarity grows as for the player).</li>
+ *   <li><b>Shape for the men available.</b> The identity's shape stays unless another shape's eleven is clearly
+ *       stronger ({@link #RESHAPE_MARGIN}; the old {@link TeamSelector#USUAL_SHAPE_MARGIN} with a man short). A side a
+ *       man short also keeps its backs at home.</li>
+ *   <li><b>Counter the opponent's usual tactic</b> (its ledger, else its tactic in force) with one small change from
+ *       the counter table, only in a setting the identity leaves at the default (never the shape or the passing
+ *       game), and only when the captain's and the club's football sense allow it ({@link #counterChance}).</li>
+ *   <li><b>Adapt slowly.</b> After a poor run ({@link #RUN_MAX_WINS} win or fewer in the last {@link #RUN} League and
+ *       cup matches, below mid-table) the club takes the next-best passing game for its eleven; it then holds that
+ *       game at least {@link #HOLD_MATCHES} matches (hysteresis). The papers print the change.</li>
+ * </ol>
+ * A club with no identity (none made yet) falls back to {@link TeamSelector#bestSheet}, the committee's old rule.
+ *
+ * <p>Determinism: the only draw is the counter's, on a fork of the club's existing team-sheet stream
+ * ({@code fork("tactic:counter")}); everything else is a pure function of the save, so the preview, the committee's
+ * letter and the kick-off agree, in any order of play. All numbers are {@code placeholder} (D30).
+ */
+public final class AiTactics {
+
+    /** The library id of the identity; its shape variants are {@code identity-<shape label>}. */
+    public static final String IDENTITY_ID = "identity";
+
+    /** placeholder (D30): how much stronger another shape's eleven must be before an AI side leaves its identity's shape */
+    static final double RESHAPE_MARGIN = 0.06;
+    /** placeholder (D30): the poor run: at most this many wins ... */
+    static final int RUN_MAX_WINS = 1;
+    /** ... in this many League and cup matches */
+    static final int RUN = 6;
+    /** placeholder (D30): matches a new passing game is kept before the club may change it again (hysteresis) */
+    static final int HOLD_MATCHES = 12;
+    /** placeholder (D30): football sense below this never counters; the chance then rises to one over SENSE_SPAN */
+    static final double SENSE_FLOOR = 0.35, SENSE_SPAN = 0.4;
+
+    /** One AI club's choice for one match. */
+    public record Choice(TeamSheet sheet, String libraryId, String newPassing, String counter) {
+    }
+
+    private AiTactics() {
+    }
+
+    // ----------------------------------------------------------------------------------------------- set-up
+
+    /**
+     * New game and load: every club the player does not manage gets its identity (a club with one is left alone).
+     */
+    public static void ensureAll(SaveGame game) {
+        if (game == null || game.getAllClubs() == null) {
+            return;
+        }
+        LocalDateTime today = game.getGameDate();
+        ClubIdentities ids = ClubIdentities.loadDefault();
+        for (Club club : game.getAllClubs()) {
+            if (club != null && !TeamSheets.isManaged(club, game)) {
+                ensure(club, today, ids);
+            }
+        }
+    }
+
+    /**
+     * Gives {@code club} its identity tactic (in force) plus the variants in the other shapes, beside the plain
+     * tactic of its sheet ({@link TacticLibrary#ensure}). @return the identity
+     */
+    public static Tactic ensure(Club club, LocalDateTime today, ClubIdentities ids) {
+        Tactic have = identity(club);
+        if (have != null) {
+            return have;
+        }
+        TacticLibrary.ensure(club, today);
+        ClubIdentities.Identity entry = ids != null ? ids.of(club.getDataId()) : null;
+        Tactic identity;
+        if (entry != null && entry.sourced()) {
+            identity = new Tactic(IDENTITY_ID, entry.name(), entry.shape(), today);
+            TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+            for (Map.Entry<String, String> s : entry.settings().entrySet()) {
+                TacticCatalogue.Setting setting = catalogue.setting(s.getKey());
+                if (setting != null && setting.step(s.getValue()) != null
+                        && !setting.defaultId().equals(s.getValue())) {
+                    identity.setStep(s.getKey(), s.getValue()); // sparse: a default step is not stored
+                }
+            }
+            club.setIdentityBasis(ClubIdentities.SOURCED);
+        } else {
+            TeamSheet best = TeamSelector.bestSheet(club.getId(), TeamSheets.available(club), null);
+            identity = Tactic.fromLegacy(IDENTITY_ID, best.getShape(), best.getStyle(), today);
+            club.setIdentityBasis(ClubIdentities.DERIVED);
+        }
+        club.getTactics().removeIf(t -> t.getId() != null && t.getId().startsWith(IDENTITY_ID));
+        club.getTactics().add(identity);
+        for (TeamShape shape : TeamShape.values()) {
+            if (shape != identity.getShape()) {
+                club.getTactics().add(variant(identity, shape));
+            }
+        }
+        club.setIdentityTacticId(IDENTITY_ID);
+        TacticLibrary.setActive(club, IDENTITY_ID);
+        return identity;
+    }
+
+    /** @return the club's identity tactic, or null when it has none */
+    public static Tactic identity(Club club) {
+        return club == null ? null : TacticLibrary.find(club, club.getIdentityTacticId());
+    }
+
+    /** The library id of the identity played in {@code shape}. */
+    static String variantId(TeamShape shape, Tactic identity) {
+        return shape == identity.getShape() ? IDENTITY_ID : IDENTITY_ID + "-" + shape.label();
+    }
+
+    private static Tactic variant(Tactic identity, TeamShape shape) {
+        Tactic v = identity.copy();
+        v.setShape(shape);
+        v.setId(variantId(shape, identity));
+        return v;
+    }
+
+    // ------------------------------------------------------------------------------------------------ choice
+
+    /**
+     * The choice of an AI club for {@code match}: null when it has no identity (the caller falls back to
+     * {@link TeamSelector#bestSheet}). Pure: nothing is changed ({@link #commit} at kick-off).
+     */
+    public static Choice choose(SaveGame game, Match match, Club club, List<Player> fit, Map<Long, Double> form,
+            RandomSource rng) {
+        LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        Club opponent = null;
+        if (game != null && match != null && club.getId() != null) {
+            Long other = club.getId().equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
+            opponent = other != null ? game.getClubById(other) : null;
+        }
+        return choose(game, club, opponent, when, fit, form, rng);
+    }
+
+    /** As {@link #choose(SaveGame, Match, Club, List, Map, RandomSource)} with the opponent and date given. */
+    public static Choice choose(SaveGame game, Club club, Club opponent, LocalDateTime when, List<Player> fit,
+            Map<Long, Double> form, RandomSource rng) {
+        Tactic identity = identity(club);
+        if (identity == null) {
+            return null;
+        }
+        int season = when != null ? TacticContext.seasonOf(when) : 1888;
+        Map<Long, Player> squad = byId(fit);
+        Tactic base = identity.copy();
+        String newPassing = adaptation(game, club, base, when, fit, squad, season);
+        if (newPassing != null) {
+            base.setStep(Tactic.PASSING, newPassing);
+        }
+        // the shape for the men available
+        boolean shortSide = fit.size() < TeamShape.SLOTS;
+        double margin = shortSide ? TeamSelector.USUAL_SHAPE_MARGIN : RESHAPE_MARGIN;
+        TeamSheet best = null;
+        TeamShape bestShape = base.getShape();
+        double bestOverall = -1;
+        for (TeamShape shape : TeamShape.values()) {
+            TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
+            double overall = TeamStrength.of(sheet, squad).overall();
+            if (shape == base.getShape()) {
+                overall *= 1 + margin;
+            }
+            if (overall > bestOverall + 1e-9) {
+                best = sheet;
+                bestShape = shape;
+                bestOverall = overall;
+            }
+        }
+        Tactic played = base.copy();
+        played.setShape(bestShape);
+        played.setId(variantId(bestShape, identity));
+        if (shortSide && played.getStep("backs") == null) {
+            played.setStep("backs", "stayHome");
+        }
+        // a counter to the opponent's usual way, when the side has the sense for it
+        String counter = null;
+        Tactic usual = usualTactic(game, opponent);
+        if (usual != null && best != null) {
+            if (senseAllows(best, squad, rng)) {
+                counter = counter(played, usual, season, TacticCatalogue.loadDefault());
+            }
+        }
+        if (best == null) {
+            best = new TeamSheet(club.getId(), bestShape, played.legacyStyle());
+        }
+        best.applyTactic(played);
+        best.setClubId(club.getId());
+        return new Choice(best, played.getId(), newPassing, counter);
+    }
+
+    /**
+     * Kick-off: the choice becomes the club's: the variant played is put in force, and an adapted passing game
+     * replaces the old one in the identity and its variants (dated, for the papers).
+     */
+    public static void commit(Club club, Choice choice, LocalDateTime when) {
+        if (club == null || choice == null) {
+            return;
+        }
+        Tactic identity = identity(club);
+        if (identity == null) {
+            return;
+        }
+        if (choice.newPassing() != null) {
+            String old = passingOf(identity);
+            for (Tactic t : club.getTactics()) {
+                if (t.getId() != null && t.getId().startsWith(IDENTITY_ID)) {
+                    t.setStep(Tactic.PASSING, choice.newPassing());
+                }
+            }
+            club.setIdentityChanged(when);
+            club.setIdentityGivenUp(old);
+        }
+        if (TacticLibrary.find(club, choice.libraryId()) != null) {
+            club.setActiveTacticId(choice.libraryId());
+        }
+    }
+
+    // ---------------------------------------------------------------------------------------------- counters
+
+    /**
+     * The opponent's usual tactic: the one its ledger shows most played this season (at least
+     * {@link TacticLedger#MIN_JUDGED} matches), else its tactic in force; null when nothing is known.
+     */
+    static Tactic usualTactic(SaveGame game, Club opponent) {
+        if (opponent == null) {
+            return null;
+        }
+        if (game != null) {
+            List<TacticLedger.Row> rows = TacticLedger.rows(game, opponent);
+            TacticLedger.Row top = null;
+            int season = rows.isEmpty() ? 0 : rows.get(0).season();
+            for (TacticLedger.Row r : rows) {
+                if (r.season() == season && (top == null || r.matches() > top.matches())) {
+                    top = r;
+                }
+            }
+            if (top != null && top.matches() >= TacticLedger.MIN_JUDGED) {
+                Tactic kept = TacticLibrary.find(opponent, top.tacticId());
+                if (kept != null && TacticLedger.hash(kept).equals(top.hash())) {
+                    return kept;
+                }
+                TeamShape shape = TeamShape.fromLabel(top.shape());
+                Tactic t = new Tactic("usual", null, shape, null);
+                t.setStep(Tactic.PASSING, top.passing());
+                return t;
+            }
+        }
+        return Familiarity.inForce(opponent);
+    }
+
+    /**
+     * The one counter step that does the most for {@code mine} against {@code theirs} (the counters it earns, less
+     * those it gives them), in a setting {@code mine} leaves at the default, other than shape and passing game, and
+     * allowed in the season. It is set on {@code mine}. @return the counter's step ref, or null when none helps
+     */
+    static String counter(Tactic mine, Tactic theirs, int season, TacticCatalogue catalogue) {
+        TacticContext ctx = TacticContext.neutral(season);
+        TacticEffect them = TacticCompiler.compile(theirs, ctx, catalogue);
+        double now = net(TacticCompiler.compile(mine, ctx, catalogue), them);
+        String bestRef = null;
+        double bestNet = now;
+        for (TacticCatalogue.Counter c : catalogue.counters()) {
+            TacticCatalogue.Step step = catalogue.step(c.side());
+            if (step == null || TacticCatalogue.SHAPE.equals(step.setting()) || Tactic.PASSING.equals(step.setting())
+                    || mine.getStep(step.setting()) != null || !step.allowedIn(season)
+                    || step.id().equals(catalogue.setting(step.setting()).defaultId())) {
+                continue;
+            }
+            Tactic trial = mine.copy();
+            trial.setStep(step.setting(), step.id());
+            double n = net(TacticCompiler.compile(trial, ctx, catalogue), them);
+            if (n > bestNet + 1e-9) {
+                bestNet = n;
+                bestRef = step.ref();
+            }
+        }
+        if (bestRef != null) {
+            TacticCatalogue.Step step = catalogue.step(bestRef);
+            mine.setStep(step.setting(), step.id());
+        }
+        return bestRef;
+    }
+
+    /** What the counter table does for {@code mine} over what it does for them (attack x defence, both ways). */
+    private static double net(TacticEffect mine, TacticEffect theirs) {
+        TacticCatalogue.Factors us = mine.against(theirs);
+        TacticCatalogue.Factors them = theirs.against(mine);
+        return us.attack() * us.defence() / (them.attack() * them.defence());
+    }
+
+    /**
+     * The side's football sense, 0..1: the captain's football IQ and leadership and the strength of the eleven
+     * (the secretary of 1888 leaves the reading of the other side to the captain).
+     */
+    static double sense(TeamSheet sheet, Map<Long, Player> squad) {
+        Player captain = sheet.getCaptainId() != null ? squad.get(sheet.getCaptainId()) : null;
+        double iq = captain != null ? unit(TeamRatings.v(captain.getFootballIq())) : 0.4;
+        double lead = captain != null ? unit(TeamRatings.v(captain.getLeadership())) : 0.4;
+        double strength = Math.max(0, Math.min(1, (TeamStrength.of(sheet, squad).overall() - 6) / 12));
+        return 0.45 * iq + 0.35 * lead + 0.2 * strength;
+    }
+
+    /** The chance a side of this sense reads the other side and counters it. */
+    static double counterChance(double sense) {
+        return Math.max(0, Math.min(1, (sense - SENSE_FLOOR) / SENSE_SPAN));
+    }
+
+    private static boolean senseAllows(TeamSheet sheet, Map<Long, Player> squad, RandomSource rng) {
+        double p = counterChance(sense(sheet, squad));
+        if (p <= 0) {
+            return false;
+        }
+        if (rng == null) {
+            return p >= 0.5;
+        }
+        return rng.fork("tactic:counter").nextDouble() < p;
+    }
+
+    private static double unit(double attribute) {
+        return Math.max(0, Math.min(1, (attribute - 3) / 20));
+    }
+
+    // ------------------------------------------------------------------------------------------- adaptation
+
+    /**
+     * The passing game the club turns to after a poor run, or null to keep its own: at most {@link #RUN_MAX_WINS}
+     * wins in its last {@link #RUN} League and cup matches, below the middle of its League table (a club in no
+     * League: the run alone), and at least {@link #HOLD_MATCHES} such matches since its last change. The new game is
+     * the one that suits the eleven best after the present one (era-allowed).
+     */
+    static String adaptation(SaveGame game, Club club, Tactic identity, LocalDateTime when, List<Player> fit,
+            Map<Long, Player> squad, int season) {
+        List<Match> played = competitive(club, when);
+        if (played.size() < RUN) {
+            return null;
+        }
+        if (club.getIdentityChanged() != null) {
+            int since = 0;
+            for (Match m : played) {
+                if (m.getMatchDateTime().isAfter(club.getIdentityChanged())) {
+                    since++;
+                }
+            }
+            if (since < HOLD_MATCHES) {
+                return null;
+            }
+        }
+        int wins = 0;
+        for (Match m : played.subList(played.size() - RUN, played.size())) {
+            if (won(club, m)) {
+                wins++;
+            }
+        }
+        if (wins > RUN_MAX_WINS || !belowMidTable(game, club)) {
+            return null;
+        }
+        String current = passingOf(identity);
+        TeamSheet eleven = TeamSelector.pick(club.getId(), identity.getShape(), identity.legacyStyle(), fit, null);
+        TacticCatalogue.Setting passing = TacticCatalogue.loadDefault().setting(Tactic.PASSING);
+        String best = null;
+        double bestFit = -1;
+        for (TacticCatalogue.Step step : passing.steps()) {
+            if (step.id().equals(current) || !step.allowedIn(season)) {
+                continue;
+            }
+            double f = passingFit(step.id(), eleven, squad);
+            if (f > bestFit + 1e-9) {
+                bestFit = f;
+                best = step.id();
+            }
+        }
+        return best;
+    }
+
+    /** placeholder (D30): how well the eleven's outfield men suit a passing game (mean of what it asks, 3..23). */
+    static double passingFit(String passing, TeamSheet sheet, Map<Long, Player> squad) {
+        double sum = 0;
+        int n = 0;
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
+            if (p == null) {
+                continue;
+            }
+            n++;
+            sum += switch (passing) {
+                case "dribbling" -> avg(p.getDribbling(), p.getDexterity(), p.getTrickShots());
+                case "longRushes" -> avg(p.getKicking(), p.getSpeed(), p.getStrength());
+                case "longShort" -> avg(p.getPassing(), p.getKicking(), p.getTeamwork());
+                default -> avg(p.getPassing(), p.getTeamwork(), p.getOneTwos());
+            };
+        }
+        return n == 0 ? 0 : sum / n;
+    }
+
+    private static double avg(Float... values) {
+        double s = 0;
+        for (Float f : values) {
+            s += TeamRatings.v(f);
+        }
+        return s / values.length;
+    }
+
+    /** The club's played League and cup matches before {@code when}, oldest first. */
+    static List<Match> competitive(Club club, LocalDateTime when) {
+        List<Match> out = new ArrayList<>();
+        if (club.getPlayedMatches() == null) {
+            return out;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && m.getMatchDateTime() != null && m.getHomeGoals() != null && m.getAwayGoals() != null
+                    && m.getMatchType() != null
+                    && (m.getMatchType() == Match.LEAGUE_MATCH || m.getMatchType() == Match.CUP_MATCH)
+                    && (when == null || m.getMatchDateTime().isBefore(when))) {
+                out.add(m);
+            }
+        }
+        out.sort(Comparator.comparing(Match::getMatchDateTime).thenComparing(m -> m.getId() != null ? m.getId() : 0L));
+        return out;
+    }
+
+    private static boolean won(Club club, Match m) {
+        boolean home = club.getId().equals(m.getHomeClubId());
+        int us = home ? m.getHomeGoals() : m.getAwayGoals();
+        int them = home ? m.getAwayGoals() : m.getHomeGoals();
+        return us > them;
+    }
+
+    /** True in the bottom half of its League table, or when it is in no League. */
+    static boolean belowMidTable(SaveGame game, Club club) {
+        if (game == null || game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
+            return true;
+        }
+        for (League league : game.getMainAuthority().getLeagues()) {
+            if (league == null || league.getLeagueClubs() == null || !league.getLeagueClubs().contains(club)) {
+                continue;
+            }
+            List<Club> table = new LeagueStandingsManager().calculateStandings(league);
+            int place = table.indexOf(club);
+            return place >= 0 && place >= (table.size() + 1) / 2;
+        }
+        return true;
+    }
+
+    /** The passing step a tactic plays (the catalogue default when none is chosen). */
+    static String passingOf(Tactic t) {
+        String step = t.getStep(Tactic.PASSING);
+        return step != null ? step : TacticCatalogue.loadDefault().setting(Tactic.PASSING).defaultId();
+    }
+
+    private static Map<Long, Player> byId(List<Player> men) {
+        Map<Long, Player> out = new HashMap<>();
+        for (Player p : men) {
+            if (p != null && p.getId() != null) {
+                out.put(p.getId(), p);
+            }
+        }
+        return out;
+    }
+}
