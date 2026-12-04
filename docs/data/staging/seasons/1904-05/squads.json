@@ -183,7 +183,7 @@
       "robert-bonthron-newton-heath-1865",
       "alec-downie-newton-heath-1865",
       "charlie-roberts-newton-heath-1865",
-      "alex-bell-newton-heath-1865",
+      "alex-bell-1882",
       "john-allan-newton-heath-1865",
       "jock-peddie-newton-heath-1865",
       "henry-williams-newton-heath-1865",
@@ -365,14 +365,14 @@
     "players": [
       "wattie-white-1865",
       "sam-marsh-1865",
-      "herbert-broomfield-bolton-wanderers-1865",
+      "herbert-broomfield-1865",
       "charlie-ostick-bolton-wanderers-1865",
       "bob-struthers-1865",
       "bob-clifford-bolton-wanderers-1865",
       "sam-greenhalgh-1865",
       "john-boyd-bolton-wanderers-1865",
       "david-stokes-1865",
-      "albert-shepherd-bolton-wanderers-1865",
+      "albert-shepherd-1885",
       "wattie-white-bolton-wanderers-1865",
       "tom-wilson-bolton-wanderers-1865",
       "dai-davies-1865"
@@ -470,17 +470,17 @@
       "jackie-kifford-west-bromwich-albion-1865",
       "amos-adams-west-bromwich-albion-1865",
       "arthur-randle-west-bromwich-albion-1865",
-      "ted-pheasant-west-bromwich-albion-1865",
+      "ted-pheasant-1877",
       "jack-manners-west-bromwich-albion-1865",
       "laurie-bell-west-bromwich-albion-1865",
       "walter-smith-west-bromwich-albion-1865",
       "harold-aston-west-bromwich-albion-1865",
       "harry-brown-west-bromwich-albion-1865",
-      "george-dorsett-west-bromwich-albion-1865",
-      "ike-webb-west-bromwich-albion-1865",
+      "george-dorsett-1865",
+      "ike-webb-1865",
       "james-bowden-west-bromwich-albion-1865",
       "harry-hadley-1877",
-      "arthur-davies-west-bromwich-albion-1865",
+      "arthur-davies-1886",
       "walter-jack-west-bromwich-albion-1865",
       "albert-lewis-west-bromwich-albion-1865"
     ],
@@ -558,12 +558,12 @@
       "william-tuft-bristol-city-1865",
       "billy-jones-bristol-city-1865",
       "james-hosie-bristol-city-1865",
-      "alf-dean-bristol-city-1865",
+      "alf-dean-1877",
       "sammy-gilligan-bristol-city-1865",
       "albert-fisher-bristol-city-1865",
       "freddie-fenton-bristol-city-1865",
       "walter-bennett-bristol-city-1865",
-      "arthur-capes-bristol-city-1865"
+      "arthur-capes-1865-2"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4226, https://www.lfchistory.net/games/4242). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season.",
     "ground": "ashton-gate"
@@ -581,7 +581,7 @@
       "jack-reynolds-grimsby-town-1865",
       "martin-higgins-grimsby-town-1865",
       "langford-baker-grimsby-town-1865",
-      "percy-turner-grimsby-town-1865",
+      "percy-turner-1879",
       "william-ross-1874",
       "gordon-coles-grimsby-town-1865",
       "harry-phillips-grimsby-town-1865"
@@ -618,14 +618,14 @@
       "james-blessington-1865",
       "billy-bannister-1865",
       "jimmy-durrant-1865",
-      "walter-smith-leicester-fosse-1865",
+      "walter-smith-1865",
       "jack-bennett-leicester-fosse-1865",
       "bill-oakes-leicester-fosse-1865",
       "arthur-collins-leicester-fosse-1865",
       "matthew-brunton-leicester-fosse-1865",
       "james-hyett-leicester-fosse-1865",
       "ike-evenson-leicester-fosse-1865",
-      "arthur-mounteney-leicester-fosse-1865",
+      "arthur-mounteney-1865",
       "jack-sheffield-leicester-fosse-1865",
       "tommy-allsopp-leicester-fosse-1865"
     ],
@@ -1041,7 +1041,7 @@
       "jimmy-henderson-bradford-city-1865",
       "bob-jefferson-bradford-city-1865",
       "andrew-mcgeachan-bradford-city-1865",
-      "johnny-mcmillan-bradford-city-1865",
+      "johnny-mcmillan-1871",
       "jimmy-conlin-bradford-city-1865",
       "fred-mearns-bradford-city-1865",
       "john-beckram-1865",
@@ -1132,7 +1132,7 @@
   {
     "club": "barnsley",
     "players": [
-      "bob-hewitson-barnsley-1865",
+      "bob-hewitson-1865",
       "jimmy-hay-barnsley-1865",
       "matt-edwards-barnsley-1865",
       "james-mcguire-barnsley-1865",
@@ -1141,19 +1141,19 @@
       "alec-hellewell-barnsley-1865",
       "jack-beech-barnsley-1865",
       "aaron-jones-barnsley-1865",
-      "frank-cornan-barnsley-1865",
+      "frank-cornan-1865",
       "joe-brooks-barnsley-1865",
       "jimmy-gill-barnsley-1865",
       "tommy-birtles-barnsley-1865",
       "frank-heppinstall-barnsley-1865",
-      "george-wall-barnsley-1865"
+      "george-wall-1865"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4228, https://www.lfchistory.net/games/4218). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
   },
   {
     "club": "burton-united",
     "players": [
-      "harry-bromage-burton-united-1865",
+      "harry-bromage-1879",
       "charlie-aston-burton-united-1865",
       "orlando-evans-burton-united-1865",
       "christopher-mann-burton-united-1865",
@@ -1175,12 +1175,12 @@
       "james-haig-chesterfield-town-1865",
       "albert-tye-chesterfield-town-1865",
       "frank-thacker-chesterfield-town-1865",
-      "isaac-tomlinson-chesterfield-town-1865",
+      "isaac-tomlinson-1865",
       "frank-newton-chesterfield-town-1865",
       "arthur-taylor-chesterfield-town-1865",
       "ernie-gadsby-chesterfield-town-1865",
       "william-evans-chesterfield-town-1865",
-      "dick-ray-chesterfield-town-1865",
+      "dick-ray-1865",
       "billy-banner-chesterfield-town-1865",
       "paul-smith-chesterfield-town-1865",
       "herbert-munday-chesterfield-town-1865",
@@ -1221,7 +1221,7 @@
       "joseph-irvine-glossop-north-end-1865",
       "archie-goodall-derby-county-1865",
       "eddie-murphy-glossop-north-end-1865",
-      "fred-spiksley-glossop-north-end-1865"
+      "fred-spiksley-1870"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4229, https://www.lfchistory.net/games/4213). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
   }

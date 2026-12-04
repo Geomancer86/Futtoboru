@@ -307,7 +307,7 @@
       "bernard-wilkinson-1878",
       "ernest-needham-sheffield-united-1865",
       "herbert-winterhalder-sheffield-united-1865",
-      "herbert-chapman-sheffield-united-1865",
+      "herbert-chapman-1878",
       "billy-wilkinson-sheffield-united-1865",
       "fred-priest-1875",
       "billy-foulke-1865",
@@ -620,10 +620,10 @@
       "bob-haworth-1865",
       "harry-hindle-blackburn-rovers-1865",
       "neil-logan-blackburn-rovers-1865",
-      "walter-whittaker-blackburn-rovers-1865",
+      "walter-whittaker-1878",
       "william-bow-blackburn-rovers-1865",
       "jack-dewhurst-blackburn-rovers-1865",
-      "hugh-morgan-blackburn-rovers-1865",
+      "hugh-morgan-1865",
       "fred-blackburn-1865",
       "willie-mciver-1865",
       "sammy-mcclure-1865",
@@ -637,7 +637,7 @@
     "players": [
       "fred-thompson-bolton-wanderers-1865",
       "walter-brown-bolton-wanderers-1865",
-      "fred-halliday-bolton-wanderers-1865",
+      "fred-halliday-1865",
       "john-boyd-bolton-wanderers-1865",
       "sam-greenhalgh-1865",
       "bob-taylor-1865",
@@ -688,11 +688,11 @@
       "alfred-nelmes-grimsby-town-1865",
       "duncan-ronaldson-grimsby-town-1865",
       "robert-hogg-grimsby-town-1865",
-      "bill-appleyard-grimsby-town-1865",
+      "bill-appleyard-1865",
       "harry-fletcher-1865",
       "colin-mclatchie-grimsby-town-1865",
-      "dave-gardner-grimsby-town-1865",
-      "fred-rouse-grimsby-town-1865",
+      "dave-gardner-1865",
+      "fred-rouse-1865",
       "jimmy-long-grimsby-town-1865",
       "harry-singleton-grimsby-town-1865"
     ],
@@ -725,7 +725,7 @@
       "matt-kingsley-1865",
       "tommy-davidson-newcastle-united-1865",
       "william-agnew-newcastle-united-1865",
-      "alex-caie-newcastle-united-1865",
+      "alex-caie-1865",
       "andrew-aitken-1865",
       "jack-carr-1865",
       "bob-roberts-newcastle-united-1865",
@@ -733,7 +733,7 @@
       "robert-mccoll-newcastle-united-1865",
       "jock-rutherford-newcastle-united-1865",
       "andy-gardner-newcastle-united-1865",
-      "bob-benson-newcastle-united-1865",
+      "bob-benson-1865",
       "alec-gardner-newcastle-united-1865",
       "arthur-turner-newcastle-united-1865",
       "bobby-templeton-1865-2"
@@ -748,14 +748,14 @@
       "jim-iremonger-1865",
       "george-henderson-nottingham-forest-1865",
       "frank-forman-1875",
-      "bob-norris-nottingham-forest-1865",
+      "bob-norris-1865",
       "matthew-broughton-nottingham-forest-1865",
       "jack-calvey-nottingham-forest-1865",
       "sammy-timmins-1865",
       "grenville-morris-1877",
       "fred-forman-1873",
       "alfred-turner-nottingham-forest-1865",
-      "sidney-sugden-nottingham-forest-1865",
+      "sidney-sugden-1865",
       "alf-spouncer-1877"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4159, https://www.lfchistory.net/games/4175). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
@@ -811,7 +811,7 @@
       "billy-maxwell-sunderland-1865",
       "colin-mclatchie-1865",
       "robbie-robinson-sunderland-1865",
-      "joe-hewitt-sunderland-1865",
+      "joe-hewitt-1865",
       "george-bridgett-sunderland-1865"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4145, https://www.lfchistory.net/games/4171). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
@@ -819,7 +819,7 @@
   {
     "club": "west-bromwich-albion",
     "players": [
-      "ike-webb-west-bromwich-albion-1865",
+      "ike-webb-1865",
       "jackie-kifford-west-bromwich-albion-1865",
       "amos-adams-west-bromwich-albion-1865",
       "arthur-randle-west-bromwich-albion-1865",
@@ -827,9 +827,9 @@
       "harry-hadley-1877",
       "jimmy-mclean-west-bromwich-albion-1865",
       "charlie-simmons-west-bromwich-albion-1865",
-      "billy-lee-west-bromwich-albion-1865",
+      "billy-lee-1878",
       "fred-buck-1865-2",
-      "george-dorsett-west-bromwich-albion-1865",
+      "george-dorsett-1865",
       "oliver-taylor-west-bromwich-albion-1865",
       "dan-nurse-west-bromwich-albion-1865",
       "tommy-worton-west-bromwich-albion-1865"
@@ -845,12 +845,217 @@
       "jack-whitehouse-wolverhampton-wanderers-1865",
       "ted-pheasant-1877",
       "william-annis-wolverhampton-wanderers-1865",
-      "adam-haywood-wolverhampton-wanderers-1865",
+      "adam-haywood-1875",
       "william-beats-wolverhampton-wanderers-1865",
       "billy-wooldridge-1865",
       "jack-miller-1865",
       "george-walker-wolverhampton-wanderers-1865"
     ],
     "notes": "R-517: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4154, https://www.lfchistory.net/games/4177). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and unreadable entries left out. No entry copied from another season."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-anderson-1878",
+      "john-dick-1877",
+      "duncan-mcnichol-1876",
+      "jimmy-jackson-1865-2",
+      "sandy-main-1873",
+      "jimmy-ashcroft-1878",
+      "william-bradshaw-1882",
+      "archie-cross-1865",
+      "bill-gooing-1865",
+      "tommy-briercliffe-1865",
+      "walter-anderson-1879",
+      "percy-sands-1865",
+      "tommy-shanks-1880",
+      "tim-coleman-1881"
+    ],
+    "notes": "R-524: men placed at royal-arsenal in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1380045, https://www.wikidata.org/wiki/Q2899411, https://www.wikidata.org/wiki/Q2899603, https://www.wikidata.org/wiki/Q366710, https://www.wikidata.org/wiki/Q4786666, https://www.wikidata.org/wiki/Q5314528, https://www.wikidata.org/wiki/Q667804, https://www.wikidata.org/wiki/Q681023, https://www.wikidata.org/wiki/Q723521, https://www.wikidata.org/wiki/Q7417362, https://www.wikidata.org/wiki/Q7819252, https://www.wikidata.org/wiki/Q7819847, https://www.wikidata.org/wiki/Q7964163, https://www.wikidata.org/wiki/Q8005844)"
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "robert-davies-1876",
+      "peter-chambers-1865",
+      "billy-wedlock-1880-bristol-city",
+      "harry-clay-1865",
+      "herbert-banks-1873",
+      "billy-tuft-1865",
+      "jimmy-jay-1879",
+      "tom-boucher-1873",
+      "alf-dean-1877",
+      "michael-good-1865"
+    ],
+    "notes": "R-524: men placed at bristol-city in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q19560322, https://www.wikidata.org/wiki/Q19568032, https://www.wikidata.org/wiki/Q4721655, https://www.wikidata.org/wiki/Q4913401, https://www.wikidata.org/wiki/Q5667946, https://www.wikidata.org/wiki/Q5733558, https://www.wikidata.org/wiki/Q6830676, https://www.wikidata.org/wiki/Q7173225, https://www.wikidata.org/wiki/Q719377, https://www.wikidata.org/wiki/Q7815017)"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "harry-stafford-1869",
+      "billy-morgan-1878",
+      "jimmy-whitehouse-1865-2",
+      "john-banks-1875",
+      "vince-hayes-1865",
+      "tommy-morrison-1865",
+      "henry-small-1865",
+      "charlie-richards-1875",
+      "alex-downie-1865",
+      "jack-peddie-1865",
+      "daniel-hurst-1865",
+      "john-christie-1865-2",
+      "herbert-birchenough-1865",
+      "billy-ball-1876"
+    ],
+    "notes": "R-524: men placed at newton-heath in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1608071, https://www.wikidata.org/wiki/Q2347898, https://www.wikidata.org/wiki/Q3306011, https://www.wikidata.org/wiki/Q387620, https://www.wikidata.org/wiki/Q4155283, https://www.wikidata.org/wiki/Q4913061, https://www.wikidata.org/wiki/Q5085457, https://www.wikidata.org/wiki/Q5217561, https://www.wikidata.org/wiki/Q5728410, https://www.wikidata.org/wiki/Q6201561, https://www.wikidata.org/wiki/Q6220553, https://www.wikidata.org/wiki/Q6226038, https://www.wikidata.org/wiki/Q736407, https://www.wikidata.org/wiki/Q7819720)"
+  },
+  {
+    "club": "chesterfield-town",
+    "players": [
+      "isaac-tomlinson-1865",
+      "harry-thorpe-1880",
+      "frank-newton-1865",
+      "henry-clutterbuck-1865"
+    ],
+    "notes": "R-524: men placed at chesterfield-town in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10429790, https://www.wikidata.org/wiki/Q10432379, https://www.wikidata.org/wiki/Q10507420, https://www.wikidata.org/wiki/Q6077221)"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "peter-mcbride-1877",
+      "william-kirby-1882",
+      "rab-howell-1869",
+      "harry-wilcox-1865",
+      "jack-warner-1883",
+      "percy-smith-1865",
+      "dicky-bond-1883-preston-north-end"
+    ],
+    "notes": "R-524: men placed at preston-north-end in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q20744069, https://www.wikidata.org/wiki/Q3415975, https://www.wikidata.org/wiki/Q5273839, https://www.wikidata.org/wiki/Q5673365, https://www.wikidata.org/wiki/Q6115666, https://www.wikidata.org/wiki/Q7167581, https://www.wikidata.org/wiki/Q7175741)"
+  },
+  {
+    "club": "barnsley",
+    "players": [
+      "don-lees-1873",
+      "james-hay-1865-2",
+      "benny-green-1865",
+      "paddy-travers-1883",
+      "john-lang-1865",
+      "frank-cornan-1865",
+      "alf-west-1865",
+      "ned-lake-1865"
+    ],
+    "notes": "R-524: men placed at barnsley in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15991674, https://www.wikidata.org/wiki/Q4721788, https://www.wikidata.org/wiki/Q4889992, https://www.wikidata.org/wiki/Q5292988, https://www.wikidata.org/wiki/Q5485966, https://www.wikidata.org/wiki/Q6135748, https://www.wikidata.org/wiki/Q7123638, https://www.footballfacts.co.uk/clubs/england/barnsley/barnsley.php)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "william-mcmillan-1865-2",
+      "alf-webb-1865",
+      "jimmy-hartley-1876",
+      "peter-proudfoot-1865-2",
+      "wally-smith-1874",
+      "john-crawford-1880",
+      "tom-mcinnes-1873",
+      "george-fraser-1865",
+      "corkie-blow-1865",
+      "dennis-odonnell-1865",
+      "william-pallister-1884",
+      "billy-simpson-1865",
+      "freddy-simpson-1865"
+    ],
+    "notes": "R-524: men placed at lincoln-city in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10554876, https://www.wikidata.org/wiki/Q10556409, https://www.wikidata.org/wiki/Q10556429, https://www.wikidata.org/wiki/Q10557627, https://www.wikidata.org/wiki/Q15996494, https://www.wikidata.org/wiki/Q15998091, https://www.wikidata.org/wiki/Q4721785, https://www.wikidata.org/wiki/Q4913309, https://www.wikidata.org/wiki/Q5258802, https://www.wikidata.org/wiki/Q5496910, https://www.wikidata.org/wiki/Q6200309, https://www.wikidata.org/wiki/Q7816826, https://www.wikidata.org/wiki/Q8015499)"
+  },
+  {
+    "club": "glossop-north-end",
+    "players": [
+      "john-goodall-1863",
+      "george-badenoch-1865",
+      "bob-jack-1876",
+      "john-boden-1865"
+    ],
+    "notes": "R-524: men placed at glossop-north-end in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q1028592, https://www.wikidata.org/wiki/Q21997402, https://www.wikidata.org/wiki/Q4932907, https://www.wikidata.org/wiki/Q6222331)"
+  },
+  {
+    "club": "gainsborough-trinity",
+    "players": [
+      "charlie-howlett-1865",
+      "harry-davies-1865-2",
+      "jim-bagshaw-1865"
+    ],
+    "notes": "R-524: men placed at gainsborough-trinity in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q5085049, https://www.wikidata.org/wiki/Q5668286, https://www.footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php)"
+  },
+  {
+    "club": "burton-united",
+    "players": [
+      "harry-ashby-1875",
+      "archie-livingstone-1872-2",
+      "john-lewis-1881",
+      "tommy-arkesden-1878",
+      "harry-digweed-1878",
+      "jack-sheffield-1879",
+      "charlie-aston-1865"
+    ],
+    "notes": "R-524: men placed at burton-united in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q16003818, https://www.wikidata.org/wiki/Q16030762, https://www.wikidata.org/wiki/Q22087144, https://www.wikidata.org/wiki/Q4786726, https://www.wikidata.org/wiki/Q5084459, https://www.wikidata.org/wiki/Q6244754, https://www.wikidata.org/wiki/Q7819183)"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "harry-stirzaker-1865",
+      "bob-birkett-1865",
+      "jack-scott-1865",
+      "jack-parkinson-1865",
+      "harold-hardman-1882",
+      "william-anderton-1865",
+      "tom-wolstenholme-1865"
+    ],
+    "notes": "R-524: men placed at blackpool in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10404804, https://www.wikidata.org/wiki/Q10511336, https://www.wikidata.org/wiki/Q1362212, https://www.wikidata.org/wiki/Q4931837, https://www.wikidata.org/wiki/Q6114523, https://www.wikidata.org/wiki/Q6115058, https://www.wikidata.org/wiki/Q8004422)"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "alec-stewart-1865",
+      "archie-ling-1881",
+      "septimus-atterbury-1880"
+    ],
+    "notes": "R-524: men placed at leicester-fosse in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10490343, https://www.wikidata.org/wiki/Q20811180, https://www.wikidata.org/wiki/Q7452297)"
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "john-murphy-1872",
+      "billy-langham-1876",
+      "jack-price-1865",
+      "frank-foxall-1865",
+      "charles-laverick-1881",
+      "jack-aston-1865",
+      "alonzo-drake-1865"
+    ],
+    "notes": "R-524: men placed at doncaster-rovers in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10464852, https://www.wikidata.org/wiki/Q10557281, https://www.wikidata.org/wiki/Q16031260, https://www.wikidata.org/wiki/Q4734551, https://www.wikidata.org/wiki/Q4912880, https://www.wikidata.org/wiki/Q5561725, https://www.wikidata.org/wiki/Q6114672)"
+  },
+  {
+    "club": "stockport-county",
+    "players": [
+      "joe-butler-1865",
+      "joe-raby-1873",
+      "tom-brittleton-1882",
+      "joe-foster-1865"
+    ],
+    "notes": "R-524: men placed at stockport-county in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q15996404, https://www.wikidata.org/wiki/Q15998567, https://www.wikidata.org/wiki/Q7815068, https://www.footballfacts.co.uk/clubs/england/stockport-county/stockport-county.php)"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "joe-taylor-1865",
+      "fred-barron-1865",
+      "harry-ross-1865",
+      "william-howarth-1875",
+      "george-lockhart-1877",
+      "cornelius-hogan-1878",
+      "arthur-dixon-1865",
+      "thomas-howarth-1879",
+      "cuthbert-storey-1878",
+      "arthur-bell-1865"
+    ],
+    "notes": "R-524: men placed at burnley in 1902-03 by Wikidata P54 full statements (year-resolution spans covering the season) or club-page spans; not a full squad, nothing copied from another season. Sources: https://query.wikidata.org/ (https://www.wikidata.org/wiki/Q10487256, https://www.wikidata.org/wiki/Q3624251, https://www.wikidata.org/wiki/Q4798469, https://www.wikidata.org/wiki/Q5171387, https://www.wikidata.org/wiki/Q5196809, https://www.wikidata.org/wiki/Q5494548, https://www.wikidata.org/wiki/Q5541792, https://www.wikidata.org/wiki/Q6212619, https://www.wikidata.org/wiki/Q7790854, https://www.wikidata.org/wiki/Q8012591)"
   }
 ]

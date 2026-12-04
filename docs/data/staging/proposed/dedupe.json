@@ -12477,5 +12477,456 @@
     ],
     "squads": [],
     "notes": "R-525: different men (Ernest Needham b. 21 Jan 1873; Archie Needham b. 2 Aug 1881), both with own articles."
+  },
+  {
+    "keep": "joe-clegg-1869",
+    "drop": "joe-clegg-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4611",
+      "https://en.wikipedia.org/wiki/Joe_Clegg"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1869-05-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "lorenzo-evans-1878",
+    "drop": "lorenzo-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4614",
+      "https://en.wikipedia.org/wiki/Lorenzo_Evans"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1878-03-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-brown-1870",
+    "drop": "bob-brown-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4634",
+      "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1870)"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1870-08-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-hartley-1876",
+    "drop": "jimmy-hartley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1876-10-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-spiksley-1870",
+    "drop": "fred-spiksley-glossop-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4213",
+      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1870-01-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "hugh-morgan-1865",
+    "drop": "hugh-morgan-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4144",
+      "https://www.lfchistory.net/games/4126"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1869-09-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "dave-gardner-1865",
+    "drop": "dave-gardner-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4172",
+      "https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1873-03-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-somers-1865",
+    "drop": "peter-somers-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4143",
+      "https://en.wikipedia.org/wiki/Peter_Somers"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-06-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-ray-1865",
+    "drop": "dick-ray-chesterfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4214",
+      "https://en.wikipedia.org/wiki/Dick_Ray"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1876-02-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-norris-1865",
+    "drop": "bob-norris-nottingham-forest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4616",
+      "https://www.lfchistory.net/games/4632"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-03-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-appleyard-1865",
+    "drop": "bill-appleyard-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4157",
+      "https://www.lfchistory.net/games/4142"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-11-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ike-webb-1865",
+    "drop": "ike-webb-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4219",
+      "https://www.lfchistory.net/games/4149"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1874-10-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-shepherd-1885",
+    "drop": "albert-shepherd-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4240",
+      "https://en.wikipedia.org/wiki/Albert_Shepherd_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-09-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-davies-1886",
+    "drop": "arthur-davies-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4219",
+      "https://en.wikipedia.org/wiki/Arthur_Davies_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-01-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-fleming-1865",
+    "drop": "george-fleming-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4627",
+      "https://www.lfchistory.net/games/4610"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1869-05-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-capes-1865-2",
+    "drop": "arthur-capes-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4242",
+      "https://en.wikipedia.org/wiki/Arthur_Capes"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-02-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "johnny-mcmillan-1871",
+    "drop": "johnny-mcmillan-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4236",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1871-02-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "johnny-mcmillan-1871",
+    "drop": "johnny-mcmillan-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4114",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1871-02-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-wall-1865",
+    "drop": "george-wall-barnsley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4218",
+      "https://en.wikipedia.org/wiki/George_Wall"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1885-02-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alex-bell-1882",
+    "drop": "alex-bell-newton-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4227",
+      "https://en.wikipedia.org/wiki/Alex_Bell"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1882-10-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-benson-1865",
+    "drop": "bob-benson-newcastle-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4168",
+      "https://en.wikipedia.org/wiki/Bob_Benson_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-02-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-dorsett-1865",
+    "drop": "george-dorsett-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4233",
+      "https://www.lfchistory.net/games/4149"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-08-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-hewitt-1865",
+    "drop": "joe-hewitt-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4171",
+      "https://en.wikipedia.org/wiki/Joe_Hewitt_(footballer,_born_1881)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-05-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-halliday-1865",
+    "drop": "fred-halliday-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4151",
+      "https://www.lfchistory.net/games/4131"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-04-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alex-caie-1865",
+    "drop": "alex-caie-newcastle-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4153",
+      "https://www.lfchistory.net/games/4121"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1877-06-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "isaac-tomlinson-1865",
+    "drop": "isaac-tomlinson-chesterfield-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4230",
+      "https://en.wikipedia.org/wiki/Isaac_Tomlinson"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-04-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-cornan-1865",
+    "drop": "frank-cornan-barnsley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4228",
+      "https://en.wikipedia.org/wiki/Frank_Cornan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-05-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-mounteney-1865",
+    "drop": "arthur-mounteney-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4232",
+      "https://en.wikipedia.org/wiki/Arthur_Mounteney"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1883-02-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-rouse-1865",
+    "drop": "fred-rouse-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4172",
+      "https://en.wikipedia.org/wiki/Fred_Rouse_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1881-11-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-smith-1865",
+    "drop": "walter-smith-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4232",
+      "https://en.wikipedia.org/wiki/Walter_Smith_(footballer,_born_1884)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-03-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-hewitson-1865",
+    "drop": "bob-hewitson-barnsley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4228",
+      "https://en.wikipedia.org/wiki/Bob_Hewitson"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1884-02-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sidney-sugden-1865",
+    "drop": "sidney-sugden-nottingham-forest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4175",
+      "https://en.wikipedia.org/wiki/Sidney_Sugden"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1880-10-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "herbert-broomfield-1865",
+    "drop": "herbert-broomfield-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4240",
+      "https://en.wikipedia.org/wiki/Herbert_Broomfield"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-12-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "walter-whittaker-1878",
+    "drop": "walter-whittaker-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4144",
+      "https://www.lfchistory.net/games/4163"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-09-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "herbert-chapman-1878",
+    "drop": "herbert-chapman-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4156",
+      "https://en.wikipedia.org/wiki/Herbert_Chapman"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-01-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "adam-haywood-1875",
+    "drop": "adam-haywood-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4154",
+      "https://www.lfchistory.net/games/4133"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1875-03-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-dean-1877",
+    "drop": "alf-dean-bristol-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4226",
+      "https://en.wikipedia.org/wiki/Alf_Dean"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1877-01-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-pheasant-1877",
+    "drop": "ted-pheasant-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4233",
+      "https://en.wikipedia.org/wiki/Ted_Pheasant"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1877-02-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-turner-1879",
+    "drop": "percy-turner-grimsby-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4234",
+      "https://en.wikipedia.org/wiki/Percy_Turner"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-08-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-bromage-1879",
+    "drop": "harry-bromage-burton-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4239",
+      "https://en.wikipedia.org/wiki/Harry_Bromage"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1879-05-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-lee-1878",
+    "drop": "billy-lee-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/4149",
+      "https://www.lfchistory.net/games/4162"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1878-08-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
