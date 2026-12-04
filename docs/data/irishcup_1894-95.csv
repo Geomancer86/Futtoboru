@@ -1,0 +1,29 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,belview,4,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2,,st-columbs-court,bright-stars,,,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup;walkover advanced: St Columb's Court (bold in source)
+R2,,royal-west-kent-regiment,derry-north-end,1,1,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2,,limavady,st-columbs-hall-celtic,0,2,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2,,royal-inniskilling-fusiliers,strabane,2,2,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2r,,derry-north-end,royal-west-kent-regiment,0,3,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2r,,strabane,royal-inniskilling-fusiliers,0,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R2r2,,royal-inniskilling-fusiliers,strabane,2,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,cliftonville,distillery,0,5,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,donacloney,glentoran,2,7,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,linfield,13th-hussars,10,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,moyola-park,belfast-celtic,4,7,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,st-columbs-court,royal-west-kent-regiment,1,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,royal-inniskilling-fusiliers,st-columbs-hall-celtic,1,2,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R3,,britannia,montpelier,,,,,"https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup;walkover; Montpelier plays the fourth round (page bolds the w/o); advanced: Montpelier (inferred from the next round, not printed)"
+R3,,dublin-university,athlone-town,,,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup;walkover advanced: Dublin University (bold in source)
+R3,,leinster-nomads,gpo,,,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup;walkover advanced: Leinster Nomads (bold in source)
+R3,,st-helens,bohemians,,,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup;walkover advanced: Bohemians (bold in source)
+R4,,leinster-nomads,dublin-university,0,2,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R4,,bohemians,montpelier,3,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R5,,bohemians,glentoran,6,4,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R5,,dublin-university,belfast-celtic,1,3,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R5,,distillery,linfield,0,0,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R5,,st-columbs-hall-celtic,st-columbs-court,3,1,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+R5r,,linfield,distillery,4,1,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+SF,,bohemians,st-columbs-hall-celtic,4,1,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+SF,,linfield,belfast-celtic,6,1,,,https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup
+F,1895-03-23,linfield,bohemians,10,1,2000,"Solitude, Belfast",https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup

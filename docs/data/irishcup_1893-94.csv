@@ -1,0 +1,24 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,donacloney,belview,6,4,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R1,,bright-stars,st-columbs-hall-celtic,1,3,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R1,,st-columbs-court,derry-north-end,6,1,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R1,,coleraine-ymca,kilrea,,,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;walkover advanced: Kilrea (bold in source)
+R1,,royal-inniskilling-fusiliers,lifford,,,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;walkover advanced: Royal Inniskilling Fusiliers (bold in source)
+R2,,st-columbs-court,st-columbs-hall-celtic,6,1,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R2,,limavady,kilrea,,,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;walkover advanced: Limavady (bold in source)
+R2,,royal-inniskilling-fusiliers,strabane,,,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;walkover advanced: Strabane (bold in source)
+R3,,st-columbs-court,limavady,4,1,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R3,,bohemians,leinster-nomads,1,0,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R3,,dublin-university,montpelier,,,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;walkover advanced: Montpelier (bold in source)
+R4,,ulster,distillery,0,6,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R4,,linfield,glentoran,4,0,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R4,,donacloney,cliftonville,1,4,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R4,,moyola-park,ligoniel,0,4,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R4,,strabane,st-columbs-court,1,3,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R4,,bohemians,montpelier,7,0,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R5,,ligoniel,cliftonville,2,4,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+R5,,bohemians,st-columbs-court,4,3,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup;footnote: a replay was ordered after a protest; Bohemians refused to play and St Columb's Court progressed
+SF,,distillery,st-columbs-court,8,3,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+SF,,linfield,cliftonville,3,2,,,https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+F,1894-03-17,distillery,linfield,2,2,5500,"Solitude, Belfast",https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
+Fr,1894-04-18,distillery,linfield,3,2,,"Solitude, Belfast",https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup
