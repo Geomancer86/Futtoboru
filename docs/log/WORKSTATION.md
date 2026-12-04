@@ -1199,3 +1199,5 @@
 - 2026-12-04 · MERGE · W-03 @ 6214d087 · per-game era schedule + ledger (optional SaveGame eraSchedule/eraLedger, SAVE_VERSION 6 unchanged, Historical writes no key); EraRules reads the game's profile; EraScheduleSeasonIdentityTest (seed 1888, 200 days, identical fingerprint). Local fast tier green on the merged tree. Note for W-05: a Living game with an empty schedule plays as Historical; W-05 decides V hold-back once it fills the schedule. Branch deleted (D49).
 - 2026-12-04 · MERGE · RAT-E1 @ 38508270 · ratings_from_evidence.py: proposals 1892-93 121/736, 1893-94 165/790; G2.ratings gate row (L2 80%) into research; gaps (null apps, no caps/honours) taken by the research loop as R-715. Branch deleted (D49).
 - 2026-12-04 · CLAIM · W-04 (D63)
+- 2026-12-04 · MERGE · W-04 @ d6f8d6d4 · PressureLedger: injuries, scoring, crowd-safety, solvency, competitiveness, wages; monthly, all clubs, Living History only; optional SaveGame.pressureLedger (SAVE_VERSION unchanged); baselines placeholder (D30). Approximations for W-05: injuries not foul-caused, solvency a snapshot, wages no high/low test. Branch deleted (D49).
+- 2026-12-04 · CLAIM · W-05 (D63, Opus)
