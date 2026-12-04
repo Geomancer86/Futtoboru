@@ -21,3 +21,22 @@ Branch `ws/R-R-505`, 2026-12-04. Sonnet lane. Sourced men per club = men in the 
 ## Next
 1. Walsall, Darwen, Loughborough, Barnsley, Luton, Grimsby, Leicester Fosse, Glossop still need a named source: category scans for the remaining Walsall/Barnsley/Leicester/Luton/Grimsby players, newspaper-free club histories.
 2. Births for the placeholder men by the Wikidata P54 sweep.
+
+## Fold (R-505, 2026-12-04)
+- `incoming/R-505/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 35 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/squads.json`: 0 new, 0 identical, 12 differing, 12 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1898-99/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `glossop-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `loughborough` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `luton-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `grimsby-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `gainsborough-trinity` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `new-brighton-tower` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)

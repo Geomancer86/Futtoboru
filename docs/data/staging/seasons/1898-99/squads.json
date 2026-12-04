@@ -853,9 +853,18 @@
       "john-dick-1877",
       "john-anderson-1878",
       "fred-davis-1871",
-      "adam-haywood-1875"
+      "adam-haywood-1875",
+      "alex-mcconnell-1875",
+      "john-mcavoy-1878",
+      "fergus-hunt-1876",
+      "craig-mcgeoch-royal-arsenal-1865",
+      "david-hannah-royal-arsenal-1865",
+      "james-moir-royal-arsenal-1865",
+      "herbert-shaw-royal-arsenal-1865",
+      "ernest-cottrell-royal-arsenal-1865",
+      "thomas-hamilton-royal-arsenal-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adam_Haywood https://en.wikipedia.org/wiki/Andrew_Mitchell_(footballer,_born_1879) https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868) https://en.wikipedia.org/wiki/Fred_Davis_(footballer,_born_1871) https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1878) https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adam_Haywood https://en.wikipedia.org/wiki/Andrew_Mitchell_(footballer,_born_1879) https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868) https://en.wikipedia.org/wiki/Fred_Davis_(footballer,_born_1871) https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1878) https://en.wikipedia.org/wiki/John_Dick_(footballer,_born_1876) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Alex_McConnell https://en.wikipedia.org/wiki/Fergus_Hunt https://en.wikipedia.org/wiki/John_McAvoy_(footballer) https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
   },
   {
     "club": "luton-town",
@@ -866,9 +875,11 @@
       "tom-mcinnes-1869",
       "bill-perkins-1876",
       "harry-crump-1873",
-      "harry-williams-luton-town-1865"
+      "harry-williams-luton-town-1865",
+      "george-hewitt-1878",
+      "james-kemplay-luton-town-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bill_Perkins_(footballer,_born_1876) https://en.wikipedia.org/wiki/George_Ekins https://en.wikipedia.org/wiki/Harry_Crump_(footballer) https://en.wikipedia.org/wiki/Hugh_Galbraith_(footballer) https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer) https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bill_Perkins_(footballer,_born_1876) https://en.wikipedia.org/wiki/George_Ekins https://en.wikipedia.org/wiki/Harry_Crump_(footballer) https://en.wikipedia.org/wiki/Hugh_Galbraith_(footballer) https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer) https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Hewitt_(footballer) https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._seasons"
   },
   {
     "club": "grimsby-town",
@@ -879,9 +890,11 @@
       "wilson-greenwood-1871",
       "paddy-gray-1865",
       "alf-nelmes-1865",
-      "george-mountain-1865"
+      "george-mountain-1865",
+      "james-cockshutt-1872",
+      "tom-stewart-grimsby-town-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Charlie_Richards https://en.wikipedia.org/wiki/Fred_Nidd https://en.wikipedia.org/wiki/Herbert_Chapman https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Wilson_Greenwood"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Charlie_Richards https://en.wikipedia.org/wiki/Fred_Nidd https://en.wikipedia.org/wiki/Herbert_Chapman https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players https://en.wikipedia.org/wiki/Wilson_Greenwood R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/James_Cockshutt https://en.wikipedia.org/wiki/Tom_Stewart_(Scottish_footballer)"
   },
   {
     "club": "lincoln-city",
@@ -927,9 +940,12 @@
       "thomas-smith-1869",
       "harry-davis-1879",
       "arthur-worrall-1869",
-      "don-lees-1873"
+      "don-lees-1873",
+      "dickie-jones-1874",
+      "walter-hepworth-1878",
+      "john-mccartney-barnsley-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Arthur_Worrall https://en.wikipedia.org/wiki/Don_Lees https://en.wikipedia.org/wiki/Harry_Davis_(footballer,_born_1879) https://en.wikipedia.org/wiki/Thomas_Smith_(English_footballer)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Arthur_Worrall https://en.wikipedia.org/wiki/Don_Lees https://en.wikipedia.org/wiki/Harry_Davis_(footballer,_born_1879) https://en.wikipedia.org/wiki/Thomas_Smith_(English_footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Dickie_Jones_(footballer,_born_1874) https://en.wikipedia.org/wiki/Walter_Hepworth"
   },
   {
     "club": "leicester-fosse",
@@ -941,18 +957,28 @@
       "jimmy-brown-1869",
       "billy-dorrell-1865",
       "richard-jones-1865",
-      "walter-robinson-1865"
+      "walter-robinson-1865",
+      "tommy-galbraith-1875"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Swift_(footballer) https://en.wikipedia.org/wiki/Harry_Bailey_(footballer) https://en.wikipedia.org/wiki/Johnny_McMillan https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players https://en.wikipedia.org/wiki/William_Keech"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Swift_(footballer) https://en.wikipedia.org/wiki/Harry_Bailey_(footballer) https://en.wikipedia.org/wiki/Johnny_McMillan https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players https://en.wikipedia.org/wiki/William_Keech R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._seasons https://en.wikipedia.org/wiki/Tommy_Galbraith"
   },
   {
     "club": "burton-swifts",
     "players": [
       "adrian-capes-1873",
       "charlie-satterthwaite-1865-2",
-      "george-warren-1880"
+      "george-warren-1880",
+      "george-goodchild-1875",
+      "harry-griffiths-1875",
+      "john-lavery-1877",
+      "micky-noon-1865",
+      "harry-mainman-1877",
+      "thomas-knibbs-burton-swifts-1865",
+      "walter-perry-1865",
+      "fred-waterson-1877",
+      "frank-burton-burton-swifts-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adrian_Capes https://en.wikipedia.org/wiki/Charlie_Satterthwaite https://en.wikipedia.org/wiki/George_Warren_(footballer)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Adrian_Capes https://en.wikipedia.org/wiki/Charlie_Satterthwaite https://en.wikipedia.org/wiki/George_Warren_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Fred_Waterson https://en.wikipedia.org/wiki/George_Goodchild_(footballer) https://en.wikipedia.org/wiki/Harry_Griffiths_(footballer,_born_1875) https://en.wikipedia.org/wiki/Harry_Mainman https://en.wikipedia.org/wiki/John_Lavery_(footballer,_born_1877) https://en.wikipedia.org/wiki/Micky_Noon https://en.wikipedia.org/wiki/Thomas_Knibbs https://en.wikipedia.org/wiki/Walter_Perry_(footballer) https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
   },
   {
     "club": "gainsborough-trinity",
@@ -965,27 +991,36 @@
       "charlie-howlett-1864",
       "george-spence-1877",
       "harry-munro-gainsborough-trinity-1865",
-      "john-scott-1865-2"
+      "john-scott-1865-2",
+      "eddie-gettins-1883",
+      "george-hall-gainsborough-trinity-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bernard_Pumfrey https://en.wikipedia.org/wiki/Charles_Walters_(footballer) https://en.wikipedia.org/wiki/Charlie_Howlett https://en.wikipedia.org/wiki/George_Cuckson https://en.wikipedia.org/wiki/George_Spence_(footballer,_born_1877) https://en.wikipedia.org/wiki/Harry_Munro_(footballer) https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872) https://en.wikipedia.org/wiki/Tom_Bayley_(footballer,_born_1868) https://en.wikipedia.org/wiki/Walter_Wigmore"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Bernard_Pumfrey https://en.wikipedia.org/wiki/Charles_Walters_(footballer) https://en.wikipedia.org/wiki/Charlie_Howlett https://en.wikipedia.org/wiki/George_Cuckson https://en.wikipedia.org/wiki/George_Spence_(footballer,_born_1877) https://en.wikipedia.org/wiki/Harry_Munro_(footballer) https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872) https://en.wikipedia.org/wiki/Tom_Bayley_(footballer,_born_1868) https://en.wikipedia.org/wiki/Walter_Wigmore R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Eddie_Gettins https://footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php"
   },
   {
     "club": "walsall",
     "players": [
       "caesar-jenkyns-1866",
       "jack-aston-1865",
-      "alf-dean-1877"
+      "alf-dean-1877",
+      "tommy-vail-1873",
+      "arthur-griffin-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Dean https://en.wikipedia.org/wiki/Caesar_Jenkyns https://en.wikipedia.org/wiki/Jack_Aston"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Dean https://en.wikipedia.org/wiki/Caesar_Jenkyns https://en.wikipedia.org/wiki/Jack_Aston R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer) https://en.wikipedia.org/wiki/Tommy_Vail"
   },
   {
     "club": "darwen",
     "players": [
       "ellis-hargreaves-1865",
       "thomas-woolfall-1871",
-      "rupert-cawthorne-1879"
+      "rupert-cawthorne-1879",
+      "billy-greer-1872",
+      "oliver-pilkington-darwen-1865",
+      "billy-joy-1863",
+      "robert-fish-1871",
+      "willie-mciver-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Ellis_Hargreaves https://en.wikipedia.org/wiki/Rupert_Cawthorne https://en.wikipedia.org/wiki/Thomas_Woolfall"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Ellis_Hargreaves https://en.wikipedia.org/wiki/Rupert_Cawthorne https://en.wikipedia.org/wiki/Thomas_Woolfall R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Billy_Greer_(footballer) https://en.wikipedia.org/wiki/Billy_Joy https://en.wikipedia.org/wiki/Robert_Fish_(footballer) https://en.wikipedia.org/wiki/Willie_McIver https://footballfacts.co.uk/clubs/england/darwen/darwen.php"
   },
   {
     "club": "new-brighton-tower",
@@ -999,18 +1034,21 @@
       "harry-hammond-1868",
       "smart-arridge-1872",
       "tommy-allison-1875",
-      "tommy-becton-1878"
+      "tommy-becton-1878",
+      "josh-hargreaves-1870"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Milward https://en.wikipedia.org/wiki/Charlie_McEleny https://en.wikipedia.org/wiki/Dan_Cunliffe https://en.wikipedia.org/wiki/David_Haddow https://en.wikipedia.org/wiki/Harry_Hammond_(footballer) https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer) https://en.wikipedia.org/wiki/Smart_Arridge https://en.wikipedia.org/wiki/Tommy_Allison https://en.wikipedia.org/wiki/Tommy_Becton https://en.wikipedia.org/wiki/Tommy_Leigh_(footballer,_born_1875)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/Alf_Milward https://en.wikipedia.org/wiki/Charlie_McEleny https://en.wikipedia.org/wiki/Dan_Cunliffe https://en.wikipedia.org/wiki/David_Haddow https://en.wikipedia.org/wiki/Harry_Hammond_(footballer) https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer) https://en.wikipedia.org/wiki/Smart_Arridge https://en.wikipedia.org/wiki/Tommy_Allison https://en.wikipedia.org/wiki/Tommy_Becton https://en.wikipedia.org/wiki/Tommy_Leigh_(footballer,_born_1875) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Josh_Hargreaves"
   },
   {
     "club": "loughborough",
     "players": [
       "septimus-atterbury-1880",
       "watty-allan-1868",
-      "james-tebbs-1878"
+      "james-tebbs-1878",
+      "horace-pike-1869",
+      "john-nichols-loughborough-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/James_Tebbs https://en.wikipedia.org/wiki/Septimus_Atterbury https://en.wikipedia.org/wiki/Watty_Allan R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Horace_Pike https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer)"
   },
   {
     "club": "glossop-north-end",
@@ -1018,8 +1056,13 @@
       "james-mcewen-1872",
       "george-colville-1876",
       "ted-killean-1874",
-      "thomas-bartley-1874"
+      "thomas-bartley-1874",
+      "thomas-clifford-1874",
+      "joe-lumsden-1865",
+      "willie-orr-1875",
+      "jack-pryce-1874",
+      "bobby-colvin-1865"
     ],
-    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Colville https://en.wikipedia.org/wiki/James_McEwen_(footballer) https://en.wikipedia.org/wiki/Ted_Killean https://en.wikipedia.org/wiki/Thomas_Bartley_(footballer)"
+    "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://en.wikipedia.org/wiki/George_Colville https://en.wikipedia.org/wiki/James_McEwen_(footballer) https://en.wikipedia.org/wiki/Ted_Killean https://en.wikipedia.org/wiki/Thomas_Bartley_(footballer) R-505: men a fetched page places at the club in 1898-99 (Wikipedia infobox spans, lists of seasons/players, footballfacts.co.uk club pages); not a full squad. Sources: https://en.wikipedia.org/wiki/Bobby_Colvin https://en.wikipedia.org/wiki/Jack_Pryce https://en.wikipedia.org/wiki/Joe_Lumsden https://en.wikipedia.org/wiki/Thomas_Clifford_(footballer) https://en.wikipedia.org/wiki/Willie_Orr_(footballer,_born_1875)"
   }
 ]
