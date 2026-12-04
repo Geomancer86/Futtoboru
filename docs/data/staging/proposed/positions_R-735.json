@@ -1,5 +1,5 @@
 {
-  "_comment": "R-735: position from the man's own en.wikipedia article (infobox or lead), only where the article holds the staged club with years covering the season, the name ties, and the birth agrees (or the staged birth is the 1865 placeholder, noted). FB/RB/LB -> full-back, HB/WH/CH/wing half -> half-back, winger/inside/centre forward/striker -> forward; defender/midfielder not written. Career-long: confidence low. Page text read through the fetch tool: spot-check before promotion.",
+  "_comment": "R-735: position from the man's own en.wikipedia article (infobox or lead), only where the article holds the staged club with years covering the season, the name ties, and the birth agrees (or the staged birth is the 1865 placeholder, noted). FB/RB/LB -> full-back, HB/WH/CH/wing half -> half-back, winger/inside/centre forward/striker -> forward; defender/midfielder not written. Career-long: confidence low. Page text read through the fetch tool: spot-check before promotion. PM 2026-12-04: rows whose club year is printed as a single year were dropped (a single year does not say which season).",
   "rows": [
     {
       "person": "walter-bowman-1865",
@@ -1046,18 +1046,6 @@
       "note": "Career-long position from his own Wikipedia article; article club years cover the season"
     },
     {
-      "person": "joseph-cooper-1865",
-      "nameAsPrinted": "Joseph Cooper",
-      "club": "royal-arsenal",
-      "season": "1893-94",
-      "position": "forward",
-      "printedAs": "inside-forward (lead)",
-      "source": "https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865)",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Career-long position from his own Wikipedia article; article club years cover the season; Arsenal year printed as 1893 only"
-    },
-    {
       "person": "bob-cain-1866",
       "nameAsPrinted": "Bob Cain",
       "club": "sheffield-united",
@@ -1272,18 +1260,6 @@
       "confidence": "low",
       "idMatch": "exact",
       "note": "Career-long position from his own Wikipedia article; article club years cover the season"
-    },
-    {
-      "person": "billy-dunn-1865",
-      "nameAsPrinted": "Billy Dunn",
-      "club": "walsall",
-      "season": "1893-94",
-      "position": "forward",
-      "printedAs": "left winger",
-      "source": "https://en.wikipedia.org/wiki/Billy_Dunn_(footballer,_born_1865)",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Career-long position from his own Wikipedia article; article club years cover the season; Walsall year printed as 1893 only"
     },
     {
       "person": "joe-reader-1866",

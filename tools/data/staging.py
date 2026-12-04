@@ -102,6 +102,12 @@ def key_of(rec):
     if "item" in rec and "season" in rec:
         return ("economy-item", rec.get("season"), rec.get("club"), rec.get("item"),
                 json.dumps(rec.get("printed"), ensure_ascii=False))
+    # A field-value row of a record (bodies_R-*.json: {id, field, value, printed}) is one fact; keyed by id alone the fold
+    # kept one row per body (R-734: 21 rows became 3, 2026-12-04).
+    if "id" in rec and "field" in rec:
+        return ("field-value", rec.get("id"), rec.get("field"),
+                json.dumps(rec.get("value"), sort_keys=True, ensure_ascii=False),
+                json.dumps(rec.get("printed"), ensure_ascii=False))
     return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 

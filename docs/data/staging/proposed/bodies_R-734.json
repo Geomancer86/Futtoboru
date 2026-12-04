@@ -239,7 +239,8 @@
     "sources": [
       "https://archive.org/details/footballassocia00alcogoog"
     ],
-    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Low confidence on the figures until the page is read in the image. It shows a 4 pound weekly limit existed in this 1906 edition; it does not date the cap to 1900 (compare staged fa-1900-maximum-wage-statute)."
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Low confidence on the figures until the page is read in the image. It shows a 4 pound weekly limit existed in this 1906 edition; it does not date the cap to 1900 (compare staged fa-1900-maximum-wage-statute). PM 2026-12-04: the 1906 wage figures come from a fetch-tool summary, not the page text; check the page image before any use.",
+    "confidence": "placeholder"
   },
   {
     "id": "football-association",

@@ -20,3 +20,8 @@ None hit; en.wikipedia.org answered every fetch (disambiguation pages for Hollis
 
 ## Result (scratch copy, pack_gate.measure)
 G2 positions 1892-93: 52.5% to 66.8%; 1893-94: 56.5% to 65.8% (L1 needs 60).
+
+## Fold (R-735, 2026-12-04)
+- `incoming/R-735/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-735.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

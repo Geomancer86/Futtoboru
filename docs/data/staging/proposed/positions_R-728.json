@@ -1,5 +1,5 @@
 {
-  "_comment": "R-728 route 1: position (P413) from the Wikidata item of a man staged without a position, only where the item has a dated P54 statement for the staged club covering the season (start year <= season start, end year >= season end or open), the item label equals the staged name, the staged club has one birth value for that label, and the staged birth year agrees (or is the 1865 placeholder). forward/inside forward -> forward, wing half -> half-back, full-back -> full-back; defender/midfielder/centre-back not written. Names shared by two staged men at the club-season left out. Career-long: confidence low. Query rows read through the fetch tool: spot-check before promotion.",
+  "_comment": "R-728 route 1: position (P413) from the Wikidata item of a man staged without a position, only where the item has a dated P54 statement for the staged club covering the season (start year <= season start, end year >= season end or open), the item label equals the staged name, the staged club has one birth value for that label, and the staged birth year agrees (or is the 1865 placeholder). forward/inside forward -> forward, wing half -> half-back, full-back -> full-back; defender/midfielder/centre-back not written. Names shared by two staged men at the club-season left out. Career-long: confidence low. Query rows read through the fetch tool: spot-check before promotion. R-736 (2026-12-04): each row checked against its Wikidata item; source = item url; 8 failing rows dropped (two birth values on the item, or birth year disagreeing).",
   "rows": [
     {
       "person": "charlie-hare-1865-2",
@@ -8,10 +8,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5084987",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-03-16; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-03-16; career-long R-736 check ok against the item."
     },
     {
       "person": "will-devey-1866",
@@ -20,10 +20,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8002785",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1892-1894, one birth value 1865-04-12; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1892-1894, one birth value 1865-04-12; career-long R-736 check ok against the item."
     },
     {
       "person": "jimmy-munro-1865",
@@ -32,10 +32,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6200892",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for bolton-wanderers 1890-1893, one birth value 1870-01-23, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for bolton-wanderers 1890-1893, one birth value 1870-01-23, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-nicol-1870",
@@ -44,10 +44,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7817040",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1891-1896, one birth value 1870-02-24; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1891-1896, one birth value 1870-02-24; career-long R-736 check ok against the item."
     },
     {
       "person": "jimmy-hill-1865",
@@ -56,10 +56,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10482200",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1889-1897, one birth value 1872-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1889-1897, one birth value 1872-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "claude-lambie-1868",
@@ -68,10 +68,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5128921",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1892-1893, one birth value 1868-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1892-1893, one birth value 1868-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "george-king-1870",
@@ -80,10 +80,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5541342",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "james-mullineux-1872",
@@ -92,10 +92,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6140138",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1895, one birth value 1872-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1895, one birth value 1872-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "alfred-geddes-1865",
@@ -104,10 +104,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q19560554",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for west-bromwich-albion 1891-1894, one birth value 1871-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for west-bromwich-albion 1891-1894, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "henry-boyd-1868",
@@ -116,22 +116,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5718474",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for west-bromwich-albion 1892-1894, one birth value 1868-05-06; career-long"
-    },
-    {
-      "person": "nat-walton-1867",
-      "nameAsPrinted": "Nat Walton",
-      "club": "blackburn-rovers",
-      "season": "1892-93",
-      "position": "forward",
-      "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for blackburn-rovers 1888-1893, one birth value 1867-05-28; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for west-bromwich-albion 1892-1894, one birth value 1868-05-06; career-long R-736 check ok against the item."
     },
     {
       "person": "bill-sawers-1871",
@@ -140,10 +128,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4910764",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for blackburn-rovers 1892-1893, one birth value 1871-06-13; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for blackburn-rovers 1892-1893, one birth value 1871-06-13; career-long R-736 check ok against the item."
     },
     {
       "person": "coombe-hall-1871",
@@ -152,10 +140,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16029325",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for blackburn-rovers 1890-1895, one birth value 1871-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for blackburn-rovers 1890-1895, one birth value 1871-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "william-townley-1866",
@@ -164,10 +152,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q1364003",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for blackburn-rovers 1888-1894, one birth value 1866-02-14; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for blackburn-rovers 1888-1894, one birth value 1866-02-14; career-long R-736 check ok against the item."
     },
     {
       "person": "albert-smith-1869",
@@ -176,10 +164,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4711233",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for nottingham-forest 1892-1894, one birth value 1869-07-23; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for nottingham-forest 1892-1894, one birth value 1869-07-23; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-shaw-1865",
@@ -188,10 +176,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4800269",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-1897, one birth value 1869-08-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-1897, one birth value 1869-08-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "alex-higgins-1863",
@@ -200,10 +188,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4717180",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1890-1894, one birth value 1863-11-07; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1890-1894, one birth value 1863-11-07; career-long R-736 check ok against the item."
     },
     {
       "person": "alexander-barbour-1862",
@@ -212,10 +200,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4718306",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-, one birth value 1862-06-07; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-, one birth value 1862-06-07; career-long R-736 check ok against the item."
     },
     {
       "person": "fred-forman-1873",
@@ -224,10 +212,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5495167",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1892-1894, one birth value 1873-11-08; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1892-1894, one birth value 1873-11-08; career-long R-736 check ok against the item."
     },
     {
       "person": "jimmy-oswald-1868",
@@ -236,10 +224,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6201008",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1868-01-03; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1868-01-03; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-mcinnes-1869",
@@ -248,10 +236,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7816825",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1869-03-22; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1869-03-22; career-long R-736 check ok against the item."
     },
     {
       "person": "andrew-mcgregor-1865",
@@ -260,10 +248,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4757953",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for notts-county 1890-1893, one birth value 1867-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for notts-county 1890-1893, one birth value 1867-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "harry-walkerdine-1870",
@@ -272,22 +260,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10552265",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1870-01-21; career-long"
-    },
-    {
-      "person": "alf-farman-1869",
-      "nameAsPrinted": "Alf Farman",
-      "club": "newton-heath",
-      "season": "1892-93",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1889-1895, one birth value 1869-04-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for notts-county 1889-1893, one birth value 1870-01-21; career-long R-736 check ok against the item."
     },
     {
       "person": "willie-stewart-1870",
@@ -296,10 +272,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4271676",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newton-heath 1890-1895, one birth value 1872-02-11; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newton-heath 1890-1895, one birth value 1872-02-11; career-long R-736 check ok against the item."
     },
     {
       "person": "james-colville-1865",
@@ -308,10 +284,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q1680184",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1892-1893, one birth value 1868-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1892-1893, one birth value 1868-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-bayley-1868",
@@ -320,10 +296,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7814911",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1890-1893, one birth value 1868-08-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1890-1893, one birth value 1868-08-01; career-long R-736 check ok against the item."
     },
     {
       "person": "fred-jones-1865",
@@ -332,10 +308,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5495593",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1893, one birth value 1867-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1893, one birth value 1867-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "bernard-pumfrey-1873",
@@ -344,10 +320,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4893551",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1894, one birth value 1873-05-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1894, one birth value 1873-05-01; career-long R-736 check ok against the item."
     },
     {
       "person": "josiah-roberts-1865",
@@ -356,10 +332,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6290608",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1893, one birth value 1871-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1893, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "george-short-1866",
@@ -368,10 +344,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5544540",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1887-1895, one birth value 1866-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1887-1895, one birth value 1866-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "fred-speller-1863",
@@ -380,10 +356,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5496318",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1888-1894, one birth value 1863-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1888-1894, one birth value 1863-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-mccabe-1865",
@@ -392,10 +368,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10553379",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-united 1892-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-united 1892-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "john-ackroyd-1868",
@@ -404,22 +380,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6218109",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1891-1894, one birth value 1868-01-01; career-long"
-    },
-    {
-      "person": "joe-davies-1870",
-      "nameAsPrinted": "Joe Davies",
-      "club": "ardwick",
-      "season": "1892-93",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1891-1894, one birth value 1868-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-forrester-1865",
@@ -428,10 +392,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7815845",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1892-1894, one birth value 1864-06-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1892-1894, one birth value 1864-06-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "john-mcvicker-1868",
@@ -440,10 +404,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16066707",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for ardwick 1892-1894, one birth value 1868-04-29; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for ardwick 1892-1894, one birth value 1868-04-29; career-long R-736 check ok against the item."
     },
     {
       "person": "bob-milarvie-1864",
@@ -452,10 +416,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4933406",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1896, one birth value 1864-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1896, one birth value 1864-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "hugh-morris-1865",
@@ -464,34 +428,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5932035",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for ardwick 1891-1893, one birth value 1872-01-01, staged birth is a placeholder; career-long"
-    },
-    {
-      "person": "jimmy-yates-1865-2",
-      "nameAsPrinted": "Jimmy Yates",
-      "club": "ardwick",
-      "season": "1892-93",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1892-1893, one birth value 1869-11-02; career-long"
-    },
-    {
-      "person": "jesse-stanley-1865",
-      "nameAsPrinted": "Jesse Stanley",
-      "club": "northwich-victoria",
-      "season": "1892-93",
-      "position": "full-back",
-      "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for northwich-victoria 1892-1893, one birth value 1870-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for ardwick 1891-1893, one birth value 1872-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-meredith-1874",
@@ -500,10 +440,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q444611",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for northwich-victoria 1892-1894, one birth value 1874-07-30; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for northwich-victoria 1892-1894, one birth value 1874-07-30; career-long R-736 check ok against the item."
     },
     {
       "person": "james-mcewen-1872",
@@ -512,10 +452,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2309179",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for bootle 1892-1893, one birth value 1872-10-16; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for bootle 1892-1893, one birth value 1872-10-16; career-long R-736 check ok against the item."
     },
     {
       "person": "isaac-moore-1865",
@@ -524,10 +464,10 @@
       "season": "1892-93",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6076799",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1890-1893, one birth value 1867-04-08, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1890-1893, one birth value 1867-04-08, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "herbert-simpson-1863",
@@ -536,10 +476,10 @@
       "season": "1892-93",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16030203",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for lincoln-city 1884-1893, one birth value 1863-09-29; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for lincoln-city 1884-1893, one birth value 1863-09-29; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-bennett-1872",
@@ -548,10 +488,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4912189",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1892-1896, one birth value 1872-04-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1892-1896, one birth value 1872-04-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-pearson-1868",
@@ -560,10 +500,10 @@
       "season": "1892-93",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q255431",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for crewe-alexandra 1886-1895, one birth value 1868-01-25; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for crewe-alexandra 1886-1895, one birth value 1868-01-25; career-long R-736 check ok against the item."
     },
     {
       "person": "charlie-hare-1865-2",
@@ -572,10 +512,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5084987",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-03-16; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-03-16; career-long R-736 check ok against the item."
     },
     {
       "person": "howard-spencer-1875",
@@ -584,10 +524,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2319091",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for aston-villa 1892-1907, one birth value 1875-08-23; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for aston-villa 1892-1907, one birth value 1875-08-23; career-long R-736 check ok against the item."
     },
     {
       "person": "john-baird-1865",
@@ -596,10 +536,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16031155",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-02-25, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for aston-villa 1891-1895, one birth value 1870-02-25, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "will-devey-1866",
@@ -608,10 +548,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8002785",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1892-1894, one birth value 1865-04-12; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1892-1894, one birth value 1865-04-12; career-long R-736 check ok against the item."
     },
     {
       "person": "willie-groves-1869",
@@ -620,10 +560,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4150433",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1893-1894, one birth value 1869-11-09; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for aston-villa 1893-1894, one birth value 1869-11-09; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-dunlop-1865",
@@ -632,10 +572,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4912500",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for sunderland 1893-1899, one birth value 1869-08-16, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for sunderland 1893-1899, one birth value 1869-08-16, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tommy-hyslop-1874",
@@ -644,10 +584,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7819550",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sunderland 1893-1894, one birth value 1874-09-22; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for sunderland 1893-1894, one birth value 1874-09-22; career-long R-736 check ok against the item."
     },
     {
       "person": "fred-forman-1873",
@@ -656,10 +596,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5495167",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1892-1894, one birth value 1873-11-08; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1892-1894, one birth value 1873-11-08; career-long R-736 check ok against the item."
     },
     {
       "person": "john-allan-1872",
@@ -668,10 +608,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6218705",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for derby-county 1893-1894, one birth value 1872-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for derby-county 1893-1894, one birth value 1872-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "thomas-towie-1865",
@@ -680,10 +620,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16198137",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for derby-county 1893-1894, one birth value 1868-11-21, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for derby-county 1893-1894, one birth value 1868-11-21, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "watty-keay-1865",
@@ -692,10 +632,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7975063",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1893-1895, one birth value 1871-08-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for derby-county 1893-1895, one birth value 1871-08-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "william-townley-1866",
@@ -704,10 +644,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q1364003",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for blackburn-rovers 1888-1894, one birth value 1866-02-14; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for blackburn-rovers 1888-1894, one birth value 1866-02-14; career-long R-736 check ok against the item."
     },
     {
       "person": "coombe-hall-1871",
@@ -716,10 +656,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16029325",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for blackburn-rovers 1890-1895, one birth value 1871-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for blackburn-rovers 1890-1895, one birth value 1871-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-murray-1865",
@@ -728,10 +668,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16031804",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for blackburn-rovers 1892-1896, one birth value 1865-04-24, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for blackburn-rovers 1892-1896, one birth value 1865-04-24, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-nicol-1870",
@@ -740,10 +680,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7817040",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1891-1896, one birth value 1870-02-24; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1891-1896, one birth value 1870-02-24; career-long R-736 check ok against the item."
     },
     {
       "person": "jimmy-hill-1865",
@@ -752,10 +692,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10482200",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1889-1897, one birth value 1872-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1889-1897, one birth value 1872-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "george-king-1870",
@@ -764,10 +704,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5541342",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "james-mullineux-1872",
@@ -776,10 +716,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6140138",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1895, one birth value 1872-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for burnley 1892-1895, one birth value 1872-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "peter-turnbull-1875",
@@ -788,10 +728,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7177415",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1893-1895, one birth value 1875-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1893-1895, one birth value 1875-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "william-mcnab-1865",
@@ -800,10 +740,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10483195",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for burnley 1892-1894, one birth value 1870-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "james-mcewen-1872",
@@ -812,10 +752,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2309179",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for everton 1893-1894, one birth value 1872-10-16; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for everton 1893-1894, one birth value 1872-10-16; career-long R-736 check ok against the item."
     },
     {
       "person": "albert-smith-1869",
@@ -824,10 +764,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4711233",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for nottingham-forest 1892-1894, one birth value 1869-07-23; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for nottingham-forest 1892-1894, one birth value 1869-07-23; career-long R-736 check ok against the item."
     },
     {
       "person": "alex-higgins-1863",
@@ -836,10 +776,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4717180",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1890-1894, one birth value 1863-11-07; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1890-1894, one birth value 1863-11-07; career-long R-736 check ok against the item."
     },
     {
       "person": "alexander-barbour-1862",
@@ -848,10 +788,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4718306",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-, one birth value 1862-06-07; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-, one birth value 1862-06-07; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-shaw-1865",
@@ -860,10 +800,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4800269",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-1897, one birth value 1869-08-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for nottingham-forest 1892-1897, one birth value 1869-08-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "alfred-geddes-1865",
@@ -872,10 +812,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q19560554",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for west-bromwich-albion 1891-1894, one birth value 1871-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for west-bromwich-albion 1891-1894, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "henry-boyd-1868",
@@ -884,10 +824,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5718474",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for west-bromwich-albion 1892-1894, one birth value 1868-05-06; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for west-bromwich-albion 1892-1894, one birth value 1868-05-06; career-long R-736 check ok against the item."
     },
     {
       "person": "david-black-1865-2",
@@ -896,10 +836,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10449393",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for wolverhampton-wanderers 1893-1896, one birth value 1868-03-22; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for wolverhampton-wanderers 1893-1896, one birth value 1868-03-22; career-long R-736 check ok against the item."
     },
     {
       "person": "george-woodhall-1864",
@@ -908,10 +848,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5546507",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for wolverhampton-wanderers 1892-1894, one birth value 1863-09-05; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for wolverhampton-wanderers 1892-1894, one birth value 1863-09-05; career-long R-736 check ok against the item."
     },
     {
       "person": "harry-haynes-1865",
@@ -920,10 +860,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5669587",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for wolverhampton-wanderers 1893-1895, one birth value 1873-04-21, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for wolverhampton-wanderers 1893-1895, one birth value 1873-04-21, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tommy-dunn-1865",
@@ -932,10 +872,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2440972",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for wolverhampton-wanderers 1891-1896, one birth value 1873-06-02, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for wolverhampton-wanderers 1891-1896, one birth value 1873-06-02, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "hugh-morris-1865",
@@ -944,10 +884,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5932035",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for sheffield-united 1893-1895, one birth value 1872-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for sheffield-united 1893-1895, one birth value 1872-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-mccabe-1865",
@@ -956,22 +896,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10553379",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-united 1892-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long"
-    },
-    {
-      "person": "jimmy-yates-1865-2",
-      "nameAsPrinted": "Jimmy Yates",
-      "club": "sheffield-united",
-      "season": "1893-94",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-united 1893-1897, one birth value 1869-11-02; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-united 1892-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "charles-baker-1870",
@@ -980,10 +908,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5075382",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for stoke 1893-1894, one birth value 1870-02-10; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for stoke 1893-1894, one birth value 1870-02-10; career-long R-736 check ok against the item."
     },
     {
       "person": "john-smith-1866-2",
@@ -992,10 +920,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6258336",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-wednesday 1893-1894, one birth value 1866-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-wednesday 1893-1894, one birth value 1866-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-miller-1870",
@@ -1004,10 +932,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q3413117",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-wednesday 1893-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for sheffield-wednesday 1893-1894, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "james-sharp-1869",
@@ -1016,22 +944,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16066741",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for preston-north-end 1891-1895, one birth value 1869-01-01; career-long"
-    },
-    {
-      "person": "alf-farman-1869",
-      "nameAsPrinted": "Alf Farman",
-      "club": "newton-heath",
-      "season": "1893-94",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1889-1895, one birth value 1869-04-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for preston-north-end 1891-1895, one birth value 1869-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-graham-1873",
@@ -1040,10 +956,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q1700264",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1893-1894, one birth value 1873-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1893-1894, one birth value 1873-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "willie-stewart-1870",
@@ -1052,10 +968,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4271676",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newton-heath 1890-1895, one birth value 1872-02-11; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newton-heath 1890-1895, one birth value 1872-02-11; career-long R-736 check ok against the item."
     },
     {
       "person": "william-campbell-1865-3",
@@ -1064,10 +980,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8006498",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1893-1894, one birth value 1865-10-25; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for newton-heath 1893-1894, one birth value 1865-10-25; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-littleford-1868",
@@ -1076,10 +992,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4799533",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1895, one birth value 1868-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1895, one birth value 1868-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "bernard-pumfrey-1873",
@@ -1088,10 +1004,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4893551",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1894, one birth value 1873-05-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1892-1894, one birth value 1873-05-01; career-long R-736 check ok against the item."
     },
     {
       "person": "bill-purves-1865",
@@ -1100,10 +1016,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10461738",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1897, one birth value 1870-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1897, one birth value 1870-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "charles-izon-1870",
@@ -1112,10 +1028,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5079318",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for small-heath 1893-1897, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for small-heath 1893-1897, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "ernie-moore-1869",
@@ -1124,10 +1040,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5394645",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1895, one birth value 1869-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1895, one birth value 1869-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "fred-speller-1863",
@@ -1136,10 +1052,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5496318",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1888-1894, one birth value 1863-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1888-1894, one birth value 1863-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "george-short-1866",
@@ -1148,10 +1064,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5544540",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1887-1895, one birth value 1866-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1887-1895, one birth value 1866-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "gilbert-smith-1869",
@@ -1160,10 +1076,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5561210",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1894, one birth value 1869-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1894, one birth value 1869-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-lee-1869",
@@ -1172,10 +1088,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6244374",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for small-heath 1893-1895, one birth value 1869-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for small-heath 1893-1895, one birth value 1869-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "walter-jackson-1870",
@@ -1184,10 +1100,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7965243",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for small-heath 1893-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for small-heath 1893-1894, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "william-reynolds-1870",
@@ -1196,10 +1112,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8017499",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for small-heath 1893-1894, one birth value 1870-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "willie-graham-1865",
@@ -1208,10 +1124,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8021538",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newcastle-united 1893-1896, one birth value 1866-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newcastle-united 1893-1896, one birth value 1866-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "ralph-aitken-1863",
@@ -1220,10 +1136,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q1611999",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newcastle-united 1889-, one birth value 1863-02-16; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for newcastle-united 1889-, one birth value 1863-02-16; career-long R-736 check ok against the item."
     },
     {
       "person": "jack-l-jones-1869",
@@ -1232,10 +1148,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6113547",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1893-1894, one birth value 1869-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1893-1894, one birth value 1869-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-ackroyd-1868",
@@ -1244,10 +1160,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6218109",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1891-1894, one birth value 1868-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for grimsby-town 1891-1894, one birth value 1868-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "albert-flewitt-1865",
@@ -1256,10 +1172,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4710208",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for lincoln-city 1893-1895, one birth value 1872-02-10, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for lincoln-city 1893-1895, one birth value 1872-02-10, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "herbert-wiltshire-1871",
@@ -1268,10 +1184,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16066765",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1893-1894, one birth value 1871-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1893-1894, one birth value 1871-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "joe-raby-1873",
@@ -1280,10 +1196,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q15998567",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for lincoln-city 1892-1894, one birth value 1873-07-03; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for lincoln-city 1892-1894, one birth value 1873-07-03; career-long R-736 check ok against the item."
     },
     {
       "person": "mick-richardson-1874",
@@ -1292,10 +1208,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q10557361",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1892-1896, one birth value 1874-01-01; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1892-1896, one birth value 1874-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "slotch-shaw-1865",
@@ -1304,10 +1220,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7541419",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1887-1896, one birth value 1865-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for lincoln-city 1887-1896, one birth value 1865-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "jack-chadburn-1873",
@@ -1316,10 +1232,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6111622",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for lincoln-city 1892-1894, one birth value 1873-02-12; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for lincoln-city 1892-1894, one birth value 1873-02-12; career-long R-736 check ok against the item."
     },
     {
       "person": "charles-booth-1865",
@@ -1328,10 +1244,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5075679",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1892-1894, one birth value 1869-08-15, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1892-1894, one birth value 1869-08-15, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-elliott-1865",
@@ -1340,10 +1256,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16066728",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1894, one birth value 1870-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1894, one birth value 1870-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-heath-1865-2",
@@ -1352,10 +1268,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4912694",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1895, one birth value 1869-12-31; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1895, one birth value 1869-12-31; career-long R-736 check ok against the item."
     },
     {
       "person": "charlie-williams-1873",
@@ -1364,10 +1280,10 @@
       "season": "1893-94",
       "position": "goalkeeper",
       "printedAs": "goalkeeper",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2658342",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'goalkeeper' on the item with a P54 statement for royal-arsenal 1891-1894, one birth value 1873-11-19; career-long"
+      "note": "Wikidata P413 'goalkeeper' on the item with a P54 statement for royal-arsenal 1891-1894, one birth value 1873-11-19; career-long R-736 check ok against the item."
     },
     {
       "person": "arthur-worrall-1869",
@@ -1376,10 +1292,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4800751",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1894, one birth value 1869-09-08; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for royal-arsenal 1893-1894, one birth value 1869-09-08; career-long R-736 check ok against the item."
     },
     {
       "person": "charles-ambler-1868",
@@ -1388,10 +1304,10 @@
       "season": "1893-94",
       "position": "goalkeeper",
       "printedAs": "goalkeeper",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5075104",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'goalkeeper' on the item with a P54 statement for royal-arsenal 1891-1894, one birth value 1868-08-13; career-long"
+      "note": "Wikidata P413 'goalkeeper' on the item with a P54 statement for royal-arsenal 1891-1894, one birth value 1868-08-13; career-long R-736 check ok against the item."
     },
     {
       "person": "david-copeland-1865",
@@ -1400,10 +1316,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q5232555",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for walsall 1893-1897, one birth value 1875-04-02, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for walsall 1893-1897, one birth value 1875-04-02, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-bayley-1868",
@@ -1412,10 +1328,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7814911",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for walsall 1893-1895, one birth value 1868-08-01; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for walsall 1893-1895, one birth value 1868-08-01; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-bennett-1872",
@@ -1424,10 +1340,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4912189",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1892-1896, one birth value 1872-04-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1892-1896, one birth value 1872-04-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-pearson-1868",
@@ -1436,10 +1352,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q255431",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for crewe-alexandra 1886-1895, one birth value 1868-01-25; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for crewe-alexandra 1886-1895, one birth value 1868-01-25; career-long R-736 check ok against the item."
     },
     {
       "person": "joseph-sandham-1865",
@@ -1448,10 +1364,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q6286820",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1893-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for crewe-alexandra 1893-1895, one birth value 1871-01-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "bob-milarvie-1864",
@@ -1460,22 +1376,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q4933406",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1896, one birth value 1864-01-01; career-long"
-    },
-    {
-      "person": "joe-davies-1870",
-      "nameAsPrinted": "Joe Davies",
-      "club": "ardwick",
-      "season": "1893-94",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1894, one birth value 1870-01-01; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1891-1896, one birth value 1864-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "john-mcvicker-1868",
@@ -1484,10 +1388,10 @@
       "season": "1893-94",
       "position": "full-back",
       "printedAs": "full-back",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q16066707",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'full-back' on the item with a P54 statement for ardwick 1892-1894, one birth value 1868-04-29; career-long"
+      "note": "Wikidata P413 'full-back' on the item with a P54 statement for ardwick 1892-1894, one birth value 1868-04-29; career-long R-736 check ok against the item."
     },
     {
       "person": "tom-forrester-1865",
@@ -1496,10 +1400,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q7815845",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1892-1894, one birth value 1864-06-01, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1892-1894, one birth value 1864-06-01, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "walter-bowman-1865",
@@ -1508,10 +1412,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q2543724",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1893-1896, one birth value 1870-08-11, staged birth is a placeholder; career-long"
+      "note": "Wikidata P413 'forward' on the item with a P54 statement for ardwick 1893-1896, one birth value 1870-08-11, staged birth is a placeholder; career-long R-736 check ok against the item."
     },
     {
       "person": "william-egan-1872",
@@ -1520,10 +1424,10 @@
       "season": "1893-94",
       "position": "forward",
       "printedAs": "inside forward",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q8008498",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for ardwick 1893-1894, one birth value 1872-01-01; career-long"
+      "note": "Wikidata P413 'inside forward' on the item with a P54 statement for ardwick 1893-1894, one birth value 1872-01-01; career-long R-736 check ok against the item."
     },
     {
       "person": "billy-meredith-1874",
@@ -1532,10 +1436,10 @@
       "season": "1893-94",
       "position": "half-back",
       "printedAs": "wing half",
-      "source": "https://query.wikidata.org/",
+      "source": "https://www.wikidata.org/wiki/Q444611",
       "confidence": "low",
       "idMatch": "exact",
-      "note": "Wikidata P413 'wing half' on the item with a P54 statement for northwich-victoria 1892-1894, one birth value 1874-07-30; career-long"
+      "note": "Wikidata P413 'wing half' on the item with a P54 statement for northwich-victoria 1892-1894, one birth value 1874-07-30; career-long R-736 check ok against the item."
     }
   ]
 }

@@ -205,3 +205,15 @@ def test_economy_item_rows_keep_one_row_per_item():
     c = {"season": "1893-94", "club": "everton", "item": "wage-offer", "printed": "£2 per week"}
     assert len({k(a), k(b), k(c)}) == 3
     assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"
+
+
+def test_field_value_rows_keep_one_row_per_fact():
+    """R-734 fold (2026-12-04): bodies rows {id, field, value, printed} were keyed by id alone, 21 rows became 3."""
+    k = fi.staging.key_of
+    a = {"id": "ifab", "field": "seats", "value": 2, "printed": "two representatives (1892)"}
+    b = {"id": "ifab", "field": "majorityRule", "value": "3/4", "printed": "three-fourths"}
+    c = {"id": "ifab", "field": "seats", "value": 2, "printed": "two representatives (1906)"}
+    assert len({k(a), k(b), k(c)}) == 3
+    assert k({"id": "everton", "name": "Everton"}) == "everton"  # plain records keep their id key
+    corr = {"kind": "person", "id": "x", "field": "born", "old": "1865", "new": "1870"}
+    assert k(corr)[0] == "person"  # corrections keep their own key

@@ -1307,3 +1307,4 @@
 - 2026-12-04 · MERGE (research) · R-730 @ 28a39c82 · 20 governing bodies 1888-1900 (15 invented dates cut back to the printed year; validate 0 errors); branch deleted (D49). CLAIM R-734.
 - 2026-12-04 · MERGE (research) · R-728 @ 9b0a078a + R-732 @ 222c896e · 128 Wikidata positions (52.5% / 56.5%); economy 0 items; TOOL staging.key_of keys economy rows by item (+test), R-732 file restored (validate 0 errors); branches deleted (D49). CLAIM R-735, R-736.
 - 2026-12-04 · MERGE (research) · R-733 @ 55eb3a81 · 1 birth decided by two sources (Maxwell), 10 conflicts stay listed (validate 0 errors, age check 0); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-734 @ d983529e + R-735 @ 9edd9939 + R-736 · IFAB/FA fields from 1892/1906 books; pilot positions 66.8% / 65.4% (L1 passed); R-728 rows checked (120 ok, 8 dropped); TOOL key_of keys {id, field} rows (+test) (validate 0 errors); R-737 stopped on a Wikidata 429; branches deleted (D49). CLAIM R-739, R-740.
