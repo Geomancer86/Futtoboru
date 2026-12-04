@@ -17,3 +17,8 @@ Branch `ws/R-R-459`, 2026-12-03. Result: NOTHING STAGED. No 1889-93 football ann
 ## Next
 1. A scan of the annuals needs a source the fetch tool can reach; British Library/Internet Archive uploads of "Football Annual" (Alcock) and "Athletic News Football Annual" were not found by title search. Retry with an exact archive.org identifier if a human supplies one.
 2. Northumberland/Durham FA and club PDFs; wolvescompletehistory is dead.
+
+## Fold (R-459, 2026-12-03)
+- `incoming/R-459/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

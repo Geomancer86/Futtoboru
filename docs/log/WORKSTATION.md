@@ -1047,3 +1047,4 @@
 - 2026-12-03 · MERGE (research) · R-454 @ 37b41aea · Birmingham/Staffs scores confirmed, Wharncliffe 1890 three games, Alliance grounds' crowds; branch deleted (D49). CLAIM R-457 Welsh Newspapers Online.
 - 2026-12-03 · MERGE (research) · R-455 @ 3bf52d82 (Rosebery Cup, Scottish minor leagues; 6 rebuilt tables flagged), R-457 @ e5251dda (Welsh Newspapers Online 403 → dead); branches deleted (D49). CLAIM R-458 Pack A moves, R-459 football annuals 1889-93.
 - 2026-12-03 · MERGE (research) · R-456 @ 5b9a3ff9 · colours 1888-93 for 23 clubs (notes); historicalkits dead; branch deleted (D49). CLAIM R-460 club history articles.
+- 2026-12-03 · MERGE (research) · R-459 @ 837c6dfb · no full-view annuals (HathiTrust dead); branch deleted (D49). CLAIM R-461 northern + county FA finals.
