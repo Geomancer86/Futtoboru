@@ -136,6 +136,28 @@ public class ContractBand {
         return summerWageMin.add(summerWageMax).doubleValue() / season.doubleValue();
     }
 
+    /**
+     * RULE-WAGE: a copy of this band whose season and summer wages stop at {@code cap} (pounds a week; the League's
+     * maximum wage). The band itself is static data and is never changed.
+     */
+    public ContractBand cappedAt(BigDecimal cap) {
+        ContractBand b = new ContractBand();
+        b.standing = standing;
+        b.clubs = clubs;
+        b.professionalShare = professionalShare;
+        b.seasonWageMin = seasonWageMin.min(cap);
+        b.seasonWageMax = seasonWageMax.min(cap);
+        b.summerWageMin = summerWageMin.min(cap);
+        b.summerWageMax = summerWageMax.min(cap);
+        b.summerPayShare = summerPayShare;
+        b.amateurExpenses = amateurExpenses;
+        b.minimumSquad = minimumSquad;
+        b.squadSize = squadSize;
+        b.confidence = confidence;
+        b.sources = sources;
+        return b;
+    }
+
     public String getStanding() {
         return standing;
     }

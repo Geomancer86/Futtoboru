@@ -688,8 +688,8 @@ public class PlayerDetailScreenTable extends VisTable {
         final Player man = currentPlayer;
         final int oldPence = com.rndmodgames.futtoboru.data.ContractBand.shillings(contract.getWeeklyWage()) * 12;
         final int newPence = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.proposedPence(contract);
-        String why = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.whyNot(mine, man,
-                save.getGameDate().toLocalDate());
+        String why = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.whyNot(save, mine, man,
+                save.getGameDate().toLocalDate()); // RULE-WAGE: also the League's maximum wage
         VisTextButton terms = new VisTextButton(LanguageModLoader.format("terms_button",
                 com.rndmodgames.futtoboru.engine.finances.Money.format(
                         com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(newPence))));

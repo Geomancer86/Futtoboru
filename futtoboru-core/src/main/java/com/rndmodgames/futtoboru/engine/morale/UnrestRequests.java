@@ -285,7 +285,7 @@ public final class UnrestRequests {
         String reason = r.getReason() != null ? r.getReason() : GENERAL;
         switch (reason) {
             case WAGE, BROKEN_PROMISE -> {
-                return BetterTerms.whyNot(club, p, day) == null ? Answer.TERMS : Answer.LIST;
+                return BetterTerms.whyNot(game, club, p, day) == null ? Answer.TERMS : Answer.LIST; // RULE-WAGE: and the cap
             }
             case LEFT_OUT -> {
                 return Words.whyNotPromise(game, club, p, now) == null ? Answer.PROMISE : Answer.LIST;

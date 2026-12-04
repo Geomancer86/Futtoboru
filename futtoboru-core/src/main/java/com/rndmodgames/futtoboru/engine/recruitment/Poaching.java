@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -288,7 +289,8 @@ public final class Poaching {
      */
     static boolean canPay(SaveGame game, Club club, int weeklyShillings, LocalDate day) {
         ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
-        int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * Signings.AI_STRETCH);
+        int cap = WageCap.clampShillings((int) Math.floor(ContractBand.shillings(band.getSeasonWageMax())
+                * Signings.AI_STRETCH), Signings.wageCap(game, club, day)); // RULE-WAGE: and the maximum wage
         return weeklyShillings <= cap && Signings.affords(club, weeklyShillings * 12)
                 // FIX-AIMONEY: and a wage its committee would pass: within the club's means (ground and books)
                 && Committee.previewSigning(game, club, Shortlists.pounds(weeklyShillings * 12)).approved();
@@ -326,6 +328,9 @@ public final class Poaching {
         if (a == null || !a.isOpen() || own == null || p == null) {
             return Signings.GONE;
         }
+        if (WageCap.over(Shortlists.pounds(weeklyPence), Signings.wageCap(game, own, now != null ? now.toLocalDate() : null))) {
+            return Signings.OVER_CAP; // RULE-WAGE: the League's maximum wage
+        }
         Committee.WageDecision vote = Committee.approveWage(game, own, Shortlists.pounds(weeklyPence));
         if (vote.voted() && Shortlists.isHuman(game, own)) {
             Signings.post(game, own, now, Signings.MSG_VOTE,
@@ -362,6 +367,9 @@ public final class Poaching {
         }
         if (Signings.VOTED_DOWN.equals(result)) {
             return LanguageModLoader.format("poach_counter_result_voted_down", Signings.money(weeklyPence));
+        }
+        if (Signings.OVER_CAP.equals(result)) {
+            return LanguageModLoader.getValue("signing_result_over_cap");
         }
         return LanguageModLoader.getValue("poach_counter_result_gone");
     }

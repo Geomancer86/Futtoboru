@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.recruitment.Trials;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -364,6 +365,35 @@ class RecruitmentScreensLayoutTest extends ScreenHarness {
                 assertNotEquals(before, text(screen), where + ": the form opens");
                 assertFits(stage, screen, where);
                 assertEveryButtonListens(screen, where);
+                assertNull(screen.findActor("wage-cap"), where + ": no maximum wage in 1888");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** RULE-WAGE: in 1901-02 the terms form names the League's maximum wage and still fits */
+    @Test
+    void theSigningFormNamesTheMaximumWageFrom1901() {
+        Player man = firstMan();
+        java.time.LocalDateTime oct1901 = java.time.LocalDateTime.of(1901, 10, 7, 12, 0);
+        assertNotNull(Signings.wageCap(save, mine, oct1901.toLocalDate()), "a League club is bound in 1901-02: cap "
+                + com.rndmodgames.futtoboru.engine.contracts.WageCap.forSeason(1901) + ", league club "
+                + com.rndmodgames.futtoboru.engine.contracts.ContractManager.isLeagueClub(save, mine) + ", standing "
+                + com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(save, mine, 1901));
+        assertNull(Signings.wageCap(save, mine, today.toLocalDate()), "and not in 1888-89");
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                com.kotcrab.vis.ui.widget.VisTable form = SigningForm.form(save, mine, man,
+                        Signings.draft(save, mine, man, oct1901), Signings.OVER_CAP, oct1901,
+                        Futtoboru.randomOf(application), r -> { }, () -> { }, () -> { });
+                place(stage, size, form);
+                String where = where("signing form 1901", size);
+                assertFits(stage, form, where);
+                assertEveryButtonListens(form, where);
+                assertNotNull(form.findActor("wage-cap"), where + ": the maximum wage line");
+                assertTrue(text(form).contains(LanguageModLoader.getValue("signing_result_over_cap")), where);
             } finally {
                 stage.dispose();
             }

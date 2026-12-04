@@ -1044,6 +1044,9 @@ public class DatabaseLoader {
                     ? java.util.Collections.emptyMap() : data.squadRatings(sq);
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
+            band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
+                    com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
             Map<Player, String> placeholders = new LinkedHashMap<>();
             for (String personId : sq.refs("players")) {
                 // GD-PACK2: a man with a sourced move is registered for the `from` club until its date, then `to`:
