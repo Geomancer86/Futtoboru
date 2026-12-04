@@ -1,0 +1,100 @@
+[
+  {
+    "id": "history-league-table-1899-1900-first",
+    "kind": "other",
+    "date": "1900",
+    "clubs": [
+      "aston-villa",
+      "sheffield-united",
+      "sunderland",
+      "wolverhampton-wanderers",
+      "newcastle-united",
+      "derby-county",
+      "ardwick",
+      "nottingham-forest",
+      "stoke",
+      "liverpool",
+      "everton",
+      "bury",
+      "west-bromwich-albion",
+      "blackburn-rovers",
+      "notts-county",
+      "preston-north-end",
+      "burnley",
+      "glossop-north-end"
+    ],
+    "summary": "Final 1899-1900 First Division table (position, club, points): 1 aston-villa 50; 2 sheffield-united 48; 3 sunderland 41; 4 wolverhampton-wanderers 39; 5 newcastle-united 36; 6 derby-county 36; 7 ardwick 34; 8 nottingham-forest 34; 9 stoke 34; 10 liverpool 33; 11 everton 33; 12 bury 32; 13 west-bromwich-albion 30; 14 blackburn-rovers 30; 15 notts-county 29; 16 preston-north-end 28; 17 burnley 27; 18 glossop-north-end 18. Champions: Aston Villa. Relegated: Burnley (17th) and Glossop (18th); promoted: The Wednesday and Bolton Wanderers.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-league-table-1899-1900-second",
+    "kind": "other",
+    "date": "1900",
+    "clubs": [
+      "sheffield-wednesday",
+      "bolton-wanderers",
+      "small-heath",
+      "newton-heath",
+      "leicester-fosse",
+      "grimsby-town",
+      "chesterfield-town",
+      "royal-arsenal",
+      "lincoln-city",
+      "new-brighton-tower",
+      "burslem-port-vale",
+      "walsall",
+      "gainsborough-trinity",
+      "middlesbrough",
+      "burton-swifts",
+      "barnsley",
+      "luton-town",
+      "loughborough"
+    ],
+    "summary": "Final 1899-1900 Second Division table (position, club, points): 1 sheffield-wednesday 54; 2 bolton-wanderers 52; 3 small-heath 46; 4 newton-heath 44; 5 leicester-fosse 43; 6 grimsby-town 40; 7 chesterfield-town 38; 8 royal-arsenal 36; 9 lincoln-city 36; 10 new-brighton-tower 35; 11 burslem-port-vale 34; 12 walsall 32; 13 gainsborough-trinity 25; 14 middlesbrough 24; 15 burton-swifts 24; 16 barnsley 23; 17 luton-town 18; 18 loughborough 8. Champions: The Wednesday. The Wednesday and Bolton Wanderers promoted; bottom: Luton Town (17th) failed re-election (demoted to the Southern League) and Loughborough (18th) failed re-election and folded (the page's 'Re-elected' label sits above Luton's row; the City Ground list and the page text agree on the two failures).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-fa-cup-final-1899-1900",
+    "date": "1900-04-21",
+    "clubs": [
+      "bury",
+      "southampton"
+    ],
+    "summary": "1899-1900 FA Cup final: Bury 4-0 Southampton, Crystal Palace, London, 21 April 1900 (68,985). Round 1 proper Sat 27 Jan 1900, R2 10 Feb, R3 24 Feb, semi-finals 24 March (the page's semi-final text says 24 April). Southampton were a Southern League club; Southampton, Bristol City and Tottenham Hotspur of the Southern League had byes to round 1 proper.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1900",
+    "kind": "agm",
+    "date": "1900-05-25",
+    "clubs": [
+      "luton-town",
+      "loughborough",
+      "barnsley",
+      "blackpool",
+      "stockport-county"
+    ],
+    "summary": "Annual meeting of 25 May 1900 (the date the Blackpool page prints). The Second Division's bottom three of 1899-1900 were Barnsley (16th, 23 points; first election, 'Pass': re-elected), Luton Town (17th, 18 points; 'Fail', replaced with Blackpool) and Loughborough (18th, 8 points; their third election, 'Fail', replaced with Stockport County). Blackpool, third in the Lancashire League, 'were permitted back into Division Two' and Stockport County were admitted. Luton Town left (the League page: 'failed re-election, demoted to the Southern League').",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). The date 25 May 1900 is printed on the Blackpool page and applies to that meeting; venue and vote counts NOT printed. Sources disagree on Luton: the League page says failed re-election, the Luton page (staged era event league-1900-annual-meeting-stockport-blackpool-elected) says the club chose to return to the Southern League. Loughborough folded in 1900 (meeting of 29 June 1900 per the staged event, not re-read here)."
+  }
+]
