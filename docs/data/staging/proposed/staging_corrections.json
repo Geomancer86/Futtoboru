@@ -185524,5 +185524,221 @@
     ],
     "notes": "R-468: the Wikipedia article (Richard Smith, born Halliwell, died 18 Nov 1909) says he started at Newton Heath in 1894; the Manchester United players list prints 'Dick Smith, England, forward, 1894-1898, 1900, 101 apps'; no birth printed, year stays the 1865 placeholder. The article is inconsistent on the spells (infobox Heywood Central 1894-98).",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "annbank",
+    "field": "notes",
+    "old": "R-481: Annbank, as printed on the Scottish Cup pages (1888-89 (4), 1889-90 (2), 1890-91 (3), 1891-92 (7), 1892-93 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Annbank, as printed on the Scottish Cup pages (1888-89 (4), 1889-90 (2), 1890-91 (3), 1891-92 (7), 1892-93 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Annbank F.C.: Annbank, Ayrshire; founded 1879; ground Pebble Park; colours 1879-86 white shirt with blue sash and white shorts, 1886-89 red and white stripes, 1889-90 cardinal and royal blue, 1890-1920 white tops and navy shorts; nicknames the Miners and the Colliers; the page calls the 1891-92 Scottish Cup quarter-final against Rangers its second quarter-final; dissolved 1920 (last recorded match a first-round Scottish Qualifying Cup defeat to Girvan in 1919). The page says not to be confused with Annbank United (formed 1939). No name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annbank_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "annbank",
+    "field": "founded",
+    "old": null,
+    "new": 1879,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annbank_F.C."
+    ],
+    "notes": "R-485: founded 1879 as printed",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "campsie",
+    "field": "notes",
+    "old": "R-481: Campsie, as printed on the Scottish Cup pages (1888-89 (6), 1889-90 (2), 1890-91 (3), 1891-92 (3), 1892-93 (7); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Campsie, as printed on the Scottish Cup pages (1888-89 (6), 1889-90 (2), 1890-91 (3), 1891-92 (3), 1892-93 (7); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Campsie F.C.: Lennoxtown, Stirlingshire; founded 1883 (no exact date); took over Campsie Glen's ground at Lennox Park, by 1889 at Alum Works Park; dark blue jerseys and knickers with red socks, light blue from 1890 (kit caption says 1891); reached the 1888-89 Scottish Cup quarter-final; last competitive match in the 1892-93 Stirlingshire Cup, scratched from the 1893-94 Scottish Cup qualifying round, dissolved 1894 (infobox). No successor club stated; no name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campsie_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "campsie",
+    "field": "founded",
+    "old": null,
+    "new": 1883,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campsie_F.C."
+    ],
+    "notes": "R-485: founded 1883 as printed (no exact date)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "dundee-east-end",
+    "field": "notes",
+    "old": "R-481: Dundee East End, as printed on the Scottish Cup pages (1888-89 (1), 1889-90 (8), 1890-91 (3), 1891-92 (5), 1892-93 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Dundee East End, as printed on the Scottish Cup pages (1888-89 (1), 1889-90 (8), 1890-91 (3), 1891-92 (5), 1892-93 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Dundee East End F.C.: founded 1877; grounds Havecroft Park 1877-82, Clepington Park 1882-83, Madeira Park 1883-86, Pitkerro Park 1886-87, Clepington Park 1887-91, Carolina Port 1891-93; colours blue and white hoops, 1886-88 chocolate and claret halves, then white shirts with black shorts (blue shorts from 1890), nickname the Whites; 1889-90 Scottish Cup quarter-final lost 0-4 away to Vale of Leven; merger with Dundee Our Boys proposed June 1893, first joint committee 23 June 1893, the merged club called Dundee F.C.; dissolved 1893. No name change printed. The page does not say Dundee F.C. continues East End.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee_East_End_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "dundee-east-end",
+    "field": "founded",
+    "old": null,
+    "new": 1877,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee_East_End_F.C."
+    ],
+    "notes": "R-485: founded 1877 as printed",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "dublin-association",
+    "field": "notes",
+    "old": "R-481: Dublin Association, as printed on the Irish Cup pages (1888-89 (1), 1889-90 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Dublin Association, as printed on the Irish Cup pages (1888-89 (1), 1889-90 (4); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Dublin Association F.C.: formed October 1883 at Tyrone Place (now Cathedral Street), Dublin, the first football club formed in Dublin and the first outside Ulster affiliated to the IFA; nickname the Metropolitans; ground Sandymount (infobox), practice at the Nine Acres, Phoenix Park, and a private ground at Donnybrook; colours red and blue 3-inch stripes with white knickers and blue stockings (kit images show red hoops); 1889-90 Irish Cup: beat Dublin University 3-1 and Limavady 6-2, lost the semi-final to Cliftonville 3-2, replay ordered by the IFA, Cliftonville won the replay 4-2; folded 1890; some members formed Leinster Nomads. No name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dublin_Association_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "dublin-association",
+    "field": "founded",
+    "old": null,
+    "new": 1883,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dublin_Association_F.C."
+    ],
+    "notes": "R-485: formed October 1883 as printed",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "hilden",
+    "field": "notes",
+    "old": "R-481: Hilden, as printed on the Irish Cup pages (1888-89 (3), 1889-90 (2), 1890-91 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Hilden, as printed on the Irish Cup pages (1888-89 (3), 1889-90 (2), 1890-91 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Hilden F.C.: Lisburn (the page names no county; its categories say County Down); founded 1884, first match a 4-1 defeat to Hertford just before Christmas 1884; full name Hilden Football and Athletic Club; ground Hilden Football Ground beside the company premises; amber and black striped shirts; 1888-89 Irish Cup semi-final lost 13-0 to Distillery; dissolved 1923 (infobox; last fixtures 1922-23). Hilden Recreation of the 1930s is treated as a separate side. No name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hilden_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "hilden",
+    "field": "founded",
+    "old": null,
+    "new": 1884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hilden_F.C."
+    ],
+    "notes": "R-485: founded 1884 as printed (first match before Christmas 1884)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "llandudno-swifts",
+    "field": "notes",
+    "old": "R-439: Llandudno (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder.",
+    "new": "R-439: Llandudno (town from the name). 1 FA Cup ties in 1896-97 as printed on the qualifying pages. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-485: Wikipedia article Llandudno Swifts F.C.: the page says the club was first mentioned in 1889 (no founding date printed, so no founded field); ground Council Ground, Llandudno; no colours named (kit images only: blue stripes before November 1900); lists the 1892-93 Welsh Cup semi-final against Wrexham (1-2, at Flint); dissolved 1901 after a period of professionalism, last season 1900-01 in the North Wales Coast League Division 1; Llandudno Amateurs formed afterwards; a new Llandudno Swifts formed 2024 is described as a new team. No name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llandudno_Swifts_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "leinster-nomads",
+    "field": "notes",
+    "old": "R-481: Leinster Nomads, as printed on the Irish Cup pages (1892-93 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Leinster Nomads, as printed on the Irish Cup pages (1892-93 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-485: Wikipedia article Leinster Nomads A.F.C.: Dublin; founded 1891 by former members of Dublin Association, first match a 5-0 defeat to Dublin University in November 1891; nickname the Nomads; ground Sandymount (the Vinery), then Sandymount Avenue before 1893-94; all white; 1892-93 Irish Cup: bye, then 4-1 at Moyola Park, then lost to Distillery; won the Leinster Senior Cup 1892-93; lost its ground before 1895-96 and was dissolved 1895. No name change printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leinster_Nomads_A.F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "leinster-nomads",
+    "field": "founded",
+    "old": null,
+    "new": 1891,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leinster_Nomads_A.F.C."
+    ],
+    "notes": "R-485: founded 1891 as printed",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "ironbridge",
+    "field": "notes",
+    "old": "R-431: Ironbridge (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder.",
+    "new": "R-431: Ironbridge (place from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-485: Wikipedia article Ironbridge F.C.: based in Madeley, Shropshire, England; founded 1882 (earliest reference the 1882-83 season), dissolved 1903; 1888-89 founder member of the Birmingham and District League and lost 9-1 to Aston Villa in the Birmingham Senior Cup semi-final; 1889-90 founder member and first champions of the Shropshire League; Shropshire Senior Cup winners 1889-90 and 1891-92; entered the FA Cup from 1892-93 (six entries to 1901-02, never past the second qualifying round) and reached the third round of the Welsh Cup in 1893-94. Country stays england (page states Madeley, Shropshire).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ironbridge_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "ironbridge",
+    "field": "founded",
+    "old": null,
+    "new": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ironbridge_F.C."
+    ],
+    "notes": "R-485: founded 1882 as printed (earliest reference 1882-83)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "flint",
+    "field": "notes",
+    "old": "R-431: Flint (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Unsure pair left open: `flint-town-united-fc` is 'founded in 1886 as Flint F.C.' per its Wikipedia page, but that page never mentions the FA Cup or these ties, and it names Flint Town, Flint Athletic and Flint UAC as separate clubs around 1900, so the link is not stated. confidence placeholder.",
+    "new": "R-431: Flint (town from the name). Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. Unsure pair left open: `flint-town-united-fc` is 'founded in 1886 as Flint F.C.' per its Wikipedia page, but that page never mentions the FA Cup or these ties, and it names Flint Town, Flint Athletic and Flint UAC as separate clubs around 1900, so the link is not stated. confidence placeholder. | R-485: Wikipedia article Flint Town United F.C.: Flint, Flintshire, Wales; the page prints Flint F.C. founded 1886 at Strand Park on the Dee estuary, 1890-91 Welsh Amateur Cup finalist, founder member and first champion (1893-94) of the North Wales Coast League; by 1905 amalgamated with Flint UAC as Flint Town; Flint Town and Flint Athletic merged 1946 as Flint Town United. The page does not mention the FA Cup or the Welsh Cup ties of 1892-93, so the identity of this record with Flint F.C. rests on the shared name and town (Welsh Cup 1892-93 round one tie with Llandudno Swifts was played at Flint per the CSV venue); founded not set.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "flint",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+    ],
+    "notes": "R-485: the page states the club named Flint F.C. (1886) was at Flint, Flintshire, Wales; the Welsh Cup 1892-93 tie of this record was played at Flint (CSV venue from the RSSSF page)",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "buckley",
+    "field": "notes",
+    "old": "R-439: Buckley (town from the name). 3 FA Cup ties in 1896-97 as printed on the qualifying pages. Buckley in Flintshire is the only town of the name the notes could place; not stated by the source. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder.",
+    "new": "R-439: Buckley (town from the name). 3 FA Cup ties in 1896-97 as printed on the qualifying pages. Buckley in Flintshire is the only town of the name the notes could place; not stated by the source. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-485: Wikipedia article Buckley Town F.C.: Buckley, Flintshire, Wales; the page prints a first Buckley Town club formed 1887, in the West Cheshire League (champions 1897-98), ceasing play 1898-99, separate from the 1977 club. The page does not mention the FA Cup 1896-97 or Welsh Cup 1890-91 ties of this record, so the link is by name and town only; founded not set. Country wales stands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buckley_Town_F.C."
+    ],
+    "notes": "R-485: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified)",
+    "applied": true
   }
 ]

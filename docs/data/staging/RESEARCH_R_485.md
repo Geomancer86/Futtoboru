@@ -27,3 +27,8 @@ Not found (no page, or a page that does not state the link; records unchanged):
 ## Next
 1. Local-history sources for Ivy, Rosemount, Omagh Wanderers (Irish FA/Irish Cup histories) and Portmadoc (Welsh newspapers are dead sources; try Porthmadog club history pages).
 2. Semi-final and quarter-final placeholders are done; the next tier is placeholders that reached the last 16 (Scottish R5, Irish R3-R4).
+
+## Fold (R-485, 2026-12-03)
+- `incoming/R-485/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
