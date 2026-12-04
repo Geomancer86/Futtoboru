@@ -1,0 +1,10 @@
+[
+  {
+    "keep": "william-scott-1882",
+    "drop": "billy-scott-everton-1865",
+    "confidence": "certain",
+    "sources": ["https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"],
+    "squads": [{"season": "1905-06", "club": "everton"}],
+    "notes": "R-757: one man. Billy Scott, goalkeeper, b. 17 May 1882, Everton 1904-1912 (article names no other Billy Scott); both ids carry birth 1882-05-17. Keep the better-sourced id."
+  }
+]
