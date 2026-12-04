@@ -1068,3 +1068,4 @@
 - 2026-12-03 · DECISION · D57 amended by the producer (option A): 1 lane on 1888-93 facts + 2 on Pack A until a new free 1888-93 source; 1895-96 score keeps the printed 6-0 (no call yet). CLAIM R-483 date Pack A results.
 - 2026-12-03 · MERGE (research) · R-482 @ 877ebd19 · Southern League Div 1 partial (135 matches); branch deleted (D49). CLAIM R-484 Scottish League results 1893-98.
 - 2026-12-03 · MERGE (research) · R-481 @ e569bbfc · 271 cup clubs, all cup ids resolve; branch deleted (D49). CLAIM R-485 cup club details.
+- 2026-12-03 · MERGE (research) · R-485 @ 1bb01678 (cup club details), R-484 @ 3f4716f1 (Scottish League results 1893-98: Div 1 all, Div 2 1893-95; validate.py 0 errors); branches deleted (D49). CLAIM R-486 last-16 cup clubs, R-487 Scottish Div 2 1895-98 + 1897-98 dates.
