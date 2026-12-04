@@ -831,6 +831,9 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
+            if (!shape.inMatchOrder()) {
+                continue; // ERA-25: the W-M comes from the tactic, not a dead-ball reshuffle
+            }
             t.add(intervalTip(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
         }
         t.row();

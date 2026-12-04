@@ -42,7 +42,12 @@ public final class TacticKnobs {
         OFFSIDE_LINE_NOISE("offsideLineNoise"), PASS_FACTOR("passFactor"), PUSH_ATTACK_M("pushAttackM"),
         RESERVE_SPEND("reserveSpend"), SCREEN_RUNS("screenRuns"), SHADOW_WEIGHT("shadowWeight"),
         SHORT_PASS_BIAS_M("shortPassBiasM"), SPREAD_ATTACK("spreadAttack"), TOSS_KICK_OFF("tossKickOff"),
-        TOSS_WIND_FIRST("tossWindFirst"), WING_HALF_WIDTH("wingHalfWidth");
+        TOSS_WIND_FIRST("tossWindFirst"), WING_HALF_WIDTH("wingHalfWidth"),
+        // ERA-25 (appended so the older knobs keep their hash numbers): the centre-half as a third back (0.5 or more:
+        // he plays in the back line and takes the centre forward, the full backs go out to the wingers; OffBallRole,
+        // UnitDefence), and the free-kick specialist (0.5 or more: the side's best free kicker takes every free kick
+        // and shoots from further; SetPieceRole)
+        THIRD_BACK("thirdBack"), FREE_KICK_SPECIALIST("freeKickSpecialist");
 
         public final String id;
 
@@ -170,6 +175,16 @@ public final class TacticKnobs {
     /** The delta of {@code k} for a man playing at {@code at}: the side's plus his place's note. */
     public double of(Knob k, Position at) {
         return byPosition == null || at == null ? team[k.ordinal()] : byPosition[at.ordinal()][k.ordinal()];
+    }
+
+    /** ERA-25: the centre-half plays as a third back (the 1925 stopper; the W-M's centre-back). */
+    public boolean thirdBack() {
+        return !neutral && team[Knob.THIRD_BACK.ordinal()] >= 0.5;
+    }
+
+    /** ERA-25: the side's best free kicker takes every free kick it is given. */
+    public boolean freeKickSpecialist() {
+        return !neutral && team[Knob.FREE_KICK_SPECIALIST.ordinal()] >= 0.5;
     }
 
     /** The passing game's step id (a brain style key), or null for the style's own profiles. */

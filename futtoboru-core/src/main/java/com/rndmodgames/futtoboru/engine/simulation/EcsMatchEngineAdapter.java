@@ -617,6 +617,25 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         throw new IllegalArgumentException("no engine shape for " + s.label());
     }
 
+    /**
+     * ERA-25: the shape a sheet plays under its compiled tactic: its own, unless the era denied its shape step (the W-M
+     * before 1926-27), when the step played (the 2-3-5) gives the shape. The 1888 shapes always play as picked.
+     */
+    static TeamShape playedShape(TeamShape shape, TacticEffect effect) {
+        TeamShape s = shape != null ? shape : TeamShape.TWO_THREE_FIVE;
+        if (effect == null) {
+            return s;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        TacticCatalogue.Step own = catalogue.shapeStep(s);
+        String played = effect.step(TacticCatalogue.SHAPE);
+        if (own == null || played == null || own.id().equals(played)) {
+            return s;
+        }
+        TacticCatalogue.Step step = catalogue.step(TacticCatalogue.SHAPE, played);
+        return step != null && step.shape() != null ? step.shape() : s;
+    }
+
     /** {@link TeamStyle} of the engine for a club style; dribbling when none is set. */
     static TeamStyle styleOf(ClubStyle style) {
         return style == ClubStyle.COMBINATION ? TeamStyle.COMBINATION : TeamStyle.DRIBBLING;
@@ -670,7 +689,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
-            Shape shape = shapeOf(gameSheet.getShape());
+            TacticEffect effect = compiled(gameSheet, fixture);
+            Shape shape = shapeOf(playedShape(gameSheet.getShape(), effect)); // ERA-25: era-gated shapes play the 2-3-5
             Map<Long, Player> squad = TeamSheets.squadById(club);
             // ECS-INJ2: the fixture's rolled injuries are not read; a man starts at his own ratings and condition
             List<AthleteInputs> inputs = new ArrayList<>(TeamShape.SLOTS);
@@ -685,7 +705,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
-                    tacticsOf(gameSheet.getTactic(), compiled(gameSheet, fixture), TacticCatalogue.loadDefault()),
+                    tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
                     bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture));
         }
     }
@@ -742,7 +762,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         TacticEffect effect = TacticCompiler.compile(t, TacticContext.of(fixture != null ? fixture.kickOff() : null)
                 .withAnachronism(fixture != null && fixture.anachronism()));
-        return new CaptainBook.Plan(shapeOf(t.getShape()), styleOf(t.legacyStyle()),
+        return new CaptainBook.Plan(shapeOf(playedShape(t.getShape(), effect)), styleOf(t.legacyStyle()),
                 tacticsOf(t, effect, TacticCatalogue.loadDefault()));
     }
 

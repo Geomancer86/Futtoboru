@@ -300,7 +300,7 @@ final class SupportSpots {
         if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)) {
             return false;
         }
-        Position.Line line = tc.slot(slot).position().getLine();
+        Position.Line line = c.lineOf(t, slot); // ERA-25: a third back is not a support man
         return forwardsOnly ? line == Position.Line.FORWARD : line != Position.Line.BACK;
     }
 

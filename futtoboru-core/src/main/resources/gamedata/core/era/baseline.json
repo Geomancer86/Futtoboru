@@ -9,6 +9,7 @@
       "penaltyKick": false,
       "penaltyAwardShare": 0.0,
       "penaltyArea": "NONE",
+      "restartDistanceYd": 6,
       "goalNets": false,
       "keeperHandling": "OWN_HALF",
       "keeperHandlingPurpose": "DEFENCE",

@@ -68,6 +68,10 @@ class AiTacticsTests extends BaseTest {
         assertEquals(AiTactics.IDENTITY_ID, everton.getActiveTacticId());
         for (TeamShape shape : TeamShape.values()) {
             Tactic v = TacticLibrary.find(everton, AiTactics.variantId(shape, identity));
+            if (shape == TeamShape.W_M) {
+                assertNull(v, "ERA-25: no W-M variant before 1926-27");
+                continue;
+            }
             assertNotNull(v, "a variant in " + shape);
             assertEquals("longShort", v.getStep(Tactic.PASSING));
         }

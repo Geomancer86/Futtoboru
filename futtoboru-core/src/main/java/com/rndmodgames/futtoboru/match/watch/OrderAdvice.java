@@ -73,6 +73,7 @@ public final class OrderAdvice {
             case TWO_TWO_SIX -> 1;
             case ONE_TWO_SEVEN -> 2;
             case ONE_THREE_SIX -> 1; // TAC-03: one forward more, and one back fewer
+            case W_M -> 0; // ERA-25: not an in-match order (Shape.inMatchOrder); read as the 2-3-5's men
         };
         boolean late = minute >= LATE;
         if (goalDiff > 0) {

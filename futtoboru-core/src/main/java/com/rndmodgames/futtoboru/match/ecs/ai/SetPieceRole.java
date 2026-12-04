@@ -38,6 +38,11 @@ final class SetPieceRole implements BtLeaves.Host {
     static final double PENALTY_KEEPER_MAX_YD = 6;
     private static final double YARD = 0.9144;
 
+    /** B-13: a direct free kick within this distance of the goal line is a shot. */
+    static final double SHOT_RANGE_M = 25;
+    /** ERA-25 (placeholder D30): the free-kick specialist's range for a direct shot. */
+    static final double SPECIALIST_SHOT_RANGE_M = 32;
+
     private final AiContext c;
     private final AiReading r;
     private final OffBallRole offBall;
@@ -96,6 +101,9 @@ final class SetPieceRole implements BtLeaves.Host {
             }
         }
         int forTree = trees.find(play.restartType, BtTree.SIDE_FOR);
+        if (pick < 0 && play.restartType() == RestartType.FREE_KICK && tc.knobs().freeKickSpecialist()) {
+            pick = specialist(team, tc); // ERA-25: the side's free-kick man walks over to take it, wherever it is
+        }
         if (pick < 0 && forTree >= 0 && trees.tree(forTree).takerRating != null
                 && play.restartType() != RestartType.KICK_OFF) {
             pick = ratedTaker(trees.tree(forTree), team, tc); // B-13: by rating among his lines near the ball
@@ -138,6 +146,31 @@ final class SetPieceRole implements BtLeaves.Host {
         tc.takerForRestart = play.readyTick;
         assign(team, forTree, play.readyTick);
         assign(1 - team, trees.find(play.restartType, BtTree.SIDE_AGAINST), play.readyTick);
+    }
+
+    /**
+     * ERA-25 "free-kick specialist": the outfielder on the field with the best free kicks (ties: the lower sheet place),
+     * -1 none.
+     */
+    private int specialist(int team, TeamTacticsComponent tc) {
+        int pick = -1;
+        double best = -1;
+        for (int k = 0; k < 11; k++) {
+            int j = c.member[team][k];
+            if (j < 0 || !c.onField(j)) {
+                continue;
+            }
+            int slot = tc.slotOf[k];
+            if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)) {
+                continue;
+            }
+            double u = c.skill[j].freeKicks;
+            if (u > best) {
+                best = u;
+                pick = k;
+            }
+        }
+        return pick;
     }
 
     /**
@@ -522,6 +555,13 @@ final class SetPieceRole implements BtLeaves.Host {
         return BtLeaves.SUCCESS;
     }
 
+    /** ERA-25: a free kick of a side with the specialist (its taker is the specialist, {@link #pickTaker}). */
+    private boolean specialistKick() {
+        PlayStateComponent play = c.play;
+        return play.restartType() == RestartType.FREE_KICK && play.restartTeam() != null
+                && c.tactics[play.restartTeam].knobs().freeKickSpecialist();
+    }
+
     // ---- the leaves (B-06H stage 2) ------------------------------------------------------------------------------
 
     @Override
@@ -543,7 +583,8 @@ final class SetPieceRole implements BtLeaves.Host {
             case BtLeaves.C_ZONE:
                 return ok(zone() == arg);
             case BtLeaves.C_GOAL_DIRECT:
-                return ok(play.restartGoalDirect && curSign * play.restartX > c.hl - 25);
+                return ok(play.restartGoalDirect && curSign * play.restartX > c.hl - (specialistKick()
+                        ? SPECIALIST_SHOT_RANGE_M : SHOT_RANGE_M)); // ERA-25: the specialist shoots from further
             case BtLeaves.C_IS_KEEPER:
                 return ok(curSlot == 0);
             case BtLeaves.C_OPPONENT_CLOSE:

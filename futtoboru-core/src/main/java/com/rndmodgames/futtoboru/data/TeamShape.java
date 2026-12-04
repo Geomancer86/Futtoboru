@@ -31,6 +31,16 @@ public enum TeamShape {
      */
     ONE_THREE_SIX("1-3-6", Position.GOALKEEPER, Position.FULL_BACK, Position.HALF_BACK, Position.HALF_BACK,
             Position.HALF_BACK, Position.RIGHT_WING, Position.INSIDE_RIGHT, Position.CENTRE_FORWARD,
+            Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING),
+
+    /**
+     * ERA-25: the W-M (3-2-2-3) of Chapman's Arsenal after the 1925 offside law: the same eleven places as the 2-3-5
+     * (the centre-half drops between the backs as a third back, the inside forwards fall back), so a 2-3-5 sheet
+     * plays it man for man; only the engine's spots and duties differ. Era gate in {@code tactics/options.json}
+     * (from 1926-27); never a committee's own pick ({@link #usualPick()}): a club plays it by its tactic.
+     */
+    W_M("3-2-2-3", Position.GOALKEEPER, Position.FULL_BACK, Position.FULL_BACK, Position.HALF_BACK,
+            Position.HALF_BACK, Position.HALF_BACK, Position.RIGHT_WING, Position.INSIDE_RIGHT,
             Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING);
 
     /** Places on a team sheet. */
@@ -49,7 +59,7 @@ public enum TeamShape {
 
     /** TAC-03: false for a shape no committee of the day picked by itself (the one-back 1-3-6). */
     public boolean usualPick() {
-        return this != ONE_THREE_SIX;
+        return this != ONE_THREE_SIX && this != W_M; // ERA-25: the W-M comes with a tactic, never by itself
     }
 
     /** "2-3-5" (also the label of the ECS engine's shape). */
