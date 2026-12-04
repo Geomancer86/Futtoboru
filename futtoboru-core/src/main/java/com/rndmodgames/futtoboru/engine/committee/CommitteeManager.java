@@ -116,6 +116,7 @@ public final class CommitteeManager {
         if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
             return;
         }
+        SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null) {
@@ -733,7 +734,7 @@ public final class CommitteeManager {
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());
         }
-        SecretaryFame.move(secretary, -SecretaryFame.DISMISSED_DROP); // CAREER-01
+        SecretaryFame.dismissed(secretary, footballYear(today)); // CAREER-01/02
         if (ours) {
             com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
         }
@@ -820,7 +821,7 @@ public final class CommitteeManager {
                 cup = tally[0] > 0 ? (tally[1] >= c.getCupTiesExpected() ? 1 : -1) : 0;
             }
             int years = c.getSecretarySince() != null ? (int) ChronoUnit.YEARS.between(c.getSecretarySince(), today) : 0;
-            int fame = SecretaryFame.move(judged, SecretaryFame.seasonDelta(fplace, c.getTargetPosition(), cup,
+            int fame = SecretaryFame.applySeason(judged, year, SecretaryFame.season(fplace, c.getTargetPosition(), cup,
                     balanceMet, years, ("leading".equals(standingOf(game, club)) ? 2 : "middling".equals(standingOf(game, club)) ? 1 : 0)));
             if (ours && fame != 0) {
                 lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
@@ -1011,7 +1012,7 @@ public final class CommitteeManager {
         }
     }
 
-    static Person person(SaveGame game, Long id) {
+    public static Person person(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }
