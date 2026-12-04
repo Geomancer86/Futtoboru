@@ -185,7 +185,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,heart-of-midlothian,partick-thistle,5,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
 ,heart-of-midlothian,queen-of-the-south,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
 ,heart-of-midlothian,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
-,heart-of-midlothian,rangers,4,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
+1936-12-05,heart-of-midlothian,rangers,5,2,,"SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One NOTE PM (R-593 fold): 5-2 per the Rangers 1936-37 season page (printed 5 Dec 1936), which reproduces both printed table rows (Hearts GF 99, Rangers GA 32); the grid cell reads 4-2 (R-471/R-493 rule);date:https://en.wikipedia.org/wiki/1936%E2%80%9337_Rangers_F.C._season"
 ,heart-of-midlothian,st-johnstone,3,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
 ,heart-of-midlothian,st-mirren,2,1,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One
 ,heart-of-midlothian,third-lanark,5,2,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Scottish_Division_One

@@ -19,3 +19,9 @@ Branch `ws/R-R-593`, 2026-12-04. Files in `docs/data/`: `scottish_results_<s>.cs
 ## Next
 1. Dates for the other ~300 Division One rows per season (club season pages of the remaining 18 clubs) and semi-final dates.
 2. Scottish League 1939-40 (abandoned season, three rounds) if the project wants it; Division Two squads and dated lists.
+
+## Fold (R-593, 2026-12-04)
+- `incoming/R-593/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

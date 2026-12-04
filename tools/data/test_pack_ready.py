@@ -2466,7 +2466,7 @@ edinburgh-city-1928 6 4 24 58 119""",
 # Printed rows the page's own grid does not reproduce: club -> (W, D, L, GF, GA) computed from the grid (the printed row is in the table above).
 SCOT_DIV1_GAPS_R593 = {
     "1933-34": {"queen-of-the-south": (21, 3, 14, 75, 78)},  # printed GA 48 (the printed GA column sums to 1,424 v GF 1,454)
-    "1936-37": {"rangers": (26, 9, 3, 88, 31), "aberdeen": (23, 8, 7, 89, 43), "heart-of-midlothian": (24, 3, 11, 98, 60),
+    "1936-37": {"aberdeen": (23, 8, 7, 89, 43),  # Hearts v Rangers decided 5-2 (PM, R-593 fold)
                 "falkirk": (19, 6, 13, 97, 66), "partick-thistle": (11, 12, 15, 72, 68), "queen-of-the-south": (8, 8, 22, 49, 94)},
     "1937-38": {"aberdeen": (15, 9, 14, 72, 59), "clyde": (10, 13, 15, 68, 76)},
     "1938-39": {"queen-of-the-south": (17, 9, 12, 69, 64), "st-johnstone": (17, 6, 15, 85, 82)},
@@ -2495,10 +2495,10 @@ def test_r593_scottish_division_one_grid_reproduces_the_printed_table(season):
 
 
 def test_r593_scottish_division_one_printed_goal_totals():
-    """Printed goals for and against per season: equal except 1933-34 (1,454 v 1,424), kept as printed; the grids total 3, 2 and 1 goals less in 1936-37, 1937-38 and 1938-39."""
+    """Printed goals for and against per season: equal except 1933-34 (1,454 v 1,424), kept as printed; the grids total 2, 2 and 1 goals less in 1936-37, 1937-38 and 1938-39."""
     want = {"1932-33": (1484, 1484), "1933-34": (1454, 1424), "1934-35": (1372, 1372), "1935-36": (1430, 1430),
             "1936-37": (1450, 1450), "1937-38": (1431, 1431), "1938-39": (1524, 1524)}
-    grid = {"1932-33": 1484, "1933-34": 1454, "1934-35": 1372, "1935-36": 1430, "1936-37": 1447, "1937-38": 1429, "1938-39": 1523}
+    grid = {"1932-33": 1484, "1933-34": 1454, "1934-35": 1372, "1935-36": 1430, "1936-37": 1448, "1937-38": 1429, "1938-39": 1523}
     for season, text in SCOT_DIV1_R593.items():
         rows = [x.split() for x in text.splitlines()]
         assert (sum(int(x[4]) for x in rows), sum(int(x[5]) for x in rows)) == want[season], season
@@ -2550,7 +2550,7 @@ def test_r593_pinned_printed_values():
     assert [x for x in SCOT_DIV2_R593["1938-39"].splitlines() if x.startswith("st-bernards ")] == ["st-bernards 15 6 13 39 39"]
     # 1936-37 grid cells read twice on the 18 pair cells that carry the 3-goal gap
     r = {(x["home_id"], x["away_id"]): (x["home_goals"], x["away_goals"]) for x in _rows(DATA / "scottish_results_1936-37.csv")}
-    assert r[("heart-of-midlothian", "rangers")] == ("4", "2") and r[("rangers", "heart-of-midlothian")] == ("0", "1")
+    assert r[("heart-of-midlothian", "rangers")] == ("5", "2") and r[("rangers", "heart-of-midlothian")] == ("0", "1")
     assert r[("partick-thistle", "aberdeen")] == ("0", "2") and r[("queen-of-the-south", "partick-thistle")] == ("3", "3")
 
 
@@ -2699,7 +2699,7 @@ def test_r593_every_csv_id_has_a_club_record():
 
 
 # Dated rows: only rows whose home, away and score all match a Celtic or Rangers season-page list carry a date.
-DATED_R593 = {"1932-33": 73, "1933-34": 72, "1934-35": 70, "1935-36": 73, "1936-37": 72, "1937-38": 71, "1938-39": 72}
+DATED_R593 = {"1932-33": 73, "1933-34": 72, "1934-35": 70, "1935-36": 73, "1936-37": 73, "1937-38": 71, "1938-39": 72}
 
 
 @pytest.mark.parametrize("season", list(DATED_R593))
@@ -2727,9 +2727,10 @@ def test_r593_scottish_division_one_dates_come_from_celtic_and_rangers_pages(sea
 def test_r593_pinned_cross_source_differences():
     """Where a club-page list and the grid differ, the grid cell stays as read and the row stays undated."""
     r = {(x["home_id"], x["away_id"]): x for x in _rows(DATA / "scottish_results_1936-37.csv")}
-    # the Rangers page lists Heart of Midlothian 5-2 Rangers on 1936-12-05; the grid prints 4-2 (read twice)
+    # the Rangers page lists Heart of Midlothian 5-2 Rangers on 1936-12-05; the grid prints 4-2 (read twice); 5-2 reproduces both
+    # printed rows (Hearts GF 99, Rangers GA 32), so the PM set 5-2 at the R-593 fold (R-471/R-493 rule)
     cell = r[("heart-of-midlothian", "rangers")]
-    assert (cell["home_goals"], cell["away_goals"], cell["date"]) == ("4", "2", "")
+    assert (cell["home_goals"], cell["away_goals"], cell["date"]) == ("5", "2", "1936-12-05")
     # 1938-39: the Rangers page lists Motherwell 1-5 Rangers (grid 0-5) and Aberdeen 2-5 Rangers (grid: Rangers 5-2 Aberdeen at home): undated
     r = {(x["home_id"], x["away_id"]): x for x in _rows(DATA / "scottish_results_1938-39.csv")}
     cell = r[("motherwell", "rangers")]
