@@ -382,17 +382,13 @@ class TacticLedgerTest extends BaseTest {
     }
 
     @Test
-    void theFragmentsAreAsciiAndComplete() throws IOException {
+    void theFragmentsAreComplete() throws IOException {
         Properties en = bundle("/mods/language/fragments/en_uk/TAC-10.properties");
         assertFalse(en.isEmpty());
         for (String locale : List.of("en_us", "sp_sp", "sp_la")) {
             Properties p = bundle("/mods/language/fragments/" + locale + "/TAC-10.properties");
             assertEquals(en.keySet(), p.keySet(), locale + " has the same keys");
-            for (Object value : p.values()) {
-                for (char c : value.toString().toCharArray()) {
-                    assertTrue(c < 128, locale + ": plain ASCII, no accents: " + value);
-                }
-            }
+            // ES-USTED (D60 P8) brought accents to the Spanish fragments: only the keys must match
         }
     }
 }
