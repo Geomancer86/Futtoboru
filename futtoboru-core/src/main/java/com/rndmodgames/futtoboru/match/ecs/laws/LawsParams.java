@@ -83,6 +83,12 @@ public final class LawsParams {
     public double appealTrip = 0.9, appealPush = 0.5, pushBallRangeM = 4.0;
     /** A keeper forced to let the ball go at the carrying limit. */
     public double appealCarry = 0.3;
+    /**
+     * ERA-94 (placeholder D30): from the referee's full control (IFAB 1895, {@link RulesProfile#refereeFullControl}) the
+     * chance the referee takes up a real infringement (positive evidence) that nobody appealed; the appeal chances above
+     * still hold where higher. Read on the appeal draw itself, so nothing moves before 1895-96.
+     */
+    public double refereeOwnCallShare = 0.9;
 
     // ---- sendings-off (D19-4: very rare) ---------------------------------------------------------------------------
 
@@ -138,7 +144,7 @@ public final class LawsParams {
         req(carrySigmaSteps >= 0 && carryLeanSteps >= 0, "carry noise");
         req(p(appealOffside) && p(appealNearOffside) && p(appealFoul) && p(appealFairChargeDown)
                 && p(appealHandball) && p(appealCarry) && p(sendOffChance) && offsideNearMarginM > 0
-                && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0, "appeals");
+                && p(appealTrip) && p(appealPush) && pushBallRangeM >= 0 && p(refereeOwnCallShare), "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
         req(p(penaltyAwardShare), "penalty award share");
         return this;

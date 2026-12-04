@@ -22,10 +22,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * @param keeperHandling        where the keeper may use his hands (own half 1887-1912, penalty area from 1912; H)
  * @param restartLaws           the restart rules of the season: goal direct from corner / goal kick / free kick (direct
  *                              free kicks 1903), offside from throw-ins (until 1920), corners and goal kicks (never)
+ * @param refereeFullControl    ERA-94: the referee stops play for an infringement nobody appealed, and no shout need
+ *                              reach him (IFAB June 1895: the appeal struck from Laws 12 and 14; H). False until 1895-96
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
-        RestartLaws restartLaws) {
+        RestartLaws restartLaws, boolean refereeFullControl) {
 
     public RulesProfile {
         if (offsideOpponents < 1 || offsideOpponents > 3) {
@@ -40,14 +42,14 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
     public static RulesProfile forSeason(int seasonStartYear) {
         int y = seasonStartYear;
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
-                y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y));
+                y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895);
     }
 
     /**
      * The Laws from an era profile (G-11: {@code EraProfile.at(date)}). Only parameters whose meaning matches are
      * read; the restart laws still come from the season. TODO (era names not yet mapped): rules.offsideFromThrowIn
      * and goalFromCorner/goalFromGoalKick/directFreeKicks (RestartLaws), keeperHandlingPurpose, keeperSteps,
-     * refereeActsWithoutAppeal, refereeFreeKickWithoutAppeal, refereeDecisionFinal, advantage, maxSubstitutes,
+     * refereeActsWithoutAppeal (refereeFullControl is read), refereeFreeKickWithoutAppeal, refereeDecisionFinal, advantage, maxSubstitutes,
      * minutes, addedTime, and all of ball.* / kit.* (grams vs kg in PhysicsParams).
      */
     public static RulesProfile fromEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era,
@@ -57,7 +59,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 era.getBoolean("rules.penaltyKick"), era.getBoolean("rules.keeperChargeProtected"),
                 "PENALTY_AREA".equals(era.getString("rules.keeperHandling")) ? KeeperHandling.PENALTY_AREA
                         : KeeperHandling.OWN_HALF,
-                RestartLaws.forSeason(seasonStartYear));
+                RestartLaws.forSeason(seasonStartYear), era.getBoolean("rules.refereeFullControl"));
     }
 
     /** 1888-89, the starting season. */
