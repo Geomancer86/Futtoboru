@@ -181,6 +181,7 @@ public final class DrinkRumours {
         }
         // VH-6b: a share of the rumours is about health (own streams: the drink draws below do not move)
         boolean health = mixed && r.fork("kind").nextDouble() < HealthRumours.defaults().get("share");
+        boolean wet = health && HealthRumours.wetSpell(root, club, today.toLocalDate());
         // the man: a faithful source names a man by his habit; a poor one names any man
         List<Player> men = new ArrayList<>();
         for (Player p : club.getPlayers()) {
@@ -194,7 +195,7 @@ public final class DrinkRumours {
         }
         Player man;
         if (health) {
-            man = HealthRumours.name(men, reliability, r.fork("health-man"), today.toLocalDate());
+            man = HealthRumours.name(men, reliability, r.fork("health-man"), wet);
         } else if (r.nextDouble() < reliability) {
             double total = 0;
             for (Player p : men) {
@@ -223,7 +224,7 @@ public final class DrinkRumours {
         d.setSeenDay(1 + r.nextInt(7));
         d.setHeardOn(today);
         if (health) {
-            HealthRumours.fill(d, man, today.toLocalDate(), r.fork("health-symptom"));
+            HealthRumours.fill(d, man, wet, r.fork("health-symptom"));
         }
         game.getDrinkRumours().add(d);
         // health is no vice: the "softened" setting pauses only the drink letters

@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
@@ -63,8 +64,7 @@ public final class HealthRumours {
         m.put("hidden-share", 0.15);        // the share of those he does not report
         m.put("illness-share", 0.5);        // of the hidden ones, the share that are colds (the rest knocks)
         m.put("wet-factor", 1.5);           // the onset in a wet spell
-        m.put("wet-share-winter", 0.5);     // the share of weeks Oct-Mar that are wet
-        m.put("wet-share-summer", 0.2);
+        m.put("wet-days", 4.0);             // a wet spell: the club's ground heavy on this many of the past 7 days
         m.put("delicate-below", 25.0);      // constitution under this is delicate
         m.put("complaint-days", 21.0);      // an unreported complaint fades after this
         m.put("word-days", 3.0);            // out after owning up (before his constitution)
@@ -84,15 +84,21 @@ public final class HealthRumours {
 
     // ------------------------------------------------------------------------------------------------ the state
 
-    /** @return true in a wet spell: a week drawn from the date (placeholder: wetter between October and March) */
-    public static boolean wetSpell(LocalDate day) {
-        if (day == null) {
+    /**
+     * @return true in a wet spell: the club's ground was heavy (wet or muddy, by the same weather the training and
+     *         match grounds use) on most of the past seven days; a frozen day is not wet
+     */
+    public static boolean wetSpell(RandomSource root, Club club, LocalDate day) {
+        if (root == null || club == null || day == null) {
             return false;
         }
-        Map<String, Double> r = defaults();
-        int month = day.getMonthValue();
-        double share = month >= 10 || month <= 3 ? r.get("wet-share-winter") : r.get("wet-share-summer");
-        return DrinkHabits.hash(day.toEpochDay() / 7, 21) < share;
+        int heavy = 0;
+        for (int i = 1; i <= 7; i++) {
+            if (Fatigue.groundOn(root, club, day.minusDays(i)) == Fatigue.Ground.HEAVY) {
+                heavy++;
+            }
+        }
+        return heavy >= defaults().get("wet-days");
     }
 
     public static boolean delicate(Player p) {
@@ -100,8 +106,8 @@ public final class HealthRumours {
     }
 
     /** @return true when a rumour of him is true: a hidden complaint, or a delicate man in a wet spell */
-    public static boolean isReal(Player p, LocalDate day) {
-        return p.getHiddenComplaint() != null || delicate(p) && wetSpell(day);
+    public static boolean isReal(Player p, boolean wet) {
+        return p.getHiddenComplaint() != null || delicate(p) && wet;
     }
 
     /** @return what the source says of a man who really is ailing: a cold is a cough, a knock a knee */
@@ -123,12 +129,12 @@ public final class HealthRumours {
         }
         VicesTuning.setDay(today.toLocalDate());
         Map<String, Double> r = defaults();
-        boolean wet = wetSpell(today.toLocalDate());
-        double base = r.get("onset-weekly") * r.get("hidden-share") * (wet ? r.get("wet-factor") : 1.0);
+        double base = r.get("onset-weekly") * r.get("hidden-share");
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getPlayers() == null) {
                 continue;
             }
+            double clubBase = base * (wetSpell(root, club, today.toLocalDate()) ? r.get("wet-factor") : 1.0);
             RandomSource rng = root.fork("hidden:" + club.getId() + ":" + today.toLocalDate().toEpochDay());
             for (Player p : club.getPlayers()) {
                 if (p == null || p.getId() == null) {
@@ -141,7 +147,7 @@ public final class HealthRumours {
                             || !p.getHiddenSince().plusDays(r.get("complaint-days").longValue()).isAfter(today)) {
                         p.setHiddenComplaint(null, null); // reported at last (hurt), or it passed
                     }
-                } else if (p.getInjury() == null && draw < base * Constitution.illnessFactor(p)) {
+                } else if (p.getInjury() == null && draw < clubBase * Constitution.illnessFactor(p)) {
                     p.setHiddenComplaint(kind < r.get("illness-share") ? ILLNESS : KNOCK, today);
                 }
             }
@@ -151,11 +157,11 @@ public final class HealthRumours {
     // ------------------------------------------------------------------------------------------------ hearing
 
     /** @return the man a source names: a faithful one finds an ailing man when there is one, a poor one names any man */
-    static Player name(List<Player> men, double reliability, RandomSource r, LocalDate day) {
+    static Player name(List<Player> men, double reliability, RandomSource r, boolean wet) {
         if (r.nextDouble() < reliability) {
             List<Player> real = new ArrayList<>();
             for (Player p : men) {
-                if (isReal(p, day)) {
+                if (isReal(p, wet)) {
                     real.add(p);
                 }
             }
@@ -167,8 +173,8 @@ public final class HealthRumours {
     }
 
     /** Fills a health rumour about this man (what the source says he has: his real complaint, or a made-up one). */
-    static void fill(DrinkRumour d, Player man, LocalDate day, RandomSource r) {
-        boolean real = isReal(man, day);
+    static void fill(DrinkRumour d, Player man, boolean wet, RandomSource r) {
+        boolean real = isReal(man, wet);
         d.setKind("health");
         d.setReal(real ? Boolean.TRUE : null);
         d.setSymptom(real ? symptomOf(man) : r.nextDouble() < 0.5 ? COUGH : KNEE);

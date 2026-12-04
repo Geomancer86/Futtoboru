@@ -870,26 +870,6 @@
     "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
   },
   {
-    "id": "health-rumours-wet-share-winter-1888",
-    "group": "health-rumours",
-    "key": "wet-share-winter",
-    "value": 0.5,
-    "from": 1888,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
-  },
-  {
-    "id": "health-rumours-wet-share-summer-1888",
-    "group": "health-rumours",
-    "key": "wet-share-summer",
-    "value": 0.2,
-    "from": 1888,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
-  },
-  {
     "id": "health-rumours-delicate-below-1888",
     "group": "health-rumours",
     "key": "delicate-below",
@@ -974,6 +954,16 @@
     "group": "health-rumours",
     "key": "worsen-days",
     "value": 14,
+    "from": 1888,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "VH-6b (D30): health rumours (hidden knocks and colds, the three answers); all placeholder, for research review."
+  },
+  {
+    "id": "health-rumours-wet-days-1888",
+    "group": "health-rumours",
+    "key": "wet-days",
+    "value": 4,
     "from": 1888,
     "confidence": "placeholder",
     "sources": [],

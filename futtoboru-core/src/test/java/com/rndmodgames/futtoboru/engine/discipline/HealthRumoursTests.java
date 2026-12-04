@@ -147,16 +147,29 @@ class HealthRumoursTests extends BaseTest {
     }
 
     @Test
-    void aRumourIsTrueForAHiddenComplaintOrADelicateManInAWetSpell() {
-        LocalDate wet = null;
-        LocalDate dry = null;
-        for (LocalDate d = tuesday.toLocalDate(); wet == null || dry == null; d = d.plusDays(7)) {
-            if (HealthRumours.wetSpell(d)) {
-                wet = d;
-            } else {
-                dry = d;
+    void aWetSpellIsTheClubsGroundHeavyOnMostOfTheLastWeekByTheRealWeather() {
+        RandomSource root = RandomSource.seeded(3);
+        int wet = 0;
+        int dry = 0;
+        for (LocalDate d = LocalDate.of(1888, 10, 1); d.isBefore(LocalDate.of(1889, 3, 31)); d = d.plusDays(1)) {
+            int heavy = 0;
+            for (int i = 1; i <= 7; i++) {
+                heavy += com.rndmodgames.futtoboru.engine.training.Fatigue.groundOn(root, preston, d.minusDays(i))
+                        == com.rndmodgames.futtoboru.engine.training.Fatigue.Ground.HEAVY ? 1 : 0;
             }
+            boolean spell = HealthRumours.wetSpell(root, preston, d);
+            assertEquals(heavy >= 4, spell, "wet when the ground was heavy on 4 of the past 7 days: " + d);
+            wet += spell ? 1 : 0;
+            dry += spell ? 0 : 1;
         }
+        assertTrue(wet > 0 && dry > 0, "a winter has both: " + wet + " wet, " + dry + " dry days");
+        assertFalse(HealthRumours.wetSpell(null, preston, LocalDate.of(1888, 11, 1)));
+    }
+
+    @Test
+    void aRumourIsTrueForAHiddenComplaintOrADelicateManInAWetSpell() {
+        boolean wet = true;
+        boolean dry = false;
         Player hardy = preston.getPlayers().get(4);
         hardy.setConstitution(70.0);
         smith.setConstitution(10.0);
@@ -182,7 +195,7 @@ class HealthRumoursTests extends BaseTest {
             smith.setHiddenComplaint(HealthRumours.ILLNESS, tuesday.minusDays(2));
             n++;
             assertEquals(d.getPlayerId().equals(smith.getId()) || HealthRumours.isReal(
-                    DrinkRumours.playerOf(game, d), tuesday.toLocalDate()), d.isReal());
+                    DrinkRumours.playerOf(game, d), false), d.isReal()); // constitution 60: never delicate
             about += d.getPlayerId().equals(smith.getId()) ? 1 : 0;
         }
         assertTrue(about >= n / 4, "named far above chance: " + about + " of " + n);
