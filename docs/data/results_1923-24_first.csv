@@ -1,48 +1,48 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,ardwick,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,nottingham-forest,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,ardwick,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,newcastle-united,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,aston-villa,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-05,ardwick,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-27,ardwick,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-08,ardwick,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-16,ardwick,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-17,ardwick,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-05,ardwick,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-15,ardwick,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-19,ardwick,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-19,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-01,ardwick,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-03,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-13,ardwick,nottingham-forest,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-01,ardwick,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-22,ardwick,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-06,ardwick,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
+1923-08-25,ardwick,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-18,ardwick,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-22,ardwick,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-01,ardwick,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-29,ardwick,west-bromwich-albion,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-05-03,ardwick,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-08-29,aston-villa,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-02,aston-villa,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-01-26,aston-villa,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-13,aston-villa,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-29,aston-villa,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-15,aston-villa,chelsea,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-12,aston-villa,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-30,aston-villa,huddersfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-17,aston-villa,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-01,aston-villa,middlesbrough,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-21,aston-villa,newcastle-united,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-04-19,aston-villa,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-11-03,aston-villa,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-29,aston-villa,preston-north-end,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-12,aston-villa,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-22,aston-villa,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-09-01,aston-villa,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-02-09,aston-villa,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1924-03-15,aston-villa,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-27,aston-villa,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-25,aston-villa,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
+1923-10-20,blackburn-rovers,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-01,blackburn-rovers,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,blackburn-rovers,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -55,15 +55,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackburn-rovers,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,notts-county,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-08,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,blackburn-rovers,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackburn-rovers,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-15,bolton-wanderers,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-19,bolton-wanderers,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,bolton-wanderers,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -76,15 +76,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,notts-county,7,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bolton-wanderers,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-10-20,bolton-wanderers,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,bolton-wanderers,sheffield-united,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bolton-wanderers,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-03-17,burnley,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-06,burnley,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,burnley,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -97,15 +97,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burnley,nottingham-forest,2,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burnley,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-28,burnley,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,burnley,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burnley,west-ham-united,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-24,cardiff-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-05,cardiff-city,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,cardiff-city,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -118,15 +118,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,cardiff-city,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,cardiff-city,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-01-26,cardiff-city,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,cardiff-city,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,cardiff-city,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-30,chelsea,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-08,chelsea,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,chelsea,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -139,15 +139,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,chelsea,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,notts-county,0,6,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-01-05,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,chelsea,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,chelsea,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,ardwick,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-22,everton,ardwick,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-19,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,everton,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,burnley,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -160,15 +160,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,everton,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-18,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,everton,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,tottenham-hotspur,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,everton,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-12,huddersfield-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-05,huddersfield-town,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,huddersfield-town,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -181,15 +181,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,huddersfield-town,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,huddersfield-town,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-22,huddersfield-town,royal-arsenal,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,huddersfield-town,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,huddersfield-town,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-01-26,liverpool,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-24,liverpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,liverpool,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -202,15 +202,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,liverpool,nottingham-forest,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,liverpool,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-02,liverpool,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,liverpool,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,small-heath,6,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,sunderland,4,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,liverpool,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-02,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-08,middlesbrough,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,middlesbrough,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,burnley,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -223,15 +223,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,nottingham-forest,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,notts-county,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,middlesbrough,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-10,middlesbrough,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,middlesbrough,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,sunderland,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,middlesbrough,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-10,newcastle-united,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-01-01,newcastle-united,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,newcastle-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -244,15 +244,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,newcastle-united,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newcastle-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-01,newcastle-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,newcastle-united,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,newcastle-united,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-02-09,nottingham-forest,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-04-12,nottingham-forest,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,nottingham-forest,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -265,15 +265,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,nottingham-forest,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nottingham-forest,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-03-15,nottingham-forest,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,nottingham-forest,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nottingham-forest,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-08,notts-county,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-11-10,notts-county,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,notts-county,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -286,15 +286,15 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,notts-county,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-26,notts-county,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,notts-county,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,notts-county,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-03-15,preston-north-end,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-09-22,preston-north-end,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,preston-north-end,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -307,36 +307,36 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,preston-north-end,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-26,preston-north-end,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,preston-north-end,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,preston-north-end,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,newcastle-united,1,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,royal-arsenal,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-10-13,royal-arsenal,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season date:https://www.dailyafc.com/results/1923-24/
+1924-02-16,royal-arsenal,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/ date:https://www.thevillablog.co.uk/results/1923-24/
+1923-12-01,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-10-27,royal-arsenal,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-05,royal-arsenal,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-01-19,royal-arsenal,cardiff-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-29,royal-arsenal,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-21,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-15,royal-arsenal,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-01,royal-arsenal,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-11-03,royal-arsenal,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-08-25,royal-arsenal,newcastle-united,1,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-03-22,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-12-27,royal-arsenal,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-05-03,royal-arsenal,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-02-25,royal-arsenal,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-29,royal-arsenal,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1924-04-12,royal-arsenal,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-11-17,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-15,royal-arsenal,west-bromwich-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-10,royal-arsenal,west-ham-united,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
+1923-09-01,sheffield-united,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-15,sheffield-united,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,sheffield-united,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -350,14 +350,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-united,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,notts-county,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-02-09,sheffield-united,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,sheffield-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,tottenham-hotspur,6,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-united,west-ham-united,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-26,small-heath,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-08-25,small-heath,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,small-heath,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,bolton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -371,14 +371,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,small-heath,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,small-heath,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-22,small-heath,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,small-heath,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,small-heath,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-29,sunderland,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-02-13,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,sunderland,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -392,14 +392,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sunderland,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-19,sunderland,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,sunderland,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sunderland,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-21,tottenham-hotspur,ardwick,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1924-03-22,tottenham-hotspur,aston-villa,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,tottenham-hotspur,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -413,14 +413,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,tottenham-hotspur,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,preston-north-end,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,tottenham-hotspur,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-24,tottenham-hotspur,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,tottenham-hotspur,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,tottenham-hotspur,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-01-05,west-bromwich-albion,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-10-20,west-bromwich-albion,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,west-bromwich-albion,blackburn-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,bolton-wanderers,0,5,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,burnley,0,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -434,14 +434,14 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-bromwich-albion,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,notts-county,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-bromwich-albion,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-08,west-bromwich-albion,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,west-bromwich-albion,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,tottenham-hotspur,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-bromwich-albion,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-26,west-ham-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_City_F.C._season
+1923-12-26,west-ham-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.thevillablog.co.uk/results/1923-24/
 ,west-ham-united,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -455,7 +455,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,west-ham-united,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,west-ham-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-08-27,west-ham-united,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://www.dailyafc.com/results/1923-24/
 ,west-ham-united,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,west-ham-united,sunderland,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League

@@ -13,7 +13,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barnsley,leeds-united,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,barnsley,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,barnsley,nelson,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,barnsley,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-26,barnsley,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,barnsley,oldham-athletic,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,barnsley,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,barnsley,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -34,7 +34,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackpool,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackpool,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackpool,nelson,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,blackpool,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-02-06,blackpool,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,blackpool,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackpool,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,blackpool,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -55,7 +55,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-city,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bradford-city,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bradford-city,nelson,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bradford-city,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-29,bradford-city,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,bradford-city,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bradford-city,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bradford-city,south-shields,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -76,7 +76,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-city,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bristol-city,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bristol-city,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bristol-city,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-08-25,bristol-city,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,bristol-city,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bristol-city,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bristol-city,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -97,7 +97,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burslem-port-vale,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burslem-port-vale,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burslem-port-vale,nelson,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,burslem-port-vale,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-15,burslem-port-vale,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,burslem-port-vale,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burslem-port-vale,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,burslem-port-vale,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -118,7 +118,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bury,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bury,nelson,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,bury,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-08,bury,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,bury,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bury,sheffield-wednesday,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,bury,south-shields,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -139,7 +139,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,clapton-orient,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,clapton-orient,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,clapton-orient,nelson,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,clapton-orient,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-18,clapton-orient,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,clapton-orient,oldham-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,clapton-orient,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,clapton-orient,south-shields,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -160,7 +160,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,coventry-city,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,coventry-city,leicester-fosse,2,4,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,coventry-city,nelson,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,coventry-city,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-17,coventry-city,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,coventry-city,oldham-athletic,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,coventry-city,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,coventry-city,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -181,7 +181,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,crystal-palace,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,crystal-palace,leicester-fosse,4,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,crystal-palace,nelson,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,crystal-palace,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-19,crystal-palace,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,crystal-palace,oldham-athletic,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,crystal-palace,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,crystal-palace,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -202,7 +202,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,derby-county,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,derby-county,nelson,6,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,derby-county,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-02-16,derby-county,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,derby-county,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,derby-county,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,derby-county,south-shields,6,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -223,7 +223,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,fulham,leeds-united,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,fulham,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,fulham,nelson,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,fulham,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-01-19,fulham,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,fulham,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,fulham,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,fulham,south-shields,2,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -244,7 +244,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,hull-city,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,hull-city,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,hull-city,nelson,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,hull-city,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-03-22,hull-city,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,hull-city,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,hull-city,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,hull-city,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -265,7 +265,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leeds-united,hull-city,5,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leeds-united,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leeds-united,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,leeds-united,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-01,leeds-united,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,leeds-united,oldham-athletic,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leeds-united,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leeds-united,south-shields,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -286,7 +286,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leicester-fosse,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leicester-fosse,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leicester-fosse,nelson,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,leicester-fosse,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-11-03,leicester-fosse,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,leicester-fosse,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leicester-fosse,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,leicester-fosse,south-shields,4,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -307,34 +307,34 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,nelson,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,nelson,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-03-01,nelson,newton-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,nelson,oldham-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,south-shields,0,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,nelson,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,crystal-palace,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,nelson,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,newton-heath,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-12-25,newton-heath,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-02-09,newton-heath,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-01-05,newton-heath,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-09-01,newton-heath,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-12-22,newton-heath,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-09-15,newton-heath,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-04-21,newton-heath,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-01-02,newton-heath,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-04-12,newton-heath,crystal-palace,5,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-02-23,newton-heath,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-01-26,newton-heath,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-03-15,newton-heath,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-12-08,newton-heath,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-11-10,newton-heath,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-03-08,newton-heath,nelson,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-10-13,newton-heath,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-04-26,newton-heath,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-09-29,newton-heath,south-shields,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-08-27,newton-heath,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1923-10-20,newton-heath,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
+1924-03-29,newton-heath,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,oldham-athletic,barnsley,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -350,7 +350,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,oldham-athletic,leeds-united,2,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,oldham-athletic,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-10-06,oldham-athletic,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,oldham-athletic,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,south-shields,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,oldham-athletic,southampton,1,3,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -371,7 +371,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,sheffield-wednesday,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-wednesday,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-wednesday,nelson,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,sheffield-wednesday,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-05-03,sheffield-wednesday,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,sheffield-wednesday,oldham-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-wednesday,south-shields,5,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,sheffield-wednesday,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -392,7 +392,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,south-shields,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,south-shields,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,south-shields,nelson,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,south-shields,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-22,south-shields,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,south-shields,oldham-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,south-shields,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,south-shields,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -413,7 +413,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,southampton,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,southampton,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,southampton,nelson,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,southampton,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-09-03,southampton,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,southampton,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,southampton,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,southampton,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -434,7 +434,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stockport-county,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stockport-county,nelson,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,stockport-county,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1923-10-27,stockport-county,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,stockport-county,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stockport-county,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stockport-county,south-shields,3,2,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
@@ -455,7 +455,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stoke,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stoke,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stoke,nelson,4,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
-,stoke,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
+1924-04-05,stoke,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League date:https://en.wikipedia.org/wiki/1923%E2%80%9324_Manchester_United_F.C._season
 ,stoke,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stoke,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
 ,stoke,south-shields,0,0,,SRC:https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League
