@@ -1,0 +1,778 @@
+package com.rndmodgames.futtoboru.tables.tactics;
+
+import java.io.File;
+import java.io.IOException;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.badlogic.gdx.utils.Array;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.kotcrab.vis.ui.widget.VisTextField;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
+import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
+import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
+import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
+import com.rndmodgames.futtoboru.engine.tactics.TacticPresets;
+import com.rndmodgames.futtoboru.engine.tactics.TacticSheetView;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.squad.FamiliarityLine;
+import com.rndmodgames.futtoboru.tables.squad.TacticLedgerView;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * TAC-04 / TAC-09 (Tactics Core §5, §10): the tactic sheet. On the left the catalogue's groups, each setting a row of
+ * notched steps (2-4 named buttons, no sliders; a step the season's laws do not allow is greyed with the reason); on
+ * the right the familiarity (TAC-06's slot), Fit and Complexity in words and stars, the captain's comment, what the
+ * step under the mouse does and what beats it, and the place notes on a small pitch of the eleven places. Above, the
+ * club's library: choose, put in force, New / Save / Save as / Rename / Delete, the sourced presets, and the
+ * {@code *.tactic.json} files (export, and import from the tactics folder with the catalogue and era checks).
+ *
+ * <p>The sheet edits a copy of the chosen library tactic; Save writes it back (and onto the standing team sheet when it
+ * is the one in force). Reached from the team sheet's tactics card and the match hub's orders card.
+ */
+public class TacticSheetScreenTable extends VisTable {
+
+    private static final String TAG = "TacticSheet";
+
+    /** Actor names for the headless tests. */
+    public static final String NAME = "tac-sheet", STEP = "tac-step-", LIBRARY = "tac-library",
+            FAMILIARITY = "tac-familiarity", FIT = "tac-fit", COMPLEXITY = "tac-complexity", CAPTAIN = "tac-captain",
+            PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", STATUS = "tac-status",
+            NAME_FIELD = "tac-name", SAVE = "tac-save", SAVE_AS = "tac-save-as", NEW = "tac-new", DELETE = "tac-delete",
+            RENAME = "tac-rename", SET_ACTIVE = "tac-set-active", PRESETS = "tac-presets", PRESET_LOAD = "tac-preset-load",
+            EXPORT = "tac-export", IMPORT_LIST = "tac-import-list", IMPORT = "tac-import", SETTINGS = "tac-settings",
+            SIDE = "tac-side", BAR = "tac-bar", LEDGER = "tac-ledger";
+
+    private final Futtoboru game;
+    private final TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+    private final TacticPresets presets = TacticPresets.loadDefault();
+
+    private SaveGame save;
+    private Club club;
+    private MainMenuManager menu;
+    private File filesDir;
+
+    /** the library tactic being edited, and the working copy */
+    private String selectedId;
+    private Tactic editing;
+    private boolean dirty;
+    /** the setting whose step the detail panel shows when the mouse is elsewhere */
+    private String focusSetting = Tactic.PASSING;
+    /** one line under the sheet: what the last action did */
+    private String status = "";
+
+    private final VisLabel detailTitle = new VisLabel("");
+    private final VisLabel detailDoes = new VisLabel("");
+    private final VisLabel detailCounter = new VisLabel("");
+    private final VisLabel detailSource = new VisLabel("");
+
+    public TacticSheetScreenTable(Futtoboru game) {
+        super(true);
+        this.game = game;
+        setName(NAME);
+        for (VisLabel l : new VisLabel[] { detailDoes, detailCounter, detailSource }) {
+            l.setWrap(true);
+        }
+        detailTitle.setColor(UiTheme.color("text.heading"));
+        detailCounter.setColor(UiTheme.color("state.warning"));
+        detailSource.setColor(UiTheme.color("text.muted"));
+    }
+
+    public void setMenuManager(MainMenuManager menu) {
+        this.menu = menu;
+    }
+
+    public void setCurrentClub(Club club) {
+        if (club != this.club) {
+            selectedId = null;
+            editing = null;
+            dirty = false;
+            status = "";
+        }
+        this.club = club;
+    }
+
+    /** Tests: the folder the tactic files are read from and written to (null: the game folder's {@code tactics}). */
+    public void setFilesDir(File dir) {
+        this.filesDir = dir;
+    }
+
+    /** Shows the sheet for {@code club} of {@code save} (tests call it directly). */
+    public void show(SaveGame save, Club club, MainMenuManager menu) {
+        this.save = save;
+        this.menu = menu;
+        setCurrentClub(club);
+        rebuild();
+    }
+
+    public void updateDynamicComponents() {
+        if (game != null) {
+            save = game.getSession().getGame();
+        }
+        rebuild();
+    }
+
+    // --------------------------------------------------------------------------------------------- the state
+
+    private LocalDateTime today() {
+        return save != null ? save.getGameDate() : null;
+    }
+
+    private int season() {
+        return TacticContext.seasonOf(today());
+    }
+
+    private File dir() {
+        return filesDir != null ? filesDir : TacticFiles.folder();
+    }
+
+    /** the working copy, made from the library (the one in force first time) */
+    Tactic editing() {
+        if (club == null) {
+            return null;
+        }
+        if (TeamSheets.isManaged(club, save)) {
+            TacticLibrary.reconcile(club, TeamSheets.standing(club), today());
+        } else {
+            TacticLibrary.ensure(club, today());
+        }
+        Tactic chosen = TacticLibrary.find(club, selectedId);
+        if (chosen == null) {
+            chosen = TacticLibrary.active(club);
+            selectedId = chosen.getId();
+            editing = null;
+            dirty = false;
+        }
+        if (editing == null || !selectedId.equals(editing.getId())) {
+            editing = chosen.copy();
+            dirty = false;
+        }
+        return editing;
+    }
+
+    private static String nameOf(Tactic t) {
+        return t.getName() != null ? t.getName() : LanguageModLoader.getValue("tac_default_name");
+    }
+
+    private TeamSheet sheet() {
+        return club == null ? null : TeamSheets.isManaged(club, save) ? TeamSheets.standing(club) : club.getTeamSheet();
+    }
+
+    private void select(String id) {
+        selectedId = id;
+        editing = null;
+        rebuild();
+    }
+
+    // -------------------------------------------------------------------------------------------- the screen
+
+    private void rebuild() {
+        clearChildren();
+        top().left();
+        if (club == null) {
+            return;
+        }
+        Tactic t = editing();
+        VisLabel title = new VisLabel(LanguageModLoader.format("tac_sheet_title", nameOf(t))
+                + (dirty ? " " + LanguageModLoader.getValue("tac_sheet_unsaved") : ""));
+        title.setColor(UiTheme.color("text.heading"));
+        add(title).left().colspan(2).row();
+        add(libraryBar(t)).left().colspan(2).row();
+        add(settings(t)).top().left();
+        add(side(t)).top().left().padLeft(UiTheme.space("sm"));
+        row();
+        VisLabel line = new VisLabel(status);
+        line.setName(STATUS);
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.secondary"));
+        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).row();
+    }
+
+    /** a library tactic in the choice box */
+    private record Choice(String id, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    /** a preset in its choice box */
+    private record PresetChoice(TacticPresets.Preset preset, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    /** a file in the import box */
+    private record FileChoice(File file, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    private VisTable libraryBar(Tactic t) {
+        VisTable bar = new VisTable(true);
+        bar.setName(BAR);
+        // row 1: choose, put in force, new, save, save as, delete
+        VisTable one = new VisTable(true);
+        one.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_library"))).left();
+        Array<Choice> items = new Array<>();
+        Choice selected = null;
+        for (Tactic lib : club.getTactics()) {
+            boolean active = lib.getId().equals(club.getActiveTacticId());
+            Choice c = new Choice(lib.getId(), nameOf(lib)
+                    + (active ? " " + LanguageModLoader.getValue("tac_sheet_in_force") : ""));
+            items.add(c);
+            if (lib.getId().equals(selectedId)) {
+                selected = c;
+            }
+        }
+        VisSelectBox<Choice> library = new VisSelectBox<>();
+        library.setName(LIBRARY);
+        library.setItems(items);
+        if (selected != null) {
+            library.setSelected(selected);
+        }
+        library.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (dirty) {
+                    status = LanguageModLoader.getValue("tac_sheet_dropped");
+                }
+                select(library.getSelected().id());
+            }
+        });
+        one.add(library).width(UiTheme.size("col.wide"));
+        boolean inForce = selectedId.equals(club.getActiveTacticId());
+        VisTextButton setActive = button(SET_ACTIVE, "tac_sheet_set_active", inForce && !dirty
+                ? "tip_tac_sheet_already_in_force" : "tip_tac_sheet_set_active", this::setActive);
+        setActive.setDisabled(inForce && !dirty);
+        one.add(setActive);
+        one.add(button(NEW, "tac_sheet_new", "tip_tac_sheet_new", this::newTactic));
+        VisTextButton saveButton = button(SAVE, "tac_sheet_save", dirty ? "tip_tac_sheet_save"
+                : "tip_tac_sheet_nothing_to_save", this::save);
+        saveButton.setDisabled(!dirty);
+        one.add(saveButton);
+        one.add(button(SAVE_AS, "tac_sheet_save_as", "tip_tac_sheet_save_as", this::saveAs));
+        boolean last = club.getTactics().size() <= 1;
+        VisTextButton delete = button(DELETE, "tac_sheet_delete", last ? "tip_tac_sheet_delete_last"
+                : "tip_tac_sheet_delete", this::delete);
+        delete.setDisabled(last);
+        one.add(delete);
+        bar.add(one).left().row();
+
+        // row 2: name and rename; presets; files
+        VisTable two = new VisTable(true);
+        VisTextField name = new VisTextField(nameOf(t));
+        name.setName(NAME_FIELD);
+        two.add(name).width(UiTheme.size("col.label"));
+        two.add(button(RENAME, "tac_sheet_rename", "tip_tac_sheet_rename", () -> rename(name.getText())));
+        Array<PresetChoice> presetItems = new Array<>();
+        for (TacticPresets.Preset p : presets.presets()) {
+            presetItems.add(new PresetChoice(p, LanguageModLoader.getValue(p.nameKey())));
+        }
+        VisSelectBox<PresetChoice> presetBox = new VisSelectBox<>();
+        presetBox.setName(PRESETS);
+        presetBox.setItems(presetItems);
+        presetBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                PresetChoice c = presetBox.getSelected();
+                status = c == null ? "" : LanguageModLoader.getValue(c.preset().descKey());
+                rebuild();
+            }
+        });
+        two.add(presetBox).width(UiTheme.size("col.wide"));
+        VisTextButton loadPreset = button(PRESET_LOAD, "tac_sheet_preset_load", "tip_tac_sheet_preset_load",
+                () -> loadPreset(presetBox.getSelected()));
+        two.add(loadPreset);
+        bar.add(two).left().row();
+
+        // row 3: files
+        VisTable three = new VisTable(true);
+        three.add(button(EXPORT, "tac_sheet_export", "tip_tac_sheet_export", this::export));
+        Array<FileChoice> files = new Array<>();
+        for (File f : TacticFiles.list(dir())) {
+            String n = f.getName();
+            files.add(new FileChoice(f, n.substring(0, n.length() - TacticFiles.EXTENSION.length())));
+        }
+        VisSelectBox<FileChoice> fileBox = new VisSelectBox<>();
+        fileBox.setName(IMPORT_LIST);
+        fileBox.setItems(files);
+        VisTextButton importButton = button(IMPORT, "tac_sheet_import", files.isEmpty() ? null
+                : "tip_tac_sheet_import", () -> importFile(fileBox.getSelected()));
+        if (files.isEmpty()) {
+            fileBox.setDisabled(true);
+            importButton.setDisabled(true);
+            UiTooltips.tipText(importButton,
+                    LanguageModLoader.format("tip_tac_sheet_import_none", dir().getPath()));
+        }
+        three.add(fileBox).width(UiTheme.size("col.wide"));
+        three.add(importButton);
+        three.add(button(LEDGER, "ledger_open", "tip_ledger_open", this::openLedger));
+        bar.add(three).left();
+        return bar;
+    }
+
+    private VisTextButton button(String name, String labelKey, String tipKey, Runnable action) {
+        VisTextButton b = new VisTextButton(LanguageModLoader.getValue(labelKey));
+        b.setName(name);
+        UiTooltips.tip(b, tipKey);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!b.isDisabled()) {
+                    action.run();
+                }
+            }
+        });
+        return b;
+    }
+
+    // ----------------------------------------------------------------------------------- the settings column
+
+    private VisTable settings(Tactic t) {
+        VisTable col = new VisTable(true);
+        col.setName(SETTINGS);
+        int season = season();
+        float maxRow = UiTheme.size("tactics.notches.w");
+        for (TacticCatalogue.Group g : catalogue.groups()) {
+            VisLabel head = new VisLabel(LanguageModLoader.getValue(g.labelKey()));
+            head.setColor(UiTheme.color("text.heading"));
+            col.add(head).left().colspan(2).padTop(UiTheme.space("xs")).row();
+            for (Setting s : catalogue.settings()) {
+                if (!s.group().equals(g.id())) {
+                    continue;
+                }
+                VisLabel label = new VisLabel(LanguageModLoader.getValue(s.labelKey()));
+                label.setWrap(true);
+                col.add(label).left().top().width(UiTheme.size("tactics.label.w"));
+                col.add(notches(t, s, season, maxRow)).left().row();
+            }
+        }
+        return col;
+    }
+
+    /** a setting's steps as toggle buttons, wrapped into rows no wider than {@code maxRow} */
+    private VisTable notches(Tactic t, Setting s, int season, float maxRow) {
+        VisTable rows = new VisTable();
+        VisTable row = new VisTable(true);
+        float width = 0;
+        Step current = TacticSheetView.stepOf(t, s, catalogue);
+        float gap = UiTheme.space("xs");
+        for (Step step : s.steps()) {
+            // TAC-13: the era's verdict; an anachronism (the world option) is playable and labelled
+            TacticEra.Check era = TacticEra.checkStep(s, step.id(), step, season, TacticEra.anachronism(save));
+            String label = LanguageModLoader.getValue(step.labelKey());
+            if (era.anachronism()) {
+                label = LanguageModLoader.format("tac_sheet_anachronism_step", label,
+                        LanguageModLoader.getValue("tac_anachronism_tag"));
+            }
+            VisTextButton b = new VisTextButton(label, UiTheme.style("button.toggle"));
+            b.setName(STEP + s.id() + "-" + step.id());
+            b.setChecked(step == current);
+            if (!era.allowed()) {
+                b.setDisabled(true);
+                UiTooltips.tipText(b, era.reasonText());
+            } else {
+                UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", LanguageModLoader.getValue(
+                        step.doesKey()), LanguageModLoader.getValue(step.counterKey())));
+            }
+            b.addListener(new ClickListener() {
+                @Override
+                public void enter(InputEvent event, float x, float y, int pointer, Actor fromActor) {
+                    showDetail(step);
+                }
+
+                @Override
+                public void exit(InputEvent event, float x, float y, int pointer, Actor toActor) {
+                    showDetail(TacticSheetView.stepOf(editing, catalogue.setting(focusSetting), catalogue));
+                }
+            });
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isDisabled()) {
+                        return;
+                    }
+                    choose(step);
+                }
+            });
+            float w = b.getPrefWidth();
+            if (width > 0 && width + gap + w > maxRow) {
+                rows.add(row).left().row();
+                row = new VisTable(true);
+                width = 0;
+            }
+            row.add(b).left();
+            width += (width > 0 ? gap : 0) + w;
+        }
+        rows.add(row).left();
+        return rows;
+    }
+
+    /** chooses a step on the working copy (the shape moves no one here: the sheet takes it on Save) */
+    void choose(Step step) {
+        TacticSheetView.choose(editing, step, catalogue);
+        focusSetting = step.setting();
+        dirty = !editing.equals(TacticLibrary.find(club, selectedId));
+        status = "";
+        rebuild();
+    }
+
+    private void showDetail(Step step) {
+        if (step == null) {
+            return;
+        }
+        detailTitle.setText(LanguageModLoader.getValue(catalogue.setting(step.setting()).labelKey()) + ": "
+                + LanguageModLoader.getValue(step.labelKey()));
+        detailDoes.setText(LanguageModLoader.getValue(step.doesKey()));
+        detailCounter.setText(LanguageModLoader.format("tac_sheet_beaten_by",
+                LanguageModLoader.getValue(step.counterKey())));
+        detailSource.setText(step.source() != null ? LanguageModLoader.format("tac_sheet_source", step.source().tag(),
+                step.source().ref()) : "");
+    }
+
+    // --------------------------------------------------------------------------------------- the side column
+
+    private VisTable side(Tactic t) {
+        VisTable col = new VisTable(true);
+        col.setName(SIDE);
+        float w = UiTheme.size("tactics.side.w");
+        TeamSheet sheet = sheet();
+        if (save != null) { // TAC-06: the familiarity line (word, stars, the layers on hover)
+            FamiliarityLine fam = new FamiliarityLine(save, club, t);
+            fam.setName(FAMILIARITY);
+            col.add(fam).left().row();
+        } else {
+            rated(col, "tac_sheet_familiarity", LanguageModLoader.getValue("tac_sheet_no_value"), null, FAMILIARITY,
+                    "tip_tac_sheet_familiarity");
+        }
+        TacticSheetView.Rated fit = TacticSheetView.fit(club, sheet, t, catalogue);
+        rated(col, "tac_sheet_fit", LanguageModLoader.getValue(fit.wordKey()), fit, FIT, "tip_tac_sheet_fit");
+        TacticSheetView.Rated cx = TacticSheetView.complexityRating(t, catalogue);
+        rated(col, "tac_sheet_complexity", LanguageModLoader.format(cx.wordKey(), (int) cx.value()), cx, COMPLEXITY,
+                "tip_tac_sheet_complexity");
+
+        StringBuilder says = new StringBuilder();
+        for (TacticSheetView.Line l : TacticSheetView.captainSays(save, club, sheet, t, catalogue)) {
+            if (says.length() > 0) {
+                says.append(' ');
+            }
+            says.append(LanguageModLoader.format(l.key(), l.args().toArray()));
+        }
+        VisLabel captainHead = CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_captain_says"));
+        col.add(captainHead).left().padTop(UiTheme.space("xs")).row();
+        VisLabel captain = new VisLabel(says.toString());
+        captain.setName(CAPTAIN);
+        captain.setWrap(true);
+        col.add(captain).left().width(w).row();
+
+        VisTable detail = new VisTable();
+        detail.setName(DETAIL);
+        detail.setBackground(CompetitionUi.card());
+        detail.pad(UiTheme.space("xs"));
+        detail.add(detailTitle).left().row();
+        detail.add(detailDoes).left().width(w - 2 * UiTheme.space("xs")).row();
+        detail.add(detailCounter).left().width(w - 2 * UiTheme.space("xs")).row();
+        detail.add(detailSource).left().width(w - 2 * UiTheme.space("xs")).row();
+        Setting focus = catalogue.setting(focusSetting);
+        showDetail(focus != null ? TacticSheetView.stepOf(t, focus, catalogue) : null);
+        col.add(detail).left().width(w).padTop(UiTheme.space("xs")).row();
+
+        col.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_places"))).left().padTop(UiTheme.space("xs"))
+                .row();
+        col.add(pitch(t)).left().row();
+        int i = 0;
+        for (Position p : Position.values()) {
+            String noteId = t.getNote(p);
+            TacticCatalogue.PlaceNote note = noteId != null ? catalogue.placeNote(noteId) : null;
+            if (note == null) {
+                continue;
+            }
+            VisLabel l = new VisLabel(LanguageModLoader.format("tac_sheet_note_line",
+                    LanguageModLoader.getValue(p.labelKey()), LanguageModLoader.getValue(note.labelKey())));
+            l.setName(NOTE_LINE + i++);
+            l.setWrap(true);
+            UiTooltips.tip(l, note.doesKey());
+            col.add(l).left().width(w).row();
+        }
+        if (i == 0) {
+            col.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_no_notes"))).left().row();
+        }
+        return col;
+    }
+
+    private void rated(VisTable col, String labelKey, String word, TacticSheetView.Rated rated, String name,
+            String tipKey) {
+        VisTable row = new VisTable(true);
+        row.add(UiTooltips.tip(CompetitionUi.dim(LanguageModLoader.getValue(labelKey)), tipKey)).left()
+                .width(UiTheme.size("col.number"));
+        VisLabel value = new VisLabel(word);
+        value.setName(name);
+        row.add(value).left();
+        if (rated != null && rated.stars().seen()) {
+            row.add(PerceptionCard.stars(rated.stars())).left();
+        }
+        col.add(row).left().row();
+    }
+
+    /** the eleven places in their lines, forwards at the top; a press cycles the note of that kind of place */
+    private VisTable pitch(Tactic t) {
+        VisTable pitch = new VisTable(true);
+        pitch.setBackground(CompetitionUi.card());
+        pitch.pad(UiTheme.space("xxs"));
+        TeamShape shape = t.getShape();
+        Position.Line[] lines = { Position.Line.FORWARD, Position.Line.HALF, Position.Line.BACK, Position.Line.GOAL };
+        for (Position.Line line : lines) {
+            VisTable row = new VisTable(true);
+            for (int s = TeamShape.SLOTS - 1; s >= 0; s--) {
+                Position p = shape.slot(s);
+                if (p.getLine() != line) {
+                    continue;
+                }
+                row.add(placeButton(t, p, s));
+            }
+            pitch.add(row).center().row();
+        }
+        return pitch;
+    }
+
+    private VisTextButton placeButton(Tactic t, Position p, int slot) {
+        String abbr = LanguageModLoader.getValue(abbreviationKey(p));
+        boolean noted = t.getNote(p) != null;
+        VisTextButton b = new VisTextButton(noted ? LanguageModLoader.format("tac_sheet_place_noted", abbr) : abbr,
+                UiTheme.style("button.toggle"));
+        b.setName(PLACE + slot);
+        b.setChecked(noted);
+        List<TacticCatalogue.PlaceNote> notes = notesFor(p);
+        if (notes.isEmpty()) {
+            b.setDisabled(true);
+            UiTooltips.tip(b, "tip_tac_sheet_place_none");
+            return b;
+        }
+        UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_sheet_place", LanguageModLoader.getValue(p.labelKey())));
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                cycleNote(p);
+            }
+        });
+        return b;
+    }
+
+    /** {@code position_abbr_centre_forward} */
+    private static String abbreviationKey(Position p) {
+        return "position_abbr_" + p.name().toLowerCase(Locale.ROOT);
+    }
+
+    private List<TacticCatalogue.PlaceNote> notesFor(Position p) {
+        List<TacticCatalogue.PlaceNote> out = new ArrayList<>();
+        for (TacticCatalogue.PlaceNote n : catalogue.placeNotes()) {
+            if (n.positions().contains(p)) {
+                out.add(n);
+            }
+        }
+        return out;
+    }
+
+    /** none, then each note for that kind of place in catalogue order, then none again */
+    void cycleNote(Position p) {
+        List<TacticCatalogue.PlaceNote> notes = notesFor(p);
+        String current = editing.getNote(p);
+        int at = -1;
+        for (int i = 0; i < notes.size(); i++) {
+            if (notes.get(i).id().equals(current)) {
+                at = i;
+            }
+        }
+        editing.setNote(p, at + 1 < notes.size() ? notes.get(at + 1).id() : null);
+        dirty = !editing.equals(TacticLibrary.find(club, selectedId));
+        status = "";
+        rebuild();
+    }
+
+    // --------------------------------------------------------------------------------------------- actions
+
+    /** TAC-10: the club's record of the systems in a window of its own (as from the team sheet). */
+    void openLedger() {
+        if (getStage() == null || save == null) {
+            return;
+        }
+        com.kotcrab.vis.ui.widget.VisDialog dialog = new com.kotcrab.vis.ui.widget.VisDialog(
+                LanguageModLoader.getValue("ledger_heading"));
+        dialog.setModal(true);
+        float width = getStage().getWidth() - 2 * UiTheme.space("xl");
+        float height = getStage().getHeight() - 3 * UiTheme.space("xl");
+        dialog.getContentTable().add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(new TacticLedgerView(save, club)))
+                .width(width).height(height);
+        dialog.button(LanguageModLoader.getValue("ledger_close"));
+        UiDialogs.show(getStage(), dialog);
+    }
+
+    void save() {
+        TacticLibrary.save(club, editing);
+        dirty = false;
+        status = LanguageModLoader.format("tac_sheet_saved", nameOf(editing));
+        rebuild();
+    }
+
+    void saveAs() {
+        Tactic copy = editing.copy();
+        copy.setName(LanguageModLoader.format("tac_sheet_copy_name", nameOf(editing)));
+        copy.setCreated(today());
+        Tactic kept = TacticLibrary.add(club, copy);
+        status = LanguageModLoader.format("tac_sheet_saved", nameOf(kept));
+        select(kept.getId());
+    }
+
+    void newTactic() {
+        Tactic t = new Tactic(null, LanguageModLoader.format("tac_sheet_new_name", club.getTactics().size() + 1),
+                TeamShape.TWO_THREE_FIVE, today());
+        Tactic kept = TacticLibrary.add(club, t);
+        status = LanguageModLoader.format("tac_sheet_made", nameOf(kept));
+        select(kept.getId());
+    }
+
+    void rename(String name) {
+        TacticLibrary.rename(club, selectedId, name);
+        Tactic lib = TacticLibrary.find(club, selectedId);
+        editing.setName(lib.getName());
+        if (selectedId.equals(club.getActiveTacticId()) && club.getTeamSheet() != null
+                && club.getTeamSheet().hasTactic()) {
+            club.getTeamSheet().getTactic().setName(lib.getName());
+        }
+        dirty = !editing.equals(lib);
+        status = LanguageModLoader.format("tac_sheet_renamed", nameOf(lib));
+        rebuild();
+    }
+
+    void delete() {
+        if (getStage() == null) {
+            doDelete();
+            return;
+        }
+        UiDialogs.confirm(getStage(), LanguageModLoader.getValue("tac_sheet_delete"),
+                LanguageModLoader.format("tac_sheet_delete_ask", nameOf(editing)),
+                new String[] { LanguageModLoader.getValue("tac_sheet_delete"),
+                        LanguageModLoader.getValue("cancel") },
+                new Boolean[] { true, false }, false, yes -> {
+                    if (Boolean.TRUE.equals(yes)) {
+                        doDelete();
+                    }
+                });
+    }
+
+    private void doDelete() {
+        String name = nameOf(editing);
+        if (TacticLibrary.remove(club, selectedId)) {
+            status = LanguageModLoader.format("tac_sheet_deleted", name);
+            select(club.getActiveTacticId());
+        }
+    }
+
+    void setActive() {
+        if (dirty) {
+            TacticLibrary.save(club, editing);
+            dirty = false;
+        }
+        TacticLibrary.setActive(club, selectedId);
+        status = LanguageModLoader.format("tac_sheet_now_in_force", nameOf(editing));
+        rebuild();
+    }
+
+    void loadPreset(PresetChoice choice) {
+        if (choice == null) {
+            return;
+        }
+        Tactic kept = TacticPresets.addTo(club, choice.preset(), catalogue, today());
+        status = LanguageModLoader.format("tac_sheet_preset_loaded", nameOf(kept));
+        select(kept.getId());
+    }
+
+    void export() {
+        try {
+            File f = TacticFiles.export(editing, nameOf(editing), catalogue, dir());
+            status = LanguageModLoader.format("tac_sheet_exported", f.getPath());
+        } catch (IOException e) {
+            Log.error(Log.UI_MENU, TAG, "export failed: " + e.getMessage());
+            status = LanguageModLoader.getValue("tac_sheet_export_failed");
+        }
+        rebuild();
+    }
+
+    void importFile(FileChoice choice) {
+        if (choice == null) {
+            return;
+        }
+        TacticFiles.Imported in = TacticFiles.read(choice.file(), catalogue, season(), TacticEra.anachronism(save),
+                today());
+        if (in.refused()) {
+            status = LanguageModLoader.format("tac_sheet_import_refused",
+                    LanguageModLoader.format(in.refusedKey(), in.refusedArg()));
+            rebuild();
+            return;
+        }
+        Tactic kept = TacticLibrary.add(club, in.tactic());
+        StringBuilder sb = new StringBuilder(LanguageModLoader.format("tac_sheet_imported", nameOf(kept)));
+        for (TacticEra.Check c : in.defaulted()) {
+            sb.append(' ').append(c.reasonText());
+        }
+        status = sb.toString();
+        select(kept.getId());
+    }
+
+    // ------------------------------------------------------------------------------------------- for tests
+
+    /** @return the id of the library tactic on the sheet */
+    String selectedId() {
+        return selectedId;
+    }
+
+    boolean dirty() {
+        return dirty;
+    }
+
+    String status() {
+        return status;
+    }
+
+    /** Tests: imports the file directly (the box lists the folder). */
+    void importFrom(File f) {
+        importFile(new FileChoice(f, f.getName()));
+    }
+
+    /** Tests: loads the preset with this id. */
+    void loadPreset(String id) {
+        TacticPresets.Preset p = presets.preset(id);
+        loadPreset(p == null ? null : new PresetChoice(p, id));
+    }
+}

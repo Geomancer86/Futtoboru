@@ -2414,5 +2414,430 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
     ]
+  },
+  {
+    "record": "core grounds/ewood-park",
+    "field": "annualRent",
+    "current": 250,
+    "proposed": 60,
+    "detail": "Wikipedia Ewood Park: in 1890 Blackburn Rovers moved in 'signing a ten-year lease at an initial annual rent of £60'. Core has 250, and the freehold was bought in 1893 for £2,500 (core description), so ownedByClub false only for 1890-93. Not read: the 1888-89 season page cited by core.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "core grounds/turf-moor",
+    "field": "annualRent",
+    "current": 200,
+    "proposed": 77,
+    "detail": "Wikipedia Turf Moor: in 1889 the club 'agreed to pay £77 per year' and 'increased their ticket prices from four to six pence' (1889). Core has 200, which core's own victoria-ground note already sets against 'Turf Moor GBP 77 (1889)'. Also on that page: 1885 800-seat wooden grandstand and standing for 5,000 at each end of the pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "record": "core grounds/anfield",
+    "field": "annualRent",
+    "current": 100,
+    "proposed": "150 in 1888-89, 250 in 1889-90 and 1890-91 (Everton's own accounts); 125 still owed at May 1892",
+    "detail": "Everton balance sheets: 'rent £150' (Liverpool Daily Post 7 Jun 1889, year to 31 May 1889), 'rent, £250' (Athletic News 9 Jun 1890), 'rent £250, 0s 0d' (Liverpool Mercury 9 May 1891), 'Due to Mr. John Houlding for rent, £125' (Liverpool Mercury 14 May 1892). Core description says rent rose from 100 (1888) to 240 (1891): the accounts print 150 and 250 as the sums charged for those years. Re-check which year the 100/240 come from before changing.",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/june1889.html",
+      "https://bluecorrespondent.co.uk/1889-90/june1890.html",
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html",
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "opened",
+    "old": 1875,
+    "new": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ],
+    "notes": "Wikipedia: Grounds list '1886-92: Cape Hill Brewery, Smethwick'; 'The Cape Hill ground was ready for 1886-87'. Core 1875 is the club's first-ground era (Fentham Road from end of 1877, Bellefield 1885-86), not Cape Hill."
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "capacity",
+    "old": 5000,
+    "new": 12000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ],
+    "notes": "Wikipedia infobox 'c. 12,000' (no date for the figure); the page notes 'a lack of suitable stands'. Record 12,000 v Notts County FA Cup 1st round 18 January 1889, venue not named on the page."
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Birmingham St George's): Cape Hill Brewery ground, Smethwick, 1886-92, 'considered one of the finest pitches in the country' but lacking suitable stands; the brewery 'allowed free use of the ground' after the club left the Alliance (so no rent is printed). Earlier grounds: Fentham Road, Aston ('the Basin', moved there end of 1877, to 1885), Bellefield, Winson Green 1885-86. Alliance crowds: Small Heath derby 5,000; Senior Cup February 1890 8,500 or over 10,000; 1890-91 peaks about 2,000. The page names no separate Alliance ground: Cape Hill is implied.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "dudley-road",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Dudley Road): ground in use from 1881; last match 2 March 1889, the FA Cup tie v The Wednesday, which also set the record 10,000; early facilities 'a lean-to shelter on the southern touchline and a small standing area'; 'Wolves moved to Molineux Stadium for the start of the 1889-90 season'. No capacity, stands or rent printed (the staged annualRent 200 is an estimate). So 1889-90 home games belong to molineux, not dudley-road.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudley_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "blue-house-field",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Sunderland Albion): 'The club played at the Blue House Field in Hendon'; the ground 'had a track and stands, all of which were sold on the club's liquidation'. Opening year, capacity, record, rent and the years used are not printed (capacity 'Unknown' in the infobox); in 1891-92 the club shared its ground with Sunderland Olympic. The only other venue named is the Ashville Ground for a 1888 friendly.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "anfield",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Anfield): first match 28 September 1884, Everton 5-0 Earlestown; ground 'capable of holding around 20,000'; stands 'for some of the 8,000-plus spectators' (no dates). Wikipedia (Everton F.C.): Houlding bought the land from Orrell in 1885; rent 'rose from 100 to 240 pounds a year by 1888 and kept rising until 1892' (the description here puts 240 in 1891 and the Blue Correspondent accounts show 150/250/250/125 owed 1888-92: three versions, not resolved). The Anfield page lead gives Everton's tenancy as 1884 to 1891 and its infobox 1884-1892 (Goodison opened 24 August 1892). Liverpool's first match at Anfield 1 September 1892, a friendly v Rotherham Town, 7-1, before 200; Liverpool joined the Second Division for 1893-94. No 1884-92 record crowd printed. The 6,000 pounds price (description) is not on either page read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield",
+      "https://en.wikipedia.org/wiki/Everton_F.C.",
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "hawthorne-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880.",
+    "new": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880. | R-451: Wikipedia (Hawthorne Road): football from 1884 when Bootle moved there (tenant 1884-1893); a seated stand behind the west goal and a covered stand on the south touchline, both opened 1889; record 20,000 on 26 December 1889 (friendly v Everton), so the core capacity 5,000 sits far below a printed crowd; first League match 10 September 1892 (2-0 v Sheffield United), last 15 April 1893 (4-1 v Lincoln City); housing was later built over the football part when Wadham Road was extended. Rent not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hawthorne_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "wellington-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd).",
+    "new": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd). | R-451: Wikipedia (Wellington Road, Perry Barr): opened 1876; land first sub-let at 5 pounds a year, the Bridge Trust landlords would not grant a long enough lease as the rent rose (no later figure printed, so the staged 200 is an estimate); grandstand on the eastern touchline, pavilions on the western touchline and behind the south goal (no dates); last League match 22 March 1897 (6-2 v Bolton); record 26,849 v Preston 7 January 1888. No capacity printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Muntz Street): opened 11 September 1877; first rented field 5 pounds a year; the club bought the lease in 1895 for 275 pounds; a grandstand bought from Villa's Wellington Road for 90 pounds in 1897 and re-erected as terrace cover; early standing for roughly 10,000, infobox ~30,000 (a later figure); record 28,000 official (up to 35,000) v Aston Villa February 1905; last match 22 December 1906. Wooden stand and Coventry Road covered stand undated. Before 1877: Arthur Street waste ground, a Ladypool Road field in 1876 (about 3,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "trent-bridge",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: conflict on the Trent Bridge page: text 'moved there permanently in 1883 when Nottingham Forest left' against infobox tenancy '(1873-1877, 1894-1910)'. Wikipedia (Notts County): Meadows to October 1877, Beeston 1877, a split between Meadows, Trent Bridge and Beeston 1878-80, the Castle Ground 1880-83, Trent Bridge from 1883 'taking over the tenancy from Forest'; only a small stand at the Radcliffe Road end and the pavilion in the early years (undated). The 17,500 figure on the page is the cricket capacity.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "turf-moor",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Turf Moor): about 12,000 attended the March 1884 match v Padiham (early crowds averaged about 2,000); the 1885 wooden grandstand held 800 on the south side with terraces for 5,000 behind each goal (core capacity 12,000 is not printed as a capacity); Burnley bought the stand of the disbanded Burnley Union Star in 1891 and moved it to the north side; the 77 pounds a year rent dates from the 1889 split from the cricket club. Freehold bought 1922 (4,500 pounds).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "olive-grove",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Olive Grove): the 20,000 crowd for the FA Cup tie v West Bromwich Albion on 14 February 1891 'probably a record' for the ground, against the core capacity 10,000; record receipts 889 pounds 6s 9d for the 1896 Cup tie v Everton; no stands dated; land leased from the Duke of Norfolk (rent not printed); lease not renewed because of railway expansion.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olive_Grove"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "bramall-lane",
+    "field": "notes",
+    "old": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "new": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game. | R-451: Wikipedia (Bramall Lane): opened 30 April 1855 as a cricket ground; Michael Ellison leased the site from the Duke of Norfolk at 70 pounds a year (the club's own rent is not printed: the game keeps no club rent for it); 'effectively The Wednesday's permanent home between 1880' and the move to Olive Grove in 1887; after the FA Cup semi-final (22,688, dated 22 March 1889 on the Bramall Lane page) 'it was decided to create a home football team', while the Sheffield United page gives its formation as 22 March 1889 at the Adelphi Hotel (the same day: the two pages are not reconciled); stands dated only from 1896-97 (John Street, Shoreham Street). Sheffield United's first match there is not printed on either page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane",
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "chuckery-ground",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year).",
+    "new": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year). | R-451: conflict on the opening year: Wikipedia (Walsall F.C.) says 'first ever home ground ... from 1875 until 1893' (core opened 1881 from the club history file, an earlier row says the club's foundation 1888); 7,000 attended a friendly v West Bromwich Albion in 1888; 'some 12 football pitches and four good-sized cricket squares' near the Arboretum; the club left in 1893 after complaints from residents for West Bromwich Road (capacity just over 4,500, 1893-96) and Fellows Park from 1896 (history section says 1895). No stands or rent printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "olive-grove",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: stevesfootballstats.uk lists the matches at Olive Grove 1889-93. Highest crowd listed 20,000 (The Wednesday 3-2 Sunderland, League, 29 Oct 1892), then 18,000 v Preston (14 Jan 1893), 17,000 v Bolton FA Cup replay (23 Jan 1892), 16,871 v West Bromwich Albion FA Cup quarter-final (14 Feb 1891) and 15,000 v West Bromwich (2 Jan 1893); Football Alliance v English League 20 Apr 1891 7,000; Test Match replay Newton Heath 5-2 Small Heath 27 Apr 1893, 6,000. The page prints 16,871 for 14 Feb 1891, against the 20,000 recorded for that date in the R-451 row (Wikipedia). Core capacity 10,000 is below crowds the page lists in 1892-93. Opening and rent not printed.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/olive_grove_sheffield.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: stevesfootballstats.uk lists 28 matches at Muntz Street 1889-93: highest crowd listed 5,000 (Small Heath 3-4 Liverpool, League, 14 Oct 1893); 3,000 for the FA Cup tie v Royal Arsenal (16 Jan 1892); 1892-93 Division Two gates 2,000 to 4,000 (4,000 v Burton Swifts 12 Nov 1892); no crowd listed for the 1889-91 FA Cup ties. No capacity, opening or rent printed; core capacity 10,000 not contradicted.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/muntz_street_birmingham.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "hawthorne-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880.",
+    "new": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880. | R-454: stevesfootballstats.uk lists 19 matches at Hawthorne Road 1889-93 (FA Cup ties 1889-90 incl. quarter-final v Blackburn 15 Feb 1890, 0-7, no crowd listed; 1892-93 Division Two). Highest crowd listed 3,000 (four matches: v Sheffield United 10 Sep 1892, v Burslem Port Vale 17 Sep 1892, v Liverpool Caledonians 29 Oct 1892, v Burton Swifts 25 Feb 1893); other 1892-93 gates 800 to 2,500. No capacity or rent printed; the 20,000 friendly of 26 Dec 1889 (R-451, Wikipedia) is not on this page.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/hawthorne_road_bootle.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "alexandra-recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: oldvelodromes.co.uk (Alexandra Recreation Ground): built 1877 by Charles Welsh at his Royal Hotel near the railway station (first the Royal Hotel Recreation Ground); four acres with an oval track and a \"100ft grandstand\"; first Amateur Athletic Festival 23 Jun 1877; cinder cycle track opened 4 Jul 1885 before about 10,000; the 1889 annual festival drew 6,000; Crewe Alexandra left in 1896, athletics and cycling moved to Earle Street in 1898. Crewe Cricket Club \"negotiated terms\" (no rent printed). stevesfootballstats.uk (89 matches 1888-96): FA Cup semi-final Wolves 1-1 Blackburn 16 Mar 1889 and replay 23 Mar 1889 (Blackburn v Wolves 1-3), no crowds listed; highest football crowd listed 8,000 (Crewe 3-0 Newcastle United, League, 25 Jan 1896); 1892-93 Division Two gates 1,000 to 4,000. Opening 1877 agrees with core; no football capacity printed.",
+    "sources": [
+      "https://oldvelodromes.co.uk/HTML%20tracks/138.html",
+      "https://www.stevesfootballstats.uk/alexandra_recreation_ground_crewe.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "abbey-park",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90.",
+    "new": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90. | R-454: stevesfootballstats.uk lists 26 matches at Abbey Park 1891-93 (none 1889-90): FA Cup ties from 3 Oct 1891 with no crowd listed except 5,000 v Stockton (21 Jan 1893); 1892-93 Division Two gates 500 to 4,000 (4,000 v Sheffield United 31 Mar 1893); 5,000 v Burton Swifts 16 Sep 1893. Highest listed 5,000, below core capacity 10,000 (the 10,000 record of 26 Dec 1896 is Wikipedia's). No rent printed.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/abbey_park_grimsby.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: Long Eaton Recreation Ground: thecityground.com lists one recorded visit, Forest's Football Alliance match there on 23 Nov 1889 (Long Eaton Rangers 5-3 Nottingham Forest; attendance 0 = not recorded). The Wikipedia Long Eaton Rangers article says the club played there \"from its opening in 1885\" and prints no capacity, stands, rent or record; no stevesfootballstats page for it exists at the URL tried. Core opened 1881 and capacity 2,000 are unsupported by these pages.",
+    "sources": [
+      "https://thecityground.com/ground.php?ground_parent=Recreation+Ground+%28Long+Eaton%29",
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "chuckery-ground",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year).",
+    "new": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year). | R-454: stevesfootballstats.uk (the_chuckery_walsall.html): the 1893 League matches listed carry crowds 750 to 3,000 (highest 3,000 v Burton Swifts, 4 Mar 1893). Highest listed crowd only; no capacity printed. The 7,000 friendly v West Bromwich Albion in 1888 (R-451, Wikipedia) is not on that page.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/the_chuckery_walsall.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "accrington",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1891-92 (R-456): red jerseys (red since 1880), knickers serge blue 1888 to 1892 (Wikipedia: 'changing the knickers to serge blue from 1888 to 1892'); 1892-93 not stated",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "aston-villa",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456), conflict: club minute 8 Nov 1886 ordered chocolate and sky blue shirts ('the chocolate colour later became claret', undated); a footnote says Villa are believed to have adopted claret and blue in 1888. Black jerseys with Lion Rampant 1880 to c.1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "burnley",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): 1890-91 all-blue shirt adopted before the season, changed to all-white mid-season; white shirts with a blue sash (crest) from Dec 1887; royal arms worn regularly until 1894-95. 1888-89, 1889-90 and 1891-93 shirt colour not stated (first eight years 1882-90 'various permutations of blue and white')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "everton",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1892-93 (R-456): salmon pink and dark blue striped shirts with dark blue shorts when the club moved to Goodison Park in 1892; 1888-92 not stated on the page",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate-and-blue halved shirts 1880 to 1890 (1888-89, 1889-90); black-and-white striped shirts first worn 1890, black and white adopted 1890 (1890-91 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "stoke",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed.",
+    "new": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed. | Colours (R-456): red and white stripes settled 1883 (1888-89 to 1890-91 by implication); from 1891 the League allowed one club one strip style, so 1891 to 1908 Stoke used a variety of kits, plain maroon the most common (1891-92, 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "west-bromwich-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): blue and white stripes from 1885-86 (then a lighter blue), so 1888-89 to 1892-93 by implication; change strip of white jerseys with black shorts worn 'as long ago as the 1890s' (no season printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "nottingham-forest",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456): Garibaldi red, official colours since 1865 ('have worn red since the club's foundation in 1865')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "long-eaton-rangers",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): white shirts with red trimmings from 1887 (1888-89 to 1891-92); trimmings blue by 1893; original halved chocolate and sky blue shirt, white knickers, dark socks",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "grimsby-town",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate brown and blue quartered shirts from 1884; 1884 to 1910 various colours, most commonly pale blue and chocolate brown, with white shorts and black socks (1888-89 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "crewe-alexandra",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1895-96 (R-456): white shirts and blue shorts from 1886 to 1896",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "sunderland-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): dark blue and white, originally striped shirts; start of 1889-90 white shirts and dark blue knickers, new striped shirts in September 1889; Alliance matches white shirts, change kit dark blue shirts and black knickers; all blue by 1890-91",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "1890-91 (R-460): Notts County became a limited company in 1890 under the legal name 'the Notts. Incorporated Football Club'. After the third-place finish and FA Cup final run of 1890-91 the club made plans to open a billiard room and clubhouse on Nottingham's Thurland Street; attendances then fell and, with higher player salaries after the Cup run, the club was in a poor financial state. After relegation at the end of 1892-93 the chairman and four directors resigned (unnamed) and the club considered playing in the Midland Football League instead of the Second Division (plan not carried out)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "derby-county",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: John Goodall, the League's top scorer of 1888-89, was signed in May 1889 (Wikipedia 'shock capture'); in the 1891 close season Derby absorbed Derby Midland, who had just beaten them 1-0 in the Derbyshire Senior Cup final; in 1891-92 a home game v Sunderland (1-0 win) was played at the Baseball Ground because of a date clash with the County Ground's lessee, the Derby Recreation Company; the 1892-93 FA Cup first-round tie v Sheffield Wednesday was declared void twice (a 2-3 defeat, then a 1-0 win) before Wednesday won 4-2 at the third attempt (no dates printed for the three games)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C._(1884%E2%80%931967)",
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "preston-north-end",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: in 1893 William Sudell lost his control of the club and it was established as a limited liability company (Wikipedia, section '1893 to 1904'; no month or cause printed in the part read)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
   }
 ]

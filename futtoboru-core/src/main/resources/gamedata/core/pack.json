@@ -69,6 +69,7 @@
     "seasons/1888-89/squads.json",
     "tactics/identities.json",
     "tactics/options.json",
+    "tactics/presets.json",
     "text/en/history.json",
     "text/es/history.json",
     "training/activities.json",

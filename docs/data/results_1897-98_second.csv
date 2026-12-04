@@ -127,115 +127,115 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1898-04-16,small-heath,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
 1898-04-23,newton-heath,darwen,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
 1898-04-23,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
-,blackpool,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-09-11,blackpool,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1897-10-09,blackpool,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-04-08,blackpool,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-12-18,blackpool,gainsborough-trinity,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
 ,blackpool,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1898-01-08,blackpool,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
 ,blackpool,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,darwen,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,loughborough,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,luton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,walsall,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,darwen,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,gainsborough-trinity,2,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,loughborough,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,luton-town,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,luton-town,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,burton-swifts,7,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,gainsborough-trinity,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1898-04-23,blackpool,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-04-30,blackpool,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-04-02,blackpool,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-09-04,burnley,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1897-10-16,burnley,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-11-27,burnley,darwen,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-03-12,burnley,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1897-12-11,burnley,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1898-01-15,burnley,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1898-01-01,burnley,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1898-03-28,burnley,loughborough,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-11-13,burnley,luton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1897-09-18,burnley,walsall,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-02-26,burton-swifts,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-03-05,burton-swifts,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-02-19,burton-swifts,darwen,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-04-23,burton-swifts,gainsborough-trinity,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-12-01,burton-swifts,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-11-27,burton-swifts,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-01-08,burton-swifts,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-04-08,burton-swifts,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-12-25,burton-swifts,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-10-02,burton-swifts,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-11-13,darwen,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-11-06,darwen,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-03-26,darwen,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-01-01,darwen,gainsborough-trinity,2,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-10-16,darwen,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-12-18,darwen,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-09-18,darwen,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-09-25,darwen,loughborough,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-02-26,darwen,luton-town,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-02-12,darwen,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-10-02,gainsborough-trinity,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-04-09,gainsborough-trinity,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-03-23,gainsborough-trinity,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-12-24,gainsborough-trinity,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-09-25,gainsborough-trinity,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-03-19,gainsborough-trinity,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1897-10-16,gainsborough-trinity,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-03-05,gainsborough-trinity,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-11-27,gainsborough-trinity,luton-town,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-01-22,gainsborough-trinity,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-03-19,grimsby-town,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season
+1897-10-23,grimsby-town,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1898-02-05,grimsby-town,burton-swifts,7,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-09-11,grimsby-town,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-09-04,grimsby-town,gainsborough-trinity,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1897-09-18,grimsby-town,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
 ,grimsby-town,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,darwen,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-12-04,grimsby-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-01-22,grimsby-town,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-03-05,grimsby-town,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-11-06,leicester-fosse,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1897-10-09,leicester-fosse,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1898-03-12,leicester-fosse,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-02-05,leicester-fosse,darwen,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-04-16,leicester-fosse,gainsborough-trinity,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1898-04-11,leicester-fosse,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1898-02-12,leicester-fosse,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1897-12-25,leicester-fosse,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-09-04,leicester-fosse,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1897-10-16,leicester-fosse,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
 ,lincoln-city,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,gainsborough-trinity,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1898-04-08,lincoln-city,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html
+1898-01-29,lincoln-city,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-10-09,lincoln-city,darwen,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-11-13,lincoln-city,gainsborough-trinity,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
 ,lincoln-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,leicester-fosse,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,loughborough,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,darwen,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,gainsborough-trinity,0,5,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,darwen,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,lincoln-city,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,blackpool,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,burton-swifts,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,luton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1898-03-05,lincoln-city,leicester-fosse,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html
+1897-10-23,lincoln-city,loughborough,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-12-04,lincoln-city,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-04-09,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-03-26,loughborough,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-01-22,loughborough,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-12-27,loughborough,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-01-08,loughborough,darwen,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-02-05,loughborough,gainsborough-trinity,0,5,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-04-09,loughborough,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-11-13,loughborough,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-11-27,loughborough,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-10-16,loughborough,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-09-04,loughborough,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1897-11-29,luton-town,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-03-19,luton-town,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1897-11-06,luton-town,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1898-04-11,luton-town,darwen,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1897-09-11,luton-town,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html
+1897-12-27,luton-town,grimsby-town,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-04-08,luton-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1897-12-18,luton-town,lincoln-city,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1898-01-15,luton-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-02-05,luton-town,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-03-12,newcastle-united,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html
+1897-12-27,walsall,blackpool,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-09-25,walsall,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Burnley.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-10-23,walsall,burton-swifts,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.BurtonSwifts.html
+1897-09-27,walsall,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html
+1898-04-11,walsall,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Gainsborough.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-11-20,walsall,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-02-26,walsall,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-03-12,walsall,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1897-10-09,walsall,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Loughborough.html
+1898-01-08,walsall,luton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.LutonTown.html date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Walsall.html
+1898-04-09,royal-arsenal,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1897-98/ClubResults/1897-98.Darwen.html

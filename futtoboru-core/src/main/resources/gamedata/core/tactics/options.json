@@ -7,7 +7,7 @@
     "Alcock (1890), A.M. and P.M. Walters on defence",
     "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
   ],
-  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by TAC-03 (not yet consumed). One back (3-6) is an open item (needs an ECS body shape).",
+  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by TAC-03 (not yet consumed). One back (3-6) is an open item (needs an ECS body shape). TAC-13: era gates follow era/events.json (eraFrom/eraUntil name the event; validate.py checks the seasons); later-era steps (third back, offside trap, free-kick specialist, W-M) are data only, needsEngine steps play the default on every engine until the engine can run them. The anachronism world option lifts the era gates, never needsEngine.",
   "instantCap": 0.08,
   "knobs": [
     "centreHalfDepthM",
@@ -124,6 +124,28 @@
           "ecs": {
             "knobs": {}
           }
+        },
+        {
+          "id": "wm",
+          "labelKey": "tac_step_shape_wm",
+          "doesKey": "tac_does_shape_wm",
+          "counterKey": "tac_counter_shape_wm",
+          "source": {
+            "tag": "M",
+            "ref": "The W-M (3-2-2-3) after the 1925 offside change, about 1926 (era/events.json ifab-1925-offside-two)"
+          },
+          "fromSeason": 1926,
+          "gateKey": "tac_why_wm",
+          "needsEngine": true,
+          "note": "later-era placeholder: no TeamShape for it yet, so a tactic cannot choose it (needs the engine's body shape)",
+          "instant": {
+            "attack": 0.98,
+            "defence": 1.02,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
         }
       ]
     },
@@ -170,6 +192,28 @@
               "centreHalfDepthM": -6,
               "markWeight": 0.1
             }
+          }
+        },
+        {
+          "id": "thirdBack",
+          "labelKey": "tac_step_centrehalf_thirdback",
+          "doesKey": "tac_does_centrehalf_thirdback",
+          "counterKey": "tac_counter_centrehalf_thirdback",
+          "source": {
+            "tag": "M",
+            "ref": "Offside law of 1925 (two opponents, not three) and the centre-half falling back as a third back, the stopper; era/events.json ifab-1925-offside-two"
+          },
+          "eraFrom": "ifab-1925-offside-two",
+          "fromSeason": 1925,
+          "gateKey": "tac_why_thirdback",
+          "needsEngine": true,
+          "instant": {
+            "attack": 0.97,
+            "defence": 1.03,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
           }
         }
       ]
@@ -667,6 +711,30 @@
               "offsideLineNoise": 0.1
             }
           }
+        },
+        {
+          "id": "offsideTrap",
+          "labelKey": "tac_step_backs_offsidetrap",
+          "doesKey": "tac_does_backs_offsidetrap",
+          "counterKey": "tac_counter_backs_offsidetrap",
+          "source": {
+            "tag": "M",
+            "ref": "1907 law: no offside in a side's own half (era/events.json ifab-1907-offside-own-half); backs stepping up as a line"
+          },
+          "eraFrom": "ifab-1907-offside-own-half",
+          "fromSeason": 1907,
+          "gateKey": "tac_why_offsidetrap",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.01,
+            "variance": 0.04
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": 10,
+              "offsideLineNoise": 0.15
+            }
+          }
         }
       ]
     },
@@ -775,9 +843,11 @@
           "counterKey": "tac_counter_rushkeeper_always",
           "source": {
             "tag": "H",
-            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357; keeper protected 1892/94 (flagged)"
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357; keeper charging protected from 1892 (IFAB, disputed: the FA may have followed in 1894, flagged in era/events.json)"
           },
-          "untilSeason": 1892,
+          "eraUntil": "ifab-1892-keeper-charge",
+          "gateKey": "tac_why_rushkeeper_always",
+          "untilSeason": 1891,
           "instant": {
             "attack": 1.02,
             "defence": 1.0,
@@ -879,6 +949,28 @@
             "knobs": {
               "cornerTakerHalfBack": -1
             }
+          }
+        },
+        {
+          "id": "freeKickSpecialist",
+          "labelKey": "tac_step_setpieces_freekickspecialist",
+          "doesKey": "tac_does_setpieces_freekickspecialist",
+          "counterKey": "tac_counter_setpieces_freekickspecialist",
+          "source": {
+            "tag": "M",
+            "ref": "1903 law: a free kick may score direct (era/events.json ifab-1903-direct-free-kicks)"
+          },
+          "eraFrom": "ifab-1903-direct-free-kicks",
+          "fromSeason": 1903,
+          "gateKey": "tac_why_freekickspecialist",
+          "needsEngine": true,
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {}
           }
         }
       ]

@@ -134,3 +134,43 @@ def test_a_derived_identity_has_no_steps(pack):
 def test_an_identity_names_a_real_club(pack):
     errors = edit_ids(pack, lambda d: d["clubs"].append({"club": "real-madrid", "basis": "derived"}))
     assert any("real-madrid" in e for e in errors)
+
+
+# ---- TAC-13: era gates follow the era timeline
+
+
+def test_a_gate_must_match_its_era_event(pack):
+    errors = edit(pack, lambda d: step(d, "rushKeeper", "always").update(untilSeason=1892))
+    assert any("differs from era event `ifab-1892-keeper-charge`" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "backs", "offsideTrap").update(eraFrom="no-such-event"))
+    assert any("is not an era event" in e for e in errors)
+
+
+def test_a_gated_step_needs_a_reason_key(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "offsideTrap").pop("gateKey"))
+    assert any("`gateKey`" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "backs", "stayHome").update(gateKey="tac_why_wm"))
+    assert any("`gateKey` on a step with no gate" in e for e in errors)
+
+
+def test_gate_seasons_must_be_ordered_and_in_range(pack):
+    errors = edit(pack, lambda d: step(d, "rushKeeper", "always").update(fromSeason=1900))
+    assert any("`fromSeason` is after `untilSeason`" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "backs", "offsideTrap").update(fromSeason=1700, eraFrom=None))
+    assert any("data range" in e for e in errors)
+
+
+def test_a_default_step_cannot_need_the_engine(pack):
+    errors = edit(pack, lambda d: step(d, "backs", "usual").update(needsEngine=True))
+    assert any("cannot be era-gated" in e for e in errors)
+
+
+def test_the_later_era_steps_are_data_only_and_gated():
+    data = json.loads((ROOT / FILE).read_text(encoding="utf-8"))
+    later = {("centreHalf", "thirdBack"): 1925, ("backs", "offsideTrap"): 1907,
+             ("setPieces", "freeKickSpecialist"): 1903, ("shape", "wm"): 1926}
+    for (setting, sid), season in later.items():
+        p = step(data, setting, sid)
+        assert p["fromSeason"] == season and p["gateKey"].startswith("tac_why_"), sid
+    assert step(data, "centreHalf", "thirdBack")["needsEngine"] is True
+    assert step(data, "rushKeeper", "always")["untilSeason"] == 1891

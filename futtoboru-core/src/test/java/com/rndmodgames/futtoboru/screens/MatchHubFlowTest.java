@@ -376,6 +376,23 @@ class MatchHubFlowTest {
             frame(screen);
             assertEquals(had, club.getTeamSheet().getShape());
 
+            // TAC-04: the boxes edit the tactic in force; the card names it and opens the tactic sheet
+            assertEquals(had, com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club).getShape(),
+                    "the tactic in force follows the shape box");
+            assertEquals(other, com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club).legacyStyle(),
+                    "and the style box");
+            assertNotNull(root.findActor(MatchPreviewScreenTable.ORDERS_TACTIC_NAME), "the tactic box");
+            press((Button) root.findActor(MatchPreviewScreenTable.ORDERS_TACTIC_SHEET_NAME));
+            frame(screen);
+            assertEquals(GameScreenId.TACTICS, current(), "the tactic sheet opens from the orders card");
+            assertNotNull(root.findActor(com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable.NAME));
+            menu.showMatchPreview(match);
+            frame(screen);
+            if (root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME) == null) {
+                press(stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS));
+                frame(screen);
+            }
+
             // MATCH-02: the standing order for the change of ends, kept on the sheet, the captain answers it
             ((VisSelectBox<StandingOrder>) root.findActor(MatchPreviewScreenTable.ORDERS_STANDING_NAME))
                     .setSelected(StandingOrder.AHEAD_TIGHT);

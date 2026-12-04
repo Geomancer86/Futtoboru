@@ -1937,6 +1937,25 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
                 rep.error(w, f"`{sid}`: unknown step `{step}`")
 
 
+def tactic_era_seasons(root: Path | None):
+    """TAC-13: era event id -> the season start year its `effective` date falls in (July onwards: that year), read from
+    the core pack's era/events.json; None when the file is not there."""
+    f = root / "core" / "era" / "events.json" if root is not None else None
+    if f is None or not f.is_file():
+        return None
+    try:
+        events = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    out = {}
+    for e in events if isinstance(events, list) else []:
+        m = re.fullmatch(r"(\d{4})-(\d{2})-\d{2}", str(e.get("effective", "")))
+        if isinstance(e.get("id"), str) and m:
+            year, month = int(m.group(1)), int(m.group(2))
+            out[e["id"]] = year if month >= 7 else year - 1
+    return out
+
+
 def check_tactics_options(data, where: str, rep: Report, root: Path | None = None):
     """TAC-01 (Tactics Core): tactics/options.json, the one option catalogue every match engine compiles. Groups,
     settings of 2-4 steps with a listed default, and per step a label, a 'what it does' and a counter text key, a source
@@ -1967,6 +1986,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
     knobs = set(knobs)
     bundles = read_bundle_values(root) if root is not None else None
     english = bundles.get("BaseBundle_en_uk") if bundles else None
+    era_seasons = tactic_era_seasons(root)  # TAC-13: era event id -> first season start year it is in force
 
     def text_key(v, w, field):
         if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
@@ -2048,7 +2068,8 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             pw = f"{pw} `{pid}`"
             for k in p:
                 if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
-                             "shape", "legacyStyle", "instruction", "note", "instant", "ecs"):
+                             "shape", "legacyStyle", "instruction", "note", "instant", "ecs", "eraFrom", "eraUntil",
+                             "gateKey", "needsEngine"):
                     rep.error(pw, f"unknown field `{k}`")
             ref = f"{sid}:{pid}"
             if ref in steps:
@@ -2059,15 +2080,36 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             source(p.get("source"), pw)
             fr, un = p.get("fromSeason"), p.get("untilSeason")
             for k, v in (("fromSeason", fr), ("untilSeason", un)):
-                if v is not None and (not is_int(v) or not 1850 <= v <= 2100):
-                    rep.error(pw, f"`{k}` must be a season start year")
+                if v is not None and (not is_int(v) or not 1888 <= v <= 2100):
+                    rep.error(pw, f"`{k}` must be a season start year within the data range (1888 on)")
             if is_int(fr) and is_int(un) and fr > un:
                 rep.error(pw, "`fromSeason` is after `untilSeason`")
             is_default = pid == s.get("default")
-            if is_default and (fr is not None or un is not None):
+            if is_default and (fr is not None or un is not None or p.get("needsEngine")):
                 rep.error(pw, "a default step cannot be era-gated (it is the fallback)")
+            # TAC-13: every gate has a reason key; a gate that names an era event matches the era timeline
+            needs = p.get("needsEngine")
+            if needs is not None and needs is not True:
+                rep.error(pw, "`needsEngine` must be true when present")
+            if fr is not None or un is not None or needs:
+                text_key(p.get("gateKey"), pw, "gateKey")
+            elif "gateKey" in p:
+                rep.error(pw, "`gateKey` on a step with no gate")
+            for field, bound, delta in (("eraFrom", fr, 0), ("eraUntil", un, -1)):
+                ev = p.get(field)
+                if ev is None:
+                    continue
+                if bound is None:
+                    rep.error(pw, f"`{field}` needs {'fromSeason' if field == 'eraFrom' else 'untilSeason'}")
+                elif era_seasons is None or ev not in era_seasons:
+                    rep.error(pw, f"`{field}` `{ev}` is not an era event (core era/events.json)")
+                elif bound != era_seasons[ev] + delta:
+                    rep.error(pw, f"`{'fromSeason' if field == 'eraFrom' else 'untilSeason'}` {bound} differs from "
+                                  f"era event `{ev}` (season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
             if sid == "shape":
-                if p.get("shape") not in TACTIC_SHAPES:
+                if p.get("shape") is None and needs:
+                    pass  # a later-era placeholder with no TeamShape yet (it can never be chosen)
+                elif p.get("shape") not in TACTIC_SHAPES:
                     rep.error(pw, f"`shape` must be one of {TACTIC_SHAPES}")
                 elif p["shape"] in shapes:
                     rep.error(pw, f"shape `{p['shape']}` twice")
@@ -2190,6 +2232,85 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
         source(c.get("source"), w)
         if c.get("side") in defaults and c.get("opponent") in defaults:
             rep.error(w, "a counter between two default steps would change today's game")
+
+
+def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
+    """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
+    a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
+    `setting: step` pairs of tactics/options.json of the same pack (not the shape), notes naming real place notes for
+    a position they allow, and at least one source {tag: H|M|L, ref}. Same rules as TacticPresets.java/TacticFiles."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "presets"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    if not isinstance(options, dict):
+        rep.error(where, "needs tactics/options.json in the same pack")
+        return
+    settings = {s.get("id"): {p.get("id") for p in s.get("steps") or [] if isinstance(p, dict)}
+                for s in options.get("settings") or [] if isinstance(s, dict)}
+    notes = {n.get("id"): set(n.get("positions") or []) for n in options.get("placeNotes") or []
+             if isinstance(n, dict)}
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+    presets = data.get("presets")
+    if not isinstance(presets, list) or not presets:
+        rep.error(where, "`presets` must be a non-empty list")
+        return
+    seen = set()
+    for i, p in enumerate(presets):
+        w = f"{where}.presets[{i}]"
+        if not isinstance(p, dict) or not isinstance(p.get("id"), str) or not ID_RE.match(p["id"]):
+            rep.error(w, "a preset needs an `id` (lower-case slug)")
+            continue
+        w = f"{w} `{p['id']}`"
+        for k in p:
+            if k not in ("id", "nameKey", "descKey", "shape", "steps", "notes", "sources"):
+                rep.error(w, f"unknown field `{k}`")
+        if p["id"] in seen:
+            rep.error(w, "duplicate preset")
+        seen.add(p["id"])
+        for k in ("nameKey", "descKey"):
+            v = p.get(k)
+            if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
+                rep.error(w, f"`{k}` must be a text key `tac_...`")
+            elif english is not None and v not in english:
+                rep.error(w, f"`{k}` `{v}` is not in the language bundles")
+        if p.get("shape") not in settings.get("shape", set()):
+            rep.error(w, f"`shape` `{p.get('shape')}` is not a step of the `shape` setting")
+        steps = p.get("steps", {})
+        if not isinstance(steps, dict):
+            rep.error(w, "`steps` must be an object {setting: step}")
+            steps = {}
+        for sid, step in steps.items():
+            if sid == "shape":
+                rep.error(w, "the shape goes in `shape`, not in `steps`")
+            elif sid not in settings:
+                rep.error(w, f"unknown setting `{sid}`")
+            elif step not in settings[sid]:
+                rep.error(w, f"`{sid}`: unknown step `{step}`")
+        pn = p.get("notes", {})
+        if not isinstance(pn, dict):
+            rep.error(w, "`notes` must be an object {POSITION: note}")
+            pn = {}
+        for pos, note in pn.items():
+            if note not in notes:
+                rep.error(w, f"unknown place note `{note}`")
+            elif pos not in notes[note]:
+                rep.error(w, f"place note `{note}` is not for `{pos}`")
+        src = p.get("sources")
+        if not isinstance(src, list) or not src:
+            rep.error(w, "`sources` must list at least one {tag, ref}")
+            src = []
+        for j, x in enumerate(src):
+            if not isinstance(x, dict) or x.get("tag") not in TACTIC_SOURCE_TAGS \
+                    or not isinstance(x.get("ref"), str) or not x["ref"].strip():
+                rep.error(f"{w}.sources[{j}]", "a source is {tag: H|M|L, ref: text}")
 
 
 def check_engine_brains(data, where: str, rep: Report):
@@ -2605,8 +2726,17 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     options = pdir / "tactics" / "options.json"
                     opts = json.loads(options.read_text(encoding="utf-8")) if options.exists() else None
                     check_tactics_identities(data, where, rep, refs, opts)
+                elif f == "tactics/presets.json":
+                    options_file = pdir / "tactics" / "options.json"
+                    options = None
+                    if options_file.exists():
+                        try:
+                            options = json.loads(options_file.read_text(encoding="utf-8"))
+                        except json.JSONDecodeError:
+                            options = None
+                    check_tactics_presets(data, where, rep, options, root)
                 else:
-                    rep.error(where, "unknown tactics file (options.json, identities.json)")
+                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json)")
                 continue
             if parts[0] == "engine":
                 if f == "engine/ticks.json":

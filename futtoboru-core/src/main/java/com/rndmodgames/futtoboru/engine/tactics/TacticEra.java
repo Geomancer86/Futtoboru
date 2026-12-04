@@ -1,0 +1,142 @@
+package com.rndmodgames.futtoboru.engine.tactics;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * TAC-13 (Tactics Core, era gates): which steps of a tactic the laws of a season allow. The one place that decides it:
+ * {@link TacticCompiler} asks {@link #checkStep} for every step, and the library's import check (TAC-04) asks
+ * {@link #check} for a whole tactic and shows each denial with its reason.
+ *
+ * <p>A step's window is its {@code fromSeason}/{@code untilSeason} in {@code options.json}, which {@code validate.py}
+ * ties to the era timeline ({@code era/events.json}: {@code eraFrom}/{@code eraUntil} name the event). The
+ * <b>anachronism</b> world option (New Career, off by default) lifts the windows and nothing else; a step that
+ * {@code needsEngine} stays denied until an engine can play it. Pure: no clock, no dice.
+ */
+public final class TacticEra {
+
+    /** What the era says about one step. */
+    public enum Verdict {
+        /** inside its window, or ungated */
+        ALLOWED,
+        /** outside its window, played because the anachronism option is on (label it "anachronism" wherever shown) */
+        ANACHRONISM,
+        /** before its first season */
+        TOO_EARLY,
+        /** after its last season */
+        TOO_LATE,
+        /** a later-era placeholder no engine can play yet */
+        NEEDS_ENGINE,
+        /** a step the catalogue does not know */
+        UNKNOWN
+    }
+
+    /**
+     * One step's answer.
+     *
+     * @param setting    the setting id
+     * @param step       the step id asked about
+     * @param verdict    the verdict
+     * @param reasonKey  the generic reason text key when denied ({@code tac_gate_from}, {@code tac_gate_until},
+     *                   {@code tac_gate_engine}, {@code tac_gate_unknown}), else null
+     * @param whyKey     the step's own "why" text key (the law behind its gate), or null
+     * @param gateSeason the season start year the reason names ({0} of the reason text), or null
+     * @param playedAs   the step played instead when denied (the setting's default), else the step itself
+     */
+    public record Check(String setting, String step, Verdict verdict, String reasonKey, String whyKey,
+            Integer gateSeason, String playedAs) {
+
+        /** True when the step plays as chosen (allowed, or allowed by the anachronism option). */
+        public boolean allowed() {
+            return verdict == Verdict.ALLOWED || verdict == Verdict.ANACHRONISM;
+        }
+
+        public boolean anachronism() {
+            return verdict == Verdict.ANACHRONISM;
+        }
+
+        /** The reason in the current language ("Not allowed before the 1925-26 season: played as X"), "" if allowed. */
+        public String reasonText() {
+            if (reasonKey == null) {
+                return "";
+            }
+            TacticCatalogue.Step played = TacticCatalogue.loadDefault().step(setting, playedAs);
+            String playedLabel = played != null ? LanguageModLoader.getValue(played.labelKey()) : String.valueOf(playedAs);
+            return LanguageModLoader.format(reasonKey, gateSeason == null ? "" : Season.label(gateSeason), playedLabel);
+        }
+    }
+
+    private TacticEra() {
+    }
+
+    /** True when the game was made with the anachronism option (a null game: no). */
+    public static boolean anachronism(SaveGame game) {
+        return WorldOptions.anachronism(game);
+    }
+
+    /** Every non-default step of {@code tactic} (with the shape) checked against {@code season}, game options read. */
+    public static List<Check> check(Tactic tactic, int season, SaveGame game) {
+        return check(tactic, season, anachronism(game));
+    }
+
+    /** {@link #check(Tactic, int, boolean, TacticCatalogue)} with the core catalogue. */
+    public static List<Check> check(Tactic tactic, int season, boolean anachronism) {
+        return check(tactic, season, anachronism, TacticCatalogue.loadDefault());
+    }
+
+    /**
+     * Per-step allow or deny with the reason, for each catalogue setting in catalogue order, for the step the tactic
+     * chose there (the shape setting: the step of its shape). A setting the tactic does not choose plays its default
+     * and is allowed.
+     */
+    public static List<Check> check(Tactic tactic, int season, boolean anachronism, TacticCatalogue catalogue) {
+        List<Check> out = new ArrayList<>();
+        for (Setting setting : catalogue.settings()) {
+            String wanted;
+            Step step;
+            if (TacticCatalogue.SHAPE.equals(setting.id())) {
+                step = catalogue.shapeStep(tactic.getShape());
+                wanted = step != null ? step.id() : tactic.getShape().name();
+            } else {
+                wanted = tactic.getStep(setting.id());
+                step = wanted == null ? setting.defaultStep() : setting.step(wanted);
+                wanted = wanted == null ? setting.defaultId() : wanted;
+            }
+            out.add(checkStep(setting, wanted, step, season, anachronism));
+        }
+        return out;
+    }
+
+    /** One step of the catalogue against a season (an unknown step: {@link Verdict#UNKNOWN}). */
+    public static Check checkStep(Setting setting, String stepId, Step step, int season, boolean anachronism) {
+        String def = setting.defaultId();
+        if (step == null) {
+            return new Check(setting.id(), stepId, Verdict.UNKNOWN, TacticCompiler.REASON_UNKNOWN, null, null, def);
+        }
+        boolean in = step.allowedIn(season);
+        Verdict verdict = Verdict.ALLOWED;
+        if (!in) {
+            if (!anachronism) {
+                boolean late = step.untilSeason() != null && season > step.untilSeason();
+                return new Check(setting.id(), step.id(), late ? Verdict.TOO_LATE : Verdict.TOO_EARLY,
+                        late ? TacticCompiler.REASON_UNTIL : TacticCompiler.REASON_FROM, step.gateKey(),
+                        late ? step.untilSeason() : step.fromSeason(), def);
+            }
+            verdict = Verdict.ANACHRONISM;
+        }
+        if (step.needsEngine()) {
+            return new Check(setting.id(), step.id(), Verdict.NEEDS_ENGINE, TacticCompiler.REASON_ENGINE,
+                    step.gateKey(), step.fromSeason(), def);
+        }
+        return new Check(setting.id(), step.id(), verdict, null, verdict == Verdict.ALLOWED ? null : step.gateKey(),
+                null, step.id());
+    }
+}
