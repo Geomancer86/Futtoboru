@@ -320,5 +320,27 @@
       "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
     ],
     "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42)."
+  },
+  {
+    "id": "league-of-ireland",
+    "name": "League of Ireland",
+    "longName": "The League of Ireland (the Free State League)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_League_of_Ireland",
+      "https://en.wikipedia.org/wiki/League_of_Ireland"
+    ],
+    "notes": "R-569. Founded in June 1921 by the Leinster FA after it left the IFA; first season 17 September to 17 December 1921, eight Dublin clubs, 14 games each (2 points a win; table ranked by points, goal difference, goals scored). 1922-23 twelve clubs, 1923-24 and 1924-25 ten. Ireland = the Irish Free State (26 counties)."
+  },
+  {
+    "id": "fai-cup",
+    "name": "FAI Cup",
+    "longName": "The FAI Cup (the Free State Cup, 1923-36)",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923."
   }
 ]

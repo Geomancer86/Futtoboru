@@ -33,3 +33,10 @@ The 1921 split (`press-1921-leinster-fa-leaves-ifa`, 8 June 1921; `press-1921-fa
 1. A second source for the two grid/table breaks (Irish League Archive, RSSSF) and the 1920-21 Cup replay.
 2. Dates of Irish League and Irish Cup ties (club season pages); the 1919-20 Cup riot day.
 3. Free State clubs' records (Frankfort, Olympia, Dublin United, Midland Athletic, Pioneers, Rathmines Athletic, Shelbourne United) are placeholders from R-117; Brooklyn and Fordsons history pages.
+
+## Fold (R-569, 2026-12-04)
+- `incoming/R-569/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `competitions.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
