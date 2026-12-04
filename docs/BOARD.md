@@ -14,8 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
 | ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
-| RULE-WAGE (D61): the dated league maximum wage read by every wage setter (offers, renewals, negotiations, AI, retained terms); refusal letter + why line; nothing changes before 1901 | BOOK3PRO | `b3/RULE-WAGE` | 2026-12-04 |
-| GRD-01 (D61 F4): grounds through time — schema, loader, validator; capacity for the save's season (pushed, merging next batch) | BOOK3PRO | `b3/GRD-01` | 2026-12-04 |
 | RULE-FEE (D61): retain-and-transfer (1893) and the 1908 fee cap read by recruitment/transfers (queued, next free lane) | BOOK3PRO | `b3/RULE-FEE` | 2026-12-04 |
 | PLACE-01 (D61 F7): places (town, area, population by year) as a core kind; club -> town link (queued) | BOOK3PRO | `b3/PLACE-01` | 2026-12-04 |
 | FIX-SCO (D31): develop red since SCO-1890 — GameDataTests (46 v 35 clubs, no positions) + 5 pytest tools/data reds (positions, Spanish history, staging duplicates, tactic identities) | BOOK3PRO | `b3/FIX-SCO` | 2026-12-04 |
@@ -27,11 +25,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 BOOK3PRO had one claim while WORKSTATION was full. These D61 cards are free for BOOK3PRO (claim here first; WS takes any still free on 6 Dec). Source: ROADMAP D61/D62, `docs/data/staging/ACT-01_REPORT.md` (on `research`), `docs/design/RATINGS_FROM_EVIDENCE.md`.
 | Card | What | Model | Needs |
 |---|---|---|---|
-| RULE-WAGE | `league.maxWagePerWeek` is dated (1901 £4, steps 1910/1920/1922) but nothing reads it: contracts, offers and AI wages respect the era cap; letter + why line; AI same | Opus | none |
-| RULE-FEE | `league.transferFeeCap` (1908, withdrawn 1909) and `league.retainAndTransfer` (1893) read by recruitment/transfers: fee bargaining only after 1893, cap enforced in its window | Opus | none |
 | RULE-DIV | `league.divisions` / `league.promotion` read where SecondDivision/TestMatches use other params today (one source of truth, 1892 two divisions, 1898 automatic promotion) | Opus | none |
-| GRD-01 | D61 F4: grounds through time: schema (capacity by season, works, record gate, moved/closed) in DATA_MODEL + loader + validate.py; core reads capacity for the save's season | Sonnet | none |
-| PLACE-01 | D61 F7: places (city/town, area, population by year) as a core kind: spec, loader, validate.py, club -> town link | Sonnet | none |
 | RAT-E1 | D62: `tools/data/ratings_from_evidence.py` (RATINGS_FROM_EVIDENCE §7) | Sonnet | R-702 merged on `research` |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
