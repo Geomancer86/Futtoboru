@@ -75,6 +75,18 @@ def _rows(path: Path) -> list:
     return d if isinstance(d, list) else []
 
 
+ECON_CORE_ITEMS = (("contracts.json", "seasonWageMin"), ("contracts.json", "seasonWageMax"),
+                   ("economy.json", "leagueAdmissionPence"), ("economy.json", "prizeMoneyPence"))
+
+
+def _economy_sourced(season_dir: Path) -> bool:
+    for fname, field in ECON_CORE_ITEMS:
+        league = next((r for r in _rows(season_dir / fname) if isinstance(r, dict) and r.get("standing") == "league"), None)
+        if ((league or {}).get("provenance") or {}).get(field, {}).get("status") != "sourced":
+            return False
+    return True
+
+
 def exact_birth(p: dict) -> bool:
     """A full date that is not the `-01-01` year-only fill."""
     b = p.get("born")
@@ -135,16 +147,10 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
     towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places))
 
-    # economy: sourced rows inside the season window (era money proposals, R-704), else inherited from the era baseline
+    # economy (ECON-01): sourced when the staged economy.json + contracts.json of the season have no inherited or missing
+    # core item (wage min/max, league admission, prize money) on the league standing, else inherit
     lo, hi = window(season)
-    econ = 0
-    for f in sorted(proposed.glob("era_money_R-*.json")) if proposed.exists() else []:
-        d = _json(f, {})
-        evs = d.get("proposedEvents") if isinstance(d, dict) else d
-        for e in evs if isinstance(evs, list) else []:
-            if isinstance(e, dict) and lo <= _norm(e.get("effective") or e.get("announced")) <= hi:
-                econ += 1
-    econ += sum(1 for r in _rows(proposed / "economy_R-704.json") if isinstance(r, dict) and r.get("season") == season)
+    econ = _economy_sourced(staging / "seasons" / season)
 
     events = _rows(staging / "era" / "events.json") + _rows(core / "era" / "events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
@@ -164,7 +170,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         "G2.positions": _pct(with_pos, n),
         "G2.economy": 1 if econ else 0,
         "G3.rules": _pct(coded, len(rules)) if rules else 100.0,
-        "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_rows": econ},
+        "_detail": {"men": n, "clubs": clubs_n, "rule_events": len(rules), "economy_sourced": econ},
     }
 
 

@@ -1,0 +1,270 @@
+[
+  {
+    "standing": "league",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": 50,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html",
+      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+    ],
+    "notes": "Shillings a week. Season wage 20-50s and summer pay 20s for a good man are sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.2: Everton offered Holt 45s a week in the season and 20s in the summer, Aug 1888; Ross's retaining fee implies about 50s). Amateurs take no wage (4.5); their weekly expenses, the summer lower bound, the shares and the squad sizes are placeholders (D30 A3).",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.85,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.85
+      },
+      "seasonWageMin": {
+        "status": "sourced",
+        "value": 20,
+        "confidence": "unverified",
+        "sources": [
+          "https://bluecorrespondent.co.uk/1888-89/august1888.html",
+          "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+        ],
+        "pence": 240
+      },
+      "seasonWageMax": {
+        "status": "sourced",
+        "value": 50,
+        "confidence": "unverified",
+        "sources": [
+          "https://bluecorrespondent.co.uk/1888-89/august1888.html",
+          "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+        ],
+        "pence": 600
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 240
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 20
+      }
+    }
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+    ],
+    "notes": "Clubs outside the Football League (FA Cup entrants): lower wages than a League club. Every figure is a placeholder (D30 A3); G-12a: the season wage follows R-02 band-small in recruitment/wages.json (5s-25s, a few shillings a match plus a job found; South Shore paid half-a-crown a match, docs/data/history/clubs/south-shore.md), summer pay below it.",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 60
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 300
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 24
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.25
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    }
+  },
+  {
+    "standing": "amateur",
+    "clubs": [
+      "old-carthusians",
+      "old-westminsters",
+      "old-brightonians",
+      "swifts",
+      "chatham-town",
+      "heeley",
+      "derby-junction"
+    ],
+    "professionalShare": 0,
+    "seasonWageMin": 0,
+    "seasonWageMax": 0,
+    "summerWageMin": 0,
+    "summerWageMax": 0,
+    "summerPayShare": 0,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+      "https://en.wikipedia.org/wiki/Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Heeley_F.C.",
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+    ],
+    "notes": "Public-school old boys' clubs and the amateur clubs of the club histories (Swifts, Chatham, Heeley, Derby Junction: docs/data/history/clubs/): amateurs only, no professional forms; they do not apply to the professional League (FIX-APPLICANTS). Expenses and squad sizes are placeholders.",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    }
+  }
+]

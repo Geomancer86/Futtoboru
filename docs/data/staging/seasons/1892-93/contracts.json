@@ -1,0 +1,264 @@
+[
+  {
+    "standing": "league",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": 100,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "notes": "1892-93: no staged money row; every field inherited (see provenance).",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.85,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.85
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "unverified",
+        "pence": 240,
+        "inheritedFrom": "1888-89"
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 100,
+        "printed": "100s a week (best players of Aston Villa, Newcastle United and Sunderland)",
+        "pence": 1200,
+        "confidence": "unverified",
+        "inheritedFrom": "1890-91"
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 240
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 20,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 20
+      }
+    }
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+    ],
+    "notes": "1892-93: no staged money row; every field inherited (see provenance).",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0.5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.5
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 5,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 60
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 300
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 24
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 10,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 120
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0.25,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0.25
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    }
+  },
+  {
+    "standing": "amateur",
+    "clubs": [
+      "old-carthusians",
+      "old-westminsters",
+      "old-brightonians",
+      "swifts",
+      "chatham-town",
+      "heeley",
+      "derby-junction"
+    ],
+    "professionalShare": 0,
+    "seasonWageMin": 0,
+    "seasonWageMax": 0,
+    "summerWageMin": 0,
+    "summerWageMax": 0,
+    "summerPayShare": 0,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+      "https://en.wikipedia.org/wiki/Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Heeley_F.C.",
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+    ],
+    "notes": "1892-93: no staged money row; every field inherited (see provenance).",
+    "provenance": {
+      "professionalShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "seasonWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMin": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerWageMax": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "summerPayShare": {
+        "status": "inherited",
+        "value": 0,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 0
+      },
+      "amateurExpenses": {
+        "status": "inherited",
+        "value": 2,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 2
+      },
+      "minimumSquad": {
+        "status": "inherited",
+        "value": 12,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 12
+      },
+      "squadSize": {
+        "status": "inherited",
+        "value": 16,
+        "confidence": "placeholder",
+        "inheritedFrom": "core placeholder",
+        "pence": 16
+      }
+    }
+  }
+]

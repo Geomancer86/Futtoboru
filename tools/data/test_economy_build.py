@@ -1,0 +1,78 @@
+"""ECON-01: economy_build on a tiny fixture staging/core, never the real data."""
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import economy_build as eb  # noqa: E402
+
+
+def _w(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data), encoding="utf-8")
+
+
+def _fixture(tmp_path: Path, rows=None):
+    staging, core = tmp_path / "staging", tmp_path / "gamedata"
+    base = core / "core" / "seasons" / "1888-89"
+    _w(base / "economy.json", [{"standing": "league", "leagueAdmissionPence": 4, "cupAdmissionPence": 4, "confidence": "placeholder", "sources": ["s"]},
+                               {"standing": "other", "leagueAdmissionPence": 3}])
+    _w(base / "contracts.json", [{"standing": "league", "seasonWageMin": 20, "seasonWageMax": 50, "summerWageMin": 10}])
+    _w(staging / "proposed" / "era_money_R-411.json", {"proposedEvents": [
+        {"id": "min6", "param": "economy.minAdmissionPence", "value": 6, "effective": "1890-09-01", "confidence": "unverified", "sources": ["http://a"]}]})
+    if rows is not None:
+        _w(staging / "proposed" / "economy_R-704.json", rows)
+    return staging, core
+
+
+def _league(b, season, f):
+    return next(r for r in b[season][f] if r["standing"] == "league")
+
+
+def test_parse_lsd():
+    assert eb.parse_lsd("£4 5s 3d") == 4 * 240 + 60 + 3
+    assert eb.parse_lsd("2s 6d") == 30 and eb.parse_lsd("6d") == 6 and eb.parse_lsd("10s.") == 120
+    assert eb.parse_lsd("2 guineas") == 504 and eb.parse_lsd("1/6") == 18 and eb.parse_lsd("nothing") is None
+
+
+def test_base_sourced_then_inherited_and_rule_event(tmp_path):
+    staging, core = _fixture(tmp_path)
+    b = eb.build_all(staging, core)
+    assert _league(b, "1888-89", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
+    inh = _league(b, "1889-90", "economy")["provenance"]["leagueAdmissionPence"]
+    assert inh["status"] == "inherited" and inh["value"] == 4 and inh["inheritedFrom"] == "1888-89"
+    assert _league(b, "1890-91", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
+    rec = _league(b, "1891-92", "economy")
+    assert rec["leagueAdmissionPence"] == 6 and rec["provenance"]["leagueAdmissionPence"]["inheritedFrom"] == "1890-91"
+    assert rec["provenance"]["prizeMoneyPence"]["status"] == "missing"
+    other = next(r for r in b["1888-89"]["economy"] if r["standing"] == "other")
+    assert other["provenance"]["leagueAdmissionPence"]["status"] == "inherited"
+
+
+def test_r704_rows_fill_items_and_gate_status(tmp_path):
+    rows = [{"season": "1892-93", "club": "league", "item": "wage-max", "amount": "£3", "source": "http://w"},
+            {"season": "1892-93", "club": "league", "item": "wage-min", "amount": "10s", "source": "http://w"},
+            {"season": "1892-93", "club": "league", "item": "prize-money", "amount": "£50", "source": "http://p"},
+            {"season": "1892-93", "club": "league", "item": "admission", "amount": "6d", "source": "http://a"},
+            {"season": "1892-93", "club": "league", "item": "wage-max", "amount": "£9", "source": ""},
+            {"season": "1892-93", "club": "everton", "item": "gate-receipts", "amount": "£8815", "source": "http://g"}]
+    staging, core = _fixture(tmp_path, rows)
+    b = eb.build_all(staging, core)
+    assert eb.league_status(b["1892-93"]) == {"seasonWageMin": "sourced", "seasonWageMax": "sourced",
+                                              "leagueAdmissionPence": "sourced", "prizeMoneyPence": "sourced"}
+    c = _league(b, "1892-93", "contracts")
+    assert c["seasonWageMax"] == 60 and c["provenance"]["seasonWageMax"]["pence"] == 720
+    assert c["provenance"]["seasonWageMax"]["printed"] == "£3"
+    assert _league(b, "1892-93", "economy")["prizeMoneyPence"] == 12000
+    assert any(e.get("club") == "everton" for e in b["1892-93"]["evidence"])
+    assert eb.league_status(b["1893-94"])["prizeMoneyPence"] == "inherited"
+
+
+def test_main_writes_files_and_report(tmp_path):
+    staging, core = _fixture(tmp_path)
+    assert eb.main(["--all", "--staging", str(staging), "--core-root", str(core)]) == 0
+    assert (staging / "seasons" / "1899-1900" / "contracts.json").exists()
+    assert "| 1890-91 |" in (staging / "ECON-01_REPORT.md").read_text(encoding="utf-8")
+    assert eb.main(["1895-96", "--staging", str(staging), "--core-root", str(core)]) == 0
+    assert eb.main(["1700-01"]) == 2

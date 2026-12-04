@@ -1,0 +1,312 @@
+"""ECON-01 (D61 F5): build staged money by season. `python tools/data/economy_build.py <season|--all>` writes
+docs/data/staging/seasons/<season>/economy.json and contracts.json in the shape of core 1888-89, from the sourced
+proposals (proposed/era_money_R-*.json, gates_R-418.json, economy_R-704.json). Every value carries provenance
+(`provenance[field]`: status sourced | inherited | missing, printed amount, pence, confidence, sources); a value with
+no source for the season is inherited from the latest earlier season (D61 G2: L1 inherit allowed, L2 needs sourced).
+`--all` also writes docs/data/staging/ECON-01_REPORT.md (coverage 1888-89..1899-1900). Read-only on gamedata/core.
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+STAGING = REPO / "docs" / "data" / "staging"
+CORE_ROOT = REPO / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
+BASE_SEASON = "1888-89"
+FIRST, LAST = 1888, 1899
+STANDINGS = ("league", "other", "amateur")
+
+# gate items: (file, field). Wages live in contracts.json, admission and prize money in economy.json.
+CORE_ITEMS = (("contracts", "seasonWageMin"), ("contracts", "seasonWageMax"),
+              ("economy", "leagueAdmissionPence"), ("economy", "prizeMoneyPence"))
+# core 1888-89 league values that the core notes/DATA_MODEL call sourced (the rest is placeholder, D30)
+BASE_SOURCED = {"seasonWageMin", "seasonWageMax", "leagueAdmissionPence", "cupAdmissionPence"}
+WAGE_FIELDS = ("seasonWage", "summerWage")
+
+# R-704 item name -> (file, field, reducer, unit)
+ITEM_MAP = {
+    "wage-min": ("contracts", "seasonWageMin", min, "shillings"),
+    "wage-max": ("contracts", "seasonWageMax", max, "shillings"),
+    "wage-top": ("contracts", "seasonWageMax", max, "shillings"),
+    "summer-wage-min": ("contracts", "summerWageMin", min, "shillings"),
+    "summer-wage-max": ("contracts", "summerWageMax", max, "shillings"),
+    "admission": ("economy", "leagueAdmissionPence", max, "pence"),
+    "cup-admission": ("economy", "cupAdmissionPence", max, "pence"),
+    "friendly-admission": ("economy", "friendlyAdmissionPence", max, "pence"),
+    "prize-money": ("economy", "prizeMoneyPence", max, "pence"),
+}
+PER_WEEK = {"week": 1.0, "weekly": 1.0, "year": 1 / 52, "annum": 1 / 52, "month": 12 / 52, "season": 1 / 35}
+_LSD = re.compile(r"(\d+(?:\.\d+)?)\s*(guineas?|gns?|£|l|s|d)(?![a-z])")
+
+
+def seasons() -> list:
+    return [f"{y}-{(y + 1) % 100:02d}" if y != 1899 else "1899-1900" for y in range(FIRST, LAST + 1)]
+
+
+def window(season: str):
+    y = int(season[:4])
+    return f"{y}-07-01", f"{y + 1}-06-30"
+
+
+def _norm(d) -> str:
+    parts = str(d or "").split("-")
+    parts += ["01"] * (3 - len(parts))
+    return "-".join(parts[:3])
+
+
+def _json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def parse_lsd(text):
+    """Pence from a printed sum: '£4 5s 3d', '2s 6d', '10s.', '6d', '£12', '2 guineas', '1/6'. None when unreadable."""
+    if isinstance(text, (int, float)):
+        return float(text)
+    s = str(text or "").strip().lower().replace(",", "").replace("pounds", "£")
+    m = re.fullmatch(r"(\d+)/(\d+|-)", s)
+    if m:
+        return float(int(m.group(1)) * 12 + (0 if m.group(2) == "-" else int(m.group(2))))
+    s = re.sub(r"£\s*(\d+(?:\.\d+)?)", r"\1£", s)  # '£4' -> '4£'
+    total, hit = 0.0, False
+    for num, unit in _LSD.findall(s):
+        n = float(num)
+        hit = True
+        if unit.startswith("g"):
+            total += n * 252
+        elif unit in ("£", "l"):
+            total += n * 240
+        elif unit == "s":
+            total += n * 12
+        else:
+            total += n
+    return total if hit else None
+
+
+def _num(x):
+    return int(x) if float(x).is_integer() else round(float(x), 2)
+
+
+def _prov(status, value, **kw):
+    d = {"status": status, "value": value}
+    d.update({k: v for k, v in kw.items() if v is not None})
+    return d
+
+
+def _is_wage(field: str) -> bool:
+    return field.startswith(WAGE_FIELDS)
+
+
+def _base(core_root: Path):
+    out = {}
+    for f in ("economy", "contracts"):
+        recs = _json(core_root / "core" / "seasons" / BASE_SEASON / f"{f}.json", [])
+        out[f] = {r["standing"]: r for r in recs if isinstance(r, dict) and r.get("standing")}
+    return out
+
+
+def _candidates(season: str, proposed: Path):
+    """Candidates for the season: {(standing, file, field): [(value, printed, conf, sources, note)]} plus evidence rows."""
+    lo, hi = window(season)
+    cand: dict = {}
+    ev: list = []
+
+    def add(key, val, printed, conf, sources, note, standing="league"):
+        cand.setdefault((standing,) + key, []).append((val, printed, conf, sources, note))
+
+    for f in sorted(proposed.glob("era_money_R-*.json")) if proposed.exists() else []:
+        d = _json(f, {})
+        if not isinstance(d, dict):
+            continue
+        for e in d.get("proposedEvents") or []:
+            if not isinstance(e, dict) or not (lo <= _norm(e.get("effective") or e.get("announced")) <= hi):
+                continue
+            ev.append({"id": e.get("id"), "param": e.get("param"), "value": e.get("value"), "confidence": e.get("confidence")})
+            if e.get("param") == "economy.minAdmissionPence" and isinstance(e.get("value"), (int, float)):
+                add(("economy", "leagueAdmissionPence"), e["value"], f"{e['value']}d (League minimum admission rule)",
+                    e.get("confidence", "unverified"), e.get("sources") or [], e.get("id"))
+        for e in d.get("proposedFacts") or []:
+            if not isinstance(e, dict) or e.get("season") != season:
+                continue
+            if (e.get("kind") == "wage" and e.get("club") is None and e.get("per") in PER_WEEK
+                    and isinstance(e.get("amountPence"), (int, float))
+                    and re.search(r"best|top", str(e.get("subject", "")), re.I)):
+                sh = e["amountPence"] * PER_WEEK[e["per"]] / 12
+                add(("contracts", "seasonWageMax"), sh, f"{_num(sh)}s a week ({e.get('subject')})",
+                    e.get("confidence", "unverified"), e.get("sources") or [], e.get("id"))
+            elif e.get("kind") in ("club-accounts", "match-gate-receipts"):
+                ev.append({"id": e.get("id"), "club": e.get("club"), "kind": e.get("kind"), "items": e.get("items")})
+    g = _json(proposed / "gates_R-418.json", {})
+    for r in (g.get("seasonAverages") or []) if isinstance(g, dict) else []:
+        if isinstance(r, dict) and r.get("season") == season:
+            ev.append({"kind": "season-average-crowd", **{k: v for k, v in r.items() if k != "sources"}})
+
+    rows = _json(proposed / "economy_R-704.json", [])
+    rows = rows.get("rows", []) if isinstance(rows, dict) else rows
+    for r in rows if isinstance(rows, list) else []:
+        if not isinstance(r, dict) or r.get("season") != season:
+            continue
+        item = re.sub(r"[_\s]+", "-", str(r.get("item", "")).lower())
+        club = str(r.get("club") or "league")
+        pence = r.get("amountPence") if isinstance(r.get("amountPence"), (int, float)) else parse_lsd(r.get("amount"))
+        src = r.get("source") or r.get("sources") or []
+        src = [src] if isinstance(src, str) else list(src)
+        if item in ITEM_MAP and club in STANDINGS and pence is not None and src:
+            file, field, _red, unit = ITEM_MAP[item]
+            val = pence
+            if unit == "shillings":
+                val = pence * PER_WEEK.get(str(r.get("per", "week")), 1.0) / 12
+            add((file, field), val, str(r.get("amount", pence)), r.get("confidence", "unverified"), src, r.get("notes"), standing=club)
+        else:
+            ev.append({"item": item, "club": club, "amount": r.get("amount"), "source": src, "sourced": bool(src)})
+    return cand, ev
+
+
+def _reducer(field: str):
+    return next((x[2] for x in ITEM_MAP.values() if x[1] == field), max)
+
+
+def _record(f, st, prev, prev_season, base):
+    """The standing's record before this season's sourced rows: core base (first season) or the previous season, inherited."""
+    if prev is None:
+        rec = copy.deepcopy(base[f].get(st) or {"standing": st})
+        prov = {}
+        for k, v in rec.items():
+            if k in ("standing", "clubs", "confidence", "sources", "notes"):
+                continue
+            sourced = st == "league" and k in BASE_SOURCED
+            prov[k] = _prov("sourced" if sourced else "inherited", v, confidence="unverified" if sourced else "placeholder",
+                            sources=rec.get("sources") if sourced else None, inheritedFrom=None if sourced else "core placeholder")
+        return rec, prov
+    rec = copy.deepcopy(next(r for r in prev[f] if r["standing"] == st))
+    prov = {}
+    for k, p in rec.pop("provenance", {}).items():
+        p = dict(p)
+        if p["status"] == "sourced":
+            p.update(status="inherited", inheritedFrom=prev_season)
+            p.pop("sources", None)
+            p.pop("note", None)
+        prov[k] = p
+    return rec, prov
+
+
+def build_all(staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
+    """Chain 1888-89 .. 1899-1900; returns {season: {'economy': [..], 'contracts': [..], 'evidence': [..]}}."""
+    proposed = staging / "proposed"
+    base = _base(core_root)
+    prev, prev_season, out = None, None, {}
+    for season in seasons():
+        cand, ev = _candidates(season, proposed)
+        res = {}
+        for f in ("economy", "contracts"):
+            recs = []
+            for st in STANDINGS:
+                rec, prov = _record(f, st, prev, prev_season, base)
+                new_src, new_fields = [], []
+                for (cst, cf, field), rows in cand.items():
+                    if cst != st or cf != f:
+                        continue
+                    val = _reducer(field)(r[0] for r in rows)
+                    pick = next(r for r in rows if r[0] == val)
+                    srcs = sorted({s for r in rows for s in r[3]})
+                    rec[field] = _num(val)
+                    prov[field] = _prov("sourced", _num(val), printed=pick[1], pence=_num(val * 12 if _is_wage(field) else val),
+                                        confidence=pick[2], sources=srcs, note=pick[4])
+                    new_src += srcs
+                    new_fields.append(field)
+                if f == "economy" and "prizeMoneyPence" not in prov:
+                    prov["prizeMoneyPence"] = _prov("missing", None)
+                for k, p in prov.items():
+                    if "pence" not in p and isinstance(p.get("value"), (int, float)):
+                        p["pence"] = _num(p["value"] * 12) if _is_wage(k) else p["value"]
+                if new_src:
+                    rec["confidence"] = "unverified"
+                    rec["sources"] = sorted(set(new_src))
+                    got = new_fields
+                    rec["notes"] = f"{season}: sourced fields {', '.join(sorted(set(got)))}; the rest inherited (see provenance)."
+                else:
+                    rec["confidence"] = "placeholder"
+                    rec["sources"] = rec.get("sources") or []
+                    rec["notes"] = f"{season}: no staged money row; every field inherited (see provenance)." if season != BASE_SEASON else rec.get("notes", "")
+                rec["provenance"] = prov
+                recs.append(rec)
+            res[f] = recs
+        res["evidence"] = ev
+        out[season] = res
+        prev, prev_season = res, season
+    return out
+
+
+def league_status(files: dict) -> dict:
+    """{field: status} of the four core items on the league standing."""
+    out = {}
+    for f, field in CORE_ITEMS:
+        rec = next((r for r in files.get(f) or [] if r.get("standing") == "league"), {})
+        out[field] = (rec.get("provenance") or {}).get(field, {}).get("status", "missing")
+    return out
+
+
+def write(built: dict, staging: Path = STAGING, which=None) -> None:
+    for season in which or built:
+        d = staging / "seasons" / season
+        d.mkdir(parents=True, exist_ok=True)
+        for f in ("economy", "contracts"):
+            (d / f"{f}.json").write_text(json.dumps(built[season][f], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def report(built: dict) -> str:
+    out = ["# ECON-01 report: money by season 1888-89..1899-1900", "",
+           "Built by `python tools/data/economy_build.py --all`. S = sourced for the season, I = inherited from the latest earlier season, "
+           "M = missing (no value anywhere). Gate items (league standing): wage min/max (contracts.json), admission and prize money "
+           "(economy.json). G2 season economy is `sourced` only when all four are S. `evidence` = rows kept in the build only "
+           "(club accounts, gate receipts, season crowd averages, rules, R-704 club rows).", "",
+           "| Season | wage min | wage max | admission | prize money | G2 | evidence |", "|---|---|---|---|---|---|---|"]
+    tot = {}
+    for s, files in built.items():
+        st = league_status(files)
+        sym = {k: v[0].upper() for k, v in st.items()}
+        for k, v in st.items():
+            tot.setdefault(k, {"sourced": 0, "inherited": 0, "missing": 0})[v] += 1
+        ok = all(v == "sourced" for v in st.values())
+        out.append(f"| {s} | {sym['seasonWageMin']} | {sym['seasonWageMax']} | {sym['leagueAdmissionPence']} | "
+                   f"{sym['prizeMoneyPence']} | {'sourced' if ok else 'inherit'} | {len(files['evidence'])} |")
+    out += ["", "## Top missing / inherited items", "", "| Item | sourced seasons | inherited | missing |", "|---|---|---|---|"]
+    for k, c in sorted(tot.items(), key=lambda kv: kv[1]["sourced"]):
+        out.append(f"| {k} | {c['sourced']} | {c['inherited']} | {c['missing']} |")
+    out += ["", "Notes: 1888-89 wage and admission are the core's sourced values (RECRUITMENT_1888-1900.md 4.2, GROUNDS_1888-89.md). "
+            "Admission 6d from 1890-91 is the League minimum-admission rule (R-411, unverified, a floor, not a price). Wage max 1890-91 "
+            "is the 'best players 5 pounds a week' fact (R-418, unverified). Prize money is in no proposal yet: it needs R-704 rows "
+            "(item `prize-money`, club `league`). The `other` and `amateur` standings stay inherited from the core placeholders.", ""]
+    return "\n".join(out)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("season", nargs="?")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--staging", type=Path, default=STAGING)
+    ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
+    a = ap.parse_args(argv)
+    if not a.all and a.season not in seasons():
+        print("give a season 1888-89..1899-1900 or --all", file=sys.stderr)
+        return 2
+    built = build_all(a.staging, a.core_root)
+    if a.all:
+        write(built, a.staging)
+        (a.staging / "ECON-01_REPORT.md").write_text(report(built), encoding="utf-8")
+    else:
+        write(built, a.staging, [a.season])
+    print(f"wrote {'all seasons' if a.all else a.season}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
