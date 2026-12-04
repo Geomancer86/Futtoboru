@@ -169,7 +169,7 @@ public final class InstantMatchEngine implements MatchEngine {
         }
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
-                away.condition);
+                away.condition, toss, random.fork("book")); // TAC-05: the captains read their books on their own fork
         IntervalDecisions decisions = interval.atInterval(state);
         if (decisions == null) {
             decisions = IntervalDecisions.NONE;
@@ -182,6 +182,17 @@ public final class InstantMatchEngine implements MatchEngine {
                 rules(fixture), random.fork("hurt:away"));
         Side home2 = home.afterInterval(homeAfter, decisions.homeCalls());
         Side away2 = away.afterInterval(awayAfter, decisions.awayCalls());
+        // TAC-05: a captain's book that put another tactic in force plays the second half by it (no new draw; with no
+        // tactic changed the factors are the ones worked out at kick-off, bit for bit)
+        if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
+            TacticContext ctx = TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism());
+            TacticEffect h2 = decisions.homeTactic() != null ? TacticCompiler.compile(decisions.homeTactic(), ctx)
+                    : home.tactic;
+            TacticEffect a2 = decisions.awayTactic() != null ? TacticCompiler.compile(decisions.awayTactic(), ctx)
+                    : away.tactic;
+            homeTactic[2] = tactic(h2, 2, mud, frost, windy, h2.against(a2));
+            awayTactic[2] = tactic(a2, 2, mud, frost, windy, a2.against(h2));
+        }
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,

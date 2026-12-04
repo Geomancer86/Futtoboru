@@ -84,6 +84,18 @@ History has no touchline coaching in 1888: the captain carries out the orders ag
   captain at any dead ball; from 1934 the touchline voice.
 - Replaces the single `StandingOrder`. The secretary sets the book, the captain carries it out, the committee may
   grumble (C12). The AI captain's late-game logic becomes the same data-driven book.
+- Built in TAC-05: `data.CaptainsBook` on the team sheet (chasing/holding library ids, up to 6 `BookTrigger`s); an old
+  standing order is read as a book of one half-time trigger and migrates when the book is first written
+  (`TeamSheet.editCaptainsBook`). An **empty book** is the captain's own reading (B-17 `Captain.order` on ECS, the AI
+  interval word on the instant result): every default match is bit for bit as before. Adherence
+  (`match.ecs.ai.CaptainBook`, placeholders): the armband man while on the field, else the best leader left; a
+  situation in play is misread by low football sense, acted on after a delay and with a chance per dead ball by
+  leadership; a half-time situation is carried out at the break surely. ECS: triggers fire at dead balls / the break as
+  logged orders (`MatchCommand.Kind.TACTIC` switches the book slot, applied by the era bench rule like a shape);
+  steps become their in-match order. Instant: read once at the interval (`CaptainsBooks.atInterval`): chasing = "Go at
+  them", holding = "Keep it tight", a plan or step recompiles the second half's tactic, a hurt-man line sets the call.
+  UI: `CaptainsBookPanel` on the tactic sheet and the hub's orders card. Not yet: "danger man unmarked", AI clubs
+  writing books of their own (TAC-11/12), the ledger counting book plans.
 
 ## 7. Familiarity (the club knows the system)
 - Per club, a value 0-100 for each shape, each passing game and each defensive system; the smaller settings share one
