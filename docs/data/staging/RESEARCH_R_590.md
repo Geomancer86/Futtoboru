@@ -33,3 +33,8 @@ Branch `ws/R-R-590`, 2026-12-04. Fetch tool only, English Wikipedia (pages read 
 1. Argentina/Uruguay/Mexico/Chile friendlies 1925-39 from Spanish Wikipedia or RSSSF pages (find the title), Copa Chevallier Boutell, Copa Rio Branco 1933-39, Copa de Honor Cusenier.
 2. 1926 and 1930 Central American and Caribbean Games football (match pages), Mitropa 1936-39 round dates from cs/hu Wikipedia.
 3. Dated Brazil national-league precursors (Taca Brasil 1959 is out of range) and Emperor's Cup finals with dates from ja Wikipedia.
+
+## Fold (R-590, 2026-12-04)
+- `incoming/R-590/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -638467,5 +638467,1824 @@
       "https://en.wikipedia.org/wiki/Squad_number_(association_football)"
     ],
     "notes": "R-588: the Wikipedia article on squad numbers prints: it was not until the 1939-40 season that the Football League ruled that squads had to wear numbers for each player; a photo caption says numbered shirts would not be ruled mandatory until 1939 (no month or day printed, so the date is a year). The 1939-40 League was abandoned after three matches (press-1939-0903-football-league-abandoned). The first numbered FA Cup final was 1933 (staged)."
+  },
+  {
+    "id": "press-1936-0913-mitropa-cup-final-austria-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-09-13",
+    "effective": "1936-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0913-mitropa-cup-final-austria-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Mitropa_Cup"
+    ],
+    "notes": "R-590: Mitropa Cup 1936 final, two legs. First leg 6 September 1936, Praterstadion, Vienna: Austria Wien 0-0 Sparta Prague, attendance 41,600. Second leg 13 September 1936, Masaryk-Stadion, Prague: Sparta Prague 0-1 Austria Wien, attendance 58,000. Aggregate Austria Wien 1-0 (second title). Earlier rounds (preliminary to semi-finals: Austria Wien beat Grasshoppers, Slavia, Ujpest; Sparta beat Phobus, Roma, Ambrosiana-Inter) print scores per leg but no dates, so they are not staged. Home/away is not labelled on the page (Team 1/Team 2 order). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-1024-mitropa-cup-final-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-10-24",
+    "effective": "1937-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1024-mitropa-cup-final-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Mitropa_Cup"
+    ],
+    "notes": "R-590: Mitropa Cup 1937 final, two legs. First leg 12 September 1937, Ullo uti, Budapest: Ferencvaros 4-2 Lazio, attendance 34,000. Second leg 24 October 1937, Stadio Nazionale del PNF, Rome: Lazio 4-5 Ferencvaros, attendance 35,000. Aggregate Ferencvaros 9-6. Earlier rounds print leg scores, no dates; Admira Wien v Genoa quarter-final second leg not played (page note: both disqualified, as summarised); not staged. The page counts 30 matches; the table read has 31 rows because of two single-match play-offs: a count mismatch kept here. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1938-0911-mitropa-cup-final-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-09-11",
+    "effective": "1938-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0911-mitropa-cup-final-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Mitropa_Cup"
+    ],
+    "notes": "R-590: Mitropa Cup 1938 final, two legs. First leg 4 September 1938, Masaryk-Stadion, Prague: Slavia Prague 2-2 Ferencvaros, attendance 45,000. Second leg 11 September 1938, Ullo uti, Budapest: Ferencvaros 0-2 Slavia Prague, attendance 40,000. Aggregate Slavia 4-2. Earlier rounds print leg scores, no dates; not staged. The infobox prints 22 matches played, the bracket shows 30 legs: mismatch kept. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-0730-mitropa-cup-final-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-07-30",
+    "effective": "1939-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0730-mitropa-cup-final-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Mitropa_Cup"
+    ],
+    "notes": "R-590: Mitropa Cup 1939 final, two legs. First leg 23 July 1939, Ullo uti, Budapest: Ferencvaros 1-4 Ujpest, attendance 12,000. Second leg 30 July 1939, Megyeri uti, Budapest: Ujpest 2-2 Ferencvaros, attendance 15,000. Aggregate Ujpest 6-3. Semi-finals: Bologna 3-1/1-4 Ferencvaros and Beogradski SK 4-2/1-7 Ujpest (no dates). Earlier rounds undated, not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-0801-brazil-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-08-01",
+    "effective": "1930-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0801-brazil-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)"
+    ],
+    "notes": "R-590: Brazil 3-2 France (friendly), Estadio das Laranjeiras, Rio de Janeiro; attendance printed as a dash. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-0810-brazil-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-08-10",
+    "effective": "1930-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0810-brazil-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)"
+    ],
+    "notes": "R-590: Brazil 4-1 Yugoslavia (friendly), Estadio das Laranjeiras, Rio de Janeiro; attendance printed as a dash. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1931-0906-brazil-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-09-06",
+    "effective": "1931-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0906-brazil-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Copa_R%C3%ADo_Branco"
+    ],
+    "notes": "R-590: Copa Rio Branco 1931: Brazil 2-0 Uruguay, Estadio das Laranjeiras, Rio de Janeiro, attendance 16,000. The Copa Rio Branco page prints 1931 as year only, a single match, Brazil winner, Laranjeiras. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1932-1204-brazil-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-04",
+    "effective": "1932-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1204-brazil-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Copa_R%C3%ADo_Branco"
+    ],
+    "notes": "R-590: Copa Rio Branco 1932: Uruguay 1-2 Brazil, Estadio Centenario, Montevideo, attendance 13,000. The Copa Rio Branco page prints the 1932 score as 2-0 (Brazil winner) against 2-1 on the results page: printed mismatch kept, results page used (it carries date, venue, attendance). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0603-brazil-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-03",
+    "effective": "1934-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0603-brazil-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)"
+    ],
+    "notes": "R-590: Yugoslavia 8-4 Brazil (friendly), Stadion SK Jugoslavija, Belgrade, attendance 12,000, six days after the 1934 World Cup exit. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-0115-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-15",
+    "effective": "1939-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0115-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Copa_Roca"
+    ],
+    "notes": "R-590: Copa Julio Argentino Roca 1939, first match: Brazil 1-5 Argentina, Estadio Sao Januario, Rio de Janeiro; attendance printed as a dash. The Roca page prints the 1939 matches as year only (5-1 and 2-3 at Sao Januario; two more, 2-2 a.e.t. and 3-0, at Parque Antarctica, Sao Paulo, \"postponed to February 1940\" with no day); Argentina won on points. The Sao Paulo matches are not staged (no printed day). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-0122-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-22",
+    "effective": "1939-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0122-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1914%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Copa_Roca"
+    ],
+    "notes": "R-590: Copa Julio Argentino Roca 1939, second match: Brazil 3-2 Argentina, Estadio Sao Januario, Rio de Janeiro; attendance printed as a dash. See the 15 January event for the rest of the Roca series. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-0827-china-v-japan-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-08-27",
+    "effective": "1927-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0827-china-v-japan-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1927_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1927 Far Eastern Championship Games, Shanghai: China 5-1 Japan, Zhonghua Stadium, attendance 15,000 (games page; Japan page prints Japan 1-5 China, Shanghai, no attendance). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-0829-japan-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-08-29",
+    "effective": "1927-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0829-japan-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1927_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1927 Far Eastern Championship Games, Shanghai: Japan 2-1 Philippines, Zhonghua Stadium; attendance not printed. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-0831-china-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-08-31",
+    "effective": "1927-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0831-china-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1927_Far_Eastern_Championship_Games"
+    ],
+    "notes": "R-590: 1927 Far Eastern Championship Games, Shanghai: China 3-1 Philippines, Zhonghua Stadium; attendance not printed. China won the football event (the games page prints no table). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-0525-japan-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-05-25",
+    "effective": "1930-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0525-japan-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1930_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1930 Far Eastern Championship Games, Tokyo: Japan 7-2 Philippines, Meiji Jingu Gaien Stadium; attendance not printed. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-0527-china-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-05-27",
+    "effective": "1930-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0527-china-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1930_Far_Eastern_Championship_Games"
+    ],
+    "notes": "R-590: 1930 Far Eastern Championship Games, Tokyo: China 5-0 Philippines, Meiji Jingu Gaien Stadium, attendance 36,000. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-0501-china-v-japan-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-05-01",
+    "effective": "1930-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "china",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0501-china-v-japan-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1930_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1930 Far Eastern Championship Games, Tokyo: China 3-3 Japan, Meiji Jingu Gaien Stadium; attendance not printed. Date mismatch kept: the Japan results page prints 29 May, the games page 30 May, so the event is staged at month certainty only. The result is disputed on the games page: RSSSF reports Japan refused extra time and China received the gold medal, while the Japan Soccer Archives say the teams shared the title. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0512-china-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-12",
+    "effective": "1934-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0512-china-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: China 2-0 Philippines, Rizal Memorial Stadium, attendance 40,000. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0513-japan-v-dutch-east-indies-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-13",
+    "effective": "1934-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0513-japan-v-dutch-east-indies-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: Japan 1-7 Dutch East Indies (slug indonesia), Rizal Memorial Stadium; attendance not printed. The pages do not say whether this was the Dutch East Indies first international; not claimed. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0514-china-v-dutch-east-indies-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-14",
+    "effective": "1934-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0514-china-v-dutch-east-indies-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: China 2-0 Dutch East Indies (slug indonesia), Rizal Memorial Stadium, attendance 12,000. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0515-japan-v-philippines-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-15",
+    "effective": "1934-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0515-japan-v-philippines-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: Japan 4-3 Philippines, Rizal Memorial Stadium; attendance not printed. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0519-philippines-v-dutch-east-indies-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-19",
+    "effective": "1934-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "philippines",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0519-philippines-v-dutch-east-indies-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: Philippines 3-2 Dutch East Indies (slug indonesia), Rizal Memorial Stadium; attendance not printed. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-0520-china-v-japan-far-eastern-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-20",
+    "effective": "1934-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0520-china-v-japan-far-eastern-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1934_Far_Eastern_Championship_Games",
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: 1934 Far Eastern Championship Games, Manila: China 4-3 Japan, Rizal Memorial Stadium; attendance not printed. China won the 1934 event on these results. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-0902-japan-v-china-reorganized-government",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-09-02",
+    "effective": "1939-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0902-japan-v-china-reorganized-government",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: Japan 3-0 the Reorganized National Government of China (Wang Jingwei regime), Xinjing, Manchukuo, international friendly; attendance not listed. The page notes FIFA does not record the 1939 matches (puppet-state opponents). Scope names Japan only: the opponent has no country slug. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-0903-japan-v-manchukuo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-09-03",
+    "effective": "1939-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0903-japan-v-manchukuo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Japan_national_football_team_results_(1917%E2%80%931959)"
+    ],
+    "notes": "R-590: Japan 6-0 Manchukuo, Xinjing, Manchukuo, international friendly; attendance not listed. FIFA does not record the match (page note). Scope names Japan only: Manchukuo has no country slug. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-copa-newton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-copa-newton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton"
+    ],
+    "notes": "R-590: Copa de Honor Newton 1927, Argentina v Uruguay: score 1-0 at Montevideo, Parque Central; champion Argentina as printed; no day, attendance or scorer side printed (page tabulates year, score, city, venue, champion). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1928-copa-newton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-newton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton"
+    ],
+    "notes": "R-590: Copa de Honor Newton 1928, Argentina v Uruguay: score 1-0 at Avellaneda, Independiente; champion Argentina as printed; no day, attendance or scorer side printed (page tabulates year, score, city, venue, champion). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1929-copa-newton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-copa-newton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton"
+    ],
+    "notes": "R-590: Copa de Honor Newton 1929, Argentina v Uruguay: score 2-1 at Montevideo, Parque Central; champion Uruguay as printed; no day, attendance or scorer side printed (page tabulates year, score, city, venue, champion). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-copa-newton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-copa-newton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton"
+    ],
+    "notes": "R-590: Copa de Honor Newton 1930, Argentina v Uruguay: score 1-1 at Buenos Aires, San Lorenzo; champion Uruguay (page: as visiting team) as printed; no day, attendance or scorer side printed (page tabulates year, score, city, venue, champion). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-copa-newton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-copa-newton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton"
+    ],
+    "notes": "R-590: Copa de Honor Newton 1937, Argentina v Uruguay: score 3-0 at Montevideo, Centenario; champion Argentina as printed; no day, attendance or scorer side printed (page tabulates year, score, city, venue, champion). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-copa-lipton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-copa-lipton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Lipton"
+    ],
+    "notes": "R-590: Copa Lipton 1927, Argentina v Uruguay (editions 17 to 20 on the page): score 1-0 at Buenos Aires, Boca Juniors; champion Uruguay as printed; no day, attendance or opponent column printed beyond the competition being between the two national teams. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1928-copa-lipton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-lipton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Lipton"
+    ],
+    "notes": "R-590: Copa Lipton 1928, Argentina v Uruguay (editions 17 to 20 on the page): score 2-2 at Montevideo, Parque Central; champion Argentina (page: took the trophy as the visiting team) as printed; no day, attendance or opponent column printed beyond the competition being between the two national teams. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1929-copa-lipton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-copa-lipton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Lipton"
+    ],
+    "notes": "R-590: Copa Lipton 1929, Argentina v Uruguay (editions 17 to 20 on the page): score 0-0 at Buenos Aires, San Lorenzo; champion Uruguay (page: visiting team) as printed; no day, attendance or opponent column printed beyond the competition being between the two national teams. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-copa-lipton-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-copa-lipton-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Lipton"
+    ],
+    "notes": "R-590: Copa Lipton 1937, Argentina v Uruguay (editions 17 to 20 on the page): score 5-1 at Buenos Aires, Independiente; champion Argentina as printed; no day, attendance or opponent column printed beyond the competition being between the two national teams. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-copa-aldao-san-lorenzo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-copa-aldao-san-lorenzo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1927: San Lorenzo won against Rampla Juniors, score 1-0 (listed as the 1st-leg column; no second leg listed) at Parque Central; no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1928-copa-aldao-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-aldao-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1928: Penarol won against Huracan, score 3-0 (listed as the 1st-leg column; no second leg listed) at River Plate stadium (Alvear y Tagle); no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1936-copa-aldao-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-31",
+    "effective": "1936-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-copa-aldao-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1936: River Plate won against Penarol, score 5-1 (listed as the 1st-leg column; no second leg listed) at Centenario; no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-copa-aldao-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-copa-aldao-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1937: River Plate won against Penarol, score 5-2 (listed as the 1st-leg column; no second leg listed) at San Lorenzo (Gasometro); no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1938-copa-aldao-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-12-31",
+    "effective": "1938-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-copa-aldao-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1938: Independiente won against Penarol, score 3-1 (listed as the 1st-leg column; no second leg listed) at Centenario; no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-copa-aldao-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-12-31",
+    "effective": "1939-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-copa-aldao-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Aldao"
+    ],
+    "notes": "R-590: Copa Aldao 1939: Independiente won against Nacional, score 5-0 (listed as the 1st-leg column; no second leg listed) at San Lorenzo (Gasometro); no day or attendance printed. Page notes 1923 not held (an unofficial San Lorenzo v Wanderers match replaced it). Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1926-mexico-campeonato-de-primera-fuerza-champions-1925-26",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-30",
+    "effective": "1926-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-mexico-campeonato-de-primera-fuerza-champions-1925-26",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Campeonato de Primera Fuerza 1925-26: champion America, runner-up CF Asturias, deciding score 1-0 (tiebreak). The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-mexico-campeonato-de-primera-fuerza-champions-1926-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-06-30",
+    "effective": "1927-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-mexico-campeonato-de-primera-fuerza-champions-1926-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Campeonato de Primera Fuerza 1926-27: champion America, runner-up Real Espana, deciding score round-robin. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1928-mexico-campeonato-de-primera-fuerza-champions-1927-28",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-30",
+    "effective": "1928-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-mexico-campeonato-de-primera-fuerza-champions-1927-28",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Campeonato de Primera Fuerza 1927-28: champion America, runner-up CF Asturias, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1929-mexico-campeonato-de-primera-fuerza-champions-1928-29",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-06-30",
+    "effective": "1929-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-mexico-campeonato-de-primera-fuerza-champions-1928-29",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Campeonato de Primera Fuerza 1928-29: champion Marte, runner-up Real Club Espana, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-mexico-campeonato-de-primera-fuerza-champions-1929-30",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-06-30",
+    "effective": "1930-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-mexico-campeonato-de-primera-fuerza-champions-1929-30",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Campeonato de Primera Fuerza 1929-30: champion Real Club Espana, runner-up America, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1932-mexico-liga-mayor-champions-1931-32",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-06-30",
+    "effective": "1932-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-mexico-liga-mayor-champions-1931-32",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1931-32: champion Atlante, runner-up Necaxa, deciding score 1-0 (tiebreak). The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1933-mexico-liga-mayor-champions-1932-33",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-30",
+    "effective": "1933-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-mexico-liga-mayor-champions-1932-33",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1932-33: champion Necaxa, runner-up Atlante, deciding score round-robin. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-mexico-liga-mayor-champions-1933-34",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-30",
+    "effective": "1934-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-mexico-liga-mayor-champions-1933-34",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1933-34: champion Real Club Espana, runner-up CF Asturias, deciding score 2-1 (tiebreak). The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1935-mexico-liga-mayor-champions-1934-35",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-30",
+    "effective": "1935-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-mexico-liga-mayor-champions-1934-35",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1934-35: champion Necaxa, runner-up America, deciding score round-robin. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1936-mexico-liga-mayor-champions-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-06-30",
+    "effective": "1936-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-mexico-liga-mayor-champions-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1935-36: champion Real Club Espana, runner-up America, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-mexico-liga-mayor-champions-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-30",
+    "effective": "1937-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-mexico-liga-mayor-champions-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1936-37: champion Necaxa, runner-up Atlante, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1938-mexico-liga-mayor-champions-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-30",
+    "effective": "1938-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-mexico-liga-mayor-champions-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1937-38: champion Necaxa, runner-up CF Asturias, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-mexico-liga-mayor-champions-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-30",
+    "effective": "1939-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-mexico-liga-mayor-champions-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1938-39: champion CF Asturias, runner-up CD Euzkadi, deciding score score not printed. The page prints seasons only, no dates, so the event date is the season-end marker (season certainty). Amateur era before the 1943 professional Primera Division. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1931-mexico-liga-mayor-1930-31-cancelled",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-06-30",
+    "effective": "1931-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-mexico-liga-mayor-1930-31-cancelled",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-590: Mexico Liga Mayor 1930-31: the season was cancelled (page: \"The season was canceled\"); no champion. Season-end marker date, season certainty. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1925-ifa-shield-final-2nd-battalion-royal-scots-fusiliers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-ifa-shield-final-2nd-battalion-royal-scots-fusiliers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1925 final: 2nd Battalion Royal Scots Fusiliers beat Cheshire Regiment, score(s) 5-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1929-ifa-shield-final-2nd-battalion-royal-ulster-rifles",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-ifa-shield-final-2nd-battalion-royal-ulster-rifles",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1929 final: 2nd Battalion Royal Ulster Rifles beat Rangoon Customs, score(s) 2-0 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1930-ifa-shield-final-seaforth-highlanders",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-ifa-shield-final-seaforth-highlanders",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1930 final: Seaforth Highlanders beat Royal Regiment, score(s) 3-0 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1931-ifa-shield-final-highland-light-infantry",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-12-31",
+    "effective": "1931-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-ifa-shield-final-highland-light-infantry",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1931 final: Highland Light Infantry beat Durham Light Infantry, score(s) 1-1 then 2-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1932-ifa-shield-final-2nd-battalion-essex-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-31",
+    "effective": "1932-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-ifa-shield-final-2nd-battalion-essex-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1932 final: 2nd Battalion Essex Regiment beat Seaforth Highlanders, score(s) 2-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1933-ifa-shield-final-duke-of-cornwall-s-light-infantry",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-31",
+    "effective": "1933-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-ifa-shield-final-duke-of-cornwall-s-light-infantry",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1933 final: Duke of Cornwall's Light Infantry beat King's Royal Rifles, score(s) 2-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1935-ifa-shield-final-east-yorkshire-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-ifa-shield-final-east-yorkshire-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1935 final: East Yorkshire Regiment beat Royal Regiment, score(s) 1-0 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1936-ifa-shield-final-mohammedan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-31",
+    "effective": "1936-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-ifa-shield-final-mohammedan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1936 final: Mohammedan beat Calcutta, score(s) 0-0, 0-0, 2-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-ifa-shield-final-6th-fire-brigade",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-ifa-shield-final-6th-fire-brigade",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1937 final: 6th Fire Brigade beat Police, score(s) 4-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1938-ifa-shield-final-east-yorkshire-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-12-31",
+    "effective": "1938-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-ifa-shield-final-east-yorkshire-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1938 final: East Yorkshire Regiment beat Mohammedan, score(s) 1-1, 1-1, 2-0 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1939-ifa-shield-final-police",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-12-31",
+    "effective": "1939-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-ifa-shield-final-police",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-590: IFA Shield (Calcutta) 1939 final: Police beat Calcutta Customs, score(s) 2-1 as printed; date and venue not printed. Page: 1926 winner Sherwood Foresters (runner-up not printed), 1927 and 1928 rows incomplete, 1934 tournament declared void: not staged beyond this note. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1925-durand-cup-final-sherwood-foresters",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-durand-cup-final-sherwood-foresters",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1925 final: Sherwood Foresters beat Worcestershire Regiment, score(s) 3-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1926-durand-cup-final-durham-light-infantry",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-durand-cup-final-durham-light-infantry",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1926 final: Durham Light Infantry beat Sherwood Foresters, score(s) 1-0 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1927-durand-cup-final-york-and-lancaster-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-durand-cup-final-york-and-lancaster-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1927 final: York and Lancaster Regiment beat Eastern Railway, score(s) 2-0 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1928-durand-cup-final-sherwood-foresters",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-durand-cup-final-sherwood-foresters",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1928 final: Sherwood Foresters beat York and Lancaster Regiment, score(s) 4-2 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1929-durand-cup-final-york-and-lancaster-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-durand-cup-final-york-and-lancaster-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1929 final: York and Lancaster Regiment beat East Yorkshire Regiment, score(s) 3-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1931-durand-cup-final-devonshire-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-12-31",
+    "effective": "1931-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-durand-cup-final-devonshire-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1931 final: Devonshire Regiment beat Border Regiment, score(s) 0-0 a.e.t. then 3-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1932-durand-cup-final-king-s-shropshire-light-infantry",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-31",
+    "effective": "1932-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-durand-cup-final-king-s-shropshire-light-infantry",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1932 final: King's Shropshire Light Infantry beat Devonshire Regiment, score(s) 2-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1934-durand-cup-final-royal-corps-of-signals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-durand-cup-final-royal-corps-of-signals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1934 final: Royal Corps of Signals beat Argyll and Sutherland Highlanders, score(s) 3-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1935-durand-cup-final-border-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-durand-cup-final-border-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1935 final: Border Regiment beat Royal Norfolk Regiment, score(s) 1-0 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1936-durand-cup-final-argyll-and-sutherland-highlanders",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-31",
+    "effective": "1936-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-durand-cup-final-argyll-and-sutherland-highlanders",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1936 final: Argyll and Sutherland Highlanders beat Green Howards, score(s) 2-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1937-durand-cup-final-border-regiment",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-31",
+    "effective": "1937-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-durand-cup-final-border-regiment",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1937 final: Border Regiment beat Royal Scots, score(s) 3-1 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
+  },
+  {
+    "id": "press-1938-durand-cup-final-south-wales-borderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-12-31",
+    "effective": "1938-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-durand-cup-final-south-wales-borderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-590: Durand Cup 1938 final: South Wales Borderers beat Northwestern Railway Loco SC (Lahore), score(s) 1-0 as printed; date and venue not printed. Page rows for 1930 and 1933 print no winner name, and no 1939 final (not held, war): not staged. Page read by a small summarising model, so unverified. No scorers or line-ups read. No club or people records linked."
   }
 ]
