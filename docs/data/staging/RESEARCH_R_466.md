@@ -35,3 +35,8 @@ Worked: en.wikipedia.org FA Cup final pages 1889-93, Scottish Cup final pages 18
 1. NI football blogs / Belfast newspapers on free archives for Irish Cup finals XIs (Linfield 1891-93, Cliftonville, Distillery).
 2. Welsh Cup 1889-93 XIs (Bangor, Chirk, Wrexham, Westminster Rovers, Shrewsbury) from club history sites.
 3. FA Cup semi-final XIs and Scottish Cup semi-finals from londonhearts match pages (Hearts ties).
+
+## Fold (R-466, 2026-12-03)
+- `incoming/R-466/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/cup_final_lineups_1888-93.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

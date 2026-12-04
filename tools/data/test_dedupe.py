@@ -45,6 +45,23 @@ def test_later_batch_references_to_a_merged_id_are_repointed(tmp_path):
     assert get(tmp_path, "seasons/1895-96/squads.json")[0]["players"] == ["a-1870", "b"]
 
 
+def test_squad_moves_are_repointed_on_merge_and_later(tmp_path):
+    """R-465: a merge must rewrite `moves[].person`, not only `players` (else the validator sees an unknown person)."""
+    put(tmp_path, "people.json", [{"id": "a-1870"}, {"id": "a-1865"}])
+    put(tmp_path, "seasons/1895-96/squads.json",
+        [{"club": "x", "players": ["a-1865"], "moves": [{"person": "a-1865", "from": "y", "to": "x"}]}])
+    put(tmp_path, "seasons/1896-97/squads.json",
+        [{"club": "z", "players": ["b"], "moves": [{"person": "a-1865", "from": "x", "to": "z"}]}])
+    put(tmp_path, "proposed/dedupe.json", [{"keep": "a-1870", "drop": "a-1865", "confidence": "certain"}])
+    ad.apply(tmp_path)
+    assert get(tmp_path, "seasons/1895-96/squads.json")[0]["moves"][0]["person"] == "a-1870"
+    assert get(tmp_path, "seasons/1896-97/squads.json")[0]["moves"][0]["person"] == "a-1870"
+    put(tmp_path, "seasons/1897-98/squads.json",
+        [{"club": "z", "players": [], "moves": [{"person": "a-1865", "from": "z", "to": "w"}]}])
+    ad.apply(tmp_path)  # an already-applied merge repoints later batches' moves too
+    assert get(tmp_path, "seasons/1897-98/squads.json")[0]["moves"][0]["person"] == "a-1870"
+
+
 def test_merge_chains_resolve_to_the_surviving_id(tmp_path):
     put(tmp_path, "people.json", [{"id": "c"}, {"id": "b"}, {"id": "a"}])
     put(tmp_path, "seasons/1895-96/squads.json", [{"club": "x", "players": ["a", "z"]}])
