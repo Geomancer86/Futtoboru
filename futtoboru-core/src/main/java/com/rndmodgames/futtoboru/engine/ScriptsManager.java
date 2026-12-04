@@ -687,6 +687,25 @@ public class ScriptsManager {
         if (!cup.getEditions().contains(edition)) {
             cup.getEditions().add(edition);
         }
+        // FIX-CUPBOT: League clubs left out of the data list (out in the real qualifying rounds) play one qualifying
+        // round instead of copying that real result into this season (D17); the player's club hears how it is in
+        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry startEntry = fromData && edition.getExemptClubsIds().isEmpty()
+                ? com.rndmodgames.futtoboru.engine.cup.CupEntry.startSeason(currentGame,
+                        edition.getParticipantClubsIds(),
+                        Futtoboru.randomOf(gameInstance).fork("cup-entry:" + edition.getId()))
+                : null;
+        if (startEntry != null) {
+            edition.setParticipantClubsIds(new ArrayList<>(startEntry.entrants()));
+            edition.setParticipantClubs(startEntry.entrants().size());
+            edition.setExemptClubsIds(new ArrayList<>(startEntry.exempt()));
+            edition.setQualifyingRounds(startEntry.qualifyingRounds());
+            Log.info(Log.ENGINE_SCRIPTS, edition.getName() + ": " + startEntry.places()
+                    + " League clubs enter a qualifying round, " + startEntry.exempt().size() + " exempt");
+            if (gameInstance != null && gameInstance.getGameEngine() != null
+                    && gameInstance.getGameEngine().getAuthorityManager() != null) {
+                gameInstance.getGameEngine().getAuthorityManager().cupEntryLetter(cup, edition, startEntry);
+            }
+        }
 
         Log.info(Log.ENGINE_SCRIPTS, (fromData ? "Opened the data cup edition: " : "Created cup edition: ")
                 + edition.getName() + " with " + participantIds.size + " teams");
@@ -780,8 +799,10 @@ public class ScriptsManager {
             }
             for (Competition comp : DatabaseLoader.getInstance().getCompetitions()) {
                 if (competitionId.equals(comp.getId())) {
-                    competitions.add(comp);
-                    return comp;
+                    // FIX-CUPSHARE: the game's own copy; the loaded data stays as loaded
+                    Competition copy = comp.copyForGame();
+                    competitions.add(copy);
+                    return copy;
                 }
             }
         }

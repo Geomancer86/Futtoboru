@@ -30,8 +30,49 @@ public class DisciplineCase implements Serializable {
     private LocalDateTime answeredOn;
     /** The last day the letter waits for an answer; after it the apology is taken as accepted. */
     private LocalDateTime replyBy;
+    /** DIS-03: what the committee decided on a third offence in the season: {@code suspend}, {@code list} or {@code release}. */
+    private String decision;
+    /** DIS-03: the man's offences this football year, this one included. */
+    private Integer nth;
+
+    /** VH-5a: a drink case that asks for a choice (pledge / fine / retreat / release), not the three answers. */
+    private Boolean drinkChoice;
+    /** VH-5a: a pledged man broke his pledge. */
+    private Boolean relapse;
+
+    public boolean isDrinkChoice() {
+        return Boolean.TRUE.equals(drinkChoice);
+    }
+
+    public void setDrinkChoice(Boolean drinkChoice) {
+        this.drinkChoice = drinkChoice;
+    }
+
+    public boolean isRelapse() {
+        return Boolean.TRUE.equals(relapse);
+    }
+
+    public void setRelapse(Boolean relapse) {
+        this.relapse = relapse;
+    }
 
     public DisciplineCase() {
+    }
+
+    public String getDecision() {
+        return decision;
+    }
+
+    public void setDecision(String decision) {
+        this.decision = decision;
+    }
+
+    public int getNth() {
+        return nth != null ? nth : 1;
+    }
+
+    public void setNth(Integer nth) {
+        this.nth = nth;
     }
 
     public Long getId() {

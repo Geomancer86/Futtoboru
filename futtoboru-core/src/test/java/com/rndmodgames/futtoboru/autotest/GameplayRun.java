@@ -218,8 +218,12 @@ public final class GameplayRun {
         }
         endOfRun();
         millis = System.currentTimeMillis() - start;
-        check(millis / Math.max(1, days) <= plan.msPerDayBudget, "mean " + millis / Math.max(1, days)
-                + " ms a day, budget " + plan.msPerDayBudget);
+        // D55 Q-8 (producer, 2026-12-03): speed is information, never a gate; a loaded machine ran clean develop at
+        // ~300 ms a day against the 250 budget. The run reports its pace; only invariants fail it.
+        long perDay = millis / Math.max(1, days);
+        if (perDay > plan.msPerDayBudget) {
+            System.out.println("AUTOTEST pace (info, D55): mean " + perDay + " ms a day, reference " + plan.msPerDayBudget);
+        }
     }
 
     void check(boolean ok, String what) {

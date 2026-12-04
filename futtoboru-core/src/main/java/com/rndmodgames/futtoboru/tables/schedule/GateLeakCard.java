@@ -36,8 +36,6 @@ final class GateLeakCard {
         com.rndmodgames.futtoboru.ui.FillerMark.source(why, com.rndmodgames.futtoboru.system.data.Provenance.GUESS,
                 java.util.List.of());
         card.add(why).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
-        VisTable line = new VisTable();
-        line.defaults().left();
         String changeWhy = GateLeakage.changeWhyNot(club, save.getGameDate());
         VisTextButton change = new VisTextButton(LanguageModLoader.format("gatemen_change",
                 Money.format(Shortlists.pounds(GateLeakage.CHANGE_PENCE))));
@@ -65,9 +63,9 @@ final class GateLeakCard {
                 }
             }
         });
-        line.add(change).padRight(UiTheme.space("xs"));
-        line.add(watch);
-        card.add(line).left().padBottom(UiTheme.space("xs")).row();
+        // UI-SCHED: the two gate choices stack, one per row; side by side they forced the card past the panel edge
+        card.add(change).left().padBottom(UiTheme.space("xs")).row();
+        card.add(watch).left().padBottom(UiTheme.space("xs")).row();
         if (changeWhy != null) {
             card.add(small(LanguageModLoader.getValue(changeWhy), "text.muted")).growX()
                     .minWidth(UiTheme.space("none")).row();

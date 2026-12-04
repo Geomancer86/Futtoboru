@@ -156,6 +156,11 @@ public final class MatchPreviewData {
                     || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null) {
                 continue;
             }
+            // FIX-CLUBMSG (A-01): a drawn tie of a later round, listed by every entrant, is not our match unless we
+            // play in it; otherwise the preview would show another club's fixture as the manager's "next match".
+            if (!m.getHomeClubId().equals(club.getId()) && !m.getAwayClubId().equals(club.getId())) {
+                continue;
+            }
             if (!m.getMatchDateTime().toLocalDate().isAfter(today)) {
                 return m;
             }

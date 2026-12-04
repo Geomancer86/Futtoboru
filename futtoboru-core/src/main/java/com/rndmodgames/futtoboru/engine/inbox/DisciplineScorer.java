@@ -47,8 +47,11 @@ final class DisciplineScorer implements InboxDelegate.OptionScorer {
 
     @Override
     public boolean handles(SaveGame game, Message letter) {
-        return game != null && letter != null && DisciplineCases.MSG_CASE.equals(letter.getMessageType())
-                && DisciplineCases.ofLetter(game, letter) != null;
+        if (game == null || letter == null || !DisciplineCases.MSG_CASE.equals(letter.getMessageType())) {
+            return false;
+        }
+        DisciplineCase c = DisciplineCases.ofLetter(game, letter);
+        return c != null && !c.isDrinkChoice(); // VH-5a: the drink choice (pledge / retreat / release) stays the secretary's
     }
 
     @Override

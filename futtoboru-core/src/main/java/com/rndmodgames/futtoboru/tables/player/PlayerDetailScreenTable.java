@@ -154,6 +154,9 @@ public class PlayerDetailScreenTable extends VisTable {
                     shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
                     com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, shown, futtoboru.random()),
                     () -> updateDynamicComponents(shown))).left().pad(UiTheme.space("xs"));
+            // WHYNOT (2026-12-03 playtest): say quickly whether the club may sign him, and if not why (read-only)
+            contentTable.row();
+            contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
             return;
         }
 
@@ -175,6 +178,31 @@ public class PlayerDetailScreenTable extends VisTable {
     /** U-20: a section's table in a card, added to the current target */
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> place(VisTable section) {
         return target.add(Cards.wrap(section)).left().top().growX().pad(UiTheme.space("xs"));
+    }
+
+    /** WHYNOT (2026-12-03 playtest): a card saying whether the player's own club may sign this man, and if not why. */
+    private VisTable signingWhyNotCard(com.rndmodgames.futtoboru.system.SaveGame save, Player man) {
+        VisTable card = new VisTable(true);
+        com.rndmodgames.futtoboru.data.Club mine = save.getCurrentClub();
+        java.time.LocalDate day = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        VisLabel line;
+        String why = mine == null || day == null
+                || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, mine) ? null
+                : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNot(save, mine, man, day);
+        if (why != null) {
+            line = new VisLabel(LanguageModLoader.getValue(why));
+            line.setColor(UiTheme.color("state.negative"));
+        } else {
+            String era = day == null ? null
+                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(day);
+            line = new VisLabel(era != null ? LanguageModLoader.getValue(era)
+                    : LanguageModLoader.getValue("signing_why_may_offer"));
+            line.setColor(UiTheme.color("text.secondary"));
+        }
+        line.setWrap(true);
+        line.setName("whynot-offer");
+        card.add(line).left().top().width(UiTheme.size("col.wide"));
+        return Cards.wrap(card);
     }
 
     /**
@@ -256,6 +284,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(spirits),
                 com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
+        addMakeupRows(infoTable);
         addWordRows(infoTable);
 
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
@@ -495,6 +524,28 @@ public class PlayerDetailScreenTable extends VisTable {
      * a few matches. Each asks first (nothing changes until yes); one word a week; his promises are listed under it
      * (the minute book).
      */
+    /** VH-3a: the words the club's judges hold on his constitution and temper (never a number; unknown until seen enough). */
+    private void addMakeupRows(VisTable infoTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        boolean known = com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown.known(save, currentPlayer);
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_constitution"))).left().width(UiTheme.size("col.label"));
+        if (known) {
+            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.injuries.Constitution.wordKey(currentPlayer)),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(
+                            com.rndmodgames.futtoboru.engine.injuries.Constitution.stars(currentPlayer)),
+                    null, false)).left();
+        } else {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        }
+        infoTable.row();
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_temper"))).left().width(UiTheme.size("col.label"));
+        infoTable.add(known ? new VisLabel(LanguageModLoader.getValue(
+                com.rndmodgames.futtoboru.engine.discipline.Temperament.wordKey(currentPlayer)))
+                : Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        infoTable.row();
+    }
+
     private void addWordRows(VisTable infoTable) {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;

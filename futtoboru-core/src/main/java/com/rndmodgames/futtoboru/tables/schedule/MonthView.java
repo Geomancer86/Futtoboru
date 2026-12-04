@@ -15,14 +15,18 @@ import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.schedule.FixtureTags;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.Postponements;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.FixtureTagBadge;
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
@@ -60,6 +64,39 @@ final class MonthView {
         today.setDisabled(month.equals(thisMonth));
         bar.add(today).right();
         return bar;
+    }
+
+    /**
+     * The two-column calendar page the Schedule and the Calendar screens are both built from, so the layout lives in
+     * one place (PT-D03/PT-D04): the month navigation, grid, colour legend and a hint on the left; {@code right} (the
+     * upcoming-fixtures card, and on the Schedule screen the arrange-a-friendly form and the gate cards) in a column of
+     * {@code schedule.form.w} on the right; the whole in one vertical scroll (no nested pane, so the wheel never goes
+     * diagonal, PT-E03).
+     *
+     * @param selected the picked day (marked), or null
+     * @param hintKey  the bundle key of the muted hint under the legend
+     * @param onMonth  a change of the shown month (previous / next / Today)
+     * @param onDay    a click on a day (null: days are not clickable)
+     * @param onMatch  a click on a fixture (null: the click goes to the day)
+     * @param right    the right-hand column (its own width is set here)
+     */
+    static VisScrollPane page(List<CalendarData.Cell> cells, YearMonth month, YearMonth thisMonth, LocalDate selected,
+            ShellSkin skin, String hintKey, Consumer<YearMonth> onMonth, Consumer<LocalDate> onDay,
+            Consumer<Match> onMatch, VisTable right) {
+        VisTable left = new VisTable();
+        left.top();
+        left.add(navigation(month, thisMonth, onMonth)).growX().padBottom(UiTheme.space("sm")).row();
+        left.add(grid(cells, selected, skin, onDay, onMatch)).growX().row();
+        left.add(legend()).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+        VisLabel hint = new VisLabel(text(hintKey), UiTheme.style("label.small"));
+        hint.setColor(UiTheme.color("text.muted"));
+        left.add(hint).left().padTop(UiTheme.space("xs")).row();
+
+        VisTable page = new VisTable();
+        page.top();
+        page.add(left).top().grow().minWidth(UiTheme.space("none"));
+        page.add(right).top().width(UiTheme.size("schedule.form.w")).padLeft(UiTheme.space("md"));
+        return UiScroll.vertical(page);
     }
 
     /**
@@ -142,13 +179,22 @@ final class MonthView {
     /** a strip in the entry's colour and its short text ("H Bury", "A Wolves 2-1", "Training week away") */
     private static VisTable entryLine(CalendarData.Entry entry, Consumer<Match> onMatch) {
         VisTable line = new VisTable();
-        line.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+        line.left();
+        VisTable top = new VisTable();
+        top.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
         VisLabel label = new VisLabel(shortText(entry), UiTheme.style("label.small"));
         label.setWrap(true);
         label.setAlignment(Align.left);
         label.setColor(lineColor(entry));
-        line.add(label).growX().minWidth(UiTheme.space("none"));
+        top.add(label).growX().minWidth(UiTheme.space("none"));
+        line.add(top).growX().minWidth(UiTheme.space("none")).row();
+        // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, indented past the colour strip
+        List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
+        if (!tags.isEmpty()) {
+            line.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none"))
+                    .padLeft(UiTheme.size("calendar.strip.w") + UiTheme.space("xs"));
+        }
         UiTooltips.tipText(line, longText(entry));
         if (entry.match() != null && onMatch != null) {
             line.setTouchable(Touchable.enabled);
@@ -179,10 +225,8 @@ final class MonthView {
         case REPLY_DUE:
             return FriendlyArranger.fill(text("calendar_deadline_reply"), entry.opponent() != null ? entry.opponent() : "");
         default:
+            // SCHED-TAGS: the derby/cup mark is a themed badge now (FixtureTagBadge), not inline text here
             String line = FriendlyArranger.fill(text("calendar_chip"), side(entry), opponent(entry));
-            if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(entry.match())) {
-                line += " " + text("calendar_derby_mark");
-            }
             return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
                     : line;
         }
@@ -270,24 +314,32 @@ final class MonthView {
         return UiTheme.color(entry.match() != null ? "text.primary" : CalendarData.colorToken(entry.kind()));
     }
 
-    /** the colours of the grid, one swatch and word each, in one wrapping row */
+    /** how many swatch-and-word pairs the legend puts on a row before it wraps (so it never runs off the panel) */
+    private static final int LEGEND_PER_ROW = 4;
+
+    /**
+     * The colours of the grid, one swatch and word each. The pairs wrap onto further rows after {@link #LEGEND_PER_ROW}
+     * so the legend fits the panel at 1280x720 instead of running off the side (it used to be one ever-widening row,
+     * clipped by the screen's vertical scroll).
+     */
     static VisTable legend() {
         VisTable legend = new VisTable();
+        legend.top().left();
         String[][] items = { { "category.league", "calendar_legend_league" },
                 { "category.cup", "calendar_legend_fa_cup" }, { "category.recruitment", "calendar_legend_county" },
                 { "text.secondary", "calendar_legend_friendly" }, { "state.warning", "calendar_legend_training" },
                 { "category.authority", "calendar_legend_letter" },
-                { "state.critical", "calendar_deadline_legend" } };
-        for (String[] item : items) {
-            legend.add(strip(item[0])).size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
-            VisLabel word = new VisLabel(text(item[1]), UiTheme.style("label.small"));
+                { "state.critical", "calendar_deadline_legend" }, { "table.row.own", "calendar_legend_matchday" } };
+        for (int i = 0; i < items.length; i++) {
+            if (i > 0 && i % LEGEND_PER_ROW == 0) {
+                legend.row();
+            }
+            legend.add(new Image(fill(items[i][0]))).size(UiTheme.size("preview.swatch"))
+                    .padRight(UiTheme.space("xs")).padTop(UiTheme.space("xxs"));
+            VisLabel word = new VisLabel(text(items[i][1]), UiTheme.style("label.small"));
             word.setColor(UiTheme.color("text.secondary"));
-            legend.add(word).left().padRight(UiTheme.space("md"));
+            legend.add(word).left().padRight(UiTheme.space("md")).padTop(UiTheme.space("xxs"));
         }
-        legend.add(new Image(fill("table.row.own"))).size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
-        VisLabel own = new VisLabel(text("calendar_legend_matchday"), UiTheme.style("label.small"));
-        own.setColor(UiTheme.color("text.secondary"));
-        legend.add(own).left();
         return legend;
     }
 
@@ -337,6 +389,11 @@ final class MonthView {
             who.setEllipsis(true);
             who.setColor(lineColor(entry));
             lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+            // SCHED-TAGS: the big-match marks (Derby, Cup) on the upcoming-fixtures card
+            List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
+            if (!tags.isEmpty()) {
+                lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
+            }
             String where = neutralGround(entry.match(), save);
             VisLabel state = new VisLabel(where != null ? where : stateText(entry.match()),
                     UiTheme.style("label.small"));

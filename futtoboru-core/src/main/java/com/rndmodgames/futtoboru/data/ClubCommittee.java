@@ -45,6 +45,10 @@ public class ClubCommittee implements Serializable {
     private String standing;
     /** The weekly wage the secretary may agree without a vote, in pence (R-02 band maximum for the standing). */
     private Integer wageBandPence;
+    /** DIS-03: the posted scale of fines ({@code soft}, {@code fair}, {@code strict}); null = by the committee's character. */
+    private String ruleScale;
+    /** DIS-03: the day the scale was last changed by a motion (the men settle to a rule after a month). */
+    private LocalDateTime ruleChangedOn;
 
     /** 0..100. */
     private Integer confidence;
@@ -84,6 +88,9 @@ public class ClubCommittee implements Serializable {
 
     /** GRD-03a: who owns the ground and on what terms, null until made on a game day (optional in saves). */
     private GroundLease groundLease;
+
+    /** GRD-03b: the limited company, null for a members' club (optional in saves). */
+    private LimitedCompany company;
 
     /** GRD-02: the gatemen's honesty 0..100, null until first drawn (optional in saves). */
     private Integer gatemenHonesty;
@@ -176,6 +183,22 @@ public class ClubCommittee implements Serializable {
 
     public void setWageBandPence(Integer wageBandPence) {
         this.wageBandPence = wageBandPence;
+    }
+
+    public String getRuleScale() {
+        return ruleScale;
+    }
+
+    public void setRuleScale(String ruleScale) {
+        this.ruleScale = ruleScale;
+    }
+
+    public LocalDateTime getRuleChangedOn() {
+        return ruleChangedOn;
+    }
+
+    public void setRuleChangedOn(LocalDateTime ruleChangedOn) {
+        this.ruleChangedOn = ruleChangedOn;
     }
 
     public int getConfidence() {
@@ -352,6 +375,14 @@ public class ClubCommittee implements Serializable {
 
     public void setGroundLease(GroundLease groundLease) {
         this.groundLease = groundLease;
+    }
+
+    public LimitedCompany getCompany() {
+        return company;
+    }
+
+    public void setCompany(LimitedCompany company) {
+        this.company = company;
     }
 
     public GroundLoan getGroundLoan() {

@@ -5,16 +5,12 @@ import java.time.LocalDateTime;
 import java.time.YearMonth;
 
 import com.badlogic.gdx.Game;
-import com.kotcrab.vis.ui.widget.VisLabel;
-import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
-import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * The Schedule screen (U-08, U-21 PT-D03): the club's month on the left ({@link MonthView}: fixtures with the
@@ -63,19 +59,6 @@ public class ScheduleScreenTable extends VisTable {
         if (month == null) {
             month = thisMonth;
         }
-        VisTable left = new VisTable();
-        left.top();
-        left.add(MonthView.navigation(month, thisMonth, m -> {
-            month = m;
-            rebuild();
-        })).growX().padBottom(UiTheme.space("sm")).row();
-        left.add(MonthView.grid(CalendarData.forGame(save, month), selectedDate, skin, this::pick, null)).growX()
-                .row();
-        left.add(MonthView.legend()).left().padTop(UiTheme.space("sm")).row();
-        VisLabel hint = new VisLabel(LanguageModLoader.getValue("calendar_pick_hint"), UiTheme.style("label.small"));
-        hint.setColor(UiTheme.color("text.muted"));
-        left.add(hint).left().padTop(UiTheme.space("xs")).row();
-
         VisTable right = new VisTable();
         right.top();
         right.add(MonthView.upcomingCard(save, skin, m -> {
@@ -91,12 +74,13 @@ public class ScheduleScreenTable extends VisTable {
         right.add(GateLeakCard.build(save, currentClub, skin, Futtoboru.randomOf(game), this::rebuild)).growX()
                 .padTop(UiTheme.space("md")).row(); // GRD-02
 
-        VisTable page = new VisTable();
-        page.top();
-        page.add(left).top().grow().minWidth(UiTheme.space("none"));
-        page.add(right).top().width(UiTheme.size("schedule.form.w")).padLeft(UiTheme.space("md"));
-        VisScrollPane scroll = UiScroll.vertical(page);
-        add(scroll).grow();
+        // U-08/PT-D03: the Schedule and the Calendar share one maintained layout (MonthView.page); the day click here
+        // picks a date for the arrange-a-friendly form (no onMatch, so the day takes the click).
+        add(MonthView.page(CalendarData.forGame(save, month), month, thisMonth, selectedDate, skin, "calendar_pick_hint",
+                m -> {
+                    month = m;
+                    rebuild();
+                }, this::pick, null, right)).grow();
     }
 
     /** a click on a day: the friendly form takes it */

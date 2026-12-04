@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.DelegationPolicy;
 import com.rndmodgames.futtoboru.data.FixtureOffer;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
@@ -462,10 +463,14 @@ public class FriendlyArranger {
             return fixed;
         }
         Club player = g.getCurrentClub();
+        // DELEG-EXT (playtest 2026-12-03): when the player hands friendlies to the committee, his club seeks a friendly
+        // into its fixture gaps on the same path the AI clubs do (settled at once, no inbox), instead of being invited
+        boolean playerDelegates = player != null && friendliesDelegated(g, player);
         RandomSource random = Futtoboru.randomOf(app).fork("ai-friendlies:" + day);
         List<Club> seekers = new ArrayList<>();
         for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
-            if (club.getId() == null || (player != null && club.getId().equals(player.getId()))
+            if (club.getId() == null
+                    || (player != null && club.getId().equals(player.getId()) && !playerDelegates)
                     || club.getStadium() == null || club.getStadium().getCapacity() == null
                     || club.getPlayers() == null || club.getPlayers().size() < 11
                     || hasMatchOn(club, day, null) || hasProposalOn(club, day)) {
@@ -478,7 +483,11 @@ public class FriendlyArranger {
             }
         }
         java.util.Collections.shuffle(seekers, random.asRandom());
-        invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
+        if (!playerDelegates) {
+            invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
+        } else {
+            arrangeByMotive(g, player, seekers, day, fixed);
+        }
         while (seekers.size() >= 2) {
             Club own = seekers.remove(0);
             int pick = 0;
@@ -518,6 +527,43 @@ public class FriendlyArranger {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " AI friendlies fixed for " + day);
         }
         return fixed;
+    }
+
+    /**
+     * FRIENDLY-MOTIVE: when the player has handed his friendlies to the committee and set a motive, it picks his
+     * opponent from the day's seekers to best serve that aim ({@link FriendlyMotive}) instead of the generic pairing,
+     * and writes a one-line reason naming the motive on the fixture. The player and the chosen opponent leave the
+     * seekers so the AI clubs pair among the rest. Nothing happens when no motive is set (default arranging) or the
+     * player is not seeking a friendly that day. A dedicated stream ({@code friendly-motive:<day>}) draws the ground, so
+     * the AI pairings that follow are unchanged. On the same offer path as any club (D31): send, counter, settle.
+     */
+    private void arrangeByMotive(SaveGame g, Club player, List<Club> seekers, LocalDate day, List<Match> fixed) {
+        if (player == null) {
+            return;
+        }
+        FriendlyMotive.Motive motive = FriendlyMotive.motiveOf(player);
+        if (motive == null || !seekers.remove(player)) {
+            return;
+        }
+        Club opponent = FriendlyMotive.bestOpponent(g, player, seekers, day, motive);
+        if (opponent == null) {
+            return;
+        }
+        seekers.remove(opponent);
+        RandomSource motiveRandom = Futtoboru.randomOf(app).fork("friendly-motive:" + day);
+        boolean atHome = FriendlyMotive.prefersHome(motive) || motiveRandom.nextBoolean();
+        Match match = FixtureOffers.send(g, Futtoboru.randomOf(app), player, opponent, day, atHome);
+        match.setMotiveWhyKey(FriendlyMotive.whyKey(motive));
+        boolean accepts = FixtureOffers.aiAccepts(opponent, match);
+        if (accepts) {
+            FixtureOffers.aiCounters(g, Futtoboru.randomOf(app), match); // FC-01b
+        }
+        settle(g, player, opponent, match, accepts);
+        if (Boolean.TRUE.equals(match.getIsAccepted())) {
+            fixed.add(match);
+        }
+        Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", player.getName() + " arrange a friendly with "
+                + opponent.getName() + " on " + day + " (motive " + motive + ")");
     }
 
     /** FS-01c: practice matches a club gets before its first League match, at least and at most (placeholder, D30). */
@@ -669,6 +715,26 @@ public class FriendlyArranger {
                 if (m != null && sameDay(m, day) && club.getId().equals(otherClubId(m, other))) {
                     return true;
                 }
+            }
+        }
+        return false;
+    }
+
+    /**
+     * DELEG-EXT: true when {@code club} has a standing policy handing its friendlies to a deputy — the same policy the
+     * inbox toggle writes for a friendly invitation ({@link #MESSAGE_INVITATION}), which both auto-answers invitations
+     * and (here) auto-arranges friendlies into the club's gaps. Read straight off the save so no inbox code is pulled
+     * in and the AI path stays on the one resolver (D31).
+     */
+    public static boolean friendliesDelegated(SaveGame g, Club club) {
+        if (g == null || club == null || club.getId() == null || g.getDelegationPolicies() == null) {
+            return false;
+        }
+        for (DelegationPolicy p : g.getDelegationPolicies()) {
+            if (p != null && p.isEnabled() && club.getId().equals(p.getClubId())
+                    && DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(p.getScope())
+                    && MESSAGE_INVITATION.equals(p.getKey())) {
+                return true;
             }
         }
         return false;

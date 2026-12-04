@@ -28,8 +28,16 @@ public final class TrainingRules {
     }
 
     /** One intensity. */
+    /**
+     * @param drain FIX-HARDWEEK: multiplies the daily condition drain of a session, apart from {@code injury} (the
+     *              injury chance and the fatigue strain), so a hard week can tire men without the injury cliff
+     */
     public record Intensity(String id, double trainedShare, double up, double down, double condition,
-            double injury) {
+            double injury, double drain) {
+        /** An intensity whose drain follows its injury multiplier (as before FIX-HARDWEEK). */
+        public Intensity(String id, double trainedShare, double up, double down, double condition, double injury) {
+            this(id, trainedShare, up, down, condition, injury, injury);
+        }
     }
 
     /** An era's default week (Monday to Saturday). */
@@ -82,10 +90,12 @@ public final class TrainingRules {
         a.put("ball-practice", new Activity("ball-practice", TECHNICAL,
                 List.of("passing", "dribbling", "kicking", "trickShots", "oneTwos", "heading"), 4, 0.002));
         a.put(REST_DAY, new Activity(REST_DAY, REST, List.of(), 40, 0));
+        a.put("practice-combination", new Activity("practice-combination", TECHNICAL, // TAC-06
+                List.of("passing", "oneTwos"), 4, 0.0025));
         Map<String, Intensity> i = new LinkedHashMap<>();
         i.put("light", new Intensity("light", 0.35, 0.36, 0.30, 0.7, 0.5));
         i.put("normal", new Intensity("normal", 0.5, 0.38, 0.30, 1.0, 1.0));
-        i.put("hard", new Intensity("hard", 0.65, 0.40, 0.30, 1.3, 2.0));
+        i.put("hard", new Intensity("hard", 0.65, 0.40, 0.30, 1.3, 1.3, 2.0));
         List<Plan> p = List.of(new Plan("era-1880s", 1880, 1914,
                 List.of(REST_DAY, "walking", "sprints", "ball-practice", "skipping", REST_DAY), "normal", true));
         Map<String, Week> w = new LinkedHashMap<>();
@@ -148,7 +158,8 @@ public final class TrainingRules {
         Map<String, Intensity> i = new LinkedHashMap<>();
         for (DataRecord r : data.all(GameData.TRAINING_INTENSITY)) {
             i.put(r.id(), new Intensity(r.id(), num(r, "trainedShare", 0), num(r, "up", 0), num(r, "down", 0),
-                    num(r, "condition", 1), num(r, "injury", 1)));
+                    num(r, "condition", 1), num(r, "injury", 1),
+                    num(r, "drain", num(r, "injury", 1))));
         }
         List<Plan> p = new ArrayList<>();
         for (DataRecord r : data.all(GameData.TRAINING_PLAN)) {

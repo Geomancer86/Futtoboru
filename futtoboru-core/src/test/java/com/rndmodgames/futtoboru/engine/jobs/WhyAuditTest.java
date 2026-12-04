@@ -299,6 +299,7 @@ class WhyAuditTest extends JobGameTestBase {
             keys.add(Words.whyNot(game, preston, p, now));
             keys.add(Words.whyNotPromise(game, preston, p, now));
             keys.add(TrialDays.whyNot(game, preston, p, now));
+            keys.add(Signings.whyNot(game, preston, p, day)); // WHYNOT: own man -> already ours
         }
         // a man who is not ours is refused on every page with a reason too
         Player stranger = game.getAllClubs().stream().filter(c -> c != preston && !c.getPlayers().isEmpty())
@@ -308,6 +309,7 @@ class WhyAuditTest extends JobGameTestBase {
         keys.add(MidSeasonRelease.whyNot(preston, stranger));
         keys.add(TurnProfessional.whyNot(game, preston, stranger, day));
         keys.add(TrialDays.whyNot(game, preston, stranger, now));
+        keys.add(Signings.whyNot(game, preston, stranger, day)); // WHYNOT: another club's registered man
         int refusals = 0;
         for (String key : keys) {
             if (key != null) {

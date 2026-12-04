@@ -109,6 +109,58 @@ class StartingTermsTests extends BaseTest {
         }
     }
 
+    /** FIX-AIDEBT2: the means are what the gate counts after GRD-02's leakage, not what was paid; worse gatemen, less */
+    @Test
+    void meansPlanOnTheCountedGate() {
+        ClubEconomy economy = fourPence();
+        Club c = club(18, 5000, 40);
+        BigDecimal paid = StartingTerms.weeklyMeans(5000, economy, 11);
+        BigDecimal unnamed = StartingTerms.weeklyMeans(c, 5000, economy, 11);
+        double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(c, 3750);
+        assertTrue(leak > 0.05 && leak < 0.25, "an open ground and middling gatemen lose some: " + leak);
+        assertTrue(unnamed.compareTo(paid) < 0, "counted " + unnamed + " below paid " + paid);
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = new com.rndmodgames.futtoboru.data.ClubCommittee();
+        c.setCommittee(committee);
+        committee.setGatemenHonesty(90);
+        BigDecimal honest = StartingTerms.weeklyMeans(c, 5000, economy, 11);
+        committee.setGatemenHonesty(20);
+        BigDecimal crooked = StartingTerms.weeklyMeans(c, 5000, economy, 11);
+        assertTrue(crooked.compareTo(unnamed) < 0 && unnamed.compareTo(honest) < 0,
+                "crooked " + crooked + " < unnamed " + unnamed + " < honest " + honest);
+        // the wages fitted at the start of the game stay within the counted means
+        Club d = club(18, 5000, 40);
+        BigDecimal bill = StartingTerms.fit(d, ContractBand.defaults().get(0), economy, 11);
+        assertTrue(bill.compareTo(StartingTerms.weeklyMeans(d, 5000, economy, 11).add(BigDecimal.ONE)) <= 0,
+                "bill " + bill);
+    }
+
+    /** FIX-AIDEBT3: a committee plans its wages on what is left after the year's rent and the trainer's methods */
+    @Test
+    void meansPlanAfterTheRentAndTheTrainersMethods() {
+        ClubEconomy economy = fourPence();
+        Club c = club(18, 5000, 40);
+        c.getStadium().setOwned(true);
+        BigDecimal owner = StartingTerms.weeklyMeans(c, 5000, economy, 11);
+        assertEquals(0, StartingTerms.yearlyCharges(c).signum(), "an owner without methods pays nothing first");
+        c.getStadium().setOwned(false);
+        c.getStadium().setAnnualRent(BigDecimal.valueOf(70));
+        BigDecimal tenant = StartingTerms.weeklyMeans(c, 5000, economy, 11);
+        // 60 % of the GBP 70 a year less, over the 35 playing weeks: GBP 1.20 a week
+        assertEquals(1.20, owner.subtract(tenant).doubleValue(), 0.011, owner + " v " + tenant);
+        assertTrue(com.rndmodgames.futtoboru.engine.training.TrainingMethods.set(c, "turkish-baths", 1888));
+        int week = com.rndmodgames.futtoboru.engine.training.TrainingMethods.weekCostPence(c, 1888);
+        assertTrue(week > 0, "the baths cost something");
+        assertEquals(0, StartingTerms.yearlyCharges(c).compareTo(BigDecimal.valueOf(70)
+                .add(BigDecimal.valueOf(week * 52L).divide(BigDecimal.valueOf(240), 4, java.math.RoundingMode.HALF_UP))));
+        assertTrue(StartingTerms.weeklyMeans(c, 5000, economy, 11).compareTo(tenant) < 0, "the baths come off too");
+        // the wages fitted at the start stay within those means
+        Club d = club(18, 5000, 40);
+        d.getStadium().setAnnualRent(BigDecimal.valueOf(70));
+        BigDecimal bill = StartingTerms.fit(d, ContractBand.defaults().get(0), economy, 11);
+        assertTrue(bill.compareTo(StartingTerms.weeklyMeans(d, 5000, economy, 11).add(BigDecimal.ONE)) <= 0,
+                "bill " + bill);
+    }
+
     @Test
     void aClubOutsideTheLeagueKeepsItsWages() {
         ContractBand other = ContractBand.defaults().get(1);

@@ -1,0 +1,344 @@
+package com.rndmodgames.futtoboru.engine.tactics;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
+
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.data.ClubStyle;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
+
+/**
+ * TAC-01 (Tactics Core): the period option catalogue, {@code gamedata/core/tactics/options.json}. One catalogue for
+ * every match engine (producer C14): groups, settings of 2-4 notched steps in period words, and per step its text keys
+ * (label, what it does, its counter), source, era gate and one effect block per engine ({@code instant}: attack and
+ * defence multipliers, a variance, conditional factors; {@code ecs}: named knob deltas and allowed plans), plus the
+ * place notes and the counter table. {@link TacticCompiler} turns a {@code Tactic} into a {@link TacticEffect} from it.
+ *
+ * <p>Every setting's default step is today's behaviour (neutral), so a tactic that chooses nothing plays as before
+ * TAC-01. {@code tools/data/validate.py} checks the same rules ({@code check_tactics_options}). Immutable.
+ */
+public final class TacticCatalogue {
+
+    public static final String RESOURCE = "gamedata/core/tactics/options.json";
+
+    /** The instant conditions a step may carry factors for. */
+    public static final String MUD = "mud", FROST = "frost", WIND = "wind", SECOND_HALF = "secondHalf";
+    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF);
+
+    /** The setting that holds the shape (its steps name a {@link TeamShape}). */
+    public static final String SHAPE = "shape";
+
+    /** Attack and defence multipliers. */
+    public record Factors(double attack, double defence) {
+        public static final Factors NEUTRAL = new Factors(1.0, 1.0);
+
+        public boolean neutral() {
+            return attack == 1.0 && defence == 1.0;
+        }
+    }
+
+    /** A step's instant-engine block: multipliers, the form-range widening and factors by condition. */
+    public record Instant(double attack, double defence, double variance, Map<String, Factors> conditions) {
+        public Instant {
+            conditions = Collections.unmodifiableMap(new TreeMap<>(conditions));
+        }
+    }
+
+    /** A step's ECS block: knob deltas by name and the planned moves it allows (null: unchanged). */
+    public record Ecs(Map<String, Double> knobs, List<String> plans) {
+        public Ecs {
+            knobs = Collections.unmodifiableMap(new TreeMap<>(knobs));
+            plans = plans == null ? null : List.copyOf(plans);
+        }
+    }
+
+    /** Where an option comes from: H primary, M good secondary, L single or inferred; and the reference. */
+    public record Source(String tag, String ref) {
+    }
+
+    /** One notched step of a setting. */
+    public record Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
+            Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
+            TeamInstruction instruction, Instant instant, Ecs ecs) {
+
+        /** "setting:step", the form the counter table and the ordinal map use. */
+        public String ref() {
+            return setting + ":" + id;
+        }
+
+        /** True when the laws of the season starting in {@code seasonStart} allow it (no gate: always). */
+        public boolean allowedIn(int seasonStart) {
+            return (fromSeason == null || seasonStart >= fromSeason)
+                    && (untilSeason == null || seasonStart <= untilSeason);
+        }
+    }
+
+    /** One setting: its steps in catalogue order and the default. */
+    public record Setting(String id, String group, String labelKey, String defaultId, List<Step> steps) {
+        public Setting {
+            steps = List.copyOf(steps);
+        }
+
+        /** @return the step with this id, or null */
+        public Step step(String stepId) {
+            for (Step s : steps) {
+                if (s.id().equals(stepId)) {
+                    return s;
+                }
+            }
+            return null;
+        }
+
+        public Step defaultStep() {
+            return step(defaultId);
+        }
+    }
+
+    public record Group(String id, String labelKey) {
+    }
+
+    /** A note for one kind of place (outside right: "middle early"): a small ECS bias for that man. */
+    public record PlaceNote(String id, List<Position> positions, String labelKey, String doesKey, Source source,
+            Map<String, Double> knobs) {
+        public PlaceNote {
+            positions = List.copyOf(positions);
+            knobs = Collections.unmodifiableMap(new TreeMap<>(knobs));
+        }
+    }
+
+    /** A side playing {@code side} against an opponent playing {@code opponent} gets these factors. */
+    public record Counter(String id, String side, String opponent, Factors factors) {
+    }
+
+    private final double instantCap;
+    private final List<String> knobs;
+    private final List<Group> groups;
+    private final Map<String, Setting> settings;
+    private final Map<String, PlaceNote> notes;
+    private final List<Counter> counters;
+
+    private TacticCatalogue(double instantCap, List<String> knobs, List<Group> groups, Map<String, Setting> settings,
+            Map<String, PlaceNote> notes, List<Counter> counters) {
+        this.instantCap = instantCap;
+        this.knobs = List.copyOf(knobs);
+        this.groups = List.copyOf(groups);
+        this.settings = Collections.unmodifiableMap(new LinkedHashMap<>(settings));
+        this.notes = Collections.unmodifiableMap(new LinkedHashMap<>(notes));
+        this.counters = List.copyOf(counters);
+    }
+
+    /** The core pack's catalogue, read once on first use (class holder: no mutable static state). */
+    private static final class Default {
+        static final TacticCatalogue CATALOGUE = load();
+
+        private static TacticCatalogue load() {
+            String json = readResource(RESOURCE);
+            if (json == null) {
+                throw new IllegalStateException(RESOURCE + " is missing");
+            }
+            return parse(json);
+        }
+    }
+
+    /** The catalogue of the core pack (read once). */
+    public static TacticCatalogue loadDefault() {
+        return Default.CATALOGUE;
+    }
+
+    /** Most an instant attack or defence multiplier may move from 1 once all steps are multiplied. */
+    public double instantCap() {
+        return instantCap;
+    }
+
+    /** The ECS knob names a step may move. */
+    public List<String> knobs() {
+        return knobs;
+    }
+
+    public List<Group> groups() {
+        return groups;
+    }
+
+    /** The settings in catalogue order. */
+    public List<Setting> settings() {
+        return new ArrayList<>(settings.values());
+    }
+
+    /** @return the setting with this id, or null */
+    public Setting setting(String id) {
+        return settings.get(id);
+    }
+
+    /** @return the step {@code stepId} of setting {@code settingId}, or null */
+    public Step step(String settingId, String stepId) {
+        Setting s = settings.get(settingId);
+        return s == null ? null : s.step(stepId);
+    }
+
+    /** @return the step for "setting:step", or null */
+    public Step step(String ref) {
+        int colon = ref == null ? -1 : ref.indexOf(':');
+        return colon < 0 ? null : step(ref.substring(0, colon), ref.substring(colon + 1));
+    }
+
+    /** @return the shape setting's step for {@code shape}, or null when the catalogue has none */
+    public Step shapeStep(TeamShape shape) {
+        Setting s = settings.get(SHAPE);
+        if (s != null) {
+            for (Step st : s.steps()) {
+                if (st.shape() == shape) {
+                    return st;
+                }
+            }
+        }
+        return null;
+    }
+
+    public List<PlaceNote> placeNotes() {
+        return new ArrayList<>(notes.values());
+    }
+
+    /** @return the place note with this id, or null */
+    public PlaceNote placeNote(String id) {
+        return notes.get(id);
+    }
+
+    public List<Counter> counters() {
+        return counters;
+    }
+
+    // ------------------------------------------------------------------------------------------------ parsing
+
+    /** A catalogue from the text of an {@code options.json}. Throws on anything the compiler cannot run with. */
+    public static TacticCatalogue parse(String json) {
+        JsonValue root = new JsonReader().parse(json);
+        if (root == null || !root.isObject() || root.getInt("version", 0) != 1) {
+            throw new IllegalArgumentException("tactics/options.json: version must be 1");
+        }
+        double cap = root.getDouble("instantCap", 0.08);
+        List<String> knobs = new ArrayList<>();
+        for (JsonValue k = child(root, "knobs"); k != null; k = k.next) {
+            knobs.add(k.asString());
+        }
+        List<Group> groups = new ArrayList<>();
+        for (JsonValue g = child(root, "groups"); g != null; g = g.next) {
+            groups.add(new Group(g.getString("id"), g.getString("labelKey")));
+        }
+        Map<String, Setting> settings = new LinkedHashMap<>();
+        for (JsonValue s = child(root, "settings"); s != null; s = s.next) {
+            String sid = s.getString("id");
+            List<Step> steps = new ArrayList<>();
+            for (JsonValue p = child(s, "steps"); p != null; p = p.next) {
+                steps.add(step(sid, p, knobs));
+            }
+            Setting setting = new Setting(sid, s.getString("group"), s.getString("labelKey"), s.getString("default"),
+                    steps);
+            if (setting.defaultStep() == null) {
+                throw new IllegalArgumentException("tactics/options.json: " + sid + ": default is not a step");
+            }
+            settings.put(sid, setting);
+        }
+        if (!settings.containsKey(SHAPE) || !settings.containsKey("passing")) {
+            throw new IllegalArgumentException("tactics/options.json: the shape and passing settings are required");
+        }
+        Map<String, PlaceNote> notes = new LinkedHashMap<>();
+        for (JsonValue n = child(root, "placeNotes"); n != null; n = n.next) {
+            List<Position> positions = new ArrayList<>();
+            for (JsonValue p = child(n, "positions"); p != null; p = p.next) {
+                positions.add(Position.valueOf(p.asString()));
+            }
+            JsonValue ecs = n.get("ecs");
+            notes.put(n.getString("id"), new PlaceNote(n.getString("id"), positions, n.getString("labelKey"),
+                    n.getString("doesKey"), source(n), knobs(ecs, knobs, n.getString("id"))));
+        }
+        List<Counter> counters = new ArrayList<>();
+        for (JsonValue c = child(root, "counters"); c != null; c = c.next) {
+            counters.add(new Counter(c.getString("id"), c.getString("side"), c.getString("opponent"),
+                    new Factors(c.getDouble("attack", 1.0), c.getDouble("defence", 1.0))));
+        }
+        TacticCatalogue out = new TacticCatalogue(cap, knobs, groups, settings, notes, counters);
+        for (Counter c : counters) {
+            if (out.step(c.side()) == null || out.step(c.opponent()) == null) {
+                throw new IllegalArgumentException("tactics/options.json: counter " + c.id() + " names an unknown step");
+            }
+        }
+        return out;
+    }
+
+    private static Step step(String setting, JsonValue p, List<String> knobs) {
+        String id = p.getString("id");
+        JsonValue inst = p.get("instant");
+        if (inst == null || p.get("ecs") == null) {
+            throw new IllegalArgumentException("tactics/options.json: " + setting + ":" + id + " needs instant and ecs");
+        }
+        Map<String, Factors> conditions = new TreeMap<>();
+        for (JsonValue c = child(inst, "conditions"); c != null; c = c.next) {
+            if (!CONDITIONS.contains(c.name)) {
+                throw new IllegalArgumentException("tactics/options.json: unknown condition " + c.name);
+            }
+            conditions.put(c.name, new Factors(c.getDouble("attack", 1.0), c.getDouble("defence", 1.0)));
+        }
+        Instant instant = new Instant(inst.getDouble("attack", 1.0), inst.getDouble("defence", 1.0),
+                inst.getDouble("variance", 0.0), conditions);
+        JsonValue ecs = p.get("ecs");
+        List<String> plans = null;
+        if (ecs.has("plans")) {
+            plans = new ArrayList<>();
+            for (JsonValue x = child(ecs, "plans"); x != null; x = x.next) {
+                plans.add(x.asString());
+            }
+        }
+        String shape = p.getString("shape", null);
+        String style = p.getString("legacyStyle", null);
+        String instruction = p.getString("instruction", null);
+        return new Step(setting, id, p.getString("labelKey"), p.getString("doesKey"), p.getString("counterKey"),
+                source(p), p.has("fromSeason") && !p.get("fromSeason").isNull() ? p.getInt("fromSeason") : null,
+                p.has("untilSeason") && !p.get("untilSeason").isNull() ? p.getInt("untilSeason") : null,
+                shape != null ? TeamShape.valueOf(shape) : null, style != null ? ClubStyle.valueOf(style) : null,
+                instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
+                new Ecs(knobs(ecs, knobs, setting + ":" + id), plans));
+    }
+
+    private static Map<String, Double> knobs(JsonValue ecs, List<String> known, String where) {
+        Map<String, Double> out = new TreeMap<>();
+        for (JsonValue k = ecs == null ? null : child(ecs, "knobs"); k != null; k = k.next) {
+            if (!known.contains(k.name)) {
+                throw new IllegalArgumentException("tactics/options.json: " + where + ": unknown knob " + k.name);
+            }
+            out.put(k.name, k.asDouble());
+        }
+        return out;
+    }
+
+    private static Source source(JsonValue v) {
+        JsonValue s = v.get("source");
+        return s == null ? null : new Source(s.getString("tag", null), s.getString("ref", null));
+    }
+
+    private static JsonValue child(JsonValue v, String field) {
+        JsonValue list = v == null ? null : v.get(field);
+        return list == null ? null : list.child;
+    }
+
+    private static String readResource(String path) {
+        ClassLoader cl = Thread.currentThread().getContextClassLoader();
+        if (cl == null) {
+            cl = TacticCatalogue.class.getClassLoader();
+        }
+        try (InputStream in = cl.getResourceAsStream(path)) {
+            return in == null ? null : new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            return null;
+        }
+    }
+}

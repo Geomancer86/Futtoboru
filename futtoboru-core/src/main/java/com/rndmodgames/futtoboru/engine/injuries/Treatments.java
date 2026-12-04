@@ -6,7 +6,9 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubExpenses;
@@ -24,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -113,15 +116,41 @@ public final class Treatments {
     }
 
     /** @return what {@code option} does for the man of {@code t} (days counted from the match day) */
+    /** VH-2a: the code defaults of the "treatments" tuning group (health/tuning.json overlays them per era). */
+    public static Map<String, Double> codeDefaults() {
+        Map<String, Double> m = new LinkedHashMap<>();
+        m.put("doctor-days-share", (double) DOCTOR_DAYS_SHARE);
+        m.put("doctor-wrong-chance", (double) DOCTOR_WRONG_CHANCE);
+        m.put("doctor-wrong-share", (double) DOCTOR_WRONG_SHARE);
+        m.put("play-breaks-after-days", (double) PLAY_BREAKS_AFTER_DAYS);
+        m.put("play-worse-share", (double) PLAY_WORSE_SHARE);
+        m.put("nearly-well-days", (double) NEARLY_WELL_DAYS);
+        m.put("doctor-min-days", (double) DOCTOR_MIN_DAYS);
+        m.put("play-max-days", (double) PLAY_MAX_DAYS);
+        m.put("play-max-risk", (double) PLAY_MAX_RISK);
+        m.put("afford-times", (double) AFFORD_TIMES);
+        m.put("keep-days", (double) KEEP_DAYS);
+        m.put("reply-days", (double) REPLY_DAYS);
+        return m;
+    }
+
+    private static int tuned(String key, int fallback) {
+        return (int) Math.round(VicesTuning.num("treatments", key, fallback));
+    }
+
+    private static double tunedNum(String key, double fallback) {
+        return VicesTuning.num("treatments", key, fallback);
+    }
+
     public static Effect effect(Treatment t, Option option) {
         int base = t.getBaseDays() != null ? t.getBaseDays() : 0;
         InjuryKind kind = t.getKindEnum();
         return switch (option) {
-            case DOCTOR -> new Effect(option, Math.max(1, (int) Math.round(base * DOCTOR_DAYS_SHARE)),
-                    Shortlists.pounds(doctorFeePence(kind)), DOCTOR_WRONG_CHANCE,
-                    Math.max(base + 1, (int) Math.round(base * DOCTOR_WRONG_SHARE)));
+            case DOCTOR -> new Effect(option, Math.max(1, (int) Math.round(base * tunedNum("doctor-days-share", DOCTOR_DAYS_SHARE))),
+                    Shortlists.pounds(doctorFeePence(kind)), tunedNum("doctor-wrong-chance", DOCTOR_WRONG_CHANCE),
+                    Math.max(base + 1, (int) Math.round(base * tunedNum("doctor-wrong-share", DOCTOR_WRONG_SHARE))));
             case PLAY -> new Effect(option, 0, BigDecimal.ZERO, playRisk(kind),
-                    Math.max(base + 1, (int) Math.round(base * PLAY_WORSE_SHARE)));
+                    Math.max(base + 1, (int) Math.round(base * tunedNum("play-worse-share", PLAY_WORSE_SHARE))));
             default -> new Effect(option, base, BigDecimal.ZERO, 0, base);
         };
     }
@@ -182,7 +211,7 @@ public final class Treatments {
         return switch (o) {
             case DOCTOR -> LanguageModLoader.format("treat_why_line_doctor", daysText(e.days()),
                     daysText(e.wrongDays()));
-            case PLAY -> LanguageModLoader.format("treat_why_line_play", PLAY_BREAKS_AFTER_DAYS,
+            case PLAY -> LanguageModLoader.format("treat_why_line_play", tuned("play-breaks-after-days", PLAY_BREAKS_AFTER_DAYS),
                     daysText(e.wrongDays()));
             default -> LanguageModLoader.format("treat_why_line_rest", daysText(e.days()));
         };
@@ -191,7 +220,7 @@ public final class Treatments {
     // ------------------------------------------------------------------------------------------------ the rule
 
     /** @return true when {@code p} is one of his club's best {@link #BEST_ELEVEN} men by ability (ties by id) */
-    static boolean oneOfTheEleven(Club club, Player p) {
+    public static boolean oneOfTheEleven(Club club, Player p) {
         if (club == null || club.getPlayers() == null || p == null) {
             return false;
         }
@@ -216,20 +245,20 @@ public final class Treatments {
         Club club = game.getClubById(t.getClubId());
         Player p = playerOf(game, t);
         int left = daysLeft(t, Option.REST, today);
-        if (left <= NEARLY_WELL_DAYS || p == null) {
+        if (left <= tuned("nearly-well-days", NEARLY_WELL_DAYS) || p == null) {
             return new Advice(Option.REST, "treat_why_nearly_well");
         }
         if (!oneOfTheEleven(club, p)) {
             return new Advice(Option.REST, "treat_why_not_eleven");
         }
-        if (left >= DOCTOR_MIN_DAYS) {
+        if (left >= tuned("doctor-min-days", DOCTOR_MIN_DAYS)) {
             BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
             BigDecimal fee = effect(t, Option.DOCTOR).cost();
-            return balance.compareTo(fee.multiply(BigDecimal.valueOf(AFFORD_TIMES))) >= 0
+            return balance.compareTo(fee.multiply(BigDecimal.valueOf(tuned("afford-times", AFFORD_TIMES)))) >= 0
                     ? new Advice(Option.DOCTOR, "treat_why_doctor_eleven")
                     : new Advice(Option.REST, "treat_why_cannot_afford");
         }
-        if (left <= PLAY_MAX_DAYS && effect(t, Option.PLAY).risk() <= PLAY_MAX_RISK) {
+        if (left <= tuned("play-max-days", PLAY_MAX_DAYS) && effect(t, Option.PLAY).risk() <= tunedNum("play-max-risk", PLAY_MAX_RISK)) {
             return new Advice(Option.PLAY, "treat_why_play_short");
         }
         return new Advice(Option.REST, "treat_why_rest");
@@ -258,7 +287,7 @@ public final class Treatments {
         t.setLuck(r != null ? r.nextDouble() : 1.0);
         game.getTreatments().add(t);
         if (human) {
-            t.setDecideBy(today.toLocalDate().plusDays(REPLY_DAYS).atTime(23, 59, 59));
+            t.setDecideBy(today.toLocalDate().plusDays(tuned("reply-days", REPLY_DAYS)).atTime(23, 59, 59));
         } else {
             choose(game, t, advise(game, t, today.toLocalDate()).option(), today, false, messages);
         }
@@ -330,7 +359,7 @@ public final class Treatments {
                 setRecordDays(club, t, (int) Math.max(0, ChronoUnit.DAYS.between(hurt, today.toLocalDate())));
                 t.setFinalDays(0);
                 if (wrong) {
-                    t.setBreaksDownOn(today.toLocalDate().plusDays(PLAY_BREAKS_AFTER_DAYS).atStartOfDay());
+                    t.setBreaksDownOn(today.toLocalDate().plusDays(tuned("play-breaks-after-days", PLAY_BREAKS_AFTER_DAYS)).atStartOfDay());
                 }
             }
             default -> t.setFinalDays(e.days());
@@ -414,6 +443,7 @@ public final class Treatments {
             return;
         }
         LocalDate day = today.toLocalDate();
+        VicesTuning.setDay(day);
         for (Treatment t : new ArrayList<>(game.getTreatments())) {
             if (t.isOpen() && t.getDecideBy() != null && day.isAfter(t.getDecideBy().toLocalDate())) {
                 choose(game, t, advise(game, t, day).option(), today, true, messages);
@@ -423,7 +453,7 @@ public final class Treatments {
             }
         }
         game.getTreatments().removeIf(t -> !t.isOpen() && t.getBreaksDownOn() == null && t.getChosenOn() != null
-                && ChronoUnit.DAYS.between(t.getChosenOn().toLocalDate(), day) > KEEP_DAYS);
+                && ChronoUnit.DAYS.between(t.getChosenOn().toLocalDate(), day) > tuned("keep-days", KEEP_DAYS));
     }
 
     private static void breakDown(SaveGame game, Treatment t, LocalDateTime today, MessageManager messages) {

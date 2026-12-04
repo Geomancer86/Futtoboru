@@ -1154,6 +1154,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         drawRound(cup, edition, round, ties, clubs, lastRound);
     }
 
+    /** FIX-CUPBOT: an entry with one qualifying round and exempt clubs draws the first round proper at once */
+    static boolean drawsProperWithQualifying(CompetitionEdition edition) {
+        return edition != null && edition.getQualifyingRounds() == 1 && !edition.getExemptClubsIds().isEmpty();
+    }
+
     /** The ties of a bracket's first round */
     private static int round1Ties(List<Match> bracket) {
         int n = 0;
@@ -1269,7 +1274,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             lastRound = Math.max(lastRound, m.getRound() != null ? m.getRound() : 0);
         }
         if (cupCalendar(cup, edition, currentDate).isOpenDraw()) {
-            edition.setDrawnRounds(1);
+            // FIX-CUPBOT: a single qualifying round before the exempt clubs is drawn with the first round proper (the
+            // qualifiers take their tie's place): drawn after it, the first round proper came the day before its date
+            edition.setDrawnRounds(drawsProperWithQualifying(edition) ? 2 : 1);
             edition.getDrawPool().clear();
         }
         for (Match m : allMatches) {
@@ -1412,6 +1419,28 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
         }
         
+        if (edition.isOpenDraw() && edition.getDrawnRounds() >= 2) {
+            // FIX-CUPBOT: the first round proper's ties drawn now between two exempt clubs are announced with round 1
+            int round2Ties = 0;
+            for (Match match : allMatches) {
+                round2Ties += match != null && match.getRound() != null && match.getRound() == 2 ? 1 : 0;
+            }
+            for (Match match : allMatches) {
+                if (match == null || match.getRound() == null || match.getRound() != 2 || match.getHomeClubId() == null
+                        || match.getAwayClubId() == null) {
+                    continue;
+                }
+                Club home = currentGame.getClubById(match.getHomeClubId());
+                Club away = currentGame.getClubById(match.getAwayClubId());
+                Message drawn = home != null && away != null ? messageManager.createCupDrawResultMessage(cup, home,
+                        away, match.getMatchDateTime(),
+                        com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 2, 2 * round2Ties)) : null;
+                if (drawn != null) {
+                    messageManager.deliverMessage(drawn);
+                }
+            }
+        }
+
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: Processed " + round1Count + " Round 1 matches, " + 
             round2PlusCount + " Round 2+ matches, " + nullRoundCount + " matches with null round");
         
@@ -2306,7 +2335,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
 
     /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
-    private void cupEntryLetter(Competition cup, CompetitionEdition edition,
+    void cupEntryLetter(Competition cup, CompetitionEdition edition,
             com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry) {
         Club own = currentGame.getCurrentClub();
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;

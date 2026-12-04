@@ -30,8 +30,11 @@ import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.scripts.BasicScript;
+import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -77,22 +80,7 @@ class RuntimeIdsTests {
         List<String> problems = new ArrayList<>();
 
         // R-07: men signed during play (from the pools, with game ids) and their engagements are made in play
-        java.util.Set<Long> signed = new java.util.HashSet<>();
-        // AMATEUR-PRO: a squad amateur turning paid is registered with the FA too, but keeps his engagement (the
-        // load-time contract, data id, changed in place): that registration is not a signing
-        java.util.Set<String> turnedPaid = new java.util.HashSet<>();
-        for (Club club : game.getAllClubs()) {
-            for (com.rndmodgames.futtoboru.data.PlayerContract k : club.getPlayerContracts()) {
-                if (k.getTurnedPaid() != null) {
-                    turnedPaid.add(k.getPlayerId() + "@" + k.getClubId() + "@" + k.getTurnedPaid());
-                }
-            }
-        }
-        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
-            if (!turnedPaid.contains(r.getPlayer() + "@" + r.getClub() + "@" + r.getSigned())) {
-                signed.add(r.getPlayer());
-            }
-        }
+        Set<String> signed = signedAt(game);
         List<Object> madeInSquads = new ArrayList<>();
 
         // data objects (built at startup)
@@ -111,13 +99,30 @@ class RuntimeIdsTests {
             }
             for (Player p : club.getPlayers()) {
                 // a Player shares its Person's id (it is the person's football role)
-                (signed.contains(p.getId()) ? madeInSquads : data).add(p.getPerson());
+                (madeInPlay(signed, club, p) ? madeInSquads : data).add(p.getPerson());
             }
-            for (com.rndmodgames.futtoboru.data.PlayerContract k : club.getPlayerContracts()) {
-                (signed.contains(k.getPlayerId()) ? madeInSquads : data).add(k);
+            for (PlayerContract k : club.getPlayerContracts()) {
+                (madeInPlay(signed, k) ? madeInSquads : data).add(k);
             }
         }
-        for (Competition comp : DatabaseLoader.getInstance().getCompetitions()) {
+        // FIX-CUPSHARE: the game plays on its own copies of the data competitions (same ids); the loader's originals
+        // are never reachable from the game, so the game's copies are its data objects
+        List<Competition> gameCompetitions = new ArrayList<>(game.getAllCups());
+        gameCompetitions.addAll(game.getAllLeagues());
+        for (Competition original : DatabaseLoader.getInstance().getCompetitions()) {
+            for (Competition comp : gameCompetitions) {
+                assertFalse(comp == original, "the game holds the loader's " + original.getDataId());
+                for (CompetitionEdition e : comp.getEditions()) {
+                    for (CompetitionEdition o : original.getEditions()) {
+                        assertFalse(e == o, "the game holds the loader's edition " + o.getDataId());
+                    }
+                }
+            }
+        }
+        for (Competition comp : gameCompetitions) {
+            if (comp.getDataId() == null) {
+                continue; // made in play: its editions are listed below
+            }
             data.add(comp);
             for (CompetitionEdition e : comp.getEditions()) {
                 if (e.getDataId() != null) {
@@ -149,12 +154,20 @@ class RuntimeIdsTests {
         made.addAll(game.getPendingOffers());
 
         // the cup opened by its script (the season's data edition, P2-9), with a full bracket
-        Competition faCup = DatabaseLoader.getInstance().getCompetitionByDataId("fa-cup");
+        // FIX-CUPSHARE: the game's own copy of the data cup (the loaded data stays as loaded)
+        Competition faCup = null;
+        for (Competition c : game.getAllCups()) {
+            if ("fa-cup".equals(c.getDataId())) {
+                faCup = c;
+            }
+        }
+        assertNotNull(faCup, "the game's FA Cup");
         CompetitionEdition cupEdition = faCup.getEditions().get(faCup.getEditions().size() - 1);
         assertEquals("fa-cup-1888-89", cupEdition.getDataId(), "the cup script should open the data edition");
         assertEquals(1, faCup.getEditions().size(), "no second 1888-89 edition");
         assertNotNull(cupEdition.getStartDate(), "the cup script should have opened the edition");
-        assertEquals(32, cupEdition.getParticipantClubsIds().size());
+        // FIX-CUPBOT: the data's 32 and the three League clubs it leaves out, in a qualifying round
+        assertEquals(35, cupEdition.getParticipantClubsIds().size());
         List<Match> bracket = new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(game.getIdAllocator())
                 .generateCompleteBracket(cupEdition.getParticipantClubsIds(), faCup.getId(), cupEdition.getId(),
                         game.getGameDate().plusWeeks(2), 2);
@@ -191,6 +204,66 @@ class RuntimeIdsTests {
         assertFalse(game.getAllMessages().isEmpty(), "messages should exist");
         assertEquals(new ArrayList<String>(), problems);
         assertTrue(game.getIdAllocator().peek() > IdAllocator.GAME_START);
+    }
+
+    /**
+     * The "player@club" pairs of the men signed during play: one per registration, except the FA registration of a
+     * squad amateur turning paid (AMATEUR-PRO: he keeps his load-time engagement, data id, changed in place).
+     */
+    static Set<String> signedAt(SaveGame game) {
+        Set<String> turnedPaid = new HashSet<>();
+        for (Club club : game.getAllClubs()) {
+            for (PlayerContract k : club.getPlayerContracts()) {
+                if (k.getTurnedPaid() != null) {
+                    turnedPaid.add(k.getPlayerId() + "@" + k.getClubId() + "@" + k.getTurnedPaid());
+                }
+            }
+        }
+        Set<String> signed = new HashSet<>();
+        for (Registration r : game.getRegistrations()) {
+            if (!turnedPaid.contains(r.getPlayer() + "@" + r.getClub() + "@" + r.getSigned())) {
+                signed.add(r.getPlayer() + "@" + r.getClub());
+            }
+        }
+        return signed;
+    }
+
+    /**
+     * FIX-RED-363: an engagement is made in play when its man was registered with that club during play. A second
+     * registration still pending at the council (or refused) leaves him at his old club on his load-time engagement, a
+     * data object; an approved move gives him a new engagement (game id) at the new club.
+     */
+    static boolean madeInPlay(Set<String> signed, PlayerContract k) {
+        return signed.contains(k.getPlayerId() + "@" + k.getClubId());
+    }
+
+    /** A man's person is made in play only for a pool man signed during play; a moved data man keeps his data person. */
+    static boolean madeInPlay(Set<String> signed, Club club, Player p) {
+        return p.getPerson().getDataId() == null && signed.contains(p.getId() + "@" + club.getId());
+    }
+
+    /** FIX-RED-363 (seed 221 of the runtime-ids game): a pending second registration is not a signing yet. */
+    @Test
+    void pendingSecondRegistrationKeepsTheLoadTimeEngagementAsData() {
+        SaveGame game = newGame(1);
+        Club from = DatabaseLoader.getInstance().getClubByDataId("aston-villa");
+        Club to = DatabaseLoader.getInstance().getClubByDataId("everton");
+        Player man = from.getPlayers().get(0);
+        PlayerContract k = from.getContractForPlayer(man.getId());
+        assertNotNull(k);
+        assertTrue(k.getId() < IdAllocator.GAME_START, "a load-time engagement has a data id");
+
+        // the council's consent to a second registration takes days (1888-89): he stays at his club meanwhile
+        Registration r = Registrations.register(game, to, man, true, from.getId(), game.getGameDate());
+        assertTrue(r.isConsent());
+        assertTrue(r.isPending());
+        assertTrue(from.getPlayers().contains(man));
+        assertSame(k, from.getContractForPlayer(man.getId()));
+
+        Set<String> signed = signedAt(game);
+        assertTrue(signed.contains(man.getId() + "@" + to.getId()));
+        assertFalse(madeInPlay(signed, k), "his engagement at his old club is still the data one");
+        assertFalse(madeInPlay(signed, from, man), "a data man is a data person");
     }
 
     private static void check(Object o, Map<Long, Object> byId, Map<Object, Boolean> seen, List<String> problems,

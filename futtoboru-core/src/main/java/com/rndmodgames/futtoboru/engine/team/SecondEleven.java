@@ -406,6 +406,26 @@ public final class SecondEleven {
         }
         today.sort(Comparator.comparing(Match::getId, Comparator.nullsLast(Comparator.<Long>naturalOrder())));
         Set<Long> busy = new LinkedHashSet<>();
+        // RES-03b: a club whose second eleven plays its competition today is not paired with a first-eleven opponent
+        Map<Long, TeamSheet> firstSheets = new java.util.HashMap<>();
+        for (Match m : today) {
+            if (m.getHomeClubId() != null) {
+                firstSheets.put(m.getHomeClubId(), m.getHomeSheet());
+            }
+            if (m.getAwayClubId() != null) {
+                firstSheets.put(m.getAwayClubId(), m.getAwaySheet());
+            }
+        }
+        Set<Long> inCompetition = new LinkedHashSet<>();
+        for (Played p : ReserveCompetitions.playDay(game, day, root, rules, firstSheets)) {
+            out.add(p);
+            if (p.home() != null) {
+                inCompetition.add(p.home().getId());
+            }
+            if (p.away() != null) {
+                inCompetition.add(p.away().getId());
+            }
+        }
         List<Club> unpaired = new ArrayList<>();
         Map<Club, TeamSheet> unpairedSheets = new IdentityHashMap<>();
         for (Match m : today) {
@@ -420,8 +440,10 @@ public final class SecondEleven {
             // the ground reversed: the first eleven's visitors are the reserves' hosts
             TeamSheet homeSheet = pick(game, firstAway, m.getAwaySheet(), day);
             TeamSheet awaySheet = pick(game, firstHome, m.getHomeSheet(), day);
-            boolean homeCan = men(game, firstAway, homeSheet, day) >= MIN_MEN;
-            boolean awayCan = men(game, firstHome, awaySheet, day) >= MIN_MEN;
+            boolean homeCan = !inCompetition.contains(firstAway.getId())
+                    && men(game, firstAway, homeSheet, day) >= MIN_MEN;
+            boolean awayCan = !inCompetition.contains(firstHome.getId())
+                    && men(game, firstHome, awaySheet, day) >= MIN_MEN;
             if (homeCan && awayCan) {
                 out.add(play(game, firstAway, homeSheet, firstHome, awaySheet, day, root, rules));
             } else if (homeCan) {
@@ -446,7 +468,7 @@ public final class SecondEleven {
         }
         if (inSeason(day)) {
             for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
-                if (club.getId() == null || busy.contains(club.getId())) {
+                if (club.getId() == null || busy.contains(club.getId()) || inCompetition.contains(club.getId())) {
                     continue;
                 }
                 TeamSheet sheet = pick(game, club, TeamSheets.peek(club), day);
@@ -459,7 +481,7 @@ public final class SecondEleven {
     }
 
     /** RES-02: the men a second eleven turns out with: the sheet and the man on trial */
-    private static int men(SaveGame game, Club club, TeamSheet sheet, LocalDate day) {
+    static int men(SaveGame game, Club club, TeamSheet sheet, LocalDate day) {
         return sheet.selectedCount() + (trialistOn(game, club, day) != null ? 1 : 0);
     }
 
@@ -508,6 +530,23 @@ public final class SecondEleven {
     static Played playLocal(SaveGame game, Club club, TeamSheet sheet, LocalDate day, RandomSource root,
             TrainingRules rules) {
         String side = localSideName(club, day, root);
+        boolean home = (club.getId() + day.toEpochDay()) % 2 == 0;
+        return playAgainst(game, club, sheet, side, home, LOCAL_PAR, day, root, rules);
+    }
+
+    /** RES-03b: two independent sides' goals, for the table only (no sheets, no engine) */
+    static int[] sideGoals(RandomSource rng, double homePar, double awayPar) {
+        double edge = homePar - awayPar;
+        return new int[] { goals(rng.fork("home"), LOCAL_GOALS + LOCAL_EDGE * edge),
+                goals(rng.fork("away"), LOCAL_GOALS - LOCAL_EDGE * edge) };
+    }
+
+    /**
+     * RES-03b: the club's second eleven against a named local side of ability {@code par} (0..1), at home or away:
+     * the body of {@link #playLocal}, also the match of a reserve competition against an independent side.
+     */
+    static Played playAgainst(SaveGame game, Club club, TeamSheet sheet, String side, boolean home, double par,
+            LocalDate day, RandomSource root, TrainingRules rules) {
         RandomSource rng = root.fork("reserve:local:result:" + day + ":" + club.getId());
         double sum = 0;
         int n = 0;
@@ -519,10 +558,9 @@ public final class SecondEleven {
                 n++;
             }
         }
-        double edge = (n == 0 ? LOCAL_PAR : sum / n) - LOCAL_PAR;
+        double edge = (n == 0 ? par : sum / n) - par;
         int gf = goals(rng.fork("for"), LOCAL_GOALS + LOCAL_EDGE * edge);
         int ga = goals(rng.fork("against"), LOCAL_GOALS - LOCAL_EDGE * edge);
-        boolean home = (club.getId() + day.toEpochDay()) % 2 == 0;
         after(club, sheet, gf, ga, null, home, day, root, rules);
         last(club).setOpponentName(side);
         com.rndmodgames.futtoboru.engine.recruitment.ReserveScouting.playTrialist(game, club, home, side, day, root);

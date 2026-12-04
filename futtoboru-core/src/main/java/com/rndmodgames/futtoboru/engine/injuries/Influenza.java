@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -147,6 +148,7 @@ public final class Influenza {
             return all;
         }
         LocalDate day = today.toLocalDate();
+        VicesTuning.setDay(day);
         for (Wave wave : waves) {
             for (Club club : ContractManager.uniqueClubs(game)) {
                 Place place = placeOf.apply(club);
@@ -159,12 +161,32 @@ public final class Influenza {
                 if (messages != null && club == game.getCurrentClub()) {
                     boolean arrived = day.equals(wave.arrivalIn(place.id()));
                     if (arrived || !struck.isEmpty()) {
-                        messages.deliverMessage(letter(club, place, struck, day, arrived));
+                        Message letter = letter(club, place, struck, day, arrived);
+                        String notes = constitutionNotes(game, struck);
+                        if (!notes.isEmpty()) {
+                            letter.setPlainTextMessage(letter.getPlainTextMessage() + "\n" + notes);
+                        }
+                        messages.deliverMessage(letter);
                     }
                 }
             }
         }
         return all;
+    }
+
+    /** VH-3a: the trainer's note on each man struck whom the club's judges have seen enough of (a word, no number). */
+    static String constitutionNotes(SaveGame game, List<Player> struck) {
+        StringBuilder out = new StringBuilder();
+        for (Player p : struck) {
+            if (com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown.known(game, p)) {
+                if (out.length() > 0) {
+                    out.append("\n");
+                }
+                out.append(LanguageModLoader.format("drink_note_line", InjuryManager.nameOf(p),
+                        LanguageModLoader.getValue(Constitution.wordKey(p))));
+            }
+        }
+        return out.toString();
     }
 
     /** One club's day under a wave: a draw per man in squad order; at least eleven stay fit. */
@@ -185,7 +207,7 @@ public final class Influenza {
             if (draw >= chance(wave, p, day) || available && fit <= Availability.SIDE) {
                 continue;
             }
-            int days = wave.minDays() + rng.nextInt(wave.maxDays() - wave.minDays() + 1);
+            int days = Constitution.scaleDays(p, wave.minDays() + rng.nextInt(wave.maxDays() - wave.minDays() + 1));
             p.setInjury(new PlayerInjury(InjuryKind.INFLUENZA, day.atStartOfDay(), days, null));
             if (available) {
                 fit--;
@@ -195,9 +217,21 @@ public final class Influenza {
         return struck;
     }
 
+    /** VH-2a: the code defaults of the "influenza" tuning group (health/tuning.json overlays them per era). */
+    public static Map<String, Double> codeDefaults() {
+        Map<String, Double> m = new LinkedHashMap<>();
+        m.put("age-step", (double) AGE_STEP);
+        m.put("age-min", (double) AGE_MIN);
+        m.put("age-max", (double) AGE_MAX);
+        m.put("condition-mid", (double) CONDITION_MID);
+        m.put("condition-min", (double) CONDITION_MIN);
+        m.put("condition-max", (double) CONDITION_MAX);
+        return m;
+    }
+
     /** A man's chance today: the wave's daily chance times his age and condition factors. */
     static double chance(Wave wave, Player p, LocalDate day) {
-        return wave.dailyChance() * ageFactor(p, day) * conditionFactor(p);
+        return wave.dailyChance() * ageFactor(p, day) * conditionFactor(p) * Constitution.illnessFactor(p); // VH-3a
     }
 
     static double ageFactor(Player p, LocalDate day) {
@@ -205,14 +239,18 @@ public final class Influenza {
             return 1;
         }
         long age = ChronoUnit.YEARS.between(p.getPerson().getBirthDate().toLocalDate(), day);
-        return Math.max(AGE_MIN, Math.min(AGE_MAX, 1 + (age - 25) * AGE_STEP));
+        return Math.max(VicesTuning.num("influenza", "age-min", AGE_MIN),
+                Math.min(VicesTuning.num("influenza", "age-max", AGE_MAX),
+                        1 + (age - 25) * VicesTuning.num("influenza", "age-step", AGE_STEP)));
     }
 
     static double conditionFactor(Player p) {
         if (p.getCondition() == null) {
             return 1;
         }
-        return Math.max(CONDITION_MIN, Math.min(CONDITION_MAX, 1 + (CONDITION_MID - p.getCondition()) / 100.0));
+        return Math.max(VicesTuning.num("influenza", "condition-min", CONDITION_MIN),
+                Math.min(VicesTuning.num("influenza", "condition-max", CONDITION_MAX),
+                        1 + (VicesTuning.num("influenza", "condition-mid", CONDITION_MID) - p.getCondition()) / 100.0));
     }
 
     /** @return the club's men abed with influenza on that day */

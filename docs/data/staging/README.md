@@ -123,3 +123,27 @@ Blockers per season:
   so Accrington is 1892-93; Everton keeps him); Forest 1897-98 re-pointed `tom-mcinnes-1869` to `tom-mcinnes-1873` (1893-96
   Forest squads were not staged with the 1869 id; the 1869 man stays at Notts County, Third Lanark, Everton).
 - `STRICT_SQUAD_DUPLICATES` is now **True** (scoped doubles 0/0/0/0; `validate_staging` 0 errors).
+
+## Reserve competitions 1888-93 (RES-03a, 2026-12-03)
+Staged for RES-03b: competitions `lancashire-combination`, `the-combination`, `north-east-lancashire-league`,
+`birmingham-district-league` in `competitions.json`; editions (season.json shape, not read by the validator, like the Southern
+League file) in `proposed/reserve_competitions_1888-93.json`. **Convention:** a participant `<club-id>:reserves` is that club's
+second eleven (the game's second sheet; no club record, no new ids); a plain id is an independent club
+(`independentParticipants` lists them; most are not in `clubs.json`: generate as local sides or stage later). Burnley Swifts and
+Stoke Swifts are written `burnley:reserves` / `stoke:reserves`.
+
+| Season | Editions | Reserve sides of League/Alliance clubs | Sources |
+|---|---|---|---|
+| 1889-90 | NE Lancashire League (12, no reserves) | none | Wikipedia (unverified) |
+| 1890-91 | The Combination (9, no reserves); NE Lancashire (12) | Accrington, Blackburn Rovers, Burnley Swifts | RSSSF, Wikipedia |
+| 1891-92 | Lancashire Combination (9); The Combination (12); NE Lancashire (12) | Blackburn R., Bolton W., Preston NE; Everton, Stoke; Accrington, Burnley, Darwen | RSSSF x2 (verified), Wikipedia |
+| 1892-93 | Lancashire Combination (11); The Combination (12); NE Lancashire (12); Birmingham & District (placeholder) | Blackburn R., Darwen, Newton Heath, Bolton W., Ardwick, Preston NE; Everton, Stoke; Accrington, Burnley; Wolves | RSSSF x2, Wikipedia, fchd |
+
+Sourced: the Lancashire Combination (founded 1891-92) and The Combination tables (RSSSF, rows read in full: Everton II won
+1891-92 and 1892-93, Blackburn Rovers II won the Lancashire Combination). **Thin:** NE Lancashire membership is reconstructed
+from one Wikipedia change table (1892-93 champion conflicts inside it: Burnley Swifts in the text, Darwen reserves in the table);
+Stoke Swifts = Stoke's second eleven is a name match; Birmingham & District League 1889-92 were not completed, 1892-93 only the
+champions (Wolves reserves, fchd.info) are known, so no member list (placeholder). **Checked, no reserves 1889-93:** Lancashire
+League and Midland League (RSSSF tables; reserves first appear 1897-99). **Not found:** county cups (Lancashire Senior Cup was
+open to first teams; reserve entries unsourced), Sheffield, Notts, Derbyshire and Staffordshire second-eleven competitions
+(Sheffield reserves appear from 1896-97), and results or fixtures for any edition (formats only: one round home and away).

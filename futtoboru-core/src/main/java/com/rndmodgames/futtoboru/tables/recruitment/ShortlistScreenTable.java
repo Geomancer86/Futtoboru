@@ -275,6 +275,11 @@ public class ShortlistScreenTable extends VisTable {
             }
             if (last == null || !last.isOpen()) {
                 VisTextButton offer = new VisTextButton(text("signing_offer"));
+                // WHYNOT (2026-12-03 playtest): when the offer would fail, the plain reason beside the button
+                String whyOffer = Signings.whyNot(save, currentClub, p, today.toLocalDate());
+                if (whyOffer != null) {
+                    UiTooltips.tipText(offer, text(whyOffer));
+                }
                 offer.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
@@ -285,6 +290,14 @@ public class ShortlistScreenTable extends VisTable {
                     }
                 });
                 offerCell.add(offer).left();
+                if (whyOffer != null) {
+                    offerCell.row();
+                    VisLabel whyLabel = new VisLabel(text(whyOffer));
+                    whyLabel.setWrap(true);
+                    whyLabel.setName("whynot-offer");
+                    whyLabel.setColor(UiTheme.color("state.negative"));
+                    offerCell.add(whyLabel).left().width(UiTheme.size("col.long"));
+                }
             }
             if (last != null && last.isOpen()) {
                 VisTextButton withdraw = new VisTextButton(text("offer_withdraw"));

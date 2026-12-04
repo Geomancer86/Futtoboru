@@ -125,6 +125,9 @@ public final class GroundWorks {
         if (underWay(club) != null) {
             return "motion_ground_building";
         }
+        if (GroundMoves.underWay(club)) {
+            return "ground_move_busy"; // GRD-03b: no works at a ground the club is leaving
+        }
         if (w.places() == 0 && built(club, kind)) {
             return "motion_ground_have"; // GRD-02: turnstiles are fitted once
         }

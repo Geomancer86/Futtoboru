@@ -234,6 +234,11 @@ public final class TrialDays {
             SceneResult r = TrialScenes.play(in, root);
             results.add(r);
             minutes += ObservationAccumulator.minutes(r, man.getId());
+            // TAC-06: a practice match teaches the club its tactic in force a little (no draw)
+            if (in.type() == SceneType.TRIAL_MATCH || in.type() == SceneType.PRACTICE_GAME) {
+                com.rndmodgames.futtoboru.engine.team.Familiarity.practiceMatch(game, club,
+                        ObservationAccumulator.minutes(r, man.getId()));
+            }
         }
         TrialDay day = new TrialDay(club.getId(), man.getId(), today, session);
         for (SceneType t : types) {

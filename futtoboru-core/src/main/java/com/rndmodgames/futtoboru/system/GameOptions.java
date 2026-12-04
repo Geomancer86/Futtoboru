@@ -115,6 +115,44 @@ public final class GameOptions {
     }
 
     public static final AutosaveMode DEFAULT_AUTOSAVE_MODE = AutosaveMode.MONTHLY;
+
+    /**
+     * VH-2a: the content setting "Vices": shown (the period's plain words, default) or softened (drink wording in
+     * letters and notes becomes "a matter of conduct" and the drink rumour letters pause for the player's club). The
+     * engine runs unchanged for every club either way; only what the player is told differs.
+     */
+    public enum ViceMode {
+        SHOWN, SOFTENED;
+
+        /** {@code vice_mode_shown}, {@code vice_mode_softened} */
+        public String labelKey() {
+            return "vice_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static ViceMode parse(String saved) {
+            if (saved != null) {
+                for (ViceMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_VICE_MODE;
+        }
+    }
+
+    public static final ViceMode DEFAULT_VICE_MODE = ViceMode.SHOWN;
+    private static volatile ViceMode viceMode = DEFAULT_VICE_MODE;
+
+    public static ViceMode viceMode() {
+        return viceMode;
+    }
+
+    /** VH-2a: null keeps the default */
+    public static void setViceMode(ViceMode mode) {
+        viceMode = mode != null ? mode : DEFAULT_VICE_MODE;
+    }
     private static volatile AutosaveMode autosaveMode = DEFAULT_AUTOSAVE_MODE;
 
     /** SET-QOL: the speeds of the watched match; the last one picked is used for the next match */
@@ -488,6 +526,7 @@ public final class GameOptions {
         tickerMode = preferences.getTickerMode();
         tickerSpeed = preferences.getTickerSpeed();
         autosaveMode = preferences.getAutosaveMode();
+        viceMode = preferences.getViceMode();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -505,6 +544,7 @@ public final class GameOptions {
         tickerMode = DEFAULT_TICKER_MODE;
         tickerSpeed = DEFAULT_TICKER_SPEED;
         autosaveMode = DEFAULT_AUTOSAVE_MODE;
+        viceMode = DEFAULT_VICE_MODE;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

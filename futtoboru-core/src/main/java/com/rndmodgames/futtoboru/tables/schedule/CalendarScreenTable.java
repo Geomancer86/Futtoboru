@@ -1,16 +1,14 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
+import java.time.LocalDate;
 import java.time.YearMonth;
 import java.util.List;
 
-import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.ui.UiScroll;
-import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /**
  * F-15, U-21 (PT-D04): the Calendar screen. The month grid of the club's fixtures, training weeks away and scheduled
@@ -51,28 +49,17 @@ public class CalendarScreenTable extends VisTable {
         if (month == null) {
             month = thisMonth;
         }
-        VisTable left = new VisTable();
-        left.top();
-        left.add(MonthView.navigation(month, thisMonth, m -> {
+        List<CalendarData.Cell> cells = CalendarData.forGame(save, month);
+        LocalDate today = save.getGameDate().toLocalDate();
+        // F-15/PT-D04: the Calendar and the Schedule share one maintained layout (MonthView.page); here the right
+        // column is just the upcoming-fixtures card, a day click routes to Arrange a friendly, a fixture opens itself.
+        VisTable right = new VisTable();
+        right.top();
+        right.add(MonthView.upcomingCard(save, skin, this::open)).growX().row();
+        add(MonthView.page(cells, month, thisMonth, null, skin, "calendar_free_day_hint", m -> {
             month = m;
             updateDynamicComponents();
-        })).growX().padBottom(UiTheme.space("sm")).row();
-        List<CalendarData.Cell> cells = CalendarData.forGame(save, month);
-        java.time.LocalDate today = save.getGameDate().toLocalDate();
-        left.add(MonthView.grid(cells, null, skin, day -> pickDay(cells, day, today), this::open)).growX().row();
-        left.add(MonthView.legend()).left().padTop(UiTheme.space("sm")).row();
-        com.kotcrab.vis.ui.widget.VisLabel hint = new com.kotcrab.vis.ui.widget.VisLabel(
-                com.rndmodgames.localization.LanguageModLoader.getValue("calendar_free_day_hint"), UiTheme.style("label.small"));
-        hint.setColor(UiTheme.color("text.muted"));
-        left.add(hint).left().padTop(UiTheme.space("xs")).row();
-
-        VisTable page = new VisTable();
-        page.top();
-        page.add(left).top().grow().minWidth(UiTheme.space("none"));
-        page.add(MonthView.upcomingCard(save, skin, this::open)).top().width(UiTheme.size("schedule.form.w"))
-                .padLeft(UiTheme.space("md"));
-        VisScrollPane scroll = UiScroll.vertical(page);
-        add(scroll).grow();
+        }, day -> pickDay(cells, day, today), this::open, right)).grow();
     }
 
     /** QOL-05: a click on a free day opens Arrange a friendly on that date (the Schedule's form) */

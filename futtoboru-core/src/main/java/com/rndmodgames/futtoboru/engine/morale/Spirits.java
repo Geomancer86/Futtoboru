@@ -161,7 +161,7 @@ public final class Spirits {
 
     /** A fine: one-off fall in his spirits. */
     public static void fine(Player p) {
-        add(rules(), p, rules().get(FINE));
+        add(rules(), p, com.rndmodgames.futtoboru.engine.discipline.Temperament.swing(p, rules().get(FINE))); // VH-3a
     }
 
     /** DIS-01: a one-off change of his spirits (kept within min..max). */
@@ -182,6 +182,7 @@ public final class Spirits {
         Map<String, Double> rules = rules();
         for (Club club : ContractManager.uniqueClubs(game)) {
             weekly(game, club, today, rules);
+            com.rndmodgames.futtoboru.engine.discipline.RuleBook.weekly(club, today); // DIS-03: the men and the rule book
         }
     }
 
@@ -249,7 +250,8 @@ public final class Spirits {
             // left out: only when he was fit to play ON MATCH DAY (a hurt man is not slighted, even if fit by Monday)
             List<Long> out = home ? m.getHomeOutIds() : m.getAwayOutIds();
             boolean fit = out != null ? !out.contains(p.getId()) : Availability.isAvailable(p); // old saves: today's
-            return fit ? rules.get(LEFT_OUT) : 0;
+            // VH-3a: a hot head takes being dropped harder
+            return fit ? com.rndmodgames.futtoboru.engine.discipline.Temperament.swing(p, rules.get(LEFT_OUT)) : 0;
         }
         double d = rules.get(PICKED) + word;
         int mine = home ? goals(m.getHomeGoals()) : goals(m.getAwayGoals());

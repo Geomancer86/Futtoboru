@@ -80,9 +80,13 @@ public final class InboxDelegate {
     public static final String OPT_RELEASE = "release";
     /** DEL-01b: trainer applicants (engage the best of them; or {@link #OPT_DECLINE} them all) */
     public static final String OPT_ENGAGE = "engage";
+    /** DELEG-EXT: the committee's answer to a signing proposal (engage the men the club can afford; or hold off) */
+    public static final String OPT_SIGN = "sign";
+    public static final String OPT_HOLD = "hold";
 
     private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer(),
-            new DisciplineScorer(), new PetitionScorer(), new UnrestScorer(), new TrainerApplicantScorer());
+            new DisciplineScorer(), new PetitionScorer(), new UnrestScorer(), new TrainerApplicantScorer(),
+            new ContractScorer());
 
     private InboxDelegate() {
     }
@@ -633,6 +637,107 @@ public final class InboxDelegate {
                 }
             }
             return null;
+        }
+    }
+
+    /**
+     * DELEG-EXT: the committee's answer to a signing proposal (a {@code SIGNING_PROPOSAL} letter, BUG-12): engage the
+     * recommended men the club can afford within its means and the era wage cap, hold off when none fit. The men struck
+     * are decided by {@link com.rndmodgames.futtoboru.engine.contracts.ContractManager#unaffordable} (no draw); the
+     * rating in words + stars is how the delegate rates the men he would bring in (his {@link ClubJudges#quality}).
+     * Only the player's club gets such a letter (AI clubs fill their squads at the rollover), so it serves his desk.
+     */
+    static final class ContractScorer implements OptionScorer {
+
+        @Override
+        public boolean handles(SaveGame game, Message letter) {
+            if (game == null || letter == null
+                    || !com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL
+                            .equals(letter.getMessageType())) {
+                return false;
+            }
+            return proposalFor(game, ownerClubId(game, letter)) != null;
+        }
+
+        @Override
+        public Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+            com.rndmodgames.futtoboru.data.SigningProposal proposal = proposalFor(game, club.getId());
+            if (proposal == null) {
+                return new Choice(OPT_HOLD, PerceptionStars.NONE, "inbox_deleg_choice_hold");
+            }
+            java.util.Set<Long> struck = struck(game, club, proposal);
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            PerceptionStars.Rating best = PerceptionStars.NONE;
+            boolean anySign = false;
+            for (Long id : proposal.getPlayers()) {
+                if (struck.contains(id)) {
+                    continue;
+                }
+                Player p = Shortlists.man(game, id);
+                if (p == null) {
+                    continue;
+                }
+                anySign = true;
+                best = better(best, PerceptionStars.of(judges.quality(p)));
+            }
+            return anySign ? new Choice(OPT_SIGN, best, "inbox_deleg_choice_sign")
+                    : new Choice(OPT_HOLD, best, "inbox_deleg_choice_hold");
+        }
+
+        /** DEL-01c: each recommended man, his stars as the delegate sees him, and whether the club can afford him */
+        @Override
+        public List<Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root,
+                Choice choice) {
+            List<Weighed> out = new ArrayList<>();
+            com.rndmodgames.futtoboru.data.SigningProposal proposal = proposalFor(game, club.getId());
+            if (proposal == null) {
+                return out;
+            }
+            java.util.Set<Long> struck = struck(game, club, proposal);
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            for (Long id : proposal.getPlayers()) {
+                Player p = Shortlists.man(game, id);
+                if (p == null) {
+                    continue;
+                }
+                boolean sign = !struck.contains(id);
+                out.add(new Weighed(WhyLine.of("inbox_deleg_weigh_man",
+                        com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p),
+                        WhyLine.word(sign ? "inbox_deleg_choice_sign" : "inbox_deleg_choice_hold")),
+                        PerceptionStars.of(judges.quality(p)), sign));
+            }
+            return out;
+        }
+
+        @Override
+        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root,
+                MessageManager messages) {
+            com.rndmodgames.futtoboru.data.SigningProposal proposal = proposalFor(game, club.getId());
+            if (proposal == null) {
+                return;
+            }
+            java.util.Set<Long> struck = OPT_HOLD.equals(choice.optionId())
+                    ? new java.util.LinkedHashSet<>(proposal.getPlayers()) // hold off: strike them all
+                    : struck(game, club, proposal);
+            com.rndmodgames.futtoboru.engine.contracts.ContractManager.signProposed(game, struck, root);
+        }
+
+        @Override
+        public Long ownerClubId(SaveGame game, Message letter) {
+            return letter != null && letter.getActionData() instanceof Number
+                    ? ((Number) letter.getActionData()).longValue() : null;
+        }
+
+        private static java.util.Set<Long> struck(SaveGame game, Club club,
+                com.rndmodgames.futtoboru.data.SigningProposal proposal) {
+            LocalDate day = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+            return com.rndmodgames.futtoboru.engine.contracts.ContractManager.unaffordable(game, club, proposal, day);
+        }
+
+        /** @return the pending signing proposal when it belongs to {@code clubId}, else null */
+        private static com.rndmodgames.futtoboru.data.SigningProposal proposalFor(SaveGame game, Long clubId) {
+            com.rndmodgames.futtoboru.data.SigningProposal p = game != null ? game.getProposedSignings() : null;
+            return p != null && clubId != null && clubId.equals(p.getClub()) ? p : null;
         }
     }
 

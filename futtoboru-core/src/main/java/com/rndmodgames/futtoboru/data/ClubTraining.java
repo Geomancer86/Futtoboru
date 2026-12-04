@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.data;
 
 import java.io.Serializable;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -28,6 +29,20 @@ public class ClubTraining implements Serializable {
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
+    /** TRN-03a: the trainer's methods the secretary set, kind to method id (optional: an older save has none). */
+    private java.util.Map<String, String> regime;
+    /** TRN-03a: true when the club could not pay its regime on a Monday and dropped back to the plain methods. */
+    private Boolean regimeLapsed;
+    /** TR-5a: the weekdays (0 = Monday .. 5 = Saturday) whose session the secretary handed to the captain (optional). */
+    private List<Integer> captainDays;
+    /** TR-5a: the committee man invited to the walks (his full name) and the Monday of the week he was asked for. */
+    private String guest;
+    private LocalDateTime guestWeek;
+    /** TR-6a: an AI club's training profile id (hard, careful, thrifty) and the trainer it was drawn for (optional). */
+    private String profile;
+    private Long profileTrainer;
+    /** TR-6a: pence the club has spent on training (regimes and weeks away) since the game began (optional). */
+    private Long spentPence;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -91,5 +106,106 @@ public class ClubTraining implements Serializable {
             reports = new ArrayList<>();
         }
         return reports;
+    }
+
+    /** @return kind to method id of the regime (empty = the plain methods of the era) */
+    public java.util.Map<String, String> getRegime() {
+        if (regime == null) {
+            regime = new java.util.LinkedHashMap<>();
+        }
+        return regime;
+    }
+
+    public boolean isRegimeLapsed() {
+        return Boolean.TRUE.equals(regimeLapsed);
+    }
+
+    public void setRegimeLapsed(boolean regimeLapsed) {
+        this.regimeLapsed = regimeLapsed ? Boolean.TRUE : null;
+    }
+
+    /** @return the weekdays (0 = Monday) handed to the captain (never null) */
+    public List<Integer> getCaptainDays() {
+        if (captainDays == null) {
+            captainDays = new ArrayList<>();
+        }
+        return captainDays;
+    }
+
+    public boolean isCaptainDay(int weekday) {
+        return captainDays != null && captainDays.contains(weekday);
+    }
+
+    /** Hands that weekday's session to the captain (or takes it back). */
+    public void setCaptainDay(int weekday, boolean captain) {
+        List<Integer> d = getCaptainDays();
+        d.remove(Integer.valueOf(weekday));
+        if (captain) {
+            d.add(weekday);
+        }
+        if (d.isEmpty()) {
+            captainDays = null;
+        }
+    }
+
+    /** @return the committee man asked to this week's walks (his full name), or null */
+    public String getGuest() {
+        return guest;
+    }
+
+    public LocalDateTime getGuestWeek() {
+        return guestWeek;
+    }
+
+    /** Asks that committee man to the walks of the week starting {@code weekStart} (null name: withdraws). */
+    public void setGuest(String guest, LocalDateTime weekStart) {
+        this.guest = guest;
+        this.guestWeek = guest != null ? weekStart : null;
+    }
+
+    /** @return the AI club's training profile id, or null (none drawn: the player's club, an older save) */
+    public String getProfile() {
+        return profile;
+    }
+
+    public Long getProfileTrainer() {
+        return profileTrainer;
+    }
+
+    public void setProfile(String profile, Long trainerId) {
+        this.profile = profile;
+        this.profileTrainer = trainerId;
+    }
+
+    // TR-7a: the player's club's rival-news memory (optional: an older save reads null)
+    private LocalDateTime rivalNewsOn;
+    private java.util.Map<String, String> rivalNewsSeen; // club id -> ISO date
+
+    /** @return the day the last rival training line ran, or null */
+    public java.time.LocalDate getRivalNewsOn() {
+        return rivalNewsOn != null ? rivalNewsOn.toLocalDate() : null;
+    }
+
+    /** @return the day a rival club's training line last ran, or null */
+    public java.time.LocalDate getRivalNewsOf(Long clubId) {
+        String at = rivalNewsSeen != null ? rivalNewsSeen.get(String.valueOf(clubId)) : null;
+        return at != null ? java.time.LocalDate.parse(at) : null;
+    }
+
+    public void setRivalNews(Long clubId, java.time.LocalDate day) {
+        rivalNewsOn = day.atStartOfDay();
+        if (rivalNewsSeen == null) {
+            rivalNewsSeen = new java.util.HashMap<>();
+        }
+        rivalNewsSeen.put(String.valueOf(clubId), day.toString());
+    }
+
+    /** @return pence spent on training since the game began */
+    public long getSpentPence() {
+        return spentPence != null ? spentPence : 0L;
+    }
+
+    public void addSpentPence(long pence) {
+        spentPence = getSpentPence() + pence;
     }
 }

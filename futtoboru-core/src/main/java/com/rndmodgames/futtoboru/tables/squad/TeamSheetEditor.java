@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.SelectionMode;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
@@ -174,6 +175,13 @@ public class TeamSheetEditor extends VisTable {
                     .width(UiTheme.size("col.wide"));
             head.row();
         }
+        // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
+        if (editable) {
+            head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_fill_by")),
+                    "tip_team_sheet_fill_by")).left().width(UiTheme.size("col.number"));
+            head.add(modeBox()).left().width(UiTheme.size("col.wide"));
+            head.row();
+        }
         tactics.add(head).left();
         tactics.row();
         if (editable) {
@@ -234,6 +242,28 @@ public class TeamSheetEditor extends VisTable {
         }
         if (warnings.hasChildren()) {
             tactics.add(warnings).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
+        // TAC-06: how well the club knows the tactic in force (words and stars, each layer on hover; no effect yet)
+        if (game != null) {
+            tactics.add(new FamiliarityLine(game, club, sheet.getTactic())).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
+        // TAC-07: how well these men know each other in these places (words and stars; no effect on results yet)
+        if (game != null) {
+            tactics.add(new UnderstandingCard(game, club, sheet)).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+            // TAC-10: the record of each system the club has played
+            VisTextButton ledger = new VisTextButton(LanguageModLoader.getValue("ledger_open"));
+            ledger.setName("ledgerOpen");
+            UiTooltips.tip(ledger, "tip_ledger_open");
+            ledger.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    openLedger();
+                }
+            });
+            tactics.add(ledger).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
 
@@ -367,6 +397,22 @@ public class TeamSheetEditor extends VisTable {
                         changed();
                     }
                 });
+    }
+
+    /** TAC-10: the club's tactics ledger in a window of its own. */
+    private void openLedger() {
+        if (getStage() == null || game == null) {
+            return;
+        }
+        com.kotcrab.vis.ui.widget.VisDialog dialog = new com.kotcrab.vis.ui.widget.VisDialog(
+                LanguageModLoader.getValue("ledger_heading"));
+        dialog.setModal(true);
+        float width = Math.min(960, getStage().getWidth() - 40);
+        float height = Math.min(620, getStage().getHeight() - 120);
+        dialog.getContentTable().add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(new TacticLedgerView(game, club)))
+                .width(width).height(height);
+        dialog.button(LanguageModLoader.getValue("ledger_close"));
+        UiDialogs.show(getStage(), dialog);
     }
 
     private void info(String title, String text) {
@@ -562,6 +608,32 @@ public class TeamSheetEditor extends VisTable {
         String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
         String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
         return (first + " " + last).trim();
+    }
+
+    /**
+     * XI-ROTATE: the mode that fills the eleven. Choosing one fills a legal eleven at once (still hand-editable); the
+     * box keeps the sheet's current mode selected so he sees how it last filled.
+     */
+    private VisSelectBox<SelectionMode> modeBox() {
+        VisSelectBox<SelectionMode> box = new VisSelectBox<SelectionMode>() {
+            @Override
+            protected String toString(SelectionMode mode) {
+                return LanguageModLoader.getValue(mode.labelKey());
+            }
+        };
+        box.setName("selectionMode");
+        box.setItems(SelectionMode.values());
+        box.setSelected(sheet.getSelectionMode());
+        UiTooltips.tip(box, sheet.getSelectionMode().tipKey());
+        box.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                TeamSheets.applyMode(club, box.getSelected());
+                sheet = TeamSheets.standing(club);
+                TeamSheetEditor.this.changed();
+            }
+        });
+        return box;
     }
 
     private VisSelectBox<TeamShape> shapeBox() {

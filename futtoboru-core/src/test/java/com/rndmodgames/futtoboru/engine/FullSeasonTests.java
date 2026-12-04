@@ -200,7 +200,9 @@ class FullSeasonTests extends BaseTest {
     void everyCupEntrantIsKnockedOutOnceExceptTheWinner() {
         CompetitionEdition cup = first.cupEdition;
         int entrants = cup.getParticipantClubsIds().size();
-        assertEquals(32, entrants, "1888-89 FA Cup proper: 32 clubs");
+        // FIX-CUPBOT: the 32 of the real first round proper and the three League clubs out of the real qualifying
+        // rounds (Bolton, Everton, Stoke), who play one qualifying round here instead (D17)
+        assertEquals(35, entrants, "1888-89 FA Cup: 32 clubs and three League clubs in a qualifying round");
         // every decided tie (a won match: the first match or its replay) knocks one club out
         Map<Long, Integer> losses = new HashMap<>();
         for (Match m : first.cupMatches) {
@@ -529,6 +531,10 @@ class FullSeasonTests extends BaseTest {
                 long after = java.time.temporal.ChronoUnit.DAYS.between(tie, d);
                 assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + d);
                 assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + path);
+            } else if (m.getRound() <= first.cupEdition.getQualifyingRounds()) {
+                // FIX-CUPBOT: the qualifying round is played midweek before the first round proper
+                assertEquals(DayOfWeek.WEDNESDAY, d.getDayOfWeek(), "qualifying tie " + path + " on " + d);
+                assertTrue(d.isAfter(SeasonCalendar.forSeason(1888).cupFirstDraw()), "after the first draw: " + d);
             } else {
                 LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d; // POST-01
                 assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "cup tie " + path + " on " + fixed);
@@ -585,8 +591,10 @@ class FullSeasonTests extends BaseTest {
                 lastRound = Math.max(lastRound, m.getRound());
             }
         }
-        assertEquals(5, lastRound, "32 clubs: five rounds");
-        for (int r = 2; r <= lastRound; r++) {
+        assertEquals(6, lastRound, "a qualifying round and the five rounds of 32 clubs (FIX-CUPBOT)");
+        // FIX-CUPBOT: the one qualifying round is drawn with the first round proper, the exempt clubs' ties known then
+        assertEquals(LocalDate.of(1889, 1, 7), first.roundDrawnOn.get(2), "first round proper drawn in January");
+        for (int r = 3; r <= lastRound; r++) {
             LocalDate drawn = first.roundDrawnOn.get(r);
             assertNotNull(drawn, "round " + r + " drawn");
             assertTrue(!drawn.isBefore(roundDay.get(r - 1).plusDays(2)), "round " + r + " drawn on " + drawn
@@ -943,7 +951,7 @@ class FullSeasonTests extends BaseTest {
             owner.setLastname("Manager");
             owner.setBirthDate(LocalDateTime.of(1850, 1, 1, 0, 0));
             save.setOwner(owner);
-            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
             save.setSelectedCountries(new ArrayList<>(season.getCountries()));
             save.assignId(owner);
             save.getAllPersons().add(owner);
@@ -1067,6 +1075,7 @@ class FullSeasonTests extends BaseTest {
                 for (Match m : c.getScheduledMatches()) {
                     if (e.getId().equals(m.getCompetitionEditionId()) && m.getRound() != null
                             && m.getHomeClubId() != null && m.getAwayClubId() != null
+                            && !com.rndmodgames.futtoboru.engine.cup.CupRounds.undrawn(save, m) // FIX-CUPBOT: a bye
                             && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))) {
                         roundDrawnOn.putIfAbsent(m.getRound(), today);
                     }

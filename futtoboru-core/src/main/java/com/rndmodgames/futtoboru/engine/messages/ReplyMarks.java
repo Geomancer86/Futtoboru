@@ -81,8 +81,13 @@ public final class ReplyMarks {
                     com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.ofLetter(game, m);
             return c == null || !c.isOpen(); // DIS-01: answered once the secretary chose
         }
+        if (com.rndmodgames.futtoboru.engine.discipline.DrinkRumours.MSG_RUMOUR.equals(type)) {
+            com.rndmodgames.futtoboru.data.DrinkRumour r =
+                    com.rndmodgames.futtoboru.engine.discipline.DrinkRumours.ofLetter(game, m);
+            return r == null || !r.isOpen(); // VH-6a: answered once the secretary chose
+        }
         if (com.rndmodgames.futtoboru.engine.injuries.InjuryManager.MSG_INJURY.equals(type)
-                && !com.rndmodgames.futtoboru.engine.injuries.Treatments.ofLetter(game, m).isEmpty()) {
+                &&!com.rndmodgames.futtoboru.engine.injuries.Treatments.ofLetter(game, m).isEmpty()) {
             return com.rndmodgames.futtoboru.engine.injuries.Treatments.answered(game, m); // MED-01: every man's treatment chosen
         }
         if (com.rndmodgames.futtoboru.engine.morale.UnrestRequests.MSG_REQUEST.equals(type)) {

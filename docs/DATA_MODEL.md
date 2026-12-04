@@ -328,6 +328,14 @@ out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since,
 of a squad laid low over it (0..1), `minDays`..`maxDays` abed. All `placeholder` (D30) with sources for the waves'
 existence and spread. A man struck gets `Player.injury` of kind `influenza` (no match roll, not in `injuries.json`).
 
+`health/tuning.json` (VH-2a, spec `vice_tuning`, no runtime ids): one record per tuning number of the vice, illness
+and treatment systems: `group` (`drink-habits`, `drink-rumours`, `influenza`, `constitution`, `temperament`,
+`treatments`), `key`, `value`, and an era `from`..`to` (season start years: 1888 = 1888-89; no `to` = from then on).
+`id` = `<group>-<key>-<from>`, stable. All `placeholder` (D30, gameplay tuning; any historical claim goes to the
+staging pack first, D42). The code keeps its own defaults (`codeDefaults()`) and uses them when no entry covers the
+season; a test pins the shipped values to those defaults. Validators: known group, id form, eras without overlap or
+gap from 1888 to 1891 (`VicesTuning`, `validate.py` `check_vice_tuning`).
+
 `internationals/home_championship.json` (CALL-UP, D44, spec `international_match`, no runtime ids): one record per
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept

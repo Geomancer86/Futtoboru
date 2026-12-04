@@ -446,7 +446,9 @@ class SaveGameTests {
             CompetitionEdition cupEdition = c.getEditions().get(0);
             assertEquals("fa-cup-1888-89", cupEdition.getDataId());
             assertNotNull(cupEdition.getStartDate(), "the cup script opened the data edition");
-            assertEquals(32, cupEdition.getParticipantClubsIds().size(), "participants not added twice");
+            // FIX-CUPBOT (2026-12-03): the 32 clubs of the data list + the 3 League clubs left off it (Bolton, Stoke,
+            // Everton) who now enter a qualifying round; still once each
+            assertEquals(35, cupEdition.getParticipantClubsIds().size(), "participants not added twice");
         }
         assertEquals(1, cups);
         for (Competition c : game.getAllLeagues()) {

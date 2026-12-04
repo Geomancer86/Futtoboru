@@ -38,6 +38,7 @@ public class AnnualMeetingScreenTable extends VisTable {
 
     /** LG-1892b: the second ballot's line (tests find it by name). */
     public static final String SECOND_BALLOT_NAME = "agm-second-ballot";
+    public static final String COMPANY_MOTION_NAME = "agm-company-motion";
 
     private final Futtoboru game;
     private MainMenuManager menuManager;
@@ -160,6 +161,14 @@ public class AnnualMeetingScreenTable extends VisTable {
             ballot.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot) ? "state.positive"
                     : page.secondBallot != null ? "state.negative" : "text.primary"));
             body.add(ballot).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+        }
+        String company = page.companyLine();
+        if (company != null) { // GRD-03c: the limited-company motion, in the minutes
+            VisLabel motion = new VisLabel(company);
+            motion.setName(COMPANY_MOTION_NAME);
+            motion.setWrap(true);
+            motion.setColor(UiTheme.color(AnnualMeetingRecord.MOTION_CARRIED.equals(page.companyMotion) ? "state.positive" : "state.negative"));
+            body.add(motion).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
         }
         if (page.supporters != null) { // FAN-01: the supporters are heard
             VisLabel heard = new VisLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));

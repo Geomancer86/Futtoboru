@@ -70,6 +70,12 @@ public final class DeskRows {
             }
             String scope = rule.str("scope");
             String key = rule.str("key");
+            // TRAIN-AUTO: the secretary's-desk overview is the correspondence load; only letter rules belong on it
+            // (its counts are letters answered). A standing-only rule like training (a non-letter scope) is shown on
+            // the Responsibilities card and its own screen, not here.
+            if (!DelegationPolicy.SCOPE_CATEGORY.equals(scope) && !DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(scope)) {
+                continue;
+            }
             List<Observer> eligible = new ArrayList<>();
             for (Observer o : observers) {
                 String role = InboxDelegate.roleOf(o);

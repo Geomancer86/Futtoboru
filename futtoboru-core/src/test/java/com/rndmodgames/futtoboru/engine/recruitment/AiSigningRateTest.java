@@ -52,13 +52,22 @@ class AiSigningRateTest extends BaseTest {
         List<Map<String, Double>> debts = new ArrayList<>();
         for (int season = 0; season < SEASONS; season++) {
             starts.add(game.getGameDate());
-            int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
-            for (int day = 0; day < 800
-                    && app.getGameEngine().getAuthorityManager().getSeasonRollovers() == before; day++) {
+            // FIX-AIDEBT3: the season ends on the Football League's own rollover (its table back to nothing played);
+            // the rollover counter counts every league, so an Alliance finishing on another day ended a season early
+            boolean played = false;
+            for (int day = 0; day < 800; day++) {
                 NewGameFixture.play(app, game, 1, true);
                 if (day == 30) { // the bands are set by then (day one of a new game has none yet)
                     league.add(leagueClubs(game, CandidatePools.poolSeason(game, game.getGameDate().toLocalDate())));
                 }
+                boolean now = footballLeaguePlayed(game);
+                if (played && !now) {
+                    break;
+                }
+                played |= now;
+            }
+            if (league.size() <= season) { // a season shorter than a month still names its clubs
+                league.add(leagueClubs(game, CandidatePools.poolSeason(game, game.getGameDate().toLocalDate())));
             }
             money.append(money(game, league.get(season))).append("; ");
             debts.add(aiDebts(game));
@@ -83,6 +92,13 @@ class AiSigningRateTest extends BaseTest {
         System.out.println("AIP-02 AI money at each season's end " + money);
         System.out.println("AIP-02 AI books over the run " + books(game));
         System.out.println("AIP-02 AI League signings " + why);
+        StringBuilder owed = new StringBuilder();
+        for (Map<String, Double> d : debts) {
+            owed.append(String.format(Locale.ROOT, "GBP %.0f (most %.0f); ",
+                    d.values().stream().mapToDouble(Double::doubleValue).sum(),
+                    d.values().stream().mapToDouble(Double::doubleValue).max().orElse(0)));
+        }
+        System.out.println("AIP-02 AI debt at each season's end " + owed);
         assertTrue(rate[0] >= 0.5, "the first season's AI clubs strengthen too: " + why);
         double later = (rate[1] + rate[2]) / 2;
         assertTrue(later >= 2 && later <= 5, "two to five men a League club a season: " + why);
@@ -181,6 +197,20 @@ class AiSigningRateTest extends BaseTest {
         }
         return String.format(Locale.ROOT, "player wages GBP %.0f, one-off payments GBP %.0f, all expenses GBP %.0f; balances"
                 + " at the end GBP %.0f net", wages, oneOff, all, net);
+    }
+
+    /** @return whether the Football League's table shows a match played (false again once it rolls over) */
+    private static boolean footballLeaguePlayed(SaveGame game) {
+        com.rndmodgames.futtoboru.data.League fl = com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(game);
+        if (fl == null || fl.getLeagueClubs() == null) {
+            return false;
+        }
+        for (Club c : fl.getLeagueClubs()) {
+            if (c != null && c.getMatchesPlayed() != null && c.getMatchesPlayed() > 0) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static Set<Long> leagueClubs(SaveGame game, int season) {

@@ -34,13 +34,14 @@ public final class NewGameClubs {
                 if (comp == null) {
                     continue;
                 }
+                // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
                 if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
-                    if (!game.getAllCups().contains(comp)) {
-                        game.getAllCups().add(comp);
+                    if (!listsCompetition(game.getAllCups(), comp)) {
+                        game.getAllCups().add(comp.copyForGame());
                     }
                 } else if (Competition.COMPETITION_LEAGUE.equals(comp.getCompetitionType())) {
-                    if (!game.getAllLeagues().contains(comp)) {
-                        game.getAllLeagues().add(comp);
+                    if (!listsCompetition(game.getAllLeagues(), comp)) {
+                        game.getAllLeagues().add(comp.copyForGame());
                     }
                 }
                 if (comp.getEditions() == null) {
@@ -87,5 +88,15 @@ public final class NewGameClubs {
             }
         }
         return game.getAllClubs().size();
+    }
+
+    /** @return whether the list already holds the competition (the same object or one with its id) */
+    static boolean listsCompetition(List<Competition> list, Competition comp) {
+        for (Competition c : list) {
+            if (c == comp || (c != null && c.getId() != null && c.getId().equals(comp.getId()))) {
+                return true;
+            }
+        }
+        return false;
     }
 }

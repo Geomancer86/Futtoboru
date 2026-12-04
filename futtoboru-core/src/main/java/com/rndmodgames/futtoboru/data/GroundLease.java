@@ -51,7 +51,18 @@ public class GroundLease implements Serializable {
     private String patronName;
     private String patronTie;
 
+    /** GRD-03b: a move of ground decided or done (optional in saves) */
+    private GroundMove move;
+
     public GroundLease() {
+    }
+
+    public GroundMove getMove() {
+        return move;
+    }
+
+    public void setMove(GroundMove move) {
+        this.move = move;
     }
 
     public String getLandlordKind() {

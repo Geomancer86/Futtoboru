@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -218,12 +220,32 @@ public class HomeScreenTable extends VisTable {
             String opponent = fixture.opponent() != null ? fixture.opponent() : text("dashboard_opponent_tbd");
             line(card, format("dashboard_fixture_line", opponent, text(fixture.home() ? "dashboard_home" : "dashboard_away")),
                     "text.primary");
+            // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, so the player spots it at a glance
+            if (fixture.tags() != null && !fixture.tags().isEmpty()) {
+                card.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badges(fixture.tags())).left().growX()
+                        .minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
+                card.row();
+            }
             String competition = fixture.competition() != null ? fixture.competition() : matchType(fixture.matchType());
             line(card, competition + ", " + GameFormat.weekdayDate(fixture.date()), "text.secondary");
             String when = fixture.daysUntil() <= 0 ? text("dashboard_today")
                     : fixture.daysUntil() == 1 ? text("dashboard_tomorrow")
                     : format("dashboard_in_days", fixture.daysUntil());
             line(card, when, fixture.daysUntil() <= 1 ? "state.warning" : "text.secondary");
+            // HOME-WIDGETS: our club's view of the opponent, in words and stars (STARS-02, as the Match Preview)
+            Futtoboru app = (Futtoboru) game;
+            com.rndmodgames.futtoboru.system.SaveGame save = app.getSession().getGame();
+            HomeDashboard.OpponentView view = HomeDashboard.opponentView(save, Futtoboru.randomOf(app),
+                    save.getCurrentClub(), dashboard.getDate());
+            if (view != null) {
+                VisLabel lead = new VisLabel(text("dashboard_opponent_label"));
+                lead.setColor(UiTheme.color("text.secondary"));
+                card.add(lead).left().growX().padBottom(UiTheme.space("xxs"));
+                card.row();
+                card.add(PerceptionCard.verdict(text(view.wordKey()), view.rating(), null, false)).left()
+                        .padBottom(UiTheme.space("xxs"));
+                card.row();
+            }
         }
         link(card, "schedule", GameScreenId.SCHEDULE);
         return card;
@@ -232,15 +254,34 @@ public class HomeScreenTable extends VisTable {
     private VisTable leagueCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_league_position");
         HomeDashboard.LeaguePosition league = dashboard.getLeaguePosition();
-        if (league == null) {
+        HomeDashboard.LeagueSlice slice = dashboard.getLeagueSlice();
+        if (league == null || slice == null) {
             line(card, text("dashboard_no_league"), "text.muted");
         } else {
             line(card, league.league(), "text.primary");
             line(card, format("dashboard_position", league.position(), league.clubs()),
                     league.position() == 1 ? "state.winner" : "text.primary");
-            line(card, format("dashboard_played_points", league.played(), league.points()), "text.secondary");
+            // HOME-WIDGETS: a slice of the table a few rows either side of us, our own row picked out
+            VisTable rows = new VisTable();
+            rows.defaults().left().padBottom(UiTheme.space("xxs"));
+            for (HomeDashboard.TableRow row : slice.rows()) {
+                VisLabel rank = new VisLabel(format("dashboard_table_rank", row.position(), row.club()));
+                rank.setColor(UiTheme.color(row.mine() ? (row.position() == 1 ? "state.winner" : "text.primary")
+                        : "text.secondary"));
+                rows.add(rank).growX().left();
+                VisLabel pts = new VisLabel(format("dashboard_table_pts", row.points()));
+                pts.setColor(UiTheme.color(row.mine() ? "text.primary" : "text.secondary"));
+                rows.add(pts).right().padLeft(UiTheme.space("md"));
+                rows.row();
+            }
+            card.add(rows).growX().left().padBottom(UiTheme.space("xxs"));
+            card.row();
+            if (slice.truncated()) {
+                line(card, format("dashboard_table_more", slice.totalClubs()), "text.muted");
+            }
         }
-        link(card, "competitions", GameScreenId.COMPETITIONS);
+        // the expand control: the full league table on the Competitions screen
+        link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
         return card;
     }
 
@@ -259,6 +300,19 @@ public class HomeScreenTable extends VisTable {
         VisTable card = card("dashboard_balance");
         BigDecimal balance = dashboard.getBalance();
         line(card, Money.format(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        // HOME-WIDGETS: two reading cues - the week's direction and wages against income (figures only on the dial)
+        HomeDashboard.BalanceCue cue = dashboard.getBalanceCue();
+        if (cue != null) {
+            String trend = cue.trendSign() != 0 && GameOptions.showFigures() && cue.periodNet() != null
+                    ? format("stars_word_figure", text(cue.trendKey()), Money.format(cue.periodNet()))
+                    : text(cue.trendKey());
+            line(card, trend, cue.trendSign() > 0 ? "state.positive"
+                    : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
+            if (cue.wageKey() != null) {
+                line(card, text(cue.wageKey()),
+                        "dashboard_wages_over".equals(cue.wageKey()) ? "state.warning" : "text.secondary");
+            }
+        }
         link(card, "finances", GameScreenId.FINANCES);
         return card;
     }
@@ -283,8 +337,10 @@ public class HomeScreenTable extends VisTable {
             }
             String opponent = result.opponent() != null ? result.opponent() : "?";
             line(card, format("dashboard_result_line", outcome, result.goalsFor(), result.goalsAgainst(), opponent), color);
-            line(card, text(result.home() ? "dashboard_home" : "dashboard_away") + ", " + GameFormat.weekdayDate(result.date()),
-                    "text.secondary");
+            // HOME-WIDGETS: scoreline context - competition, home/away and the date
+            String competition = result.competition() != null ? result.competition() : matchType(result.matchType());
+            line(card, competition + ", " + text(result.home() ? "dashboard_home" : "dashboard_away") + ", "
+                    + GameFormat.weekdayDate(result.date()), "text.secondary");
         }
         link(card, "match_history", GameScreenId.MATCH_HISTORY);
         return card;

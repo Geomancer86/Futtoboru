@@ -239,6 +239,7 @@ class TrainingTests extends BaseTest {
         setTrainer(game, preston, StaffJudgement.MAX);
         Player p = preston.getPlayers().get(0);
         p.setInjury(null);
+        p.setConstitution(50.0); // VH-3a: the pin is for a man of ordinary constitution (days out x1)
         com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
         m.setId(987654L);
         m.setHomeClubId(preston.getId());
@@ -247,6 +248,8 @@ class TrainingTests extends BaseTest {
                 p.getPerson().getId(), com.rndmodgames.futtoboru.data.InjuryKind.values()[0], 30, null, 20);
         m.getHomeInjuries().add(hurt);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, m, null);
+        // Re-pinned 2026-12-03 (TR-6b re-land): constitution is pinned to 50 above, so Constitution.scaleDays is x1 and
+        // the trainer's cut alone applies (20 -> 17); record and injury still agree (S-02 invariant).
         assertEquals(17, hurt.getDaysOut().intValue(), "the record keeps the trainer's cut");
         assertEquals(17, (int) p.getInjury().getDaysOut(), "the man is out as long as the record says");
     }
@@ -277,8 +280,11 @@ class TrainingTests extends BaseTest {
         for (Player p : preston.getPlayers()) {
             p.setCondition(50.0);
         }
-        TrainingRules.Week seaside = trainingRules().week("seaside");
-        BigDecimal cost = Shortlists.pounds(seaside.costPence());
+        // TR-4b (re-pinned): the stay is board a man a day plus the fare for the squad, and the men's wages for the days
+        // away; together, once
+        int wages = Training.awayWagesPence(preston, 6);
+        int stay = AwayVenues.stayPence(preston, AwayVenues.tier("seaside"), 6);
+        BigDecimal cost = Shortlists.pounds(stay + wages);
 
         assertEquals(Training.Booking.BOOKED, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         assertEquals(0, BigDecimal.valueOf(100).subtract(cost).compareTo(preston.getClubBalance()));

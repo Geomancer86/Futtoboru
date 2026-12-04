@@ -28,13 +28,17 @@ import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
+import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.discipline.Temperament;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.injuries.Constitution;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.MakeupKnown;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.team.MatchFitness;
@@ -62,8 +66,13 @@ public final class Training {
 
     public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
     public static final String MSG_TRAINER_NOTE = "TRAINER_NOTE";
+    public static final String MSG_TRAINING_SPREE = "TRAINING_SPREE";
+    public static final String MSG_TRAINING_FULL = "TRAINING_FULL";
     /** Bundle key prefix of the template ids (keys in all four bundles, checked by TrainingTemplateTests). */
     private static final String TEMPLATE_NAME = "training_template_";
+    private static final String METHOD_KIND = "training_method_kind_";
+    private static final String METHOD_NAME = "training_method_";
+    private static final String METHOD_WHY = "training_method_why_";
     public static final String ERA_WEEK = "era-week";
     public static final String CUP_WEEK = "cup-week";
     public static final String RECOVERY = "recovery";
@@ -73,7 +82,11 @@ public final class Training {
 
     /** What a booking of a special week came to. */
     public enum Booking {
-        BOOKED, UNKNOWN, NO_TIE, ALREADY, TOO_LATE, NO_MONEY
+        BOOKED, UNKNOWN, NO_TIE, ALREADY, TOO_LATE, NO_MONEY,
+        /** TR-4b: the house is full; a letter says so */
+        FULL,
+        /** TR-4b: above the cost band the committee voted it down */
+        LOST
     }
 
     private Training() {
@@ -159,10 +172,16 @@ public final class Training {
         if (rules.template(CUP_WEEK) != null && nextCupTie(club, day, (int) rules.value("week-window-days")) != null) {
             return CUP_WEEK;
         }
-        if (rules.template(RECOVERY) != null && meanCondition(club, rules) < rules.value("condition-pivot")) {
-            return RECOVERY;
-        }
-        return ERA_WEEK;
+        // TR-6a: the club's profile moves the line between work and rest (none drawn: the plain rule)
+        String profile = TrainingProfiles.of(club);
+        double condition = meanCondition(club, rules);
+        double fatigue = Fatigue.mean(club);
+        double pivot = rules.value("condition-pivot");
+        boolean hasRecovery = rules.template(RECOVERY) != null;
+        boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.AI_RECOVER); // TR-3a: worn men are rested like jaded ones
+        String base = plainRecover ? RECOVERY : ERA_WEEK;
+        return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
+                rules.template(CUP_WEEK) != null);
     }
 
     /** The player hands the week back to the trainer's era plan. */
@@ -320,14 +339,23 @@ public final class Training {
      *         out): the session's (or the week away's) attributes, the intensity's share x the trainer's scale
      */
     public static TrainingDrift driftFor(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules) {
+        return driftFor(game, club, p, day, rules, Fatigue.Ground.FINE);
+    }
+
+    /**
+     * TR-3a: as {@link #driftFor(SaveGame, Club, Player, LocalDate, TrainingRules)} on a ground: frost cancels ball work
+     * (no drift) and softens a run's trained share ({@link Fatigue#FROST_RUN_GAIN}); not on a week away.
+     */
+    public static TrainingDrift driftFor(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules,
+            Fatigue.Ground ground) {
         if (p == null || !Availability.isAvailable(p)) {
             return null;
         }
         SpecialTrainingWeek away = weekOn(club, day);
         List<TrainingRules.Activity> sessions = new ArrayList<>();
         TrainingRules.Intensity intensity;
-        if (away != null && rules.week(away.getWeek()) != null) {
-            TrainingRules.Week w = rules.week(away.getWeek());
+        if (away != null && AwayVenues.week(rules, away.getWeek()) != null) {
+            TrainingRules.Week w = AwayVenues.week(rules, away.getWeek());
             for (String a : w.activities()) {
                 sessions.add(rules.activity(a));
             }
@@ -353,7 +381,16 @@ public final class Training {
             return null;
         }
         String group = physical.isEmpty() ? TrainingRules.TECHNICAL : TrainingRules.PHYSICAL;
-        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules));
+        boolean frost = away == null && ground == Fatigue.Ground.FROST;
+        if (frost && TrainingRules.TECHNICAL.equals(group)) {
+            return null; // TR-3a: the ball work is off on a frozen ground
+        }
+        TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
+        double methods = TrainingRules.TECHNICAL.equals(group) ? fx.technicalDrift() : fx.physicalDrift();
+        SessionLead.Day lead = SessionLead.on(game, club, day, rules); // TR-5a: the captain's session, a visitor's effort
+        double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, group, rules);
+        double share = Math.min(1, intensity.trainedShare() * scale * lead.effort() * methods
+                * (frost ? Fatigue.FROST_RUN_GAIN : 1.0));
         return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
                 new ArrayList<>(technical));
     }
@@ -387,17 +424,33 @@ public final class Training {
             ClubTraining t = of(club);
             if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
                 applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
             }
+            // TRAIN-AUTO: the player's club, when he has handed training to the trainer, follows the same weekly rule,
+            // so a deep squad is not manual weekly clicking. No draw; nothing changes for AI clubs (handled above).
+            if (club == game.getCurrentClub()
+                    && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.applyWeekly(game, club, today.toLocalDate(),
+                        rules);
+            }
+            if (club != game.getCurrentClub()
+                    && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
+            }
             rollWeek(game, club, t, today, rules, messages);
+            if (club == game.getCurrentClub()) {
+                MethodArrivals.deliver(ctx.database(), club, today, messages); // TR-7a: word of a method reaching us
+            }
             if (club != game.getCurrentClub()) {
                 aiWeekAway(game, club, today, root, rules);
             }
             train(game, club, t, today, root, rules, messages);
         }
+        RivalTrainingNews.deliver(game, root, today, messages); // TR-7a: a line on a rival's training, rate-limited
     }
 
-    static LocalDateTime weekStartOf(LocalDateTime day) {
+    public static LocalDateTime weekStartOf(LocalDateTime day) {
         return day.toLocalDate().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).atStartOfDay();
     }
 
@@ -410,6 +463,8 @@ public final class Training {
         }
         if (cur != null) {
             cur.setCondition((float) meanCondition(club, rules));
+            cur.setFatigue((float) Fatigue.mean(club));
+            cur.setEdge((float) Fatigue.meanEdge(club, today.toLocalDate()));
             TrainingWeekReport before = t.getReports().isEmpty() ? null
                     : t.getReports().get(t.getReports().size() - 1);
             t.getReports().add(cur);
@@ -424,6 +479,7 @@ public final class Training {
         TrainingWeekReport next = new TrainingWeekReport(start, intensityOf(club, today.getYear(), rules));
         next.setTemplate(t.getTemplate());
         t.setCurrent(next);
+        TrainingMethods.startWeek(game, club, t, today, rules);
     }
 
     private static void train(SaveGame game, Club club, ClubTraining t, LocalDateTime today, RandomSource root,
@@ -431,12 +487,21 @@ public final class Training {
         LocalDate day = today.toLocalDate();
         TrainingWeekReport report = t.getCurrent();
         SpecialTrainingWeek away = weekOn(club, day);
-        TrainingRules.Week week = away != null ? rules.week(away.getWeek()) : null;
+        TrainingRules.Week week = away != null ? AwayVenues.week(rules, away.getWeek()) : null;
         String session = week == null ? sessionOn(club, day, rules) : null;
         TrainingRules.Activity activity = session != null ? rules.activity(session) : null;
         boolean matchDay = week == null && session == null;
         double decay = rules.value("condition-decay");
+        TrainingMethods.Day fx = TrainingMethods.day(game, club, day.getYear(), rules);
 
+        Fatigue.Ground ground = week == null ? Fatigue.groundOn(root, club, day) : Fatigue.Ground.FINE;
+        boolean physicalWork = activity != null && TrainingRules.PHYSICAL.equals(activity.group());
+        boolean cancelled = ground == Fatigue.Ground.FROST && activity != null
+                && TrainingRules.TECHNICAL.equals(activity.group()); // TR-3a: no ball work on a frozen ground
+        // TR-5a: no captain or visitor on a day the frost cancelled
+        SessionLead.Day lead = week == null && !cancelled ? SessionLead.on(game, club, day, rules)
+                : SessionLead.Day.NONE_DAY;
+        double strain = 0; // TR-3a: the day's fatigue strain per man (intensity x work x ground); 0 = a day off
         double drain = 0; // points a session costs a man (condition-session-drain x the intensity's strain)
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
         double flat = 0;
@@ -444,24 +509,56 @@ public final class Training {
         if (week != null) {
             long span = Math.max(1, ChronoUnit.DAYS.between(away.getStart().toLocalDate(), away.getEnd().toLocalDate())
                     + 1);
-            flat = decay + week.condition() * trainerScale(game, club, TrainingRules.PHYSICAL, rules) / span;
+            flat = decay + AwayVenues.conditionOf(week, (int) span) * trainerScale(game, club, TrainingRules.PHYSICAL, rules)
+                    / span;
             chance = week.injury() / span;
             report.addSession();
             report.setSpecial(away.getWeek());
+            strain = -rules.intensity(week.intensity()).injury(); // negative: a day away (TR-3a)
+        } else if (cancelled) {
+            report.addRest();
+            report.addFrostDay();
         } else if (activity != null) {
             TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
             boolean rest = TrainingRules.REST.equals(activity.group());
-            gain = activity.condition() / 100.0
-                    * (rest ? 1.0 : in.condition() * trainerScale(game, club, activity.group(), rules));
-            chance = rest ? 0 : activity.injury() * in.injury();
-            drain = rest ? 0 : rules.value("condition-session-drain") * in.injury();
+            boolean technical = TrainingRules.TECHNICAL.equals(activity.group());
+            double scale = lead.captainLed() ? lead.scale() : trainerScale(game, club, activity.group(), rules);
+            gain = activity.condition() / 100.0 * (rest ? 1.0 : in.condition() * scale * lead.effort()
+                    * (technical ? fx.technicalGain() : fx.physicalGain()));
+            chance = rest ? 0 : activity.injury() * in.injury() * (technical ? fx.technicalInjury()
+                    : fx.physicalInjury());
+            drain = rest ? 0 : rules.value("condition-session-drain") * in.drain(); // FIX-HARDWEEK
+            if (!rest) {
+                strain = in.injury() * ("sprints".equals(activity.id()) ? Fatigue.SPRINT_LOAD : 1.0);
+                if (physicalWork && ground == Fatigue.Ground.FROST) { // runs soften on hard ground
+                    gain *= Fatigue.FROST_RUN_GAIN;
+                    drain *= Fatigue.FROST_RUN_STRAIN;
+                    strain *= Fatigue.FROST_RUN_STRAIN;
+                    report.addFrostDay();
+                } else if (physicalWork && ground == Fatigue.Ground.HEAVY) { // a heavy ground makes running harder
+                    strain *= 1 + Fatigue.HEAVY_EXTRA;
+                    report.addHeavyDay();
+                }
+            }
             if (rest) {
                 report.addRest();
             } else {
                 report.addSession();
             }
+            // TAC-06: practising the combination teaches the club the tactic in force (no draw)
+            if (com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_ACTIVITY.equals(activity.id())) {
+                com.rndmodgames.futtoboru.engine.team.Familiarity.practise(game, club,
+                        com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_SHARE);
+            }
         }
 
+        if (lead.captainLed()) {
+            report.addCaptainSession(nameOf(lead.captain()), lead.respected());
+        }
+        if (lead.member() != null) {
+            report.addVisit(lead.member().getFullName(), lead.visit() == SessionLead.Visit.SOURED,
+                    lead.visit() == SessionLead.Visit.OVERRULED);
+        }
         RandomSource rng = chance > 0 ? root.fork("training-day:" + club.getId() + ":" + day) : null;
         List<String> hurt = new ArrayList<>();
         for (Player p : club.getPlayers()) {
@@ -476,7 +573,29 @@ public final class Training {
             if (fit && !matchDay) {
                 c += flat + gain * Math.max(0, 100 - c);
             }
+            if (fit) {
+                c += fx.condition(); // TRN-03a: baths, the table and the drink rule work every day
+            }
+            if (fit && lead.spirits() != 0) {
+                Spirits.shift(p, lead.spirits()); // TR-5a: the captain's session, a meddler's visit
+            }
+            if (fit && lead.member() != null) {
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.watch(game,
+                        com.rndmodgames.futtoboru.engine.recruitment.Observers.committeeKey(club, lead.member()), p,
+                        SessionLead.VISIT_MINUTES); // R-04: he sees the men at their work
+            }
+            if (fit && week != null) {
+                TrainingMethods.applyAway(game, club, p, day, rules, AwayVenues.spiritsMul(away.getWeek())); // sharpness and spirits of the change of air
+            }
             setCondition(p, c);
+            if (fit && strain < 0) {
+                Fatigue.awayDay(p, day, -strain);
+            } else if (fit && strain > 0) {
+                Fatigue.trainingDay(p, day, strain);
+            } else {
+                Fatigue.restDay(p, day);
+            }
+            TrainingMethods.applyDay(fx, p, day);
             if (fit && rng != null && rng.nextDouble() < chance) {
                 int lo = (int) rules.value("injury-min-days");
                 int hi = Math.max(lo, (int) rules.value("injury-max-days"));
@@ -485,6 +604,29 @@ public final class Training {
                 report.addInjury();
                 hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
                         GameFormat.mediumDate(day.plusDays(days))));
+            }
+        }
+        if (week != null) {
+            List<Player> spree = TrainingMethods.spree(game, club, away.getWeek(), day,
+                    root.fork("training-spree:" + club.getId() + ":" + day), rules);
+            for (int i = 0; i < spree.size(); i++) {
+                away.addSpree();
+            }
+            if (messages != null && club == game.getCurrentClub() && !spree.isEmpty()) {
+                StringBuilder names = new StringBuilder();
+                for (Player p : spree) {
+                    names.append(names.length() > 0 ? ", " : "").append(nameOf(p));
+                }
+                Message m = new Message();
+                m.setCategory(MessageCategory.MATCH);
+                m.setMessageType(MSG_TRAINING_SPREE);
+                m.setPriority(MessagePriority.NORMAL);
+                m.setTitle(LanguageModLoader.format("msg_training_spree_title", GameFormat.mediumDate(day)));
+                m.setPlainTextMessage(LanguageModLoader.format("msg_training_spree_text", names.toString(),
+                        GameFormat.mediumDate(day)));
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                messages.deliverMessage(m);
             }
         }
         if (messages != null && club == game.getCurrentClub() && !hurt.isEmpty()) {
@@ -540,6 +682,7 @@ public final class Training {
             if (p != null) {
                 double factor = day != null ? MatchFitness.matchCostFactor(p, day) : 1.0;
                 setCondition(p, conditionOf(p, rules) - rules.value("condition-match") * factor);
+                Fatigue.afterMatch(club, p, day);
                 MatchFitness.played(p, day);
             }
         }
@@ -588,14 +731,46 @@ public final class Training {
         return null;
     }
 
+    /** TR-4b: what a week away would come to now: the days, the stay, the wages made good, the tie. */
+    public record Quote(Match tie, int days, int stayPence, int wagesPence) {
+        public int totalPence() {
+            return stayPence + wagesPence;
+        }
+
+        /** @return true when the committee must vote it (above {@link AwayVenues#COMMITTEE_BAND_PENCE}) */
+        public boolean needsVote() {
+            return totalPence() > AwayVenues.COMMITTEE_BAND_PENCE;
+        }
+    }
+
+    /** @return the quote of that week from tomorrow to the eve of the tie, or null (no such week, no tie, too late) */
+    public static Quote quote(Club club, String weekId, LocalDateTime today, TrainingRules rules) {
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
+        Match tie = w != null && club != null && today != null ? bookableTie(club, today.toLocalDate(), rules) : null;
+        if (tie == null) {
+            return null;
+        }
+        LocalDate start = today.toLocalDate().plusDays(1);
+        LocalDate eve = tie.getMatchDateTime().toLocalDate().minusDays(1);
+        LocalDate end = start.plusDays(w.days() - 1L).isBefore(eve) ? start.plusDays(w.days() - 1L) : eve;
+        if (end.isBefore(start)) {
+            return null;
+        }
+        int days = (int) ChronoUnit.DAYS.between(start, end) + 1;
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        int stay = tier != null ? AwayVenues.stayPence(club, tier, days) : w.costPence();
+        return new Quote(tie, days, stay, awayWagesPence(club, days));
+    }
+
     /**
      * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
      * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
-     * already booked for it, when the tie is tomorrow, or when the club cannot pay.
+     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
+     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
      */
     public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
             TrainingRules rules) {
-        TrainingRules.Week w = rules.week(weekId);
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
         if (w == null || club == null || today == null) {
             return Booking.UNKNOWN;
         }
@@ -606,23 +781,77 @@ public final class Training {
         if (bookedFor(club, tie) != null) {
             return Booking.ALREADY;
         }
-        LocalDate start = today.toLocalDate().plusDays(1);
-        LocalDate eve = tie.getMatchDateTime().toLocalDate().minusDays(1);
-        LocalDate end = start.plusDays(w.days() - 1L).isBefore(eve) ? start.plusDays(w.days() - 1L) : eve;
-        if (end.isBefore(start)) {
+        Quote q = quote(club, weekId, today, rules);
+        if (q == null) {
             return Booking.TOO_LATE;
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence())) < 0) {
+        if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
             return Booking.NO_MONEY;
         }
-        of(club).getWeeks().add(new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
-                end.atStartOfDay(), w.costPence()));
-        bookCost(club, w.costPence(), today);
+        LocalDate start = today.toLocalDate().plusDays(1);
+        SpecialTrainingWeek booked = new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
+                start.plusDays(q.days() - 1L).atStartOfDay(), q.stayPence());
+        booked.setWagesPence(q.wagesPence());
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        if (tier != null) {
+            booked.setResort(AwayVenues.resortOf(tier, club, tie));
+        }
+        of(club).getWeeks().add(booked);
+        bookCost(club, q.totalPence(), today);
         return Booking.BOOKED;
     }
 
-    /** An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), booked when the week fits. */
+    /**
+     * TR-4b: a booking as the secretary makes it. A full house turns it away (the same answer every time for that
+     * tie and tier, and a letter to the player's club); above the cost band the committee votes it by name
+     * ({@link Motions#putBooking}, carried = booked, voted down = {@link Booking#LOST}); below, it is booked.
+     *
+     * @param messages for the letter of a full house, or null
+     */
+    public static Booking requestWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
+            TrainingRules rules, MessageManager messages) {
+        Quote q = quote(club, weekId, today, rules);
+        AwayVenues.Tier tier = AwayVenues.tier(weekId);
+        if (q == null || bookedFor(club, q.tie()) != null) {
+            return bookSpecialWeek(game, club, weekId, today, rules);
+        }
+        if (tier != null && AwayVenues.isFull(club, q.tie(), tier)) {
+            if (messages != null && game != null && club == game.getCurrentClub()) {
+                Message m = new Message();
+                m.setCategory(MessageCategory.MATCH);
+                m.setMessageType(MSG_TRAINING_FULL);
+                m.setPriority(MessagePriority.NORMAL);
+                String place = AwayVenues.resortOf(tier, club, q.tie());
+                m.setTitle(LanguageModLoader.format("msg_training_full_title", place));
+                m.setPlainTextMessage(LanguageModLoader.format("msg_training_full_text", place,
+                        GameFormat.mediumDate(q.tie().getMatchDateTime().toLocalDate())));
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                messages.deliverMessage(m);
+            }
+            return Booking.FULL;
+        }
+        if (q.needsVote() && club.getCommittee() != null && !club.getCommittee().getMembers().isEmpty()) {
+            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
+                return Booking.NO_MONEY;
+            }
+            return Motions.putBooking(game, club, weekId, q.tie(), today, rules) ? Booking.BOOKED : Booking.LOST;
+        }
+        return bookSpecialWeek(game, club, weekId, today, rules);
+    }
+
+    /** TRN-03a: the working men's lost wages made good for {@code days} days away (pence, all the squad). */
+    public static int awayWagesPence(Club club, int days) {
+        return TrainingMethods.WAGE_PENCE_PER_MAN_DAY * days * TrainingMethods.squadSize(club);
+    }
+
+    /**
+     * An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), the tier by the tie's weight
+     * and the purse ({@link AwayVenues#aiPick}), booked through {@link #requestWeek} (vote by name above the band, a
+     * full house sends it a tier down); a tie the committee voted down is not asked again.
+     */
     private static void aiWeekAway(SaveGame game, Club club, LocalDateTime today, RandomSource root,
             TrainingRules rules) {
         if (!rules.planFor(today.getYear()).cupWeek() || rules.weeks().isEmpty()) {
@@ -630,22 +859,27 @@ public final class Training {
         }
         LocalDate day = today.toLocalDate();
         Match tie = nextCupTie(club, day, (int) rules.value("week-window-days"));
-        if (tie == null || bookedFor(club, tie) != null) {
+        if (tie == null || bookedFor(club, tie) != null || Motions.askedFor(club, tie)) {
             return;
         }
         RandomSource rng = root.fork("training-week:" + club.getId() + ":" + tie.getId());
-        boolean wants = rng.nextDouble() < rules.value("ai-week-chance");
-        TrainingRules.Week w = rules.weeks().get(rng.nextInt(rules.weeks().size()));
+        boolean wants = rng.nextDouble() < Math.min(1, rules.value("ai-week-chance")
+                * TrainingProfiles.weekTimes(TrainingProfiles.of(club)));
         long until = ChronoUnit.DAYS.between(day, tie.getMatchDateTime().toLocalDate());
-        if (!wants || until > w.days() + 1L) {
+        if (!wants || until > 7L || until < 2L) {
             return;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
-                BigDecimal.valueOf(rules.value("ai-week-balance")))) < 0) {
+        String pick = AwayVenues.aiPick(club, tie, Math.min(6, (int) until - 1), rules.value("ai-week-balance"),
+                TrainingProfiles.of(club));
+        if (pick == null) {
             return;
         }
-        bookSpecialWeek(game, club, w.id(), today, rules);
+        List<AwayVenues.Tier> tiers = AwayVenues.tiers();
+        for (int i = tiers.indexOf(AwayVenues.tier(pick)); i >= 0; i--) {
+            if (requestWeek(game, club, tiers.get(i).weekId(), today, rules, null) != Booking.FULL) {
+                return; // booked, voted down (not asked again) or not possible today
+            }
+        }
     }
 
     /**
@@ -653,8 +887,14 @@ public final class Training {
      * record in the expense history (other expenses: training), marked {@link Shortlists#ONE_OFF}.
      */
     static void bookCost(Club club, int pence, LocalDateTime now) {
+        bookCost(club, pence, now, now);
+    }
+
+    /** As {@link #bookCost(Club, int, LocalDateTime)}; TRN-03a: a week's regime is a record spanning its week. */
+    static void bookCost(Club club, int pence, LocalDateTime now, LocalDateTime end) {
         BigDecimal cost = Shortlists.pounds(pence);
-        ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
+        of(club).addSpentPence(pence); // TR-6a: what the club has spent on training, for the balance report
+        ClubExpenses e = new ClubExpenses(club.getId(), now, end, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
         e.calculateTotal();
         club.addExpense(e);
@@ -701,6 +941,23 @@ public final class Training {
         if (report.getSpecial() != null) {
             out.append(' ').append(LanguageModLoader.getValue("trainer_note_away"));
         }
+        if (report.getCaptainSessions() > 0) { // TR-5a
+            out.append(' ').append(LanguageModLoader.format("trainer_note_captain", report.getCaptainName(),
+                    report.getCaptainSessions(),
+                    LanguageModLoader.getValue(report.isCaptainRespected() ? "trainer_note_captain_respected"
+                            : "trainer_note_captain_resent")));
+        }
+        if (report.getVisits() > 0) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_visit", report.getVisitor(),
+                    report.getVisits()));
+            if (report.getOverruledDays() > 0) {
+                out.append(' ').append(LanguageModLoader.format("trainer_note_visit_overruled", report.getVisitor(),
+                        who));
+            }
+            if (report.getSouredDays() > 0) {
+                out.append(' ').append(LanguageModLoader.format("trainer_note_visit_soured", report.getVisitor()));
+            }
+        }
         if (before != null && before.getCondition() != null && report.getCondition() != null) {
             float d = report.getCondition() - before.getCondition();
             out.append(' ').append(LanguageModLoader.getValue(d <= -2 ? "trainer_note_fell"
@@ -731,6 +988,16 @@ public final class Training {
         if (!men.isEmpty() && conditionOf(men.get(men.size() - 1), rules) >= 85) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_sharp", nameOf(men.get(men.size() - 1))));
         }
+        String fatigueLine = fatigueLine(report);
+        if (fatigueLine != null) {
+            out.append(' ').append(fatigueLine);
+        }
+        if (report.getFrostDays() > 0) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_frost"));
+        }
+        if (report.getHeavyDays() > 0) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_heavy"));
+        }
         Player lowSpirits = SpiritsWords.lowest(men);
         Player highSpirits = SpiritsWords.highest(men);
         if (lowSpirits != null && Spirits.of(lowSpirits) < Spirits.of(highSpirits)) {
@@ -740,11 +1007,84 @@ public final class Training {
         if (report.getInjuries() > 0) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_hurt", report.getInjuries()));
         }
+        if (of(club).isRegimeLapsed()) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_regime_lapsed"));
+        }
+        int year = report.getWeekStart() != null ? report.getWeekStart().getYear() : 0;
+        Map<String, String> advice = year > 0 && trainer != null ? TrainingMethods.adviceFor(game, club, year) : Map.of();
+        int told = 0;
+        for (String kind : TrainingMethods.changesHeWouldMake(game, club, year)) {
+            if (told++ < 2) { // two changes at most: he does not nag
+                String id = advice.get(kind);
+                out.append(' ').append(LanguageModLoader.format("trainer_note_would",
+                        LanguageModLoader.getValue(METHOD_KIND + kind),
+                        LanguageModLoader.getValue(METHOD_NAME + id.replace('-', '_')),
+                        LanguageModLoader.getValue(METHOD_WHY + id.replace('-', '_'))));
+            }
+        }
         String word = wordLine(game, club, report);
         if (word != null) {
             out.append(' ').append(word);
         }
+        String makeup = makeupLine(game, club, report, p -> MakeupKnown.known(game, p));
+        if (makeup != null) {
+            out.append(' ').append(makeup);
+        }
         return out.toString();
+    }
+
+    /**
+     * TR-6b: one short line a week, in words only, on a man the trainer now knows (VH-3a {@link MakeupKnown}) whose
+     * constitution or temper is worth a word (delicate, none too robust, hardy; warm or quick-tempered); the man
+     * rotates with the week. Null when no known man is worth one, and for any club but the player's.
+     */
+    static String makeupLine(SaveGame game, Club club, TrainingWeekReport report,
+            java.util.function.Predicate<Player> known) {
+        if (game == null || club == null || club != game.getCurrentClub() || club.getPlayers() == null
+                || StaffRoles.trainerOf(game, club) == null) {
+            return null;
+        }
+        List<Player> worth = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null && p.getId() != null && known.test(p)) {
+                int c = Constitution.band(Constitution.of(p));
+                int t = Temperament.band(Temperament.of(p));
+                if (c != 2 || t >= 3) {
+                    worth.add(p);
+                }
+            }
+        }
+        if (worth.isEmpty()) {
+            return null;
+        }
+        worth.sort(java.util.Comparator.comparing(Player::getId));
+        LocalDateTime start = report != null ? report.getWeekStart() : null;
+        int week = start != null ? (int) (start.toLocalDate().toEpochDay() / 7) : 0;
+        Player p = worth.get(Math.floorMod(week, worth.size()));
+        return LanguageModLoader.format("trainer_note_makeup", nameOf(p),
+                LanguageModLoader.getValue(Constitution.wordKey(p)), LanguageModLoader.getValue(Temperament.wordKey(p)));
+    }
+
+    /**
+     * TR-3a: what the week's work leaves for Saturday, in words (never a number): a hard week the side will feel, men
+     * fresh but rusty from too little work, or fresh and sharp; null when the report has no fatigue (an older save) or
+     * the week was in between.
+     */
+    public static String fatigueLine(TrainingWeekReport report) {
+        if (report == null || report.getFatigue() == null) {
+            return null;
+        }
+        double f = report.getFatigue();
+        if (f >= Fatigue.CUTS[2]) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_hard");
+        }
+        if (f < Fatigue.CUTS[0]) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_rusty");
+        }
+        if (f < Fatigue.CUTS[1] && (report.getEdge() == null || report.getEdge() >= 90)) {
+            return LanguageModLoader.getValue("trainer_note_fatigue_fresh");
+        }
+        return null;
     }
 
     /**

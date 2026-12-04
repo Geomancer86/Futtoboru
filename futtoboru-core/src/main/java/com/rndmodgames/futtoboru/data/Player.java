@@ -152,6 +152,81 @@ public class Player implements Serializable {
         this.suspendedUntil = suspendedUntil;
     }
 
+    /**
+     * VH-5a: his hidden drink habit, 0..100 ({@code engine.discipline.DrinkHabits}); null reads as the habit his id
+     * would give him (generated once, the same every run). Optional in saves. Never shown as a number.
+     */
+    private Double drinkHabit;
+
+    /** VH-5a: the day he took the pledge or came out of a retreat; null when not pledged. Optional in saves. */
+    private java.time.LocalDateTime pledgeOn;
+
+    /** VH-5a: "pledge" or "retreat" (how strong the promise is). Optional in saves. */
+    private String pledgeKind;
+
+    /** VH-5a: in a retreat until the end of this day ({@code Availability}). Optional in saves. */
+    private java.time.LocalDateTime retreatUntil;
+
+    /**
+     * VH-3a: his hidden constitution, 0..100 ({@code engine.injuries.Constitution}); null reads as the value his id would
+     * give him. Optional in saves. Never shown as a number.
+     */
+    private Double constitution;
+
+    /**
+     * VH-3a: his hidden temperament, 0..100, steady to hot-headed ({@code engine.discipline.Temperament}); null reads as
+     * the value his id would give him. Optional in saves. Never shown as a number.
+     */
+    private Double temperament;
+
+    public Double getConstitution() {
+        return constitution;
+    }
+
+    public void setConstitution(Double constitution) {
+        this.constitution = constitution;
+    }
+
+    public Double getTemperament() {
+        return temperament;
+    }
+
+    public void setTemperament(Double temperament) {
+        this.temperament = temperament;
+    }
+
+    public Double getDrinkHabit() {
+        return drinkHabit;
+    }
+
+    public void setDrinkHabit(Double drinkHabit) {
+        this.drinkHabit = drinkHabit;
+    }
+
+    public java.time.LocalDateTime getPledgeOn() {
+        return pledgeOn;
+    }
+
+    public void setPledgeOn(java.time.LocalDateTime pledgeOn) {
+        this.pledgeOn = pledgeOn;
+    }
+
+    public String getPledgeKind() {
+        return pledgeKind;
+    }
+
+    public void setPledgeKind(String pledgeKind) {
+        this.pledgeKind = pledgeKind;
+    }
+
+    public java.time.LocalDateTime getRetreatUntil() {
+        return retreatUntil;
+    }
+
+    public void setRetreatUntil(java.time.LocalDateTime retreatUntil) {
+        this.retreatUntil = retreatUntil;
+    }
+
     /** DIS-02: the FA commission has suspended him; he cannot play until the end of this day. Optional in saves. */
     private java.time.LocalDateTime faBanUntil;
 
@@ -227,6 +302,20 @@ public class Player implements Serializable {
 
     /** RES-02: the day of his last match, first or second eleven (match fitness, minutes); optional in saves. */
     private java.time.LocalDateTime lastGameOn;
+
+    /**
+     * TR-3a: his hidden fatigue, 0..100 (hard days, runs and matches build it, rest drains it; {@code engine.training.Fatigue});
+     * null until a day counted him (the settled start value then). Optional in saves. A Double (the Float getters are attributes).
+     */
+    private Double fatigue;
+
+    public Double getFatigue() {
+        return fatigue;
+    }
+
+    public void setFatigue(Double fatigue) {
+        this.fatigue = fatigue;
+    }
 
     public java.time.LocalDateTime getLastGameOn() {
         return lastGameOn;

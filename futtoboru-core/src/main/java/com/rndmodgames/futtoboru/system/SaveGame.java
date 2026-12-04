@@ -244,6 +244,9 @@ public class SaveGame implements Serializable {
     /** DIS-01: discipline cases of every club (engine/discipline/DisciplineCases). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DisciplineCase> disciplineCases = new ArrayList<>();
 
+    /** VH-6a: rumours of a man's drinking heard from observers (engine/discipline/DrinkRumours). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.DrinkRumour> drinkRumours = new ArrayList<>();
+
     /** DIS-02: FA complaints, hearings and suspensions of every club (engine/discipline/FaCommissions). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.FaCase> faCases = new ArrayList<>();
 
@@ -635,6 +638,14 @@ public class SaveGame implements Serializable {
         return disciplineCases;
     }
 
+    /** @return the drink rumours (never null) */
+    public List<com.rndmodgames.futtoboru.data.DrinkRumour> getDrinkRumours() {
+        if (drinkRumours == null) {
+            drinkRumours = new ArrayList<>();
+        }
+        return drinkRumours;
+    }
+
     /** @return the FA cases (never null) */
     public List<com.rndmodgames.futtoboru.data.FaCase> getFaCases() {
         if (faCases == null) {
@@ -730,6 +741,17 @@ public class SaveGame implements Serializable {
         return oppositionWatches;
     }
 
+    /** RES-03b: the played matches of the reserve competitions. Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> reserveFixtures = new ArrayList<>();
+
+    /** @return the played reserve-competition matches (never null) */
+    public List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> getReserveFixtures() {
+        if (reserveFixtures == null) {
+            reserveFixtures = new ArrayList<>();
+        }
+        return reserveFixtures;
+    }
+
     /** SCT-02: the trials clubs gave in practice matches. Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Trial> trials = new ArrayList<>();
 
@@ -759,6 +781,39 @@ public class SaveGame implements Serializable {
 
     /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
     private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
+
+    /** TAC-07: each club's cohesion matrix, packed, by club id (engine/team/Cohesion). Optional in saves, no bump. */
+    private java.util.Map<String, String> cohesion = new java.util.TreeMap<>();
+
+    /** TAC-07: the clubs' cohesion matrices, packed text by club id (never null; read through engine/team/Cohesion) */
+    public java.util.Map<String, String> getCohesion() {
+        if (cohesion == null) {
+            cohesion = new java.util.TreeMap<>();
+        }
+        return cohesion;
+    }
+
+    /** TAC-06: each club's tactical familiarity, packed, by club id (engine/team/Familiarity). Optional, no bump. */
+    private java.util.Map<String, String> familiarity = new java.util.TreeMap<>();
+
+    /** TAC-06: the clubs' familiarity books, packed text by club id (never null; read through engine/team/Familiarity) */
+    public java.util.Map<String, String> getFamiliarity() {
+        if (familiarity == null) {
+            familiarity = new java.util.TreeMap<>();
+        }
+        return familiarity;
+    }
+
+    /** TAC-10: each club's tactics ledger, packed, by club id (engine/report/TacticLedger). Optional in saves, no bump. */
+    private java.util.Map<String, String> tacticLedger = new java.util.TreeMap<>();
+
+    /** TAC-10: the clubs' tactics ledgers, packed text by club id (never null; read through engine/report/TacticLedger) */
+    public java.util.Map<String, String> getTacticLedger() {
+        if (tacticLedger == null) {
+            tacticLedger = new java.util.TreeMap<>();
+        }
+        return tacticLedger;
+    }
 
     /** @return the recent secretaries' moves between clubs (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {

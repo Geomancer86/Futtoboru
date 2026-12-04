@@ -466,7 +466,7 @@ public final class NewCareerBuilder {
         if (database.getMainAuthority() == null) {
             throw new IllegalStateException("MainAuthority is null. Database may not be loaded correctly.");
         }
-        currentGame.setMainAuthority(database.getMainAuthority());
+        currentGame.setMainAuthority(database.getMainAuthority().copyForGame()); // FIX-CUPSHARE: the game's own
 
         // Step 3: selected countries
         if (selectedCountries.isEmpty()) {

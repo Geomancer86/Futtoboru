@@ -493,21 +493,25 @@ public final class GroundLeases {
             }
             boolean mine = TeamSheets.isManaged(club, game);
             if (lease.getSearchOn() != null && !now.isBefore(lease.getSearchOn().plusDays(SEARCH_DAYS))) {
-                events += endSearch(club, lease, now, root, mine ? messages : null);
+                events += endSearch(club, lease, now, root, mine ? messages : null, mine);
             }
             if (lease.getPendingRent() != null && lease.getAnswerBy() != null && !now.isBefore(lease.getAnswerBy())) {
                 pay(club, now, "ground_rent_out_late");
                 events++;
                 continue;
             }
-            if (lease.getPendingRent() == null && lease.getRenewalOn() != null && !now.isBefore(lease.getRenewalOn())) {
+            if (lease.getPendingRent() == null && lease.getRenewalOn() != null && !now.isBefore(lease.getRenewalOn())
+                    && !GroundMoves.underWay(club)) {
                 events += renew(club, lease, now, mine, messages);
             }
         }
+        events += GroundMoves.daily(game, now, messages); // GRD-03b: works done, the club moves
+        events += LimitedCompanies.daily(game, now, messages); // GRD-03b: the annual meeting's company vote, the elections
         return events;
     }
 
-    private static int endSearch(Club club, GroundLease lease, LocalDateTime now, RandomSource root, MessageManager messages) {
+    private static int endSearch(Club club, GroundLease lease, LocalDateTime now, RandomSource root, MessageManager messages,
+            boolean mine) {
         RandomSource rng = root.fork("ground-search:" + key(club) + ":" + now.getYear() + "-" + now.getMonthValue());
         boolean found = rng.nextDouble() < searchChance(club);
         lease.endSearch(now, found);
@@ -520,6 +524,9 @@ public final class GroundLeases {
             }
         } else {
             lease.setLeverage(found ? 1 : -1);
+        }
+        if (found && !mine) {
+            GroundMoves.aiMove(club, now); // GRD-03b: an AI club may take the ground it found
         }
         if (messages != null) {
             messages.deliverMessage(letter(MSG_SEARCH, LanguageModLoader.getValue("ground_search_title"),
@@ -589,7 +596,7 @@ public final class GroundLeases {
         return LanguageModLoader.format(key, lease.getLandlordName() != null ? lease.getLandlordName() : "");
     }
 
-    private static Message letter(String type, String title, String body, LocalDateTime now) {
+    static Message letter(String type, String title, String body, LocalDateTime now) {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);

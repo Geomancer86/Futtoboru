@@ -95,7 +95,7 @@ public final class SigningForm {
                 typical = (int) Math.ceil(typical * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE);
             }
             int ask = SigningForecast.about(typical);
-            t.add(expects(typical)).left().colspan(4).row();
+            t.add(expects(typical)).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
             t.add(voteRisk(save, club, draft)).left().colspan(4).row();
             int suggested = NegotiationView.suggestedPence(ask, club);
             VisTextButton his = button(LanguageModLoader.format("negotiation_his_ask", money(suggested)),

@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
+import com.rndmodgames.futtoboru.engine.grounds.LimitedCompanies;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -319,6 +320,7 @@ public final class AnnualMeeting {
             }
             AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
             boolean ours = club == own;
+            motion(club, ours, r, now); // GRD-03c: the limited-company motion, debated with the meeting's other business
             r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
             r.setLeagueName(league.getName()); // ALL-01c: whose meeting it was
             // GATE-02: next season's season-ticket price, the same rule for every club (the player may move it)
@@ -338,6 +340,25 @@ public final class AnnualMeeting {
         }
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", league.getName() + " " + year + ": " + made.size() + " clubs held their meeting");
         return made;
+    }
+
+    /**
+     * GRD-03c: an AI committee puts its motion on the agenda (the player's was put by the secretary from the Committee
+     * card), then the meeting votes whatever stands and the minutes record it.
+     */
+    static void motion(Club club, boolean ours, AnnualMeetingRecord r, LocalDateTime now) {
+        if (!ours) {
+            LimitedCompanies.aiMotion(club, now, now);
+        }
+        int[] support = { 0 };
+        String outcome = LimitedCompanies.atMeeting(club, now, support);
+        if (outcome == null) {
+            return;
+        }
+        r.setCompanyMotion(outcome, support[0]);
+        if (!ours && AnnualMeetingRecord.MOTION_CARRIED.equals(outcome)) {
+            LimitedCompanies.aiAfterCarried(club, now);
+        }
     }
 
     /**
@@ -374,8 +395,12 @@ public final class AnnualMeeting {
         m.setMessageType(MSG_MEETING);
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(LanguageModLoader.format("agm_letter_title", Season.label(r.getSeasonYear())));
-        m.setPlainTextMessage(LanguageModLoader.format("agm_letter_text", club.getName(),
-                GameFormat.mediumDate(now.toLocalDate())));
+        String text = LanguageModLoader.format("agm_letter_text", club.getName(), GameFormat.mediumDate(now.toLocalDate()));
+        if (r.getCompanyMotion() != null) { // GRD-03c: the minutes record the motion
+            text += " " + LanguageModLoader.format(AnnualMeetingRecord.MOTION_CARRIED.equals(r.getCompanyMotion())
+                    ? "agm_company_carried" : "agm_company_lost", r.getCompanySupport() != null ? r.getCompanySupport() : 0);
+        }
+        m.setPlainTextMessage(text);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.ANNUAL_MEETING);
         m.setIsRead(false);

@@ -146,6 +146,7 @@ public final class GatePrice {
         double pull = pull(game, home, match.getAwayClubId(), match.getMatchType());
         double derby = com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, match) ? DERBY_CROWD : 1.0;
         return derby * com.rndmodgames.futtoboru.engine.grounds.GroundWorks.crowdFactor(home) // GRD-01b: the works built
+                * com.rndmodgames.futtoboru.engine.grounds.GroundMoves.crowd(home, match.getMatchDateTime()) // GRD-03b: a new ground
                 * crowd(economy, match.getMatchType(), pull, pence);
     }
 

@@ -816,6 +816,12 @@ public class InboxScreenTable extends VisTable {
         if (discipline != null) {
             messageDetailTable.add(discipline).left().pad(UiTheme.space("xs")).row();
         }
+        // VH-6a: a rumour of a man's drinking (Have a word / Set the trainer to watch him / Let it be)
+        VisTable rumour = com.rndmodgames.futtoboru.tables.discipline.DrinkRumourActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (rumour != null) {
+            messageDetailTable.add(rumour).left().pad(UiTheme.space("xs")).row();
+        }
         // MED-01: the injury letter's treatments (sponge and rest / bone-setter / play him through it)
         VisTable treatment = com.rndmodgames.futtoboru.tables.injuries.TreatmentLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));

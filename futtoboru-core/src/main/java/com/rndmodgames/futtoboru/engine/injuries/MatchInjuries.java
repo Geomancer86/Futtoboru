@@ -36,7 +36,8 @@ public final class MatchInjuries {
             double cum = 0;
             InjuryKind hit = null;
             for (InjuryKind k : order) {
-                cum += rules.get(k).chancePerMatch;
+                // TR-3a: a tired man is knocked a little more often (no extra draw)
+                cum += rules.get(k).chancePerMatch * (k == InjuryKind.KNOCK ? com.rndmodgames.futtoboru.engine.training.Fatigue.knockFactor(p) * Constitution.knockFactor(p) : 1.0); // VH-3a
                 if (u < cum) {
                     hit = k;
                     break;

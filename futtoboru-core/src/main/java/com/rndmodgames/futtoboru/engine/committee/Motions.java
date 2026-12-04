@@ -14,11 +14,13 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.discipline.RuleBook;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.training.AwayVenues;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -68,6 +70,9 @@ public final class Motions {
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.nameKey(kind);
         }
+        if (RuleBook.isRuleKind(kind)) {
+            return "motion_kind_" + kind;
+        }
         return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
     }
@@ -82,8 +87,8 @@ public final class Motions {
             return paper != null ? paper.costPence() : 0;
         }
         if (CommitteeMotion.WEEK_AWAY.equals(kind)) {
-            TrainingRules.Week week = cheapestWeek();
-            return week != null ? week.costPence() : 0;
+            Training.Quote q = Training.quote(club, AwayVenues.INN, now, rules());
+            return q != null ? q.totalPence() : 0;
         }
         return 0;
     }
@@ -95,10 +100,13 @@ public final class Motions {
             return "motion_no_committee";
         }
         for (CommitteeMotion m : c.getMotions()) {
-            if (m.getPutOn() != null && m.getPutOn().getYear() == now.getYear()
+            if (!m.isBooking() && m.getPutOn() != null && m.getPutOn().getYear() == now.getYear()
                     && m.getPutOn().getMonthValue() == now.getMonthValue()) {
                 return "motion_this_month";
             }
+        }
+        if (RuleBook.isRuleKind(kind)) {
+            return RuleBook.targetOf(club, kind) == null ? "motion_rules_end" : null; // DIS-03
         }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.whyNot(club, kind, now);
@@ -130,9 +138,66 @@ public final class Motions {
                 return "motion_week_booked";
             }
             BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-            return balance.compareTo(Shortlists.pounds(week.costPence())) >= 0 ? null : "motion_no_money";
+            return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
         return "motion_no_committee";
+    }
+
+    /**
+     * TR-4b: a booking above the cost band goes to the committee: the vote is by name, kept in the minute book (not
+     * the one motion a month), and a carried one books the week. The tally draws nothing, as for any motion.
+     *
+     * @return true when carried and booked
+     */
+    public static boolean putBooking(SaveGame game, Club club, String weekId, Match tie, LocalDateTime now,
+            TrainingRules rules) {
+        Training.Quote q = Training.quote(club, weekId, now, rules);
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (q == null || c == null || c.getMembers().isEmpty()) {
+            return false;
+        }
+        CommitteeMotion motion = new CommitteeMotion();
+        motion.setKind(CommitteeMotion.WEEK_AWAY);
+        motion.setDetail(weekId);
+        motion.setMatchId(tie != null ? tie.getId() : null);
+        motion.setPutOn(now);
+        motion.setSeasonYear(CommitteeManager.footballYear(now));
+        motion.setCostPence(q.totalPence());
+        motion.getVotes().addAll(tally(club, CommitteeMotion.WEEK_AWAY, q.totalPence()));
+        int yes = 0;
+        for (MemberVote v : motion.getVotes()) {
+            yes += v.isYes() ? 1 : 0;
+        }
+        motion.setPassed(yes > motion.getVotes().size() - yes);
+        if (motion.isPassed() && Training.bookSpecialWeek(game, club, weekId, now, rules) != Training.Booking.BOOKED) {
+            motion.setPassed(false);
+        }
+        c.addMotion(motion);
+        return motion.isPassed();
+    }
+
+    /** @return how the committee leans on a booking of that cost today, in words (the same tally as the vote) */
+    public static String forecastBooking(Club club, int costPence) {
+        int margin = 0;
+        for (MemberVote v : tally(club, CommitteeMotion.WEEK_AWAY, costPence)) {
+            margin += v.isYes() ? 1 : -1;
+        }
+        return margin >= 2 ? "motion_forecast_likely" : margin == 1 ? "motion_forecast_narrow_yes"
+                : margin >= -1 ? "motion_forecast_narrow_no" : "motion_forecast_unlikely";
+    }
+
+    /** @return true when a booking for that tie was already put to the committee (an AI club does not ask twice) */
+    public static boolean askedFor(Club club, Match tie) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c == null || tie == null || tie.getId() == null) {
+            return false;
+        }
+        for (CommitteeMotion m : c.getMotions()) {
+            if (m.isBooking() && tie.getId().equals(m.getMatchId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** The cheapest paper the club may advertise in today (founded, no advert of its own still running there). */
@@ -188,8 +253,10 @@ public final class Motions {
         double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
                 : GroundWorks.isKind(kind) ? HARD_GROUND
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK : HARD_ADVERT;
+        boolean rules = RuleBook.isRuleKind(kind);
         for (CommitteeMember m : c.getMembers()) {
-            double gen = m.getGenerosity() - 0.5;
+            // DIS-03: on the rule book a close-fisted man wants the firmer hand and an open-handed one the softer
+            double gen = (m.getGenerosity() - 0.5) * (CommitteeMotion.RULES_STRICTER.equals(kind) ? -1 : 1);
             double office = (CommitteeMember.TREASURER.equals(m.getRole()) ? -0.1
                     : CommitteeMember.PRESIDENT.equals(m.getRole()) ? 0.05 : 0) - hard;
             double score = 0.5 + gen + mood + money + office;
@@ -201,7 +268,8 @@ public final class Motions {
                     at = i;
                 }
             }
-            votes.add(new MemberVote(m.getFullName(), m.getRole(), yes, reason(at, yes)));
+            votes.add(new MemberVote(m.getFullName(), m.getRole(), yes,
+                    rules && at == 0 ? "motion_reason_" + kind + (yes ? "_yes" : "_no") : reason(at, yes)));
         }
         return votes;
     }
@@ -260,6 +328,9 @@ public final class Motions {
     private static boolean carryOut(SaveGame game, Club club, ClubCommittee c, CommitteeMotion motion,
             LocalDateTime now, RandomSource root) {
         String kind = motion.getKind();
+        if (RuleBook.isRuleKind(kind)) {
+            return RuleBook.post(club, kind, now);
+        }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.start(club, kind, now);
         }
@@ -273,8 +344,7 @@ public final class Motions {
             return paper != null && root != null
                     && CandidateSources.placeAdvert(game, club, paper.dataId(), Advert.ANY, now, root) != null;
         }
-        TrainingRules.Week week = cheapestWeek();
-        return week != null && Training.bookSpecialWeek(game, club, week.id(), now, rules()) == Training.Booking.BOOKED;
+        return Training.bookSpecialWeek(game, club, AwayVenues.INN, now, rules()) == Training.Booking.BOOKED;
     }
 
     /**
@@ -290,6 +360,11 @@ public final class Motions {
         int put = 0;
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getCommittee() == null || TeamSheets.isManaged(club, game)) {
+                continue;
+            }
+            String rules = RuleBook.aiProposal(game, club, now); // DIS-03b: his own rule book, same put and vote by name
+            if (rules != null && put(game, club, rules, now, root) != null) {
+                put++;
                 continue;
             }
             RandomSource rng = root.fork("committee-motion:" + CommitteeManager.key(club) + ":" + now.getYear() + "-"

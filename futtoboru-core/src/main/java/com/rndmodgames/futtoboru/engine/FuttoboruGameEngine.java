@@ -984,6 +984,15 @@ public class FuttoboruGameEngine {
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
         step("discipline", () -> com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // VH-5a: Mondays, every man's drink habit drifts; a pledge runs out or is broken (a letter for the player's club)
+        step("drink.habits", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkHabits.weekly(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // VH-3a: Mondays, every man's constitution drifts (age, illness, drink, a light training week)
+        step("constitution", () -> com.rndmodgames.futtoboru.engine.injuries.Constitution.weekly(
+                gameInstance.getCurrentGame(), newDate));
+        // VH-6a: Tuesdays an observer may bring a rumour of a man's drinking; watches end; unanswered rumours lapse (AI clubs answer at once)
+        step("drink.rumours", () -> com.rndmodgames.futtoboru.engine.discipline.DrinkRumours.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // DIS-02: the FA commission sits on its day and hands down the suspension by letter; bans end
         step("fa-commission", () -> com.rndmodgames.futtoboru.engine.discipline.FaCommissions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
@@ -1065,6 +1074,10 @@ public class FuttoboruGameEngine {
                 .arrangeAiFriendlies());
         // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
         step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
+        // PRICE-AI: when the player hands the gate to his committee, it prices his coming home matches for his chosen
+        // goal before the day's selling (opt-in only; AI clubs keep their own GATE-02 pricing)
+        step("gate.committee", () -> com.rndmodgames.futtoboru.engine.finances.AdmissionDelegate.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate()));
 
         step("clubs.matches", () -> {
             for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {
@@ -1144,13 +1157,17 @@ public class FuttoboruGameEngine {
         LocalDateTime currentDate = gameInstance.getCurrentGame().getGameDate();
         com.rndmodgames.futtoboru.engine.training.TrainingRules trainingRules = trainingContext().rules();
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
+            // TR-3a: the club's training ground today (frost cancels ball work and softens runs)
+            com.rndmodgames.futtoboru.engine.training.Fatigue.Ground ground =
+                    com.rndmodgames.futtoboru.engine.training.Fatigue.groundOn(gameInstance.random(), club,
+                            currentDate.toLocalDate());
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
                     // G-09: the day's session shifts part of the random drift toward what was trained
                     com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
                             com.rndmodgames.futtoboru.engine.training.Training.driftFor(
                                     gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate(),
-                                    trainingRules);
+                                    trainingRules, ground);
                     int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
                             gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
                             drift);

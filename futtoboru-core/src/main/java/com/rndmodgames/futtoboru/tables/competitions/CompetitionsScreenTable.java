@@ -155,6 +155,13 @@ public class CompetitionsScreenTable extends VisTable {
             }
         }
 
+        // RES-03b: the reserve competitions of the season (second elevens and local sides)
+        VisTable reserves = ReserveTableCard.section(currentGame,
+            currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
+        if (reserves != null) {
+            this.add(reserves).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+
         // Add spacing at bottom
         this.add().height(UiTheme.space("lg")).row();
     }

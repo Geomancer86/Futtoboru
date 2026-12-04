@@ -87,6 +87,8 @@ public class PreferencesManager {
 	public static final String GAME_STAT_PANELS_PREF = "game.stat_panels";
 	/** SET-QOL: OFF, MONTHLY (default) or WEEKLY (GameOptions.AutosaveMode names) */
 	public static final String GAME_AUTOSAVE_PREF = "game.autosave";
+	/** VH-2a: SHOWN (default) or SOFTENED (GameOptions.ViceMode names) */
+	public static final String GAME_VICE_MODE_PREF = "game.vice_mode";
 	/** SET-QOL: the last speed picked on the watch screen, "1", "2" or "4" */
 	public static final String GAME_WATCH_SPEED_PREF = "game.watch_speed";
 
@@ -532,6 +534,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setAutosaveMode(mode);
 		updateUserPreference(GAME_AUTOSAVE_PREF, com.rndmodgames.futtoboru.system.GameOptions.autosaveMode().name());
+	}
+
+	/** VH-2a: the saved vices setting; shown when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.ViceMode getViceMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.ViceMode.parse(prefs.getString(GAME_VICE_MODE_PREF, null));
+	}
+
+	/** VH-2a: saves the vices setting and applies it at once (the next letter the engine writes) */
+	public void updateViceMode(com.rndmodgames.futtoboru.system.GameOptions.ViceMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setViceMode(mode);
+		updateUserPreference(GAME_VICE_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.viceMode().name());
 	}
 
 	/** SET-QOL: the last watch speed picked; 1x when none or unknown */

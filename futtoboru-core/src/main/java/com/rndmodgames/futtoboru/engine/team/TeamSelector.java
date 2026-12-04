@@ -96,11 +96,15 @@ public final class TeamSelector {
         }
     }
 
-    /** The eleven for {@code shape} from scratch (style kept as given, captain named). */
+    /**
+     * The eleven for {@code shape} from scratch (style kept as given, captain named). XI-ROTATE: the AI's best eleven
+     * goes through the very {@link SelectionModes#fill} the player's modes use (Best XI with the day's form), so his
+     * club and the AI's fill by one code path (D31).
+     */
     public static TeamSheet pick(Long clubId, TeamShape shape, ClubStyle style, List<Player> available,
             Map<Long, Double> form) {
         TeamSheet sheet = new TeamSheet(clubId, shape, style);
-        fillEmpty(sheet, available, form);
+        SelectionModes.fill(sheet, available, com.rndmodgames.futtoboru.data.SelectionMode.BEST_XI, null, form);
         return sheet;
     }
 

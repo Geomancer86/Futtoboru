@@ -101,6 +101,8 @@ public class SettingsScreen implements Screen {
     static final String VSYNC = "vsync";
     static final String FRAME_LIMIT = "frame_limit";
     static final String AUTOSAVE = "autosave_mode";
+    /** VH-2a: the content setting "Vices: shown / softened" */
+    static final String VICE_MODE = "vice_mode";
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
     /** CRAM-ACC: the Accessibility tab rows (reduce motion lives there too) */
@@ -288,6 +290,7 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, TODAY_VALUE, Boolean.toString(GameOptions.DEFAULT_TODAY_VALUE),
                 Boolean.toString(GameOptions.todayValue()));
         model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
+        model.add(TAB_GAMEPLAY, VICE_MODE, GameOptions.DEFAULT_VICE_MODE.name(), GameOptions.viceMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -531,6 +534,15 @@ public class SettingsScreen implements Screen {
                 GameOptions.AutosaveMode.parse(model.get(AUTOSAVE)).ordinal(),
                 i -> change(AUTOSAVE, autosaveModes[i].name()));
         row(pane, AUTOSAVE, text("settings_autosave"), autosave, text("settings_autosave_help"));
+        // VH-2a: content setting, drink wording shown plainly or softened (the engine runs the same either way)
+        GameOptions.ViceMode[] viceModes = GameOptions.ViceMode.values();
+        String[] viceLabels = new String[viceModes.length];
+        for (int i = 0; i < viceModes.length; i++) {
+            viceLabels[i] = text(viceModes[i].labelKey());
+        }
+        ShellChoice vices = skin.segmented(viceLabels, GameOptions.ViceMode.parse(model.get(VICE_MODE)).ordinal(),
+                i -> change(VICE_MODE, viceModes[i].name()));
+        row(pane, VICE_MODE, text("settings_vices"), vices, text("settings_vices_help"));
 
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
@@ -980,6 +992,9 @@ public class SettingsScreen implements Screen {
             break;
         case AUTOSAVE:
             game.preferences.updateAutosaveMode(GameOptions.AutosaveMode.parse(value));
+            break;
+        case VICE_MODE:
+            game.preferences.updateViceMode(GameOptions.ViceMode.parse(value));
             break;
         case VSYNC:
         case FRAME_LIMIT:

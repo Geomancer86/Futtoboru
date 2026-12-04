@@ -27,9 +27,10 @@
     "up": 0.40,
     "down": 0.30,
     "condition": 1.3,
-    "injury": 2.0,
+    "injury": 1.3,
+    "drain": 2.0,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "G-09: the men worked hard: more gained, twice the injury risk. Gameplay tuning (D30 A3)."
+    "notes": "G-09: the men worked hard: more gained, a third more injury risk and strain (TR-6b: was twice, a cliff: 52 injuries v 17 and fatigue 66 over a season). FIX-HARDWEEK: drain (the condition a session costs) stays at twice, so a hard week still tires the men while the injury risk and fatigue strain stay at 1.3. Gameplay tuning (D30 A3)."
   }
 ]

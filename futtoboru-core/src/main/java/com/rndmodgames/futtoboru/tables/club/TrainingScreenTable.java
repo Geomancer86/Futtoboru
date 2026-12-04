@@ -7,11 +7,14 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisCheckBox;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.ClubTraining;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
@@ -22,7 +25,14 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.committee.Motions;
+import com.rndmodgames.futtoboru.engine.training.AwayVenues;
+import com.rndmodgames.futtoboru.engine.training.SessionLead;
+import com.rndmodgames.futtoboru.engine.team.MatchFitness;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.engine.training.MethodArrivals;
+import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -44,12 +54,18 @@ public class TrainingScreenTable extends VisTable {
     private static final String[] DAY_KEYS = { "training_day_mon", "training_day_tue", "training_day_wed",
             "training_day_thu", "training_day_fri", "training_day_sat" };
     /** Bundle key prefixes of the data ids (keys in all four bundles, checked by TrainingTests). */
+    private static final String CAPTAIN_WORD = "training_captain_";
     private static final String ACTIVITY = "training_activity_";
     private static final String INTENSITY = "training_intensity_";
     private static final String TEMPLATE = "training_template_";
+    private static final String METHOD = "training_method_";
+    private static final String METHOD_KIND = "training_method_kind_";
+    private static final String METHOD_WHY = "training_method_why_";
+    private static final String METHOD_LATER = "training_method_later_";
     private static final String BOOKING = "training_booking_";
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
+    private static final String WEEK_WHY = "training_week_why_";
 
     private final Futtoboru game;
     /** The last booking's answer (shown once after the button). */
@@ -84,12 +100,16 @@ public class TrainingScreenTable extends VisTable {
         int year = current.getGameDate().getYear();
 
         VisTable body = new VisTable(true);
+        // FIX-TRAINUI: the page is held in a pane that cannot scroll sideways, so the grid must stay left-anchored;
+        // a Table centres its rows by default, which (when a row is wider than the panel) spilled the left columns
+        // over the nav. Anchoring top-left keeps every column inside the panel.
+        body.top().left();
         VisLabel header = new VisLabel(LanguageModLoader.format("training_title", club.getName()));
         header.setFontScale(UiTheme.fontScale("heading"));
         header.setColor(UiTheme.color("text.heading"));
-        body.add(header).colspan(4).left().padBottom(UiTheme.space("xs"));
+        body.add(header).colspan(2).left().padBottom(UiTheme.space("xs"));
         body.row();
-        body.addSeparator().colspan(4).pad(UiTheme.space("xs"));
+        body.addSeparator().colspan(2).pad(UiTheme.space("xs"));
         body.row();
 
         // the trainer and the men
@@ -104,8 +124,8 @@ public class TrainingScreenTable extends VisTable {
             value.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, trainer, name)).left()
                     .padRight(UiTheme.space("sm"));
             value.add(PerceptionCard.verdict(text(Training.trainerKey(skill)), trainerStars(skill), null, false)).left();
-            body.add(Cards.dim(text("training_trainer"))).left().minWidth(UiTheme.size("col.wide"));
-            body.add(value).colspan(3).left().expandX();
+            labelCol(body, text("training_trainer"));
+            body.add(value).colspan(1).left().expandX();
             body.row();
         } else {
             row(body, text("training_trainer"), text("training_trainer_none"));
@@ -113,25 +133,69 @@ public class TrainingScreenTable extends VisTable {
         double condition = Training.meanCondition(club, rules);
         row(body, text("training_squad_condition"), text(Training.conditionKey(condition)),
                 PerceptionStars.onScale(condition, Training.CONDITION_STAR_CUTS));
+        // TR-3a: how fresh and how sharp the men are for Saturday, and what the weather did to today's work
+        double fatigue = Fatigue.mean(club);
+        row(body, text("training_squad_freshness"), text(Fatigue.wordKey(fatigue)), Fatigue.freshStars(fatigue));
+        double edge = Fatigue.meanEdge(club, current.getGameDate().toLocalDate());
+        row(body, text("training_squad_sharpness"), text(MatchFitness.wordKey(edge)), MatchFitness.stars(edge));
+        Fatigue.Ground ground = Fatigue.groundOn(game.random(), club, current.getGameDate().toLocalDate());
+        if (ground != Fatigue.Ground.FINE) {
+            wrap(body, text(ground == Fatigue.Ground.FROST ? "training_ground_frost" : "training_ground_heavy"));
+        }
         trainerPost(body, current, club);
         market(body, current);
 
         plan(body, club, training, rules, year);
+        lead(body, current, club, training, rules);
+        regime(body, current, club, rules, year);
         weekAway(body, current, club, rules);
         note(body, current, club);
         reports(body, training);
-        add(body).expand().top().left().pad(UiTheme.space("md"));
+        // FIX-TRAINUI: growX so the body fills the panel width and the grid shrinks its columns to fit (its minimum
+        // now fits a 1280-wide window), instead of sitting at an over-wide preferred width and spilling past the panel.
+        add(body).growX().top().left().pad(UiTheme.space("md"));
     }
 
     // ---------------------------------------------------------------------------------------------- the plan
 
     private void plan(VisTable body, Club club, ClubTraining training, TrainingRules rules, int year) {
         section(body, text("training_plan"));
+
+        // TRAIN-AUTO: hand the week to the trainer (a standing policy). When on, he sets the week's plan and
+        // intensity by rule every Monday, and the secretary is not asked each week until he takes it back.
+        final SaveGame current = game.getSession().getGame();
+        boolean delegated = com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(current, club);
+        VisCheckBox auto = new VisCheckBox(text("training_auto_toggle"));
+        auto.setName("trainAutoToggle");
+        auto.setChecked(delegated);
+        auto.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (auto.isChecked()) {
+                    com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.delegate(current, club,
+                            current.getGameDate());
+                } else {
+                    com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.takeBack(current, club);
+                }
+                updateDynamicComponents();
+            }
+        });
+        body.add(auto).colspan(2).left();
+        body.row();
+        if (delegated) {
+            VisLabel on = new VisLabel(text("training_auto_on"));
+            on.setName("trainAutoNote");
+            on.setWrap(true);
+            on.setColor(UiTheme.color("text.secondary"));
+            body.add(on).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.row();
+        }
+
         String whoKey = training.isChosen() ? "training_plan_own" : "training_plan_era";
         VisLabel who = new VisLabel(text(whoKey));
         who.setWrap(true);
         who.setColor(UiTheme.color("text.secondary"));
-        body.add(who).colspan(4).left().width(UiTheme.size("text.wrap"));
+        body.add(who).colspan(2).left().width(UiTheme.size("text.wrap"));
         body.row();
 
         List<TrainingRules.Activity> activities = rules.activities();
@@ -142,16 +206,16 @@ public class TrainingScreenTable extends VisTable {
         List<String> days = Training.planDays(club, year, rules);
         List<VisSelectBox<String>> boxes = new ArrayList<>();
         for (int d = 0; d < ClubTraining.DAYS; d++) {
-            body.add(Cards.dim(text(DAY_KEYS[d]))).left().minWidth(UiTheme.size("col.wide"));
+            labelCol(body, text(DAY_KEYS[d]));
             VisSelectBox<String> box = new VisSelectBox<>();
             box.setItems(labels);
             box.setSelectedIndex(Math.max(0, indexOf(activities, days.get(d))));
             boxes.add(box);
-            body.add(box).colspan(3).left();
+            body.add(box).colspan(1).left();
             body.row();
         }
-        body.add(Cards.dim(text("training_day_sun"))).left().minWidth(UiTheme.size("col.wide"));
-        body.add(new VisLabel(text("training_activity_rest"))).colspan(3).left();
+        labelCol(body, text("training_day_sun"));
+        body.add(new VisLabel(text("training_activity_rest"))).colspan(1).left();
         body.row();
 
         List<TrainingRules.Intensity> intensities = rules.intensities();
@@ -164,11 +228,11 @@ public class TrainingScreenTable extends VisTable {
                 chosen = i;
             }
         }
-        body.add(Cards.dim(text("training_intensity"))).left().minWidth(UiTheme.size("col.wide"));
+        labelCol(body, text("training_intensity"));
         VisSelectBox<String> intensity = new VisSelectBox<>();
         intensity.setItems(levels);
         intensity.setSelectedIndex(chosen);
-        body.add(intensity).colspan(3).left();
+        body.add(intensity).colspan(1).left();
         body.row();
 
         VisTable buttons = new VisTable(true);
@@ -194,11 +258,11 @@ public class TrainingScreenTable extends VisTable {
         });
         buttons.add(save).left();
         buttons.add(era).left();
-        body.add(buttons).colspan(4).left().padTop(UiTheme.space("xs"));
+        body.add(buttons).colspan(2).left().padTop(UiTheme.space("xs"));
         body.row();
 
         // TR-2t: a week in one press
-        body.add(Cards.dim(text("training_template_title"))).left().minWidth(UiTheme.size("col.wide"));
+        labelCol(body, text("training_template_title"));
         VisTable templates = new VisTable(true);
         for (TrainingRules.Template tpl : rules.templates()) {
             VisTextButton button = new VisTextButton(text(TEMPLATE + keyOf(tpl.id())));
@@ -212,8 +276,187 @@ public class TrainingScreenTable extends VisTable {
             });
             templates.add(button).left();
         }
-        body.add(templates).colspan(3).left();
+        body.add(templates).colspan(1).left();
         body.row();
+    }
+
+    // ------------------------------------------------------------------------------- the captain, the walks
+
+    /** TR-5a: hand a day's session to the captain; ask a committee man to the walks; today's line. */
+    private void lead(VisTable body, SaveGame current, Club club, ClubTraining training, TrainingRules rules) {
+        section(body, text("training_lead_title"));
+        Player captain = SessionLead.captainOf(club);
+        if (captain == null) {
+            row(body, text("training_lead_captain"), text("training_lead_captain_none"));
+        } else {
+            double lead = SessionLead.leadershipOf(captain);
+            int word = lead >= 18 ? 4 : lead >= 14 ? 3 : lead >= 9 ? 2 : 1;
+            row(body, text("training_lead_captain"), Training.nameOf(captain) + ": " + text(CAPTAIN_WORD + word),
+                    PerceptionStars.onScale(lead, Training.TRAINER_STAR_CUTS));
+        }
+        VisTable days = new VisTable(true);
+        for (int d = 0; d < ClubTraining.DAYS; d++) {
+            final int weekday = d;
+            VisCheckBox box = new VisCheckBox(text(DAY_KEYS[d]));
+            box.setName("captainDay" + d);
+            box.setChecked(training.isCaptainDay(d));
+            box.setDisabled(captain == null);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setCaptainDay(weekday, box.isChecked());
+                    updateDynamicComponents();
+                }
+            });
+            days.add(box).left();
+        }
+        labelCol(body, text("training_lead_hand"));
+        body.add(days).colspan(1).left();
+        body.row();
+
+        List<CommitteeMember> members = club.getCommittee() != null ? club.getCommittee().getMembers()
+                : new ArrayList<>();
+        if (!members.isEmpty()) {
+            String[] names = new String[members.size()];
+            int asked = -1;
+            LocalDateTime week = Training.weekStartOf(current.getGameDate());
+            for (int i = 0; i < names.length; i++) {
+                names[i] = members.get(i).getFullName();
+                if (names[i].equals(training.getGuest()) && week.equals(training.getGuestWeek())) {
+                    asked = i;
+                }
+            }
+            VisSelectBox<String> who = new VisSelectBox<>();
+            who.setName("guestBox");
+            who.setItems(names);
+            who.setSelectedIndex(Math.max(0, asked));
+            VisTextButton ask = new VisTextButton(text("training_guest_invite"));
+            ask.setName("guestAsk");
+            ask.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setGuest(names[Math.max(0, who.getSelectedIndex())], week);
+                    updateDynamicComponents();
+                }
+            });
+            VisTextButton withdraw = new VisTextButton(text("training_guest_withdraw"));
+            withdraw.setName("guestWithdraw");
+            withdraw.setDisabled(asked < 0);
+            withdraw.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setGuest(null, null);
+                    updateDynamicComponents();
+                }
+            });
+            VisTable asking = new VisTable(true);
+            asking.add(who).left();
+            asking.add(ask).left();
+            asking.add(withdraw).left();
+            labelCol(body, text("training_guest_title"));
+            body.add(asking).colspan(1).left();
+            body.row();
+            wrap(body, asked >= 0 ? LanguageModLoader.format("training_guest_asked", names[asked])
+                    : text("training_guest_none"));
+        }
+        String today = SessionLead.line(current, club, current.getGameDate().toLocalDate(), rules);
+        VisLabel line = new VisLabel(today != null ? today : text("training_lead_plain"));
+        line.setName("leadToday");
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.secondary"));
+        body.add(line).colspan(2).left().width(UiTheme.size("text.wrap"));
+        body.row();
+    }
+
+    // ---------------------------------------------------------------------------------------------- the methods
+
+    /** TRN-03a: the trainer's methods: one pick for each kind (the era's only), what it costs and why, his advice. */
+    private void regime(VisTable body, SaveGame current, Club club, TrainingRules rules, int year) {
+        section(body, text("training_regime"));
+        wrap(body, text("training_regime_intro"));
+        int men = TrainingMethods.squadSize(club);
+        for (String kind : TrainingMethods.KINDS) {
+            List<TrainingMethods.Method> options = TrainingMethods.available(club, kind, year);
+            String[] labels = new String[options.size()];
+            TrainingMethods.Method now = TrainingMethods.methodOf(club, kind, year);
+            int chosen = 0;
+            for (int i = 0; i < labels.length; i++) {
+                TrainingMethods.Method m = options.get(i);
+                labels[i] = m.costPence() > 0 ? LanguageModLoader.format("training_method_priced",
+                        text(METHOD + keyOf(m.id())), Money.format(Shortlists.pounds(TrainingMethods.weekCostPence(m, men))))
+                        : text(METHOD + keyOf(m.id()));
+                if (m.id().equals(now.id())) {
+                    chosen = i;
+                }
+            }
+            labelCol(body, text(METHOD_KIND + kind));
+            VisSelectBox<String> box = new VisSelectBox<>();
+            box.setItems(labels);
+            box.setSelectedIndex(chosen);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    TrainingMethods.set(club, options.get(Math.max(0, box.getSelectedIndex())).id(), year);
+                    updateDynamicComponents();
+                }
+            });
+            body.add(box).colspan(1).left();
+            body.row();
+            String why = text(METHOD_WHY + keyOf(now.id()));
+            if (!TrainingMethods.knows(current, club, now)) {
+                why = why + " " + text("training_method_unknown");
+            }
+            VisLabel whyLabel = new VisLabel(why);
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("text.secondary"));
+            // FIX-TRAINUI: the why line on its own full-width row (as the locked-method lines below), not squeezed
+            // into two columns at a fixed 600, which widened the whole grid past the panel.
+            body.add(whyLabel).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.row();
+            // TR-7a: a method of a later year is shown locked, with the year it reaches this club and why not yet
+            for (TrainingMethods.Method later : MethodArrivals.locked(club, kind, year)) {
+                String key = keyOf(later.id());
+                VisLabel locked = new VisLabel(LanguageModLoader.format("training_method_locked",
+                        text(METHOD + key), MethodArrivals.arrivalYear(club, later),
+                        MethodArrivals.districtName(game.getSession().database(), MethodArrivals.originOf(later)),
+                        text(METHOD_LATER + key)));
+                locked.setName("locked_" + later.id());
+                locked.setWrap(true);
+                locked.setColor(UiTheme.color("text.secondary"));
+                body.add(locked).colspan(2).left().width(UiTheme.size("text.wrap"));
+                body.row();
+            }
+        }
+        int cost = TrainingMethods.weekCostPence(club, year);
+        wrap(body, LanguageModLoader.format("training_regime_cost", Money.format(Shortlists.pounds(cost)), men));
+        if (Training.of(club).isRegimeLapsed()) {
+            wrap(body, text("training_regime_lapsed"));
+        }
+        if (TrainingMethods.trainer(current, club) != null) {
+            int agree = TrainingMethods.agreeing(current, club, year);
+            labelCol(body, text("training_regime_advice"));
+            VisTable advice = new VisTable(true);
+            advice.add(PerceptionCard.verdict(text(TrainingMethods.fitKey(agree)),
+                    PerceptionStars.onScale(agree, TrainingMethods.FIT_CUTS), null, false)).left()
+                    .padRight(UiTheme.space("sm"));
+            VisTextButton take = new VisTextButton(text("training_regime_take"));
+            take.setDisabled(agree == TrainingMethods.KINDS.size());
+            take.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!take.isDisabled()) {
+                        TrainingMethods.clear(club);
+                        for (String id : TrainingMethods.adviceFor(current, club, year).values()) {
+                            TrainingMethods.set(club, id, year);
+                        }
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            advice.add(take).left();
+            body.add(advice).left();
+            body.row();
+        }
     }
 
     private static int indexOf(List<TrainingRules.Activity> activities, String id) {
@@ -253,7 +496,7 @@ public class TrainingScreenTable extends VisTable {
             answer.setWrap(true);
             answer.setColor(UiTheme.color(lastEngage.result() == TrainerHiring.Result.ENGAGED ? "state.positive"
                     : "state.warning"));
-            body.add(answer).colspan(4).left().width(UiTheme.size("text.wrap"));
+            body.add(answer).colspan(2).left().width(UiTheme.size("text.wrap"));
             body.row();
             lastEngage = null;
         }
@@ -273,7 +516,7 @@ public class TrainingScreenTable extends VisTable {
                         });
                     }
                 });
-                body.add(dismiss).colspan(4).left();
+                body.add(dismiss).colspan(2).left();
                 body.row();
             } else {
                 advertiseButton(body, current, club, today);
@@ -330,7 +573,7 @@ public class TrainingScreenTable extends VisTable {
                 }
             });
             line.add(engage).left();
-            body.add(line).colspan(4).left();
+            body.add(line).colspan(2).left();
             body.row();
         }
         if (search.getEngaged() != null) {
@@ -357,7 +600,7 @@ public class TrainingScreenTable extends VisTable {
             line.add(label).left().width(UiTheme.size("text.wrap"));
             // STARS-02 (D46): known by hearsay, as an applicant is
             line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(m.man())))).left();
-            body.add(line).colspan(4).left();
+            body.add(line).colspan(2).left();
             body.row();
         }
     }
@@ -378,7 +621,7 @@ public class TrainingScreenTable extends VisTable {
                 }
             }
         });
-        body.add(advertise).colspan(4).left();
+        body.add(advertise).colspan(2).left();
         body.row();
         if (whyNot != null) {
             wrap(body, whyNot);
@@ -401,7 +644,7 @@ public class TrainingScreenTable extends VisTable {
         if (lastBooking != null) {
             VisLabel answer = new VisLabel(text(BOOKING + lastBooking.name().toLowerCase()));
             answer.setColor(UiTheme.color(lastBooking == Training.Booking.BOOKED ? "state.positive" : "state.warning"));
-            body.add(answer).colspan(4).left();
+            body.add(answer).colspan(2).left();
             body.row();
             lastBooking = null;
         }
@@ -420,28 +663,63 @@ public class TrainingScreenTable extends VisTable {
                     text(WEEK_NAME + keyOf(booked.getWeek())),
                     GameFormat.mediumDate(booked.getStart().toLocalDate()),
                     GameFormat.mediumDate(booked.getEnd().toLocalDate()),
-                    Money.format(Shortlists.pounds(booked.getCostPence()))));
+                    Money.format(Shortlists.pounds(booked.getTotalPence()))));
+            if (booked.getResort() != null) {
+                wrap(body, LanguageModLoader.format("training_week_resort", booked.getResort()));
+            }
             return;
         }
-        for (TrainingRules.Week w : rules.weeks()) {
+        for (TrainingRules.Week w : AwayVenues.offers(rules)) {
+            Training.Quote q = Training.quote(club, w.id(), current.getGameDate(), rules);
             VisTable line = new VisTable(true);
             VisLabel name = new VisLabel(LanguageModLoader.format("training_week_offer",
                     text(WEEK_NAME + keyOf(w.id())), text(WEEK_EXAMPLE + keyOf(w.id())),
-                    Money.format(Shortlists.pounds(w.costPence()))));
+                    q != null ? Money.format(Shortlists.pounds(q.totalPence())) : "-") + " "
+                    + awayDetail(current, club, rules, w, q));
             name.setWrap(true);
             line.add(name).left().width(UiTheme.size("text.wrap"));
             VisTextButton book = new VisTextButton(text("training_week_book"));
             book.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    lastBooking = Training.bookSpecialWeek(current, club, w.id(), current.getGameDate(), rules);
+                    lastBooking = Training.requestWeek(current, club, w.id(), current.getGameDate(), rules,
+                            game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
                     updateDynamicComponents();
                 }
             });
             line.add(book).left();
-            body.add(line).colspan(4).left();
+            body.add(line).colspan(2).left();
             body.row();
         }
+    }
+
+    /**
+     * TR-4b: the days, board a man a day, the road, the wages made good, what it gives, the risk of the spree, in
+     * words, the why line and whether the committee votes it.
+     */
+    private static String awayDetail(SaveGame current, Club club, TrainingRules rules, TrainingRules.Week w,
+            Training.Quote q) {
+        double chance = TrainingMethods.spreeChance(current, club, w.id(), current.getGameDate().getYear(), rules);
+        String risk = chance >= 0.008 ? "training_spree_high" : chance >= 0.003 ? "training_spree_some"
+                : "training_spree_low";
+        AwayVenues.Tier tier = AwayVenues.tier(w.id());
+        int days = q != null ? q.days() : w.days();
+        String gain = tier == null || tier.conditionMul() <= 1 && tier.spiritsMul() <= 1 ? "training_gain_modest"
+                : tier.conditionMul() > 1 ? "training_gain_best" : "training_gain_good";
+        String vote = "";
+        if (q != null) {
+            vote = q.needsVote()
+                    ? LanguageModLoader.format("training_week_vote",
+                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)),
+                            text(Motions.forecastBooking(club, q.totalPence())))
+                    : LanguageModLoader.format("training_week_no_vote",
+                            Money.format(Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE)));
+        }
+        return LanguageModLoader.format("training_week_detail", days,
+                tier != null ? Money.format(Shortlists.pounds(tier.perManDayPence())) : "-",
+                text(tier != null && tier.travelDays() > 0 ? "training_travel_1" : "training_travel_0"),
+                Money.format(Shortlists.pounds(Training.awayWagesPence(club, days))), text(gain), text(risk),
+                text(WEEK_WHY + keyOf(w.id())) + " " + vote);
     }
 
     // ------------------------------------------------------------------------------------------- the reports
@@ -465,13 +743,16 @@ public class TrainingScreenTable extends VisTable {
             wrap(body, text("training_reports_none"));
             return;
         }
-        for (String key : new String[] { "training_col_week", "training_col_condition", "training_col_effect",
-                "training_col_injuries" }) {
+        // FIX-TRAINUI: the five-column reports grid lives in its own table added as one cell, so its fifth column
+        // (injuries) does not add a column to the main grid and push the page past the right of the panel.
+        VisTable grid = new VisTable(true);
+        for (String key : new String[] { "training_col_week", "training_col_condition", "training_col_fatigue",
+                "training_col_effect", "training_col_injuries" }) {
             VisLabel col = new VisLabel(text(key));
             col.setColor(UiTheme.color("text.secondary"));
-            body.add(col).left().minWidth(UiTheme.size("col.label"));
+            grid.add(col).left().minWidth(UiTheme.size("col.label"));
         }
-        body.row();
+        grid.row();
         boolean first = training.getCurrent() != null;
         for (TrainingWeekReport r : weeks) {
             String week = first ? text("training_this_week")
@@ -480,30 +761,45 @@ public class TrainingScreenTable extends VisTable {
                     ? " " + LanguageModLoader.format("training_week_was_away",
                             text(WEEK_NAME + keyOf(r.getSpecial())))
                     : "";
-            body.add(new VisLabel(week + special)).left();
-            body.add(new VisLabel(r.getCondition() != null ? text(Training.conditionKey(r.getCondition()))
+            grid.add(new VisLabel(week + special)).left();
+            grid.add(new VisLabel(r.getCondition() != null ? text(Training.conditionKey(r.getCondition()))
                     : text("training_condition_pending"))).left();
-            body.add(new VisLabel(text(Training.effectKey(r)))).left();
-            body.add(new VisLabel(r.getInjuries() == 0 ? text("training_injuries_none")
+            grid.add(new VisLabel(r.getFatigue() != null ? text(Fatigue.wordKey(r.getFatigue()))
+                    : text("training_condition_pending"))).left();
+            grid.add(new VisLabel(text(Training.effectKey(r)))).left();
+            grid.add(new VisLabel(r.getInjuries() == 0 ? text("training_injuries_none")
                     : LanguageModLoader.format("training_injuries_some", r.getInjuries()))).left();
-            body.row();
+            grid.row();
             first = false;
         }
+        body.add(grid).colspan(2).left();
+        body.row();
     }
 
     // ------------------------------------------------------------------------------------------------ layout
 
     private static void row(VisTable body, String label, String value) {
-        body.add(Cards.dim(label)).left().minWidth(UiTheme.size("col.wide"));
-        body.add(new VisLabel(value)).colspan(3).left().expandX();
+        labelCol(body, label);
+        body.add(new VisLabel(value)).colspan(1).left().expandX();
         body.row();
     }
 
     /** STARS-02 (D46): a row whose value is a judgement: its words, then its stars */
     private static void row(VisTable body, String label, String value, PerceptionStars.Rating stars) {
-        body.add(Cards.dim(label)).left().minWidth(UiTheme.size("col.wide"));
-        body.add(PerceptionCard.verdict(value, stars, null, false)).colspan(3).left().expandX();
+        labelCol(body, label);
+        body.add(PerceptionCard.verdict(value, stars, null, false)).colspan(1).left().expandX();
         body.row();
+    }
+
+    /**
+     * FIX-TRAINUI: the label column of a row, a fixed {@code col.wide}. A long label (e.g. "The captain takes the
+     * session on") wraps inside the column instead of widening the whole grid past the panel, which had pushed the
+     * right columns off-screen and the centred grid over the left nav.
+     */
+    private static void labelCol(VisTable body, String label) {
+        VisLabel text = Cards.dim(label);
+        text.setWrap(true);
+        body.add(text).left().top().width(UiTheme.size("col.wide"));
     }
 
     /** STARS-02: the trainer's skill as the committee knows it (they see him at work every week): exact stars */
@@ -524,17 +820,17 @@ public class TrainingScreenTable extends VisTable {
     private static void wrap(VisTable body, String value) {
         VisLabel label = new VisLabel(value);
         label.setWrap(true);
-        body.add(label).colspan(4).left().width(UiTheme.size("text.wrap"));
+        body.add(label).colspan(2).left().width(UiTheme.size("text.wrap"));
         body.row();
     }
 
     private static void section(VisTable body, String title) {
-        body.addSeparator().colspan(4).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+        body.addSeparator().colspan(2).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
         body.row();
         VisLabel header = new VisLabel(title);
         header.setFontScale(UiTheme.fontScale("subheading"));
         header.setColor(UiTheme.color("text.heading"));
-        body.add(header).colspan(4).left();
+        body.add(header).colspan(2).left();
         body.row();
     }
 }

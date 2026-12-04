@@ -80,6 +80,14 @@ public class Club implements Serializable {
      */
     private TeamSheet secondSheet;
 
+    /**
+     * TAC-01: the club's tactic library (named tactics, {@code engine.tactics.TacticLibrary}); empty until the club
+     * keeps one (an old save gets its sheet's tactic by migration). Optional in saves.
+     */
+    private List<Tactic> tactics = new ArrayList<>();
+    /** TAC-01: the id of the library tactic in force on the standing sheet; null = none chosen. Optional in saves. */
+    private String activeTacticId;
+
     /** RES-01: the second eleven's last matches, newest last (a few only). Optional in saves. */
     private List<ReserveResult> reserveResults = new ArrayList<>();
 
@@ -173,6 +181,13 @@ public class Club implements Serializable {
     /** GATE-01: the admission chosen for each kind of home match; null until the club chooses (older saves, AI clubs). */
     private AdmissionChoice admissionChoice;
 
+    /**
+     * FRIENDLY-MOTIVE: the aim the secretary sets for auto-arranged friendlies ({@code earn_money} /
+     * {@code match_fitness}); null = no preference (the default, arranging unchanged). Optional on the save, so older
+     * saves load with none and {@code SAVE_VERSION} stays unchanged.
+     */
+    private String friendlyMotive;
+
     private Integer matchesPlayed = 0;
     private Integer matchesWon = 0;
     private Integer matchesDrawn = 0;
@@ -199,6 +214,15 @@ public class Club implements Serializable {
 
     public void setAdmissionChoice(AdmissionChoice admissionChoice) {
         this.admissionChoice = admissionChoice;
+    }
+
+    /** FRIENDLY-MOTIVE: the stored motive for auto-arranged friendlies, or null when none is set. */
+    public String getFriendlyMotive() {
+        return friendlyMotive;
+    }
+
+    public void setFriendlyMotive(String friendlyMotive) {
+        this.friendlyMotive = friendlyMotive;
     }
 
     public Long getId() {
@@ -352,6 +376,27 @@ public class Club implements Serializable {
 
     public void setTeamSheet(TeamSheet teamSheet) {
         this.teamSheet = teamSheet;
+    }
+
+    /** TAC-01: the tactic library, live and never null (a club with none yet has an empty list). */
+    public List<Tactic> getTactics() {
+        if (tactics == null) {
+            tactics = new ArrayList<>();
+        }
+        return tactics;
+    }
+
+    public void setTactics(List<Tactic> tactics) {
+        this.tactics = tactics;
+    }
+
+    /** TAC-01: the id of the library tactic in force, or null. */
+    public String getActiveTacticId() {
+        return activeTacticId;
+    }
+
+    public void setActiveTacticId(String activeTacticId) {
+        this.activeTacticId = activeTacticId;
     }
 
     /** RES-01: the player's second-eleven sheet, null when the committee picks it. */
