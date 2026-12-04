@@ -1,0 +1,28 @@
+[
+  {
+    "id": "press-1939-football-league-numbered-shirts",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-01-01",
+    "effective": "1939-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-football-league-numbered-shirts",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Squad_number_(association_football)"
+    ],
+    "notes": "R-588: the Wikipedia article on squad numbers prints: it was not until the 1939-40 season that the Football League ruled that squads had to wear numbers for each player; a photo caption says numbered shirts would not be ruled mandatory until 1939 (no month or day printed, so the date is a year). The 1939-40 League was abandoned after three matches (press-1939-0903-football-league-abandoned). The first numbered FA Cup final was 1933 (staged)."
+  }
+]

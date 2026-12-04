@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1938-39,1,blackburn-rovers,42,25,5,12,94,60,55,champions; promoted,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,2,sheffield-united,42,20,14,8,69,41,54,promoted,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,3,sheffield-wednesday,42,21,11,10,88,59,53,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,4,coventry-city,42,21,8,13,62,45,50,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,5,ardwick,42,21,7,14,96,72,49,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,6,chesterfield-fc,42,20,9,13,69,52,49,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,7,luton-town,42,22,5,15,82,66,49,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,8,tottenham-hotspur,42,19,9,14,67,62,47,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,9,newcastle-united,42,18,10,14,61,48,46,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,10,west-bromwich-albion,42,18,9,15,89,72,45,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,11,west-ham-united,42,17,10,15,70,52,44,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,12,fulham,42,17,10,15,61,55,44,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,13,millwall-athletic,42,14,14,14,64,53,42,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,14,burnley,42,15,9,18,50,56,39,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,15,plymouth-argyle,42,15,8,19,49,55,38,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,16,bury,42,12,13,17,65,74,37,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,17,bradford-park-avenue,42,12,11,19,61,82,35,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,18,southampton,42,13,9,20,56,82,35,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,19,swansea-town,42,11,12,19,50,83,34,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,20,nottingham-forest,42,10,11,21,49,82,31,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,21,norwich-city,42,13,5,24,50,91,31,relegated,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,22,tranmere-rovers,42,6,5,31,39,99,17,relegated,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
