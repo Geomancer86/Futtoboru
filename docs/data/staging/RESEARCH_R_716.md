@@ -26,3 +26,8 @@ Arthur Gale at West Bromwich (1931-36) and Chester (1936-38); Cyril Matthews at 
 ## Next
 1. Fold, then re-run `pack_gate` for 1925-26 and 1919-20.
 2. Optional: write the "Same page, other staged ids" rows (Turnbull BPA, Gale WBA/Chester, Matthews Stockport/Chester) in a later batch.
+
+## Fold (R-716, 2026-12-04)
+- `incoming/R-716/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

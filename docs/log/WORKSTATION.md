@@ -1296,3 +1296,4 @@
 - 2026-12-04 · MERGE (research) · R-713 · gate 1919-20 7 short, 1898-99 7 short (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-716 (short-form births), R-717 (remaining short clubs).
 - 2026-12-04 · MERGE (research) · R-715 @ 0abb65ec · caps 27, honours 53; ratings tool merges all evidence files (+test); ratings rerun 1892-93 139, 1893-94 165 (validate 0 errors); branch deleted (D49).
 - 2026-12-04 · TOOL (research) · pack_gate.py: positions read from every proposed/positions_*.json and `_rows` reads {rows: [...]} sidecars (+test) — G2 positions 1892-93 0% → 23%, 1893-94 0% → 19.5%. CLAIM R-718 (towns + capacities for the pilot).
+- 2026-12-04 · MERGE (research) · R-716 @ 8e4353be · 60 short-form births tied by page; gate 1925-26 27 → 21 short (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-719.
