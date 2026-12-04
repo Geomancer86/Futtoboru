@@ -24,6 +24,7 @@ matches.compute?
 matches.apply
 reserves.play
 era.meetings
+era.delegate
 era.announce
 injuries.recover
 injuries.influenza

@@ -104,6 +104,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.answered(game, m); // DEL-01a
         }
+        if (com.rndmodgames.futtoboru.engine.era.Delegate.MSG_BRIEF.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.era.Delegate.answered(game, m); // W-13: every motion answered
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }

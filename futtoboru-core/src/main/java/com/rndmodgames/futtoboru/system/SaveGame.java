@@ -294,6 +294,14 @@ public class SaveGame implements Serializable {
      * 1/4}"); empty in Historical and older saves (optional). Read through {@code engine.era.Meetings}.
      */
     private java.util.Map<String, String> meetingLog = new java.util.TreeMap<>();
+    /**
+     * W-13: the club delegate's book (engine/era/Delegate): the player's votes ("vote yyyy body event" to FOR, AGAINST
+     * or ABSTAIN), the motion tabled each year ("table yyyy"), letters sent and the ceremonial minutes. Empty when
+     * no meeting has come; optional in saves.
+     */
+    private java.util.Map<String, String> delegateBook = new java.util.TreeMap<>();
+    /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
+    private Integer delegateStanding;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -484,6 +492,27 @@ public class SaveGame implements Serializable {
 
     public void setMeetingLog(java.util.Map<String, String> meetingLog) {
         this.meetingLog = meetingLog;
+    }
+
+    /** W-13: the delegate's book (never null; empty before the first meeting letter) */
+    public java.util.Map<String, String> getDelegateBook() {
+        if (delegateBook == null) {
+            delegateBook = new java.util.TreeMap<>();
+        }
+        return delegateBook;
+    }
+
+    public void setDelegateBook(java.util.Map<String, String> delegateBook) {
+        this.delegateBook = delegateBook;
+    }
+
+    /** W-13: the delegate's Standing points, or null when never moved (read through {@code engine.era.Delegate}) */
+    public Integer getDelegateStanding() {
+        return delegateStanding;
+    }
+
+    public void setDelegateStanding(Integer delegateStanding) {
+        this.delegateStanding = delegateStanding;
     }
 
     /** W-03: the era ledger (never null; empty in Historical and older saves) */
