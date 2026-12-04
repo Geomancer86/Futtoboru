@@ -1,0 +1,408 @@
+[
+ {
+  "id": "press-1889-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-01-01",
+  "effective": "1889-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C.",
+   "https://en.wikipedia.org/wiki/Rosebery_Charity_Cup",
+   "https://londonhearts.com/scores/games/188903231.html"
+  ],
+  "notes": "Rosebery Charity Cup final 1888-89: winner Mossend Swifts (the club's Wikipedia honours list 'won it in 1888-89'). Runner-up, score, date, venue and crowd of the final NOT read in any fetched source (the cup article has no finals table; sfha.org.uk fails its certificate and is dead). Clubs: Mossend Swifts [mossend-swifts]. Date not printed (1 January 1889 is only a year marker). Known from londonhearts: Mossend Swifts beat Hearts in the semi-final 2-0 on 23 March 1889 at Mossend Park, crowd 5,000 (the Mossend page lists it Mossend 2-0 Hearts as Rosebery Charity Cup SF). A web-search summary mentioned 15 and 22 May 1889 games at Tynecastle; not a source, not staged."
+ },
+ {
+  "id": "press-1890-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-05-10",
+  "effective": "1890-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189005101.html",
+   "https://en.wikipedia.org/wiki/1889%E2%80%9390_Heart_of_Midlothian_F.C._season",
+   "https://en.wikipedia.org/wiki/Rosebery_Charity_Cup"
+  ],
+  "notes": "Rosebery Charity Cup final 1889-90: Heart of Midlothian beat Leith Athletic, 4-2 (londonhearts: Leith Athletic 2 Hearts 4; note 'Hearts win Rosebery Charity Cup'). Venue as printed: Bank Park (Beechwood Park), Edinburgh. Crowd 5,000 (londonhearts; not on the Wikipedia season page). Date 10 May 1890 (both sources). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Earlier rounds: 5 April 1890 Hearts 6-1 St Bernard's, 12 April Hearts 3-2 Hibernian (semi-final)."
+ },
+ {
+  "id": "press-1891-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1891-06-27",
+  "effective": "1891-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1891-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/str/rose.html",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Heart_of_Midlothian_F.C._season",
+   "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+  ],
+  "notes": "Rosebery Charity Cup final 1890-91: Leith Athletic and Heart of Midlothian, score 3-2, 27 June 1891, Bank Park (Beechwood Park). CONFLICT kept: londonhearts prints Hearts 2-3 Leith Athletic, crowd 5,000, referee J Waugh (Hearts scorers Davie Russell, John MacPherson), and the Leith Athletic Wikipedia article lists the original club's Rosebery Charity Cup wins as '1890-91'; the Hearts 1890-91 season page, as read by the fetch tool, prints 'Leith Athletic 2-3 Hearts' at Bank Park (which would read as a Hearts win). Winner staged as Leith Athletic (two sources). Clubs: Leith Athletic [leith-athletic]; Heart of Midlothian [heart-of-midlothian]. Semi-final 23 May 1891 Mossend Swifts 2-2 Hearts at Mossend Park, 6,000 (londonhearts: awarded to Hearts)."
+ },
+ {
+  "id": "press-1892-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1892-05-28",
+  "effective": "1892-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1892-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/str/rose.html",
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1891-92: Heart of Midlothian beat Leith Athletic, 2-1 (Hearts scorers per londonhearts: Scrimmage and an own goal by Robert McCartney), 28 May 1892, Old Logie Green, Edinburgh. Crowd not recorded. Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Semi-final 14 May 1892 Hearts 4-2 Mossend Swifts, Old Logie Green, 5,000."
+ },
+ {
+  "id": "press-1893-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-05-27",
+  "effective": "1893-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189305271.html",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1892-93: Heart of Midlothian v St Bernard's, 3-3 (half-time 0-3 to St Bernard's), 27 May 1893, Old Powderhall, Edinburgh, crowd 10,000, referee J Nisbet. londonhearts: result awarded to Hearts; St Bernard's protested Hearts' second goal, the Charity Committee rejected the appeal and St Bernard's refused a replay ('Hearts win Rosebery Charity Cup after protest'). Winner: Hearts. Clubs: Heart of Midlothian [heart-of-midlothian]; St Bernard's [st-bernards]. CONFLICT kept: the Hearts 1892-93 Wikipedia season page, as read, names the opponent as Hibernian (3-3, Powderhall); londonhearts names St Bernard's with scorers, so St Bernard's is staged. Semi-final 20 May 1893 Leith Athletic 2-5 Hearts at Bank Park."
+ },
+ {
+  "id": "press-1894-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-05-31",
+  "effective": "1894-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189405311.html",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1893-94: Hibernian beat Heart of Midlothian, 4-2 (Allan Martin 3, William Smith; Hearts: Joseph Murphy own goal, Bob McLaren), Thursday 31 May 1894, kick-off 19:15, crowd 7,500, referee Mr Dickson (Wishaw Thistle). Venue CONFLICT kept: Old Powderhall (londonhearts) v Easter Road (Wikipedia Hearts season page). Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]. Semi-final 30 April 1894 Hearts 2-2 Leith Athletic at New Logie Green, replay 21 May 1894 Leith Athletic 1-2 Hearts, Bank Park (season page)."
+ },
+ {
+  "id": "press-1895-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-05-29",
+  "effective": "1895-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189505291.html",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1894-95: Heart of Midlothian beat Leith Athletic, 3-1 (Leith Athletic 1-3 Hearts; Scott, Chambers, Baird; Leith: William Walker), Wednesday 29 May 1895, kick-off 16:00, Bank Park (Beechwood Park), crowd 3,500, referee Mr W McLeod (Cowlairs). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Semi-final 15 May 1895 St Bernard's 3-7 Hearts at New Logie Green (season page)."
+ },
+ {
+  "id": "press-1896-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-05-25",
+  "effective": "1896-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189605251.html",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1895-96: Heart of Midlothian beat Leith Athletic, 8-2 (half-time 4-1; Willie Michael 5), Monday 25 May 1896, kick-off 19:00, crowd 4,000. Venue CONFLICT kept: Easter Road (londonhearts) v Tynecastle Park (Wikipedia Hearts season page). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Semi-final 6 May 1896 Hearts 2-0 Hibernian, Tynecastle Park (season page)."
+ },
+ {
+  "id": "press-1897-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-05-11",
+  "effective": "1897-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189705111.html",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1896-97: Hibernian beat Heart of Midlothian, 3-0 (Allan Martin 2, Pat Murray; half-time 2-0), Tuesday 11 May 1897, kick-off 18:45, crowd 5,000 (londonhearts). Venue CONFLICT kept: Old Logie Green (londonhearts) v Tynecastle Park (Wikipedia season page). Clubs: Hibernian [hibernian]; Heart of Midlothian [heart-of-midlothian]. Semi-final 5 May 1897 Hearts 1-1 St Bernard's, replay 7 May 1897 Hearts 4-1 St Bernard's, Tynecastle Park (season page)."
+ },
+ {
+  "id": "press-1898-r455-rosebery-cup-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-05-21",
+  "effective": "1898-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r455-rosebery-cup-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://londonhearts.com/scores/games/189805211.html",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season"
+  ],
+  "notes": "Rosebery Charity Cup final 1897-98: Heart of Midlothian beat Hibernian, 6-1 (Hibernian 1-6 Hearts; George Livingstone 3, Willie Taylor 2, Charlie Thomson; Hibernian: John Pryce; half-time 2-1 to Hearts), Saturday 21 May 1898, kick-off 16:00, Easter Road, crowd 6,500 (londonhearts; the Wikipedia season page agrees on date, score and venue). Clubs: Heart of Midlothian [heart-of-midlothian]; Hibernian [hibernian]. Semi-final 14 May 1898 Leith Athletic 1-2 Hearts at Bank Park."
+ },
+ {
+  "id": "press-1894-r455-scottish-alliance-table-1893-94",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-04-30",
+  "effective": "1894-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r455-scottish-alliance-table-1893-94",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://rsssf.org/tabless/scot1894.html",
+   "https://en.wikipedia.org/wiki/Scottish_Football_Alliance"
+  ],
+  "notes": "Scottish Alliance 1893-94, table as printed by RSSSF (Scotland 1893/94, section Scottish Alliance); positions are printed only for 1st and 5th, the order is the page's. Champions Royal Albert (Wikipedia list agrees). The page notes Royal Albert, Cambuslang, Albion Rovers, Wishaw Thistle and Airdrieonians 'Sought Election to Division Two'. checked in code: every row P = W+D+L and Pts = 2W+D; wins 24 losses 24 (equal), draws 10; goals for 141 goals against 151 (NOT equal, as printed). 1 Royal Albert [royal-albert] P9 W6 D1 L2 28-22 13 pts 2 Cambuslang [cambuslang] P10 W4 D3 L3 22-15 11 pts 3 Arthurlie [arthurlie] P10 W5 D1 L4 26-24 11 pts 4 Albion Rovers [albion-rovers] P10 W5 D1 L4 26-27 11 pts 5 Wishaw Thistle [wishaw-thistle] P9 W3 D2 L4 23-34 8 pts 6 Airdrieonians [airdrieonians] P10 W1 D2 L7 16-29 4 pts. Clubs played unequal games (9 or 10); the page does not say whether the season was completed or a result is missing. No points adjustments printed. Date is a season marker (30 April 1894), no end date printed."
+ },
+ {
+  "id": "press-1894-r455-northern-league-scotland-table-1893-94",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-04-30",
+  "effective": "1894-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-r455-northern-league-scotland-table-1893-94",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/northernleague.htm"
+  ],
+  "notes": "Northern League (Scotland; Forfarshire, Perthshire, Aberdeen and Fife clubs) 1893-94, table 'as on March 24 1894': the competition was not completed, so this is NOT a final table. Source: the Scottish Football Historical Archive mirror at oocities.com/br1anmccoll; its columns are printed one value per line, the fetch tool rebuilt the rows, and each row was checked in code.  checked in code: every row P = W+D+L and Pts = 2W+D; wins 29 losses 29 (equal), draws 10; goals for 247 goals against 256 (NOT equal, as printed). 1 Arbroath [arbroath] P11 W9 D0 L2 64-32 18 pts 2 Forfar Athletic [forfar-athletic] P11 W7 D0 L4 41-43 14 pts 3 Montrose [montrose] P10 W3 D2 L5 23-30 8 pts 4 Victoria United [no staged club] P9 W3 D2 L4 30-41 8 pts 5 Strathmore [no staged club] P8 W3 D1 L4 22-30 7 pts 6 Johnstone Wanderers [no staged club] P5 W2 D1 L2 19-17 5 pts 7 St Johnstone [st-johnstone] P7 W1 D2 L4 27-26 4 pts 8 Aberdeen [aberdeen] P7 W1 D2 L4 21-37 4 pts. Page footnote: Strathmore and Johnstone Wanderers later merged as Dundee Wanderers. No champion declared. 'aberdeen' is unchecked for the early (1881) club. Date marker only."
+ },
+ {
+  "id": "press-1896-r455-northern-league-scotland-table-1895-96",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-04-30",
+  "effective": "1896-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-r455-northern-league-scotland-table-1895-96",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/northernleague.htm"
+  ],
+  "notes": "Northern League (Scotland; Forfarshire, Perthshire, Aberdeen and Fife clubs) 1895-96, final table as printed. Champions Forfar Athletic. Source: the Scottish Football Historical Archive mirror at oocities.com/br1anmccoll; its columns are printed one value per line, the fetch tool rebuilt the rows, and each row was checked in code.  checked in code: every row P = W+D+L and Pts = 2W+D; wins 49 losses 49 (equal), draws 14; goals for 313 goals against 313 (equal). 1 Forfar Athletic [forfar-athletic] P14 W10 D1 L3 62-31 21 pts 2 Arbroath [arbroath] P14 W9 D2 L3 50-26 20 pts 3 Dundee Wanderers [dundee-wanderers] P14 W7 D1 L6 34-42 15 pts 4 Aberdeen [aberdeen] P14 W6 D2 L6 40-34 14 pts 5 Lochee United [lochee-united] P14 W6 D2 L6 36-31 14 pts 6 Montrose [montrose] P14 W4 D3 L7 30-41 11 pts 7 Orion [no staged club] P14 W4 D2 L8 42-45 10 pts 8 Fair City Athletic [no staged club] P14 W3 D1 L10 19-63 7 pts. Page footnote: the second result between Lochee United and Aberdeen is not known, although Lochee were the winners. Date marker only. 'aberdeen' unchecked (early club)."
+ },
+ {
+  "id": "press-1897-r455-northern-league-scotland-table-1896-97",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-04-30",
+  "effective": "1897-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r455-northern-league-scotland-table-1896-97",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/northernleague.htm"
+  ],
+  "notes": "Northern League (Scotland; Forfarshire, Perthshire, Aberdeen and Fife clubs) 1896-97, final table as printed. Champions Orion. Source: the Scottish Football Historical Archive mirror at oocities.com/br1anmccoll; its columns are printed one value per line, the fetch tool rebuilt the rows, and each row was checked in code.  checked in code: every row P = W+D+L and Pts = 2W+D; wins 47 losses 47 (equal), draws 18; goals for 294 goals against 292 (NOT equal, as printed). 1 Orion [no staged club] P14 W9 D3 L2 53-25 21 pts 2 Dundee Wanderers [dundee-wanderers] P14 W8 D4 L2 40-24 20 pts 3 Victoria United [no staged club] P14 W8 D1 L5 43-36 17 pts 4 Forfar Athletic [forfar-athletic] P14 W7 D3 L4 45-38 17 pts 5 Arbroath [arbroath] P14 W7 D1 L6 35-35 15 pts 6 Montrose [montrose] P14 W4 D2 L8 23-40 10 pts 7 Aberdeen [aberdeen] P14 W3 D3 L8 35-41 9 pts 8 Lochee United [lochee-united] P14 W1 D1 L12 20-53 3 pts. No adjustments printed. Date marker only. 'aberdeen' unchecked (early club)."
+ },
+ {
+  "id": "press-1898-r455-northern-league-scotland-table-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-04-30",
+  "effective": "1898-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r455-northern-league-scotland-table-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/northernleague.htm"
+  ],
+  "notes": "Northern League (Scotland; Forfarshire, Perthshire, Aberdeen and Fife clubs) 1897-98, final table as printed. Champions Victoria United. Source: the Scottish Football Historical Archive mirror at oocities.com/br1anmccoll; its columns are printed one value per line, the fetch tool rebuilt the rows, and each row was checked in code.  checked in code: rows that differ as printed: Lochee United printed 10 pts v 2W+D 11; all other rows P = W+D+L and Pts = 2W+D; wins 45 losses 45 (equal), draws 22; goals for 267 goals against 257 (NOT equal, as printed). 1 Victoria United [no staged club] P14 W8 D3 L3 33-27 19 pts 2 Dundee Wanderers [dundee-wanderers] P14 W7 D4 L3 33-30 18 pts 3 Forfar Athletic [forfar-athletic] P14 W5 D5 L4 34-34 15 pts 4 Arbroath [arbroath] P14 W6 D2 L6 45-32 14 pts 5 Orion [no staged club] P14 W5 D2 L7 40-41 12 pts 6 Montrose [montrose] P14 W5 D2 L7 26-28 12 pts 7 Aberdeen [aberdeen] P14 W4 D3 L7 34-35 11 pts 8 Lochee United [lochee-united] P14 W5 D1 L8 22-30 10 pts. Printed points kept as the page has them (see the check: Lochee United differs from 2W+D); no deduction is printed. Date marker only. 'aberdeen' unchecked (early club)."
+ },
+ {
+  "id": "press-1898-r455-scottish-combination-table-1897-98",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-04-30",
+  "effective": "1898-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-r455-scottish-combination-table-1897-98",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/scottishcombination1.htm",
+   "https://en.wikipedia.org/wiki/Scottish_Football_Combination"
+  ],
+  "notes": "Scottish Combination 1897-98, final table as printed (oocities mirror of the Scottish Football Historical Archive; the page prints each column as a list of 8 values in team order, which is how the rows were built, then checked in code). Champions Rangers 'A' (Wikipedia list agrees). checked in code: every row P = W+D+L and Pts = 2W+D; wins 39 losses 39 (equal), draws 34; goals for 262 goals against 266 (NOT equal, as printed). 1 Rangers 'A' [no staged club] P14 W11 D1 L2 57-20 23 pts 2 Queen's Park Strollers [no staged club] P14 W7 D5 L2 44-28 19 pts 3 Third Lanark 'A' [no staged club] P14 W4 D6 L4 27-30 14 pts 4 Albion Rovers [albion-rovers] P14 W5 D3 L6 26-43 13 pts 5 Arthurlie [arthurlie] P14 W2 D8 L4 35-34 12 pts 6 Royal Albert [royal-albert] P14 W4 D4 L6 23-29 12 pts 7 Thornliebank [no staged club] P14 W4 D4 L6 28-39 12 pts 8 Wishaw Thistle [wishaw-thistle] P14 W2 D3 L9 22-43 7 pts. Page footnote: 'Hamilton Academical resigned after being elected to the Scottish League mid-season' (their record is not in the table). The reserve sides (Rangers 'A', Third Lanark 'A') are not mapped to first-team ids. Date marker only."
+ },
+ {
+  "id": "press-1897-r455-scottish-midland-league-table-1896-97",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-04-30",
+  "effective": "1897-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-r455-scottish-midland-league-table-1896-97",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.oocities.org/br1anmccoll/midlandleague1.htm"
+  ],
+  "notes": "Midland League (Scotland; Stirlingshire and Clackmannanshire clubs) 1896-97, final table as printed (oocities mirror; columns are printed one value per line and the rows were rebuilt by the fetch tool, then checked in code). Champions Clackmannan. checked in code: every row P = W+D+L and Pts = 2W+D; wins 36 losses 36 (equal), draws 8; goals for 197 goals against 191 (NOT equal, as printed). 1 Clackmannan [clackmannan] P10 W7 D0 L3 32-21 14 pts 2 Camelon [no staged club] P12 W5 D3 L4 40-25 13 pts 3 Kilsyth Wanderers [no staged club] P12 W6 D1 L5 27-22 13 pts 4 King's Park [kings-park] P12 W6 D0 L6 33-30 12 pts 5 Dunipace [no staged club] P12 W4 D2 L6 21-37 10 pts 6 Dunblane [no staged club] P10 W5 D0 L5 27-23 10 pts 7 Alloa [alloa-athletic] P12 W3 D2 L7 17-33 8 pts. Page footnote: Clackmannan and Dunblane did not play each other (10 games v 12). 'Alloa' is the printed name, mapped to alloa-athletic (unchecked). Date marker only."
+ }
+]
