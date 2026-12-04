@@ -16,7 +16,10 @@ futtoboru-core/src/main/resources/gamedata/
                              contracts.json, economy.json) and reference, never read by play (D17)
     continents.json countries.json professions.json occupations.json names.json
     competitions.json        football-league, fa-cup (type LEAGUE / CUP); optional re-election rule (G-08): reElectionPlaces,
-                             reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence
+                             reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
+                             SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
+                             ids): the founders' squads (in the start season's squads.json) are built as of that day,
+                             after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
     clubs.json               identity only: name, fullName, founded, country, sources
     grounds.json             stadiums: capacity, value, rent, description, sources
     people.json              every real person once: firstName, lastName, born, country, confidence, sources

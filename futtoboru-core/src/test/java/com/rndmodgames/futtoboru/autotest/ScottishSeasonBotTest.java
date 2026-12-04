@@ -1,0 +1,132 @@
+package com.rndmodgames.futtoboru.autotest;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDate;
+import java.util.HashSet;
+import java.util.Set;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * SCO-1890 (D58, D60 P2): {@link PlayerBot} at Nottingham Forest from the 1888 new game to June 1891, every invariant
+ * checked daily. The Scottish League is founded on 30 April 1890, plays its whole 1890-91 season AI only on
+ * Scotland's calendar (110 matches, a final table, a champion), rolls over on Scotland's 1 June with its 1891-92
+ * season, and England is the game it was: every English match up to the founding and England's 1890-91 League fixture
+ * list are bit-identical to the run before the Scottish League existed (pinned from develop at 55f662925 with
+ * {@link EnglandDigest}).
+ */
+@Tag("slow")
+class ScottishSeasonBotTest extends BaseTest {
+
+    /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest: develop 55f662925 (no Scottish League). */
+    static final String ENGLAND_TO_FOUNDING = "PENDING";
+    /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
+    static final String ENGLAND_FIXTURES_1890 = "PENDING";
+    /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
+    static final String ENGLAND_TO_1891 = "PENDING";
+
+    @AfterAll
+    static void finish() {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    @Test
+    void theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged() {
+        GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
+        p.strategy.clubDataId = "nottingham-forest";
+        p.until = LocalDate.of(1891, 6, 5);
+        LocalDate[] founded = new LocalDate[1];
+        LocalDate[] nextSeason = new LocalDate[1];
+        p.afterDay = r -> {
+            League sl = Leagues.byDataId(r.bot.game(), "scottish-league");
+            if (sl != null && founded[0] == null) {
+                founded[0] = r.bot.today();
+            }
+            if (sl != null && nextSeason[0] == null && edition(sl, "1891-92") != null) {
+                nextSeason[0] = r.bot.today();
+            }
+        };
+        GameplayRun run = GameplayRun.play(p);
+        SaveGame g = run.bot.game();
+
+        String toFounding = EnglandDigest.sha(EnglandDigest.played(g, LocalDate.of(1890, 4, 29)));
+        String fixtures = EnglandDigest.sha(EnglandDigest.leagueFixtures(g, LocalDate.of(1890, 8, 1),
+                LocalDate.of(1891, 5, 31)));
+        String to1891 = EnglandDigest.sha(EnglandDigest.played(g, LocalDate.of(1891, 4, 30)));
+        Log.info(Log.ENGINE_GAME, "SCO-1890 England digests: to founding " + toFounding + ", fixtures 1890-91 "
+                + fixtures + ", to 30 Apr 1891 " + to1891 + (to1891.equals(ENGLAND_TO_1891) ? " (unchanged)"
+                        : " (moved since the founding)"));
+
+        assertEquals(LocalDate.of(1890, 4, 30), founded[0], "founded on its day");
+        League sl = Leagues.byDataId(g, "scottish-league");
+        assertNotNull(sl);
+        assertEquals(11, sl.getLeagueClubs().size());
+        assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
+
+        CompetitionEdition first = edition(sl, "1890-91");
+        assertNotNull(first, "the 1890-91 season");
+        assertEquals(11, first.getFinalStandings().size(), "the final table");
+        assertNotNull(first.getChampionsId(), "a champion");
+        Set<Long> ids = new HashSet<>();
+        for (Club c : sl.getLeagueClubs()) {
+            int games = 0;
+            for (Match m : c.getPlayedMatches()) {
+                if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
+                        && !m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1890, 8, 16))) {
+                    games++;
+                    ids.add(m.getId());
+                    assertTrue(m.getHomeGoals() != null && m.getAwayGoals() != null);
+                }
+            }
+            assertEquals(20, games, c.getName() + " played 20 League matches");
+            assertEquals(0, (int) c.getMatchesPlayed(), c.getName() + ": the table was reset for 1891-92");
+        }
+        assertEquals(110, ids.size(), "every fixture played once");
+
+        assertEquals(LocalDate.of(1891, 6, 1), nextSeason[0], "the next season on Scotland's rollover day");
+        CompetitionEdition second = edition(sl, "1891-92");
+        assertEquals(SeasonCalendar.forSeason(1891, "scotland").leagueOpening(), second.getStartDate().toLocalDate());
+        assertEquals(11, second.getParticipantClubsIds().size());
+
+        for (Competition cup : g.getAllCups()) {
+            for (CompetitionEdition e : cup.getEditions()) {
+                for (Long id : e.getParticipantClubsIds()) {
+                    assertFalse(sl.getLeagueClubs().contains(g.getClubById(id)), cup.getName() + " entered a Scot");
+                }
+            }
+        }
+        CompetitionEdition fl90 = edition(Leagues.footballLeague(g), "1890-91");
+        assertNotNull(fl90);
+        assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
+
+        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
+        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
+    }
+
+    static CompetitionEdition edition(League league, String label) {
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getName() != null && e.getName().endsWith(label)) {
+                return e;
+            }
+        }
+        return null;
+    }
+}
