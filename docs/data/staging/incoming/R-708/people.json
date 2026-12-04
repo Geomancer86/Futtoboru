@@ -444,6 +444,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at hull-city covers 1925-26 (span not extended); birth 1900-04-05 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "ernest-dixon-1901",
+  "firstName": "Ernest",
+  "lastName": "Dixon",
+  "born": "1901-07-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ernie_Dixon"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1929 at halifax-town covers 1925-26 (span not extended); birth 1901-07-10 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "ernest-islip-1892",
   "firstName": "Ernest",
   "lastName": "Islip",
@@ -468,6 +480,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1921–1926 at barnsley covers 1925-26 (span not extended); birth 1901-04-09 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "francis-cecil-hemingway-1903",
+  "firstName": "Francis Cecil",
+  "lastName": "Hemingway",
+  "born": "1903-11-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyril_Hemingway"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1928 at rotherham-united covers 1925-26 (span not extended); birth 1903-11-18 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "frank-edward-pegg-1902",
   "firstName": "Frank Edward",
   "lastName": "Pegg",
@@ -490,6 +514,18 @@
    "https://en.wikipedia.org/wiki/Frank_Parry"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1921–1926 at everton covers 1925-26 (span not extended); birth 1898-06-14 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "fred-birtles-1903",
+  "firstName": "Fred",
+  "lastName": "Birtles",
+  "born": "1903-04-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Birtles"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at hartlepools-united covers 1925-26 (span not extended); birth 1903-04-06 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "fred-foster-rhodes-1904",
@@ -552,6 +588,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1926 at fulham covers 1925-26 (span not extended); birth 1898-10-09 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "frederick-robson-1892",
+  "firstName": "Frederick",
+  "lastName": "Robson",
+  "born": "1892-05-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Robson_(footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at hartlepools-united covers 1925-26 (span not extended); birth 1892-05-03 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "frederick-thomas-price-1901",
   "firstName": "Frederick Thomas",
   "lastName": "Price",
@@ -574,6 +622,18 @@
    "https://en.wikipedia.org/wiki/Fred_Reed_(footballer)"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1914–1927 at west-bromwich-albion covers 1925-26 (span not extended); birth 1894 as printed (year only). Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "george-boland-1902",
+  "firstName": "George",
+  "lastName": "Boland",
+  "born": "1902-10-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dicky_Boland"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1928 at hartlepools-united covers 1925-26 (span not extended); birth 1902-10-06 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "george-chippendale-robson-1905",
@@ -636,6 +696,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1923–1926 at clapton-orient covers 1925-26 (span not extended); birth 1894-03-01 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "george-lawley-1903",
+  "firstName": "George",
+  "lastName": "Lawley",
+  "born": "1903-04-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Lawley"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at walsall covers 1925-26 (span not extended); birth 1903-04-10 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "george-leonard-alcock-1902",
   "firstName": "George Leonard",
   "lastName": "Alcock",
@@ -672,6 +744,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1929 at oldham-athletic covers 1925-26 (span not extended); birth 1901-01-23 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "gordon-bell-1906",
+  "firstName": "Gordon",
+  "lastName": "Bell",
+  "born": "1906-01-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gordon_Bell_(footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1927 at durham-city covers 1925-26 (span not extended); birth 1906-01-09 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "harold-augustus-davies-1904",
   "firstName": "Harold Augustus",
   "lastName": "Davies",
@@ -682,6 +766,18 @@
    "https://en.wikipedia.org/wiki/Harry_Davies_(footballer,_born_1904)"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1922–1929 at stoke covers 1925-26 (span not extended); birth 1904-01-29 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harold-gee-1895",
+  "firstName": "Harold",
+  "lastName": "Gee",
+  "born": "1895-12-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Gee"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1923–1927 at new-brighton covers 1925-26 (span not extended); birth 1895-12-25 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "harold-houghton-1906",
@@ -742,6 +838,18 @@
    "https://en.wikipedia.org/wiki/Harry_Grundy_(footballer,_born_1893)"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1914–1929 at oldham-athletic covers 1925-26 (span not extended); birth 1893-09-18 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "harry-harrison-1893",
+  "firstName": "Harry",
+  "lastName": "Harrison",
+  "born": "1893-11-21",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Harrison_(English_footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at durham-city covers 1925-26 (span not extended); birth 1893-11-21 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "harry-sherwin-1893",
@@ -814,6 +922,18 @@
    "https://en.wikipedia.org/wiki/Harry_Hibbs_(footballer)"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1939 at small-heath covers 1925-26 (span not extended); birth 1906-05-27 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "henry-hird-1896",
+  "firstName": "Henry",
+  "lastName": "Hird",
+  "born": "1896-07-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Hird"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1926 at new-brighton covers 1925-26 (span not extended); birth 1896-07-30 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "henry-john-bagge-1896",
@@ -1020,6 +1140,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1927 at everton covers 1925-26 (span not extended); birth 1898-11-25 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "john-barber-1901",
+  "firstName": "John",
+  "lastName": "Barber",
+  "born": "1901-01-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Barber_(footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1926 at southport-central covers 1925-26 (span not extended); birth 1901-01-08 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "john-brooks-1904",
   "firstName": "John",
   "lastName": "Brooks",
@@ -1212,6 +1344,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1927 at everton covers 1925-26 (span not extended); birth 1905-10-09 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "jonathan-montague-wilkinson-1908",
+  "firstName": "Jonathan Montague",
+  "lastName": "Wilkinson",
+  "born": "1908-07-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Monty_Wilkinson_(footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at durham-city covers 1925-26 (span not extended); birth 1908-07-18 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "joseph-james-johnson-1900",
   "firstName": "Joseph James",
   "lastName": "Johnson",
@@ -1272,6 +1416,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1927 at leeds-united covers 1925-26 (span not extended); birth 1902-03-28 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "lawrence-millsom-1901",
+  "firstName": "Lawrence",
+  "lastName": "Millsom",
+  "born": "1901-05-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laurie_Millsom"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at rotherham-united covers 1925-26 (span not extended); birth 1901-05-03 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "leonard-george-william-boot-1899",
   "firstName": "Leonard George William",
   "lastName": "Boot",
@@ -1284,6 +1440,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at fulham covers 1925-26 (span not extended); birth 1899-11-04 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "lewis-frederick-barber-1906",
+  "firstName": "Lewis Frederick",
+  "lastName": "Barber",
+  "born": "1906-04-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lewis_Barber"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1927 at halifax-town covers 1925-26 (span not extended); birth 1906-04-11 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "lionel-john-victor-farmery-1901",
   "firstName": "Lionel John Victor",
   "lastName": "Farmery",
@@ -1294,6 +1462,18 @@
    "https://en.wikipedia.org/wiki/Jack_Farmery"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at bradford-city covers 1925-26 (span not extended); birth 1901-04-25 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "martin-john-james-johnson-1906",
+  "firstName": "Martin John James",
+  "lastName": "Johnson",
+  "born": "1906-03-21",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martin_Johnson_(footballer)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at durham-city covers 1925-26 (span not extended); birth 1906-03-21 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "matthew-smailes-1899",
@@ -1488,6 +1668,18 @@
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1927 at sunderland covers 1925-26 (span not extended); birth 1893-11-16 as printed. Nationality unsourced: England used as the staged default."
  },
  {
+  "id": "robert-morrison-1896",
+  "firstName": "Robert",
+  "lastName": "Morrison",
+  "born": "1896-03-31",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bobby_Morrison_(footballer,_born_1896)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1931 at new-brighton covers 1925-26 (span not extended); birth 1896-03-31 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
   "id": "robert-roxburgh-1896",
   "firstName": "Robert",
   "lastName": "Roxburgh",
@@ -1630,6 +1822,18 @@
    "https://en.wikipedia.org/wiki/Tommy_Wolfe"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at fulham covers 1925-26 (span not extended); birth 1900-03-07 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "thomas-hill-1901",
+  "firstName": "Thomas",
+  "lastName": "Hill",
+  "born": "1901",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_Hill_(footballer,_born_1901)"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1924–1926 at walsall covers 1925-26 (span not extended); birth 1901 as printed (year only). Nationality unsourced: England used as the staged default."
  },
  {
   "id": "thomas-law-1908",
@@ -1906,6 +2110,18 @@
    "https://en.wikipedia.org/wiki/Billy_Corkindale"
   ],
   "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1923–1926 at swansea-town covers 1925-26 (span not extended); birth 1901-05-19 as printed. Nationality unsourced: England used as the staged default."
+ },
+ {
+  "id": "william-laverick-1897",
+  "firstName": "William",
+  "lastName": "Laverick",
+  "born": "1897-09-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bill_Laverick"
+  ],
+  "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1923–1928 at ashington covers 1925-26 (span not extended); birth 1897-09-11 as printed. Nationality unsourced: England used as the staged default."
  },
  {
   "id": "william-ralph-dean-1907",
