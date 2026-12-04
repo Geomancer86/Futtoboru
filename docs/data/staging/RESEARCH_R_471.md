@@ -37,3 +37,7 @@ Only date, attendance and source cells changed except the three scores above; no
 - Date the 2 open rows from a third source (Hearts/Rangers match reports).
 - Attendances for rows without one (St Mirren, Third Lanark, Clyde, Renton and Leith pages).
 - Gate or crowd cross-check against Cairter's Corner if it comes back.
+
+## Fold (R-471, 2026-12-03)
+- `incoming/R-471/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
