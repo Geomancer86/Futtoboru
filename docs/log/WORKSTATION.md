@@ -1070,3 +1070,4 @@
 - 2026-12-03 · MERGE (research) · R-481 @ e569bbfc · 271 cup clubs, all cup ids resolve; branch deleted (D49). CLAIM R-485 cup club details.
 - 2026-12-03 · MERGE (research) · R-485 @ 1bb01678 (cup club details), R-484 @ 3f4716f1 (Scottish League results 1893-98: Div 1 all, Div 2 1893-95; validate.py 0 errors); branches deleted (D49). CLAIM R-486 last-16 cup clubs, R-487 Scottish Div 2 1895-98 + 1897-98 dates.
 - 2026-12-03 · MERGE (research) · R-483 @ 18c10b98 (811 Pack A results dated; 1895-96 Arsenal v Loughborough set to footballsite's printed 5-0, table reproduces — Pack A research blockers cleared), R-487 @ 39c9fcb6 (1897-98 Scottish dates); validate.py 0 errors, pytest 28 passed; branches deleted (D49). CLAIM R-488 remaining Pack A dates, R-489 Scottish Cup 1893-98.
+- 2026-12-03 · MERGE (research) · R-486 @ 14a88fad · 7 cup clubs sourced, 2 name-only rows held; branch deleted (D49). CLAIM R-490 Irish/Welsh history sites.

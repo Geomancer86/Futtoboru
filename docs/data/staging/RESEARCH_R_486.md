@@ -22,3 +22,8 @@ Script over `facup_*`, `scottishcup_*`, `irishcup_*`, `welshcup_*` 1888-89 to 18
 ## Next
 1. Irish Cup placeholders (Ivy, Rosemount, Clooney Park, Kilrea, Rock...) need Irish FA or Irish League history books; no free page found.
 2. Welsh newspapers are dead sources; the Welsh clubs left need Welsh football history sites not yet tried.
+
+## Fold (R-486, 2026-12-03)
+- `incoming/R-486/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
