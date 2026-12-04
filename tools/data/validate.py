@@ -94,7 +94,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # G-09 training (DATA_MODEL.md "Training")
          "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template",
          # DATA-INST founding institutions and patrons of clubs (DATA_MODEL.md "Institutions and club links")
-         "institution", "club-link"]
+         "institution", "club-link",
+         # PLACE-01 (D61 F7): towns and cities with a population by year (DATA_MODEL.md "Places")
+         "place"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -147,6 +149,7 @@ INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery",
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
+PLACE_KINDS = {"city", "town", "village", "district"}  # PLACE-01 (same list as GameData.java)
 # NP-04 regional papers: the voice and the look a paper is drawn with (same lists as GameData.java, ui/theme.json)
 PAPER_TONES = {"sober", "partisan", "sensational"}
 PAPER_PALETTES = {"newsprint", "buff", "rose", "slate"}
@@ -174,7 +177,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
          "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
-         "link_end_reason": LINK_END_REASONS,
+         "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS,
          "paper_tone": PAPER_TONES, "paper_palette": PAPER_PALETTES, "paper_rule": PAPER_RULES,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS}
 SPECS = {
@@ -247,7 +250,16 @@ SPECS = {
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
              "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False),
              # amateur touring / old-boys / university side whose men also hold a League or Alliance place (squad rule 9)
-             "amateurDual": ("bool", False)},
+             "amateurDual": ("bool", False),
+             # PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
+             "place": ("ref:place", False)},
+    # PLACE-01 (D61 F7): a town or city; the population is a list by year (DATA_MODEL.md "Places")
+    "place": {"id": ("str", True), "name": ("str", True), "kind": ("enum:place_kind", True), "area": ("ref:area", False),
+              "country": ("ref:country", True), "aliases": ("strs", False), "population": ("list:place_population", False),
+              "lat": ("num", False), "lon": ("num", False), "confidence": ("enum:data_confidence", True),
+              "sources": ("strs", False), "notes": ("str", False)},
+    "place_population": {"year": ("int", True), "population": ("int", True), "confidence": ("enum:data_confidence", True),
+                         "sources": ("strs", False), "notes": ("str", False)},
     # period: true = sourced as used at the time (the game shows only these in-season), false = a later name
     "nickname": {"name": ("str", True), "from": ("int", False), "to": ("int", False), "period": ("bool", False),
                  "sources": ("strs", True)},
@@ -586,6 +598,7 @@ PACK_FILES = {
     "training/rules.json": ("training_rule", "training-rule"),
     "training/templates.json": ("training_template", "training-template"),
     "institutions.json": ("institution", "institution"), "club_links.json": ("club_link", "club-link"),
+    "places.json": ("place", "place"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -699,6 +712,39 @@ def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):
         rep.error(f"{where}.{key}", "must be more than 0")
 
 
+def has_source_or_placeholder(rec: dict) -> bool:
+    src = rec.get("sources")
+    return (isinstance(src, list) and any(isinstance(x, str) and x.strip() for x in src)) \
+        or rec.get("confidence") == "placeholder"
+
+
+def check_place(rec: dict, where: str, rep: Report):
+    """PLACE-01: a place has a source or the `placeholder` confidence (D30), so has each population figure; the years
+    run strictly forwards; a population is more than 0; lat/lon are inside the globe."""
+    if not has_source_or_placeholder(rec):
+        rep.error(where, "needs a source, or confidence `placeholder` (D30)")
+    prev = None
+    for i, e in enumerate(rec.get("population") or []):
+        if not isinstance(e, dict):
+            continue
+        w = f"{where}.population[{i}]"
+        if not has_source_or_placeholder(e):
+            rep.error(w, "needs a source, or confidence `placeholder` (D30)")
+        if is_int(e.get("population")) and e["population"] <= 0:
+            rep.error(f"{w}.population", "must be more than 0")
+        y = e.get("year")
+        if is_int(y):
+            if not 1000 <= y <= 2100:
+                rep.error(f"{w}.year", f"{y} is outside 1000-2100")
+            if prev is not None and y <= prev:
+                rep.error(f"{w}.year", f"{y} is not after the entry before (years must be strictly rising)")
+            prev = y
+    for k, lim in (("lat", 90), ("lon", 180)):
+        v = rec.get(k)
+        if isinstance(v, (int, float)) and not isinstance(v, bool) and not -lim <= v <= lim:
+            rep.error(f"{where}.{k}", f"{v} is outside -{lim}..{lim}")
+
+
 def check_ground_history(rec: dict, where: str, rep: Report):
     """GRD-01: seasons and dates of one ground run forwards (works in order, nothing before it opened, closure after
     the works and the record gate); a successor is another ground (that it exists is the reference check)."""
@@ -751,6 +797,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
         anchors = [k for k in ("onOrAfter", "onOrBefore") if rec.get(k) is not None]
         if len(anchors) != 1:
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
+    elif spec_name == "place":
+        check_place(rec, where, rep)
     elif spec_name == "institution":
         check_link_sources(rec, where, rep)
     elif spec_name == "club_link":
