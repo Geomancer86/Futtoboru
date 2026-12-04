@@ -574,14 +574,14 @@ def test_r546_scottish_cup_1913_14_last_rounds_and_no_1914_15_cup():
 
 IRISH_TABLES_R546 = {
     "1905-06": "cliftonville 7 5 2 19 8;distillery 8 3 3 20 13;linfield 7 3 4 21 14;belfast-celtic 6 3 5 20 18;bohemians 5 2 7 17 20;"
-               "shelbourne 5 2 7 16 18;derry-celtic 4 3 7 13 22;glentoran 2 3 9 13 26",
+               "shelbourne 5 2 7 16 18;st-columbs-hall-celtic 4 3 7 13 22;glentoran 2 3 9 13 26",
     "1906-07": "linfield 10 3 1 30 9;shelbourne 8 3 3 27 21;distillery 6 4 4 27 22;cliftonville 4 6 4 18 16;bohemians 4 5 5 19 22;"
-               "belfast-celtic 4 3 7 18 25;glentoran 2 5 7 18 25;derry-celtic 2 3 9 11 28",
+               "belfast-celtic 4 3 7 18 25;glentoran 2 5 7 18 25;st-columbs-hall-celtic 2 3 9 11 28",
     "1907-08": "linfield 10 2 2 31 15;cliftonville 6 5 3 22 16;glentoran 7 3 4 27 23;shelbourne 6 2 6 22 17;distillery 6 2 6 21 21;"
-               "belfast-celtic 6 1 7 21 20;derry-celtic 4 1 9 16 30;bohemians 2 2 10 13 31",
+               "belfast-celtic 6 1 7 21 20;st-columbs-hall-celtic 4 1 9 16 30;bohemians 2 2 10 13 31",
     "1908-09": "linfield 10 1 3 27 13;glentoran 8 3 3 29 22;shelbourne 7 0 7 20 20;distillery 6 1 7 22 19;bohemians 6 1 5 27 24;"
-               "cliftonville 4 2 7 17 19;belfast-celtic 4 2 7 21 32;derry-celtic 4 0 10 12 26",
-    "1909-10": "cliftonville 8 4 2 25 15;belfast-celtic 9 0 5 25 13;linfield 5 5 4 19 20;distillery 5 3 6 14 13;derry-celtic 4 5 5 19 21;"
+               "cliftonville 4 2 7 17 19;belfast-celtic 4 2 7 21 32;st-columbs-hall-celtic 4 0 10 12 26",
+    "1909-10": "cliftonville 8 4 2 25 15;belfast-celtic 9 0 5 25 13;linfield 5 5 4 19 20;distillery 5 3 6 14 13;st-columbs-hall-celtic 4 5 5 19 21;"
                "glentoran 5 1 8 23 23;bohemians 4 3 7 20 31;shelbourne 2 7 5 15 24",
 }
 
@@ -603,7 +603,7 @@ def test_r546_irish_league_grid_reproduces_the_printed_table(season):
 
 
 IRISH_CUP_R546 = {  # season: (winner, semi-finalists, rows)
-    "1905-06": ("shelbourne", {"belfast-celtic", "bohemians", "shelbourne", "derry-celtic"}, 12),
+    "1905-06": ("shelbourne", {"belfast-celtic", "bohemians", "shelbourne", "st-columbs-hall-celtic"}, 12),
     "1906-07": ("cliftonville", {"cliftonville", "linfield", "shelbourne", "belfast-celtic"}, 11),
     "1907-08": ("bohemians", {"bohemians", "belfast-celtic", "shelbourne", "distillery"}, 14),
     "1908-09": ("cliftonville", {"bohemians", "glentoran", "cliftonville", "distillery"}, 15),
@@ -641,3 +641,106 @@ def test_r546_irish_cup_progression(season):
     assert set().union(*by["SF"]) == sf_clubs
     assert won["F"] == {winner}
     assert all(r["date"] for r in rows if r["round"] in ("F", "Fr"))
+
+
+# ---- R-548 ----
+# Irish League 1910-11 to 1914-15 (Wikipedia grids). Printed tables; two known breaks between the page's grid and its own table.
+IRISH_TABLES_R548 = {
+    "1910-11": "linfield 9 4 1 29 11;glentoran 10 2 2 39 12;belfast-celtic 5 5 4 21 19;cliftonville 5 4 5 16 22;st-columbs-hall-celtic 5 4 5 21 29;"
+               "shelbourne 3 4 7 15 31;distillery 2 5 7 13 19;bohemians 1 4 9 14 25",
+    "1911-12": "glentoran 11 2 1 45 13;distillery 9 3 2 32 14;belfast-celtic 7 6 1 21 11;linfield 6 4 4 25 16;st-columbs-hall-celtic 5 1 8 16 29;"
+               "shelbourne 2 3 9 12 33;cliftonville 3 1 10 14 36;glenavon 2 2 10 17 30",
+    "1912-13": "glentoran 12 2 4 37 16;distillery 11 2 5 34 17;linfield 9 5 4 29 23;glenavon 9 2 7 25 17;cliftonville 8 3 7 23 23;"
+               "bohemians 8 2 8 31 28;belfast-celtic 7 4 7 24 26;shelbourne 7 4 7 20 23;st-columbs-hall-celtic 3 3 12 17 39;tritonville 2 1 15 27 55",
+    "1913-14": "linfield 11 2 1 32 13;glentoran 8 3 3 32 18;belfast-celtic 8 1 5 19 18;distillery 6 4 4 14 12;shelbourne 6 2 6 16 10;"
+               "glenavon 4 2 8 12 23;bohemians 2 2 10 19 36;cliftonville 3 0 11 15 29",
+    "1914-15": "belfast-celtic 10 3 1 24 7;glentoran 9 3 2 27 10;linfield 6 5 3 27 18;distillery 7 1 6 23 16;shelbourne 6 3 5 17 12;"
+               "glenavon 3 5 6 24 28;cliftonville 4 1 9 13 29;bohemians 0 1 13 10 45",
+}
+# grid-derived W D L GF GA where the page's grid and its own table disagree (the printed table is kept in the staged event)
+IRISH_GRID_BREAKS_R548 = {
+    "1911-12": {"shelbourne": [3, 3, 8, 12, 30], "cliftonville": [2, 1, 11, 14, 39]},
+    "1914-15": {"glentoran": [6, 5, 3, 27, 18], "linfield": [9, 3, 2, 27, 10]},
+}
+
+
+@pytest.mark.parametrize("season", list(IRISH_TABLES_R548))
+def test_r548_irish_league_grid_reproduces_the_printed_table(season):
+    """R-548: every club's W D L GF GA from the grid equals the Wikipedia table, bar the two pinned breaks (1911-12 Shelbourne/Cliftonville, 1914-15 Glentoran/Linfield)."""
+    results = _rows(DATA / f"irish_results_{season}.csv")
+    n = len(IRISH_TABLES_R548[season].split(";"))
+    assert len(results) == n * (n - 1)
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    calc = pack_ready.table_from_results(results)
+    breaks = IRISH_GRID_BREAKS_R548.get(season, {})
+    for item in IRISH_TABLES_R548[season].split(";"):
+        club, w, d, lo, gf, ga = item.split()
+        printed = [int(w), int(d), int(lo), int(gf), int(ga)]
+        got = calc[club]
+        assert got[0] == 2 * (n - 1), club
+        if club in breaks:
+            assert got[1:6] == breaks[club], club
+            assert got[1:6] != printed
+        else:
+            assert got[1:6] == printed, club
+            assert got[6] == 2 * int(w) + int(d)
+
+
+IRISH_CUP_R548 = {  # season: (winner, semi-finalists, rows)
+    "1910-11": ("shelbourne", {"bohemians", "cliftonville", "shelbourne", "st-columbs-hall-celtic"}, 15),
+    "1912-13": ("linfield", {"glentoran", "belfast-celtic", "linfield", "tritonville"}, 15),
+    "1913-14": ("glentoran", {"glentoran", "shelbourne", "linfield", "glenavon"}, 16),
+    "1914-15": ("linfield", {"belfast-celtic", "shelbourne", "linfield", "distillery"}, 8),
+}
+
+
+@pytest.mark.parametrize("season", list(IRISH_CUP_R548))
+def test_r548_irish_cup_progression(season):
+    """R-548: the winner of each tie plays the next round (byes and walkovers aside); finals dated, crowds from the staged final events."""
+    winner, sf_clubs, n = IRISH_CUP_R548[season]
+    rows = _rows(DATA / f"irishcup_{season}.csv")
+    assert len(rows) == n
+    order = ["R1", "R2", "R3", "QF", "SF", "F"]
+    by = {}
+    for r in rows:
+        base = "F" if r["round"] in ("F", "Fr") else r["round"].split("r")[0]
+        by.setdefault(base, {}).setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+    won = {}
+    for base, ties in by.items():
+        w = set()
+        for t in ties.values():
+            last = t[-1]
+            if last["home_goals"] == "":  # walkover: the winner is named in the source cell
+                assert "walkover advanced" in last["source"]
+                name = last["source"].split("advanced: ")[1].split(";")[0]
+                w.add({"Bohemians": "bohemians", "Derry Celtic": "st-columbs-hall-celtic"}[name])
+                continue
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            assert hg != ag, (base, last["home_id"], last["away_id"])
+            w.add(last["home_id"] if hg > ag else last["away_id"])
+        won[base] = w
+    present = [b for b in order if b in by]
+    for i, a in enumerate(present[:-1]):
+        nxt = set().union(*[c for b in present[i + 1:] for c in by[b]])  # a bye puts a winner into a later round
+        assert won[a] <= nxt, (season, a, won[a] - nxt)
+    assert set().union(*by["SF"]) == sf_clubs
+    assert won["F"] == {winner}
+    assert all(r["date"] for r in rows if r["round"] in ("F", "Fr"))
+
+
+def test_r548_irish_cup_1910_11_final_and_1911_12_split():
+    """R-548: 1910-11 final 0-0 then 2-1 replay; 1911-12 original cup unfinished (no final row), New Irish Cup final 20 Apr 1912."""
+    rows = _rows(DATA / "irishcup_1910-11.csv")
+    fin = [(r["round"], r["date"], r["home_goals"], r["away_goals"], r["attendance"]) for r in rows if r["round"] in ("F", "Fr")]
+    assert fin == [("F", "1911-03-25", "0", "0", "16000"), ("Fr", "1911-04-15", "2", "1", "")]
+    rows = _rows(DATA / "irishcup_1911-12.csv")
+    assert not [r for r in rows if r["round"] == "F"]
+    sf = [r for r in rows if r["round"] == "SF"]
+    assert len(sf) == 2 and all(r["home_goals"] == "" and "not played" in r["source"] for r in sf)
+    new = [r for r in rows if r["round"].startswith("N-")]
+    assert len(new) == 7
+    final = [r for r in new if r["round"] == "N-F"]
+    assert [(r["date"], r["home_id"], r["away_id"], r["home_goals"], r["away_goals"]) for r in final] == [("1912-04-20", "belfast-celtic", "glentoran", "2", "0")]
+    n_sf = {frozenset((r["home_id"], r["away_id"])) for r in new if r["round"] == "N-SF"}
+    assert set().union(*n_sf) == {"belfast-celtic", "distillery", "glentoran", "cliftonville"}
+    assert len([r for r in rows if r["round"] == "R2"]) == 5
