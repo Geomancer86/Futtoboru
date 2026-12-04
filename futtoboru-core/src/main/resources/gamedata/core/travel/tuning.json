@@ -278,5 +278,105 @@
   "confidence": "placeholder",
   "sources": [],
   "notes": "TRAVEL-01 (D30): balance an AI club needs to travel by saloon; estimate"
+ },
+ {
+  "id": "reserve-friendly-notice-days-1888",
+  "group": "reserve-friendly",
+  "key": "notice-days",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): days of notice before a second-eleven friendly; estimate"
+ },
+ {
+  "id": "reserve-friendly-horizon-days-1888",
+  "group": "reserve-friendly",
+  "key": "horizon-days",
+  "value": 28,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): how far ahead a second-eleven friendly may be arranged, days; estimate"
+ },
+ {
+  "id": "reserve-friendly-max-open-1888",
+  "group": "reserve-friendly",
+  "key": "max-open",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): second-eleven friendlies a club has arranged at once; estimate"
+ },
+ {
+  "id": "reserve-friendly-gate-mul-1888",
+  "group": "reserve-friendly",
+  "key": "gate-mul",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the host's gate at a friendly of two second elevens, times the reserve match gate; estimate"
+ },
+ {
+  "id": "reserve-friendly-local-gate-mul-1888",
+  "group": "reserve-friendly",
+  "key": "local-gate-mul",
+  "value": 0.75,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the host's gate against a local works or junior side, times the reserve match gate; estimate"
+ },
+ {
+  "id": "reserve-friendly-host-cost-1888",
+  "group": "reserve-friendly",
+  "key": "host-cost",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): pounds the host pays for pitch and umpire at an arranged friendly; estimate"
+ },
+ {
+  "id": "reserve-friendly-travel-mul-1888",
+  "group": "reserve-friendly",
+  "key": "travel-mul",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the visitors' travel at an arranged friendly, times the reserve match travel (pounds); estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-chance-1888",
+  "group": "reserve-friendly",
+  "key": "ai-chance",
+  "value": 0.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): chance an AI club arranges a second-eleven friendly on a Monday of the season; estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-local-share-1888",
+  "group": "reserve-friendly",
+  "key": "ai-local-share",
+  "value": 0.4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): share of an AI club's second-eleven friendlies played against a local side; estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-horizon-days-1888",
+  "group": "reserve-friendly",
+  "key": "ai-horizon-days",
+  "value": 12,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): days ahead an AI club looks for a date for a second-eleven friendly; estimate"
  }
 ]

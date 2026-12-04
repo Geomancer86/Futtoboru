@@ -68,6 +68,7 @@ attributes.daily
 attributes.snapshots
 expenses.weekly
 friendlies.ai
+reserves.friendlies.ai
 gate.ai
 gate.committee
 clubs.matches

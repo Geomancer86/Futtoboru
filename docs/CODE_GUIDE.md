@@ -59,7 +59,7 @@ the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_
    scripts, authority schedule, postponements (POST-01: frost/flood), Alliance founding (ALL-01b), committee, preseason, job openings, month reset (1st), contracts, recruitment,
    candidate sources, signings, opponent watches (`matchday.watch`, OPP-WATCH), training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, `press.ai`, discipline,
    unrest, supporters' petitions (DEL-01a), `deliverScheduledMessages(newDate)`, weekly paper, reply marks, inbox delegation (DELEG-01/DEL-01a), inbox trust (DEL-01d: delegated answers judged by their outcome), inbox budget (NP-03: weekly cap + digest, quiet week).
-3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `gate.ai`; per club `CompetitionScheduler`
+3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `reserves.friendlies.ai` (XI2-FR), `gate.ai`; per club `CompetitionScheduler`
    proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
 Every step runs every club, the AI clubs and the player's alike; weekly/monthly systems run daily and check the date.
 Add a daily system as a static `X.daily/afterDay(game, date, random)` call wrapped in `step("name", ...)` at the right
