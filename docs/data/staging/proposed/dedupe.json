@@ -17125,5 +17125,973 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1891-08-10 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "ronnie-sewell-1865",
+    "drop": "ronnie-sewell-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1919.htm",
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1890-07-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "horace-barnes-1865",
+    "drop": "horace-barnes-oldham-athletic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5901509"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1891-01-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-richardson-1865",
+    "drop": "george-richardson-hull-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5543864"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1891-12-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bill-turner-1894",
+    "drop": "bill-turner-bury-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q4911193"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-12-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ernie-braidwood-1895",
+    "drop": "ernie-braidwood-rochdale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10503265"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-04-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-wadsworth-1898",
+    "drop": "harold-wadsworth-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q16073083"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-10-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-bamber-1895",
+    "drop": "jack-bamber-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q3157122"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-04-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-cowell-1902",
+    "drop": "billy-cowell-hartlepools-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5481",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5506"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-12-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-wilson-1895",
+    "drop": "charlie-wilson-stoke-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5085715"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-03-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gill-1894",
+    "drop": "jimmy-gill-blackpool-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-11-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gill-1894",
+    "drop": "jimmy-gill-derby-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q6200187"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-11-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "johnny-dent-1903",
+    "drop": "johnny-dent-durham-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5504",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5505"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1903-01-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-naylor-1901",
+    "drop": "jimmy-naylor-oldham-athletic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q10422574"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-03-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-hulme-1904",
+    "drop": "joe-hulme-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q603466"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1904-08-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "hughie-gallacher-1903",
+    "drop": "hughie-gallacher-newcastle-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q958040"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1903-02-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alex-james-1901",
+    "drop": "alex-james-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q2304069"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-09-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "dave-halliday-1901",
+    "drop": "dave-halliday-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q1998363"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-12-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-mcinroy-1901",
+    "drop": "albert-mcinroy-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q4710824"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-04-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bobby-marshall-1903",
+    "drop": "bobby-marshall-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
+      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1903-04-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "len-langford-1899",
+    "drop": "len-langford-nottingham-forest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q6521856"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-05-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "laurie-barnett-1893",
+    "drop": "laurie-barnett-barnsley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q6501490"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-05-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alfred-bower-1895",
+    "drop": "alfred-bower-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q4722355"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-11-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ted-harper-1901",
+    "drop": "ted-harper-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q1999634"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-08-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-ashmore-1898",
+    "drop": "george-ashmore-west-bromwich-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1922.htm",
+      "https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-05-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-waterfield-1901",
+    "drop": "george-waterfield-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q5546065"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-06-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "gordon-hodgson-1904",
+    "drop": "gordon-hodgson-liverpool-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q966944"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1904-04-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "len-oliver-1905",
+    "drop": "len-oliver-fulham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q6521904"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1905-08-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "maurice-webster-1899",
+    "drop": "maurice-webster-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.lfchistory.net/games/3532"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-11-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "reg-osborne-1898",
+    "drop": "reg-osborne-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7307832"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-07-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "seth-plum-1899",
+    "drop": "seth-plum-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7456581"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-07-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "stan-earle-1897",
+    "drop": "stan-earle-west-ham-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q7597619"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-09-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-cook-1901",
+    "drop": "tommy-cook-brighton-and-hove-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players",
+      "https://www.wikidata.org/wiki/Q3531397"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-01-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-marsden-1901",
+    "drop": "billy-marsden-sheffield-wednesday-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q4912947"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-11-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "eddie-lawrence-1907",
+    "drop": "eddie-lawrence-wrexham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5463",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5464"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1907-08-24 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-godding-1896",
+    "drop": "george-godding-wrexham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players",
+      "https://www.wikidata.org/wiki/Q23991147"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-05-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-thomas-1901",
+    "drop": "harry-thomas-newton-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.mufcinfo.com/manupag/season/1925-1926",
+      "https://www.wikidata.org/wiki/Q1586858"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-02-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "hywel-davies-1902",
+    "drop": "hywel-davies-wrexham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5463",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5464"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-11-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-jenkins-1892",
+    "drop": "jack-jenkins-brighton-and-hove-albion-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players",
+      "https://www.wikidata.org/wiki/Q25206973"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1892-03-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-cock-1893",
+    "drop": "jack-cock-plymouth-argyle-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q3805562"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-11-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-kennedy-1902",
+    "drop": "fred-kennedy-everton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q580005"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-10-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tom-fern-1886",
+    "drop": "tom-fern-burslem-port-vale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7815773"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1886-04-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-torrance-1889",
+    "drop": "jimmy-torrance-walsall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5487",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1889-07-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-allen-1865",
+    "drop": "jack-allen-crewe-alexandra-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5499",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5501"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1891-10-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-roberts-burnley-1865",
+    "drop": "tommy-roberts-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "http://footballandthefirstworldwar.org/leicester-fosse-squad-1914-15/",
+      "https://www.wikidata.org/wiki/Q7819810"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-11-29 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-crockford-1893",
+    "drop": "harold-crockford-walsall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5487",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5502"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-09-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ralph-burkinshaw-1898",
+    "drop": "ralph-burkinshaw-bradford-city-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q10417913"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-03-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-gavigan-1897",
+    "drop": "peter-gavigan-clapton-orient-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q16736275"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-12-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jackie-crawford-1896",
+    "drop": "jackie-crawford-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q6116307"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-09-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-pearson-1892",
+    "drop": "albert-pearson-rochdale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4710994"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1892-09-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bobby-blood-1894",
+    "drop": "bobby-blood-stockport-county-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q4934782"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-03-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "len-birks-1896",
+    "drop": "len-birks-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q6521683"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-10-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-hawes-1895",
+    "drop": "arthur-hawes-sunderland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1921.htm",
+      "https://www.bounder.friardale.co.uk/Results/1922.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-10-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-sampy-1899",
+    "drop": "tommy-sampy-sheffield-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1921.htm",
+      "https://www.bounder.friardale.co.uk/Results/1922.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-03-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-robson-1899",
+    "drop": "joe-robson-rochdale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10558774"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-10-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-tonner-1896",
+    "drop": "jimmy-tonner-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q6201433"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-03-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "stan-sayer-1895",
+    "drop": "stan-sayer-new-brighton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5464",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5466"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-02-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-parkin-1903",
+    "drop": "george-parkin-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q5543202"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1903-08-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "johnny-mcintyre-1895",
+    "drop": "johnny-mcintyre-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1922.htm",
+      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-01-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "frank-matthews-1902",
+    "drop": "frank-matthews-southampton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5488215"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-12-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "dick-parker-1894",
+    "drop": "dick-parker-south-shields-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q20712281"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-09-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-hawley-1890",
+    "drop": "fred-hawley-queens-park-rangers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season",
+      "https://www.wikidata.org/wiki/Q10469972"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1890-07-28 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "bob-chambers-1899",
+    "drop": "bob-chambers-rotherham-united-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5467",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5489"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-12-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-beel-1900",
+    "drop": "george-beel-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q5536852"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-02-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sidney-blunt-1902",
+    "drop": "sidney-blunt-burslem-port-vale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q7508966"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-04-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-bradford-1895",
+    "drop": "jack-bradford-wolverhampton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q6111370"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1895-04-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-pape-1897",
+    "drop": "albert-pape-newton-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-06-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-pape-1897",
+    "drop": "albert-pape-fulham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q4710960"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-06-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-hannaford-1896",
+    "drop": "charlie-hannaford-clapton-orient-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q1066905"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-01-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-hooper-1900",
+    "drop": "harry-hooper-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q5669794"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-08-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jack-hill-1897",
+    "drop": "jack-hill-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q10402170"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-03-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "rollo-jack-1902",
+    "drop": "rollo-jack-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q7361289"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-04-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-little-1902",
+    "drop": "joe-little-darlington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q20818851"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-01-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "cecil-eastwood-1894",
+    "drop": "cecil-eastwood-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5056055"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-05-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "percy-cherrett-1899",
+    "drop": "percy-cherrett-crystal-palace-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q7167278"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-09-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-bissett-1898",
+    "drop": "jimmy-bissett-middlesbrough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q16072997"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-06-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "harold-miller-1902",
+    "drop": "harold-miller-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.wikidata.org/wiki/Q5661804"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1902-05-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "james-phizacklea-1898",
+    "drop": "james-phizacklea-preston-north-end-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.wikidata.org/wiki/Q6141249"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-09-29 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-smith-1901",
+    "drop": "george-smith-chelsea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1921.htm",
+      "https://www.bounder.friardale.co.uk/Results/1922.htm"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-06-06 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "george-carr-1899",
+    "drop": "george-carr-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q5537711"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1899-01-19 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arden-maddison-1900",
+    "drop": "arden-maddison-burslem-port-vale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q4787928"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-02-12 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "billy-tempest-1893",
+    "drop": "billy-tempest-burslem-port-vale-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.wikidata.org/wiki/Q4913377"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-01-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "randolph-galloway-1896",
+    "drop": "randolph-galloway-nottingham-forest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q3418829"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1896-12-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alf-dark-1893",
+    "drop": "alf-dark-halifax-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5473",
+      "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5494"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1893-08-21 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-lochhead-1897",
+    "drop": "arthur-lochhead-leicester-fosse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q4266021"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1897-12-08 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "evan-edwards-1898",
+    "drop": "evan-edwards-swansea-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q16991664"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1898-12-14 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "fred-forbes-1894",
+    "drop": "fred-forbes-plymouth-argyle-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q5495158"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1894-08-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "joe-scott-1901",
+    "drop": "joe-scott-darlington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.bounder.friardale.co.uk/Results/1925.htm",
+      "https://www.wikidata.org/wiki/Q18127857"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1901-03-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "andy-mccluggage-1900",
+    "drop": "andy-mccluggage-burnley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.lfchistory.net/games/3634",
+      "https://www.wikidata.org/wiki/Q4761013"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1900-09-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]

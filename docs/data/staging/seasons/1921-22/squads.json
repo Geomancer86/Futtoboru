@@ -1216,7 +1216,7 @@
       "tommy-matthias-wrexham-1865",
       "edward-roberts-wrexham-1865",
       "noel-edwards-wrexham-1865",
-      "george-godding-wrexham-1865",
+      "george-godding-1896",
       "billy-cotton-wrexham-1865",
       "ted-regan-wrexham-1865",
       "bobby-simpson-wrexham-1865"
@@ -1279,7 +1279,7 @@
     "club": "chelsea",
     "players": [
       "jack-harrow-1865",
-      "george-smith-chelsea-1865",
+      "george-smith-1901",
       "tommy-meehan-chelsea-1865",
       "harry-wilding-chelsea-1865",
       "david-cameron-chelsea-1865",
@@ -1310,7 +1310,7 @@
   {
     "club": "blackburn-rovers",
     "players": [
-      "ronnie-sewell-blackburn-rovers-1865",
+      "ronnie-sewell-1865",
       "tom-wylie-blackburn-rovers-1865",
       "levy-thorpe-blackburn-rovers-1865",
       "frank-reilly-blackburn-rovers-1865",
@@ -1321,7 +1321,7 @@
       "john-mcdonald-blackburn-rovers-1865",
       "frank-crawley-blackburn-rovers-1865",
       "harry-healless-1893",
-      "johnny-mcintyre-blackburn-rovers-1865",
+      "johnny-mcintyre-1895",
       "joe-hodkinson-blackburn-rovers-1865",
       "archie-longmuir-blackburn-rovers-1865",
       "ernest-hawksworth-blackburn-rovers-1865"
@@ -1428,7 +1428,7 @@
       "jimmy-mccourt-sheffield-united-1865",
       "jimmy-harrop-sheffield-united-1865",
       "david-mercer-1893",
-      "tommy-sampy-sheffield-united-1865",
+      "tommy-sampy-1899",
       "albert-rawson-sheffield-united-1865",
       "billy-gillespie-1891",
       "fred-tunstall-1897",
@@ -1652,7 +1652,7 @@
       "jack-poole-sunderland-1865",
       "jack-mitton-sunderland-1865",
       "alex-donaldson-sunderland-1865",
-      "arthur-hawes-sunderland-1865",
+      "arthur-hawes-1895",
       "billy-ellis-sunderland-1865",
       "leslie-scott-1865",
       "james-dempster-sunderland-1865",
@@ -1660,7 +1660,7 @@
       "joe-kasher-sunderland-1865",
       "jimmy-stephenson-sunderland-1865",
       "paul-stannard-sunderland-1865",
-      "bobby-marshall-sunderland-1865"
+      "bobby-marshall-1903"
     ],
     "notes": "R-573: men a fetched page places at this club in 1921-22; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man."
   },

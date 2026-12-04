@@ -42,3 +42,8 @@ Branch `ws/R-R-594`, 2026-12-04. Sonnet lane. Method of R-557/R-561.
 1. Misses (Wikidata has no item with the exact staged name at the club): mostly short names and men without an item. A player-article pass (full name equals staged name, career box covers 1925-26) per club: Wrexham, QPR, Burnley, Nottingham Forest, Preston, Walsall are the biggest.
 2. Foreign clubs (69 men) with the club's own Wikipedia squad pages.
 3. Two-birth items: read the player article for one decision (list above).
+
+## Fold (R-594, 2026-12-04)
+- `incoming/R-594/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 438 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

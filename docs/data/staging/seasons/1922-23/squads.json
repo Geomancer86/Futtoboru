@@ -965,8 +965,8 @@
       "jack-nightingale-brighton-and-hove-albion-1865",
       "andy-neil-brighton-and-hove-albion-1865",
       "jack-thompson-brighton-and-hove-albion-1865",
-      "jack-jenkins-brighton-and-hove-albion-1865",
-      "tommy-cook-brighton-and-hove-albion-1865"
+      "jack-jenkins-1892",
+      "tommy-cook-1901"
     ],
     "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
   },
@@ -1193,7 +1193,7 @@
       "tommy-matthias-wrexham-1865",
       "edward-roberts-wrexham-1865",
       "noel-edwards-wrexham-1865",
-      "george-godding-wrexham-1865",
+      "george-godding-1896",
       "billy-cotton-wrexham-1865",
       "ted-regan-wrexham-1865",
       "george-savage-wrexham-1865"
@@ -1252,7 +1252,7 @@
     "club": "chelsea",
     "players": [
       "benjamin-baker-chelsea-1865",
-      "george-smith-chelsea-1865",
+      "george-smith-1901",
       "jack-harrow-1865",
       "stephen-smith-chelsea-1865",
       "harry-wilding-chelsea-1865",
@@ -1316,7 +1316,7 @@
       "george-elliott-1889",
       "tommy-urwin-middlesbrough-1865",
       "walter-holmes-middlesbrough-1865",
-      "maurice-webster-middlesbrough-1865",
+      "maurice-webster-1899",
       "george-carr-middlesbrough-1865",
       "william-murray-middlesbrough-1865"
     ],
@@ -1355,7 +1355,7 @@
       "jimmy-mccourt-sheffield-united-1865",
       "jim-plant-sheffield-united-1865",
       "david-mercer-1893",
-      "tommy-sampy-sheffield-united-1865",
+      "tommy-sampy-1899",
       "albert-rawson-sheffield-united-1865",
       "harry-johnson-sheffield-united-1865",
       "fred-tunstall-1897",
@@ -1378,12 +1378,12 @@
       "charlie-parker-sunderland-1865",
       "jack-poole-sunderland-1865",
       "alex-donaldson-sunderland-1865",
-      "arthur-hawes-sunderland-1865",
+      "arthur-hawes-1895",
       "billy-ellis-sunderland-1865",
       "joe-kasher-sunderland-1865",
       "jack-mitton-sunderland-1865",
       "alec-donaldson-sunderland-1865",
-      "bobby-marshall-sunderland-1865"
+      "bobby-marshall-1903"
     ],
     "notes": "R-573: men a fetched page places at this club in 1922-23; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-576: men a fetched page places at this club in 1922-23 (lfchistory.net Liverpool match pages 3467-3549: Liverpool and opposition starting XIs; Wikipedia 'List of <club> players' years at the club, a span a-b places a man in seasons a-(a+1)..(b-1)-b only); not a full squad. Sources: see each man."
   },
@@ -1518,7 +1518,7 @@
     "club": "west-bromwich-albion",
     "players": [
       "hubert-pearson-1865",
-      "george-ashmore-west-bromwich-albion-1865",
+      "george-ashmore-1898",
       "joe-smith-west-bromwich-albion-1865",
       "billy-adams-west-bromwich-albion-1865",
       "tommy-magee-1899",
@@ -1576,7 +1576,7 @@
   {
     "club": "blackburn-rovers",
     "players": [
-      "ronnie-sewell-blackburn-rovers-1865",
+      "ronnie-sewell-1865",
       "tom-wylie-blackburn-rovers-1865",
       "harry-healless-1893",
       "stan-dixon-blackburn-rovers-1865",
@@ -1586,7 +1586,7 @@
       "william-malcolm-blackburn-rovers-1865",
       "jack-byers-blackburn-rovers-1865",
       "william-watson-blackburn-rovers-1865",
-      "johnny-mcintyre-blackburn-rovers-1865",
+      "johnny-mcintyre-1895",
       "richard-walmsley-blackburn-rovers-1865",
       "frank-crawley-blackburn-rovers-1865",
       "alexander-pool-blackburn-rovers-1865",
