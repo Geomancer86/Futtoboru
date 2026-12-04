@@ -712,6 +712,19 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * S2-HOLIDAY: "Let the committee run the club until..." from today: the day {@code kind} means (or {@code picked}),
+     * a match left at the interval recorded first. Drive the holiday with {@link
+     * com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday#step()} and end it with {@code finish()}.
+     */
+    public com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday startHoliday(
+            com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday.Until kind, LocalDate picked) {
+        settleInterval();
+        LocalDate today = gameInstance.getCurrentGame().getGameDate().toLocalDate();
+        return new com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday(gameInstance, kind,
+                com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday.dateFor(today, kind, picked));
+    }
+
+    /**
      * TODO: Continue Game should be fully automatic, the Engine will take care of how long the game has to move forward
      *  
      *  - Day

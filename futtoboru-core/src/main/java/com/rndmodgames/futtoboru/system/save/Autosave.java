@@ -106,9 +106,27 @@ public class Autosave {
         if (lastGame.get() == game && date.equals(lastDate)) {
             return false; // already written for this game and date (a rollover later the same day waits a day)
         }
+        rolloverPending = false;
+        return write(game, date);
+    }
+
+    /**
+     * S2-HOLIDAY: an autosave now, whatever the period (the end of a committee holiday); nothing when autosaves are
+     * off (Settings or headless tests).
+     *
+     * @return true when the autosave was started
+     */
+    public boolean saveNow(SaveGame game) {
+        if (!enabled || game == null || game.getGameDate() == null
+                || GameOptions.autosaveMode() == GameOptions.AutosaveMode.OFF) {
+            return false;
+        }
+        return write(game, game.getGameDate().toLocalDate());
+    }
+
+    private boolean write(SaveGame game, LocalDate date) {
         lastGame = new WeakReference<>(game);
         lastDate = date;
-        rolloverPending = false;
         String text;
         try {
             text = encoder.apply(game);
