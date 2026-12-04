@@ -2094,7 +2094,105 @@
       "alex-martin-abercorn-1865",
       "john-allander-abercorn-1865"
     ],
-    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(football) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(football) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "james-fleming-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-cuthbertson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-cuthbertson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-johnston-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-bowie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-reid-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-wallace-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thomas-nicol-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "peter-mclaren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-buchanan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-bonnar-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "bob-barr-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-mcintyre-abercorn-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-clark-abercorn-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-k-black-abercorn-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-fulton-abercorn-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "george-buchanan-abercorn-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-goudie-abercorn-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-paterson-abercorn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-inglis-abercorn-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "archie-mcauley-abercorn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-fulton-abercorn-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-martin-abercorn-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-allander-abercorn-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "cambuslang",
@@ -2118,6 +2216,62 @@
       "philip-walker-1864"
     ],
     "positions": {
+      "sydney-ross-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-smith-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-collins-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-russell-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-jackson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-jamieson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-low-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-buchanan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "allan-maxwell-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "hugh-gourlay-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-brown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-scoular-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "robert-guy-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-ramsay-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "ebenezer-white-1864": {
         "position": "right-wing",
         "source": "placeholder"
@@ -2163,6 +2317,58 @@
       "jabez-martin-1862"
     ],
     "positions": {
+      "james-bell-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jerry-reynolds-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "mick-mckeown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-maley-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-kelly-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mclaren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-madden-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "peter-dowds-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "michael-dunbar-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bernard-crossan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "patrick-gallacher-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-boyle-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-campbell-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "jacob-shaw-1868": {
         "position": "half-back",
         "source": "placeholder"
@@ -2217,6 +2423,46 @@
       "patrick-williams-1869"
     ],
     "positions": {
+      "thomas-duff-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-mcleod-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-masterton-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcpherson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "james-binks-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "andrew-dickson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-henderson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-bishop-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thomas-lyle-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-shanks-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "christopher-wright-1864": {
         "position": "left-wing",
         "source": "placeholder"
@@ -2300,7 +2546,85 @@
       "thomas-mcmillan-1865",
       "duncan-stewart-1860"
     ],
-    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season. The page's appearance table was only partly read: 16 of what is probably ~20 players (the rows between Alex Miller and Daniel Watson were missing from the fetch). Jack Taylor (28 goals) is the top scorer. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the l) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season. The page's appearance table was only partly read: 16 of what is probably ~20 players (the rows between Alex Miller and Daniel Watson were missing from the fetch). Jack Taylor (28 goals) is the top scorer. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the l) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "john-mcleod-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-hannah-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-mcdonald-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-miller-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-watson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dickie-boyle-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "leitch-keir-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-lang-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-mcnaught-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jack-bell-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-galbraith-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alex-hutcheson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugh-mair-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jack-taylor-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-thomson-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-miller-1870": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-daniel-taylor-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-mcmillan-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "duncan-stewart-1860": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "heart-of-midlothian",
@@ -2334,7 +2658,117 @@
       "rab-henderson-1865",
       "james-fraser-1868"
     ],
-    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/sc) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/sc) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "jock-fairbairn-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugh-mackay-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-gibson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-adams-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-goodfellow-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-cairns-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-foyers-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "isaac-begbie-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1863": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "johnny-hill-1860": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "willie-taylor-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "willie-mason-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "davie-russell-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tommy-jenkinson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jimmy-common-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-scott-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "davie-baird-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "davie-ross-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-stirling-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-waterston-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "caury-lumsden-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-boyd-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-somerville-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-young-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-lamb-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "rab-henderson-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-fraser-1868": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "rangers",
@@ -2358,7 +2792,77 @@
       "william-wilson-1865",
       "neil-kerr-1871"
     ],
-    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season. All 17 men of the page's appearance table. Donald Gow is the id staged in incoming/1891-92 (he moved to Sunderland in 1891). Placeholders (1865) are men with no birth year found.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season. All 17 men of the page's appearance table. Donald Gow is the id staged in incoming/1891-92 (he moved to Sunderland in 1891). Placeholders (1865) are men with no birth year found.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "david-mitchell-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "percy-hislop-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "david-reid-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "donald-gow-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-marshall-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-mccreadie-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-mccreadie-1874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-henderson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-hodge-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-mcintyre-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-muir-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-wyllie-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-mckenzie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-white-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-wilson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "neil-kerr-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "renton",
@@ -2382,6 +2886,10 @@
       "ellis-harris-1863"
     ],
     "positions": {
+      "james-mcbride-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "jesse-cooper-1862": {
         "position": "full-back",
         "source": "placeholder"
@@ -2550,7 +3058,101 @@
       "john-paterson-1865",
       "alex-smith-st-mirren-1865"
     ],
-    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html. R-446: only the men added by this lane (f) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html. R-446: only the men added by this lane (f) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "james-cameron-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alexander-mcbain-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-mccartney-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-campbell-brown-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-mcbain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-morrison-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcaulay-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alex-wylie-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-dunlop-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-douglas-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dan-mcphee-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "robert-mcfarlane-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-bowles-st-mirren-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-brandon-st-mirren-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-brandon-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-deans-st-mirren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "tom-dunbar-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-foran-st-mirren-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "richard-hunter-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-johnstone-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-mcbain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-paterson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-smith-st-mirren-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "third-lanark",
@@ -2574,6 +3176,62 @@
       "jeremiah-williams-1865"
     ],
     "positions": {
+      "robert-downie-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-thomson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-fleming-smith-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-scott-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-love-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-lapsley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-thomson-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "andrew-johnstone-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "neil-mcinnes-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-burke-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-mcfarlane-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-lochhead-1863": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-wilson-1865-2": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-johnstone-1864": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "sampson-lewis-1867": {
         "position": "right-wing",
         "source": "placeholder"
@@ -2619,6 +3277,66 @@
       "william-jackson-1869"
     ],
     "positions": {
+      "james-wilson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-whitelaw-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-sharp-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-mcleod-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-nicol-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-paterson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-cowan-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "gilbert-rankin-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-graham-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-buchanan-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-bruce-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "malcolm-mcvean-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-gallacher-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-darroch-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jimmy-mclachlan-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "william-jackson-1869": {
         "position": "inside-right",
         "source": "placeholder"

@@ -39,6 +39,17 @@
     "long-eaton-rangers": 0.5,
     "small-heath": 0.9,
     "walsall": 0.9,
-    "heeley": 0.95
+    "heeley": 0.95,
+    "abercorn": 0.8,
+    "cambuslang": 0.85,
+    "celtic": 0.9,
+    "cowlairs": 0.9,
+    "dumbarton": 0.7,
+    "heart-of-midlothian": 0.8,
+    "rangers": 0.9,
+    "renton": 0.6,
+    "st-mirren": 0.8,
+    "third-lanark": 0.9,
+    "vale-of-leven": 0.6
   }
 }

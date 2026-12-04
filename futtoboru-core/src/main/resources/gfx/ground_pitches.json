@@ -444,6 +444,105 @@
       "placeholder": true,
       "source": "placeholder (D30)",
       "note": "size and slope not found; plausible size, flat; a cricket ground per GROUNDS_1888-89.md"
+    },
+    "underwood-park": {
+      "lengthYd": 106,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "whitefield-park": {
+      "lengthYd": 109,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "celtic-park-1888": {
+      "lengthYd": 112,
+      "widthYd": 69,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "gourlay-park": {
+      "lengthYd": 106,
+      "widthYd": 67,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "boghead-park": {
+      "lengthYd": 109,
+      "widthYd": 72,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "tynecastle-park": {
+      "lengthYd": 112,
+      "widthYd": 70,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "ibrox-park-1887": {
+      "lengthYd": 106,
+      "widthYd": 68,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "tontine-park": {
+      "lengthYd": 109,
+      "widthYd": 66,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "west-march": {
+      "lengthYd": 112,
+      "widthYd": 71,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "cathkin-park-old": {
+      "lengthYd": 106,
+      "widthYd": 69,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
+    },
+    "millburn-park": {
+      "lengthYd": 109,
+      "widthYd": 67,
+      "surface": "grass",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "SCO-1890: size and slope not found; plausible size, flat (placeholder, D30)"
     }
   }
 }

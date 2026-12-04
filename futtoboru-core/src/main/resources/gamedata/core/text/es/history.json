@@ -515,6 +515,138 @@
       "seasons": {
         "1888-89": "El Wrexham superó cuatro rondas clasificatorias, ganando 3-0 al Davenham, 3-2 al Northwich Victoria y 2-1 al Chirk, y 3-2 en Chester, para llegar por primera vez a la primera ronda. El 2 de febrero de 1889 viajó a Slough para enfrentarse a los Swifts y perdió por 1-3. Fue una temporada de recuperación para el viejo club galés, expulsado de la Copa en 1883, que no ingresaría en la Combination hasta 1890."
       }
+    },
+    "abercorn": {
+      "hook": "Un club aficionado de Paisley, los \"Abbies\".",
+      "history": [
+        "El Abercorn se formó el 10 de noviembre de 1877 en Paisley y se trasladó a Underwood Park en 1889. Fue miembro fundador de la Liga.",
+        "Acabó séptimo en 1890-91 y noveno en 1891-92, y bajó a la Segunda División en 1893 por seguir siendo aficionado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abercorn_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "cambuslang": {
+      "hook": "Finalistas de copa de Lanarkshire que duraron dos temporadas en la Liga.",
+      "history": [
+        "El Cambuslang nació en 1874 como Excelsior, se mudó a Whitefield Park en 1887 y perdió la final de la Copa de Escocia de 1888 por 6-1 ante el Renton. Ese año ganó la primera Copa de Glasgow.",
+        "Cuarto en la primera temporada de la Liga, acabó último en 1891-92 y no fue reelegido. El club se disolvió en 1897."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cambuslang_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "celtic": {
+      "hook": "Un club benéfico del East End de Glasgow, ya una potencia de la Liga.",
+      "history": [
+        "El Celtic se constituyó el 6 de noviembre de 1887 en un salón parroquial de Calton por iniciativa del hermano Walfrid, para recaudar dinero para los comedores de niños pobres. Su primer Celtic Park se abrió en Parkhead en 1888.",
+        "En 1890-91 acabó tercero pese a perder cuatro puntos por alinear jugadores no autorizados, y en 1891-92 segundo tras el Dumbarton. Dejó el primer Celtic Park en 1892, cuando el alquiler subió de 50 a 450 libras."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Celtic_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "cowlairs": {
+      "hook": "Un club de los talleres ferroviarios de Springburn.",
+      "history": [
+        "El Cowlairs lo formaron en 1876 artesanos de los talleres ferroviarios de Hyde Park y Cowlairs, y jugaba en Gourlay Park.",
+        "Acabó último en 1890-91 tras perder cuatro puntos, y el Leith Athletic ocupó su plaza en la Liga. Ganó la Scottish Alliance en 1892-93."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowlairs_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "dumbarton": {
+      "hook": "Los \"Sons of the Rock\": campeones de la Copa de Escocia y, en 1891-92, los primeros campeones absolutos de la Liga.",
+      "history": [
+        "El Dumbarton se fundó el 23 de diciembre de 1872 y juega en Boghead Park desde 1879. Llegó a dos finales de la Copa de Escocia antes de ganarla en 1882-83.",
+        "En la primera temporada de la Liga, 1890-91, terminó empatado con el Rangers a 29 puntos, y el desempate 2-2 del 21 de mayo de 1891 dejó el título compartido. Un año después lo ganó en solitario con 37 puntos, asegurándolo con un empate 1-1 en Abercorn el 7 de mayo de 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumbarton_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "heart-of-midlothian": {
+      "hook": "El club de Gorgie, en Edimburgo, campeón de la Copa de Escocia de 1891.",
+      "history": [
+        "El Hearts nació en 1874 entre amigos de un club de baile de cuadrillas y juega en Tynecastle desde 1886. Fue suspendido dos años tras la temporada 1884-85 por profesionalismo.",
+        "Ganó la Copa de Escocia en 1891, acabó sexto en la primera temporada de la Liga y tercero en 1891-92 con 34 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "rangers": {
+      "hook": "Un club de Glasgow con su primer Ibrox y un título de Liga compartido.",
+      "history": [
+        "El Rangers lo fundaron en marzo de 1872 cuatro jóvenes que se reunían en West End Park. Se trasladó al primer Ibrox en 1887 y lo inauguró con una dura derrota ante el Preston North End.",
+        "Ganó su primer partido de Liga por 5-2 al Hearts el 16 de agosto de 1890 y compartió el primer título con el Dumbarton. En 1891-92 acabó quinto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "renton": {
+      "hook": "Campeones de la Copa de Escocia de 1888, expulsados por profesionalismo y readmitidos.",
+      "history": [
+        "El Renton lo formaron en 1872 obreros de una fábrica de tintes del Vale of Leven, y en 1888 venció al West Bromwich Albion en un partido anunciado como el campeonato del mundo.",
+        "Miembro fundador de la Liga, la SFA lo suspendió el 30 de septiembre de 1890 por profesionalismo y fue expulsado, pero ganó su causa en los tribunales y volvió para 1891-92, en el que acabó sexto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Renton_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "st-mirren": {
+      "hook": "Un club de Paisley fundado por jugadores de críquet y de rugby.",
+      "history": [
+        "El St Mirren nació en 1877 como un club de caballeros que jugaba al críquet y al rugby antes de elegir el fútbol, y tomó el nombre de San Mirin. Juega en Westmarch desde 1883.",
+        "Acabó octavo en 1890-91 y tuvo que ser reelegido, y otra vez en 1892 tras un décimo puesto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Mirren_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "third-lanark": {
+      "hook": "El equipo de fútbol del 3.º de Voluntarios Fusileros de Lanarkshire.",
+      "history": [
+        "El Third Lanark lo formó el 12 de diciembre de 1872 el 3.º de Voluntarios Fusileros de Lanarkshire en Glasgow, y ganó la Copa de Escocia en 1889. La Liga lo inscribió como 3rd LRV.",
+        "Perdió cuatro puntos en 1890-91 por alinear jugadores no autorizados y acabó quinto; en 1891-92 empató a 21 puntos con el Renton."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "vale-of-leven": {
+      "hook": "Tres veces campeones de la Copa de Escocia, apagándose en la nueva Liga.",
+      "history": [
+        "El Vale of Leven, de Alexandria, ganó la Copa de Escocia en 1877, 1878 y 1879, con el respaldo de la tintorería Orr-Ewing. Abrió Millburn Park en 1888.",
+        "Tuvo que ser reelegido tras 1890-91 y en 1891-92 acabó último sin ganar un partido, con cinco puntos. No fue reelegido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
     }
   },
   "person": {

@@ -7,6 +7,19 @@
  "regionFormat": "[x, y, w, h, pivotX, pivotY]; pivot = feet / ground contact, relative to the region",
  "sheets": [
   {
+   "id": "kits/1888-89/abercorn_1x",
+   "file": "kits/1888-89/abercorn_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "abercorn",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/accrington_1x",
    "file": "kits/1888-89/accrington_1x.png",
    "kind": "kit",
@@ -98,6 +111,32 @@
    "colours": ["#e8e4d6", "#4a62a0"]
   },
   {
+   "id": "kits/1888-89/cambuslang_1x",
+   "file": "kits/1888-89/cambuslang_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "cambuslang",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#24305c"]
+  },
+  {
+   "id": "kits/1888-89/celtic_1x",
+   "file": "kits/1888-89/celtic_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "celtic",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#2e7a3c", "#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/chatham-town_1x",
    "file": "kits/1888-89/chatham-town_1x.png",
    "kind": "kit",
@@ -109,6 +148,19 @@
    "uncertain": false,
    "pattern": "hoops",
    "colours": ["#a82c28", "#2c3c78"]
+  },
+  {
+   "id": "kits/1888-89/cowlairs_1x",
+   "file": "kits/1888-89/cowlairs_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "cowlairs",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/crewe-alexandra_1x",
@@ -150,6 +202,19 @@
    "colours": ["#c48c3a", "#1c1a1c"]
   },
   {
+   "id": "kits/1888-89/dumbarton_1x",
+   "file": "kits/1888-89/dumbarton_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "dumbarton",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#1c1a1c"]
+  },
+  {
    "id": "kits/1888-89/everton_1x",
    "file": "kits/1888-89/everton_1x.png",
    "kind": "kit",
@@ -187,6 +252,19 @@
    "uncertain": true,
    "pattern": "plain",
    "colours": ["#e8e4d6"]
+  },
+  {
+   "id": "kits/1888-89/heart-of-midlothian_1x",
+   "file": "kits/1888-89/heart-of-midlothian_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "heart-of-midlothian",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#6a1c2c"]
   },
   {
    "id": "kits/1888-89/heeley_1x",
@@ -321,6 +399,32 @@
    "colours": ["#e8e4d6"]
   },
   {
+   "id": "kits/1888-89/rangers_1x",
+   "file": "kits/1888-89/rangers_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "rangers",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#2c4aa0"]
+  },
+  {
+   "id": "kits/1888-89/renton_1x",
+   "file": "kits/1888-89/renton_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "renton",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#24305c"]
+  },
+  {
    "id": "kits/1888-89/sheffield-wednesday_1x",
    "file": "kits/1888-89/sheffield-wednesday_1x.png",
    "kind": "kit",
@@ -360,6 +464,19 @@
    "colours": ["#283c6c"]
   },
   {
+   "id": "kits/1888-89/st-mirren_1x",
+   "file": "kits/1888-89/st-mirren_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "st-mirren",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#1c1a1c", "#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/stoke_1x",
    "file": "kits/1888-89/stoke_1x.png",
    "kind": "kit",
@@ -397,6 +514,32 @@
    "uncertain": true,
    "pattern": "plain",
    "colours": ["#1c1a1c"]
+  },
+  {
+   "id": "kits/1888-89/third-lanark_1x",
+   "file": "kits/1888-89/third-lanark_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "third-lanark",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#a82c28"]
+  },
+  {
+   "id": "kits/1888-89/vale-of-leven_1x",
+   "file": "kits/1888-89/vale-of-leven_1x.png",
+   "kind": "kit",
+   "layout": "doll_1x",
+   "scale": 1,
+   "pixelsPerMetre": 5,
+   "club": "vale-of-leven",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#24305c"]
   },
   {
    "id": "kits/1888-89/walsall_1x",
@@ -533,6 +676,19 @@
    "pixelsPerMetre": 5
   },
   {
+   "id": "kits/1888-89/abercorn_2x",
+   "file": "kits/1888-89/abercorn_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "abercorn",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/accrington_2x",
    "file": "kits/1888-89/accrington_2x.png",
    "kind": "kit",
@@ -624,6 +780,32 @@
    "colours": ["#e8e4d6", "#4a62a0"]
   },
   {
+   "id": "kits/1888-89/cambuslang_2x",
+   "file": "kits/1888-89/cambuslang_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "cambuslang",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#24305c"]
+  },
+  {
+   "id": "kits/1888-89/celtic_2x",
+   "file": "kits/1888-89/celtic_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "celtic",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#2e7a3c", "#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/chatham-town_2x",
    "file": "kits/1888-89/chatham-town_2x.png",
    "kind": "kit",
@@ -635,6 +817,19 @@
    "uncertain": false,
    "pattern": "hoops",
    "colours": ["#a82c28", "#2c3c78"]
+  },
+  {
+   "id": "kits/1888-89/cowlairs_2x",
+   "file": "kits/1888-89/cowlairs_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "cowlairs",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/crewe-alexandra_2x",
@@ -676,6 +871,19 @@
    "colours": ["#c48c3a", "#1c1a1c"]
   },
   {
+   "id": "kits/1888-89/dumbarton_2x",
+   "file": "kits/1888-89/dumbarton_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "dumbarton",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#1c1a1c"]
+  },
+  {
    "id": "kits/1888-89/everton_2x",
    "file": "kits/1888-89/everton_2x.png",
    "kind": "kit",
@@ -713,6 +921,19 @@
    "uncertain": true,
    "pattern": "plain",
    "colours": ["#e8e4d6"]
+  },
+  {
+   "id": "kits/1888-89/heart-of-midlothian_2x",
+   "file": "kits/1888-89/heart-of-midlothian_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "heart-of-midlothian",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#6a1c2c"]
   },
   {
    "id": "kits/1888-89/heeley_2x",
@@ -847,6 +1068,32 @@
    "colours": ["#e8e4d6"]
   },
   {
+   "id": "kits/1888-89/rangers_2x",
+   "file": "kits/1888-89/rangers_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "rangers",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#2c4aa0"]
+  },
+  {
+   "id": "kits/1888-89/renton_2x",
+   "file": "kits/1888-89/renton_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "renton",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#24305c"]
+  },
+  {
    "id": "kits/1888-89/sheffield-wednesday_2x",
    "file": "kits/1888-89/sheffield-wednesday_2x.png",
    "kind": "kit",
@@ -886,6 +1133,19 @@
    "colours": ["#283c6c"]
   },
   {
+   "id": "kits/1888-89/st-mirren_2x",
+   "file": "kits/1888-89/st-mirren_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "st-mirren",
+   "season": "1888-89",
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#1c1a1c", "#e8e4d6"]
+  },
+  {
    "id": "kits/1888-89/stoke_2x",
    "file": "kits/1888-89/stoke_2x.png",
    "kind": "kit",
@@ -923,6 +1183,32 @@
    "uncertain": true,
    "pattern": "plain",
    "colours": ["#1c1a1c"]
+  },
+  {
+   "id": "kits/1888-89/third-lanark_2x",
+   "file": "kits/1888-89/third-lanark_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "third-lanark",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#a82c28"]
+  },
+  {
+   "id": "kits/1888-89/vale-of-leven_2x",
+   "file": "kits/1888-89/vale-of-leven_2x.png",
+   "kind": "kit",
+   "layout": "doll_2x",
+   "scale": 2,
+   "pixelsPerMetre": 10,
+   "club": "vale-of-leven",
+   "season": "1888-89",
+   "uncertain": true,
+   "pattern": "plain",
+   "colours": ["#24305c"]
   },
   {
    "id": "kits/1888-89/walsall_2x",
