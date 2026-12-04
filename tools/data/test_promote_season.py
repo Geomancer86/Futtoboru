@@ -57,7 +57,7 @@ def test_copies_the_season_and_its_records_and_never_touches_core(tmp_path):
     manifest = json.loads((out / "core" / "pack.json").read_text(encoding="utf-8"))
     assert "1889-90" in manifest["seasons"] and "seasons/1889-90/squads.json" in manifest["files"]
     ids = json.loads((out / "core" / "ids.json").read_text(encoding="utf-8"))["ids"]
-    assert "tiny-man-1865" in ids["person"] and "tiny-town" in ids["club"]
+    assert "tiny-man-u" in ids["person"] and "tiny-town" in ids["club"]
     assert core_digest() == before
 
 
@@ -106,3 +106,57 @@ def test_chained_seasons_build_on_one_copy_in_order(tmp_path, capsys):
     assert manifest["seasons"][-2:] == ["1889-90", "1890-91"]
     # the second season finds tiny-town already in the copy: nothing is added twice
     assert text.split("PACK dry run")[2].count("0 club") == 1
+
+
+def test_placeholder_person_ids_get_non_dated_ids_and_a_mapping_file(tmp_path):
+    stg = season_staging(tmp_path)
+    twin = dict(PERSON, id="tiny-man-1865-2")
+    born = dict(PERSON, id="big-lad-1865", firstName="Big", lastName="Lad", born="1866-11-26")
+    put(stg, "people.json", [PERSON, twin, born])
+    put(stg, "seasons/1889-90/squads.json",
+        [{"club": "tiny-town", "players": ["tiny-man-1865", "tiny-man-1865-2", "big-lad-1865"]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.renamed == {"tiny-man-1865": "tiny-man-u", "tiny-man-1865-2": "tiny-man-u2",
+                           "big-lad-1865": "big-lad-1866"}
+    assert json.loads((out / "person_id_map.json").read_text(encoding="utf-8")) == dict(sorted(res.renamed.items()))
+    squads = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))
+    assert squads[0]["players"] == ["tiny-man-u", "tiny-man-u2", "big-lad-1866"]
+    ids = {p["id"] for p in json.loads((out / "core" / "people.json").read_text(encoding="utf-8"))}
+    assert {"tiny-man-u", "tiny-man-u2", "big-lad-1866"} <= ids and "tiny-man-1865" not in ids
+    text = json.loads((out / "core" / "text" / "en" / "history.json").read_text(encoding="utf-8"))
+    assert "tiny-man-u" in text["person"]
+    # staging itself is untouched
+    assert "tiny-man-1865" in {p["id"] for p in json.loads((stg / "people.json").read_text(encoding="utf-8"))}
+
+
+def test_mapping_survives_a_chained_season(tmp_path):
+    stg = season_staging(tmp_path)
+    nxt = stg / "seasons" / "1890-91"
+    nxt.mkdir(parents=True)
+    for f in ("season.json", "squads.json"):
+        text = (stg / "seasons" / "1889-90" / f).read_text(encoding="utf-8").replace("1889-90", "1890-91").replace("1889-04", "1890-04")
+        (nxt / f).write_text(text, encoding="utf-8")
+    out = tmp_path / "chain"
+    pseason.run("1889-90,1890-91", stg, validate.DEFAULT_ROOT, out)
+    squads = json.loads((out / "core" / "seasons" / "1890-91" / "squads.json").read_text(encoding="utf-8"))
+    assert squads[0]["players"] == ["tiny-man-u"]
+
+
+def test_staged_era_event_and_start_season_apply_to_the_copy_only(tmp_path):
+    stg = season_staging(tmp_path)
+    put(stg, "era/promotion_events.json", [{
+        "id": "league-1889-test-second", "kind": "authority", "authority": "football-league", "announced": "1889-05-01",
+        "effective": "1889-09-01", "dateCertainty": "month",
+        "effects": [{"param": "league.secondDivisionClubs", "op": "set", "value": 12}],
+        "message": {"key": "era.league-1889-test-second"}, "confidence": "unverified", "sources": ["https://example.org/e"]}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.era_events == ["league-1889-test-second"]
+    events = json.loads((out / "core" / "era" / "events.json").read_text(encoding="utf-8"))
+    assert any(e["id"] == "league-1889-test-second" for e in events)
+    base = json.loads((out / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
+    assert base["parameters"]["league"]["secondDivisionClubs"] == 0
+    assert "1893-94" in pseason.START_SEASONS
+    real = json.loads((validate.DEFAULT_ROOT / "core" / "era" / "events.json").read_text(encoding="utf-8"))
+    assert not any(e["id"] == "league-1889-test-second" for e in real)

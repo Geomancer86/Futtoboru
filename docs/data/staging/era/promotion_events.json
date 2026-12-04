@@ -1,0 +1,59 @@
+[
+  {
+    "id": "league-1892-second-division-twelve",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1892-second-division-twelve"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.stevesfootballstats.uk/football_league_history.html",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "PROMO-01. The 1892 annual meeting formed a Second Division of 12 (Steve's Football Stats: 'a 16-club First Division and a 12-strong Second Division'); same meeting and day placeholder as league-1892-first-division-sixteen. Needs the baseline parameter league.secondDivisionClubs (0), which core lacks: the dry run adds it to its copy only (proposed/league_1892_reference.json)."
+  },
+  {
+    "id": "league-1893-second-division-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1893-05-31",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1893-second-division-fifteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "PROMO-01. The Second Division of 1893-94 has 15 members (Woolwich Arsenal elected 31 May 1893, see league-1893-second-division-expanded-to-15, which has no effects). Effective day is the season-start placeholder. First Division stays 16 (league-1892-first-division-sixteen), checked on the 1893-94 table."
+  }
+]
