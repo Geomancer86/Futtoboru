@@ -1318,3 +1318,4 @@
 - 2026-12-04 · MERGE (research) · R-745 @ b74aa73e + R-747 @ 399cd776 · 1898-99 positions 50.5%; drift fixed (78 restored, 29 superseded, 55 re-merged, 0 implausible); TOOL staging.fold guards: refuses re-minted dropped ids, strips incoming applied flags (+2 tests) (validate 0 errors); branches deleted (D49). CLAIM R-748.
 - 2026-12-04 · MERGE (research) · R-746 @ bc92f14b · 89 positions, 1925-26 13.3%; branch deleted (D49). CLAIM R-749.
 - 2026-12-04 · MERGE (research) · R-748 @ 0780d260 · 17 positions, 1898-99 54.4% (validate 0 errors); branch deleted (D49). CLAIM R-750, R-751.
+- 2026-12-04 · MERGE (research) · R-749 + R-750 @ 1fac7c6f + R-751 @ 83ba207a · 1925-26 positions 28.5%, 1919-20 26.2%, 1898-99 62.6% (L1 passed; 10 merges) (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-752..R-754.

@@ -1,5 +1,5 @@
 {
-  "_comment": "R-750: position from the man's own en.wikipedia article found by search (staged men without a staged article). Infobox position, article holds the staged club with a year RANGE covering 1919-20 (range end Y covers season Y-1 only), name ties, birth agrees. R-735 mapping. Confidence low (career-long). Spot-check before promotion.",
+  "_comment": "R-750: position from the man's own en.wikipedia article found by search (staged men without a staged article). Infobox position, article holds the staged club with a year RANGE covering 1919-20 (range end Y covers season Y-1 only), name ties, birth agrees. R-735 mapping. Confidence low (career-long). Spot-check before promotion. PM 2026-12-04: dropped Billy Clarkson (Burnley span has a blank start year, so it does not show 1919-20).",
   "rows": [
     {
       "person": "syd-puddefoot-west-ham-united-1894",
@@ -312,18 +312,6 @@
       "confidence": "low",
       "idMatch": "exact",
       "note": "Career-long position from his own Wikipedia article (infobox); found by search; article club years cover the season: burnley 1913-1920; birth agrees (1889-11-18)"
-    },
-    {
-      "person": "billy-clarkson-1891",
-      "nameAsPrinted": "Billy Clarkson",
-      "club": "burnley",
-      "season": "1919-20",
-      "position": "forward",
-      "printedAs": "Outside forward",
-      "source": "https://en.wikipedia.org/wiki/Billy_Clarkson",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "Career-long position from his own Wikipedia article (infobox); found by search; article club years cover the season: burnley ?-1920; birth agrees (1891-09-22); start year blank in article, range ends 1920"
     },
     {
       "person": "harry-wilding-1865",

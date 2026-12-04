@@ -158,13 +158,12 @@
       "robert-hamilton-1865-2",
       "tommy-hyslop-1865",
       "alec-smith-1865",
-      "davie-crawford-1865",
+      "david-crawford-1865",
       "jim-miller-1865",
       "john-graham-1865",
       "john-mcpherson-1865",
       "john-traill-mckinlay-1865",
       "billy-dunlop-1865-3",
-      "david-crawford-1865",
       "robert-neill-1865",
       "john-robertson-1865",
       "jacky-robertson-1865",
@@ -176,8 +175,7 @@
       "david-mitchell-1866",
       "john-mckinlay-1865",
       "billy-howden-1865",
-      "alex-smith-rangers-1865",
-      "robert-neil-rangers-1865"
+      "alex-smith-rangers-1865"
     ],
     "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189909021.html, https://londonhearts.com/scores/games/189909181.html, https://londonhearts.com/scores/games/189912301.html, https://londonhearts.com/scores/games/190004071.html R-61: men capped in the 1899-1900 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1899%E2%80%931900_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1899–1900_Rangers_F.C._season"
   },
@@ -426,11 +424,9 @@
       "joe-rogers-1865",
       "jimmy-stevenson-1865",
       "william-wardrope-1865",
-      "thomas-ghee-1865",
       "sandy-higgins-1865",
       "jack-fraser-newcastle-united-1865",
-      "alec-gardner-newcastle-united-1865",
-      "jock-peddie-1865"
+      "alec-gardner-newcastle-united-1865"
     ],
     "ground": "st-james-park-newcastle",
     "notes": "R-70: 1899-1900 Newcastle United squad table (First Division, 5th; selection committee overseen by Frank Watt). Not copied from another season: only men the page places in 1899-1900. Reused ids (same club already had the man): matt-kingsley-1865, charlie-watts-1865, jack-carr-1865, dave-gardner-1865, billy-lindsay-1865, andy-aitken-1865, ted-birnie-1865, alex-gardner-1865, tommy-ghee-1865, jack-ostler-1865, colin-veitch-1865, sandy-macfarlane-1865, jack-peddie-1865, joe-rogers-1865, jimmy-stevenson-1865, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1899%E2%80%931900_Newcastle_United_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4647, https://www.lfchistory.net/games/4660). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
@@ -459,8 +455,7 @@
       "george-tooth-1865",
       "joe-turner-1865",
       "harvey-whittaker-1865",
-      "jack-robertson-stoke-1865",
-      "teddy-parsons-1865"
+      "jack-robertson-stoke-1865"
     ],
     "ground": "victoria-ground",
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Not copied from another season: only men the page places in 1899-1900. Reused ids (same club already had the man): tom-wilkes-1865, bill-capewell-1865, jack-eccles-1865, tom-robertson-1865-2, james-bradley-1865, tom-holford-1865, edward-parsons-1865, alf-wood-1865-2, ephraim-colclough-1865, freddie-johnson-1865, jack-kennedy-1865, william-maxwell-1865-2, harry-mellor-1865, george-tooth-1865, joe-turner-1865. Sources: https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4652, https://www.lfchistory.net/games/4669). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
@@ -640,7 +635,7 @@
   {
     "club": "sheffield-united",
     "players": [
-      "billy-foulke-1865",
+      "william-foulke-1874",
       "thomas-clinch-sheffield-united-1865",
       "peter-boyle-1876",
       "billy-beer-1865",
@@ -652,7 +647,7 @@
       "jack-almond-1865",
       "bert-lipsham-1865",
       "harry-thickett-1865",
-      "tom-morren-1865",
+      "tommy-morren-1865",
       "martin-moran-sheffield-united-1865",
       "fred-priest-1875"
     ],

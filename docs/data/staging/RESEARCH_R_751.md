@@ -18,3 +18,9 @@ Script: every pair in one 1898-99 staged squad (all clubs) with equal surname an
 ## Result (scratch copy, pack_gate G2 men with a position, 1898-99)
 - 54.4% (273/502) after R-748; with the 10 merges only 55.2% (273/495); with merges + positions 62.6% (310/495). L1 needs 60.
 - Still a bug in staging noted: `thomas-robertson-1865-2` is one id for two clubs (Stoke FB, Liverpool MF).
+
+## Fold (R-751, 2026-12-04)
+- `incoming/R-751/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-751.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

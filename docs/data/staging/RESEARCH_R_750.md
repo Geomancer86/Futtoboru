@@ -22,3 +22,8 @@ About 70 searches in the time box, 51 rows. Order was famous names first, so the
 
 ## Gate (pack_gate.measure on a scratch copy with the sidecar)
 - 1919-20 men with a position: 19.9% -> 26.4% (origin/research at fetch time already read 19.9%).
+
+## Fold (R-750, 2026-12-04)
+- `incoming/R-750/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-750.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

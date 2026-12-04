@@ -18,3 +18,8 @@ Branch `ws/R-R-749`, 2026-12-04. Output: `proposed/positions_R-749.json` (R-735 
 - No infobox position: Burns (blank).
 - Years do not cover 1925-26 for the staged club: Braidwood (Rochdale 1926-1930 only), Ball (Southport 1926-1927), Ellis (article Gillingham, staged new-brompton).
 - Birth disagrees or infobox/lead inconsistent: Whalley (infobox 9 Oct, lead 8 Oct), Landells (infobox 20 Nov, lead 11 Nov), Paterson (Coventry, article 1897, staged 1898), McCafferty (article gives month only).
+
+## Fold (R-749, 2026-12-04)
+- `incoming/R-749/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-749.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
