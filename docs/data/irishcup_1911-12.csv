@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,st-jamess-gate,dublin-university,2,1,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup (IFA); the other five first-round ties (reserve and junior sides) are printed as not played and are not staged
+R2,,bohemians,linfield,2,3,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup
+R2,,glenavon,st-columbs-hall-celtic,1,2,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup
+R2,,glentoran,distillery,3,2,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup
+R2,,belfast-celtic,cliftonville,0,1,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup
+R2,,shelbourne,st-jamess-gate,1,0,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup
+R3,,glentoran,st-columbs-hall-celtic,4,0,,,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;unfinished original cup; Cliftonville, Linfield and Shelbourne had byes"
+SF,,shelbourne,cliftonville,,,,,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;not played: Cliftonville, Glentoran and Shelbourne resigned from the IFA; Linfield declared winners of the unfinished cup (page)"
+SF,,linfield,glentoran,,,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;not played: Linfield declared winners of the unfinished cup (page)
+N-R1,,distillery,st-columbs-hall-celtic,1,0,,,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup (breakaway), 23 March to 2 April 1912"
+N-R1,,glentoran,shelbourne,4,1,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup
+N-R1,,cliftonville,glenavon,4,1,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup
+N-R1,,belfast-celtic,linfield,1,0,,,"https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup; Linfield played as Belfast Blues (page footnote), id linfield"
+N-SF,,belfast-celtic,distillery,2,0,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup
+N-SF,,glentoran,cliftonville,4,0,,,https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup
+N-F,1912-04-20,belfast-celtic,glentoran,2,0,,"Grosvenor Park, Belfast","https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup;New Irish Cup final; scorers Buckle and Robertson for Belfast Celtic (not allocated, not copied); page prints no attendance"

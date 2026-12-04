@@ -1,8 +1,8 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R1,,glentoran,derry-celtic,1,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
+R1,,glentoran,st-columbs-hall-celtic,1,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
 R1,,shelbourne,bohemians,2,2,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
 R1r,,bohemians,shelbourne,1,0,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
-R1r,,derry-celtic,glentoran,0,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
+R1r,,st-columbs-hall-celtic,glentoran,0,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
 QF,,bohemians,st-jamess-gate,10,2,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
 QF,,cliftonville,dublin-university,,,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup;walkover advanced: Cliftonville (bold in source)
 QF,,glentoran,belfast-celtic,1,1,,,https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup
