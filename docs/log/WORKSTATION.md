@@ -1203,3 +1203,5 @@
 - 2026-12-04 · CLAIM · W-05 (D63, Opus)
 - 2026-12-04 · MERGE · W-05 @ 2d5e54da · Living History meetings (engine/era/Meetings): era/bodies.json (IFAB 2 Jun sourced, FA, League AGM; majorities placeholder), era/livinghistory.json (placeholder); pending V laws from career start; motion at pressure ≥0.60 for 3 months (urgent >0.80); seeded seat votes; bounds anchor-8..anchor+8 (long stop = 'custom'); 3 laws/body/meeting; era.meetings day step; SaveGame.meetingLog. 6 V laws votable today (coded + measured pressure). Local fast tier green on the merged tree. Branch deleted (D49).
 - 2026-12-04 · CLAIM · W-07 (D63)
+- 2026-12-04 · MERGE · W-07 @ 69d73d18 · Stances.java: club seats vote from balance, wage share, crowd/capacity, injuries, league position; association outlooks per word (placeholder); why lines in the meeting log; Adaptations.java T purchase lag by wealth rank + rough-play scale (helpers, not wired: no AI rough-play lever, no per-club tech state). Living History only; reads state, no money/fixture change (soak hold n/a). Branch deleted (D49).
+- 2026-12-04 · CLAIM · W-13 (D63 Q10)
