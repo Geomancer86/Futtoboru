@@ -30,7 +30,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-14: Tactics leftovers: danger-man-unmarked book trigger; captain's-book switches counted in ledger + familiarity | WORKSTATION | `ws/TAC-14` | 2026-12-04 |
 | FIX-RED: develop red on Jenkins: 4 fast-tier fails (EngineContextGuard TrainingTuning, WeeklyPaper tactic key, PenaltyKicks seed 3, HalfTimeOrdersLayout) + soak (reload != game, 131/132 league matches) | WORKSTATION | `ws/FIX-RED` | 2026-12-04 |
 | ERA-94: D60 P1: Pack A laws epoch 1891-1902 (referee control 1894, nets, 1902 area, keeper handling) in both engines + CAL | WORKSTATION | `ws/ERA-94` | 2026-12-04 |
-| MC-01: D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB | WORKSTATION | `ws/MC-01` | 2026-12-04 |
 | VH-6b (vices audit, VH-6 rest): health rumours (a hidden cough, a bad leg) through VH-6a's observers and letter with the same three answers; a hidden knock let be may worsen; shared rate limit with drink rumours; AI the same; no new lever (D57) | BOOK3PRO | `b3/VH-6b` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
