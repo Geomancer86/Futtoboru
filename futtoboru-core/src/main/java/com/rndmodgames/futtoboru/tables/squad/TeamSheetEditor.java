@@ -244,6 +244,11 @@ public class TeamSheetEditor extends VisTable {
             tactics.add(warnings).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
+        // TAC-06: how well the club knows the tactic in force (words and stars, each layer on hover; no effect yet)
+        if (game != null) {
+            tactics.add(new FamiliarityLine(game, club, sheet.getTactic())).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
         // TAC-07: how well these men know each other in these places (words and stars; no effect on results yet)
         if (game != null) {
             tactics.add(new UnderstandingCard(game, club, sheet)).left().padTop(UiTheme.space("xs"));

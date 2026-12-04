@@ -545,6 +545,11 @@ public final class Training {
             } else {
                 report.addSession();
             }
+            // TAC-06: practising the combination teaches the club the tactic in force (no draw)
+            if (com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_ACTIVITY.equals(activity.id())) {
+                com.rndmodgames.futtoboru.engine.team.Familiarity.practise(game, club,
+                        com.rndmodgames.futtoboru.engine.team.Familiarity.SESSION_SHARE);
+            }
         }
 
         if (lead.captainLed()) {

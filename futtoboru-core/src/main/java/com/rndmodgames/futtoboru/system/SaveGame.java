@@ -793,6 +793,17 @@ public class SaveGame implements Serializable {
         return cohesion;
     }
 
+    /** TAC-06: each club's tactical familiarity, packed, by club id (engine/team/Familiarity). Optional, no bump. */
+    private java.util.Map<String, String> familiarity = new java.util.TreeMap<>();
+
+    /** TAC-06: the clubs' familiarity books, packed text by club id (never null; read through engine/team/Familiarity) */
+    public java.util.Map<String, String> getFamiliarity() {
+        if (familiarity == null) {
+            familiarity = new java.util.TreeMap<>();
+        }
+        return familiarity;
+    }
+
     /** @return the recent secretaries' moves between clubs (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
         if (secretaryMoves == null) {
