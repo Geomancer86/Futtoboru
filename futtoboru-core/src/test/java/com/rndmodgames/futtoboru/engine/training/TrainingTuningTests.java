@@ -41,6 +41,7 @@ class TrainingTuningTests extends BaseTest {
         case "methods" -> methodCode(key);
         case "arrivals" -> arrivalCode(key);
         case "grid" -> gridCode(key);
+        case "individual" -> individualCode(key);
         default -> throw new IllegalArgumentException(group);
         };
     }
@@ -56,7 +57,51 @@ class TrainingTuningTests extends BaseTest {
         case "methods" -> methodLive(key);
         case "arrivals" -> arrivalLive(key);
         case "grid" -> gridLive(key);
+        case "individual" -> individualLive(key);
         default -> throw new IllegalArgumentException(group);
+        };
+    }
+
+    // ------------------------------------------------------------------------------------ individual (TR-IND)
+
+    private static double individualCode(String k) {
+        if (k.startsWith("focus-cut-")) {
+            return IndividualTraining.FOCUS_CUTS[Integer.parseInt(k.substring(10)) - 1];
+        }
+        return switch (k) {
+        case "max-men" -> IndividualTraining.MAX_MEN;
+        case "gain" -> IndividualTraining.GAIN;
+        case "drain" -> IndividualTraining.DRAIN;
+        case "strain" -> IndividualTraining.STRAIN;
+        case "knock" -> IndividualTraining.KNOCK;
+        case "drift" -> IndividualTraining.DRIFT;
+        case "rest-gain" -> IndividualTraining.REST_GAIN;
+        case "ai-men-hard" -> IndividualTraining.AI_MEN_HARD;
+        case "ai-men-careful" -> IndividualTraining.AI_MEN_CAREFUL;
+        case "ai-men-thrifty" -> IndividualTraining.AI_MEN_THRIFTY;
+        case "ai-low-condition" -> IndividualTraining.AI_LOW_CONDITION;
+        case "ai-tired" -> IndividualTraining.AI_TIRED;
+        case "ai-weak-gap" -> IndividualTraining.AI_WEAK_GAP;
+        case "ai-weeks-cure" -> IndividualTraining.AI_WEEKS_CURE;
+        case "ai-weeks-rest" -> IndividualTraining.AI_WEEKS_REST;
+        case "ai-weeks-weak" -> IndividualTraining.AI_WEEKS_WEAK;
+        default -> throw new IllegalArgumentException("individual/" + k);
+        };
+    }
+
+    private static double individualLive(String k) {
+        if (k.startsWith("focus-cut-")) {
+            return IndividualTraining.focusCut(Integer.parseInt(k.substring(10)) - 1);
+        }
+        return switch (k) {
+        case "max-men" -> IndividualTraining.maxMen();
+        case "gain" -> IndividualTraining.gainMul();
+        case "drain" -> IndividualTraining.drainMul();
+        case "strain" -> IndividualTraining.strainMul();
+        case "knock" -> IndividualTraining.knockMul();
+        case "drift" -> IndividualTraining.driftMul();
+        case "rest-gain" -> IndividualTraining.restGainMul();
+        default -> IndividualTraining.aiNum(k);
         };
     }
 

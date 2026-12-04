@@ -36,6 +36,10 @@ public record TrainingDrift(double share, double up, double down, List<String> p
         case "tackling": return p.getTackling();
         case "dribbling": return p.getDribbling();
         case "footballIq": return p.getFootballIq();
+        case "shotStopping": return p.getShotStopping(); // TR-IND: goalkeeping practice
+        case "handToHand": return p.getHandToHand();
+        case "punching": return p.getPunching();
+        case "rushingOut": return p.getRushingOut();
         default: return null;
         }
     }
@@ -64,6 +68,10 @@ public record TrainingDrift(double share, double up, double down, List<String> p
         case "tackling": p.setTackling(v); break;
         case "dribbling": p.setDribbling(v); break;
         case "footballIq": p.setFootballIq(v); break;
+        case "shotStopping": p.setShotStopping(v); break;
+        case "handToHand": p.setHandToHand(v); break;
+        case "punching": p.setPunching(v); break;
+        case "rushingOut": p.setRushingOut(v); break;
         default: break;
         }
     }

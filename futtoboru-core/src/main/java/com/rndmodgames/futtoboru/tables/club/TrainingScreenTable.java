@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.training.AwayVenues;
 import com.rndmodgames.futtoboru.engine.training.SessionLead;
 import com.rndmodgames.futtoboru.engine.team.MatchFitness;
 import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.training.IndividualTraining;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.MethodArrivals;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
@@ -159,6 +160,7 @@ public class TrainingScreenTable extends VisTable {
         market(body, current);
 
         plan(body, club, training, rules, year);
+        individual(body, current, club, rules);
         lead(body, current, club, training, rules);
         regime(body, current, club, rules, year);
         weekAway(body, current, club, rules);
@@ -167,6 +169,134 @@ public class TrainingScreenTable extends VisTable {
         // FIX-TRAINUI: growX so the body fills the panel width and the grid shrinks its columns to fit (its minimum
         // now fits a 1280-wide window), instead of sitting at an over-wide preferred width and spilling past the panel.
         add(body).growX().top().left().pad(UiTheme.space("md"));
+    }
+
+    // ------------------------------------------------------------------------------------- individual work
+
+    /** TR-IND: the picks of the "give a man work" row and a refused request's words (kept across rebuilds). */
+    private int indMan;
+    private int indKind;
+    private int indLength;
+    private final String[] indRefused = new String[1];
+
+    /**
+     * TR-IND: the men on work of their own (the work, until when, a Stop button, the week's forecast in words and
+     * stars and its why line), then a row to give a man work: the man, the kind, the length, Set.
+     */
+    private void individual(VisTable body, SaveGame current, Club club, TrainingRules rules) {
+        section(body, text("training_ind_title"));
+        wrap(body, LanguageModLoader.format("training_ind_hint", IndividualTraining.maxMen()));
+        List<Player> men = new ArrayList<>();
+        for (Player p : club.getPlayers() != null ? club.getPlayers() : List.<Player>of()) {
+            if (p != null && p.getId() != null && p.getPerson() != null) {
+                men.add(p);
+            }
+        }
+        boolean any = false;
+        for (Player p : men) {
+            com.rndmodgames.futtoboru.data.IndividualWork w = IndividualTraining.workOf(club, p);
+            if (w == null) {
+                continue;
+            }
+            any = true;
+            labelCol(body, Training.nameOf(p));
+            VisTable cell = new VisTable(true);
+            cell.top().left();
+            cell.add(new VisLabel(IndividualWorkPanel.standing(w))).left();
+            VisTextButton stop = new VisTextButton(text("training_ind_stop"));
+            stop.setName("indStop_" + p.getId());
+            stop.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    IndividualTraining.stop(club, p);
+                    indRefused[0] = null;
+                    updateDynamicComponents();
+                }
+            });
+            cell.add(stop).left();
+            cell.row();
+            cell.add(IndividualWorkPanel.forecast(current, club, p, rules)).colspan(2).left();
+            cell.row();
+            body.add(cell).colspan(1).left();
+            body.row();
+        }
+        if (!any) {
+            wrap(body, text("training_ind_none"));
+        }
+        if (men.isEmpty()) {
+            return;
+        }
+        String[] names = new String[men.size()];
+        for (int i = 0; i < names.length; i++) {
+            names[i] = Training.nameOf(men.get(i));
+        }
+        List<IndividualTraining.Kind> kinds = IndividualTraining.kinds();
+        String[] kindLabels = new String[kinds.size()];
+        for (int i = 0; i < kindLabels.length; i++) {
+            kindLabels[i] = IndividualWorkPanel.kindLabel(kinds.get(i).id());
+        }
+        labelCol(body, text("training_ind_man"));
+        VisTable pick = new VisTable(true);
+        pick.top().left();
+        VisSelectBox<String> man = new VisSelectBox<>();
+        man.setName("indMan");
+        man.setItems(names);
+        man.setSelectedIndex(Math.min(indMan, names.length - 1));
+        pick.add(man).left().width(UiTheme.size("col.club"));
+        VisSelectBox<String> kind = new VisSelectBox<>();
+        kind.setName("indKind");
+        kind.setItems(kindLabels);
+        kind.setSelectedIndex(Math.min(indKind, kindLabels.length - 1));
+        pick.add(kind).left().width(UiTheme.size("col.club"));
+        pick.row();
+        VisSelectBox<String> length = new VisSelectBox<>();
+        length.setName("indLength");
+        length.setItems(IndividualWorkPanel.lengthLabels());
+        length.setSelectedIndex(Math.min(indLength, IndividualTraining.LENGTHS.length - 1));
+        pick.add(length).left().width(UiTheme.size("col.club"));
+        VisTextButton set = new VisTextButton(text("training_ind_set"));
+        set.setName("indSet");
+        pick.add(set).left();
+        pick.row();
+        man.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                indMan = Math.max(0, man.getSelectedIndex());
+            }
+        });
+        kind.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                indKind = Math.max(0, kind.getSelectedIndex());
+            }
+        });
+        length.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                indLength = Math.max(0, length.getSelectedIndex());
+            }
+        });
+        set.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Player p = men.get(Math.max(0, man.getSelectedIndex()));
+                IndividualTraining.Outcome o = IndividualTraining.set(club, p,
+                        kinds.get(Math.max(0, kind.getSelectedIndex())).id(),
+                        IndividualTraining.LENGTHS[Math.max(0, length.getSelectedIndex())], current.getGameDate());
+                indRefused[0] = IndividualWorkPanel.refusal(o);
+                updateDynamicComponents();
+            }
+        });
+        body.add(pick).colspan(1).left();
+        body.row();
+        if (indRefused[0] != null) {
+            VisLabel no = new VisLabel(indRefused[0]);
+            no.setName("indRefused");
+            no.setWrap(true);
+            no.setColor(UiTheme.color("state.negative"));
+            body.add(no).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.row();
+        }
     }
 
     // ---------------------------------------------------------------------------------------------- the plan
