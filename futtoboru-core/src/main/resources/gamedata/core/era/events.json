@@ -12,6 +12,9 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1874-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Shin_guard",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
@@ -35,6 +38,8 @@
       "key": "era.league-1888-points-system"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League"
     ],
@@ -63,6 +68,9 @@
       "key": "era.ifab-1889-ball-weight"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1890)"
@@ -87,6 +95,9 @@
       "key": "era.ifab-1889-referee-free-kick"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -105,6 +116,9 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/John_Alexander_Brodie"
     ],
@@ -128,6 +142,9 @@
       "key": "era.ifab-1890-no-goal-from-goal-kick"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -145,6 +162,8 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
       "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
@@ -174,6 +193,9 @@
       "key": "era.league-1891-fourteen-clubs"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -207,6 +229,9 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -237,6 +262,9 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
@@ -265,6 +293,9 @@
       "key": "era.league-1891-goal-nets"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/John_Alexander_Brodie"
     ]
@@ -297,6 +328,9 @@
       "key": "era.league-1892-second-division"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -319,6 +353,9 @@
       "key": "era.ifab-1892-keeper-charge"
     },
     "confidence": "disputed",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en",
       "https://spartacus-educational.com/Fgoalkeeper.htm"
@@ -343,6 +380,9 @@
       "key": "era.ifab-1893-referee-decision-final"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -370,6 +410,9 @@
       "key": "era.league-1893-retain-and-transfer"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://spartacus-educational.com/Ftransfer.htm"
@@ -394,6 +437,8 @@
       "newsOnly": true
     },
     "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Manager_(association_football)"
     ],
@@ -417,6 +462,9 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": true,
     "sources": [
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1895)",
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1896)"
@@ -435,6 +483,8 @@
       "key": "era.ifab-1897-eleven-players"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ],
@@ -453,6 +503,8 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -485,6 +537,9 @@
       "key": "era.league-1898-automatic-promotion"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -507,6 +562,8 @@
       "key": "era.ifab-1898-added-time"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -534,6 +591,9 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1874-01-01",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Shin_guard",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
@@ -564,6 +624,9 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
@@ -587,6 +650,9 @@
       "key": "era.ifab-1901-keeper-handling-any"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -610,6 +676,9 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1891-01-01",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
@@ -640,6 +709,9 @@
       "key": "era.ifab-1903-direct-free-kicks"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -662,6 +734,9 @@
       "key": "era.fa-1904-knees-uncovered"
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1900-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ],
@@ -680,6 +755,8 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ]
@@ -707,6 +784,9 @@
       "key": "era.league-1905-twenty-clubs"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -729,6 +809,9 @@
       "key": "era.ifab-1907-offside-own-half"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://en.wikipedia.org/wiki/Offside_(association_football)"
@@ -757,6 +840,9 @@
       "key": "era.league-1908-transfer-fee-cap"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -788,6 +874,9 @@
       "league-1908-transfer-fee-cap"
     ],
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -806,6 +895,8 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://doi.org/10.1007/s12283-025-00521-8"
     ],
@@ -829,6 +920,9 @@
       "key": "era.ifab-1909-keeper-colour"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1900-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ]
@@ -856,6 +950,9 @@
       "key": "era.league-1910-maximum-wage-five"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
@@ -881,6 +978,9 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://spartacus-educational.com/Fgoalkeeper.htm"
@@ -906,6 +1006,9 @@
       "priority": "NORMAL"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "discipline",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Free_kick_(association_football)"
     ],
@@ -935,6 +1038,8 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -970,6 +1075,8 @@
       "league-1915-war-suspension"
     ],
     "confidence": "verified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -992,6 +1099,9 @@
       "key": "era.ifab-1920-no-offside-throw-in"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1019,6 +1129,9 @@
       "key": "era.league-1920-third-division"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -1046,6 +1159,9 @@
       "key": "era.league-1920-maximum-wage-nine"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ]
@@ -1073,6 +1189,9 @@
       "key": "era.league-1922-maximum-wage-eight"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": false,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://markmetcalfwfb.blogspot.com/2023/03/1947-when-football-stars-then-being.html"
@@ -1097,6 +1216,9 @@
       "key": "era.ifab-1924-goal-from-corner"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1114,6 +1236,9 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1925-01-01",
+    "coded": false,
     "sources": [
       "https://satra.com/bulletin/article.php?id=2311"
     ]
@@ -1138,6 +1263,9 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://en.wikipedia.org/wiki/Offside_(association_football)"
@@ -1156,6 +1284,9 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1931-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Ball_(association_football)"
     ],
@@ -1179,6 +1310,9 @@
       "key": "era.ifab-1931-keeper-four-steps"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "time-wasting",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1202,6 +1336,8 @@
       "newsOnly": true
     },
     "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Donald_Colman"
     ],
@@ -1230,6 +1366,9 @@
       "key": "era.ifab-1937-ball-weight"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1937-01-01",
+    "coded": false,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://doi.org/10.1007/s12283-025-00521-8"
@@ -1248,6 +1387,8 @@
       "priority": "LOW"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
@@ -1275,6 +1416,9 @@
       "key": "era.league-1939-numbered-shirts"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1928-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
@@ -1298,6 +1442,8 @@
       "key": "era.ifab-1993-technical-area"
     },
     "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Technical_area"
     ],

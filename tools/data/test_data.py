@@ -1404,3 +1404,21 @@ def test_place_kind_country_area_and_coordinates(pack):
     assert "unknown country `atlantis`" in out
     assert "unknown area `nowhere`" in out
     assert "95 is outside -90..90" in out
+
+
+def test_era_activation_fields_valid_and_bad(pack):
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(
+        activation="V", pressure="scoring", coded=True, earliest="1890-01-01"))
+    assert errors(pack) == ""
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(activation="X"))
+    assert "activation" in errors(pack)
+
+
+def test_era_activation_t_needs_earliest_and_v_coded_needs_pressure(pack):
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(activation="T"))
+    assert "needs `earliest`" in errors(pack)
+    edit(era(pack, "events.json"), lambda d: event(d, d[1]["id"]).update(
+        activation="V", coded=True, earliest="not-a-date", pressure="weather"))
+    e = errors(pack)
+    assert "needs a `pressure`" in e or "unknown pressure word" in e
+    assert "earliest" in e

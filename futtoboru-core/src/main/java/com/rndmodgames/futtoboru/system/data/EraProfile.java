@@ -50,8 +50,14 @@ public final class EraProfile {
     public record Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
             List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
-            String confidence, List<String> sources) {
+            String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
+            boolean coded) {
     }
+
+    /** The activation classes (WORLD_SETTINGS section 2): Q quality of life, V votable, T technology floor, E event, S sandbox. */
+    public static final String ACTIVATION_DEFAULT = "E";
+
+    private static final List<String> ACTIVATIONS = List.of("Q", "V", "T", "E", "S");
 
     /** The parameters on one date, and the ids of the events that produced them. */
     public static final class Resolved {
@@ -191,6 +197,21 @@ public final class EraProfile {
             }
             effects.add(new Effect(param, op, value, seasons, from));
         }
+        // W-02: optional activation fields, read and kept, read by nothing for play yet (Historical ignores them)
+        String activation = e.getString("activation", ACTIVATION_DEFAULT);
+        if (!ACTIVATIONS.contains(activation)) {
+            throw new IllegalArgumentException(
+                    "event `" + id + "`: activation `" + activation + "` is not one of Q, V, T, E, S");
+        }
+        LocalDate earliest = null;
+        if (e.has("earliest") && !e.get("earliest").isNull()) {
+            try {
+                earliest = LocalDate.parse(e.getString("earliest"));
+            } catch (java.time.format.DateTimeParseException ex) {
+                throw new IllegalArgumentException("event `" + id + "`: earliest is not a date yyyy-mm-dd", ex);
+            }
+        }
+        String pressure = e.has("pressure") && !e.get("pressure").isNull() ? e.getString("pressure") : null;
         JsonValue scope = e.get("scope");
         return new Event(id, e.getString("kind"), e.getString("authority"), LocalDate.parse(e.getString("announced")),
                 LocalDate.parse(e.getString("effective")), strings(scope == null ? null : scope.get("countries")),
@@ -198,7 +219,8 @@ public final class EraProfile {
                 e.get("message").getString("key"), strings(e.get("requires")), strings(e.get("message").get("args")),
                 e.get("message").getString("priority", "NORMAL"), e.get("message").getBoolean("mandatory", false),
                 e.get("message").getBoolean("newsOnly", false),
-                e.getString("confidence", null), strings(e.get("sources"))); // FILLER-MARK: the source line
+                e.getString("confidence", null), strings(e.get("sources")), // FILLER-MARK: the source line
+                activation, earliest, pressure, e.getBoolean("coded", false));
     }
 
     private static List<String> strings(JsonValue list) {
