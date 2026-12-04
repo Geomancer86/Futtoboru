@@ -1055,3 +1055,4 @@
 - 2026-12-03 · MERGE (research) · R-470 @ 2376b0f9 · Scottish League results CSVs 1890-93 (validate.py 0 errors); branch deleted (D49). CLAIM R-471 date + settle.
 - 2026-12-03 · MERGE (research) · R-468 @ d7484f6a · 73 Pack A placeholder lifts (Darroch merges held probable); branch deleted (D49). CLAIM R-472 Pack A scorers.
 - 2026-12-03 · MERGE (research) · R-471 @ ea702951 · Scottish results dated, 3 grid errors fixed by RSSSF (validate.py 0 errors); branch deleted (D49). CLAIM R-473 Irish League results CSVs.
+- 2026-12-03 · MERGE (research) · R-469 @ 9318f62a · 793 Scottish/Alliance scorer rows (574 Scottish matched to results by PM); branch deleted (D49). CLAIM R-474 Alliance results dates.
