@@ -31,6 +31,7 @@ scripts
 authority.schedule
 matches.postpone
 alliance.founding
+leagues.founding
 committee
 preseason
 jobs.openings?

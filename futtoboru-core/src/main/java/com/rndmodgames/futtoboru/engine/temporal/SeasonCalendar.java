@@ -251,8 +251,9 @@ public final class SeasonCalendar {
      */
     Set<LocalDate> leagueBlockedDates() {
         Set<LocalDate> blocked = new LinkedHashSet<>();
-        for (String competition : rules.cups.isEmpty() ? List.of("") : rules.cups.keySet()) {
-            SeasonCalendar c = withCup(competition.isEmpty() ? null : competition);
+        // SCO-1890: a calendar that lists no cups (`"cups": []`, Scotland before its cup is played) blocks no cup dates
+        for (String competition : rules.cups.keySet()) {
+            SeasonCalendar c = withCup(competition);
             blocked.addAll(c.cupSaturdays());
             blocked.addAll(c.earlyCupWednesdays(c.cup.maxEarlyRounds));
             for (LocalDate saturday : c.cupSaturdays()) {

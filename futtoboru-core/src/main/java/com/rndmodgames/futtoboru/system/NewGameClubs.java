@@ -31,8 +31,8 @@ public final class NewGameClubs {
     public static int addTo(SaveGame game, List<Competition> competitions, List<Country> selectedCountries) {
         if (competitions != null) {
             for (Competition comp : competitions) {
-                if (comp == null) {
-                    continue;
+                if (comp == null || foundedLater(game, comp)) {
+                    continue; // SCO-1890: a league founded during the game joins the lists on its founding day
                 }
                 // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
                 if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
@@ -88,6 +88,19 @@ public final class NewGameClubs {
             }
         }
         return game.getAllClubs().size();
+    }
+
+    /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */
+    static boolean foundedLater(SaveGame game, Competition comp) {
+        if (comp.getDataId() == null || game.getGameStartDate() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : DatabaseLoader.getInstance().getFoundedLeagues()) {
+            if (f.competitionDataId().equals(comp.getDataId()) && f.founded().isAfter(game.getGameStartDate())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return whether the list already holds the competition (the same object or one with its id) */
