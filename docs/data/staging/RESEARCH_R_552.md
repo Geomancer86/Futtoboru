@@ -20,3 +20,8 @@ Branch `ws/R-R-552`, 2026-12-04. Fetch tool only; sources are English Wikipedia 
 1. Spanish/Portuguese pages for Chile (Asociacion de Football de Santiago 1903-12), Peru 1912-15, Mexican league champions 1902-22, Portugal Campeonato de Lisboa/Porto 1906-15.
 2. Russian Empire pre-1917 (St Petersburg, Moscow leagues) via ru Wikipedia/RSSSF with the exact page title.
 3. Scorers and venues for the 1912 Olympic matches (Olympic Games report) and club ids for Swedish/Norwegian/Danish champions.
+
+## Fold (R-552, 2026-12-04)
+- `incoming/R-552/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 112 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
