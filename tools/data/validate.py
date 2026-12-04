@@ -508,6 +508,10 @@ SPECS = {
                         "text": ("str", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
+    # TRAVEL-01 (D30): one match-travel tuning number for an era
+    "travel_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                      "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
@@ -546,6 +550,7 @@ PACK_FILES = {
     "health/tuning.json": ("vice_tuning", None),
     "club/stature.json": ("stature_tuning", None),
     "training/tuning.json": ("training_tuning", None),
+    "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
@@ -1077,6 +1082,7 @@ TUNING_GROUPS = ("drink-habits", "drink-rumours", "influenza", "constitution", "
 TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 .. 1891-92 (season start years)
 
 
+TRAVEL_TUNING_GROUPS = ("travel",)
 TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles")
 
 
@@ -1091,6 +1097,11 @@ def check_stature_tuning(data, where: str, rep: Report):
 def check_training_tuning(data, where: str, rep: Report):
     """TR-1: as check_vice_tuning, for the training groups."""
     check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
+
+
+def check_travel_tuning(data, where: str, rep: Report):
+    """TRAVEL-01: as check_vice_tuning, for the travel group."""
+    check_vice_tuning(data, where, rep, TRAVEL_TUNING_GROUPS)
 
 
 def check_vice_tuning(data, where: str, rep: Report, groups=TUNING_GROUPS):
@@ -1385,6 +1396,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
+               "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
                "recruitment/pools.json": check_pools,

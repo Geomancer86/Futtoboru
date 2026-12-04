@@ -36,6 +36,10 @@ import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.travel.Travel;
+import com.rndmodgames.futtoboru.engine.travel.TravelPlan;
+import com.rndmodgames.futtoboru.engine.travel.TravelRules;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.match.ecs.view.KitColours;
@@ -403,6 +407,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
+        buildTravel(match, home, away, mine); // TRAVEL-01
         // MD-01c: step 3's card, in place under the strip
         boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
         if (ordersOpen && sheet != null && !frozen) {
@@ -412,6 +417,47 @@ public class MatchPreviewScreenTable extends VisTable {
         if (wordOpen) {
             this.row();
             this.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
+        }
+    }
+
+    /** TRAVEL-01: whether the travel card is open under the strip. */
+    private boolean travelOpen;
+
+    /**
+     * TRAVEL-01: before an away match of the player's club (not neutral, journey not yet made), the Travel strip: the
+     * plan in force with its cost and the freshness the men arrive with, and the card of plans opened from it.
+     */
+    private void buildTravel(Match match, Club home, Club away, Club mine) {
+        if (mine != away || Boolean.TRUE.equals(match.getIsPlayed()) || match.getAwayTravelPence() != null
+                || !Travel.awayTrip(match, NeutralVenues.isNeutral(match))) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
+        TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
+        LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        int season = day == null ? 1888 : (day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1);
+        Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,
+                home.getStadium() != null ? home.getStadium().getDataId() : null, season);
+        TravelPlan inForce = Travel.planFor(rules, match, mine, journey);
+        TravelPlan usual = TravelPlan.decode(mine.getTravelPolicy());
+        double base = Fatigue.mean(mine);
+        this.row();
+        this.add(TravelCard.strip(Travel.option(rules, journey, inForce), inForce.equals(usual), base, () -> {
+            travelOpen = !travelOpen;
+            updateDynamicComponents();
+        })).center().padTop(UiTheme.space("xs"));
+        if (travelOpen) {
+            this.row();
+            this.add(TravelCard.choices(home.getStadium() != null && home.getStadium().getName() != null
+                    ? home.getStadium().getName() : home.getName(), Travel.options(rules, journey), inForce, usual, base,
+                    plan -> {
+                        match.setAwayTravel(plan.encode());
+                        travelOpen = false;
+                        updateDynamicComponents();
+                    }, () -> {
+                        mine.setTravelPolicy(inForce.encode());
+                        updateDynamicComponents();
+                    })).center().padTop(UiTheme.space("xs"));
         }
     }
 
