@@ -1224,3 +1224,6 @@
 - 2026-12-04 · MERGE · CAREER-01 @ 677b5685 · SecretaryFame: reputation moves at every season review (player + AI), dismissal -6; leading jobs reachable again. Branch deleted.
 - 2026-12-04 · DECISION · D66 secretary career (full dressing room, difficulty options with Normal = vision, languages now, succession in 1.0)
 - 2026-12-04 · CLAIM · CAREER-02, CAREER-03, CAREER-DIFF
+
+- 2026-12-04 20:10 · NOTE · sitting 3 closed: producer score 9/10; bugs 1-12 fixed on develop (WrapLabel/UiStage root fixes, training letter, income rows, minutes reply, ground call hold, icon, weekly chart, hub steps); CAREER-D 7c2d2026 had reverted FIX-INCOME 2, restored 5b24730f
+- 2026-12-04 20:10 · CLAIM · S2-HOLIDAY, S2-SHAKE (producer: weekend playtest in season 2 from the season-1 save)

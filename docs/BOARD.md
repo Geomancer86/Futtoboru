@@ -22,6 +22,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CAREER-02: fame log + why lines, hearsay spread, SAVE 7 backfill | WORKSTATION | `ws/CAREER-02` | 2026-12-04 |
 | CAREER-03: approaches + offer letters, AI poaching (D66 Q3, before freeze) | WORKSTATION | `ws/CAREER-03` | 2026-12-04 |
 | CAREER-DIFF: design: difficulty levels (Normal = vision), delegated learning, staff-scaled growth, RPG picks (D66 Q6) | WORKSTATION | `ws/CAREER-DIFF` | 2026-12-04 |
+| S2-HOLIDAY: producer 4 Dec: weekend playtest starts season 2 from the sitting-3 save: "Let the committee run the club until..." (date / end of season / next season), player club run by the AI rules, away summary | WORKSTATION | `ws/S2-HOLIDAY` | 2026-12-04 |
+| S2-SHAKE: season-2 shakedown from a season-1 save: bot through the 1889 rollover to Oct 1889, fix what breaks (Finances season start, rollover, ECS) | WORKSTATION | `ws/S2-SHAKE` | 2026-12-04 |
 ## Ready to take: D63 world settings (2026-12-04, WS PM; cards in docs/design/WORLD_SETTINGS.md §10)
 | Card | Goal | Model | Needs |
 |---|---|---|---|
