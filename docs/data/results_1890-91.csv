@@ -1,133 +1,133 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
 1890-09-06,accrington,burnley,1,1,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-09-06,bolton-wanderers,notts-county,4,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-06,derby-county,blackburn-rovers,8,5,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-06,bolton-wanderers,notts-county,4,2,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-06,derby-county,blackburn-rovers,8,5,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-09-06,west-bromwich-albion,everton,1,4,5600,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-09-06,wolverhampton-wanderers,aston-villa,2,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-13,aston-villa,notts-county,3,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-13,blackburn-rovers,accrington,0,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-13,bolton-wanderers,derby-county,3,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-06,wolverhampton-wanderers,aston-villa,2,1,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-13,aston-villa,notts-county,3,2,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-13,blackburn-rovers,accrington,0,0,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-13,bolton-wanderers,derby-county,3,1,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-09-13,everton,wolverhampton-wanderers,5,0,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-09-13,preston-north-end,west-bromwich-albion,3,0,8500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1890-09-13,sunderland,burnley,2,3,6500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season att:https://stevesfootballstats.uk/football_league_1890-91.html
 1890-09-15,sunderland,wolverhampton-wanderers,3,4,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-09-20,bolton-wanderers,everton,0,5,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-09-20,burnley,aston-villa,2,1,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-09-20,derby-county,preston-north-end,1,3,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-20,notts-county,accrington,5,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-20,derby-county,preston-north-end,1,3,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-20,notts-county,accrington,5,0,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-09-20,west-bromwich-albion,sunderland,0,4,8537,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1890-09-22,wolverhampton-wanderers,notts-county,1,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-22,wolverhampton-wanderers,notts-county,1,1,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-09-27,accrington,everton,1,2,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-09-27,aston-villa,west-bromwich-albion,0,4,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-09-27,blackburn-rovers,wolverhampton-wanderers,2,3,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-27,blackburn-rovers,wolverhampton-wanderers,2,3,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-09-27,burnley,sunderland,3,3,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-09-27,notts-county,derby-county,2,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-09-27,preston-north-end,bolton-wanderers,1,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-10-02,notts-county,bolton-wanderers,3,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-10-04,bolton-wanderers,aston-villa,4,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-09-27,notts-county,derby-county,2,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-09-27,preston-north-end,bolton-wanderers,1,0,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-10-02,notts-county,bolton-wanderers,3,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-10-04,bolton-wanderers,aston-villa,4,0,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-04,everton,derby-county,7,0,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-10-04,preston-north-end,blackburn-rovers,1,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-04,preston-north-end,blackburn-rovers,1,2,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-04,west-bromwich-albion,burnley,3,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-10-04,wolverhampton-wanderers,accrington,3,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-10-11,accrington,preston-north-end,1,3,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-04,wolverhampton-wanderers,accrington,3,0,7000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-10-11,accrington,preston-north-end,1,3,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-11,aston-villa,everton,2,2,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-10-11,blackburn-rovers,sunderland,3,2,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-10-11,burnley,bolton-wanderers,1,2,7500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-10-11,notts-county,west-bromwich-albion,3,2,4900,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-10-11,wolverhampton-wanderers,derby-county,5,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-11,wolverhampton-wanderers,derby-county,5,1,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-18,burnley,blackburn-rovers,1,6,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-10-18,derby-county,aston-villa,5,4,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-18,derby-county,aston-villa,5,4,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-18,everton,bolton-wanderers,2,0,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-10-18,preston-north-end,wolverhampton-wanderers,5,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-18,preston-north-end,wolverhampton-wanderers,5,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-18,sunderland,accrington,2,2,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-10-18,west-bromwich-albion,notts-county,1,1,7367,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-10-25,accrington,notts-county,3,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-10-25,aston-villa,derby-county,4,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-10-25,blackburn-rovers,preston-north-end,1,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-25,accrington,notts-county,3,2,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-10-25,aston-villa,derby-county,4,0,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-10-25,blackburn-rovers,preston-north-end,1,0,20000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-10-25,bolton-wanderers,sunderland,2,5,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-10-25,everton,west-bromwich-albion,2,3,9200,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-10-25,wolverhampton-wanderers,burnley,3,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-11-01,burnley,wolverhampton-wanderers,4,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-10-25,wolverhampton-wanderers,burnley,3,1,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-11-01,burnley,wolverhampton-wanderers,4,2,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-01,notts-county,everton,3,1,13000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-11-01,preston-north-end,accrington,1,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-01,preston-north-end,accrington,1,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-01,sunderland,blackburn-rovers,3,1,14000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-11-01,west-bromwich-albion,aston-villa,0,3,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1890-11-03,west-bromwich-albion,bolton-wanderers,2,4,1506,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-11-08,accrington,derby-county,4,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-08,accrington,derby-county,4,0,2000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-08,aston-villa,burnley,4,4,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-11-08,blackburn-rovers,everton,2,1,15000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-11-08,preston-north-end,notts-county,0,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-08,preston-north-end,notts-county,0,0,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-08,sunderland,west-bromwich-albion,1,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season att:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-11-08,wolverhampton-wanderers,bolton-wanderers,1,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-11-15,aston-villa,accrington,3,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-11-15,bolton-wanderers,preston-north-end,1,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-08,wolverhampton-wanderers,bolton-wanderers,1,0,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-11-15,aston-villa,accrington,3,1,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-11-15,bolton-wanderers,preston-north-end,1,0,11000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-15,burnley,derby-county,6,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-11-15,everton,sunderland,1,0,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-11-15,notts-county,blackburn-rovers,1,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-15,notts-county,blackburn-rovers,1,2,11000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-22,accrington,sunderland,4,1,1000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1890-11-22,aston-villa,bolton-wanderers,5,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-22,aston-villa,bolton-wanderers,5,0,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-22,blackburn-rovers,burnley,5,2,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-11-22,derby-county,west-bromwich-albion,3,1,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-11-22,notts-county,wolverhampton-wanderers,1,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-22,notts-county,wolverhampton-wanderers,1,1,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-22,preston-north-end,everton,2,0,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-11-29,burnley,accrington,2,0,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-11-29,everton,blackburn-rovers,3,1,11000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-11-29,notts-county,aston-villa,7,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-29,notts-county,aston-villa,7,1,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-11-29,west-bromwich-albion,derby-county,3,4,405,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1890-11-29,wolverhampton-wanderers,preston-north-end,2,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-12-06,blackburn-rovers,aston-villa,5,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-11-29,wolverhampton-wanderers,preston-north-end,2,0,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-12-06,blackburn-rovers,aston-villa,5,1,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-06,burnley,west-bromwich-albion,5,4,5500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-12-06,derby-county,accrington,1,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-12-06,notts-county,preston-north-end,2,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-06,derby-county,accrington,1,2,2500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-12-06,notts-county,preston-north-end,2,1,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-06,wolverhampton-wanderers,everton,0,1,6500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-12-13,aston-villa,blackburn-rovers,2,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-12-13,bolton-wanderers,accrington,6,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-13,aston-villa,blackburn-rovers,2,2,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-12-13,bolton-wanderers,accrington,6,0,2000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-13,derby-county,everton,2,6,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-12-13,west-bromwich-albion,wolverhampton-wanderers,0,1,3400,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1890-12-15,notts-county,sunderland,2,1,2000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1890-12-20,blackburn-rovers,west-bromwich-albion,2,1,5500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1890-12-20,burnley,notts-county,0,1,4500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
-1890-12-20,preston-north-end,derby-county,6,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-20,preston-north-end,derby-county,6,0,2000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-20,sunderland,everton,1,0,6500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1890-12-26,aston-villa,sunderland,0,0,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1890-12-26,derby-county,bolton-wanderers,1,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-26,derby-county,bolton-wanderers,1,1,2500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-26,everton,accrington,3,2,14000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1890-12-26,wolverhampton-wanderers,blackburn-rovers,2,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1890-12-27,derby-county,notts-county,3,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-26,wolverhampton-wanderers,blackburn-rovers,2,0,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1890-12-27,derby-county,notts-county,3,1,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1890-12-27,everton,burnley,7,3,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1890-12-27,wolverhampton-wanderers,sunderland,0,3,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1890-12-29,bolton-wanderers,wolverhampton-wanderers,6,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1891-01-01,accrington,wolverhampton-wanderers,1,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1890-12-29,bolton-wanderers,wolverhampton-wanderers,6,0,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1891-01-01,accrington,wolverhampton-wanderers,1,2,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-01-01,everton,aston-villa,5,0,9000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
-1891-01-03,blackburn-rovers,derby-county,8,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-01-03,blackburn-rovers,derby-county,8,0,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-01-03,everton,notts-county,4,2,12000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1891-01-03,wolverhampton-wanderers,west-bromwich-albion,4,0,9300,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1891-01-10,accrington,bolton-wanderers,2,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1891-01-10,derby-county,wolverhampton-wanderers,9,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-01-10,accrington,bolton-wanderers,2,1,1500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1891-01-10,derby-county,wolverhampton-wanderers,9,0,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-01-10,everton,preston-north-end,0,1,16000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season
 1891-01-10,sunderland,aston-villa,5,1,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1891-01-24,derby-county,burnley,2,4,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1891-01-24,preston-north-end,aston-villa,4,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-01-24,derby-county,burnley,2,4,2500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1891-01-24,preston-north-end,aston-villa,4,1,2000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-01-24,sunderland,notts-county,4,0,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1891-02-05,preston-north-end,burnley,7,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-02-05,preston-north-end,burnley,7,0,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-02-07,derby-county,sunderland,3,1,3500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1891-02-07,west-bromwich-albion,preston-north-end,1,3,4300,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1891-02-10,notts-county,burnley,4,0,4000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1891-02-10,sunderland,bolton-wanderers,2,0,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
 1891-02-21,preston-north-end,sunderland,0,0,3500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1891-03-04,accrington,blackburn-rovers,0,4,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1891-03-07,blackburn-rovers,bolton-wanderers,0,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-03-04,accrington,blackburn-rovers,0,4,1500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1891-03-07,blackburn-rovers,bolton-wanderers,0,2,6000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-03-07,burnley,preston-north-end,6,2,7000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1891-03-07,west-bromwich-albion,accrington,5,1,800,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1891-03-09,aston-villa,preston-north-end,0,1,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-03-09,aston-villa,preston-north-end,0,1,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-03-09,west-bromwich-albion,blackburn-rovers,1,0,2700,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
-1891-03-14,aston-villa,wolverhampton-wanderers,6,2,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
-1891-03-14,blackburn-rovers,notts-county,1,7,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-03-14,aston-villa,wolverhampton-wanderers,6,2,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
+1891-03-14,blackburn-rovers,notts-county,1,7,8000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-03-14,bolton-wanderers,west-bromwich-albion,7,1,5200,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
 1891-03-14,burnley,everton,3,2,10000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1891-03-14,sunderland,preston-north-end,3,0,5000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1891-03-21,accrington,aston-villa,1,3,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-03-21,accrington,aston-villa,1,3,1500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-03-21,bolton-wanderers,burnley,1,0,4500,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season
 1891-03-21,sunderland,derby-county,5,1,3000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season
-1891-03-28,bolton-wanderers,blackburn-rovers,2,0,,SRC:https://stevesfootballstats.uk/football_league_1890-91.html
+1891-03-28,bolton-wanderers,blackburn-rovers,2,0,14000,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://www.stevesfootballstats.uk/football_league_1890-91.html
 1891-04-18,accrington,west-bromwich-albion,1,0,3300,SRC:https://stevesfootballstats.uk/football_league_1890-91.html att:https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season
