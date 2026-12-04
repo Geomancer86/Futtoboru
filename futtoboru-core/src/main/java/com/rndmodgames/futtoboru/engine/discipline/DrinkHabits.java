@@ -18,6 +18,8 @@ import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.vices.ViceWording;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
@@ -58,8 +60,13 @@ public final class DrinkHabits {
             String whyNot) {
     }
 
-    /** The code defaults (placeholders). */
+    /** The numbers in force: the code defaults with the era's {@code health/tuning.json} entries laid over (VH-2a). */
     public static Map<String, Double> defaults() {
+        return VicesTuning.overlay("drink-habits", codeDefaults());
+    }
+
+    /** The code defaults (placeholders), used where the tuning data has no entry. */
+    public static Map<String, Double> codeDefaults() {
         Map<String, Double> m = new LinkedHashMap<>();
         m.put("shape", 2.2);
         m.put("mean", 31.0);
@@ -159,6 +166,7 @@ public final class DrinkHabits {
         if (game == null || today == null || today.getDayOfWeek() != DayOfWeek.MONDAY || game.getAllClubs() == null) {
             return;
         }
+        VicesTuning.setDay(today.toLocalDate());
         Map<String, Double> r = defaults();
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getPlayers() == null) {
@@ -285,6 +293,7 @@ public final class DrinkHabits {
 
     /** Takes the pledge: cheap, the habit drops, he is bound for the term. */
     static void pledge(Club club, Player p, LocalDateTime today) {
+        VicesTuning.setDay(today.toLocalDate());
         Map<String, Double> r = defaults();
         Shortlists.book(club, r.get("pledge-pence").intValue(), today);
         shift(p, -r.get("pledge-drop"));
@@ -295,6 +304,7 @@ public final class DrinkHabits {
 
     /** A retreat stay: dear, weeks out of the side, a bigger drop, a smaller risk of relapse. */
     static void retreat(Club club, Player p, LocalDateTime today) {
+        VicesTuning.setDay(today.toLocalDate());
         Map<String, Double> r = defaults();
         Shortlists.book(club, r.get("retreat-pence").intValue(), today);
         shift(p, -r.get("retreat-drop"));
@@ -333,10 +343,10 @@ public final class DrinkHabits {
     /** @return the "why" line key of a choice for the letter */
     public static String whyKey(Choice c) {
         return switch (c) {
-            case PLEDGE -> "drink_why_pledge";
-            case RETREAT -> "drink_why_retreat";
-            case RELEASE -> "drink_why_release";
-            default -> "drink_why_fine";
+            case PLEDGE -> ViceWording.key("drink_why_pledge");
+            case RETREAT -> ViceWording.key("drink_why_retreat");
+            case RELEASE -> ViceWording.key("drink_why_release");
+            default -> ViceWording.key("drink_why_fine");
         };
     }
 

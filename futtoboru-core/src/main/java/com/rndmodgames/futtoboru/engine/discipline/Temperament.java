@@ -1,6 +1,10 @@
 package com.rndmodgames.futtoboru.engine.discipline;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
+
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 
 /**
  * VH-3a: a man's hidden temperament, 0..100, steady (0) to hot-headed (100); never shown as a number. Generated once
@@ -37,18 +41,26 @@ public final class Temperament {
         return p.getTemperament();
     }
 
+    /** VH-2a: the code defaults of the "temperament" tuning group (health/tuning.json overlays them per era). */
+    public static Map<String, Double> codeDefaults() {
+        Map<String, Double> m = new LinkedHashMap<>();
+        m.put("offence-spread", (double) OFFENCE_SPREAD);
+        m.put("swing-spread", (double) SWING_SPREAD);
+        return m;
+    }
+
     private static double around(Player p, double spread) {
         return 1 + spread * (of(p) - MID) / MID;
     }
 
     /** @return the factor on the weight and chance of his lateness and insolence offences */
     public static double offenceFactor(Player p) {
-        return around(p, OFFENCE_SPREAD);
+        return around(p, VicesTuning.num("temperament", "offence-spread", OFFENCE_SPREAD));
     }
 
     /** @return the factor on a fall of his spirits */
     public static double swing(Player p) {
-        return around(p, SWING_SPREAD);
+        return around(p, VicesTuning.num("temperament", "swing-spread", SWING_SPREAD));
     }
 
     /** @return {@code delta} as he takes it: a fall is scaled by his temper, a rise is not */

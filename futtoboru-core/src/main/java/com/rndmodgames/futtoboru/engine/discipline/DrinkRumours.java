@@ -21,6 +21,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.vices.ViceWording;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.GameFormat;
@@ -54,8 +56,13 @@ public final class DrinkRumours {
     private DrinkRumours() {
     }
 
-    /** Placeholder numbers (D30). */
+    /** The numbers in force: the code defaults with the era's {@code health/tuning.json} entries laid over (VH-2a). */
     public static Map<String, Double> defaults() {
+        return VicesTuning.overlay("drink-rumours", codeDefaults());
+    }
+
+    /** Placeholder numbers (D30): the code defaults, used where the tuning data has no entry. */
+    public static Map<String, Double> codeDefaults() {
         Map<String, Double> m = new LinkedHashMap<>();
         m.put("club-chance", 0.20);        // a Tuesday a club hears a rumour at all
         m.put("club-gap-days", 14.0);      // at most one per club per fortnight
@@ -113,6 +120,7 @@ public final class DrinkRumours {
         if (game == null || today == null || game.getAllClubs() == null) {
             return;
         }
+        VicesTuning.setDay(today.toLocalDate());
         for (DrinkRumour r : new ArrayList<>(game.getDrinkRumours())) {
             if (r.isOpen() && r.getReplyBy() != null && today.toLocalDate().isAfter(r.getReplyBy().toLocalDate())) {
                 answer(game, r, Answer.IGNORE, today, null); // unanswered: let be
@@ -204,7 +212,7 @@ public final class DrinkRumours {
         d.setSeenDay(1 + r.nextInt(7));
         d.setHeardOn(today);
         game.getDrinkRumours().add(d);
-        if (TeamSheets.isManaged(club, game)) {
+        if (TeamSheets.isManaged(club, game) && !ViceWording.softened()) {
             d.setReplyBy(today.toLocalDate().plusDays(rules.get("reply-days").longValue()).atTime(23, 59, 59));
             Message letter = letter(d, man, today);
             if (messages != null) {
@@ -212,7 +220,9 @@ public final class DrinkRumours {
             }
             d.setLetterId(letter.getId());
         } else {
-            answer(game, d, advise(club), today, null); // D31: the AI committee answers by its rule book
+            // D31: the AI committee answers by its rule book; so does the player's, with no letter, while the
+            // content setting is softened (VH-2a: the rumour letters pause, the draws above are the same)
+            answer(game, d, advise(club), today, null);
         }
         return d;
     }
@@ -275,7 +285,7 @@ public final class DrinkRumours {
                 }
             }
         }
-        if (!TeamSheets.isManaged(club, game) || messages == null) {
+        if (!TeamSheets.isManaged(club, game) || messages == null || ViceWording.softened()) {
             return null;
         }
         String name = TeamSheets.nameOf(p);
@@ -295,8 +305,9 @@ public final class DrinkRumours {
         d.setWatchUntil(null);
         Club club = game.getClubById(d.getClubId());
         Player p = playerOf(game, d);
-        if (p == null || club == null || !TeamSheets.isManaged(club, game) || messages == null) {
-            return;
+        if (p == null || club == null || !TeamSheets.isManaged(club, game) || messages == null
+                || ViceWording.softened()) {
+            return; // VH-2a: softened, the drink reports pause too
         }
         // the watch is long enough to be sure: the truth is the man's real habit now
         String name = TeamSheets.nameOf(p);
