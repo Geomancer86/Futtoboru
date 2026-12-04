@@ -1,0 +1,12 @@
+[
+  {
+    "id": "woking",
+    "name": "Woking",
+    "fullName": "Woking Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+    ],
+    "notes": "R-535: table-only record, no founding date or ground read. Woking qualified for the first round proper of the 1907-08 FA Cup through the fifth qualifying round (Wikipedia 1907-08 FA Cup) and lost 0-5 to Bolton Wanderers on 11 January 1908 (Bolton named first, that page)."
+  }
+]
