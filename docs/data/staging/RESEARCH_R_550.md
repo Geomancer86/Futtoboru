@@ -25,3 +25,9 @@ Pages read that do not tie the printed name, so records kept apart: `port-talbot
 1. Welsh newspapers (dead source here) would be needed for the placeholders; the WFDA year pages are not reachable from the fetch tool's page list.
 2. fchd.info club pages for the South Wales clubs (Llanbradach, Ynysddu, Ystradmynach) if URLs can be found.
 3. Whether `rhos-church` / `rhos-rangers` are the staged `rhos` / `rhosllanerchrugog`: no page.
+
+## Fold (R-550, 2026-12-04)
+- `incoming/R-550/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
