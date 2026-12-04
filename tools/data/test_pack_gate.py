@@ -188,3 +188,10 @@ def test_rule_in_force_admission_counts_as_sourced_economy(tmp_path):
     rows["economy"]["league"]["leagueAdmissionPence"] = {"status": "rule-in-force", "source": "1890 annual meeting"}
     _w(p, rows)
     assert pack_gate.measure(SEASON, staging, core_root)["G2.economy"] == 1
+
+
+def test_generated_positions_count_at_l2_not_l3(tmp_path):
+    staging, core_root = _fixture(tmp_path)  # no positions sidecar
+    by = {c["key"]: c for c in pack_gate.evaluate(SEASON, staging, core_root)["conditions"]}
+    assert by["G2.positions"]["measured"] == 0.0 and by["G2.positions"]["generated"] == 100.0
+    assert by["G2.positions"]["pass"] == {"L1": True, "L2": True, "L3": False}

@@ -15,6 +15,7 @@ BIRTH_NOTE = "Birth date generated (D65, tools/data/gen_fill.py); replace when r
 MEN_TARGET = 11  # the L1/L2 gate: a squad is topped up to 11 men
 MIN_AGE, MAX_AGE = 20, 28
 TIERS = (2, 3)
+POSITION_SOURCE = "placeholder"  # the squad_position source the validator already knows for a generated slot
 
 
 def exact_birth(p: dict) -> bool:

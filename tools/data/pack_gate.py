@@ -51,7 +51,7 @@ LABELS = {
 }
 # D65: at L1/L2 these conditions count a value as met when it is sourced OR generated (labelled `generated`, see gen_fill.py:
 # `generated: true` on the person, a rating source starting `generated`); at L3 only sourced values count.
-GEN_KEYS = ("G1.men11", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings")
+GEN_KEYS = ("G1.men11", "G2.sourced", "G2.placeholder", "G2.births", "G2.ratings", "G2.positions")
 GEN_LEVELS = ("L1", "L2")
 ECONOMY_NAMES = {0: "inherit", 1: "sourced"}
 
@@ -188,6 +188,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
                                    and gen_fill.birth_for(p, season) is None) + (n - len(known)), n),
         "G2.births": _pct(sum(1 for p in known if exact_birth(p) or gen_fill.birth_for(p, season)), n),
         "G2.ratings": _pct(sum(1 for m in uniq if m in rated or m in people), n),
+        "G2.positions": _pct(sum(1 for m in uniq if m in pos_rows or m in people), n),
     }
     placeholders = sum(1 for p in known if is_placeholder(p)) + (n - len(known))
     return {

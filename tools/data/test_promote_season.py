@@ -184,3 +184,18 @@ def test_generated_fill_labels_births_ratings_and_tops_up_to_11_never_overwritin
     again = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, tmp_path / "out2")
     assert json.loads((tmp_path / "out2" / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8")) == [sq]
     assert again.generated == res.generated
+
+
+def test_generated_positions_fill_the_2_3_5_and_keep_sourced_ones(tmp_path):
+    stg = season_staging(tmp_path)
+    put(stg, "seasons/1889-90/squads.json", [{"club": "tiny-town", "players": ["tiny-man-1865"], "positions": {
+        "tiny-man-1865": {"position": "half-back", "source": "wp-player"}}}])
+    out = tmp_path / "out"
+    res = pseason.promote_season("1889-90", stg, validate.DEFAULT_ROOT, out)
+    assert res.errors == [] and res.generated["positions"] == 10
+    sq = json.loads((out / "core" / "seasons" / "1889-90" / "squads.json").read_text(encoding="utf-8"))[0]
+    pos = sq["positions"]
+    assert pos["tiny-man-u"] == {"position": "half-back", "source": "wp-player"}  # sourced kept
+    kinds = [v["position"] for v in pos.values()]
+    assert len(pos) == 11 and kinds.count("goalkeeper") == 1 and kinds.count("full-back") == 2
+    assert all(v["source"] == "placeholder" for k, v in pos.items() if k != "tiny-man-u")

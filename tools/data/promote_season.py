@@ -53,7 +53,7 @@ class Result:
         self.files: list[str] = []
         self.blockers: list[str] = []
         self.numbered = 0
-        self.generated = {"births": 0, "men": 0, "ratings": 0}
+        self.generated = {"births": 0, "men": 0, "ratings": 0, "positions": 0}
         self.errors: list[str] = []
         self.warnings: list[str] = []
 
@@ -328,6 +328,18 @@ def _generate(core: Path, season: str, added: set, res: Result) -> None:
             by_id[pid] = rec
             sq.setdefault("players", []).append(pid)
             res.generated["men"] += 1
+        # positions: the squad's needs first (2-3-5 via fill_squad.shortest_slot); a sourced position is never overwritten
+        positions = sq.setdefault("positions", {})
+        count = {slot: 0 for slot in fill_squad.ORDER}
+        for pid, spec in positions.items():
+            if spec.get("position") in count:
+                count[spec["position"]] += 1
+        for pid in sq.get("players") or []:
+            if pid not in positions:
+                slot = fill_squad.shortest_slot(count)
+                count[slot] += 1
+                positions[pid] = {"position": slot, "source": gen_fill.POSITION_SOURCE}
+                res.generated["positions"] += 1
         ratings = sq.setdefault("ratings", {})
         for pid in sq.get("players") or []:
             if pid not in ratings:
@@ -342,7 +354,7 @@ def render(season: str, res: Result, out: Path) -> list[str]:
              f"  season files copied: {', '.join(res.files) or 'none'}",
              "  records added from staging: " + ", ".join(f"{len(v)} {k}" for k, v in res.added.items()),
              f"  placeholder person ids renamed: {len(res.renamed)}; era events applied: {', '.join(res.era_events) or 'none'}",
-             f"  generated (D65): {res.generated['births']} births, {res.generated['men']} men, {res.generated['ratings']} ratings",
+             f"  generated (D65): {res.generated['births']} births, {res.generated['men']} men, {res.generated['ratings']} ratings, {res.generated['positions']} positions",
              f"  runtime numbers assigned on the copy: {res.numbered}"]
     lines += [f"BLOCKER {b}" for b in res.blockers]
     lines += [f"ERROR   {e}" for e in res.errors]
