@@ -23,3 +23,9 @@ Not conflicts: Joe Schofield (Wikipedia 1 Jan 1871) and Sam Donnelly (1 Jan 1874
 ## Left listed (Wikipedia prints month-year only, staged agrees, no day found)
 Thornber 1866-06, Lewis Campbell 1864-04, Ted Evans 1868-04, Jimmy Robertson 1868-07, Davy Christie 1867-01, Alf Underwood 1869-04, Charlie Henderson (Grimsby) 1870-04, Jos Randles 1865-06, John Nash 1867-12, Meshach Dean 1870-03, Billy Heames 1869-07, Charlie Howlett 1864-09, Teddy Jolley 1871-06, Dick Danks 1865-03, Mick Richardson 1872-12, Pat Finnerhan 1872-03, Jock Fleming 1864-09, David Skea 1871-02.
 The rest print the year only or have no article.
+
+## Fold (R-729, 2026-12-04)
+- `incoming/R-729/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_births_R-729.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

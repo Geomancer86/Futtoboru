@@ -1303,3 +1303,4 @@
 - 2026-12-04 · MERGE (research) · R-723 · 142 pilot positions; G2 positions 23 → 37.8% (1892-93), 19.5 → 34% (1893-94) (validate 0 errors); branch deleted (D49). CLAIM R-724, R-725, R-726.
 - 2026-12-04 · MERGE (research) · R-724 + R-725 + R-726 @ d7ea3768 · 1919-20 1 short, 1925-26 14; 4 conflicts settled; 32 people merged, positions 41%; 14 rows from a bot-checked site dropped (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-727..R-729.
 - 2026-12-04 · MERGE (research) · R-727 @ e63b01ab · 27 evidence rows; ratings 1892-93 153, 1893-94 178 (validate 0 errors); branch deleted (D49). Lanes raised to 5 (producer). CLAIM R-730..R-732.
+- 2026-12-04 · MERGE (research) · R-729 · 0 births, 8 conflicts listed (free sources exhausted for pilot exact births); branch deleted (D49). CLAIM R-733.
