@@ -213923,5 +213923,394 @@
     ],
     "notes": "R-722: Wikidata Q6226245: P54 statement holds Bootle F.C., label exactly \"John Clarkin\", one birth value at day precision; ages 15-45 in every season the id appears",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-ramsay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)",
+      "https://www.mufcinfo.com/"
+    ],
+    "notes": "R-725: Wikipedia \"Bob Ramsay (footballer)\" (Daniel Robertson Ramsay, 1864 - before 1945) prints Northwich Victoria 1892-93 and Burslem Port Vale 1893-94; year only (cites mufcinfo and Joyce Football League Players Records)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dave-riddoch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Riddoch"
+    ],
+    "notes": "R-725: Wikipedia \"Dave Riddoch\" (David Riddoch, 1864 - September 1926) prints Grimsby Town 1887-95; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865",
+    "field": "born",
+    "old": "1867-10",
+    "new": "1867-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell",
+      "https://www.lfchistory.net/Players/Player/Profile/675"
+    ],
+    "notes": "R-725: two printed sources agree on 12 Oct 1867 (Wikipedia lead; LFC History profile, Sheffield United 1890-98), refining the staged 1867-10; Wikipedia infobox 25 Oct 1867 and Spartacus/footballmakeshistory 1869 differ (R-471 rule: agreement of two). Same man as rab-howell-1869",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1869",
+    "field": "born",
+    "old": "1869-10-12",
+    "new": "1867-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell",
+      "https://www.lfchistory.net/Players/Player/Profile/675"
+    ],
+    "notes": "R-725: staged 1869-10-12 (Wikidata) against 12 Oct 1867 printed by Wikipedia lead and LFC History profile (two sources agree, Sheffield United 1890-98); same man as rab-howell-1865",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-chatt-1869",
+    "field": "born",
+    "old": "1869-10-18",
+    "new": "1870-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Chatt",
+      "https://spartacus-educational.com/ASTONchatt.htm"
+    ],
+    "notes": "R-725: staged 1869-10-18 against August 1870 printed by Wikipedia lead (cites civil birth index) and Spartacus Educational (Barnard Castle, Aston Villa from Aug 1893); month precision; same man as bob-chatt-1865 (1870-08)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-gordon-1863",
+    "field": "born",
+    "old": "1863-01-01",
+    "new": "1861-04-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Gordon_(footballer,_born_1863)",
+      "https://leicestershirefootballarchive.com/?p=7931"
+    ],
+    "notes": "R-725: staged 1863-01-01 is a Wikidata year fill; Wikipedia infobox 28 Apr 1861 (Bridge of Weir) and Leicestershire Football Archive 1861 (Preston 1884-94) agree with core jack-gordon-1861 1861-04-28; same man",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "reggie-cooper-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-02-03",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=COOPERRE"
+    ],
+    "notes": "R-724: TownEnders Swindon Town profile prints \"Reggie COOPER\" (Reginald), born 3 Feb 1899; Swindon 1922-29 covers 1925-26 and every staged season; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "reggie-cooper-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=COOPERRE"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertie-davies-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-03-01",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=DAVIESBE"
+    ],
+    "notes": "R-724: TownEnders profile \"Bertie DAVIES\" (Albert Stanley Davies), born 1 Mar 1894; Swindon 1912-27 incl. 1919-20, 1925-26; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertie-davies-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=DAVIESBE"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertie-denyer-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-04-14",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=DENYERBE"
+    ],
+    "notes": "R-724: TownEnders profile \"Bertie DENYER\" (Albert Edward Curley Denyer), born 14 Apr 1893; Swindon 1914-30 incl. 1919-20, 1925-26; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertie-denyer-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=DENYERBE"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-johnson-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1897-05-28",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=JOHNSONJ"
+    ],
+    "notes": "R-724: TownEnders profile \"Jack JOHNSON\" (John Henry Johnson), born 28 May 1897; Swindon 1921-27 covers every staged season; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-johnson-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=JOHNSONJ"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dave-rogers-swindon-town-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-02-03",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=ROGERSDA"
+    ],
+    "notes": "R-724: TownEnders profile \"Dave ROGERS\" (David Rogers), born 3 Feb 1892; Swindon 1913-26 incl. 1919-20, 1925-26; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dave-rogers-swindon-town-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://townenders.com/profile.php?person_code=ROGERSDA"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-ashurst-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-05-04",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: StatsCrew 1925-26 Notts County roster \"Bill Ashurst\" May 4 1894; NFT \"Ashurst, Bill\" 4 May 1894 (staged 1923-27); born as printed PM: national-football-teams.com source removed (bot check; a 429 was retried).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-ashurst-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified PM: national-football-teams.com source removed (bot check; a 429 was retried).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ralph-cornwell-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1901-09-07",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: StatsCrew 1925-26 Notts County roster \"Ralph Cornwell\" September 7 1901 (staged 1923-26); born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ralph-cornwell-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "chris-staniforth-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-09-26",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: StatsCrew 1925-26 Notts County roster \"Chris Staniforth\" September 26 1895 (staged 1925-28); born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "chris-staniforth-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-hilton-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1903-07-08",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: StatsCrew 1925-26 Notts County roster \"Fred Hilton\" July 8 1903 (staged 1925-28); born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-hilton-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-taylor-notts-county-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1907-12-12",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: StatsCrew 1925-26 Notts County roster \"George Taylor\" December 12 1907 (staged 1925-26 only; age 17-18); born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-taylor-notts-county-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1925"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harold-hill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1899-09-24",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1919"
+    ],
+    "notes": "R-724: StatsCrew 1919-20 Notts County roster \"Harold Hill\" September 24 1899; born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harold-hill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-NOTCO879/y-1919"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "noah-burton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1896-12-18",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-DERCO388/y-1919"
+    ],
+    "notes": "R-724: StatsCrew 1919-20 Derby County roster \"Noah Burton\" December 18 1896 (staged 1919-21); born as printed",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "noah-burton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-DERCO388/y-1919"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-wilson-sheffield-wednesday-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-01-14",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-SHEWE286/y-1919"
+    ],
+    "notes": "R-724: StatsCrew 1919-20 The Wednesday roster \"George Wilson\" January 14 1892; NFT 1919/20 \"George Wilson\" 14 Jan 1892; born as printed PM: national-football-teams.com source removed (bot check; a 429 was retried).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-wilson-sheffield-wednesday-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://statscrew.com/worldfootball/roster/t-SHEWE286/y-1919"
+    ],
+    "notes": "R-724: birth now sourced, placeholder -> unverified PM: national-football-teams.com source removed (bot check; a 429 was retried).",
+    "applied": true
   }
 ]

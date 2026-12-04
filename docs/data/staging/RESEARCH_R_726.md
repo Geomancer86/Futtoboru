@@ -26,3 +26,10 @@ Osborne (Notts County): archie-osborne-1869 <- 1868. Bruce (Notts County): danie
 
 ## Dead / not used
 Wikipedia Joe Cullen (404), Johnny_McMillan_(footballer) (404, the Johnny_McMillan page worked), 1893-94 Burnley season page (404), List_of_Everton_F.C._players_(25-99) (404).
+
+## Fold (R-726, 2026-12-04)
+- `incoming/R-726/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 42 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/evidence_R-726.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_R-726.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

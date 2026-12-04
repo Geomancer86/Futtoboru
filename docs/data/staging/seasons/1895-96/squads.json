@@ -256,7 +256,6 @@
       "walter-cowan-1865",
       "donald-gow-1868",
       "harry-johnston-1865",
-      "john-campbell-1865-3",
       "jimmy-hartley-1876"
     ],
     "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189604181.html R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-hartley-1876: infobox: Dumbarton 1894-95, Sunderland 1895-96",
@@ -429,7 +428,6 @@
       "fred-spiksley-1870",
       "archie-brash-1873",
       "bill-gooing-1874",
-      "alec-brady-1865-3",
       "bob-ferrier-1874",
       "lawrence-bell-1875",
       "albert-mumford-1865"
@@ -695,7 +693,7 @@
       "joe-cassidy-1872",
       "walter-cartwright-1865",
       "john-clarkin-1865-2",
-      "bob-donaldson-1865",
+      "bob-donaldson-1868",
       "jimmy-collinson-1865",
       "john-dow-1865",
       "william-kennedy-1865-2",
@@ -704,7 +702,6 @@
       "dick-smith-1865",
       "robert-stephenson-1865",
       "james-vance-1865",
-      "bob-donaldson-1868",
       "fred-erentz-1865"
     ],
     "notes": "R-60: the 13 goalscorers named in the season page's match tables (no squad table; secretary A. H. Albut; Second Division 6th on 33 points): not a full squad. Reused ids: joe-cassidy-1872, john-clarkin-1865-2, bob-donaldson-1865, john-dow-1865, james-mcnaught-1870, dick-smith-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Newton_Heath_F.C._season R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
@@ -725,7 +722,6 @@
       "harry-wood-1868",
       "david-black-1865-2",
       "william-rose-1861",
-      "harry-wood-1865",
       "ted-pheasant-1877",
       "walter-bunch-1865"
     ],
@@ -748,7 +744,7 @@
       "jack-barrett-1874",
       "tom-cain-1874",
       "walter-cox-1865-3",
-      "jimmy-dale-1869",
+      "jimmy-dale-1865",
       "jack-farrell-1865-2",
       "david-hamer-southampton-1865",
       "john-hodgkinson-1871",
@@ -902,7 +898,7 @@
       "jimmy-hill-1865",
       "david-haddow-1869",
       "charlie-mceleny-1873",
-      "archie-livingstone-1872-2",
+      "archie-livingstone-1872",
       "walter-place-1865",
       "jerry-reynolds-1867",
       "jimmy-davidson-1873",
@@ -989,7 +985,7 @@
     "players": [
       "tommy-mccairns-1873",
       "harry-fletcher-1865",
-      "jimmy-whitehouse-1865-2",
+      "james-whitehouse-1865",
       "billy-lindsay-1865",
       "stuart-munn-1865"
     ],
@@ -1087,7 +1083,7 @@
     "club": "royal-arsenal",
     "players": [
       "caesar-jenkyns-1866",
-      "gavin-crawford-1867",
+      "gavin-crawford-1865",
       "joe-powell-1870",
       "charles-ambler-1868",
       "charlie-hare-1865-2",
@@ -1118,7 +1114,7 @@
       "jimmy-yates-1865-2",
       "george-waller-1864",
       "william-ross-1874",
-      "rab-howell-1869",
+      "rab-howell-1865",
       "alf-spouncer-1877",
       "frank-gamble-1871",
       "arthur-watson-1865",

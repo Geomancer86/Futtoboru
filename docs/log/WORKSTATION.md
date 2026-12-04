@@ -1301,3 +1301,4 @@
 - 2026-12-04 · MERGE (research) · R-717 @ ddb009af + R-719 @ bd6f8f25 · 14 new men, 8 page-tied merges; gate 1919-20 3 short, 1925-26 18 (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-721, R-722.
 - 2026-12-04 · MERGE (research) · R-720 + R-721 @ aed1884a + R-722 @ 1da24e26 · towns 100% all start seasons; 11 short-form births (1925-26 16 short); 6 pilot births (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-723 pilot positions.
 - 2026-12-04 · MERGE (research) · R-723 · 142 pilot positions; G2 positions 23 → 37.8% (1892-93), 19.5 → 34% (1893-94) (validate 0 errors); branch deleted (D49). CLAIM R-724, R-725, R-726.
+- 2026-12-04 · MERGE (research) · R-724 + R-725 + R-726 @ d7ea3768 · 1919-20 1 short, 1925-26 14; 4 conflicts settled; 32 people merged, positions 41%; 14 rows from a bot-checked site dropped (validate 0 errors, age check 0); branches deleted (D49). CLAIM R-727..R-729.

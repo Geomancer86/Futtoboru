@@ -10,3 +10,10 @@ Method (a): staged placeholder of the exact printed name at that club gets the p
 
 Not written: Swindon Ted Nash (page prints Teddy only); Notts Len Barry (sites print Leonard only); Clapton Jack Townrow (site prints John); Watford Bert Smith (NFT 1896-01-04 vs staged 1890-01-04: conflict); BPA Billy Matthews (NFT 14 Apr 1897 vs staged Liverpool man 16 Apr 1897); New Brighton Jimmy Dunne (staged `jimmy-dunne-1905` has year only, not tied); Notts Arthur Davis (no birth printed).
 Note: `george-streets-1865` birth comes from the StatsCrew 1925-26 roster (same exact name, same club, one staged Streets, Notts 1919-20). `jimmy-bagshaw-1865` (Notts) and `james-bagshaw-1885` (Derby) are likely one man, not merged.
+
+## Fold (R-724, 2026-12-04)
+- `incoming/R-724/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 0 new, 0 identical, 0 differing, 3 squads unioned
+- No conflicts.
