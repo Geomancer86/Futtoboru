@@ -44,3 +44,12 @@ No crowds for league rows (footballsite prints none); crowds only for the two fi
 1. Remaining dates from stevesfootballstats.uk or club pages once found.
 2. Qualifying rounds and proper-round crowds for 1905-1912.
 3. Check Gainsborough 1910 re-election and Stockport/Blackpool 1909 against a second free source.
+
+## Fold (R-537, 2026-12-04)
+- `incoming/R-537/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1140,3 +1140,4 @@
 - 2026-12-04 · MERGE (research) · R-533 @ c15c5de5 · Pack C 1905-06 foundation, pack_ready → 1914-15 (validate 0 errors, validate.py 0, pytest 281); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-535 @ 5349506c · Pack C 1906-08 foundation (validate 0 errors, validate.py 0, pytest data subset green); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-536 @ 865a89ad · 1905-06 births + 21 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-537 1908-10, R-538 1910-12, R-539 1906-08 squads.
+- 2026-12-04 · MERGE (research) · R-537 @ 580cc8bf · Pack C 1908-10 foundation (validate 0 errors, validate.py 0, pytest subset 62); branch deleted (D49). CLAIM R-540 1912-14.
