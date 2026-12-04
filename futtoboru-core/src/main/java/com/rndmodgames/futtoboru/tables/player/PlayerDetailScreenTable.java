@@ -287,6 +287,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.row();
         addMakeupRows(infoTable);
         addWordRows(infoTable);
+        addIndividualWorkRow(infoTable);
 
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
@@ -544,6 +545,26 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(known ? new VisLabel(LanguageModLoader.getValue(
                 com.rndmodgames.futtoboru.engine.discipline.Temperament.wordKey(currentPlayer)))
                 : Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
+        infoTable.row();
+    }
+
+    /** TR-IND: a refused request for individual work, shown once after Set. */
+    private final String[] individualRefused = new String[1];
+
+    /** TR-IND: one of the player's own men: his individual work (and Stop), or a kind and a length to Set. */
+    private void addIndividualWorkRow(VisTable infoTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || currentPlayer.getId() == null || squadOf(currentPlayer) != mine
+                || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, mine)) {
+            return;
+        }
+        final Player man = currentPlayer;
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("training_ind_title"))).left().top()
+                .width(UiTheme.size("col.label"));
+        infoTable.add(com.rndmodgames.futtoboru.tables.club.IndividualWorkPanel.editor(save, mine, man,
+                com.rndmodgames.futtoboru.engine.training.TrainingRules.of(futtoboru.getSession().database()),
+                individualRefused, () -> updateDynamicComponents(man))).left();
         infoTable.row();
     }
 

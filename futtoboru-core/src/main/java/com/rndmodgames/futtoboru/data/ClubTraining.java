@@ -233,6 +233,52 @@ public class ClubTraining implements Serializable {
         this.weekGridStart = grid != null ? weekStart : null;
     }
 
+    /** TR-IND: the men on individual work (optional: null when none, an older save reads none). */
+    private List<IndividualWork> individual;
+
+    /** @return TR-IND: the men on individual work (a live list; never null) */
+    public List<IndividualWork> getIndividual() {
+        return individual != null ? individual : java.util.Collections.emptyList();
+    }
+
+    /** @return TR-IND: the man's individual work, or null */
+    public IndividualWork workOf(Long playerId) {
+        if (individual != null && playerId != null) {
+            for (IndividualWork w : individual) {
+                if (playerId.equals(w.getPlayer())) {
+                    return w;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** TR-IND: sets (replaces) a man's individual work; null work stops his. */
+    public void putWork(Long playerId, IndividualWork work) {
+        if (individual != null) {
+            individual.removeIf(w -> playerId != null && playerId.equals(w.getPlayer()));
+        }
+        if (work != null) {
+            if (individual == null) {
+                individual = new ArrayList<>();
+            }
+            individual.add(work);
+        }
+        if (individual != null && individual.isEmpty()) {
+            individual = null;
+        }
+    }
+
+    /** TR-IND: drops every work the test rejects. */
+    public void dropWork(java.util.function.Predicate<IndividualWork> drop) {
+        if (individual != null) {
+            individual.removeIf(drop);
+            if (individual.isEmpty()) {
+                individual = null;
+            }
+        }
+    }
+
     /** @return pence spent on training since the game began */
     public long getSpentPence() {
         return spentPence != null ? spentPence : 0L;
