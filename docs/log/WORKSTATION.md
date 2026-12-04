@@ -1132,3 +1132,4 @@
 - 2026-12-04 · CLAIM · TRAVEL-01 · D60 P5: travel plans for away matches (train/brake, same day/overnight; cost vs freshness; AI policy)
 - 2026-12-04 · CLAIM · UX-01 · D60 P4: forward navigation + breadcrumb over NavigationHistory
 - 2026-12-04 · MERGE · TAC-14 @ 4b156e94f · danger-man book trigger; captain's-book switches counted in ledger + familiarity Branch deleted (D49).
+- 2026-12-04 · MERGE · ENG-SIDE @ 8da62780a · fatigue/rust, drink/illness form and constitution knock reach ECS; settled = bit-identical; 1888-89 contract 4.43 g/g Branch deleted (D49).
