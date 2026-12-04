@@ -269,7 +269,8 @@ SPECS = {
                "generated": ("bool", False)},
     "season": {"id": ("str", True), "name": ("str", True), "description": ("str", False),
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
-               "editions": ("list:edition", True), "calendar": ("obj:calendar", False)},
+               "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
+               "countryCalendars": ("list:calendar", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
@@ -294,9 +295,10 @@ SPECS = {
     # A date rule is a month-day and a weekday: the first such weekday on or after it, or the last on or before it;
     # months from July on fall in the season's first year, January to June in the next.
     "calendar": {"league": ("obj:calendar_league", False), "cups": ("list:calendar_cup", False),
-                 "notes": ("str", False)},
+                 "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
+                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
-                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False),
+                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
     "calendar_cup": {"competition": ("ref:competition", True), "opens": ("obj:day_rule", True),
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),

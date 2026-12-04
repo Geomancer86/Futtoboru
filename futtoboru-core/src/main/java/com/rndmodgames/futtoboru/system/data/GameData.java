@@ -294,7 +294,8 @@ public class GameData {
                 // PREP-FILL (Q-1 A): a generated filler man (tools/data/fill_squad.py), always a placeholder
                 "generated", "bool");
         spec("season", "id", "str!", "name", "str!", "description", "str", "start", "datetime!", "sources", "strs!",
-                "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar");
+                "countries", "refs:country!", "editions", "list:edition!", "calendar", "obj:calendar",
+                "countryCalendars", "list:calendar");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");
@@ -311,9 +312,10 @@ public class GameData {
                 "source", "str!");
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
         // (engine/cup/NeutralVenues); a date rule needs exactly one anchor (checkRules), as in validate.py
-        spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str");
+        spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str",
+                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday");
         spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
-                "noMatchOn", "monthdays", "sources", "strs!", "notes", "str");
+                "noMatchOn", "monthdays", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",
                 "properFrom", "monthday!", "daysBetweenRounds", "int!", "earlyRoundsOn", "enum:weekday",

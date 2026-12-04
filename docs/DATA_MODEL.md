@@ -311,6 +311,12 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
   `association` (the FA keeps it: 1888-89), `shared` (equal halves), `home` (the club drawn at home). The match
   stores the ground id as `Match.venue` (saved; empty = the home club's ground).
+- **Other countries (MC-03):** `season.json` may add `countryCalendars`: a list of `calendar` blocks, each with
+  `country` (id); a country with none follows `calendar`. Extra fields: `inverted` (calendar-year season, every month
+  in the start year, label `1891` not `1891-92`), `seasonTurns` (MM-DD, month a date starts the next season, default
+  04; January when inverted), `rollover` (MM-DD, the world rollover day, default 05-01; next calendar year when
+  inverted), `league.founding` (MM-DD, the league's founding day when its authority is not founded that year,
+  default 04-17). `SeasonCalendar.forSeason(year, country)`, `startYearOf(date, country)`, `label()`, `rolloverDay()`.
 - Errors (both validators): an unknown field or weekday, a bad month-day, a rule with no or two anchors, two
   calendars for one cup, a round listed twice, a round with no ground, an unknown ground or competition.
 

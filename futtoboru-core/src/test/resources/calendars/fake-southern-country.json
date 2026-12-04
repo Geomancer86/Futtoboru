@@ -1,0 +1,21 @@
+{
+  "country": "fakeland",
+  "inverted": true,
+  "rollover": "01-15",
+  "league": {
+    "opens": {"onOrAfter": "03-01", "weekday": "sunday", "confidence": "placeholder"},
+    "closes": {"onOrBefore": "11-30", "weekday": "sunday", "confidence": "placeholder"},
+    "midweek": "thursday",
+    "noMatchOn": ["12-25"],
+    "founding": "02-10",
+    "sources": []
+  },
+  "cups": [
+    {"competition": "fake-cup",
+     "opens": {"onOrAfter": "04-01", "weekday": "sunday", "confidence": "placeholder"},
+     "firstDraw": {"onOrAfter": "05-01", "weekday": "monday", "confidence": "placeholder"},
+     "laterDraws": "open-draw",
+     "final": {"onOrBefore": "10-31", "weekday": "sunday", "confidence": "placeholder"},
+     "properFrom": "08-01", "daysBetweenRounds": 14, "sources": []}
+  ]
+}

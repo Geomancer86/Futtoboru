@@ -86,6 +86,7 @@ public class DatabaseLoader {
     private HashMap<String, Profession> professionsByDataId = new HashMap<>();
     private HashMap<String, Competition> competitionsByDataId = new HashMap<>();
     private HashMap<String, Authority> authoritiesByDataId = new HashMap<>();
+    private HashMap<String, String> competitionAuthorities = new HashMap<>(); // MC-03: competition data id -> authority id
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
@@ -393,6 +394,7 @@ public class DatabaseLoader {
         seasons = new ArrayList<>();
         authorities = new ArrayList<>();
         authoritiesByDataId = new HashMap<>();
+        competitionAuthorities = new HashMap<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
         countries = new ArrayList<>();
@@ -528,6 +530,22 @@ public class DatabaseLoader {
         }
     }
 
+    private Country countriesById(Long id) {
+        for (Country c : countriesByDataId.values()) {
+            if (c.getId().equals(id)) {
+                return c;
+            }
+        }
+        return null;
+    }
+
+    /** MC-03: when the authority of a competition (competitions.json `authority`) was founded, or null. */
+    private LocalDateTime authorityFounded(Competition competition) {
+        String authorityId = competitionAuthorities.get(competition.getDataId());
+        Authority authority = authorityId == null ? null : authoritiesByDataId.get(authorityId);
+        return authority != null ? authority.getFoundingDate() : null;
+    }
+
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */
     public Authority getAuthorityByDataId(String dataId) {
         return dataId == null ? null : authoritiesByDataId.get(dataId);
@@ -605,6 +623,7 @@ public class DatabaseLoader {
             competition.setFullname(r.str("longName", r.str("name")));
             competition.setUrlSource(r.first("sources"));
             competition.setCompetitionType(r.str("type"));
+            competitionAuthorities.put(competition.getDataId(), r.str("authority", null)); // MC-03
             if (r.ref("country") != null) {
                 competition.setCountryId(countriesByDataId.get(r.ref("country")).getId()); // MC-01
             }
@@ -638,6 +657,8 @@ public class DatabaseLoader {
      */
     private void loadCalendars(GameData data) {
         Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules> calendars = new HashMap<>();
+        Map<String, Map<Integer, com.rndmodgames.futtoboru.engine.temporal.CalendarRules>> countryCalendars =
+                new HashMap<>();
         Map<String, java.util.NavigableMap<Integer, com.rndmodgames.futtoboru.engine.cup.NeutralVenues.Rules>> neutral =
                 new HashMap<>();
         for (DataRecord r : data.all(GameData.SEASON)) {
@@ -647,6 +668,21 @@ public class DatabaseLoader {
                 calendars.put(startYear, com.rndmodgames.futtoboru.engine.temporal.CalendarRules.read(r.raw("calendar"),
                         i -> first(r.refs("calendar.cups[" + i + "].competition"))));
             }
+            // MC-03 (D58 rail 3): the calendars of other countries, keyed by the country's own season year
+            com.badlogic.gdx.utils.JsonValue own = r.raw("countryCalendars");
+            int n = 0;
+            for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
+                String country = first(r.refs("countryCalendars[" + n + "].country"));
+                if (country == null) {
+                    continue; // unknown country (reported by GameData)
+                }
+                final int at = n;
+                com.rndmodgames.futtoboru.engine.temporal.CalendarRules rules =
+                        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.read(c,
+                                i -> first(r.refs("countryCalendars[" + at + "].cups[" + i + "].competition")));
+                countryCalendars.computeIfAbsent(country, k -> new HashMap<>())
+                        .put(rules.seasonOf(LocalDateTime.parse(r.str("start")).toLocalDate()), rules);
+            }
             for (DataRecord e : r.children()) {
                 if (e.raw("neutralVenues") != null && e.ref("competition") != null) {
                     neutral.computeIfAbsent(e.ref("competition"), k -> new java.util.TreeMap<>()).put(startYear,
@@ -655,7 +691,7 @@ public class DatabaseLoader {
                 }
             }
         }
-        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars);
+        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
     }
@@ -784,7 +820,7 @@ public class DatabaseLoader {
             }
 
             // Season scripts (league and cup creation) from the editions
-            ScriptsLoader.load(season, editions);
+            ScriptsLoader.load(season, editions, id -> countriesById(id), c -> authorityFounded(c));
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + seasons.size() + " SEASONS");
     }
