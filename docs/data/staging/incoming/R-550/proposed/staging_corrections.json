@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "club",
+    "id": "oswestry-united",
+    "field": "notes",
+    "old": "R-105: Shropshire border club: Welsh Cup winners 1900-01 (1-0 v Druids) and 1906-07 (2-0 v Whitchurch). Table-only record.",
+    "new": "R-105: Shropshire border club: Welsh Cup winners 1900-01 (1-0 v Druids) and 1906-07 (2-0 v Whitchurch). Table-only record. | R-550: Wikipedia Oswestry United F.C.: formed September 1893 at Victoria Road, Oswestry, after the demise of Oswestry F.C. (1891); Welsh Cup winners 1906-07; lost five players to enlistment in September 1914 and could not raise a team in March 1915 (dissolved March 1915); 'the new Oswestry Town club replaced United ... in 1920' (Wikipedia Oswestry Town F.C.: founded 1920). So no club called Oswestry Town existed in 1912-13: the R-547 reading of the two 1912-13 round-three rows printed 'Oswestry Town' as Oswestry United is kept (era only; neither page equates the names, unsure).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_United_F.C.",
+      "https://en.wikipedia.org/wiki/Oswestry_Town_F.C."
+    ],
+    "notes": "R-550: notes extended; old copied by script"
+  },
+  {
+    "kind": "club",
+    "id": "oswestry-united",
+    "field": "founded",
+    "old": null,
+    "new": 1893,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_United_F.C."
+    ],
+    "notes": "R-550: formed September 1893 (Wikipedia Oswestry United F.C.)"
+  },
+  {
+    "kind": "club",
+    "id": "holywell",
+    "field": "notes",
+    "old": "Welsh Cup: lost 4-2 to Ruthin in round one 1888-89; lost 3-2 to Mold in round one 1890-91. Table-only record.",
+    "new": "Welsh Cup: lost 4-2 to Ruthin in round one 1888-89; lost 3-2 to Mold in round one 1890-91. Table-only record. | R-550: Wikipedia Holywell Town F.C.: founded 25 September 1880; 'renamed during the middle of the 1900s' Holywell United (no year printed, so no nameHistory), North Wales Coast League and Amateur Cup winners 1913-14 as Holywell United; also called Holywell Victoria in the 1900s Flintshire and Chester & District League period. The 1913-14 Welsh Cup row printed 'Holywell United' is this club (CSV id changed from holywell-united).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holywell_Town_F.C."
+    ],
+    "notes": "R-550: notes extended; old copied by script"
+  },
+  {
+    "kind": "club",
+    "id": "llanberis",
+    "field": "notes",
+    "old": "R-38: founded 1890 (the page names Dr Robert Herbert Mills-Roberts, ex-Preston and Wales goalkeeper, among its founders); plays at Ffordd Padarn today (no period ground source). Mills-Roberts was capped from Llanberis v England on 5 Mar 1892.",
+    "new": "R-38: founded 1890 (the page names Dr Robert Herbert Mills-Roberts, ex-Preston and Wales goalkeeper, among its founders); plays at Ffordd Padarn today (no period ground source). Mills-Roberts was capped from Llanberis v England on 5 Mar 1892. | R-550: Wikipedia Llanberis F.C.: 'known as Llanberis United from the early 1900s until 1920' (no year printed, so no nameHistory). The 1911-12 and 1912-13 Welsh Cup rows printed 'Llanberis United' are this club (CSV id changed from llanberis-united).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanberis_F.C."
+    ],
+    "notes": "R-550: notes extended; old copied by script"
+  },
+  {
+    "kind": "club",
+    "id": "connahs-quay-shotton",
+    "field": "notes",
+    "old": "R-105: Flintshire club: Welsh Cup finalist 1907-08 (lost 3-1 to Chester) and 1910-11 (lost 6-0 to Wrexham). Table-only record.",
+    "new": "R-105: Flintshire club: Welsh Cup finalist 1907-08 (lost 3-1 to Chester) and 1910-11 (lost 6-0 to Wrexham). Table-only record. | R-550: the 1907-08 to 1913-14 Welsh Cup rows printed \"Connah's Quay & Shotton\" (25 rows) carry this id (CSV id changed from connahs-quay-and-shotton): same printed name, and this record already holds the 1907-08 and 1910-11 final events. No page ties the later rows beyond the name.",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ],
+    "notes": "R-550: notes extended; old copied by script"
+  }
+]

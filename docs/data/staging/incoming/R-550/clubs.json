@@ -1,0 +1,839 @@
+[
+  {
+    "id": "7th-royal-welsh-fusiliers-newtown",
+    "name": "7th Royal Welsh Fusiliers (Newtown)",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: 7th Royal Welsh Fusiliers (Newtown), as printed in the CSV sources (rows: welshcup 1910-11 (6); welshcup 1911-12 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Newtown (as printed in the name) (town from the name). confidence placeholder."
+  },
+  {
+    "id": "aberdare-town",
+    "name": "Aberdare Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Aberdare Town, as printed in the CSV sources (rows: welshcup 1908-09 (4)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Aberdare (town from the name). confidence placeholder."
+  },
+  {
+    "id": "abergavenny",
+    "name": "Abergavenny",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html"
+    ],
+    "notes": "R-550: Abergavenny, as printed in the CSV sources (rows: welshcup 1906-07 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Abergavenny (town from the name). confidence placeholder."
+  },
+  {
+    "id": "all-saints-ym-newport",
+    "name": "All Saints YM (Newport)",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: All Saints YM (Newport), as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Newport (town from the name). confidence placeholder."
+  },
+  {
+    "id": "aston-hall",
+    "name": "Aston Hall",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Aston Hall, as printed in the CSV sources (rows: welshcup 1908-09 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "bagillt",
+    "name": "Bagillt",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Bagillt, as printed in the CSV sources (rows: welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Bagillt (town from the name). confidence placeholder."
+  },
+  {
+    "id": "bagillt-united",
+    "name": "Bagillt United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Bagillt United, as printed in the CSV sources (rows: welshcup 1911-12 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Bagillt (town from the name). confidence placeholder."
+  },
+  {
+    "id": "bala-press",
+    "name": "Bala Press",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Bala Press, as printed in the CSV sources (rows: welshcup 1913-14 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Bala (town from the name). confidence placeholder."
+  },
+  {
+    "id": "bargoed-town",
+    "name": "Bargoed Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Bargoed Town, as printed in the CSV sources (rows: welshcup 1913-14 (2); welshcup 1914-15 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Bargoed (town from the name). confidence placeholder."
+  },
+  {
+    "id": "barmouth",
+    "name": "Barmouth",
+    "country": "wales",
+    "founded": 1863,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barmouth_%26_Dyffryn_United_F.C.",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Barmouth, as printed in the CSV sources (rows: welshcup 1912-13 (1); welshcup 1914-15 (1)). Wikipedia Barmouth & Dyffryn United F.C.: the Barmouth club 'was founded in 1863'; before World War II Barmouth FC and Dyffryn FC were separate Cambrian Coast League clubs and merged after the war; Barmouth was one of six inaugural clubs of the Cambrian League (1896), 'a version of the club was re-formed in 1901', Barmouth Challenge Cup winners 1908-09; no Welsh Cup before 1915 printed. The 1912-13 to 1914-15 rows are by name, town and era. Confidence: unverified."
+  },
+  {
+    "id": "barry-dock-albion",
+    "name": "Barry Dock Albion",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Barry Dock Albion, as printed in the CSV sources (rows: welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Barry Dock (town from the name). confidence placeholder."
+  },
+  {
+    "id": "beaumaris",
+    "name": "Beaumaris",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Beaumaris, as printed in the CSV sources (rows: welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Beaumaris (town from the name). confidence placeholder."
+  },
+  {
+    "id": "brymbo-victoria",
+    "name": "Brymbo Victoria",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brymbo_Victoria_F.C.",
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Brymbo Victoria, as printed in the CSV sources (rows: welshcup 1907-08 (2); welshcup 1908-09 (1); welshcup 1909-10 (1); welshcup 1910-11 (3)). Wikipedia Brymbo Victoria F.C.: a Welsh club based in Brymbo, 'formed sometime around 1900' (infobox 'Appr. 1900'), active 1900-1911, inactive 1911-2017 and resurrected in 2017; no earlier name printed. The 1907-08 to 1910-11 rows fall in the 1900-1911 span. Not `brymbo-institute` (a steelworks-institute side of 1890-92; no page ties them). Confidence: unverified."
+  },
+  {
+    "id": "brynteg-white-stars",
+    "name": "Brynteg White Stars",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Brynteg White Stars, as printed in the CSV sources (rows: welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "buckley-engineers",
+    "name": "Buckley Engineers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Buckley Engineers, as printed in the CSV sources (rows: welshcup 1907-08 (3); welshcup 1908-09 (1); welshcup 1909-10 (4); welshcup 1910-11 (1); welshcup 1911-12 (6)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Buckley (town from the name). confidence placeholder."
+  },
+  {
+    "id": "buckley-rangers",
+    "name": "Buckley Rangers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Buckley Rangers, as printed in the CSV sources (rows: welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Buckley (town from the name). confidence placeholder."
+  },
+  {
+    "id": "burntwood-united",
+    "name": "Burntwood United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Burntwood United, as printed in the CSV sources (rows: welshcup 1908-09 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Burntwood (town from the name). confidence placeholder."
+  },
+  {
+    "id": "caerau",
+    "name": "Caerau",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Caerau, as printed in the CSV sources (rows: welshcup 1913-14 (1); welshcup 1914-15 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "cardiff-albions",
+    "name": "Cardiff Albions",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Cardiff Albions, as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Cardiff (town from the name). confidence placeholder."
+  },
+  {
+    "id": "cardiff-corinthians",
+    "name": "Cardiff Corinthians",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff_Corinthians_F.C.",
+      "https://www.rsssf.org/tablesw/wal1907.html",
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Cardiff Corinthians, as printed in the CSV sources (rows: welshcup 1906-07 (2); welshcup 1907-08 (1); welshcup 1909-10 (1); welshcup 1910-11 (1); welshcup 1911-12 (3); welshcup 1912-13 (3); welshcup 1913-14 (3)). Wikipedia Cardiff Corinthians F.C.: a club from Cardiff formed by players of the Alpha Cricket Club (the page gives 1897 in the infobox and 1898 in the text, so no founded year is staged); home ground the Riverside Ground in Radyr (today); won the Welsh Amateur Cup in 1914 (beat Holywell Town 1-0 at Newtown). The page does not mention the Welsh Cup, so the tie to the 1906-14 Welsh Cup rows is by name, town and era only. Confidence: unverified."
+  },
+  {
+    "id": "cardiff-riverside",
+    "name": "Cardiff Riverside",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ],
+    "notes": "R-550: Cardiff Riverside, as printed in the CSV sources (rows: welshcup 1907-08 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Cardiff (town from the name). confidence placeholder."
+  },
+  {
+    "id": "carnarvon-united",
+    "name": "Carnarvon United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Carnarvon United, as printed in the CSV sources (rows: welshcup 1909-10 (3); welshcup 1910-11 (3); welshcup 1911-12 (3); welshcup 1912-13 (3); welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Carnarvon (Caernarfon) (town from the name). confidence placeholder."
+  },
+  {
+    "id": "coedpoeth",
+    "name": "Coedpoeth",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coedpoeth_United_F.C.",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Coedpoeth, as printed in the CSV sources (rows: welshcup 1909-10 (3)). Wikipedia Coedpoeth United F.C. (history section on the village's earlier clubs): 'Coedpoeth United' is first mentioned in 1907 when it joined the Wrexham & District League, third in 1908-09, finalist in two cups in 1909, and withdrew from the league in 1910; 'the last record of any football teams in Coedpoeth prior to World War One'. The three 1909-10 Welsh Cup rows are the same season. Not today's club (reformed 1999). Printed 'Coedpoeth'. Confidence: unverified."
+  },
+  {
+    "id": "conway",
+    "name": "Conway",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Conway, as printed in the CSV sources (rows: welshcup 1909-10 (1); welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Conway (Conwy) (town from the name). confidence placeholder."
+  },
+  {
+    "id": "cross-keys-town",
+    "name": "Cross Keys Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Cross Keys Town, as printed in the CSV sources (rows: welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Cross Keys (town from the name). confidence placeholder."
+  },
+  {
+    "id": "cwm-parc",
+    "name": "Cwm Parc",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Cwm Parc, as printed in the CSV sources (rows: welshcup 1907-08 (2); welshcup 1908-09 (1); welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Cwm Parc (town from the name). confidence placeholder."
+  },
+  {
+    "id": "cwm-parc-and-treorchy-united",
+    "name": "Cwm Parc and Treorchy United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Cwm Parc and Treorchy United, as printed in the CSV sources (rows: welshcup 1909-10 (5)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Cwm Parc and Treorchy (town from the name). confidence placeholder."
+  },
+  {
+    "id": "denbigh-town",
+    "name": "Denbigh Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html",
+      "https://en.wikipedia.org/wiki/Denbigh_Town_F.C."
+    ],
+    "notes": "R-550: Denbigh Town, as printed in the CSV sources (rows: welshcup 1908-09 (1); welshcup 1909-10 (1); welshcup 1912-13 (1); welshcup 1913-14 (3); welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Denbigh (town from the name). confidence placeholder. Wikipedia Denbigh Town F.C. prints Denbigh Town names only for 1921 and from 1932 (and 'Town', Caledfryn Rangers earlier, undated; founded 1876); nothing for 1908-15 and no tie to staged `denbigh` (placeholder 1891-93): kept apart."
+  },
+  {
+    "id": "dolgarrog",
+    "name": "Dolgarrog",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Dolgarrog, as printed in the CSV sources (rows: welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Dolgarrog (town from the name). confidence placeholder."
+  },
+  {
+    "id": "eclusham-white-star",
+    "name": "Eclusham White Star",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Eclusham White Star, as printed in the CSV sources (rows: welshcup 1911-12 (3); welshcup 1912-13 (5)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "frith",
+    "name": "Frith",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Frith, as printed in the CSV sources (rows: welshcup 1912-13 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "gilfach",
+    "name": "Gilfach",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Gilfach, as printed in the CSV sources (rows: welshcup 1912-13 (1); welshcup 1913-14 (2); welshcup 1914-15 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "green-united",
+    "name": "Green United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Green United, as printed in the CSV sources (rows: welshcup 1912-13 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "greenfield",
+    "name": "Greenfield",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Greenfield, as printed in the CSV sources (rows: welshcup 1909-10 (1); welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Greenfield (town from the name). confidence placeholder."
+  },
+  {
+    "id": "gwersyllt",
+    "name": "Gwersyllt",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Gwersyllt, as printed in the CSV sources (rows: welshcup 1912-13 (5); welshcup 1913-14 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Gwersyllt (town from the name). confidence placeholder."
+  },
+  {
+    "id": "hadley-castle-cw",
+    "name": "Hadley Castle CW",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Hadley Castle CW, as printed in the CSV sources (rows: welshcup 1912-13 (4); welshcup 1913-14 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "high-cross-stars",
+    "name": "High Cross Stars",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: High Cross Stars, as printed in the CSV sources (rows: welshcup 1911-12 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "holyhead-swifts",
+    "name": "Holyhead Swifts",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Holyhead Swifts, as printed in the CSV sources (rows: welshcup 1911-12 (5); welshcup 1912-13 (2); welshcup 1913-14 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Holyhead (town from the name). confidence placeholder."
+  },
+  {
+    "id": "ironbridge-united",
+    "name": "Ironbridge United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Ironbridge United, as printed in the CSV sources (rows: welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Ironbridge (town from the name). confidence placeholder."
+  },
+  {
+    "id": "johnstown",
+    "name": "Johnstown",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Johnstown, as printed in the CSV sources (rows: welshcup 1910-11 (7); welshcup 1911-12 (1); welshcup 1912-13 (1); welshcup 1913-14 (2); welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Johnstown (town from the name). confidence placeholder."
+  },
+  {
+    "id": "johnstown-amateurs",
+    "name": "Johnstown Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Johnstown Amateurs, as printed in the CSV sources (rows: welshcup 1908-09 (3); welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Johnstown (town from the name). confidence placeholder."
+  },
+  {
+    "id": "llanbradach",
+    "name": "Llanbradach",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1906.html",
+      "https://www.rsssf.org/tablesw/wal1907.html",
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Llanbradach, as printed in the CSV sources (rows: welshcup 1905-06 (2); welshcup 1906-07 (1); welshcup 1907-08 (1); welshcup 1908-09 (1); welshcup 1909-10 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Llanbradach (town from the name). confidence placeholder."
+  },
+  {
+    "id": "llandudno-amateurs",
+    "name": "Llandudno Amateurs",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Llandudno Amateurs, as printed in the CSV sources (rows: welshcup 1908-09 (1); welshcup 1909-10 (1); welshcup 1910-11 (5); welshcup 1911-12 (8); welshcup 1912-13 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Llandudno (town from the name). confidence placeholder."
+  },
+  {
+    "id": "llandudno-junction",
+    "name": "Llandudno Junction",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llandudno_Junction_F.C.",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Llandudno Junction, as printed in the CSV sources (rows: welshcup 1912-13 (1); welshcup 1913-14 (1)). Wikipedia Llandudno Junction F.C. (today's club, founded 1975 as Hotpoint FC): describes a separate predecessor, 'the original Llandudno Junction', which 'first played in the North Wales Coast League Division One in 1910', joined the Welsh National League (North) in 1922 and folded in 1927. The 1912-13 and 1913-14 Welsh Cup rows fall in that span; the page does not name a Welsh Cup entry, so the tie is by name, town and era. Not the 1975 club. Confidence: unverified."
+  },
+  {
+    "id": "llandudno-junction-temperance",
+    "name": "Llandudno Junction Temperance",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Llandudno Junction Temperance, as printed in the CSV sources (rows: welshcup 1911-12 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Llandudno Junction (town from the name). confidence placeholder."
+  },
+  {
+    "id": "llanfyllin",
+    "name": "Llanfyllin",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanfyllin_Town_F.C.",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Llanfyllin, as printed in the CSV sources (rows: welshcup 1909-10 (1); welshcup 1910-11 (3); welshcup 1911-12 (1)). Wikipedia Llanfyllin Town F.C. (Llanfyllin, Powys): 'founded prior to 1885' (infobox 1885; no founded year staged), first Welsh Cup appearance 1885-86, Welsh Cup quarter-finalist 1886-87; Montgomeryshire Challenge Cup winners 1910-11 and 1911-12, Montgomeryshire League champions 1910-11 (runners-up 1909-10): the span of the 1909-10 to 1911-12 Welsh Cup rows. The page carries maintenance tags (missing citations). Printed 'Llanfyllin'. Confidence: unverified."
+  },
+  {
+    "id": "llanidloes-united",
+    "name": "Llanidloes United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Llanidloes United, as printed in the CSV sources (rows: welshcup 1907-08 (2); welshcup 1908-09 (3); welshcup 1909-10 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Llanidloes (town from the name). confidence placeholder."
+  },
+  {
+    "id": "llanrwst",
+    "name": "Llanrwst",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Llanrwst, as printed in the CSV sources (rows: welshcup 1912-13 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Llanrwst (town from the name). confidence placeholder."
+  },
+  {
+    "id": "lysaghts-excelsior",
+    "name": "Lysaght's Excelsior",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Lysaght's Excelsior, as printed in the CSV sources (rows: welshcup 1912-13 (1); welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "mardy-corinthians",
+    "name": "Mardy Corinthians",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Mardy Corinthians, as printed in the CSV sources (rows: welshcup 1908-09 (6)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Mardy (town from the name). confidence placeholder."
+  },
+  {
+    "id": "merthyr-vale",
+    "name": "Merthyr Vale",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html"
+    ],
+    "notes": "R-550: Merthyr Vale, as printed in the CSV sources (rows: welshcup 1907-08 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Merthyr Vale (town from the name). confidence placeholder."
+  },
+  {
+    "id": "milford-haven-united",
+    "name": "Milford Haven United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html",
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Milford Haven United, as printed in the CSV sources (rows: welshcup 1906-07 (2); welshcup 1907-08 (1); welshcup 1908-09 (1); welshcup 1909-10 (6)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Milford Haven (town from the name). confidence placeholder."
+  },
+  {
+    "id": "milford-town",
+    "name": "Milford Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Milford Town, as printed in the CSV sources (rows: welshcup 1912-13 (1); welshcup 1914-15 (3)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Milford (town from the name). confidence placeholder."
+  },
+  {
+    "id": "mond-nickel-works",
+    "name": "Mond Nickel Works",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Mond Nickel Works, as printed in the CSV sources (rows: welshcup 1911-12 (2); welshcup 1912-13 (1); welshcup 1913-14 (2); welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "montgomery",
+    "name": "Montgomery",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montgomery_Town_F.C.",
+      "https://www.rsssf.org/tablesw/wal1910.html"
+    ],
+    "notes": "R-550: Montgomery, as printed in the CSV sources (rows: welshcup 1909-10 (1)). Wikipedia Montgomery Town F.C. (Montgomery, Powys): the page prints no founding year or history, only Montgomeryshire Cup winners 1908-09 in the honours list. The single 1909-10 Welsh Cup row is by name, town and era only. Confidence: placeholder-level (no tie printed)."
+  },
+  {
+    "id": "morriston",
+    "name": "Morriston",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Morriston, as printed in the CSV sources (rows: welshcup 1912-13 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Morriston (town from the name). confidence placeholder."
+  },
+  {
+    "id": "newport-barbarians",
+    "name": "Newport Barbarians",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Newport Barbarians, as printed in the CSV sources (rows: welshcup 1912-13 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Newport (town from the name). confidence placeholder."
+  },
+  {
+    "id": "newtown-north-end",
+    "name": "Newtown North End",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1908.html",
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Newtown North End, as printed in the CSV sources (rows: welshcup 1907-08 (1); welshcup 1908-09 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Newtown (town from the name). confidence placeholder."
+  },
+  {
+    "id": "northern-nomads",
+    "name": "Northern Nomads",
+    "country": "wales",
+    "founded": 1902,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Nomads_F.C.",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Northern Nomads, as printed in the CSV sources (rows: welshcup 1909-10 (2); welshcup 1910-11 (2); welshcup 1911-12 (1); welshcup 1912-13 (3); welshcup 1913-14 (1); welshcup 1914-15 (3)). Wikipedia Northern Nomads F.C.: founded 1902 in Blackburn as an 'occasional' club, mainly based in the Manchester and Liverpool areas; 'competed in Welsh competitions, playing in both the Welsh Cup and Welsh Amateur Cup'; disbanded 1939, reformed 1951; no earlier name printed. Not tied to a Welsh town (the printed name carries none). Confidence: unverified."
+  },
+  {
+    "id": "oak-alyn-rovers",
+    "name": "Oak Alyn Rovers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html"
+    ],
+    "notes": "R-550: Oak Alyn Rovers, as printed in the CSV sources (rows: welshcup 1908-09 (5)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "pant-united",
+    "name": "Pant United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Pant United, as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Pant (town from the name). confidence placeholder."
+  },
+  {
+    "id": "pembroke-dock-athletic",
+    "name": "Pembroke Dock Athletic",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Pembroke Dock Athletic, as printed in the CSV sources (rows: welshcup 1913-14 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Pembroke Dock (town from the name). confidence placeholder."
+  },
+  {
+    "id": "pontlottyn",
+    "name": "Pontlottyn",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1907.html",
+      "https://en.wikipedia.org/wiki/Pontlottyn_Blast_Furnace_F.C."
+    ],
+    "notes": "R-550: Pontlottyn, as printed in the CSV sources (rows: welshcup 1906-07 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Pontlottyn (town from the name). confidence placeholder. Wikipedia Pontlottyn Blast Furnace F.C. says a football club 'formed in 1898' in Pontlottyn and a 'Pontlottyn Town A.F.C.' won the Glamorgan League Second Division in 1909-10; the page does not tie either to the 1906-07 Welsh Cup name 'Pontlottyn', so no link and no founded year."
+  },
+  {
+    "id": "port-talbot",
+    "name": "Port Talbot",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Port Talbot, as printed in the CSV sources (rows: welshcup 1912-13 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Port Talbot (town from the name). confidence placeholder."
+  },
+  {
+    "id": "port-talbot-town",
+    "name": "Port Talbot Town",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Port Talbot Town, as printed in the CSV sources (rows: welshcup 1913-14 (6); welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Port Talbot (town from the name). confidence placeholder."
+  },
+  {
+    "id": "pwllheli",
+    "name": "Pwllheli",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pwllheli_F.C.",
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Pwllheli, as printed in the CSV sources (rows: welshcup 1911-12 (1)). Wikipedia Pwllheli F.C.: a club based in Pwllheli, North Wales, 'formed in November 1879' (first game v Porthmadog). The page prints nothing for 1911-12, so continuity of that club to the single 1911-12 Welsh Cup row is not stated (no founded year staged). Confidence: placeholder-level (tie not printed)."
+  },
+  {
+    "id": "rhiwderin",
+    "name": "Rhiwderin",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Rhiwderin, as printed in the CSV sources (rows: welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Rhiwderin (town from the name). confidence placeholder."
+  },
+  {
+    "id": "rhos-church",
+    "name": "Rhos Church",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Rhos Church, as printed in the CSV sources (rows: welshcup 1914-15 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Rhos (town from the name). confidence placeholder."
+  },
+  {
+    "id": "rhos-rangers",
+    "name": "Rhos Rangers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Rhos Rangers, as printed in the CSV sources (rows: welshcup 1908-09 (1); welshcup 1909-10 (5); welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Rhos (town from the name). confidence placeholder."
+  },
+  {
+    "id": "rhymney",
+    "name": "Rhymney",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhymney_A.F.C.",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Rhymney, as printed in the CSV sources (rows: welshcup 1911-12 (1); welshcup 1912-13 (1); welshcup 1913-14 (2); welshcup 1914-15 (1)). Wikipedia Rhymney A.F.C. (Rhymney, Caerphilly): the club 'joined the South Wales and Monmouthshire FA in 1902' and as Rhymney Town played in the Welsh Football League until 1962; no founding year printed and no Welsh Cup mention; the 1911-12 to 1914-15 rows are tied by name, town and era only. Confidence: unverified."
+  },
+  {
+    "id": "risca-district",
+    "name": "Risca District",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Risca District, as printed in the CSV sources (rows: welshcup 1911-12 (2); welshcup 1912-13 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Risca (town from the name). confidence placeholder."
+  },
+  {
+    "id": "shrewsbury-wanderers",
+    "name": "Shrewsbury Wanderers",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Shrewsbury Wanderers, as printed in the CSV sources (rows: welshcup 1913-14 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Shrewsbury (town from the name). confidence placeholder."
+  },
+  {
+    "id": "southsea-united",
+    "name": "Southsea United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Southsea United, as printed in the CSV sources (rows: welshcup 1912-13 (5)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Town not stated by the name. confidence placeholder."
+  },
+  {
+    "id": "summerhill",
+    "name": "Summerhill",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1909.html",
+      "https://www.rsssf.org/tablesw/wal1910.html",
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html"
+    ],
+    "notes": "R-550: Summerhill, as printed in the CSV sources (rows: welshcup 1908-09 (2); welshcup 1909-10 (1); welshcup 1910-11 (1); welshcup 1911-12 (3); welshcup 1912-13 (1); welshcup 1913-14 (6)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Summerhill (town from the name). confidence placeholder."
+  },
+  {
+    "id": "summerhill-victoria",
+    "name": "Summerhill Victoria",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html"
+    ],
+    "notes": "R-550: Summerhill Victoria, as printed in the CSV sources (rows: welshcup 1910-11 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Summerhill (town from the name). confidence placeholder."
+  },
+  {
+    "id": "swansea-united",
+    "name": "Swansea United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Swansea United, as printed in the CSV sources (rows: welshcup 1911-12 (2)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Swansea (town from the name). confidence placeholder."
+  },
+  {
+    "id": "tanyfron-united",
+    "name": "Tanyfron United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Tanyfron United, as printed in the CSV sources (rows: welshcup 1911-12 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Tanyfron (town from the name). confidence placeholder."
+  },
+  {
+    "id": "tredegar",
+    "name": "Tredegar",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1911.html",
+      "https://www.rsssf.org/tablesw/wal1912.html"
+    ],
+    "notes": "R-550: Tredegar, as printed in the CSV sources (rows: welshcup 1910-11 (2); welshcup 1911-12 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Tredegar (town from the name). confidence placeholder."
+  },
+  {
+    "id": "troedyrhiw-stars",
+    "name": "Troedyrhiw Stars",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Troedyrhiw_F.C.",
+      "https://fchd.info/TROEDYRH.HTM",
+      "https://www.rsssf.org/tablesw/wal1913.html",
+      "https://www.rsssf.org/tablesw/wal1914.html",
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Troedyrhiw Stars, as printed in the CSV sources (rows: welshcup 1912-13 (8); welshcup 1913-14 (6); welshcup 1914-15 (1)). Wikipedia Troedyrhiw F.C. (Troedyrhiw, Merthyr Tydfil; ended 2012): South Wales Amateur Cup winners 1908-09; the page prints no founding year and no name 'Troedyrhiw Stars', and fchd.info (Troedyrhiw page, from 1950-51) names no earlier club. Whether the printed 'Troedyrhiw Stars' is that club is not stated: kept as its own record, no link. Confidence: placeholder."
+  },
+  {
+    "id": "wrexham-nomads",
+    "name": "Wrexham Nomads",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1913.html"
+    ],
+    "notes": "R-550: Wrexham Nomads, as printed in the CSV sources (rows: welshcup 1912-13 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Wrexham (town from the name). confidence placeholder."
+  },
+  {
+    "id": "ynysddu",
+    "name": "Ynysddu",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Ynysddu, as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Ynysddu (town from the name). confidence placeholder."
+  },
+  {
+    "id": "ystradmynach",
+    "name": "Ystradmynach",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1915.html"
+    ],
+    "notes": "R-550: Ystradmynach, as printed in the CSV sources (rows: welshcup 1914-15 (1)). Placeholder: no club page found or read that states this side; record is the name as printed (name from the CSV id). Ystradmynach (town from the name). confidence placeholder."
+  }
+]
