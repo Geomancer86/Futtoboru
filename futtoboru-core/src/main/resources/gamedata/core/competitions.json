@@ -4,6 +4,8 @@
     "name": "FA Cup",
     "longName": "The Football Association Challenge Cup",
     "type": "CUP",
+    "country": "england",
+    "authority": "football-association",
     "sources": [
       "https://en.wikipedia.org/wiki/FA_Cup"
     ]
@@ -13,6 +15,8 @@
     "name": "Football League",
     "longName": "The Football League",
     "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
