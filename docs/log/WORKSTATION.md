@@ -1169,3 +1169,4 @@
 - 2026-12-04 · MERGE (research) · R-563 @ 3ab96d94 · Pack D 1915-16 wartime + pack_ready to 1924-25 (validate 0 errors, validate.py 0, pytest 344 in lane); branch deleted (D49). CLAIM R-566 wartime 1916-19.
 - 2026-12-04 · HOLD (research) · R-564 @ cc766c4c pushed; fold waits for R-566 (1916-19) — a 1915-16 → 1919-20 gap fails seasons contiguity.
 - 2026-12-04 · CLAIM (research) · R-567 Pack D 1923-25.
+- 2026-12-04 · HOLD (research) · R-565 @ e35d52b7 pushed; fold after R-566 + R-564 (contiguity). CLAIM R-568 Scottish 1919-22.
