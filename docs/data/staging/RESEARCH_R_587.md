@@ -39,3 +39,9 @@ Rows printing Boston Town, Wycombe Wanderers, Altrincham, Spennymoor United, Mex
 - 1934-38 season pages not read (R-585/R-586 files not on research yet).
 - Dagenham Town of 1929-30; Leyton; Barnet split; Jarrow 1912 start; Epsom Town 1939-46 club.
 - Next: read the 1934-35..1937-38 FA Cup pages for non-League links once their CSVs land.
+
+## Fold (R-587, 2026-12-04)
+- `incoming/R-587/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
