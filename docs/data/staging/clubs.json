@@ -73546,9 +73546,11 @@
     "name": "Royal Welsh Warehouse (Newtown)",
     "country": "wales",
     "sources": [
-      "https://www.rsssf.org/tablesw/wal1889.html"
+      "https://www.rsssf.org/tablesw/wal1889.html",
+      "https://en.wikipedia.org/wiki/Royal_Welsh_Warehouse_F.C."
     ],
-    "notes": "R-481: Royal Welsh Warehouse (Newtown), as printed on the Welsh Cup pages (1888-89 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+    "notes": "R-481: Royal Welsh Warehouse (Newtown), as printed on the Welsh Cup pages (1888-89 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-490: Wikipedia article Royal Welsh Warehouse F.C.: Newtown, Powys, Wales; formed 1880; first appears in the 1888-89 Welsh Cup, losing 1-0 to Oswestry in the first round; nickname 'the Wanderers'; dissolved 1914 per the infobox, not reformed after the First World War. The page records no name changes. confidence low (page summary, unverified).",
+    "founded": 1880
   },
   {
     "id": "llangollen-rovers",
@@ -73637,9 +73639,11 @@
     "name": "Carnarvon Athletic",
     "country": "wales",
     "sources": [
-      "https://www.rsssf.org/tablesw/wal1891.html"
+      "https://www.rsssf.org/tablesw/wal1891.html",
+      "https://en.wikipedia.org/wiki/Carnarvon_Athletic_F.C."
     ],
-    "notes": "R-481: Carnarvon Athletic, as printed on the Welsh Cup pages (1890-91 (1), 1892-93 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder."
+    "notes": "R-481: Carnarvon Athletic, as printed on the Welsh Cup pages (1890-91 (1), 1892-93 (1); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-490: Wikipedia article Carnarvon Athletic F.C.: Caernarfon (the club name uses the English spelling), north Wales; formed 1876 as the football side of an athletic club founded 1866; Welsh Cup first entry 1877-78 (lost at home to Bangor), semi-final 1884-85, its only 1890s entry 1890-91 (lost at home to Rhyl in the first round); took over Carnarvon Wanderers at the end of 1886-87; last known reference a 4-1 defeat at Bangor in a charity match on 22 April 1893; disestablished 1893. The page does not mention the 1892-93 tie of the CSV. confidence low (page summary, unverified).",
+    "founded": 1876
   },
   {
     "id": "bangor-athletic",

@@ -16,3 +16,8 @@ Sites tried: en.wikipedia.org (about 25 titles plus the search API), welshsoccer
 
 ## Next
 Irish placeholders need the Irish FA or Irish League histories in print; no free page found. Welsh clubs: a free Welsh Cup club-history page, if one exists.
+
+## Fold (R-490, 2026-12-04)
+- `incoming/R-490/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

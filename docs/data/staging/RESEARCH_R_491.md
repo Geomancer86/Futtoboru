@@ -34,3 +34,7 @@ Files: `docs/data/irish_results_1893-94..1897-98.csv` (30, 12, 12, 30, 30 rows),
 ## Next
 - Irish Cup early-round dates and a second source (RSSSF Ireland pages not reached); resolve conflict 1 (RSSSF wal1898 R3/QF) and the staged Welsh final dates (6).
 - Dating the Irish League rows (club season pages) as in R-473.
+
+## Fold (R-491, 2026-12-04)
+- `incoming/R-491/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
