@@ -237,9 +237,19 @@
       "bill-appleyard-1865",
       "ronald-orr-1865-2",
       "bobby-templeton-1865-2",
-      "jock-rutherford-1884"
+      "jock-rutherford-1884",
+      "matt-kingsley-1865",
+      "jim-tildesley-newcastle-united-1865",
+      "andrew-aitken-1865",
+      "alec-gardner-newcastle-united-1865",
+      "colin-veitch-1865",
+      "jimmy-howie-newcastle-united-1865",
+      "edward-mcintyre-newcastle-united-1865",
+      "robert-mccoll-newcastle-united-1865",
+      "andy-mccombie-newcastle-united-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190404251.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190404251.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4190, https://www.lfchistory.net/games/4206). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
+    "ground": "st-james-park-newcastle"
   },
   {
     "club": "partick-thistle",
@@ -467,9 +477,11 @@
       "freddie-miles-1865",
       "albert-hall-1865",
       "mart-watkins-1865-2",
-      "billy-matthews-1865"
+      "billy-matthews-1865",
+      "joe-bache-1865",
+      "michael-noon-aston-villa-1865"
     ],
-    "notes": "R-82: Wikipedia season page appearance list (all competitions, apps 1 to 34; positions not given); manager George Ramsay, captain Howard Spencer; Villa Park is the venue of the home League matches listed (the page names no ground). Zero-appearance men none. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+    "notes": "R-82: Wikipedia season page appearance list (all competitions, apps 1 to 34; positions not given); manager George Ramsay, captain Howard Spencer; Villa Park is the venue of the home League matches listed (the page names no ground). Zero-appearance men none. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4191, https://www.lfchistory.net/games/4207). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "villa-park"
   },
   {
@@ -500,9 +512,11 @@
       "william-robinson-1865",
       "percy-slater-1865",
       "fred-threlfall-1865",
-      "johnny-mcmahon-1865"
+      "johnny-mcmahon-1865",
+      "billy-gillespie-ardwick-1865",
+      "sam-ashworth-ardwick-1865"
     ],
-    "notes": "R-82: Manchester City (club id ardwick, as in R-75): Wikipedia season page table (League + FA Cup apps; manager Tom Maley, home ground Hyde Road; captain not stated) plus Johnny McMahon from the 1904 FA Cup final page (the season page prints him as McMahon only). Skipped as not full names: R. Dearden and J. Dennison. George Livingstone is the season page's Geordie Livingstone. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season, https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+    "notes": "R-82: Manchester City (club id ardwick, as in R-75): Wikipedia season page table (League + FA Cup apps; manager Tom Maley, home ground Hyde Road; captain not stated) plus Johnny McMahon from the 1904 FA Cup final page (the season page prints him as McMahon only). Skipped as not full names: R. Dearden and J. Dennison. George Livingstone is the season page's Geordie Livingstone. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season, https://en.wikipedia.org/wiki/1904_FA_Cup_final R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4187, https://www.lfchistory.net/games/4204). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "hyde-road"
   },
   {
@@ -530,9 +544,11 @@
       "bob-mcroberts-1865",
       "jimmy-robertson-1865-2",
       "freddie-wilcox-1865",
-      "jimmy-windridge-1882"
+      "jimmy-windridge-1882",
+      "bill-jones-small-heath-1865",
+      "bobby-mcroberts-small-heath-1865"
     ],
-    "notes": "R-82: Small Heath: Wikipedia season page table (League + FA Cup apps; secretary-manager Alf Jones; captain and nationality not stated). The page names the ground Coventry Road; staged as muntz-street (Small Heath's ground until 1906). Arthur Leonard left during the season. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season",
+    "notes": "R-82: Small Heath: Wikipedia season page table (League + FA Cup apps; secretary-manager Alf Jones; captain and nationality not stated). The page names the ground Coventry Road; staged as muntz-street (Small Heath's ground until 1906). Arthur Leonard left during the season. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4183, https://www.lfchistory.net/games/4201). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "muntz-street"
   },
   {
@@ -688,9 +704,16 @@
       "bob-balmer-1865",
       "harry-makepeace-1881",
       "thomas-mcdermott-1865",
-      "harold-hardman-1882"
+      "harold-hardman-1882",
+      "george-kitchen-everton-1865",
+      "william-henderson-everton-1865",
+      "sam-wolstenholme-1878",
+      "tommy-mcdermott-everton-1865",
+      "jim-sheridan-everton-1865",
+      "william-balmer-1865",
+      "jack-sharp-everton-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4184, https://www.lfchistory.net/games/4208). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "goodison-park"
   },
   {
@@ -707,9 +730,21 @@
       "james-watson-1865",
       "jimmy-gemmell-1865-2",
       "dusty-rhodes-1865",
-      "george-arthur-bridgett-1882"
+      "george-arthur-bridgett-1882",
+      "albert-lindsay-sunderland-1865",
+      "andy-mccombie-sunderland-1865",
+      "jimmy-watson-sunderland-1865",
+      "billy-farquhar-sunderland-1865",
+      "dicky-jackson-sunderland-1865",
+      "john-craggs-sunderland-1865",
+      "robbie-robinson-sunderland-1865",
+      "billy-hogg-sunderland-1865",
+      "george-bridgett-sunderland-1865",
+      "ernie-rhodes-sunderland-1865",
+      "alexander-barrie-sunderland-1865",
+      "harry-buckle-sunderland-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4180, https://www.lfchistory.net/games/4199). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "roker-park"
   },
   {
@@ -725,9 +760,22 @@
       "ernest-needham-1873",
       "fred-priest-1875",
       "harry-thickett-1865",
-      "bernard-wilkinson-1878"
+      "bernard-wilkinson-1878",
+      "billy-foulke-1865",
+      "harry-thickett-sheffield-united-1865",
+      "peter-boyle-1865-2",
+      "harry-johnson-sheffield-united-1865",
+      "ernest-needham-sheffield-united-1865",
+      "alf-common-1880",
+      "archie-annan-sheffield-united-1865",
+      "william-clay-sheffield-united-1865",
+      "john-hogg-sheffield-united-1865",
+      "billy-parker-sheffield-united-1865",
+      "jimmy-donnelly-sheffield-united-1865",
+      "frank-edgeley-sheffield-united-1865",
+      "alonzo-drake-sheffield-united-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4189, https://www.lfchistory.net/games/4205). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "bramall-lane"
   },
   {
@@ -750,9 +798,12 @@
       "vivian-simpson-1865",
       "fred-spiksley-1870",
       "tadger-stewart-1865",
-      "andrew-wilson-1879"
+      "andrew-wilson-1879",
+      "ambrose-langley-1870",
+      "herrod-ruddlesdin-1865",
+      "jimmy-stewart-sheffield-wednesday-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4179, https://www.lfchistory.net/games/4198). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "owlerton-hillsborough"
   },
   {
@@ -765,9 +816,19 @@
       "willie-mciver-1865",
       "adam-bowman-1865",
       "billy-bradshaw-1865",
-      "bob-evans-1865"
+      "bob-evans-1865",
+      "bob-crompton-1865",
+      "tom-riley-blackburn-rovers-1865",
+      "jimmy-moir-blackburn-rovers-1865",
+      "billy-bradshaw-blackburn-rovers-1865",
+      "walter-whittaker-blackburn-rovers-1865",
+      "george-smith-blackburn-rovers-1865",
+      "fred-pentland-blackburn-rovers-1865",
+      "lionel-watson-blackburn-rovers-1865",
+      "fred-blackburn-1865",
+      "jack-dewhurst-blackburn-rovers-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4195, https://www.lfchistory.net/games/4211). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "ewood-park"
   },
   {
@@ -802,9 +863,21 @@
     "club": "notts-county",
     "players": [
       "harry-pennington-1865",
-      "percy-humphreys-1880"
+      "percy-humphreys-1880",
+      "thomas-prescott-1865",
+      "harry-mainman-notts-county-1865",
+      "herbert-dainty-notts-county-1865",
+      "ted-mcdonald-notts-county-1865",
+      "herbert-chapman-notts-county-1865",
+      "albert-green-notts-county-1865",
+      "jimmy-reid-notts-county-1865",
+      "ellis-gee-notts-county-1865",
+      "mark-mellors-notts-county-1865",
+      "walter-bull-notts-county-1865",
+      "alfred-ward-notts-county-1865",
+      "william-ross-notts-county-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4182, https://www.lfchistory.net/games/4188). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "trent-bridge"
   },
   {
@@ -816,9 +889,21 @@
       "grenville-morris-1877",
       "harry-linacre-1880",
       "sammy-timmins-1865",
-      "billy-shearman-1865"
+      "billy-shearman-1865",
+      "harry-linacre-nottingham-forest-1865",
+      "charlie-craig-nottingham-forest-1865",
+      "jim-iremonger-1865",
+      "george-henderson-nottingham-forest-1865",
+      "bob-norris-nottingham-forest-1865",
+      "alfred-turner-nottingham-forest-1865",
+      "jack-calvey-nottingham-forest-1865",
+      "sidney-sugden-nottingham-forest-1865",
+      "albert-jones-nottingham-forest-1865",
+      "frederick-warren-nottingham-forest-1865",
+      "tom-davies-nottingham-forest-1865",
+      "william-shearman-nottingham-forest-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4178, https://www.lfchistory.net/games/4197). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "city-ground-nottingham"
   },
   {
@@ -828,9 +913,16 @@
       "tom-baddeley-1865",
       "jackery-jones-1865",
       "jack-miller-1865",
-      "billy-wooldridge-1865"
+      "billy-wooldridge-1865",
+      "dick-betteley-wolverhampton-wanderers-1865",
+      "jack-whitehouse-wolverhampton-wanderers-1865",
+      "george-walker-wolverhampton-wanderers-1865",
+      "william-annis-wolverhampton-wanderers-1865",
+      "albert-baynham-wolverhampton-wanderers-1865",
+      "adam-haywood-wolverhampton-wanderers-1865",
+      "john-smith-wolverhampton-wanderers-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4192, https://www.lfchistory.net/games/4196). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "molineux"
   },
   {
@@ -843,17 +935,39 @@
       "abraham-jones-1865",
       "tim-williamson-1884",
       "john-hogg-1865-2",
-      "sam-aitken-1865"
+      "sam-aitken-1865",
+      "joe-blackett-middlesbrough-1865",
+      "samuel-aitken-middlesbrough-1865",
+      "andrew-davidson-middlesbrough-1865",
+      "andy-mcguigan-middlesbrough-1865",
+      "robert-atherton-middlesbrough-1865",
+      "sandy-brown-middlesbrough-1865",
+      "john-muir-middlesbrough-1865",
+      "edward-gettins-middlesbrough-1865",
+      "bob-roberts-middlesbrough-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4203, https://www.lfchistory.net/games/4209). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "ayresome-park"
   },
   {
     "club": "west-bromwich-albion",
     "players": [
-      "jesse-pennington-1883"
+      "jesse-pennington-1883",
+      "ike-webb-west-bromwich-albion-1865",
+      "amos-adams-west-bromwich-albion-1865",
+      "dan-nurse-west-bromwich-albion-1865",
+      "jim-stevenson-west-bromwich-albion-1865",
+      "harry-hadley-1877",
+      "harold-clements-west-bromwich-albion-1865",
+      "charlie-simmons-west-bromwich-albion-1865",
+      "fred-hobson-west-bromwich-albion-1865",
+      "tommy-worton-west-bromwich-albion-1865",
+      "george-dorsett-west-bromwich-albion-1865",
+      "arthur-randle-west-bromwich-albion-1865",
+      "billy-lee-west-bromwich-albion-1865",
+      "harry-brown-west-bromwich-albion-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4181, https://www.lfchistory.net/games/4200). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "the-hawthorns"
   },
   {
@@ -868,9 +982,19 @@
       "mart-watkins-1865",
       "albert-sturgess-1882",
       "sam-higginson-1865",
-      "ross-fielding-1865"
+      "ross-fielding-1865",
+      "arthur-hartshorne-1865",
+      "harry-benson-1865",
+      "jimmy-bradley-1865",
+      "martin-watkins-stoke-1865",
+      "teddy-holdcroft-stoke-1865",
+      "arthur-capes-1865-2",
+      "charlie-hinks-stoke-1865",
+      "sam-meredith-1865",
+      "arthur-leonard-stoke-1865",
+      "tommy-coxon-stoke-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4185, https://www.lfchistory.net/games/4202). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "victoria-ground"
   },
   {
@@ -885,9 +1009,15 @@
       "billy-richards-1865",
       "frank-thorpe-1865",
       "john-johnston-1865",
-      "jimmy-lindsay-1865-2"
+      "jimmy-lindsay-1865-2",
+      "jimmy-mcewen-bury-1865",
+      "duncan-ronaldson-bury-1865",
+      "willie-wood-1865",
+      "charles-sagar-1865",
+      "hugh-monteith-1865",
+      "julius-gregory-bury-1865"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players covers 1903-04 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4193, https://www.lfchistory.net/games/4210). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season.",
     "ground": "gigg-lane"
   },
   {
@@ -963,9 +1093,15 @@
       "george-davis-1881",
       "george-richards-1865-2",
       "harry-maskrey-1880",
-      "ben-hall-1865"
+      "ben-hall-1865",
+      "walter-whittaker-derby-county-1865",
+      "charlie-morris-derby-county-1865",
+      "ben-warren-derby-county-1865",
+      "johnny-may-1865",
+      "john-mercer-derby-county-1865",
+      "william-hodgkinson-derby-county-1865"
     ],
-    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record. R-520: men printed in the opposition XIs on lfchistory.net Liverpool game pages for this club in this season (https://www.lfchistory.net/games/4186, https://www.lfchistory.net/games/4194). Not a full squad: only men named with a full first name and surname in those XIs; initials-only and nickname-only entries left out. Where the page text swapped team labels, Liverpool's XI was identified by its players. No entry copied from another season."
   },
   {
     "club": "union-saint-gilloise",
