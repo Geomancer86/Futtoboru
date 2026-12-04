@@ -23,3 +23,16 @@ Wikipedia tables give season only (so no history entries): Lancashire Cup 1889-9
 1. Club heritage sites for these seven clubs are not findable through Wikipedia links; try club-site history pages by name via the fetch tool (swfc.co.uk history, rovers.co.uk, bwfc.co.uk) one by one.
 2. Dates of the county cup finals (newspaper-based; Wikipedia season pages per club sometimes name them).
 3. Bakewell Derby-to-Notts 1891 and Widdowson 1890 need months.
+
+## Fold (R-462, 2026-12-03)
+- `incoming/R-462/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 2 differing, 1 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)

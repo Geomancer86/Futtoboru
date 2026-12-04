@@ -272,7 +272,7 @@
       "will-devey-1866",
       "tommy-dunn-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892); George Swift (1891-1894); Billy Heath (1891-1892); Charles Baker (1891-1893); Will Devey (1891-1892); Tommy Dunn (1891-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Heath, https://en.wikipedia.org/wiki/Charles_Baker_(footballer), https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/George_Swift_(footballer), https://en.wikipedia.org/wiki/Jim_Burleigh, https://en.wikipedia.org/wiki/Tommy_Dunn, https://en.wikipedia.org/wiki/Will_Devey.",
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-385b: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; first year to the year before the end year, as R-282) with an English Wikipedia article: David Wykes (1888-1895); Charles Booth (1889-1892); Jim Burleigh (1890-1892); George Swift (1891-1894); Billy Heath (1891-1892); Charles Baker (1891-1893); Will Devey (1891-1892); Tommy Dunn (1891-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Heath, https://en.wikipedia.org/wiki/Charles_Baker_(footballer), https://en.wikipedia.org/wiki/Charles_Booth_(footballer), https://en.wikipedia.org/wiki/David_Wykes, https://en.wikipedia.org/wiki/George_Swift_(footballer), https://en.wikipedia.org/wiki/Jim_Burleigh, https://en.wikipedia.org/wiki/Tommy_Dunn, https://en.wikipedia.org/wiki/Will_Devey. R-462: moves only.",
     "moves": [
       {
         "person": "will-devey-1866",
@@ -280,6 +280,13 @@
         "to": "wolverhampton-wanderers",
         "date": "1891",
         "source": "https://en.wikipedia.org/wiki/Will_Devey"
+      },
+      {
+        "person": "harry-wood-1868",
+        "from": "walsall",
+        "to": "wolverhampton-wanderers",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
       }
     ]
   },
@@ -613,7 +620,16 @@
     "players": [
       "harry-withington-1868"
     ],
-    "notes": "Withington at Walsall Town Swifts 1890-93 (Wikipedia). Thin: source ceiling."
+    "notes": "Withington at Walsall Town Swifts 1890-93 (Wikipedia). Thin: source ceiling. R-462: moves only (no squad list). Wikipedia: Wood 're-signed for Walsall Town Swifts' in July 1891 and returned to Wolves in 1891 (year only).",
+    "moves": [
+      {
+        "person": "harry-wood-1868",
+        "from": "wolverhampton-wanderers",
+        "to": "walsall",
+        "date": "1891-07",
+        "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
+      }
+    ]
   },
   {
     "club": "heart-of-midlothian",

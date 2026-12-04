@@ -71267,5 +71267,17 @@
       "https://de.wikipedia.org/wiki/Berliner_Fu%C3%9Fballmeisterschaft_des_VBB_1897/98"
     ],
     "notes": "R-449: Berlin club in the VDB championship 1897-98 (last of 6, 9 defeats, goals 0-72). Nothing else read."
+  },
+  {
+    "id": "kidderminster-olympic",
+    "name": "Kidderminster Olympic",
+    "fullName": "Kidderminster Olympic Football Club",
+    "country": "england",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Hodder",
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
+    ],
+    "notes": "R-462 (unverified): Worcestershire club; the staged `kidderminster` record's notes (Kidderminster Harriers page) say Kidderminster Olympic (1887) merged with Harriers in 1890 into Kidderminster F.C. Bill Hodder's article has him at Kidderminster Olympic from 1889 to January 1891 (that date after the merger year: the article does not explain). Staged only as the origin club of the Hodder move."
   }
 ]

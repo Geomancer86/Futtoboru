@@ -1383,10 +1383,20 @@
       "billy-ingram-1866",
       "billy-betts-1864",
       "albert-mumford-1865",
-      "teddy-brayshaw-1864"
+      "teddy-brayshaw-1864",
+      "bill-hodder-1864"
     ],
-    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy Ingram (1887-1891). Items: https://www.wikidata.org/wiki/Q22098266 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford. R-440: national-football-teams.com prints Teddy Brayshaw (born 6 Oct 1863) among The Wednesday Sheffield 1890/91 (https://www.national-football-teams.com/club/9794/1890_1/The_Wednesday_Sheffield.html); Wikidata P54 span 1884-1891. Core id teddy-brayshaw-1864 is the one already in the 1889-90 squad (staged duplicate teddy-brayshaw-1863 not used).",
-    "ground": "olive-grove"
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy Ingram (1887-1891). Items: https://www.wikidata.org/wiki/Q22098266 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Billy Betts (1887-1895); John Charles Clegg; Albert Mumford (1887-1896). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Billy_Betts https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Albert_Mumford. R-440: national-football-teams.com prints Teddy Brayshaw (born 6 Oct 1863) among The Wednesday Sheffield 1890/91 (https://www.national-football-teams.com/club/9794/1890_1/The_Wednesday_Sheffield.html); Wikidata P54 span 1884-1891. Core id teddy-brayshaw-1864 is the one already in the 1889-90 squad (staged duplicate teddy-brayshaw-1863 not used). R-462: only Hodder (Wikipedia: left Kidderminster Olympic in January 1891 and signed for The Wednesday). Not a squad list.",
+    "ground": "olive-grove",
+    "moves": [
+      {
+        "person": "bill-hodder-1864",
+        "from": "kidderminster-olympic",
+        "to": "sheffield-wednesday",
+        "date": "1891-01",
+        "source": "https://en.wikipedia.org/wiki/Bill_Hodder"
+      }
+    ]
   },
   {
     "club": "renton",
