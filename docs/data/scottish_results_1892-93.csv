@@ -1,91 +1,91 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,abercorn,celtic,4,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,clyde,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,dumbarton,4,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,heart-of-midlothian,3,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,leith-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,renton,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,abercorn,third-lanark,5,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,abercorn,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,dumbarton,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,heart-of-midlothian,5,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,leith-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,rangers,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,renton,4,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,celtic,st-mirren,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
+1893-02-11,abercorn,celtic,4,2,4000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-05,abercorn,clyde,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-29,abercorn,dumbarton,4,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-03,abercorn,heart-of-midlothian,3,4,5000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-24,abercorn,leith-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-20,abercorn,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-15,abercorn,renton,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-04,abercorn,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-06,abercorn,third-lanark,5,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-10,celtic,abercorn,3,2,6000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-01,celtic,clyde,3,1,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-18,celtic,dumbarton,5,1,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-05,celtic,heart-of-midlothian,5,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-09,celtic,leith-athletic,3,1,10000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-29,celtic,rangers,3,0,14000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-20,celtic,renton,4,3,15000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-02,celtic,st-mirren,4,1,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
 ,celtic,third-lanark,2,5,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,abercorn,5,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,dumbarton,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,heart-of-midlothian,2,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,leith-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,renton,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,clyde,third-lanark,2,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,abercorn,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,celtic,0,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,heart-of-midlothian,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,leith-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,rangers,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,renton,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,dumbarton,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,abercorn,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,celtic,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,clyde,2,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,dumbarton,1,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,leith-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,renton,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,st-mirren,4,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,heart-of-midlothian,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,abercorn,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,celtic,0,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,clyde,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,heart-of-midlothian,1,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,renton,6,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,leith-athletic,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,abercorn,4,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,celtic,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,clyde,4,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,dumbarton,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
+1892-08-27,clyde,abercorn,5,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-06,clyde,celtic,1,2,6000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-18,clyde,dumbarton,1,2,2000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-15,clyde,heart-of-midlothian,2,3,4000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-22,clyde,leith-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-11,clyde,rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-24,clyde,renton,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-11,clyde,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-03,clyde,third-lanark,1,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League score:2-4->1-4 per https://www.rsssf.org/tabless/scot1893.html date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-22,dumbarton,abercorn,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-15,dumbarton,celtic,0,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-15,dumbarton,clyde,3,1,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-01,dumbarton,heart-of-midlothian,5,1,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-10,dumbarton,leith-athletic,2,1,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-22,dumbarton,rangers,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-04,dumbarton,renton,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-20,dumbarton,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-24,dumbarton,third-lanark,1,2,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-11,heart-of-midlothian,abercorn,3,1,2500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-27,heart-of-midlothian,celtic,3,1,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-29,heart-of-midlothian,clyde,2,3,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-08,heart-of-midlothian,dumbarton,1,3,3500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-15,heart-of-midlothian,leith-athletic,3,1,3500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-18,heart-of-midlothian,rangers,1,2,3000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-10,heart-of-midlothian,renton,2,2,3500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-24,heart-of-midlothian,st-mirren,4,0,4500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-04,heart-of-midlothian,third-lanark,2,2,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-25,leith-athletic,abercorn,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-01-28,leith-athletic,celtic,0,1,2500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-20,leith-athletic,clyde,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-19,leith-athletic,dumbarton,3,0,4000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-17,leith-athletic,heart-of-midlothian,1,3,5000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-01,leith-athletic,rangers,1,2,5000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-01,leith-athletic,renton,6,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-05,leith-athletic,st-mirren,5,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-15,leith-athletic,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-04,rangers,abercorn,4,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-24,rangers,celtic,2,2,14000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-22,rangers,clyde,4,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-03,rangers,dumbarton,3,2,6000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-06,rangers,heart-of-midlothian,2,1,7000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
 ,rangers,leith-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,renton,2,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,st-mirren,0,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,rangers,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,dumbarton,0,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,heart-of-midlothian,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,leith-athletic,2,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,renton,third-lanark,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,abercorn,4,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,clyde,8,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,dumbarton,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,heart-of-midlothian,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,leith-athletic,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,renton,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,st-mirren,third-lanark,1,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,abercorn,8,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,celtic,0,6,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,clyde,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,heart-of-midlothian,1,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,leith-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,rangers,2,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,renton,6,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
-,third-lanark,st-mirren,6,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League
+1893-04-15,rangers,renton,2,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-15,rangers,st-mirren,0,0,4000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-01,rangers,third-lanark,2,1,3000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-18,renton,abercorn,2,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-25,renton,celtic,0,2,4000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-18,renton,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-05-20,renton,dumbarton,0,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-01,renton,heart-of-midlothian,4,1,2000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-08,renton,leith-athletic,2,3,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-05,renton,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-03,renton,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-04,renton,third-lanark,3,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-17,st-mirren,abercorn,4,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-22,st-mirren,celtic,1,3,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-10,st-mirren,clyde,8,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-01,st-mirren,dumbarton,3,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-18,st-mirren,heart-of-midlothian,3,1,3000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-02-04,st-mirren,leith-athletic,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-25,st-mirren,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-11,st-mirren,renton,3,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-27,st-mirren,third-lanark,1,4,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-01,third-lanark,abercorn,8,0,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-22,third-lanark,celtic,0,6,10000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Celtic_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-01-28,third-lanark,clyde,4,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-11-05,third-lanark,dumbarton,3,0,1500,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Dumbarton_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-08-20,third-lanark,heart-of-midlothian,1,4,400,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Heart_of_Midlothian_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1893-03-18,third-lanark,leith-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1892-09-10,third-lanark,rangers,2,4,8000,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://en.wikipedia.org/wiki/1892%E2%80%9393_Rangers_F.C._season date:https://www.rsssf.org/tabless/scot1893.html
+1892-10-22,third-lanark,renton,6,2,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
+1893-04-29,third-lanark,st-mirren,6,1,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League date:https://www.rsssf.org/tabless/scot1893.html
