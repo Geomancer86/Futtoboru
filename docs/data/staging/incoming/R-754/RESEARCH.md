@@ -18,5 +18,13 @@ Branch `ws/R-R-754`, 2026-12-04. Output: `proposed/dedupe.json` (1 re-point), `s
 ## Rejected, own articles
 Defender / midfielder only or other group: Bartlett (both ids), Burton, Wilkes, Pearson (Villa), Hemmingfield (centre forward / defender), Bradshaw (forward, right back), Garside (striker, no years). Birth disagrees: Ronald Orr (article 1876, staged 1880). Name does not tie: Kingaby (staged Bert, article Herbert, no printed Bert seen). Not read: Raisbeck, Chorlton, McCracken, Howie, McCall (R-738 rejects).
 
+## Result (b)
+- `positions_R-754.json`: 192 rows, season 1905-06. 144 from season pages (medium), 48 from own articles (low).
+- Rows per club: hull-city 28, burslem-port-vale 27, small-heath 22, newton-heath 21, stoke 21, chelsea 14, liverpool 12, sheffield-wednesday 7, aston-villa 6, blackburn-rovers 6, preston-north-end 5, everton 5, ardwick 4, newcastle-united 4, bolton-wanderers 4, royal-arsenal 4, sheffield-united 2.
+- Gate (pack_gate.measure on a scratch copy of staging, 1905-06 G2 men with a position): 4.5% -> 30.3% (740 men). L1 60 not reached.
+- Also read and not written (own articles): Everton: Makepeace (cricketer page, no football position), J. Taylor (blank), Abbott (inside left / left half), T. McDermott (Everton 1903-1905 only); Arsenal: Ducat (centre forward, right half), A. Gray (defender); Sheffield United: Lipsham (midfielder), Wilkinson (defender); Blackburn: S. Wolstenholme (defender), W. Whittaker (Blackburn 1900-01 only), Davies (staged Bill, article William: tie unproven), Struthers (birth 1879 vs staged 1878); Villa: Wilkes (midfielder), J. Pearson (no infobox), Kingaby; Bolton: none beyond those written.
+- The two staged Billy Scott ids at Everton (william-scott-1882, billy-scott-everton-1865, same birth) both got the same row; the PM may want to dedupe them.
+- Season pages with no use: Aston Villa and Blackpool (no positions); 404: Everton, Newcastle, Arsenal, Bristol City, Sheffield United, Sunderland.
+
 ## Where I stopped
-See the result section at the bottom of this file.
+About 325 of the 388 own-article men are unread (about 60 articles read) (rebuild the list by script: staged 1905-06 men with no positions_*.json row, own article among sources). Read so far, roughly in order: Liverpool, Preston, Sheffield Wednesday, Newcastle, Aston Villa, Blackburn, Bolton, Everton, part of Arsenal and Sheffield United. Not started: Derby, Sunderland, Bury, Middlesbrough, Leeds City, Nottingham Forest, Wolves, Burnley, West Brom, Bristol City, Chelsea/Blackpool/Hull/Stockport article men, Stoke article men, and the other 17 clubs. No site was dead (Wikipedia raw only; no Wikidata).

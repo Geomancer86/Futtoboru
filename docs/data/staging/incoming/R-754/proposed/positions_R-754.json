@@ -2172,6 +2172,138 @@
       "confidence": "low",
       "idMatch": "exact",
       "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Bolton Wanderers 1894-1907; Archibald Freebairn b. 1870 year only, agrees with staged 1870; birth agrees"
+    },
+    {
+      "person": "jack-sharp-1878",
+      "nameAsPrinted": "John Sharp",
+      "club": "everton",
+      "season": "1905-06",
+      "position": "forward",
+      "printedAs": "Outside-right",
+      "source": "https://en.wikipedia.org/wiki/Jack_Sharp",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Everton 1899-1910; John Sharp b. 15 Feb 1878; birth agrees"
+    },
+    {
+      "person": "jimmy-settle-1875",
+      "nameAsPrinted": "Jimmy Settle",
+      "club": "everton",
+      "season": "1905-06",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Settle",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Everton 1899-1908; James Settle b. 5 Sep 1875; birth agrees"
+    },
+    {
+      "person": "tom-booth-1874",
+      "nameAsPrinted": "Tom Booth",
+      "club": "everton",
+      "season": "1905-06",
+      "position": "half-back",
+      "printedAs": "Centre-half",
+      "source": "https://en.wikipedia.org/wiki/Tom_Booth",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Everton 1900-1908; Thomas Edward Booth b. 25 Apr 1874; birth agrees"
+    },
+    {
+      "person": "william-scott-1882",
+      "nameAsPrinted": "William Scott",
+      "club": "everton",
+      "season": "1905-06",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Everton 1904-1912; William Edward Scott b. 17 May 1882; staged twice at Everton (also billy-scott-everton-1865, same birth), the same man; birth agrees"
+    },
+    {
+      "person": "billy-scott-everton-1865",
+      "nameAsPrinted": "Billy Scott",
+      "club": "everton",
+      "season": "1905-06",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Everton 1904-1912; William Edward Scott b. 17 May 1882; staged twice at Everton (also william-scott-1882, same birth), the same man; birth agrees"
+    },
+    {
+      "person": "jimmy-ashcroft-1878",
+      "nameAsPrinted": "Jimmy Ashcroft",
+      "club": "royal-arsenal",
+      "season": "1905-06",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Ashcroft",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Woolwich Arsenal 1900-1908 (staged royal-arsenal); James Ashcroft b. 12 Sep 1878; birth agrees"
+    },
+    {
+      "person": "tim-coleman-1881",
+      "nameAsPrinted": "Tim Coleman",
+      "club": "royal-arsenal",
+      "season": "1905-06",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Tim_Coleman",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Woolwich Arsenal 1902-1908 (staged royal-arsenal); John George Coleman b. 26 Oct 1881; birth agrees"
+    },
+    {
+      "person": "charlie-satterthwaite-1865-2",
+      "nameAsPrinted": "Charlie Satterthwaite",
+      "club": "royal-arsenal",
+      "season": "1905-06",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Satterthwaite",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Woolwich Arsenal 1904-1910 (staged royal-arsenal); Charles Oliver Satterthwaite b. 2 Mar 1877; birth agrees"
+    },
+    {
+      "person": "bobby-templeton-1880",
+      "nameAsPrinted": "Bobby Templeton",
+      "club": "royal-arsenal",
+      "season": "1905-06",
+      "position": "forward",
+      "printedAs": "Outside right",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Woolwich Arsenal 1904-1906 (staged royal-arsenal); Robert Bryson Templeton b. 29 Mar 1880; birth agrees"
+    },
+    {
+      "person": "joe-lievesley-1883",
+      "nameAsPrinted": "Joe Lievesley",
+      "club": "sheffield-united",
+      "season": "1905-06",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Joe_Lievesley",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Sheffield United 1901-1913; Joseph Lievesley b. 25 Jul 1883; birth agrees"
+    },
+    {
+      "person": "harry-johnson-1876",
+      "nameAsPrinted": "Harry Johnson",
+      "club": "sheffield-united",
+      "season": "1905-06",
+      "position": "half-back",
+      "printedAs": "Right half (wing half)",
+      "source": "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "Career-long position from his own Wikipedia article (infobox/lead); article club years cover the season: Sheffield United 1895-1909; William Harrison Johnson b. 4 Jan 1876; birth agrees"
     }
   ]
 }
