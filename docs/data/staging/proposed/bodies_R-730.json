@@ -75,7 +75,7 @@
       },
       {
         "power": "competition",
-        "from": "1871-01-01",
+        "from": "1871",
         "to": null,
         "text": "Runs the FA Challenge Cup (first final 16 March 1872 at The Oval).",
         "sources": [
@@ -98,7 +98,7 @@
       "https://en.wikipedia.org/wiki/The_Football_Association",
       "docs/data/staging/era/events.json#fa-1885-professionalism-legalised"
     ],
-    "notes": "Wikipedia infobox/article: 'does not use the national name English'. Lord Kinnaird president 1890 succeeding Major Francis Marindin (staged fa-1890-kinnaird-succeeds-marindin, unverified). Council, county seats, AGM calendar, majority rules: not on pages read, null. Core id football-association."
+    "notes": "Wikipedia infobox/article: 'does not use the national name English'. Lord Kinnaird president 1890 succeeding Major Francis Marindin (staged fa-1890-kinnaird-succeeds-marindin, unverified). Council, county seats, AGM calendar, majority rules: not on pages read, null. Core id football-association. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "scottish-fa",
@@ -171,7 +171,7 @@
     "powers": [
       {
         "power": "competition",
-        "from": "1877-01-01",
+        "from": "1877",
         "to": null,
         "text": "Ran the inaugural Welsh Cup in 1877; no national league because of the north-south divide.",
         "sources": [
@@ -184,7 +184,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
     ],
-    "notes": "First meeting 2 February 1876 at Wynnstay Arms Hotel, Wrexham, convened to arrange the match against Scotland; name 'Football Association of Wales' agreed at May 1876 meeting at Wynnstay Arms, Ruabon (day not printed). Llewelyn Kenrick first chairman and hon. secretary; in 1897 secretary charged with fraud, Kenrick returned briefly. IFAB affiliation 1886 (infobox). Founders not listed. Core id fa-wales."
+    "notes": "First meeting 2 February 1876 at Wynnstay Arms Hotel, Wrexham, convened to arrange the match against Scotland; name 'Football Association of Wales' agreed at May 1876 meeting at Wynnstay Arms, Ruabon (day not printed). Llewelyn Kenrick first chairman and hon. secretary; in 1897 secretary charged with fraud, Kenrick returned briefly. IFAB affiliation 1886 (infobox). Founders not listed. Core id fa-wales. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "irish-fa",
@@ -309,8 +309,8 @@
   {
     "id": "football-alliance",
     "name": "Football Alliance",
-    "founded": "1889-05-01",
-    "dissolved": "1892-05-01",
+    "founded": "1889",
+    "dissolved": "1892",
     "parents": [],
     "seats": "Founding: nine clubs agreed; Wikipedia names eight bolded (Birmingham St George's, Bootle, Darwen, Grimsby Town, Newton Heath, Small Heath, Sunderland Albion, The Wednesday), ninth not named. Crewe Alexandra, Nottingham Forest, Walsall Town Swifts elected later. Officers: John Holmes president, Harry Mitchell (Mitchell St George's) chairman with a casting vote that settled Long Eaton Rangers v Witton.",
     "majorityRule": null,
@@ -355,7 +355,7 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
       "docs/data/staging/era/events.json#press-1889-football-alliance-formed"
     ],
-    "notes": "Founding day not printed; 'founded' 1889-05-01 is the staged placeholder (certainty season), 'dissolved' likewise (1892 merger into League Second Division, 23 March 1892 resolution staged). Bootle and others failed election to the League in 1890. Stoke joined Alliance for 1890-91."
+    "notes": "Founding day not printed; 'founded' 1889-05-01 is the staged placeholder (certainty season), 'dissolved' likewise (1892 merger into League Second Division, 23 March 1892 resolution staged). Bootle and others failed election to the League in 1890. Stoke joined Alliance for 1890-91. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "scottish-football-league",
@@ -424,7 +424,7 @@
   {
     "id": "southern-league",
     "name": "Southern Football League",
-    "founded": "1894-01-01",
+    "founded": "1894",
     "dissolved": null,
     "parents": [],
     "seats": "Sixteen founder members printed. Division One: Chatham, Clapton, Ilford, Luton Town, Millwall Athletic, Reading, Royal Ordnance Factories, 2nd Scots Guards (withdrew, replaced by Southampton St Mary's), Swindon Town. Division Two: Bromley, Chesham, Maidenhead, New Brompton, Old St Stephen's, Sheppey United, Uxbridge. Votes null.",
@@ -464,13 +464,13 @@
       "https://en.wikipedia.org/wiki/Southern_Football_League",
       "docs/data/staging/era/events.json#press-1894-southern-league-founded"
     ],
-    "notes": "Founding day/month and meeting not printed (founded date is a placeholder, year only). Relation to the FA not stated. An earlier Woolwich Arsenal attempt failed against the London FA. Southern Alliance 1892 was a separate amateur league that folded."
+    "notes": "Founding day/month and meeting not printed (founded date is a placeholder, year only). Relation to the FA not stated. An earlier Woolwich Arsenal attempt failed against the London FA. Southern Alliance 1892 was a separate amateur league that folded. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "midland-league",
     "name": "Midland Football League",
-    "founded": "1889-01-01",
-    "dissolved": "1982-01-01",
+    "founded": "1889",
+    "dissolved": "1982",
     "parents": [],
     "seats": "Eleven clubs in the first season from six counties; names not on the page read: null.",
     "majorityRule": null,
@@ -491,12 +491,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
     ],
-    "notes": "Founded 'in 1889'; dissolved 1982 merging into Northern Counties East League (day/month not printed; dates are year placeholders). Closed once in 1960 and re-formed 1961 as Midland Counties League. Derby County first league club to place a reserve side, 1894-95."
+    "notes": "Founded 'in 1889'; dissolved 1982 merging into Northern Counties East League (day/month not printed; dates are year placeholders). Closed once in 1960 and re-formed 1961 as Midland Counties League. Derby County first league club to place a reserve side, 1894-95. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "northern-league",
     "name": "Northern League",
-    "founded": "1889-01-01",
+    "founded": "1889",
     "dissolved": null,
     "parents": [],
     "seats": "Ten clubs in first season, professional and amateur, not named on the page read: null.",
@@ -518,7 +518,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_League_(football)"
     ],
-    "notes": "Article titled Northern Football League. Amateur-only from 1906 (professional section split 1905). Founding day, founders and any link with the 1888 Northern Football Association not on page read. Date is a year placeholder."
+    "notes": "Article titled Northern Football League. Amateur-only from 1906 (professional section split 1905). Founding day, founders and any link with the 1888 Northern Football Association not on page read. Date is a year placeholder. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "lancashire-fa",
@@ -546,7 +546,7 @@
   {
     "id": "birmingham-county-fa",
     "name": "Birmingham County Football Association",
-    "founded": "1875-01-01",
+    "founded": "1875",
     "dissolved": null,
     "parents": [
       {
@@ -574,12 +574,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_County_Football_Association"
     ],
-    "notes": "Originally named 'Birmingham District and Counties Football Association' (rename date not printed). Formed 1875 after a request from 10 local teams (day not printed; date is a year placeholder). First president Charles Crump, first secretary John Campbell Orr. Brief says 'Birmingham & District/Staffordshire': Staffordshire is a separate row."
+    "notes": "Originally named 'Birmingham District and Counties Football Association' (rename date not printed). Formed 1875 after a request from 10 local teams (day not printed; date is a year placeholder). First president Charles Crump, first secretary John Campbell Orr. Brief says 'Birmingham & District/Staffordshire': Staffordshire is a separate row. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "staffordshire-fa",
     "name": "Staffordshire Football Association",
-    "founded": "1877-01-01",
+    "founded": "1877",
     "dissolved": null,
     "parents": [
       {
@@ -597,17 +597,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Staffordshire_County_Football_Association"
     ],
-    "notes": "Infobox year 1877 only; page is a stub with no history. Senior Cup not mentioned."
+    "notes": "Infobox year 1877 only; page is a stub with no history. Senior Cup not mentioned. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "sheffield-and-hallamshire-fa",
     "name": "Sheffield and Hallamshire County Football Association",
-    "founded": "1867-01-01",
+    "founded": "1867",
     "dissolved": null,
     "parents": [
       {
         "id": "football-association",
-        "from": "1871-01-01",
+        "from": "1871",
         "to": null
       }
     ],
@@ -618,7 +618,7 @@
       {
         "power": "laws",
         "from": "1867-03-06",
-        "to": "1878-01-01",
+        "to": "1878",
         "text": "Member teams played under the Sheffield Rules until 1878 when they were merged with the FA's rules; own first rules issued 6 March 1867.",
         "sources": [
           "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
@@ -639,7 +639,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
     ],
-    "notes": "Names: Sheffield Football Association (1867; Harry Chambers of Sheffield FC first president), rival 'Sheffield New' 1877 became the Hallamshire FA, the two merged at end of 1886-87 as Sheffield and Hallamshire. Exact dates of renaming not printed. FA affiliation 1871 (infobox). Founded date year placeholder (end of January 1867 per text)."
+    "notes": "Names: Sheffield Football Association (1867; Harry Chambers of Sheffield FC first president), rival 'Sheffield New' 1877 became the Hallamshire FA, the two merged at end of 1886-87 as Sheffield and Hallamshire. Exact dates of renaming not printed. FA affiliation 1871 (infobox). Founded date year placeholder (end of January 1867 per text). PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "northumberland-fa",
@@ -715,7 +715,7 @@
     "powers": [
       {
         "power": "competition",
-        "from": "1888-01-01",
+        "from": "1888",
         "to": null,
         "text": "Glasgow Cup first contested 1888.",
         "sources": [
@@ -737,7 +737,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Glasgow_Football_Association"
     ],
-    "notes": "Formed to compete with the older Edinburgh Association (1877). Seventh founder not named."
+    "notes": "Formed to compete with the older Edinburgh Association (1877). Seventh founder not named. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   },
   {
     "id": "east-of-scotland-fa",
@@ -763,7 +763,7 @@
   {
     "id": "northern-fa",
     "name": "Northern Football Association",
-    "founded": "1888-01-01",
+    "founded": "1888",
     "dissolved": null,
     "parents": [],
     "seats": "'Country clubs' (Northumberland, 1888).",
@@ -775,6 +775,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Northumberland_Football_Association"
     ],
-    "notes": "Rival body formed 1888 by Northumberland 'country clubs', based in Morpeth, 'short-lived' after the FA in London refused to recognise it. No dates beyond 1888, no source beyond one sentence; extra row because it is a governing-body conflict with the FA."
+    "notes": "Rival body formed 1888 by Northumberland 'country clubs', based in Morpeth, 'short-lived' after the FA in London refused to recognise it. No dates beyond 1888, no source beyond one sentence; extra row because it is a governing-body conflict with the FA. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
   }
 ]

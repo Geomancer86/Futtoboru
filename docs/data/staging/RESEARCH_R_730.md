@@ -14,3 +14,8 @@ IFAB founding place (Manchester infobox vs London text); Football League first m
 
 ## Null and why
 Seats per delegate, majority rules (IFAB three-quarters is printed for today only), AGM calendars, committee composition, FA council and county seats, transfer powers: not printed on the free pages read. Memberships only where a page prints the list (Alliance 1891-92, Scottish League 1890-91, League 1888-89 as names, Southern League founders partly). Where only a year is printed the date is a year placeholder, noted in each row.
+
+## Fold (R-730, 2026-12-04)
+- `incoming/R-730/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/bodies_R-730.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
