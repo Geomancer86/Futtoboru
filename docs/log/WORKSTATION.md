@@ -1204,3 +1204,4 @@
 - 2026-12-04 · MERGE (research) · R-592 @ 5f91a37b · Irish/FAI/Welsh 1925-39 (test file rebuilt after conflict; validate 0 errors, validate.py 0, pytest subset 396); branch deleted (D49). CLAIM R-596/R-597/R-598 squads 1926-32.
 - 2026-12-04 · MERGE (research) · R-598 @ 660603d2 · 1,014 men 1930-32, 25 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-599 squads 1932-34.
 - 2026-12-04 · MERGE (research) · R-596 @ 4f7f604b · 671 men 1926-28 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-600 squads 1934-36.
+- 2026-12-04 · MERGE (research) · R-597 @ e60e5ca3 · 1,084 men 1928-30 (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-601 squads 1936-38.

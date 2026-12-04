@@ -18445,5 +18445,16 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1904-12-23 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "harold-gough-1890",
+    "drop": "harold-gough-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-12-31 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
