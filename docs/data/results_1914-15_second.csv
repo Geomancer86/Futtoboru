@@ -288,7 +288,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
 ,derby-county,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
 ,derby-county,clapton-orient,0,3,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
-,derby-county,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League NOTE PM (R-541 fold): score derived - the summarising fetch read 1-2 twice (the reverse fixture is Grimsby 1-2 Derby) and 1-1 once; 1-1 kept because only it reproduces the printed table; re-read the printed grid before promotion
+,derby-county,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League SRC:https://footballandthefirstworldwar.org/derby-county-results-191415/ SRC:https://footballandthefirstworldwar.org/grimsby-town-results-1914-15/ NOTE R-551: 1-1 on Sat 27 Mar 1915 as printed on both club results pages (date not staged in the date column)
 ,derby-county,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
 ,derby-county,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
 ,derby-county,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League
