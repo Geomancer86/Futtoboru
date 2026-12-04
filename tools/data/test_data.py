@@ -1168,3 +1168,81 @@ def test_competition_level_is_an_optional_int(pack):
     assert errors(pack) == ""
     edit(pack / "core" / "competitions.json", lambda d: d[0].update({"level": "two"}))
     assert "level" in errors(pack)
+
+
+# ---- VH-2a: health/tuning.json (vice, illness and treatment numbers by era)
+
+def _tuning(pack):
+    return pack / "core" / "health" / "tuning.json"
+
+
+def test_tuning_ships_clean_and_every_number_is_a_placeholder():
+    rows = json.loads((ROOT / "core" / "health" / "tuning.json").read_text(encoding="utf-8"))
+    assert {r["group"] for r in rows} == set(validate.TUNING_GROUPS)
+    assert all(r["confidence"] == "placeholder" for r in rows)
+    assert all(r["id"] == f"{r['group']}-{r['key']}-{r['from']}" for r in rows)  # ids stable
+
+
+def test_tuning_wrong_group_type_and_confidence_are_errors(pack):
+    def bad(d):
+        d[0]["group"] = "gambling"
+        d[1]["value"] = "high"
+        d[2]["confidence"] = "verified"
+    edit(_tuning(pack), bad)
+    out = errors(pack)
+    assert "group" in out and "must be one of" in out
+    assert "value" in out
+    assert "placeholder" in out
+
+
+def test_tuning_id_must_follow_group_key_from(pack):
+    edit(_tuning(pack), lambda d: d[0].update({"id": "drink-habits-shape"}))
+    assert "must be `<group>-<key>-<from>`" in errors(pack)
+
+
+def test_tuning_eras_must_not_overlap_or_leave_a_gap(pack):
+    def two_eras(d):
+        first = d[0]
+        first["to"] = 1889
+        later = dict(first, id=f"{first['group']}-{first['key']}-1891", **{"from": 1891})
+        later.pop("to", None)
+        d.append(later)
+    edit(_tuning(pack), two_eras)
+    assert "no value for seasons 1890-1890" in errors(pack)
+
+    def overlap(d):
+        d[-1]["from"] = 1889
+        d[-1]["id"] = f"{d[-1]['group']}-{d[-1]['key']}-1889"
+    edit(_tuning(pack), overlap)
+    assert "overlaps the era before" in errors(pack)
+
+    def fixed(d):
+        d[-1]["from"] = 1890
+        d[-1]["id"] = f"{d[-1]['group']}-{d[-1]['key']}-1890"
+    edit(_tuning(pack), fixed)
+    assert errors(pack) == ""
+
+
+def test_tuning_must_cover_the_first_and_last_seasons(pack):
+    def late(d):
+        d[0]["from"] = 1890
+        d[0]["id"] = f"{d[0]['group']}-{d[0]['key']}-1890"
+    edit(_tuning(pack), late)
+    assert "no value for the 1888 season" in errors(pack)
+
+    def early_end(d):
+        d[0]["from"] = 1888
+        d[0]["id"] = f"{d[0]['group']}-{d[0]['key']}-1888"
+        d[0]["to"] = 1889
+    edit(_tuning(pack), early_end)
+    assert "no value after season 1889" in errors(pack)
+
+
+def test_tuning_to_before_from_and_twice_listed(pack):
+    def bad(d):
+        d[0]["to"] = 1880
+        d.append(dict(d[1]))
+    edit(_tuning(pack), bad)
+    out = errors(pack)
+    assert "`to` 1880 is before `from` 1888" in out
+    assert "is listed twice" in out

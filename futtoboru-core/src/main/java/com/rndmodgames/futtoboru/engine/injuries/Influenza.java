@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
+import com.rndmodgames.futtoboru.engine.vices.VicesTuning;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -147,6 +148,7 @@ public final class Influenza {
             return all;
         }
         LocalDate day = today.toLocalDate();
+        VicesTuning.setDay(day);
         for (Wave wave : waves) {
             for (Club club : ContractManager.uniqueClubs(game)) {
                 Place place = placeOf.apply(club);
@@ -215,6 +217,18 @@ public final class Influenza {
         return struck;
     }
 
+    /** VH-2a: the code defaults of the "influenza" tuning group (health/tuning.json overlays them per era). */
+    public static Map<String, Double> codeDefaults() {
+        Map<String, Double> m = new LinkedHashMap<>();
+        m.put("age-step", (double) AGE_STEP);
+        m.put("age-min", (double) AGE_MIN);
+        m.put("age-max", (double) AGE_MAX);
+        m.put("condition-mid", (double) CONDITION_MID);
+        m.put("condition-min", (double) CONDITION_MIN);
+        m.put("condition-max", (double) CONDITION_MAX);
+        return m;
+    }
+
     /** A man's chance today: the wave's daily chance times his age and condition factors. */
     static double chance(Wave wave, Player p, LocalDate day) {
         return wave.dailyChance() * ageFactor(p, day) * conditionFactor(p) * Constitution.illnessFactor(p); // VH-3a
@@ -225,14 +239,18 @@ public final class Influenza {
             return 1;
         }
         long age = ChronoUnit.YEARS.between(p.getPerson().getBirthDate().toLocalDate(), day);
-        return Math.max(AGE_MIN, Math.min(AGE_MAX, 1 + (age - 25) * AGE_STEP));
+        return Math.max(VicesTuning.num("influenza", "age-min", AGE_MIN),
+                Math.min(VicesTuning.num("influenza", "age-max", AGE_MAX),
+                        1 + (age - 25) * VicesTuning.num("influenza", "age-step", AGE_STEP)));
     }
 
     static double conditionFactor(Player p) {
         if (p.getCondition() == null) {
             return 1;
         }
-        return Math.max(CONDITION_MIN, Math.min(CONDITION_MAX, 1 + (CONDITION_MID - p.getCondition()) / 100.0));
+        return Math.max(VicesTuning.num("influenza", "condition-min", CONDITION_MIN),
+                Math.min(VicesTuning.num("influenza", "condition-max", CONDITION_MAX),
+                        1 + (VicesTuning.num("influenza", "condition-mid", CONDITION_MID) - p.getCondition()) / 100.0));
     }
 
     /** @return the club's men abed with influenza on that day */

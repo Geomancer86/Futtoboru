@@ -22,7 +22,9 @@ import java.util.List;
  *       of the engine's {@code match.ecs.body.Shape} with the label {@code getShape().label()} (kick-off spots come
  *       from there); a man whose own {@link Player#getPosition()} differs plays out of position;</li>
  *   <li>{@link #getStyle()} is the club style (dribbling / combination) for the AI's intent weights;</li>
- *   <li>{@link #getCaptainId()} is one of the eleven (or {@code null} with nobody on the sheet).</li>
+ *   <li>{@link #getCaptainId()} is one of the eleven (or {@code null} with nobody on the sheet);</li>
+ *   <li>{@link #getTactic()} (TAC-01) is the tactic in force, never null: the shape and style above are derived from
+ *       it, so every engine reads one source ({@code engine.tactics.TacticCompiler} compiles it for each engine).</li>
  * </ul>
  * The sheet holds ids only (no game objects), so it is plain state in the save (an optional field: saves without
  * it load, and the sheet is picked again).
@@ -50,6 +52,11 @@ public class TeamSheet implements Serializable {
     private Long penaltyTakerId;
     /** XI-ROTATE: the mode the eleven was last filled by (optional; null: Best XI, as an old save). */
     private SelectionMode selectionMode;
+    /**
+     * TAC-01: the tactic in force (a copy, frozen with the sheet); null = the plain tactic of the shape and style
+     * fields ({@link Tactic#fromLegacy}), as every sheet before TAC-01. When set, shape and style follow it.
+     */
+    private Tactic tactic;
 
     public TeamSheet() {
     }
@@ -82,6 +89,7 @@ public class TeamSheet implements Serializable {
         c.standingOrder = standingOrder;
         c.penaltyTakerId = penaltyTakerId;
         c.selectionMode = selectionMode;
+        c.tactic = tactic != null ? tactic.copy() : null;
         return c;
     }
 
@@ -209,7 +217,7 @@ public class TeamSheet implements Serializable {
             ids.set(s, placed[s]);
         }
         playerIds = ids;
-        shape = newShape;
+        setShape(newShape);
     }
 
     /** The stored list, repaired to exactly {@link TeamShape#SLOTS} entries (a damaged save). */
@@ -236,21 +244,70 @@ public class TeamSheet implements Serializable {
         this.clubId = clubId;
     }
 
+    /** The shape: the tactic's when the sheet has one (TAC-01), else the stored shape. */
     public TeamShape getShape() {
+        if (tactic != null) {
+            return tactic.getShape();
+        }
         return shape != null ? shape : TeamShape.TWO_THREE_FIVE;
     }
 
-    /** Sets the shape without moving anybody; the editor uses {@link #reshape(TeamShape)}. */
+    /** Sets the shape (and the tactic's) without moving anybody; the editor uses {@link #reshape(TeamShape)}. */
     public void setShape(TeamShape shape) {
         this.shape = shape;
+        if (tactic != null && shape != null) {
+            tactic.setShape(shape);
+        }
     }
 
+    /** The club style the old code paths read: the tactic's passing game (TAC-01) when set, else the stored style. */
     public ClubStyle getStyle() {
+        if (tactic != null) {
+            return tactic.legacyStyle();
+        }
         return style != null ? style : ClubStyle.COMBINATION;
     }
 
+    /** Sets the style; a tactic on the sheet takes the matching passing game ({@link Tactic#setLegacyStyle}). */
     public void setStyle(ClubStyle style) {
         this.style = style;
+        if (tactic != null) {
+            tactic.setLegacyStyle(style);
+        }
+    }
+
+    /**
+     * TAC-01: the tactic in force, never null: the sheet's own, or the plain tactic of its shape and style (a fresh
+     * object, not stored; {@link Tactic#fromLegacy}) for a sheet that has none (every sheet before TAC-01).
+     */
+    public Tactic getTactic() {
+        if (tactic != null) {
+            return tactic;
+        }
+        return Tactic.fromLegacy(Tactic.DEFAULT_ID, getShape(), getStyle(), null);
+    }
+
+    /** TAC-01: true when the sheet carries its own tactic (false: it plays the plain one of its shape and style). */
+    public boolean hasTactic() {
+        return tactic != null;
+    }
+
+    /**
+     * TAC-01: puts a copy of {@code t} in force: the men move to the new shape ({@link #reshape}), and the stored
+     * shape and style follow it so old code paths keep reading the same; null takes the tactic off (the sheet plays
+     * the plain tactic of its shape and style again).
+     */
+    public void applyTactic(Tactic t) {
+        if (t == null) {
+            tactic = null;
+            return;
+        }
+        Tactic c = t.copy();
+        tactic = null;
+        reshape(c.getShape());
+        tactic = c;
+        shape = c.getShape();
+        style = c.legacyStyle();
     }
 
     public Long getCaptainId() {

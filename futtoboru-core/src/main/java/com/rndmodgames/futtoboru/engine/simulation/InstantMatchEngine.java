@@ -18,6 +18,10 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCompiler;
+import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEffect;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
@@ -45,6 +49,10 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
  *   lowers both sides' goals and widens the form on the day a little, frost widens it more (placeholders, D30)
  * - MATCH-05: from the 1891 laws ({@code rules.penaltyKick}) each half may bring each side a penalty kick, taken by
  *   its penalty man against the other keeper ({@link PenaltyKicks}, its own {@code "penalties"} fork)
+ * - TAC-02: each side's tactic ({@link TeamSheet#getTactic}, compiled by {@link TacticCompiler}) multiplies its attack
+ *   and defence in each half (the steps, their mud / frost / wind / second-half factors, the counters against the
+ *   other side's tactic) and widens its form range by its variance; the default tactic is exactly neutral, so a match
+ *   without chosen tactics is drawn bit for bit as before (no new draw in any case)
  *
  * @author Geomancer86
  */
@@ -120,8 +128,13 @@ public final class InstantMatchEngine implements MatchEngine {
                 : surface == Surface.MUDDY ? MUD_RANDOMNESS_MIN : RANDOMNESS_MIN;
         double formMax = surface == Surface.FROZEN ? FROST_RANDOMNESS_MAX
                 : surface == Surface.MUDDY ? MUD_RANDOMNESS_MAX : RANDOMNESS_MAX;
-        double homeRandom = formMin + (random.nextDouble() * (formMax - formMin));
-        double awayRandom = formMin + (random.nextDouble() * (formMax - formMin));
+        // TAC-02: a side's tactic variance widens its own range (the same draw; 0 keeps the range bit for bit)
+        double homeMin = formMin - home.tactic.variance();
+        double homeMax = formMax + home.tactic.variance();
+        double awayMin = formMin - away.tactic.variance();
+        double awayMax = formMax + away.tactic.variance();
+        double homeRandom = homeMin + (random.nextDouble() * (homeMax - homeMin));
+        double awayRandom = awayMin + (random.nextDouble() * (awayMax - awayMin));
         home.form = homeAdvantage * homeRandom;
         away.form = awayRandom;
 
@@ -129,9 +142,20 @@ public final class InstantMatchEngine implements MatchEngine {
         MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"));
         double ground = surface == Surface.MUDDY ? MUD_GOALS : 1.0;
 
+        // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)
+        boolean mud = surface == Surface.MUDDY;
+        boolean frost = surface == Surface.FROZEN;
+        boolean windy = fixture.weather().wind().edge >= MatchWeather.Wind.STRONG.edge; // a high wind, any way
+        TacticCatalogue.Factors homeCounter = home.tactic.against(away.tactic);
+        TacticCatalogue.Factors awayCounter = away.tactic.against(home.tactic);
+        TacticCatalogue.Factors[] homeTactic = {null, tactic(home.tactic, 1, mud, frost, windy, homeCounter),
+                tactic(home.tactic, 2, mud, frost, windy, homeCounter)};
+        TacticCatalogue.Factors[] awayTactic = {null, tactic(away.tactic, 1, mud, frost, windy, awayCounter),
+                tactic(away.tactic, 2, mud, frost, windy, awayCounter)};
+
         double firstShare = GoalMinutes.FIRST_HALF_SHARE;
         Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, ground * wind(toss, 1, true),
-                ground * wind(toss, 1, false), random.fork("half:1"));
+                ground * wind(toss, 1, false), homeTactic[1], awayTactic[1], random.fork("half:1"));
         // MATCH-05: from the 1891 laws each half may bring a penalty kick, drawn on its own fork (nothing is drawn
         // before the laws have it, so a match of 1888-89 is the same draw for draw)
         RandomSource penalties = PenaltyKicks.inForce(fixture) ? random.fork("penalties") : null;
@@ -158,7 +182,8 @@ public final class InstantMatchEngine implements MatchEngine {
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
                 decisions.homeGoalFactor() * ground * wind(toss, 2, true),
-                decisions.awayGoalFactor() * ground * wind(toss, 2, false), random.fork("half:2"));
+                decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
+                random.fork("half:2"));
         if (penalties != null) {
             second = penalties(second, home2, away2, HALF, FULL_TIME, first.homeGoals, first.awayGoals,
                     first.homeScorers.size(), first.awayScorers.size(), kicks, penalties);
@@ -188,6 +213,13 @@ public final class InstantMatchEngine implements MatchEngine {
         return (with > 0) == home ? 1.0 + toss.edge() : 1.0 - toss.edge();
     }
 
+    /** TAC-02: a side's tactic multipliers in a half, the counters included (exactly 1 for the default tactic). */
+    static TacticCatalogue.Factors tactic(TacticEffect effect, int half, boolean mud, boolean frost, boolean wind,
+            TacticCatalogue.Factors counter) {
+        TacticCatalogue.Factors f = effect.instant(half, mud, frost, wind);
+        return new TacticCatalogue.Factors(f.attack() * counter.attack(), f.defence() * counter.defence());
+    }
+
     private static InjuryRules rules(MatchFixture fixture) {
         return fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
     }
@@ -201,6 +233,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final int men;
         final double condition;
         final double spirits;
+        /** TAC-02: the side's compiled tactic (hooks neutral until TAC-05/06/07). */
+        final TacticEffect tactic;
         double form = 1.0;
 
         Side(TeamSheet sheet, Club club, List<MatchInjury> injuries, java.time.LocalDateTime kickOff) {
@@ -217,6 +251,7 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
+            this.tactic = TacticCompiler.compile(sheet.getTactic(), TacticContext.of(kickOff));
         }
 
         private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {
@@ -227,6 +262,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = first.men;
             this.condition = first.condition;
             this.spirits = first.spirits;
+            this.tactic = first.tactic;
             this.form = first.form;
         }
 
@@ -290,18 +326,20 @@ public final class InstantMatchEngine implements MatchEngine {
      * One half, minutes {@code (from, to]}. G-02 (D19-3): a passenger is worth less from his minute on, a man carried
      * off nothing while off, counted inside the half only. A side's goals over the match stay capped at
      * {@link #MAX_GOALS}. MATCH-02: {@code homeWord} / {@code awayWord} multiply each side's goal expectation (the
-     * words at the interval; 1 in the first half).
+     * words at the interval; 1 in the first half). TAC-02: {@code homeTactic} / {@code awayTactic} multiply each
+     * side's attack and defence (exactly 1 for the default tactic).
      */
     private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
-            int homeBefore, int awayBefore, double homeWord, double awayWord, RandomSource random) {
+            int homeBefore, int awayBefore, double homeWord, double awayWord, TacticCatalogue.Factors homeTactic,
+            TacticCatalogue.Factors awayTactic, RandomSource random) {
         double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
                 * home.condition * home.spirits;
         double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
-        double homeAttack = home.strength.attack() * homeFactor;
-        double homeDefence = home.strength.defence() * homeFactor;
-        double awayAttack = away.strength.attack() * awayFactor;
-        double awayDefence = away.strength.defence() * awayFactor;
+        double homeAttack = home.strength.attack() * homeFactor * homeTactic.attack();
+        double homeDefence = home.strength.defence() * homeFactor * homeTactic.defence();
+        double awayAttack = away.strength.attack() * awayFactor * awayTactic.attack();
+        double awayDefence = away.strength.defence() * awayFactor * awayTactic.defence();
 
         int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
         int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);

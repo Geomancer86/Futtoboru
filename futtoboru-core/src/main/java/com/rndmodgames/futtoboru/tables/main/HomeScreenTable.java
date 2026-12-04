@@ -220,6 +220,12 @@ public class HomeScreenTable extends VisTable {
             String opponent = fixture.opponent() != null ? fixture.opponent() : text("dashboard_opponent_tbd");
             line(card, format("dashboard_fixture_line", opponent, text(fixture.home() ? "dashboard_home" : "dashboard_away")),
                     "text.primary");
+            // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, so the player spots it at a glance
+            if (fixture.tags() != null && !fixture.tags().isEmpty()) {
+                card.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badges(fixture.tags())).left().growX()
+                        .minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
+                card.row();
+            }
             String competition = fixture.competition() != null ? fixture.competition() : matchType(fixture.matchType());
             line(card, competition + ", " + GameFormat.weekdayDate(fixture.date()), "text.secondary");
             String when = fixture.daysUntil() <= 0 ? text("dashboard_today")

@@ -41,6 +41,14 @@ public final class NewGameFixture {
         return setUp(application);
     }
 
+    /**
+     * FIX-CUPSHARE: a new game on the data already loaded, without the rebuild of {@link #newGameInSession}: what a
+     * game writes to its competitions must not reach the loaded data, nor this second game.
+     */
+    public static SaveGame newGameOnLoadedData(Futtoboru application) {
+        return setUp(application);
+    }
+
     private static SaveGame setUp(Futtoboru application) {
         DatabaseLoader.getInstance(); // the data, loaded
         Season season = DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
@@ -51,7 +59,7 @@ public final class NewGameFixture {
         pinInstant(game);
         bind(application, game);
 
-        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");
         List<Country> selected = new ArrayList<>();
         selected.add(england);
