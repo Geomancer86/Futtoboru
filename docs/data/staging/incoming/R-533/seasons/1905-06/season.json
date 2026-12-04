@@ -1,0 +1,228 @@
+{
+  "id": "1905-06",
+  "name": "1905-06 Season",
+  "description": "Staged pack for the 1905-06 season: First Division and Second Division of 20 clubs each (the League grew from 36 to 40 clubs), two up and two down, FA Cup of 64 clubs in round 1 proper (start state stays 1888-89).",
+  "start": "1905-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+    "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1905-06",
+      "competition": "football-league",
+      "name": "1905-06 Football League First Division",
+      "participants": [
+        "liverpool",
+        "preston-north-end",
+        "sheffield-wednesday",
+        "newcastle-united",
+        "ardwick",
+        "bolton-wanderers",
+        "small-heath",
+        "aston-villa",
+        "blackburn-rovers",
+        "stoke",
+        "everton",
+        "royal-arsenal",
+        "sheffield-united",
+        "sunderland",
+        "derby-county",
+        "notts-county",
+        "bury",
+        "middlesbrough",
+        "nottingham-forest",
+        "wolverhampton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; results are in docs/data/results_1905-06_first.csv). The First Division grew from 18 to 20 clubs: Liverpool and Bolton Wanderers came up, nobody went down in 1905 (staged era event league-1905-annual-meeting-expansion-twenty-clubs). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1905-06",
+      "competition": "football-league-second",
+      "name": "1905-06 Football League Second Division",
+      "participants": [
+        "bristol-city",
+        "newton-heath",
+        "chelsea",
+        "west-bromwich-albion",
+        "hull-city",
+        "leeds-city",
+        "leicester-fosse",
+        "grimsby-town",
+        "burnley",
+        "stockport-county",
+        "bradford-city",
+        "barnsley",
+        "lincoln-city",
+        "blackpool",
+        "gainsborough-trinity",
+        "glossop-north-end",
+        "burslem-port-vale",
+        "chesterfield-town",
+        "burton-united",
+        "clapton-orient"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page: the previous 16 (Doncaster Rovers out) plus the elected Chelsea, Hull City, Leeds City, Stockport County and Clapton Orient (see history.json). Manchester United is staged as `newton-heath`, Glossop `glossop-north-end`, Chesterfield `chesterfield-town`."
+    },
+    {
+      "id": "fa-cup-1905-06",
+      "competition": "fa-cup",
+      "name": "1905-06 FA Cup",
+      "participants": [
+        "small-heath",
+        "preston-north-end",
+        "blackpool",
+        "crystal-palace",
+        "bury",
+        "nottingham-forest",
+        "liverpool",
+        "leicester-fosse",
+        "southampton",
+        "portsmouth",
+        "stoke",
+        "blackburn-rovers",
+        "aston-villa",
+        "kings-lynn",
+        "sheffield-wednesday",
+        "bristol-rovers",
+        "crewe-alexandra",
+        "barnsley",
+        "middlesbrough",
+        "bolton-wanderers",
+        "sunderland",
+        "notts-county",
+        "derby-county",
+        "kettering",
+        "lincoln-city",
+        "stockport-county",
+        "burslem-port-vale",
+        "gainsborough-trinity",
+        "everton",
+        "west-bromwich-albion",
+        "sheffield-united",
+        "ardwick",
+        "bishop-auckland",
+        "wolverhampton-wanderers",
+        "royal-arsenal",
+        "west-ham-united",
+        "newcastle-united",
+        "grimsby-town",
+        "new-brompton",
+        "northampton-town",
+        "tottenham-hotspur",
+        "burnley",
+        "fulham",
+        "queens-park-rangers",
+        "brentford",
+        "bristol-city",
+        "brighton-and-hove-albion",
+        "swindon-town",
+        "newton-heath",
+        "staple-hill",
+        "norwich-city",
+        "tunbridge-wells-rangers",
+        "bradford-city",
+        "barrow",
+        "millwall-athletic",
+        "burton-united",
+        "hull-city",
+        "reading",
+        "clapton-orient",
+        "chesterfield-town",
+        "new-crusaders",
+        "plymouth-argyle",
+        "worcester-city",
+        "watford"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 40,
+          "confidence": "medium",
+          "notes": "Round 1 proper had 64 clubs: 24 qualifiers, 29 Football League clubs and 11 Southern League clubs on byes (24 + 29 + 11 = 64, as the Wikipedia 1905-06 FA Cup page prints). Eleven League clubs went through the qualifying rounds: Chelsea, Hull City, Leeds City and Clapton Orient from the first qualifying round, and Barnsley, Bradford City, Burslem Port Vale, Burton United, Gainsborough Trinity, Glossop and Stockport County from the fourth; the other 29 (the 20 First Division clubs and nine Second Division clubs) entered in round 1 proper. So 40 clubs skipped all qualifying rounds. The previous-run round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+        ],
+        "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1905-09-23, four qualifying rounds 7 Oct, 28 Oct, 18 Nov and 9 Dec, round 1 proper Sat 1906-01-13 (32 ties; replays 17 and 18 Jan, Blackpool v Crystal Palace second replay 22 Jan at Villa Park, Birmingham), round 2 02-03 (replays 7 Feb; Brighton v Middlesbrough second replay 12 Feb at Bramall Lane), round 3 02-24 (Tottenham v Birmingham replay 02-28), round 4 03-10 (Birmingham v Newcastle replay 03-14), semi-finals 03-31, final 04-21. The FA abolished the intermediate round (staged 1900-01 to 1904-05) and cut the non-League places (at most 24 non-League clubs reach round 1 proper); rounds run Round 1 to the Final (R1 32 ties, R2 16, R3 8, R4 4 = quarter-finals)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page, in tie order (home side first; 32 ties). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`; `new-crusaders` and `worcester-city` are not staged clubs yet. The real entry is reference (D17)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+        "notes": "Opening rule carried from 1904-05 (first Saturday of September). Opening day seen on the footballsite.co.uk club pages read (Liverpool, Newcastle United, Aston Villa, Sunderland and others): Saturday 2 September 1905 (e.g. Sunderland 3-2 Newcastle United, Liverpool at Woolwich Arsenal); the Wikipedia page prints no first or last day."
+      },
+      "closes": {
+        "onOrBefore": "04-28",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+        "notes": "Last Saturday seen on the pages read: 28 April 1906 (e.g. Bolton 1-1 Newcastle United, Sunderland v Bury); one later league match, Mon 30 April 1906 Newcastle United 3-0 Blackburn Rovers, is printed on the Newcastle page. Not printed on Wikipedia; the date is a placeholder taken from those pages. Dated single matches: 11 November 1905 (Newcastle 8-0 Wolves; Middlesbrough 1-5 Liverpool), 30 December 1905 (Newcastle 1-1 Sunderland, 50,000), 6 January 1906 (Derby 1-1 Middlesbrough), 10 March 1906 (Sunderland 7-2 Wolves)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+      ],
+      "notes": "R-533: both divisions of 20 clubs (38 matches each, 380 fixtures) on one Saturday calendar; Christmas Day was a league match day in 1905 (Monday 25 December: Liverpool 2-2 Bolton and others per footballsite pages) (the 12-25 bar staged for 1900-05 is dropped for this season). Midweek stays the 1888-89 Wednesday. Match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup",
+          "notes": "Preliminary round played Saturday 1905-09-23 (Wikipedia 1905-06 FA Cup); the rule gives the first Saturday of September."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. The first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-21",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup",
+          "notes": "1905-06 FA Cup final: Everton 1-0 Newcastle United, Crystal Palace, Sat 21 April 1906 (75,609; referee F. Kirkham, Preston; Alex Young 77). Semi-finals 31 March 1906; round 1 proper 13 January 1906."
+        },
+        "properFrom": "01-13",
+        "daysBetweenRounds": 21,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+        ],
+        "notes": "R-533: preliminary round Sat 1905-09-23, qualifying rounds 7 Oct, 28 Oct, 18 Nov, 9 Dec, R1 proper Sat 1906-01-13, R2 02-03, R3 02-24, R4 03-10, SF 03-31, F 04-21. Rounds run three weeks apart on the printed days (3 Feb, 24 Feb, 10 Mar are 21, 14 days; the 21-day rhythm is a placeholder); dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-533: calendar rules of 1905-06 from the dates on the Wikipedia and footballsite pages read."
+  }
+}
