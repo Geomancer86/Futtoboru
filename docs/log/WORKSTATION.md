@@ -1143,3 +1143,4 @@
 - 2026-12-04 · MERGE · ERA-94 @ 9a4e0b7fc · Pack A laws epoch: 1895 referee full control (sourced; brief said 1894), 1902 penalty area by match date, nets by match date, keeper own-half handling pinned; CAL-E 5/5; ecs-0.45 Branch deleted (D49).
 - 2026-12-04 · MERGE · UX-01 @ 690b6f45a · forward navigation + breadcrumb (last 4 pages, entity subjects), Alt+arrows and mouse 4/5 Branch deleted (D49).
 - 2026-12-04 · CLAIM · UX-03 · D60 P4: tooltip pass over screens lacking tips
+- 2026-12-04 · CLAIM · PRESS-01 · D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds
