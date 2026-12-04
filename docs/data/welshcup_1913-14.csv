@@ -8,7 +8,7 @@ RP2,,druids,summerhill,2,3,,,https://www.rsssf.org/tablesw/wal1914.html
 RP2,,johnstown,gwersyllt,0,0,,,https://www.rsssf.org/tablesw/wal1914.html
 RP2,,rhos,chirk,1,0,,,https://www.rsssf.org/tablesw/wal1914.html
 RP2,,shrewsbury-wanderers,hadley-castle-cw,2,3,,,https://www.rsssf.org/tablesw/wal1914.html
-RP2,,holywell-united,connahs-quay-and-shotton,0,5,,,https://www.rsssf.org/tablesw/wal1914.html
+RP2,,holywell,connahs-quay-shotton,0,5,,,"https://www.rsssf.org/tablesw/wal1914.html;id holywell-united -> holywell: Wikipedia Holywell Town F.C.: the Holywell club (founded 1880) 'renamed during the middle of the 1900s' Holywell United, won the North Wales Coast League 1913-14 (R-550);id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)"
 RP2,,pembroke-dock-athletic,port-talbot-town,2,2,,,https://www.rsssf.org/tablesw/wal1914.html
 RP2,,aberdare-athletic,mardy,,,,,"https://www.rsssf.org/tablesw/wal1914.html;printed w/o (walkover); Aberdare advance;Aberdare advance, yet Mardy are printed in Round 3 (0-0 Llanelly): printed inconsistency kept"
 RP2,,lysaghts-excelsior,troedyrhiw-stars,1,3,,,https://www.rsssf.org/tablesw/wal1914.html
@@ -26,7 +26,7 @@ R1,,llandudno-fc,dolgarrog,1,8,,,https://www.rsssf.org/tablesw/wal1914.html;prin
 R1,,holyhead-swifts,colwyn-bay-fc,1,1,,,https://www.rsssf.org/tablesw/wal1914.html
 R1,,hadley-castle-cw,rhos,4,2,,,https://www.rsssf.org/tablesw/wal1914.html
 R1,,summerhill,gwersyllt,1,0,,,https://www.rsssf.org/tablesw/wal1914.html
-R1,,connahs-quay-and-shotton,rhyl-1900,4,2,,,https://www.rsssf.org/tablesw/wal1914.html
+R1,,connahs-quay-shotton,rhyl-1900,4,2,,,https://www.rsssf.org/tablesw/wal1914.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
 R1,,denbigh-town,northern-nomads,,,,,https://www.rsssf.org/tablesw/wal1914.html;printed w/o (walkover); Denbigh Town advance
 R1,,bala-press,machynlleth,1,2,,,https://www.rsssf.org/tablesw/wal1914.html;printed note: Machynlleth disqualified
 R1,,newtown,aberystwyth-town,3,2,,,https://www.rsssf.org/tablesw/wal1914.html
@@ -43,7 +43,7 @@ R1r,,port-talbot-town,mond-nickel-works,1,0,,,https://www.rsssf.org/tablesw/wal1
 R1r,,aberdare-athletic,troedyrhiw-stars,0,4,,,https://www.rsssf.org/tablesw/wal1914.html
 R2,,llandudno-fc,colwyn-bay-fc,3,1,,,https://www.rsssf.org/tablesw/wal1914.html
 R2,,summerhill,hadley-castle-cw,3,0,,,https://www.rsssf.org/tablesw/wal1914.html
-R2,,denbigh-town,connahs-quay-and-shotton,5,1,,,https://www.rsssf.org/tablesw/wal1914.html
+R2,,denbigh-town,connahs-quay-shotton,5,1,,,https://www.rsssf.org/tablesw/wal1914.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
 R2,,bala-press,newtown,1,5,,,https://www.rsssf.org/tablesw/wal1914.html
 R2,,rhayader,llanidloes,1,3,,,https://www.rsssf.org/tablesw/wal1914.html
 R2,,port-talbot-town,llanelli,3,3,,,https://www.rsssf.org/tablesw/wal1914.html
