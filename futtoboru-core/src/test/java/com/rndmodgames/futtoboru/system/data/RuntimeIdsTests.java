@@ -105,7 +105,24 @@ class RuntimeIdsTests {
                 (madeInPlay(signed, k) ? madeInSquads : data).add(k);
             }
         }
-        for (Competition comp : DatabaseLoader.getInstance().getCompetitions()) {
+        // FIX-CUPSHARE: the game plays on its own copies of the data competitions (same ids); the loader's originals
+        // are never reachable from the game, so the game's copies are its data objects
+        List<Competition> gameCompetitions = new ArrayList<>(game.getAllCups());
+        gameCompetitions.addAll(game.getAllLeagues());
+        for (Competition original : DatabaseLoader.getInstance().getCompetitions()) {
+            for (Competition comp : gameCompetitions) {
+                assertFalse(comp == original, "the game holds the loader's " + original.getDataId());
+                for (CompetitionEdition e : comp.getEditions()) {
+                    for (CompetitionEdition o : original.getEditions()) {
+                        assertFalse(e == o, "the game holds the loader's edition " + o.getDataId());
+                    }
+                }
+            }
+        }
+        for (Competition comp : gameCompetitions) {
+            if (comp.getDataId() == null) {
+                continue; // made in play: its editions are listed below
+            }
             data.add(comp);
             for (CompetitionEdition e : comp.getEditions()) {
                 if (e.getDataId() != null) {
