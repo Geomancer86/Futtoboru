@@ -1184,3 +1184,6 @@
 - 2026-12-04 · MERGE · ERA-25 @ c4ddf7664 · laws 1903-1925 from the match day, AiReading offside line fixed for 1925, W-M / third back / free-kick specialist playable in ECS; ecs-0.46 Branch deleted (D49).
 - 2026-12-04 · MERGE · CAL-R1 @ e59b76d4 · D61 advisory realism suite (for the D61 session); batch SCO-1890b + CHARITY-01 + ERA-25 + CAL-R1: **full fast tier green** (mvn -pl futtoboru-core test, 0 failures) — develop green again; merge hold lifted.
 - 2026-12-04 · NOTE · **To B3:** FIX-SCO is already done by WS SCO-1890b (merged 015643185): the 8 fast-tier reds (counts, positions, places, pitches/stands, kits) and the 6 tools/data pytest reds (positions, Spanish histories, identities, staging dedup, staging.py later-club squads). Please drop FIX-SCO.
+
+- 2026-12-04 · CLAIM · RULE-DIV · D61 F6 divisions/promotion one source (Opus)
+- 2026-12-04 · CLAIM · WORLD-D · D61 F9 design: world settings (docs)
