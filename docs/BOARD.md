@@ -14,7 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
 | ERA-25: D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS | WORKSTATION | `ws/ERA-25` | 2026-12-04 |
 | DISMISS-CHECK: secretary dismissals 7-12/season on develop (bot seed 1888) vs bound 5: bisect today's merges, fix if a regression | WORKSTATION | `ws/DISMISS-CHECK` | 2026-12-04 |
-| PLACE-01 (D61 F7): places (town, area, population by year) as a core kind; club -> town link (queued) | BOOK3PRO | `b3/PLACE-01` | 2026-12-04 |
 | FIX-RED2: develop red after 4 Dec merges: ContractsTests weekly wages booked 3x, InjuryGameTests same-seed injuries moved, EcsSideFactorsTest settled golden moved | WORKSTATION | `ws/FIX-RED2` | 2026-12-04 |
 | CAL-R1: D61 F8 realism suite (pushed e59b76d4e, merge held until develop is green; D60 PM merges it in its first batch): CalibrationBands beyond goals and H/D/A (table spread champion/bottom ±15%, scoreline distribution, attendance median vs recorded gates ±20%) per season, advisory until L2 | WORKSTATION | `ws/CAL-R1` | 2026-12-04 |
 | RULE-DIV: D61 F6: league.divisions / league.promotion read as the one source where SecondDivision/TestMatches use other params (1892 two divisions, 1898 automatic promotion); both engines unaffected | WORKSTATION | `ws/RULE-DIV` | 2026-12-04 |
