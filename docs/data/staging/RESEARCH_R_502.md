@@ -35,3 +35,14 @@ Manchester City `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal
 1. Votes and meeting days of 1898-1901 from a free printed source (e.g. newspaper transcriptions, club histories) if one exists.
 2. 1901-02 and later AGMs (Burton United, Bristol City, Doncaster entry).
 3. Qualifying-round clubs of the three Cups (only round 1 proper is staged).
+
+## Fold (R-502, 2026-12-04)
+- `incoming/R-502/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899-1900/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899-1900/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
