@@ -33,16 +33,14 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     }
 
     /**
-     * TAC-08 (advisory: printed, no bands asserted until the CAL pass after TAC-11): the same fixtures with familiarity
-     * and cohesion as a season grows them from a new game's start (each club seeded at its first match).
+     * TAC-08 / TAC-CAL: the same fixtures with familiarity and cohesion as a season grows them from a new game's start
+     * (each club seeded at its first match, read at kick-off, learnt after it): still inside the bands.
      */
     @Test
-    void instantResultWithFamiliarityAndCohesionAdvisory() throws Exception {
-        MatchEngineCalibration.Report plain = MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12);
+    void instantResultWithFamiliarityAndCohesionLandsInsideTheBands() throws Exception {
         MatchEngineCalibration.Report season = MatchEngineCalibration.runSeason(new InstantMatchEngine(), 1888, 12);
-        System.out.println("TAC-08 advisory, instant: before " + plain + "\n  after " + season);
-        assertTrue(season.matches() == plain.matches() && season.goals() > 3 && season.goals() < 6,
-                "a sane season: " + season);
+        System.out.println("TAC-CAL instant, readings grown over the season: " + season);
+        assertInsideBands(season);
     }
 
     /** MATCH-02: every captain an AI captain, choosing his word at the interval by the score: still inside the bands. */
@@ -107,16 +105,16 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     }
 
     /**
-     * TAC-08 (advisory, slow: printed, no bands asserted until the CAL pass after TAC-11): the ECS seasons with
-     * familiarity and cohesion grown match by match (each seed one season in date order, sequential).
+     * TAC-08 / TAC-CAL (slow, about 8 min: a date's matches run together, the dates one after another): the ECS seasons
+     * with familiarity and cohesion grown match by match, each seed one season in date order: still inside the bands.
      */
     @Test
     @Tag("slow")
-    void ecsAdapterWithFamiliarityAndCohesionAdvisory() throws Exception {
+    void ecsAdapterWithFamiliarityAndCohesionLandsInsideTheBands() throws Exception {
         MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeedsSeason(new EcsMatchEngineAdapter(),
                 ECS_SEEDS, 1);
-        System.out.println("TAC-08 advisory, ECS with readings: " + p);
-        assertTrue(p.pooled().goals() > 3 && p.pooled().goals() < 6, "a sane season: " + p);
+        System.out.println("TAC-CAL ECS, readings grown over the season: " + p);
+        assertInsideBands(p);
     }
 
     /**

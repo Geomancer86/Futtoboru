@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding;
 import com.rndmodgames.futtoboru.engine.team.TeamSelector;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -313,49 +314,95 @@ final class MatchEngineCalibration {
                 MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules, hurt.fork("away")), rules);
     }
 
-    /** TAC-08: each repeat one season in date order on its own books (see {@link #runSeason}). */
+    /**
+     * TAC-08: each repeat one season in date order on its own books (see {@link #runSeason}). TAC-CAL: the matches of
+     * one date share no club, so each date's readings are taken first, its matches run on the harness's pool and the
+     * books learn after them in the date's order: the same report as one match after another, in a fraction of the time.
+     */
     private static Played playSeasons(MatchEngine engine, int repeats, List<EcsCalibrationHarness.Pairing> pairings,
-            Map<String, Club> clubs, RandomSource root, InjuryRules rules) {
+            Map<String, Club> clubs, RandomSource root, InjuryRules rules) throws Exception {
         List<EcsCalibrationHarness.Pairing> byDate = new ArrayList<>(pairings);
         byDate.sort(java.util.Comparator.comparing(EcsCalibrationHarness.Pairing::date));
         List<int[]> scores = new ArrayList<>();
         int strongerWins = 0;
         int decided = 0;
         long id = 0;
-        for (int rep = 0; rep < repeats; rep++) {
-            com.rndmodgames.futtoboru.system.SaveGame game = new com.rndmodgames.futtoboru.system.SaveGame();
-            game.setAllClubs(new ArrayList<>(clubs.values()));
-            for (EcsCalibrationHarness.Pairing p : byDate) {
-                MatchFixture plain = fixture(rep, p, clubs, root, rules);
-                MatchFixture f = plain.withUnderstanding(
-                        com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.home(),
-                                plain.homeSheet()),
-                        com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.away(),
-                                plain.awaySheet()));
-                MatchOutcome o = engine.play(f, root.fork("match:" + f.matchKey()));
-                scores.add(new int[] { o.homeGoals(), o.awayGoals() });
-                double hs = strength(f.homeSheet(), f.home());
-                double as = strength(f.awaySheet(), f.away());
-                if (o.homeGoals() != o.awayGoals() && hs != as) {
-                    decided++;
-                    if ((hs > as) == (o.homeGoals() > o.awayGoals())) {
-                        strongerWins++;
+        int threads = Math.max(1, Runtime.getRuntime().availableProcessors() / 2);
+        double[] readings = new double[5];
+        ExecutorService pool = Executors.newFixedThreadPool(threads);
+        try {
+            for (int rep = 0; rep < repeats; rep++) {
+                com.rndmodgames.futtoboru.system.SaveGame game = new com.rndmodgames.futtoboru.system.SaveGame();
+                game.setAllClubs(new ArrayList<>(clubs.values()));
+                int i = 0;
+                while (i < byDate.size()) {
+                    java.time.LocalDate day = byDate.get(i).date();
+                    List<MatchFixture> batch = new ArrayList<>();
+                    java.util.Set<String> busy = new java.util.HashSet<>();
+                    while (i < byDate.size() && byDate.get(i).date().equals(day)
+                            && !busy.contains(byDate.get(i).home()) && !busy.contains(byDate.get(i).away())) {
+                        EcsCalibrationHarness.Pairing p = byDate.get(i++);
+                        busy.add(p.home());
+                        busy.add(p.away());
+                        MatchFixture plain = fixture(rep, p, clubs, root, rules);
+                        batch.add(plain.withUnderstanding(
+                                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.home(),
+                                        plain.homeSheet()),
+                                com.rndmodgames.futtoboru.engine.team.Understanding.prepare(game, plain.away(),
+                                        plain.awaySheet())));
+                    }
+                    for (MatchFixture f : batch) {
+                        for (SideUnderstanding u : new SideUnderstanding[] { f.homeUnderstanding(),
+                                f.awayUnderstanding() }) {
+                            if (u != null) {
+                                readings[0] += u.kickOff();
+                                readings[1] += u.side();
+                                readings[2] += u.backs();
+                                readings[3] += u.forwards();
+                                readings[4]++;
+                            }
+                        }
+                    }
+                    List<Future<MatchOutcome>> played = new ArrayList<>();
+                    for (MatchFixture f : batch) {
+                        RandomSource rng = root.fork("match:" + f.matchKey());
+                        played.add(pool.submit(() -> engine.play(f, rng)));
+                    }
+                    for (int b = 0; b < batch.size(); b++) {
+                        MatchFixture f = batch.get(b);
+                        MatchOutcome o = played.get(b).get();
+                        scores.add(new int[] { o.homeGoals(), o.awayGoals() });
+                        double hs = strength(f.homeSheet(), f.home());
+                        double as = strength(f.awaySheet(), f.away());
+                        if (o.homeGoals() != o.awayGoals() && hs != as) {
+                            decided++;
+                            if ((hs > as) == (o.homeGoals() > o.awayGoals())) {
+                                strongerWins++;
+                            }
+                        }
+                        com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+                        m.setId(++id);
+                        m.setHomeClubId(f.home().getId());
+                        m.setAwayClubId(f.away().getId());
+                        m.setMatchDateTime(f.kickOff());
+                        m.setHomeSheet(f.homeSheet());
+                        m.setAwaySheet(f.awaySheet());
+                        m.setHomeGoals(o.homeGoals());
+                        m.setAwayGoals(o.awayGoals());
+                        m.setIsPlayed(Boolean.TRUE);
+                        com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, m);
+                        com.rndmodgames.futtoboru.engine.team.Familiarity.afterMatch(game, m);
                     }
                 }
-                com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
-                m.setId(++id);
-                m.setHomeClubId(f.home().getId());
-                m.setAwayClubId(f.away().getId());
-                m.setMatchDateTime(f.kickOff());
-                m.setHomeSheet(f.homeSheet());
-                m.setAwaySheet(f.awaySheet());
-                m.setHomeGoals(o.homeGoals());
-                m.setAwayGoals(o.awayGoals());
-                m.setIsPlayed(Boolean.TRUE);
-                com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, m);
-                com.rndmodgames.futtoboru.engine.team.Familiarity.afterMatch(game, m);
             }
+        } finally {
+            pool.shutdown();
         }
+        double n = Math.max(1, readings[4]);
+        System.out.println(String.format(Locale.ROOT,
+                "TAC-CAL readings at kick-off (mean of %d sides): familiarity %.3f, cohesion side %.3f backs %.3f "
+                        + "forwards %.3f",
+                (int) readings[4], readings[0] / n, readings[1] / n, readings[2] / n, readings[3] / n));
         return new Played(scores, strongerWins, decided);
     }
 
