@@ -84,6 +84,12 @@ public class Match implements Serializable {
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
     private String awayWord;
+    /** TRAVEL-01: the away side's travel plan ({@code TravelPlan.encode}); null: the club's standing policy. */
+    private String awayTravel;
+    /** TRAVEL-01: what the away side's journey cost, pence; null until it was made (kick-off) */
+    private Integer awayTravelPence;
+    /** TRAVEL-01: minutes the away side came in late (0: on time); null until the journey was made */
+    private Integer awayLateMinutes;
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
@@ -229,6 +235,9 @@ public class Match implements Serializable {
 
     /** POST-01: why it was last called off ("frost" or "flood"); null: never postponed. */
     private String postponedWhy;
+
+    /** WEATHER-01: played on a frozen or waterlogged ground the secretary chose to play on: more knocks, a smaller gate. */
+    private Boolean groundRisk;
 
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
@@ -379,6 +388,30 @@ public class Match implements Serializable {
 
     public void setHomeWord(String homeWord) {
         this.homeWord = homeWord;
+    }
+
+    public String getAwayTravel() {
+        return awayTravel;
+    }
+
+    public void setAwayTravel(String awayTravel) {
+        this.awayTravel = awayTravel;
+    }
+
+    public Integer getAwayTravelPence() {
+        return awayTravelPence;
+    }
+
+    public void setAwayTravelPence(Integer awayTravelPence) {
+        this.awayTravelPence = awayTravelPence;
+    }
+
+    public Integer getAwayLateMinutes() {
+        return awayLateMinutes;
+    }
+
+    public void setAwayLateMinutes(Integer awayLateMinutes) {
+        this.awayLateMinutes = awayLateMinutes;
     }
 
     public String getAwayWord() {
@@ -823,5 +856,13 @@ public class Match implements Serializable {
 
     public void setPostponedWhy(String postponedWhy) {
         this.postponedWhy = postponedWhy;
+    }
+
+    public Boolean getGroundRisk() {
+        return groundRisk;
+    }
+
+    public void setGroundRisk(Boolean groundRisk) {
+        this.groundRisk = groundRisk;
     }
 }

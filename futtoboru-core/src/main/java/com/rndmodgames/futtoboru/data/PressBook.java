@@ -1,0 +1,118 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * PRESS-01 (D60 P5): what one club has with each regional paper: a relation (-100 sour to +100 warm) and how many
+ * times a statement soured it, moved by what the secretary tells the press. Saved with the committee (optional: null
+ * in older saves, read as "no standing with any paper").
+ */
+public class PressBook implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** One paper's standing with the club. */
+    public static class Entry implements Serializable {
+
+        private static final long serialVersionUID = 1L;
+
+        private String paperId;
+        private Integer relation;
+        private Integer needled;
+
+        public Entry() {
+        }
+
+        public Entry(String paperId) {
+            this.paperId = paperId;
+        }
+
+        public String getPaperId() {
+            return paperId;
+        }
+
+        public void setPaperId(String paperId) {
+            this.paperId = paperId;
+        }
+
+        public int getRelation() {
+            return relation != null ? relation : 0;
+        }
+
+        public void setRelation(Integer relation) {
+            this.relation = relation;
+        }
+
+        /** @return how many statements soured this paper (the paper needles a club that does it often) */
+        public int getNeedled() {
+            return needled != null ? needled : 0;
+        }
+
+        public void setNeedled(Integer needled) {
+            this.needled = needled;
+        }
+    }
+
+    private List<Entry> papers = new ArrayList<>();
+    /** the day of the last statement to any paper (once a week), or null */
+    private LocalDateTime lastOn;
+    private String lastPaperId;
+    private String lastStatement;
+
+    public PressBook() {
+    }
+
+    public List<Entry> getPapers() {
+        if (papers == null) {
+            papers = new ArrayList<>();
+        }
+        return papers;
+    }
+
+    /** @return the entry of a paper, or null when the club has never dealt with it */
+    public Entry find(String paperId) {
+        for (Entry e : getPapers()) {
+            if (e.getPaperId() != null && e.getPaperId().equals(paperId)) {
+                return e;
+            }
+        }
+        return null;
+    }
+
+    /** @return the entry of a paper, made when there is none */
+    public Entry entry(String paperId) {
+        Entry e = find(paperId);
+        if (e == null) {
+            e = new Entry(paperId);
+            getPapers().add(e);
+        }
+        return e;
+    }
+
+    public LocalDateTime getLastOn() {
+        return lastOn;
+    }
+
+    public void setLastOn(LocalDateTime lastOn) {
+        this.lastOn = lastOn;
+    }
+
+    public String getLastPaperId() {
+        return lastPaperId;
+    }
+
+    public void setLastPaperId(String lastPaperId) {
+        this.lastPaperId = lastPaperId;
+    }
+
+    public String getLastStatement() {
+        return lastStatement;
+    }
+
+    public void setLastStatement(String lastStatement) {
+        this.lastStatement = lastStatement;
+    }
+}

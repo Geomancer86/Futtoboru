@@ -1142,3 +1142,23 @@
 - 2026-12-04 · CLAIM · MC-05 · D58 rail 5 (D60): Authority/Competitions screens over several authorities; season letters per league
 - 2026-12-04 · MERGE · ERA-94 @ 9a4e0b7fc · Pack A laws epoch: 1895 referee full control (sourced; brief said 1894), 1902 penalty area by match date, nets by match date, keeper own-half handling pinned; CAL-E 5/5; ecs-0.45 Branch deleted (D49).
 - 2026-12-04 · MERGE · UX-01 @ 690b6f45a · forward navigation + breadcrumb (last 4 pages, entity subjects), Alt+arrows and mouse 4/5 Branch deleted (D49).
+- 2026-12-04 · CLAIM · UX-03 · D60 P4: tooltip pass over screens lacking tips
+- 2026-12-04 · CLAIM · PRESS-01 · D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds
+- 2026-12-04 · MERGE · TRAVEL-01 @ cc537239 · away travel plans (rail distance, 6 plans, cost, journey fatigue, late line, hub strip, standing policy; AI same); GameData/validate.py spec conflicts with STATURE resolved keeping both
+- 2026-12-04 · MERGE · FIX-RED @ 537eebb7d · part 2: POST-01 closing-day postponement stretches the edition; SoakTests waits for every league; job board columns fit 1280x720 (1052 of 1058) Branch deleted (D49).
+- 2026-12-04 · CLAIM · WEATHER-01 · D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work
+
+- 2026-12-04 · DECISION · D61 · season/pack release plan recorded (dccad77c9); research queue R-601..R-608 (gate deficits) added on research
+- 2026-12-04 · CLAIM · PACK-GATE · D61 F10 pack_gate.py Sonar-style gate report (research)
+- 2026-12-04 · CLAIM · PROMO-01 · D61 F1 chained dry-run promotion 1889-90..1893-94, -1865 id rename at promotion (research)
+- 2026-12-04 · CLAIM · RATINGS-D · D61 F2 design: ratings from evidence (develop, docs)
+- 2026-12-04 · CLAIM · ACT-01 · D61 F6/F9 prep: activation classes spec + rule-event triage (research)- 2026-12-04 · MERGE · MC-05 @ 8550de95e · governing bodies screen (IFAB > national FAs > leagues), competitions grouped/filtered by country with governing body column, league-created letter names each league Branch deleted (D49).
+- 2026-12-04 · MERGE · UX-03 @ 9d60ff202 · tooltip pass: ~128 tips (finances, watch, retained, recruitment, training, desk, committee...), guard: short buttons need a tip Branch deleted (D49).
+- 2026-12-04 · MERGE · WEATHER-01 @ bf84a0125 · weather calls: morning letter play/inspect/call off for the player's home club, seeded inspection, ground-risk knocks + smaller gate, refunds + visitors' protest, drainage ground work halves unfit odds Branch deleted (D49).
+
+- 2026-12-04 · MERGE · RATINGS-D @ f6073148 · docs/design/RATINGS_FROM_EVIDENCE.md: evidence -> per-season ratings, cards RAT-E1..E8 (~14 lanes), 7 producer questions (develop b7d9e696) Branch deleted (D49).
+- 2026-12-04 · MERGE · ACT-01 @ bcb38896 · activation classes spec (STAGING_SCHEMA_PROPOSALS §11) + triage of 78 rule/equipment events (Q11 V37 T14 E16 S0); 40 real-effect events uncoded incl. maxWagePerWeek, transferFeeCap, divisions/promotion, kit.numbers (ACT-01_REPORT.md) into research. Branch deleted (D49).
+- 2026-12-04 · MERGE · PACK-GATE · tools/data/pack_gate.py G1-G3 report with D61 thresholds; PM fix at merge: placeholder = marked or born bare 1865 (legacy -1865 ids with real births no longer counted); 1892-93 baseline level none (positions 0%, placeholders 21.4%, rule events coded 1.7%) into research. Branch deleted (D49).
+- 2026-12-04 · MERGE · PROMO-01 @ 6a14209f · chained dry-run promotion 1889-90..1893-94: 0 blockers, 0 errors each; 1892 sixteen-club event applied; era/promotion_events.json (Second Division 12 / 15); 1893-94 start season; -1865 ids -> stem-u with person_id_map.json into research. Branch deleted (D49).- 2026-12-04 · MERGE · PRESS-01 @ 8c3fb244b · press relations (5 statements/week, per-paper relation and stance, sharp/soft paper lines, stature-scaled; AI monthly stance) + motions: admission price, trainer wage, famous friendly Branch deleted (D49).
+- 2026-12-04 · CLAIM · CHARITY-01 · D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras
+- 2026-12-04 · CLAIM · ERA-25 · D60 P1 part 2: law epochs 1903-1925 (keeper area 1912, offside 1907/1920/1925 two-man) + W-M/thirdBack/freeKickSpecialist tactic options in ECS

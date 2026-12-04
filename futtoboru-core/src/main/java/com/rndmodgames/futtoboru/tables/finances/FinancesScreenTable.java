@@ -90,6 +90,7 @@ public class FinancesScreenTable extends VisTable {
         }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
+        this.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
 
         // ======================================== INCOME
         section(LanguageModLoader.getValue("finances_income_season"));
@@ -204,6 +205,27 @@ public class FinancesScreenTable extends VisTable {
         }
     }
 
+    /** UX-03: label keys of this screen whose words carry a short tip, tip key = "tip_ux_" + label key */
+    public static final java.util.List<String> TIPPED_LABELS = java.util.List.of("finances_balance", "finances_profit_month",
+            "finances_profit_season", "finances_income_season", "finances_expenditure_season", "finances_match_income",
+            "finances_avg_attendance", "finances_revenue", "finances_stadium_maintenance", "finances_pitch_maintenance",
+            "finances_materials", "finances_staff_wages", "finances_expense_secretary", "finances_administrative",
+            "finances_stadium_rent", "finances_other", "finances_interest", "finances_player_wages", "finances_wage_bill",
+            "finances_budget", "finances_budget_season_col", "finances_budget_to_date", "finances_budget_actual",
+            "finances_debt", "finances_debt_bank", "finances_debt_patrons", "finances_debt_facility",
+            "finances_forecast_heading");
+
+    /** UX-03: the tip of the words {@code text} when they are the label of one of {@link #TIPPED_LABELS} */
+    private static <T extends com.badlogic.gdx.scenes.scene2d.Actor> T tipped(T actor, String text) {
+        String plain = bare(text);
+        for (String key : TIPPED_LABELS) {
+            if (bare(LanguageModLoader.getValue(key)).equals(plain)) {
+                return com.rndmodgames.futtoboru.ui.UiTooltips.tip(actor, "tip_ux_" + key);
+            }
+        }
+        return actor;
+    }
+
     private static String bare(String label) {
         String s = label == null ? "" : label.trim();
         return s.endsWith(":") ? s.substring(0, s.length() - 1) : s;
@@ -219,7 +241,7 @@ public class FinancesScreenTable extends VisTable {
         VisTable card = Cards.card();
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         VisTable left = new VisTable();
-        left.add(Cards.header(bare(LanguageModLoader.getValue("finances_balance")))).left().row();
+        left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
         VisLabel balanceLabel = hover(new VisLabel(Money.format(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
@@ -231,6 +253,39 @@ public class FinancesScreenTable extends VisTable {
         card.add(stat(LanguageModLoader.getValue("finances_profit_month"), month)).left().top()
                 .padRight(UiTheme.space("xl"));
         card.add(stat(LanguageModLoader.getValue("finances_profit_season"), season)).left().top();
+        return card;
+    }
+
+    /** TRAVEL-01: name of the standing travel policy button, for the flow test */
+    public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
+
+    /**
+     * TRAVEL-01: the club's usual way of going to an away match; a press goes to the next policy (the secretary's own
+     * choice by distance and means, then each plan). The match card can still change it for one match.
+     */
+    private VisTable travelPolicyCard(Club club) {
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("finances_travel_policy"), 2);
+        java.util.List<com.rndmodgames.futtoboru.engine.travel.TravelPlan> plans =
+                com.rndmodgames.futtoboru.engine.travel.TravelPlan.all();
+        com.rndmodgames.futtoboru.engine.travel.TravelPlan now =
+                com.rndmodgames.futtoboru.engine.travel.TravelPlan.decode(club.getTravelPolicy());
+        String label = LanguageModLoader.getValue(now == null ? "travel_policy_auto" : now.nameKey());
+        com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(label);
+        button.setName(TRAVEL_POLICY_NAME);
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                int next = now == null ? 0 : plans.indexOf(now) + 1;
+                club.setTravelPolicy(next >= plans.size() ? null : plans.get(next).encode());
+                updateDynamicComponents();
+            }
+        });
+        card.add(button).left();
+        VisLabel hint = new VisLabel(LanguageModLoader.getValue("finances_travel_policy_hint"));
+        hint.setWrap(true);
+        hint.setColor(UiTheme.color("text.secondary"));
+        card.add(hint).left().growX().padLeft(UiTheme.space("sm"));
         return card;
     }
 
@@ -280,7 +335,7 @@ public class FinancesScreenTable extends VisTable {
 
     private VisTable stat(String label, BigDecimal amount) {
         VisTable t = new VisTable();
-        t.add(Cards.header(bare(label))).left().row();
+        t.add(tipped(Cards.header(bare(label)), label)).left().row();
         VisLabel value = hover(new VisLabel(Money.format(amount)), amount);
         value.setFontScale(UiTheme.fontScale("heading"));
         value.setColor(UiTheme.color(stateToken(amount)));
@@ -290,25 +345,25 @@ public class FinancesScreenTable extends VisTable {
 
     /** a section: the heading font in the heading colour, left, air above */
     private void section(String title) {
-        this.add(Cards.heading(bare(title), "heading")).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("md"))
+        this.add(tipped(Cards.heading(bare(title), "heading"), title)).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("md"))
                 .row();
     }
 
     /** a sub-title of a section */
     private void sub(String title) {
-        this.add(Cards.tinted(bare(title), "text.secondary")).left().padLeft(UiTheme.space("sm")).row();
+        this.add(tipped(Cards.tinted(bare(title), "text.secondary"), title)).left().padLeft(UiTheme.space("sm")).row();
     }
 
     /** a header over a column of money or counts: right-aligned */
     private static void moneyHeader(VisTable t, String text) {
-        VisLabel h = Cards.header(text);
+        VisLabel h = tipped(Cards.header(text), text);
         h.setAlignment(Align.right);
         t.add(h).right().minWidth(UiTheme.size("col.long"));
     }
 
     /** the category label of a row: dim, left */
     private static void category(VisTable t, String text) {
-        t.add(Cards.tinted(text, "text.secondary")).left();
+        t.add(tipped(Cards.tinted(text, "text.secondary"), text)).left();
     }
 
     /** an amount: right-aligned in its column, in a colour token (null: the plain text) */
@@ -333,7 +388,7 @@ public class FinancesScreenTable extends VisTable {
     /** the total of a table: a rule above, the label and the amount in the subheading font, the amount right */
     private void totalRow(VisTable t, String label, BigDecimal amount, String token, int columns) {
         t.addSeparator().colspan(columns).padTop(UiTheme.space("xxs"));
-        VisLabel l = new VisLabel(bare(label));
+        VisLabel l = tipped(new VisLabel(bare(label)), label);
         l.setFontScale(UiTheme.fontScale("subheading"));
         t.add(l).left();
         VisLabel a = hover(new VisLabel(Money.format(amount)), amount);

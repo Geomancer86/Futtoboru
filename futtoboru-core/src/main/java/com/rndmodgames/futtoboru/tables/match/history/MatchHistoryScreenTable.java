@@ -198,6 +198,7 @@ public class MatchHistoryScreenTable extends VisTable {
             // F-07: a match the ECS engine played can be watched again
             if (com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
                 VisTextButton again = new VisTextButton(LanguageModLoader.getValue("history_watch_again"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(again, "tip_ux_history_watch_again");
                 again.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {

@@ -294,6 +294,13 @@ public class DatabaseLoader {
                 for (int i = 0; i < competitions.size(); i++) {
                     Competition fresh = competitions.get(i);
                     if (fresh.getId() != null && fresh.getId().equals(competition.getId())) {
+                        // MC-05: a save from before MC-01 knows no authority or country of its competitions: the data does
+                        if (competition.getAuthorityId() == null) {
+                            competition.setAuthorityId(fresh.getAuthorityId());
+                        }
+                        if (competition.getCountryId() == null) {
+                            competition.setCountryId(fresh.getCountryId());
+                        }
                         competitions.set(i, competition);
                         competitionsByDataId.values().removeIf(c -> c == fresh);
                         if (competition.getDataId() != null) {
@@ -364,6 +371,8 @@ public class DatabaseLoader {
         languageData = LanguageData.from(data);
         recruitmentData = RecruitmentData.from(data);
         press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
+        com.rndmodgames.futtoboru.engine.messages.PressRules.install(
+                com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
         DataReport report = data.getReport();
         for (String error : report.getErrors()) {

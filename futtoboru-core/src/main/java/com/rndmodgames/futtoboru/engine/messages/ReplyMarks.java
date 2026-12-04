@@ -90,6 +90,9 @@ public final class ReplyMarks {
                 &&!com.rndmodgames.futtoboru.engine.injuries.Treatments.ofLetter(game, m).isEmpty()) {
             return com.rndmodgames.futtoboru.engine.injuries.Treatments.answered(game, m); // MED-01: every man's treatment chosen
         }
+        if (com.rndmodgames.futtoboru.engine.temporal.GroundCalls.MSG_CALL.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.temporal.GroundCalls.answered(game, m); // WEATHER-01
+        }
         if (com.rndmodgames.futtoboru.engine.morale.UnrestRequests.MSG_REQUEST.equals(type)) {
             com.rndmodgames.futtoboru.data.UnrestRequest r =
                     com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(game, m);

@@ -198,6 +198,7 @@ public class ClubBrowserScreenTable extends VisTable {
             
             // View Details button
             VisTextButton viewButton = new VisTextButton(LanguageModLoader.getValue("jobs_view"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(viewButton, "tip_ux_jobs_view");
             viewButton.addCaptureListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
@@ -217,6 +218,7 @@ public class ClubBrowserScreenTable extends VisTable {
             // Apply for Job button (only if open positions exist)
             if (openPositions > 0) {
                 VisTextButton applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(applyButton, "tip_ux_jobs_apply");
                 applyButton.addCaptureListener(new InputListener() {
                     @Override
                     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {

@@ -41,7 +41,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li>a League match is rearranged by the League's rule (placeholder, D30): the first Monday-Thursday or Saturday at
  * least {@link #NOTICE_DAYS} ahead, not a cup day of the calendar, on which both clubs are free and rested (no match the
  * day before or after), before the league closes; no rested day: any free day; none at all: the first free day
- * after the closing (the fixture is never lost, so every pair still meets twice);</li>
+ * after the closing (the fixture is never lost, so every pair still meets twice; the season's edition then ends on
+ * that day);</li>
  * <li>a cup tie is played on the next day both clubs are free (not a Sunday), before the next round when it can;</li>
  * <li>a friendly is cancelled.</li>
  * </ul>
@@ -59,6 +60,8 @@ public final class Postponements {
     static final double FLOOD_UNFIT = 0.3;
     /** placeholder (D30): share of call-offs made by the home committee in the morning (else the referee on the day). */
     static final double CLUB_CALLS = 0.6;
+    /** WEATHER-01 placeholder (D30): a ground with drains and cover is found unfit this share as often. */
+    static final double DRAINED_UNFIT = 0.5;
     /** placeholder (D30): the League's rule gives this many days' notice of a rearranged match. */
     static final int NOTICE_DAYS = 2;
     /** placeholder (D30): a cup tie is replayed within this many days. */
@@ -103,11 +106,16 @@ public final class Postponements {
      * waterlogged ground can be called off.
      */
     public static CallOff calledOff(RandomSource root, LocalDate date, String ground) {
+        return calledOff(root, date, ground, 1.0);
+    }
+
+    /** WEATHER-01: the same verdict with the ground's unfit odds scaled (drainage: {@link #DRAINED_UNFIT}); 1 changes nothing. */
+    public static CallOff calledOff(RandomSource root, LocalDate date, String ground, double unfitFactor) {
         if (root == null || date == null || ground == null) {
             return null;
         }
         Ground g = groundOn(root, date, ground);
-        CallOff c = verdict(g.weather(), root.fork("postpone:" + date + ":" + ground));
+        CallOff c = verdict(g.weather(), root.fork("postpone:" + date + ":" + ground), unfitFactor);
         return c != null && g.hardFrost() && c.cause() == Cause.FROST ? new CallOff(c.cause(), c.byReferee(), true) : c;
     }
 
@@ -148,17 +156,24 @@ public final class Postponements {
 
     /** The verdict for a known weather, drawing from {@code rng}. */
     static CallOff verdict(MatchWeather weather, RandomSource rng) {
-        Cause cause;
-        double unfit;
+        return verdict(weather, rng, 1.0);
+    }
+
+    /** WEATHER-01: what can make a ground unfit: frost on a frozen one, flood on a waterlogged one; null for the rest. */
+    static Cause causeOf(MatchWeather weather) {
         if (weather.surface() == Surface.FROZEN) {
-            cause = Cause.FROST;
-            unfit = FROST_UNFIT;
-        } else if (weather.surface() == Surface.MUDDY && weather.wetness() >= PitchConditions.WATERLOGGED) {
-            cause = Cause.FLOOD;
-            unfit = FLOOD_UNFIT;
-        } else {
+            return Cause.FROST;
+        }
+        return weather.surface() == Surface.MUDDY && weather.wetness() >= PitchConditions.WATERLOGGED ? Cause.FLOOD
+                : null;
+    }
+
+    static CallOff verdict(MatchWeather weather, RandomSource rng, double unfitFactor) {
+        Cause cause = causeOf(weather);
+        if (cause == null) {
             return null;
         }
+        double unfit = (cause == Cause.FROST ? FROST_UNFIT : FLOOD_UNFIT) * unfitFactor;
         if (rng.nextDouble() >= unfit) {
             return null;
         }
@@ -192,7 +207,20 @@ public final class Postponements {
             if (before >= MAX_POSTPONEMENTS) {
                 continue;
             }
-            CallOff callOff = calledOff(root, today, groundOf(match, home));
+            boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+            Club me = game.getCurrentClub();
+            if (letters != null && me != null && me.getId().equals(home.getId()) && !NeutralVenues.isNeutral(match)
+                    && !(cup && cupCannotWait(game, match, today))) {
+                // WEATHER-01: the player's own ground is frozen or waterlogged: the secretary makes the call
+                Ground g = groundOn(root, today, groundOf(match, home));
+                Cause cause = causeOf(g.weather());
+                if (cause != null) {
+                    GroundCalls.open(game, match, home, away, cause, g.hardFrost() && cause == Cause.FROST, today,
+                            letters);
+                    continue;
+                }
+            }
+            CallOff callOff = calledOff(root, today, groundOf(match, home), drainFactor(match, home));
             if (callOff == null) {
                 continue;
             }
@@ -216,6 +244,12 @@ public final class Postponements {
         return out;
     }
 
+    /** WEATHER-01: the factor on a home ground's unfit odds: {@link #DRAINED_UNFIT} with drains and cover, else 1. */
+    static double drainFactor(Match match, Club home) {
+        return !NeutralVenues.isNeutral(match) && com.rndmodgames.futtoboru.engine.grounds.GroundWorks.built(home,
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.DRAINAGE) ? DRAINED_UNFIT : 1.0;
+    }
+
     /** The day's unplayed matches with both clubs known, each once, in id order. */
     static List<Match> todaysMatches(SaveGame game, LocalDate today) {
         Map<Long, Match> found = new LinkedHashMap<>();
@@ -236,7 +270,7 @@ public final class Postponements {
         return list;
     }
 
-    private static Postponed putOff(SaveGame game, Match match, Club home, Club away, CallOff callOff, LocalDate today,
+    static Postponed putOff(SaveGame game, Match match, Club home, Club away, CallOff callOff, LocalDate today,
             int before) {
         LocalDateTime from = match.getMatchDateTime();
         if (match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH) {
@@ -255,7 +289,47 @@ public final class Postponements {
         match.setPostponements(before + 1);
         match.setPostponedWhy(callOff.cause().id);
         match.setMatchDateTime(newDate);
+        if (match.getMatchType() == Match.LEAGUE_MATCH) {
+            stretchSeason(game, match, from, newDate);
+        }
         return new Postponed(match, callOff, today, newDate);
+    }
+
+    /**
+     * FIX-RED: a League match rearranged after its season's closing (no free day before it) still belongs to that
+     * season: the edition's end moves to the new day, so the season's table, its fixture count and the edition's
+     * matches all keep it (it used to fall outside the edition: the season counted one match short).
+     */
+    static void stretchSeason(SaveGame game, Match match, LocalDateTime from, LocalDateTime newDate) {
+        if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null || from == null) {
+            return;
+        }
+        for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
+            if (league == null || league.getEditions() == null || !lists(league, match.getHomeClubId())
+                    || !lists(league, match.getAwayClubId())) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getEndDate() != null && !from.isBefore(e.getStartDate())
+                        && !from.isAfter(e.getEndDate()) && newDate.isAfter(e.getEndDate())) {
+                    e.setEndDate(newDate.toLocalDate().atTime(23, 59));
+                    Log.info(Log.ENGINE_SCHEDULING, "Postponements", league.getName() + ": season stretched to "
+                            + newDate.toLocalDate() + " for rearranged match " + match.getId());
+                }
+            }
+        }
+    }
+
+    private static boolean lists(com.rndmodgames.futtoboru.data.League league, Long clubId) {
+        if (league.getLeagueClubs() == null || clubId == null) {
+            return false;
+        }
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && clubId.equals(c.getId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** True on a day the League's rule allows a rearranged match: Monday to Thursday or Saturday. */

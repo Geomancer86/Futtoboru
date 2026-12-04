@@ -126,6 +126,7 @@ public class HomeScreenTable extends VisTable {
                     || item.kind() == DeskData.Kind.SHEET_EMPTY ? "state.warning" : "text.primary"));
             rows.add(what).growX().left();
             VisLabel due = new VisLabel(dueText(item.due(), today));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(due, "tip_ux_desk_due");
             boolean soon = item.due() != null && today != null && !item.due().isAfter(today.plusDays(1));
             due.setColor(UiTheme.color(soon ? "state.warning" : "text.secondary"));
             rows.add(due).right().padLeft(UiTheme.space("md"));
@@ -136,7 +137,7 @@ public class HomeScreenTable extends VisTable {
                     openItem(item);
                 }
             });
-            rows.add(open).right().padLeft(UiTheme.space("sm"));
+            rows.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_ux_desk_open")).right().padLeft(UiTheme.space("sm"));
             rows.row();
         }
         card.add(rows).growX().left();

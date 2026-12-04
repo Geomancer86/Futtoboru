@@ -15,7 +15,10 @@ import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.discipline.RuleBook;
+import com.rndmodgames.futtoboru.data.SupportersMood;
+import com.rndmodgames.futtoboru.engine.fans.Supporters;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
+import com.rndmodgames.futtoboru.engine.messages.PressRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
@@ -42,7 +45,8 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 public final class Motions {
 
     public static final List<String> KINDS = List.of(CommitteeMotion.WAGE_BAND, CommitteeMotion.ADVERT,
-            CommitteeMotion.WEEK_AWAY);
+            CommitteeMotion.WEEK_AWAY, CommitteeMotion.ADMISSION, CommitteeMotion.TRAINER_WAGE,
+            CommitteeMotion.FAMOUS_FRIENDLY);
 
     /** A man votes yes at this score. */
     static final double YES_AT = 0.5;
@@ -73,14 +77,41 @@ public final class Motions {
         if (RuleBook.isRuleKind(kind)) {
             return "motion_kind_" + kind;
         }
+        if (isPressKind(kind)) {
+            return "motion_kind_" + kind; // PRESS-01
+        }
         return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
                 : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
+    }
+
+    /** PRESS-01: one of the three motions of the press-relations card (admission, trainer's wage, famous friendly) */
+    static boolean isPressKind(String kind) {
+        return CommitteeMotion.ADMISSION.equals(kind) || CommitteeMotion.TRAINER_WAGE.equals(kind)
+                || CommitteeMotion.FAMOUS_FRIENDLY.equals(kind);
+    }
+
+    /** the numbers of the new motions (placeholder data, D30) */
+    private static PressRules numbers() {
+        return PressRules.current();
+    }
+
+    private static boolean carriedThisSeason(ClubCommittee c, String kind, LocalDateTime now) {
+        for (CommitteeMotion m : c.getMotions()) {
+            if (kind.equals(m.getKind()) && m.isPassed()
+                    && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return the money in pence the motion asks the club to pay once (0 for the band) */
     public static int costOf(SaveGame game, Club club, String kind, LocalDateTime now) {
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.of(kind).costPence();
+        }
+        if (CommitteeMotion.FAMOUS_FRIENDLY.equals(kind)) {
+            return numbers().getInt(PressRules.FAMOUS_GUARANTEE);
         }
         if (CommitteeMotion.ADVERT.equals(kind)) {
             Newspaper paper = cheapestPaper(game, club, now);
@@ -110,6 +141,25 @@ public final class Motions {
         }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.whyNot(club, kind, now);
+        }
+        if (CommitteeMotion.ADMISSION.equals(kind)) {
+            return c.getAdmissionPercent() >= numbers().getInt(PressRules.ADMISSION_MAX) ? "motion_admission_top" : null;
+        }
+        if (CommitteeMotion.TRAINER_WAGE.equals(kind)) {
+            if (game == null || !game.getTrainerWages().containsKey(String.valueOf(club.getId()))) {
+                return "motion_no_trainer";
+            }
+            return carriedThisSeason(c, kind, now) ? "motion_trainer_enough" : null;
+        }
+        if (CommitteeMotion.FAMOUS_FRIENDLY.equals(kind)) {
+            if (carriedThisSeason(c, kind, now)) {
+                return "motion_famous_enough";
+            }
+            if (FamousFriendlies.plan(game, club, now, numbers().getInt(PressRules.FAMOUS_NOTICE_DAYS)) == null) {
+                return "motion_no_famous";
+            }
+            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int carried = 0;
@@ -252,7 +302,10 @@ public final class Motions {
         }
         double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
                 : GroundWorks.isKind(kind) ? HARD_GROUND
-                : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK : HARD_ADVERT;
+                : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK
+                : CommitteeMotion.ADMISSION.equals(kind) ? numbers().get(PressRules.HARD_ADMISSION)
+                : CommitteeMotion.TRAINER_WAGE.equals(kind) ? numbers().get(PressRules.HARD_TRAINER)
+                : CommitteeMotion.FAMOUS_FRIENDLY.equals(kind) ? numbers().get(PressRules.HARD_FAMOUS) : HARD_ADVERT;
         boolean rules = RuleBook.isRuleKind(kind);
         for (CommitteeMember m : c.getMembers()) {
             // DIS-03: on the rule book a close-fisted man wants the firmer hand and an open-handed one the softer
@@ -333,6 +386,33 @@ public final class Motions {
         }
         if (GroundWorks.isKind(kind)) {
             return GroundWorks.start(club, kind, now);
+        }
+        if (CommitteeMotion.ADMISSION.equals(kind)) {
+            int pct = Math.min(numbers().getInt(PressRules.ADMISSION_MAX),
+                    c.getAdmissionPercent() + numbers().getInt(PressRules.ADMISSION_STEP));
+            c.setAdmissionPercent(pct);
+            SupportersMood s = Supporters.of(club); // a dearer gate is not liked on the terraces
+            s.setMood(Math.max(0, Math.min(100, s.getMood() + numbers().getInt(PressRules.ADMISSION_MOOD))));
+            return true;
+        }
+        if (CommitteeMotion.TRAINER_WAGE.equals(kind)) {
+            String id = String.valueOf(club.getId());
+            Integer wage = game.getTrainerWages().get(id);
+            if (wage == null) {
+                return false;
+            }
+            game.getTrainerWages().put(id,
+                    wage + Math.max(1, (int) Math.round(wage * numbers().get(PressRules.TRAINER_RISE) / 100.0)));
+            return true;
+        }
+        if (CommitteeMotion.FAMOUS_FRIENDLY.equals(kind)) {
+            Match friendly = FamousFriendlies.arrange(game, club, now, numbers().getInt(PressRules.FAMOUS_NOTICE_DAYS),
+                    motion.getCostPence());
+            if (friendly == null) {
+                return false;
+            }
+            motion.setMatchId(friendly.getId());
+            return true;
         }
         if (CommitteeMotion.WAGE_BAND.equals(kind)) {
             int band = c.getWageBandPence() != null ? c.getWageBandPence() : Committee.DEFAULT_BAND_PENCE;
