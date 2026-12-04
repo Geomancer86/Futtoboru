@@ -41,3 +41,10 @@ match lists for North Road and Barley Bank. Evidence only as printed for that gr
   2 Sep game was away.
 - Core grounds (deepdale, wellington-road, pikes-lane, turf-moor, victoria-ground, stoney-lane, ewood-park, olive-grove, racecourse-ground, trent-bridge, thorneyholme-road, muntz-street,
   bramall-lane, abbey-park, hawthorne-road, alexandra-recreation-ground, chuckery-ground, anfield) cannot be corrected in staging; their dated figures live only in the sidecar.
+
+## Fold (R-703, 2026-12-04)
+- `incoming/R-703/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/ground_history_R-703.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

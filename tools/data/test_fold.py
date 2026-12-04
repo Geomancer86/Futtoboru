@@ -181,3 +181,16 @@ def test_squad_moves_are_unioned_on_fold():
     assert merged["moves"] == inc["moves"]
     assert merged["players"] == ["a", "b"]
     assert not differs
+
+
+def test_person_season_sidecar_rows_keep_one_row_per_man():
+    """R-702 fold (2026-12-04): evidence/position rows (person, club, season) without an id were keyed by club, so the fold
+    collapsed a squad into one row. Each man-season is its own record; economy bands (standing) keep their old key."""
+    k = fi.staging.key_of
+    a = {"person": "jack-a", "club": "stoke", "season": "1892-93", "leagueApps": 20}
+    b = {"person": "joe-b", "club": "stoke", "season": "1892-93", "leagueApps": 18}
+    c = {"person": "jack-a", "club": "stoke", "season": "1893-94", "leagueApps": 22}
+    assert len({k(a), k(b), k(c)}) == 3
+    unnamed = [{"person": None, "club": "stoke", "season": "1893-94", "nameAsPrinted": n} for n in ("Alf Underwood", "Jack Proctor")]
+    assert k(unnamed[0]) != k(unnamed[1])
+    assert k({"standing": "top", "season": "1890-91", "wage": 3}) == "top"

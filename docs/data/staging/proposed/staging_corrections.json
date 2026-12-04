@@ -210877,5 +210877,17 @@
     "new": "R-105: Welsh Cup 1897-98 final: Druids beat Wrexham 2-1 after a 1-1 draw (the Cricket Field, Oswestry (both games)). Replay won 2-1. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,500 (first game), 1,500 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: RSSSF prints Final Apr 10, Oswestry: Wrexham 1-1 Druids, and Final Replay Apr 30, Oswestry: Wrexham 1-2 Druids. The event keeps 30 Apr 1898 (the replay that decided the cup); the first game was on 10 Apr 1898.",
     "applied": true,
     "notes": "(from develop: D60 PM R-49x fold; re-run at the research reconcile)"
+  },
+  {
+    "kind": "ground",
+    "id": "athletic-ground-cobridge",
+    "field": "opened",
+    "old": null,
+    "new": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)"
+    ],
+    "notes": "R-703: the Cobridge page prints 4 September 1886 as the opening; 7-acre site on a 21-year Sandbach Charity lease; Port Vale left for the Old Recreation Ground in 1913.",
+    "applied": true
   }
 ]

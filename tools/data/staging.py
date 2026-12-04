@@ -92,6 +92,11 @@ def key_of(rec):
     # An official row is one role of one person at one body/club.
     if "person" in rec and "role" in rec:
         return (rec.get("person"), rec.get("club") or rec.get("body"), rec.get("role"), rec.get("from"))
+    # A per-man-per-season sidecar row (D61 evidence, positions) is one man at one club in one season; without this the
+    # fallback below keyed it by club and the fold collapsed a whole squad into one row (R-702, 2026-12-04).
+    if "person" in rec and "season" in rec and "standing" not in rec:
+        return ("person-season", rec.get("person"), rec.get("club"), rec.get("season"),
+                rec.get("nameAsPrinted") or rec.get("name") or rec.get("printedName"))
     return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 

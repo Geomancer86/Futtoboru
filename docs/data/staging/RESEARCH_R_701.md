@@ -15,3 +15,8 @@ Pages read with no position data (no squad table or no position): Aston Villa 18
 - Robert Smellie (Sunderland 1892-93, page) is not matched: the staged squad carries robert-smillie-1866 and proposed/dedupe.json removes the Smellie id; the PM decides.
 - Sheffield United 1892-93 page lists 35 men, 22 staged: the 14 unmatched printed names are not in the staged squad (candidates for a squad addition).
 - 1893 FA Cup final page heading labels are swapped (its note); only the Wolves names, all already in the staged Wolves squad, are used.
+
+## Fold (R-701, 2026-12-04)
+- `incoming/R-701/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_1892-94.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
