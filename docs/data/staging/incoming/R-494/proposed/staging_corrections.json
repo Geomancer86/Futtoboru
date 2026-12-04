@@ -1,0 +1,167 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1894-welsh-cup-final-chirk",
+    "field": "announced",
+    "old": "1894-04-30",
+    "new": "1894-03-26",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1894.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1894-welsh-cup-final-chirk",
+    "field": "effective",
+    "old": "1894-04-30",
+    "new": "1894-03-26",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1894.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1894-welsh-cup-final-chirk",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1894.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1894-welsh-cup-final-chirk",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1893-94 final: Chirk AAA beat Westminster Rovers 2-0 (Wynnstay Park, Ruabon). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1893-94 final: Chirk AAA beat Westminster Rovers 2-0 (Wynnstay Park, Ruabon). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: date corrected from the season-end placeholder 30 Apr to the RSSSF printed date (Final, Mar 26 (Easter Monday), Wynnstay Park, Ruabon: Chirk 2-0 Westminster Rovers)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1895-welsh-cup-final-newtown",
+    "field": "announced",
+    "old": "1895-04-30",
+    "new": "1895-04-15",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1895.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1895-welsh-cup-final-newtown",
+    "field": "effective",
+    "old": "1895-04-30",
+    "new": "1895-04-15",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1895.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1895-welsh-cup-final-newtown",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1895.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1895-welsh-cup-final-newtown",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1894-95 final: Newtown beat Wrexham 3-2 (the Recreation Field, Welshpool). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1894-95 final: Newtown beat Wrexham 3-2 (the Recreation Field, Welshpool). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: date corrected from the season-end placeholder 30 Apr to the RSSSF printed date (Final, Apr 15 (Easter Monday), Welshpool: Wrexham 2-3 Newtown)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1896-welsh-cup-final-bangor",
+    "field": "announced",
+    "old": "1896-04-30",
+    "new": "1896-04-06",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1896.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1896-welsh-cup-final-bangor",
+    "field": "effective",
+    "old": "1896-04-30",
+    "new": "1896-04-06",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1896.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1896-welsh-cup-final-bangor",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1896.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1896-welsh-cup-final-bangor",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1895-96 final: Bangor beat Wrexham 3-1 (the Council Field, Llandudno). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1895-96 final: Bangor beat Wrexham 3-1 (the Council Field, Llandudno). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: date corrected from the season-end placeholder 30 Apr to the RSSSF printed date (Final, Apr 6 (Easter Monday), Llandudno: Bangor 3-1 Wrexham)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1897-welsh-cup-final-wrexham",
+    "field": "announced",
+    "old": "1897-04-30",
+    "new": "1897-04-19",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1897.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1897-welsh-cup-final-wrexham",
+    "field": "effective",
+    "old": "1897-04-30",
+    "new": "1897-04-19",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1897.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1897-welsh-cup-final-wrexham",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1897.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1897-welsh-cup-final-wrexham",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1896-97 final: Wrexham beat Newtown 2-0 (the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1896-97 final: Wrexham beat Newtown 2-0 (the Cricket Field, Oswestry). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: date corrected from the season-end placeholder 30 Apr to the RSSSF printed date (Final, Apr 19 (Easter Monday), Oswestry: Wrexham 2-0 Newtown)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1898-welsh-cup-final-druids",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1898.html"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1898-welsh-cup-final-druids",
+    "field": "notes",
+    "old": "R-105: Welsh Cup 1897-98 final: Druids beat Wrexham 2-1 after a 1-1 draw (the Cricket Field, Oswestry (both games)). Replay won 2-1. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,500 (first game), 1,500 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). ",
+    "new": "R-105: Welsh Cup 1897-98 final: Druids beat Wrexham 2-1 after a 1-1 draw (the Cricket Field, Oswestry (both games)). Replay won 2-1. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,500 (first game), 1,500 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). | R-494: RSSSF prints Final Apr 10, Oswestry: Wrexham 1-1 Druids, and Final Replay Apr 30, Oswestry: Wrexham 1-2 Druids. The event keeps 30 Apr 1898 (the replay that decided the cup); the first game was on 10 Apr 1898."
+  }
+]
