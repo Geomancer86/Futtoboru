@@ -38,3 +38,8 @@ semi-final (Bury beat Everton at Deepdale, 9 Apr 1892; Liverpool Mercury 10 Apr)
 1. Wolves Complete History pages (retry when the host answers) for Birmingham finals 1889, 1892, 1893 and Staffordshire Cup ties.
 2. Northumberland/Durham FA records or Newcastle Weekly Chronicle transcriptions for the 10 northern finals; Lancashire FA minutes for the 1889/1892/1893 Lancashire finals (Everton Chronicles April 1892 offset 100000-200000 mid-page, April 1889).
 3. Derbyshire/Notts/Cheshire: club histories (Long Eaton Rangers, Derby Midland, Beeston, Crewe Alexandra 'Alex' histories) and Football Club History Database.
+
+## Fold (R-448, 2026-12-03)
+- `incoming/R-448/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 76 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

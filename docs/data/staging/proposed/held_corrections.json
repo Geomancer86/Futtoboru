@@ -137,5 +137,40 @@
       "https://de.wikipedia.org/wiki/Mitropapokal_1930"
     ],
     "notes": "R-391: the events print Ambrosiana / Ambrosiana-Inter (7 events, Mitropa Cup 1930-33). The de.wikipedia page says Inter was forced in 1928 to merge with US Milanese as Societa Sportiva Ambrosiana, was Associazione Sportiva Ambrosiana-Inter from 1932 (its heading prints 1929-1955 for the phase, so the years conflict) and became Football Club Internazionale again in 1945. The founding name Football Club Internazionale Milano (9 Mar 1908) is the staged record. No new club record. PM: held — the Inter page prints Ambrosiana from 1928 in the text and 1929-1955 in its own heading; years conflict, needs a page check before nameHistory is written."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-04-25",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/april1891.html"
+    ],
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-04-25",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "notes",
+    "old": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen].",
+    "new": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000.  Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen]. Match date: 1891-04-25 (Day derived from Athletic News of Monday 20 April 1891 (\"Next Saturday we shall have the final for the Lancashire Cup played at Everton\") and its report of 27 April 1891 (Wanderers won 3-1, crowd about 6,000, played in Liverpool); no printed day. Venue: Liverpool Courier 18 April 1891 says Anfield, Athletic News \"Everton's ground\" (the same ground in 1891). Crowd 6,000 (Athletic News) against 7,000 (Wikipedia).)",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
   }
 ]
