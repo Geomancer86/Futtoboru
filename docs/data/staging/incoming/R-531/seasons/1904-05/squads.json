@@ -1,0 +1,299 @@
+[
+ {
+  "club": "celtic",
+  "players": [
+   "davie-adams-1865",
+   "donald-mcleod-1865",
+   "william-orr-1865",
+   "william-black-1865",
+   "william-loney-1865",
+   "james-hay-1865",
+   "finlay-maclean-1865-2",
+   "jimmy-mcmenemy-1865",
+   "jimmy-quinn-1865",
+   "peter-somers-1865",
+   "david-hamilton-1865-2",
+   "james-young-1865-3",
+   "alec-mcnair-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190409191.html"
+ },
+ {
+  "club": "airdrieonians",
+  "players": [
+   "william-duncan-1865",
+   "robert-davidson-1865-3",
+   "david-rombach-1865",
+   "james-ferguson-1865",
+   "william-mcgran-1865",
+   "john-finlay-1865",
+   "peter-gildea-1865",
+   "john-kennedy-1865-2",
+   "francis-orourke-1865",
+   "edward-mackenzie-tarbat-1865-2",
+   "charles-garrett-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412031.html"
+ },
+ {
+  "club": "dundee",
+  "players": [
+   "matthew-michael-reilly-dundee-1865",
+   "john-fowler-chaplin-1865",
+   "hugh-mcnaught-1865-3",
+   "richard-hill-boyle-1865",
+   "james-jeffrey-1865-2",
+   "fred-mcdiarmid-1865-2",
+   "allan-bell-1865",
+   "alex-macfarlane-1865",
+   "james-burnett-1865",
+   "david-cowie-1865",
+   "arthur-brand-1865",
+   "alan-bell-dundee-1865",
+   "thomas-brown-1865-3",
+   "john-darroch-1865",
+   "robert-findlay-1865",
+   "jimmy-jeffray-dundee-1865",
+   "sandy-macfarlane-1865",
+   "tom-mcateer-dundee-1865",
+   "john-mchardy-dundee-1865",
+   "john-mckenzie-1865-3",
+   "william-muir-1865",
+   "matthew-reilly-dundee-1865",
+   "david-wilson-1865-2"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190502251.html, https://en.wikipedia.org/wiki/1904–05_Dundee_F.C._season"
+ },
+ {
+  "club": "greenock-morton",
+  "players": [
+   "robert-robertson-1865-2",
+   "robert-stewart-1865",
+   "thomas-thomson-1865",
+   "william-philip-eadie-1865",
+   "james-steele-1865-2",
+   "james-mcintosh-1865",
+   "robert-roberts-1865",
+   "robert-grieve-1865",
+   "willie-reid-1865",
+   "andrew-orr-1865",
+   "adam-turnbull-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503041.html"
+ },
+ {
+  "club": "hibernian",
+  "players": [
+   "harry-rennie-1865",
+   "james-hogg-1865",
+   "robert-glen-1865-3",
+   "bernard-breslin-1865",
+   "james-main-1865",
+   "james-harrower-1865-2",
+   "george-stewart-1865",
+   "bernard-donaghy-1865",
+   "george-sneddon-1865",
+   "paddy-callaghan-1865",
+   "john-campbell-1865-2",
+   "george-fyfe-1865",
+   "duncan-mclean-1865-2"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190410291.html"
+ },
+ {
+  "club": "kilmarnock",
+  "players": [
+   "robert-mackie-young-1865",
+   "bernard-battles-1865-2",
+   "daniel-aitken-1865",
+   "william-banks-1865",
+   "george-anderson-1865-4",
+   "william-mcdonald-1865",
+   "james-maxwell-1865-5",
+   "thomas-fairfoull-1865",
+   "alex-graham-1865",
+   "james-blair-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190501071.html"
+ },
+ {
+  "club": "motherwell",
+  "players": [
+   "john-montgomery-1865",
+   "william-anderson-1865-2",
+   "john-mclean-1865-3",
+   "daniel-crainey-1865",
+   "andrew-mcnab-1865",
+   "andrew-burton-1865",
+   "thomas-henry-atherton-1865-2",
+   "george-nicol-1865",
+   "william-joyce-1865",
+   "alex-mcmurray-1865-2",
+   "james-haxton-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412311.html"
+ },
+ {
+  "club": "rangers",
+  "players": [
+   "tom-sinclair-1865",
+   "nicol-smith-1865",
+   "alex-fraser-1865",
+   "george-henderson-1865",
+   "finlay-speedie-1865",
+   "john-may-1878",
+   "john-walker-1865-6",
+   "alexander-mackie-1865",
+   "robert-hamilton-1865-2",
+   "archie-kyle-1865",
+   "alec-smith-1865",
+   "william-allan-1865-2",
+   "george-gilchrist-rangers-1865",
+   "james-stark-1865",
+   "andrew-easton-rangers-1865",
+   "charles-donaghy-1865",
+   "jim-turnbull-1865",
+   "john-watson-1865-3",
+   "adam-gourlay-1865-2",
+   "bob-mcewan-rangers-1865",
+   "robert-campbell-1865-3",
+   "tommy-low-1865",
+   "john-chalmers-rangers-1865",
+   "john-robertson-1865",
+   "robert-mccoll-rangers-1865",
+   "alex-smith-rangers-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411051.html, https://en.wikipedia.org/wiki/1904–05_Rangers_F.C._season, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
+ },
+ {
+  "club": "partick-thistle",
+  "players": [
+   "william-howden-1865",
+   "thomas-harvey-1865",
+   "andrew-wilson-1865",
+   "david-walker-1865",
+   "david-melville-1865",
+   "neil-gibson-1865",
+   "james-sommen-1865",
+   "william-massie-1865",
+   "sam-kennedy-1865",
+   "robert-gray-1865",
+   "george-bell-gilchrist-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190410151.html"
+ },
+ {
+  "club": "port-glasgow-athletic",
+  "players": [
+   "robert-ward-1865",
+   "george-ritchie-1865",
+   "john-cleland-1865",
+   "alex-mcneill-1865-2",
+   "george-ross-1865-3",
+   "samuel-allan-1865",
+   "gladstone-hamilton-1865",
+   "james-hartley-1865",
+   "george-robertson-1865",
+   "hugh-bolton-1865",
+   "michael-obrien-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412241.html"
+ },
+ {
+  "club": "st-mirren",
+  "players": [
+   "livingstone-rae-1865",
+   "thomas-alexander-jackson-1865",
+   "david-crawford-1865",
+   "donald-greenlees-1865",
+   "robert-robertson-1865",
+   "michael-mcavoy-1865",
+   "james-cunningham-1865",
+   "david-wyllie-1865",
+   "matthew-hall-1865",
+   "andrew-lyle-anderson-1865",
+   "david-lindsay-1865",
+   "george-reid-1865-2",
+   "william-macpherson-st-mirren-1865",
+   "alex-russell-st-mirren-1865",
+   "hugh-macdonald-1865",
+   "james-smith-1865-4",
+   "walter-bruce-1865-2",
+   "john-wright-1865-2",
+   "hugh-morgan-1865",
+   "john-stevenson-1865-3",
+   "abraham-kerr-st-mirren-1865",
+   "hugh-higgins-st-mirren-1865",
+   "edward-riddell-1865-2",
+   "john-barr-st-mirren-1865",
+   "john-docherty-st-mirren-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190412101.html, https://cairterscorner.com/2022/05/01/1904-05/"
+ },
+ {
+  "club": "third-lanark",
+  "players": [
+   "james-smith-raeside-1865",
+   "hugh-wilson-third-lanark-1865",
+   "william-mcintosh-1865-2",
+   "james-comrie-1865",
+   "thomas-parker-sloan-1865",
+   "john-neilson-1865",
+   "james-johnston-1865-2",
+   "john-kidd-1865-2",
+   "thomas-mckenzie-1865",
+   "john-campbell-1872",
+   "david-munro-1865",
+   "robert-barr-1865",
+   "hughie-wilson-1869"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190411261.html, https://en.wikipedia.org/wiki/1905_Scottish_Cup_final"
+ },
+ {
+  "club": "queens-park",
+  "players": [
+   "william-eadie-1865",
+   "robert-campbell-1865-2",
+   "matt-houston-1865",
+   "james-eadie-1865",
+   "james-logan-1865-4",
+   "alex-nisbet-1865",
+   "john-maclean-1865",
+   "john-gray-1865-6",
+   "john-scott-1865-3",
+   "thomas-miller-1865-3",
+   "peter-forbes-jones-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190503111.html"
+ },
+ {
+  "club": "heart-of-midlothian",
+  "players": [
+   "george-mcwattie-1865",
+   "robert-mackie-1865",
+   "andrew-orr-1865-2",
+   "george-key-1865",
+   "charlie-thomson-1865",
+   "david-philip-1865",
+   "martin-moran-1865",
+   "bobby-walker-1865",
+   "james-brown-1865-4",
+   "david-wilson-1865-3",
+   "george-wilson-1865-2",
+   "george-philip-1865-2",
+   "alex-govan-1865",
+   "jimmy-dickson-1865",
+   "michael-corbett-1865",
+   "william-lavety-1865",
+   "john-anderson-1865-3",
+   "tom-collins-1865",
+   "herbert-craik-1865-2",
+   "robert-stalker-1865-3",
+   "john-muir-1865-3",
+   "frank-mclaren-1865",
+   "archie-devine-1865",
+   "robert-mcneil-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190409031.html, https://londonhearts.com/scores/games/190412031.html, https://londonhearts.com/scores/games/190409191.html, https://londonhearts.com/scores/games/190502251.html, https://londonhearts.com/scores/games/190503041.html, https://londonhearts.com/scores/games/190501021.html, https://londonhearts.com/scores/games/190501071.html, https://londonhearts.com/scores/games/190412311.html, https://londonhearts.com/scores/games/190411051.html, https://londonhearts.com/scores/games/190410291.html, https://londonhearts.com/scores/games/190410151.html, https://londonhearts.com/scores/games/190412241.html, https://londonhearts.com/scores/games/190412101.html, https://londonhearts.com/scores/games/190411261.html, https://londonhearts.com/scores/games/190503111.html"
+ }
+]

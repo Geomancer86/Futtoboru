@@ -1,0 +1,108 @@
+[
+ {
+  "club": "rangers",
+  "players": [
+   "alex-smith-rangers-1865",
+   "robert-neil-rangers-1865",
+   "robert-hamilton-1865-2",
+   "finlay-speedie-1865",
+   "james-stark-1865",
+   "matthew-dickie-1865",
+   "nicol-smith-1865",
+   "jack-wilkie-1865",
+   "neilly-gibson-1865",
+   "jock-drummond-1870",
+   "david-crawford-1865",
+   "john-mcpherson-1865",
+   "lee-mcdougall-rangers-1865",
+   "james-graham-1865",
+   "noble-mcpherson-1865-2",
+   "hugh-morton-rangers-1865",
+   "david-goudie-rangers-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1901–02_Rangers_F.C._season"
+ },
+ {
+  "club": "dundee",
+  "players": [
+   "thomas-henry-atherton-1865",
+   "john-barron-1865",
+   "david-cowie-1865",
+   "hugh-goldie-1865-3",
+   "alex-halkett-1865-2",
+   "john-halkett-1865",
+   "george-hunter-henderson-1865-2",
+   "arthur-howes-1865",
+   "jimmy-jeffray-dundee-1865",
+   "willie-johnstone-dundee-1865",
+   "alexander-lowson-keillor-1865",
+   "frank-lloyd-dundee-1865",
+   "william-longair-1865",
+   "sandy-macfarlane-1865",
+   "dave-mackay-1865",
+   "thomas-mcdermott-1865",
+   "fred-mcdiarmid-1865-2",
+   "archie-mcgeoch-1865",
+   "peter-robertson-1865",
+   "james-sharp-1865-3",
+   "david-steven-dundee-1865",
+   "thomas-stewart-1865",
+   "david-storrier-1865",
+   "james-turnbull-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1901–02_Dundee_F.C._season"
+ },
+ {
+  "club": "st-mirren",
+  "players": [
+   "thomas-alexander-jackson-1865",
+   "michael-mcavoy-1865",
+   "robert-robertson-1865",
+   "walter-bruce-1865-2",
+   "john-fraser-1865-4",
+   "donald-greenlees-1865",
+   "joseph-moffat-1865",
+   "james-stark-1865-2",
+   "david-lindsay-1865",
+   "david-hamilton-1865",
+   "william-hall-1865",
+   "robert-hunter-st-mirren-1865",
+   "livingstone-rae-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://cairterscorner.com/2022/04/29/1901-02/"
+ },
+ {
+  "club": "hibernian",
+  "players": [
+   "harry-rennie-1865",
+   "archibald-gray-1865",
+   "robert-glen-1865-3",
+   "bernard-breslin-1865",
+   "james-harrower-1865-2",
+   "alex-robertson-1865-2",
+   "johnny-mccall-hibernian-1865",
+   "andrew-mcgeachan-1865",
+   "john-divers-1865",
+   "paddy-callaghan-1865",
+   "bobby-atherton-1865-2"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1902_Scottish_Cup_final"
+ },
+ {
+  "club": "celtic",
+  "players": [
+   "rab-macfarlane-celtic-1865",
+   "hugh-watson-1865",
+   "barney-battles-celtic-1865",
+   "william-loney-1865",
+   "harry-marshall-1865-2",
+   "william-orr-1865",
+   "bill-mccafferty-1865",
+   "thomas-mcdermott-1865-2",
+   "sandy-mcmahon-1870",
+   "george-livingstone-1865",
+   "jimmy-quinn-1865"
+  ],
+  "notes": "R-531: men a page prints at this club in this season (full names as printed; surname-only, initial-only and unknown-forename entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1902_Scottish_Cup_final"
+ }
+]
