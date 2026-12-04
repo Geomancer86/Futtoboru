@@ -1118,3 +1118,4 @@
 - 2026-12-04 · MERGE (research) · R-508 @ fac3532b (Pack B newcomers; Bach dedupe), R-509 @ f36e27ec (1888-93 footballfacts, 3 clubs to 11), R-510 @ d9ac257d (1898-99 short clubs); branches deleted (D49). CLAIM R-511/R-512 Pack B scorers, R-513 Scottish League 1898-1905.
 - 2026-12-04 · MERGE (research) · R-512 @ c90378f4 · 1,066 Pack B scorers 1902-05; 76 results dated from the pages (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-514 scorers check + extend.
 - 2026-12-04 · MERGE (research) · R-511 @ dd475146 · 1,725 Pack B scorers 1898-1902; 139 results dated from the pages (validate.py 0 errors, pytest 49 passed); branch deleted (D49). CLAIM R-515 scorers check + extend.
+- 2026-12-04 · MERGE (research) · R-513 @ c9c3f3fc · Scottish League Division One 1898-1905 CSVs + 7 table events (validate.py 0 errors); branch deleted (D49). CLAIM R-516 Irish/Welsh 1898-1905.

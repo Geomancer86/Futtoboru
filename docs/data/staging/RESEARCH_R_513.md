@@ -29,3 +29,8 @@ Pages were read through the fetch tool's summariser, which cannot copy long list
 
 ## Next
 Division Two results 1895-1905 (no free source found); dates for the 73 undated 1898-99 rows (other clubs' season pages).
+
+## Fold (R-513, 2026-12-04)
+- `incoming/R-513/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

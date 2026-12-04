@@ -618768,5 +618768,179 @@
       "https://en.wikipedia.org/wiki/FIFA"
     ],
     "notes": "R-504: Wikipedia (The Football Association): \"The Football Association first joined FIFA in 1905\" (year only; the section is marked as lacking citations; the infobox lists 1905-1920 as the first affiliation). FIFA was founded 21 May 1904 (press-1904-fifa-founded). The day is a placeholder (1 June). News only: effects empty."
+  },
+  {
+    "id": "press-1899-scottish-league-tables-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-01",
+    "effective": "1899-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-scottish-league-tables-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_Two"
+    ],
+    "notes": "Scottish League 1898-99, both tables as printed (Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 77 losses 77 draws 26 GF 402 GA 402; Division Two wins 78 losses 78 draws 24 GF 477 GA 477). Division One (champions Rangers): 1 Rangers P18 W18 D0 L0 79-18 36 pts; 2 Heart of Midlothian P18 W12 D2 L4 56-30 26 pts; 3 Celtic P18 W11 D2 L5 51-33 24 pts; 4 Hibernian P18 W10 D3 L5 42-43 23 pts; 5 St Mirren P18 W8 D4 L6 46-32 20 pts; 6 Third Lanark P18 W7 D3 L8 33-38 17 pts; 7 Clyde P18 W4 D4 L10 23-48 12 pts; 8 St Bernard's P18 W4 D4 L10 30-37 12 pts; 9 Partick Thistle P18 W2 D2 L14 19-58 6 pts; 10 Dundee P18 W1 D2 L15 23-65 4 pts. Division Two (champions Kilmarnock): 1 Kilmarnock P18 W14 D4 L0 73-24 32 pts; 2 Leith Athletic P18 W12 D3 L3 63-38 27 pts; 3 Port Glasgow Athletic P18 W12 D1 L5 75-51 25 pts; 4 Motherwell P18 W7 D6 L5 41-40 20 pts; 5 Airdrieonians P18 W6 D3 L9 36-46 15 pts; 5 Hamilton Academical P18 W7 D1 L10 48-58 15 pts; 7 Ayr P18 W5 D3 L10 35-51 13 pts; 7 Morton P18 W6 D1 L11 36-42 13 pts; 9 Linthouse P18 W5 D1 L12 29-62 11 pts; 10 Abercorn P18 W4 D1 L13 41-65 9 pts. Rangers won all 18 games and the title by ten points; Partick Thistle (9th) relegated to Division Two per the season page. Kilmarnock champions (second season running). Shared positions as printed."
+  },
+  {
+    "id": "press-1900-scottish-league-tables-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-01",
+    "effective": "1900-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-scottish-league-tables-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1900.html"
+    ],
+    "notes": "Scottish League 1899-1900, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 67 losses 67 draws 46 GF 379 GA 379; Division Two wins 82 losses 82 draws 16 GF 414 GA 414). Division One (champions Rangers): 1 Rangers P18 W15 D2 L1 69-27 32 pts; 2 Celtic P18 W9 D7 L2 46-27 25 pts; 3 Hibernian P18 W9 D6 L3 43-24 24 pts; 4 Heart of Midlothian P18 W10 D3 L5 41-24 23 pts; 5 Kilmarnock P18 W6 D6 L6 30-37 18 pts; 6 Dundee P18 W4 D7 L7 36-39 15 pts; 7 Third Lanark P18 W5 D5 L8 31-38 15 pts; 8 St Mirren P18 W3 D6 L9 30-46 12 pts; 9 St Bernard's P18 W4 D4 L10 29-47 12 pts; 10 Clyde P18 W2 D0 L16 24-70 4 pts. Division Two (champions Partick Thistle): 1 Partick Thistle P18 W14 D1 L3 55-26 29 pts; 2 Morton P18 W14 D0 L4 66-25 28 pts; 3 Port Glasgow Athletic P18 W10 D0 L8 50-41 20 pts; 4 Leith Athletic P18 W9 D1 L8 32-37 19 pts; 4 Motherwell P18 W9 D1 L8 38-36 19 pts; 6 Abercorn P18 W7 D2 L9 46-39 16 pts; 7 Hamilton Academical P18 W7 D1 L10 33-45 15 pts; 8 Ayr P18 W6 D2 L10 39-48 14 pts; 9 Airdrieonians P18 W4 D3 L11 27-49 11 pts; 10 Linthouse P18 W2 D5 L11 28-68 9 pts. Rangers champions. St Mirren and St Bernard's level on 12 points; playoff 7 April 1900, St Mirren 2-1 St Bernard's. Clyde (bottom) and St Bernard's sought re-election; Partick Thistle and Morton elected to Division One and Queen's Park admitted, making the division 11 clubs (RSSSF). Partick Thistle champions; Partick Thistle and Morton promoted. Linthouse (bottom) failed re-election and were replaced by East Stirlingshire. Shared positions as printed."
+  },
+  {
+    "id": "press-1901-scottish-league-tables-1900-01",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-01",
+    "effective": "1901-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-scottish-league-tables-1900-01",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1901.html"
+    ],
+    "notes": "Scottish League 1900-01, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 88 losses 88 draws 44 GF 385 GA 385; Division Two wins 79 losses 79 draws 22 GF 365 GA 365). Division One (champions Rangers): 1 Rangers P20 W17 D1 L2 60-25 35 pts; 2 Celtic P20 W13 D3 L4 49-28 29 pts; 3 Hibernian P20 W9 D7 L4 29-22 25 pts; 4 Greenock Morton P20 W9 D3 L8 40-40 21 pts; 5 Kilmarnock P20 W7 D4 L9 35-47 18 pts; 6 Third Lanark P20 W6 D6 L8 20-29 18 pts; 7 Dundee P20 W6 D5 L9 36-35 17 pts; 8 Queen's Park P20 W7 D3 L10 33-37 17 pts; 9 St Mirren P20 W5 D6 L9 33-43 16 pts; 10 Heart of Midlothian P20 W5 D4 L11 22-30 14 pts; 11 Partick Thistle P20 W4 D2 L14 28-49 10 pts. Division Two (champions St Bernard's): 1 St Bernard's P18 W11 D4 L3 42-26 26 pts; 2 Airdrieonians P18 W11 D1 L6 43-32 23 pts; 3 Abercorn P18 W9 D3 L6 37-33 21 pts; 4 Clyde P18 W9 D2 L7 43-35 20 pts; 4 Port Glasgow Athletic P18 W10 D0 L8 45-43 20 pts; 6 Ayr P18 W9 D0 L9 32-34 18 pts; 7 East Stirlingshire P18 W7 D3 L8 34-39 17 pts; 8 Hamilton Academical P18 W4 D4 L10 41-49 12 pts; 8 Leith Athletic P18 W5 D2 L11 22-32 12 pts; 10 Motherwell P18 W4 D3 L11 26-42 11 pts. Rangers champions. St Bernard's champions; Motherwell bottom. Shared positions as printed."
+  },
+  {
+    "id": "press-1902-scottish-league-tables-1901-02",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-01",
+    "effective": "1902-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-scottish-league-tables-1901-02",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1902.html"
+    ],
+    "notes": "Scottish League 1901-02, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 70 losses 70 draws 40 GF 286 GA 286; Division Two wins 110 losses 110 draws 44 GF 470 GA 470). Division One (champions Rangers): 1 Rangers P18 W13 D2 L3 43-29 28 pts; 2 Celtic P18 W11 D4 L3 38-28 26 pts; 3 Heart of Midlothian P18 W10 D2 L6 32-21 22 pts; 4 Third Lanark P18 W7 D5 L6 30-26 19 pts; 5 St Mirren P18 W8 D3 L7 29-28 19 pts; 6 Hibernian P18 W6 D4 L8 36-23 16 pts; 7 Kilmarnock P18 W5 D6 L7 22-27 16 pts; 8 Queen's Park P18 W5 D4 L9 21-32 14 pts; 9 Dundee P18 W4 D5 L9 15-31 13 pts; 10 Greenock Morton P18 W1 D5 L12 20-41 7 pts. Division Two (champions Port Glasgow Athletic): 1 Port Glasgow Athletic P22 W14 D4 L4 75-31 32 pts; 2 Partick Thistle P22 W13 D4 L5 50-29 30 pts; 3 Motherwell P22 W12 D2 L8 50-44 26 pts; 4 Airdrieonians P22 W10 D5 L7 41-32 25 pts; 4 Hamilton Academical P22 W11 D3 L8 45-40 25 pts; 6 St Bernard's P22 W10 D2 L10 30-31 22 pts; 7 Ayr P22 W8 D5 L9 27-33 21 pts; 7 Leith Athletic P22 W9 D3 L10 34-38 21 pts; 9 East Stirlingshire P22 W8 D3 L11 38-46 19 pts; 10 Arthurlie P22 W6 D5 L11 32-42 17 pts; 11 Abercorn P22 W4 D5 L13 27-59 13 pts; 11 Clyde P22 W5 D3 L14 21-45 13 pts. Rangers champions. Printed-table conflicts kept: the RSSSF match list and its table differ for Celtic (list 12 wins 3 draws, table 11 wins 4 draws), Hibernian (list 35 goals for, table 36), Kilmarnock and Morton (list GF/GA 21-25 and 18-40, table 22-27 and 20-41); the table is stated here. Port Glasgow Athletic champions; Port Glasgow Athletic and Partick Thistle promoted. Shared positions as printed."
+  },
+  {
+    "id": "press-1903-scottish-league-tables-1902-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-01",
+    "effective": "1903-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-scottish-league-tables-1902-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1903.html"
+    ],
+    "notes": "Scottish League 1902-03, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 97 losses 97 draws 70 GF 429 GA 429; Division Two wins 106 losses 106 draws 52 GF 464 GA 474). Division One (champions Hibernian): 1 Hibernian P22 W16 D5 L1 48-18 37 pts; 2 Dundee P22 W13 D5 L4 31-12 31 pts; 3 Rangers P22 W12 D5 L5 56-30 29 pts; 4 Heart of Midlothian P22 W11 D6 L5 46-27 28 pts; 5 Celtic P22 W8 D10 L4 36-30 26 pts; 6 St Mirren P22 W7 D8 L7 39-40 22 pts; 7 Third Lanark P22 W8 D5 L9 34-27 21 pts; 8 Partick Thistle P22 W6 D7 L9 34-50 19 pts; 9 Kilmarnock P22 W6 D4 L12 24-43 16 pts; 10 Queen's Park P22 W5 D5 L12 33-48 15 pts; 11 Port Glasgow Athletic P22 W3 D5 L14 26-49 11 pts; 12 Greenock Morton P22 W2 D5 L15 22-55 9 pts. Division Two (champions Airdrieonians): 1 Airdrieonians P22 W15 D5 L2 43-19 35 pts; 2 Motherwell P22 W12 D4 L6 44-35 28 pts; 3 Ayr P22 W12 D3 L7 34-34 27 pts; 3 Leith Athletic P22 W11 D5 L6 43-42 27 pts; 5 St Bernard's P22 W12 D2 L8 45-32 26 pts; 6 Falkirk P22 W8 D7 L7 39-37 23 pts; 6 Hamilton Academical P22 W11 D1 L10 45-35 23 pts; 8 East Stirlingshire P22 W9 D3 L10 46-41 21 pts; 9 Arthurlie P22 W6 D8 L8 34-46 20 pts; 10 Abercorn P22 W5 D2 L15 35-58 12 pts; 11 Clyde P22 W2 D7 L13 22-40 11 pts; 11 Raith Rovers P22 W3 D5 L14 34-55 11 pts. Hibernian champions, Dundee second. Airdrieonians champions; Airdrieonians and Motherwell promoted. The printed table sums to 464 goals for and 474 against (conflict kept, rows as printed). Shared positions as printed."
+  },
+  {
+    "id": "press-1904-scottish-league-tables-1903-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-01",
+    "effective": "1904-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-scottish-league-tables-1903-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1904.html"
+    ],
+    "notes": "Scottish League 1903-04, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 151 losses 151 draws 62 GF 624 GA 624; Division Two wins 105 losses 105 draws 54 GF 487 GA 487). Division One (champions Third Lanark): 1 Third Lanark P26 W20 D3 L3 61-26 43 pts; 2 Heart of Midlothian P26 W18 D3 L5 63-35 39 pts; 3 Celtic P26 W18 D2 L6 69-28 38 pts; 4 Rangers P26 W16 D6 L4 80-33 38 pts; 5 Dundee P26 W13 D2 L11 55-46 28 pts; 6 St Mirren P26 W11 D5 L10 45-38 27 pts; 7 Partick Thistle P26 W10 D7 L9 43-40 27 pts; 8 Queen's Park P26 W6 D9 L11 28-47 21 pts; 9 Port Glasgow Athletic P26 W8 D4 L14 33-49 20 pts; 10 Hibernian P26 W7 D5 L14 31-42 19 pts; 11 Greenock Morton P26 W7 D4 L15 31-51 18 pts; 12 Airdrieonians P26 W7 D4 L15 32-62 18 pts; 13 Motherwell P26 W6 D3 L17 26-61 15 pts; 14 Kilmarnock P26 W4 D5 L17 27-66 13 pts. Division Two (champions Hamilton Academical): 1 Hamilton Academical P22 W16 D5 L1 56-19 37 pts; 2 Clyde P22 W12 D5 L5 51-36 29 pts; 3 Ayr P22 W11 D6 L5 34-31 28 pts; 4 Falkirk P22 W11 D4 L7 50-36 26 pts; 5 East Stirlingshire P22 W8 D5 L9 35-40 21 pts; 5 Raith Rovers P22 W8 D5 L9 40-38 21 pts; 7 Leith Athletic P22 W8 D4 L10 42-40 20 pts; 7 St Bernard's P22 W9 D2 L11 31-43 20 pts; 9 Albion Rovers P22 W8 D5 L9 47-37 19 pts; 10 Abercorn P22 W6 D4 L12 40-55 16 pts; 11 Arthurlie P22 W5 D5 L12 37-50 15 pts; 12 Ayr Parkhouse P22 W3 D4 L15 24-62 10 pts. Third Lanark champions on 43 points; Heart of Midlothian 39, Celtic and Rangers 38 each. Conflict kept: the RSSSF match list gives Dundee and Kilmarnock one goal fewer for and against than the printed table. Hamilton Academical champions. Albion Rovers had two points deducted (8 wins 5 draws = 21, printed 19). Ayr Parkhouse (bottom) did not apply for re-election and were replaced by Aberdeen. Shared positions as printed."
+  },
+  {
+    "id": "press-1905-scottish-league-tables-1904-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-01",
+    "effective": "1905-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-scottish-league-tables-1904-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot1905.html"
+    ],
+    "notes": "Scottish League 1904-05, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 149 losses 149 draws 66 GF 580 GA 580; Division Two wins 109 losses 109 draws 46 GF 424 GA 424). Division One (champions Celtic): 1 Celtic P26 W18 D5 L3 68-31 41 pts; 2 Rangers P26 W19 D3 L4 83-28 41 pts; 3 Third Lanark P26 W14 D7 L5 60-28 35 pts; 4 Airdrieonians P26 W11 D5 L10 38-45 27 pts; 5 Hibernian P26 W9 D8 L9 39-39 26 pts; 6 Partick Thistle P26 W12 D2 L12 36-56 26 pts; 7 Dundee P26 W10 D5 L11 38-32 25 pts; 8 Heart of Midlothian P26 W11 D3 L12 43-44 25 pts; 9 Kilmarnock P26 W9 D5 L12 29-45 23 pts; 10 St Mirren P26 W9 D4 L13 33-36 22 pts; 11 Port Glasgow Athletic P26 W8 D5 L13 30-48 21 pts; 12 Queen's Park P26 W6 D8 L12 28-45 20 pts; 13 Greenock Morton P26 W7 D4 L15 27-50 18 pts; 14 Motherwell P26 W6 D2 L18 28-53 14 pts. Division Two (champions Clyde): 1 Clyde P22 W13 D6 L3 38-22 32 pts; 2 Falkirk P22 W12 D4 L6 32-25 28 pts; 3 Hamilton Academical P22 W12 D3 L7 40-24 27 pts; 4 Leith Athletic P22 W10 D4 L8 36-26 24 pts; 5 Arthurlie P22 W9 D5 L8 37-41 23 pts; 5 Ayr P22 W11 D1 L10 46-37 23 pts; 7 Aberdeen P22 W7 D7 L8 36-26 21 pts; 8 Albion Rovers P22 W8 D4 L10 38-53 20 pts; 9 East Stirlingshire P22 W7 D5 L10 37-38 19 pts; 9 Raith Rovers P22 W9 D1 L12 30-34 19 pts; 11 Abercorn P22 W8 D1 L13 31-45 17 pts; 12 St Bernard's P22 W3 D5 L14 23-53 11 pts. Celtic and Rangers finished level on 41 points; playoff on 6 May 1905 at Hampden Park, Celtic 2-1 Rangers, and Celtic were declared champions (RSSSF). Clyde champions; Falkirk and Aberdeen marked promoted to the 1905-06 Division One by the page. Shared positions as printed."
   }
 ]
