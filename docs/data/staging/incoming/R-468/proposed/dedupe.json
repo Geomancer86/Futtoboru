@@ -1,0 +1,92 @@
+[
+  {
+    "keep": "george-anderson-1865",
+    "drop": "geordie-anderson-blackburn-rovers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-468: Wikipedia: George Horsley 'Geordie' Anderson, b. 16 April 1870 Edinburgh, Scottish, Blackburn Rovers 1892-96 (and 1897, 1898-1901); the dated id already carries 1870-04-16 and the Blackburn squads.",
+    "applied": false
+  },
+  {
+    "keep": "robert-f-blyth-1865",
+    "drop": "bob-blyth-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Blyth"
+    ],
+    "notes": "R-468: Wikipedia: Robert Fleming Blyth, b. 16 Oct 1869, Preston North End 1894-99; both ids carry 1869-10-16.",
+    "applied": false
+  },
+  {
+    "keep": "robert-petrie-1865",
+    "drop": "bob-petrie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-468: Wikipedia: Robert 'Bob' Petrie, b. 25 Oct 1874 Dundee, Sheffield Wednesday 1894-97; both ids carry 1874-10-25.",
+    "applied": false
+  },
+  {
+    "keep": "john-darroch-1865",
+    "drop": "johnny-darroch-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-468: Wikipedia: John 'Johnny' Darroch, b. 28 Jan 1871 Bonhill, Wednesday 1892-94, Bury 1896-1901 (placeholder id was staged England at Bury 1896-98).",
+    "applied": false
+  },
+  {
+    "keep": "john-darroch-1865",
+    "drop": "joe-darroch-1872",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-468: same article names him 'sometimes known as Johnny, Joe, or Jack'; both ids carry 1871-01-28 (the Joe id from the Wikidata item of that article, staged at Sheffield Wednesday).",
+    "applied": false
+  },
+  {
+    "keep": "hughie-dunn-1865",
+    "drop": "hugh-dunn-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Dunn"
+    ],
+    "notes": "R-468: Wikipedia: Hugh 'Hughie' Dunn, Scottish, Preston North End seasons 1893-94 to 1900-01 in the career table (infobox years disagree); birth uncertain 1875 or 1878.",
+    "applied": false
+  },
+  {
+    "keep": "bill-keech-1872",
+    "drop": "bill-keech-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Keech"
+    ],
+    "notes": "R-468: Wikipedia: William Keech, b. 30 April 1872, Liverpool 1895-97 (6 apps 1895-96), Blackpool 1897-98, Leicester Fosse; the page has him at Blackpool and Leicester Fosse in 1897-98 both, so the 1897-98 squad slots stay for the PM to check.",
+    "applied": false
+  },
+  {
+    "keep": "tom-mclintock-1865",
+    "drop": "tom-mclintock-burnley-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McLintock"
+    ],
+    "notes": "R-468: Wikipedia: one Scottish Burnley full back, Thomas 'Tom' McLintock (Burnley 1893-1903 per the club's players list); both ids are 1865 placeholders at Burnley.",
+    "applied": false
+  },
+  {
+    "keep": "willie-tatham-burnley-1865",
+    "drop": "willie-tatham-bolton-wanderers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Tatham"
+    ],
+    "notes": "R-468: Wikipedia: William Tatham, goalkeeper, Burnley 1895-97, Bolton Wanderers 1897-98, Burnley 1898-1901.",
+    "applied": false
+  }
+]
