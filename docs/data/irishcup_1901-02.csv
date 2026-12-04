@@ -1,12 +1,12 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 R1,,belfast-celtic,distillery,1,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 R1,,cliftonville,glentoran,1,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
-R1,,derry-celtic,st-columbs-court,6,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
+R1,,st-columbs-hall-celtic,st-columbs-court,6,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 R1,,linfield,ulster,5,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 R1,,richmond-rovers,liverpool-regiment,3,0,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 R1,,shelbourne,tritonville,2,2,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 R1r,,tritonville,shelbourne,0,3,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
-QF,,derry-celtic,bohemians,1,4,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
+QF,,st-columbs-hall-celtic,bohemians,1,4,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 QF,,distillery,cliftonville,2,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup;replay ordered after a protest
 QF,,freebooters,linfield,0,5,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup
 QF,,richmond-rovers,shelbourne,2,1,,,https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup

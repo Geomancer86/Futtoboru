@@ -1,9 +1,9 @@
 round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
-R2,,knighton,llandrindod-wells,1,1,,,https://www.rsssf.org/tablesw/wal1904.html
+R2,,knighton,llandrindod-wells-fc,1,1,,,https://www.rsssf.org/tablesw/wal1904.html
 R2,,aberdare-athletic,porth,3,1,,,https://www.rsssf.org/tablesw/wal1904.html
 R2,,rogerstone,ebbw-vale,5,3,,,https://www.rsssf.org/tablesw/wal1904.html
-R2r,,knighton,llandrindod-wells,3,1,,,https://www.rsssf.org/tablesw/wal1904.html
-R3,,colwyn-bay,llandudno-fc,3,1,,,"https://www.rsssf.org/tablesw/wal1904.html;abandoned at 3-1 in 87 minutes, result stood"
+R2r,,knighton,llandrindod-wells-fc,3,1,,,https://www.rsssf.org/tablesw/wal1904.html
+R3,,colwyn-bay-fc,llandudno-fc,3,1,,,"https://www.rsssf.org/tablesw/wal1904.html;abandoned at 3-1 in 87 minutes, result stood"
 R3,,bangor,rhyl-1900,6,1,,,https://www.rsssf.org/tablesw/wal1904.html
 R3,,broughton-united,wrexham,2,0,,,https://www.rsssf.org/tablesw/wal1904.html
 R3,,druids,chester,1,0,,,https://www.rsssf.org/tablesw/wal1904.html
@@ -13,7 +13,7 @@ R3,,knighton,wellington-town,,,,,https://www.rsssf.org/tablesw/wal1904.html;prin
 R3,,rogerstone,aberdare-athletic,0,0,,,https://www.rsssf.org/tablesw/wal1904.html
 R3r,,aberdare-athletic,rogerstone,4,0,,,https://www.rsssf.org/tablesw/wal1904.html;abandoned: Rogerstone walked off at 4-0 in 35 minutes; Aberdare advanced
 QF,,druids,broughton-united,4,2,,,https://www.rsssf.org/tablesw/wal1904.html
-QF,,colwyn-bay,knighton,1,2,,,https://www.rsssf.org/tablesw/wal1904.html
+QF,,colwyn-bay-fc,knighton,1,2,,,https://www.rsssf.org/tablesw/wal1904.html
 QF,,oswestry-united,bangor,2,1,,,https://www.rsssf.org/tablesw/wal1904.html
 QF,,chirk,aberdare-athletic,1,3,,,https://www.rsssf.org/tablesw/wal1904.html;printed 'Aberdarde'
 SF,,aberdare-athletic,oswestry-united,2,0,Hereford,,https://www.rsssf.org/tablesw/wal1904.html
