@@ -38,3 +38,7 @@ Table check in code: P W D L GF GA Pts per club from the grid vs the printed tab
 1. `seasons/1901-02/season.json` + `history.json` (R-504 covers 1901-05); squads for Burton United, Doncaster Rovers, Bristol City.
 2. Remaining dates need another free source (none found for 1899-1902; stevesfootballstats stops at 1896-97).
 3. Reference CSVs 1902-03 to 1904-05.
+
+## Fold (R-506, 2026-12-04)
+- `incoming/R-506/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
