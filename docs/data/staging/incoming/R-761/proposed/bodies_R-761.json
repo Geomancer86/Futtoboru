@@ -1,0 +1,494 @@
+[
+ {
+  "id": "fifa",
+  "name": "Federation Internationale de Football Association",
+  "founded": "1904-05-21",
+  "dissolved": null,
+  "parents": [],
+  "seats": "Not printed for 1904-1914: null.",
+  "majorityRule": "Not printed for 1904-1914: null.",
+  "meetings": "First Congress 23 May 1904 (History of FIFA, no venue printed). Wikipedia: 'Congress sits in ordinary session once a year' (today). The fifth congress was hosted by the Austrian association in 1908 (Austrian Football Association page). Other congress dates not printed: null.",
+  "powers": [
+   {
+    "power": "internationals",
+    "from": "1905-09-01",
+    "to": null,
+    "text": "Statutes effective 1 September 1905, six rules as printed: only represented national associations recognised; clubs and players may represent only one association at a time; associations recognise suspensions imposed by any other association; matches follow the Laws of the Game of the Football Association Ltd; annual fee of 50 French francs; 'Only FIFA could organise International Matches'.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+   },
+   {
+    "power": "eligibility",
+    "from": "1905-09-01",
+    "to": null,
+    "text": "Rules 2 and 3 of the 1905 statutes: a club or player represents one association at a time; suspensions are recognised across associations. No 1904-1914 rule on amateur or professional status is printed (the page mentions an amateur-payments dispute only in 1928).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+   },
+   {
+    "power": "laws",
+    "from": "1905-09-01",
+    "to": null,
+    "text": "Rule 4 of the 1905 statutes: matches follow the Laws of the Game of the Football Association Ltd. FIFA's relationship with the IFAB (a 1913 seat) is not printed on the pages read: no IFAB link recorded.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1904",
+    "members": "Founding members as printed: the football governing bodies of France, Belgium, Denmark, the Netherlands, Spain, Sweden and Switzerland. Spain was represented by Real Madrid CF (the Royal Spanish Football Federation was created 1913). Germany joined by telegram the same day (21 May 1904), 'not considered a founding member' (History of FIFA); the FIFA lead paragraph lists Germany among the original eight, the pages disagree.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/FIFA",
+     "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+   },
+   {
+    "season": "1905",
+    "members": "England (the FA) joined on 14 April 1905 (History of FIFA). Austria 1905 and Italy 1905 (infobox affiliation years).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA",
+     "https://en.wikipedia.org/wiki/Austrian_Football_Association",
+     "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+   },
+   {
+    "season": "1907",
+    "members": "CFI replaced the USFSA as France's representative in 1907 (French Football Federation page; the CFI page ties it to 1908: conflict kept). Hungary 1907 (infobox).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/French_Football_Federation",
+     "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+   },
+   {
+    "season": "1909",
+    "members": "South Africa 1909, 'the first non-European member'.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+   },
+   {
+    "season": "1912",
+    "members": "Argentina and Chile 1912 (History of FIFA); the FIFA page prints Argentina 1912 and Canada and Chile 1913 (conflict for Chile kept).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA",
+     "https://en.wikipedia.org/wiki/FIFA"
+    ]
+   },
+   {
+    "season": "1913",
+    "members": "United States and Canada 1913 (History of FIFA); the FIFA page prints the United States 1914.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/History_of_FIFA",
+     "https://en.wikipedia.org/wiki/FIFA"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/FIFA",
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/History_of_FIFA"
+  ],
+  "notes": "Presidents: Robert Guerin 1904-1906 (infobox start 23 May 1904), Daniel Burley Woolfall 1906-1918. First Congress officers: Victor E. Schneider and Carl Anton Wilhelm Hirschmann vice-presidents, Louis Muhlinghaus secretary and treasurer. Scotland, Wales, Ireland joining dates not printed: null. UIAFA (1909, USFSA + AFA + Bohemian CSF) was a short-lived rival, no dates beyond 1909 printed. Not in core authorities.json: new id."
+ },
+ {
+  "id": "dfb",
+  "name": "Deutscher Fussball-Bund",
+  "founded": "1900-01-28",
+  "dissolved": "1940",
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1904-05-21"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [
+   {
+    "power": "competition",
+    "from": "1902",
+    "to": null,
+    "text": "Consolidated the state-based regional competitions into a single national title for the 1902/03 season (printed). Other 1900-1914 powers not described.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/German_Football_Association"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1904",
+    "members": "Joined FIFA by telegram on 21 May 1904 (infobox 21 May 1904); statutes took effect 1 September.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/German_Football_Association"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/German_Football_Association"
+  ],
+  "notes": "Founded in Leipzig by representatives of 86 clubs, vote 62:22. 'Formally dissolved in 1940'; re-founded in Stuttgart 21 January 1950 (outside range). No dated name change printed. Professionalism stance 1900-1914 not printed: null."
+ },
+ {
+  "id": "austrian-football-association",
+  "name": "Oesterreichischer Fussball-Bund (Austrian Football Association)",
+  "founded": "1904-03-18",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1905"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Hosted the fifth FIFA congress in 1908 (printed).",
+  "powers": [],
+  "memberships": [
+   {
+    "season": "1905",
+    "members": "FIFA affiliation 1905 (infobox); the text says Austria joined one year after the association's establishment.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Austrian_Football_Association"
+  ],
+  "notes": "Infobox founding 18 March 1904, Vienna HQ; body text prints only 'established in 1904'. The page lists an 'Austrian Football Union in 1904' among former Austria-Hungary associations without detail and prints no name change, so no link to an Oesterreichischer Fussball-Verband is recorded. In 1913 it 'supervised the Galicja national team'. Powers 1904-1914 not printed: empty list."
+ },
+ {
+  "id": "hungarian-football-federation",
+  "name": "Magyar Labdarugo Szovetseg (MLSZ)",
+  "founded": "1901-01-19",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1907"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [],
+  "memberships": [
+   {
+    "season": "1907",
+    "members": "FIFA affiliation 1907 (infobox).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+  ],
+  "notes": "Founding place not printed (HQ Budapest). Presidents: Geza Jasz 1901-1902, Viktor Rakosi 1902, Kajetan Banovits 1903-1906, Bela Karpati 1907-1909, Gyorgy Szacellary 1909-1916. No dated name changes or 1901-1914 powers printed."
+ },
+ {
+  "id": "belgian-football-association",
+  "name": "Royal Belgian Football Association (URBSFA / KBVB)",
+  "founded": "1895-09-01",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1904-05-21"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [],
+  "memberships": [
+   {
+    "season": "1904",
+    "members": "Founding member of FIFA in 1904 (lead).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Royal_Belgian_Football_Association"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Royal_Belgian_Football_Association"
+  ],
+  "notes": "Founding place not printed. Names printed without years: Koninklijke Belgische Voetbalbond, Union royale belge des societes de football association, Koeniglicher Belgischer Fussballverband. Louis Muhlinghaus (Belgium) was FIFA's first secretary and treasurer. Powers 1895-1914 not printed."
+ },
+ {
+  "id": "knvb",
+  "name": "Koninklijke Nederlandse Voetbalbond (KNVB)",
+  "founded": "1889-12-08",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1904-05-21"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [],
+  "memberships": [
+   {
+    "season": "1904",
+    "members": "Founding member of FIFA, infobox affiliation 21 May 1904 (a citation flags the claim as possibly self-published).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+  ],
+  "notes": "Page says a 'Nederlandse Voetbal en Athletiek Bond' was founded in 1889, several clubs left and formed the KNVB, 'later renamed to its present name': intermediate title and year not printed, so the 8 Dec 1889 date is the infobox founding date of the KNVB and no name history is stored. Founding place not printed. In 1909 it 'strongly opposed professional football... will protest against it by all means necessary' (eligibility stance, no formal power printed). C. A. W. Hirschmann (Netherlands) was a FIFA vice-president 1904."
+ },
+ {
+  "id": "figc",
+  "name": "Federazione Italiana del Football / Federazione Italiana Giuoco Calcio",
+  "founded": "1898-03-26",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1905"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "A board election was held in Milan in 1909 (printed).",
+  "powers": [],
+  "memberships": [
+   {
+    "season": "1905",
+    "members": "FIFA affiliation 1905 (infobox/text).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Italian_Football_Federation"
+  ],
+  "notes": "Established in Turin as the Federazione Italiana del Football (FIF); first official president Mario Vicary, elected 26 March 1898. The name Federazione Italiana Giuoco del Calcio (FIGC) was chosen at the 1909 board elections in Milan; the year it was formally approved is not printed. Powers 1898-1914 not printed. Only 1 page chunk of 109k chars read after 100000: tail unread."
+ },
+ {
+  "id": "usfsa",
+  "name": "Union des Societes Francaises de Sports Athletiques (USFSA)",
+  "founded": "1890-11",
+  "dissolved": "1919",
+  "parents": [
+   {
+    "id": "fifa",
+    "until": "1907",
+    "from": "1904-05-21"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [
+   {
+    "power": "internationals",
+    "from": "1904-05-01",
+    "to": "1907",
+    "text": "Selected the first official France national team on 1 May 1904 (3-3 with Belgium in Brussels); lost the right to select the national team when the CFI replaced it as France's FIFA representative (1907).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques"
+    ]
+   },
+   {
+    "power": "eligibility",
+    "from": "1890-11",
+    "to": null,
+    "text": "'Rejected any form of professionalism', advocated amateur sport (printed).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques"
+    ]
+   },
+   {
+    "power": "competition",
+    "from": "1894",
+    "to": null,
+    "text": "Organised the first recognised French football championship in 1894 and the Coupe National (last run 1919).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1904",
+    "members": "Represented France at FIFA's foundation (affiliation 1904 per the FFF infobox); Robert Guerin, secretary of its football committee, was FIFA's first president.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques",
+     "https://en.wikipedia.org/wiki/French_Football_Federation"
+    ]
+   },
+   {
+    "season": "1907",
+    "members": "Left FIFA in 1907 after FIFA refused to admit the English Amateur Football Alliance (USFSA page); the CFI page says the USFSA withdrew from FIFA in 1908: conflict kept. In 1913 it applied to the CFI and became semi-affiliated.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques",
+     "https://en.wikipedia.org/wiki/Comit%C3%A9_Fran%C3%A7ais_Interf%C3%A9d%C3%A9ral"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques"
+  ],
+  "notes": "Founded November 1890 by merger of the Union des Societes Francaises de Course a Pied (29 Dec 1885) and the Comite pour la Propagation des Exercices Physiques (1 Jun 1888). Multi-sport body (football and rugby union). Closure printed only as 1919 (infobox), exact date not printed: dissolved stays a year. Rivals: FGSPF 1905, FCAF 1906. UIAFA founded 1909 with the AFA and Bohemian CSF."
+ },
+ {
+  "id": "cfi",
+  "name": "Comite Francais Interfederal (CFI)",
+  "founded": "1907",
+  "dissolved": "1919-04-07",
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1907"
+   }
+  ],
+  "seats": "Grouped the FGSPF, the FCAF and the LFA plus regional federations (over 400 members); each member kept its autonomy and had three selectors, 12 national selectors in total.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [
+   {
+    "power": "internationals",
+    "from": "1908",
+    "to": null,
+    "text": "Ruled that FIFA would handle France's club appearances at future Olympic Games (1908); France sent two teams to the 1908 Olympics; no football team in 1912. Became France's only FIFA-recognised federation.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Comit%C3%A9_Fran%C3%A7ais_Interf%C3%A9d%C3%A9ral",
+     "https://en.wikipedia.org/wiki/French_Football_Federation"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1907",
+    "members": "Founding members as printed: FGSPF, FCAF, LFA, regional federations such as the FCALSE; the USFSA applied in 1913 and became semi-affiliated.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Comit%C3%A9_Fran%C3%A7ais_Interf%C3%A9d%C3%A9ral"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Comit%C3%A9_Fran%C3%A7ais_Interf%C3%A9d%C3%A9ral",
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/French_Football_Federation"
+  ],
+  "notes": "Founding printed as 23 March 1907 in the body text and 27 March 1907 in the infobox (conflict, so only the year is stored). 'Officially renamed the French Football Federation' on 7 April 1919 (dissolved here = renamed; see fff). FIFA recognition date not printed beyond 1907 (FFF page) / 1908 (CFI page). 1912 decision to 'focus exclusively on association football'."
+ },
+ {
+  "id": "fff",
+  "name": "Federation Francaise de Football (FFFA/FFF)",
+  "founded": "1919-04-07",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "fifa",
+    "from": "1919"
+   }
+  ],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [],
+  "memberships": [],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/French_Football_Federation"
+  ],
+  "notes": "Formed 7 April 1919 when the CFI transformed into the FFFA; Jules Rimet first president, Henri Delaunay general secretary (CFI page). Outside the 1900-1914 window but staged seasons end 1913-14, kept as the CFI successor. FFF page infobox lists FIFA affiliations 1904 (USFSA), 1907 (CFI), 1919."
+ },
+ {
+  "id": "amateur-football-association",
+  "name": "Amateur Football Association (from 1934 Amateur Football Alliance)",
+  "founded": "1907-07-07",
+  "dissolved": null,
+  "parents": [
+   {
+    "id": "football-association",
+    "from": "1914"
+   }
+  ],
+  "seats": "Under the 1914 settlement the AFA, Oxford, Cambridge and the public schools each nominate one FA Council member (as printed; today's arrangement per the page).",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [
+   {
+    "power": "eligibility",
+    "from": "1907-07-07",
+    "to": "1914",
+    "text": "The FA general meeting of 31 May 1907 banned amateur players from playing for professional clubs and asked the Scottish, Welsh and Irish associations not to recognise the AFA; the AFA held its own amateur policy until the 1914 settlement, when the FA let it keep that policy.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Amateur_Football_Association"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1914",
+    "members": "1914 settlement: a maximum of twelve clubs per year could join, no more than four from one county.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Amateur_Football_Association"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Amateur_Football_Association"
+  ],
+  "notes": "Formed May 1906 in London as the Amateur Football Defence Council, renamed Amateur Football Defence Federation September 1906, reconstituted as the AFA on 7 July 1907 (founded stores the 1907 date; the 1906 start is in this note). Renamed Alliance April 1934. Tried to join FIFA, not admitted; co-founded the UIAFA in March 1909. 'A county football association in England' (not geographical). Parent from 1914 is the FA; whether it was a member before 1907 is not printed."
+ },
+ {
+  "id": "southern-league",
+  "name": "Southern Football League",
+  "founded": "1894",
+  "dissolved": null,
+  "parents": [],
+  "seats": "Not printed on the page read: null.",
+  "majorityRule": "Not printed on the page read: null.",
+  "meetings": "Not printed on the page read: null.",
+  "powers": [
+   {
+    "power": "competition",
+    "from": "1909",
+    "to": "1910",
+    "text": "For 1909-10 Division Two was split into an 'A' and a 'B' section, the winners meeting in a play-off (Stoke beat Hastings & St Leonards United 6-0); for 1910-11 the league 'reverted to the previous format'.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ]
+   }
+  ],
+  "memberships": [
+   {
+    "season": "1907",
+    "members": "Bradford (a northern club) accepted as a member in 1907 (printed).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ]
+   }
+  ],
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Southern_Football_League"
+  ],
+  "notes": "Reuses R-730 id southern-league; this row carries the 1900-1914 changes only (founded repeats R-730's league; check against it on fold). Players' movement restrictions of the Football League 1893-1901 pushed players to the Southern League; ended 1910 by a reciprocal agreement between the two leagues. 1899-1900 'reverted to the old format' after the South-West section resigned. FA sanction not printed for the period. Stalybridge Celtic and Stoke joined 'before the First World War' (no date). Only first 100k chars of 212k read."
+ }
+]
