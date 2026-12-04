@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -39,6 +40,8 @@ public final class BetterTerms {
     public static final String NOT_HIS = "terms_not_ours";
     public static final String AMATEUR = "terms_amateur";
     public static final String TOO_SOON = "terms_too_soon";
+    /** RULE-WAGE: the raise would pass the League's maximum wage */
+    public static final String OVER_CAP = "terms_wage_cap";
 
     /** the raise offered: his wage times this (placeholder) */
     static final double RAISE = 1.15;
@@ -73,6 +76,19 @@ public final class BetterTerms {
         return null;
     }
 
+    /**
+     * RULE-WAGE: {@link #whyNot(Club, Player, LocalDate)}, and {@link #OVER_CAP} when the standard raise would pass
+     * the League's maximum wage (a man paid the maximum cannot be raised).
+     */
+    public static String whyNot(SaveGame game, Club club, Player p, LocalDate day) {
+        String why = whyNot(club, p, day);
+        if (why != null || game == null || day == null) {
+            return why;
+        }
+        PlayerContract c = club.getContractForPlayer(p.getId());
+        return WageCap.over(Shortlists.pounds(proposedPence(c)), Signings.wageCap(game, club, day)) ? OVER_CAP : null;
+    }
+
     /** The committee's answer to the standard raise, without changing anything (for the button and its question). */
     public static Committee.WageDecision forecast(SaveGame game, Club club, Player p) {
         PlayerContract c = club != null && p != null ? club.getContractForPlayer(p.getId()) : null;
@@ -99,6 +115,9 @@ public final class BetterTerms {
         PlayerContract c = club.getContractForPlayer(p.getId());
         if (weeklyPence <= Signings.pence(c.getWeeklyWage())) {
             return NOT_HIS;
+        }
+        if (WageCap.over(Shortlists.pounds(weeklyPence), Signings.wageCap(game, club, now.toLocalDate()))) {
+            return OVER_CAP; // RULE-WAGE: the League's maximum wage (every club, D31)
         }
         Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(weeklyPence));
         if (vote.voted() && Shortlists.isHuman(game, club)) {

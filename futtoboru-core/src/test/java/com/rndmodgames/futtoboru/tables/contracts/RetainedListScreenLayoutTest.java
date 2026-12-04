@@ -164,6 +164,33 @@ class RetainedListScreenLayoutTest extends BaseTest {
                 assertFalse(collect(screen, StarRating.class).isEmpty(), where + ": the trainer's stars");
                 assertNotNull(screen.findActor("follow-trainer"), where);
                 assertNotNull(screen.findActor("follow-committee"), where);
+                assertNull(screen.findActor("wage-cap"), where + ": no maximum wage before 1901");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** RULE-WAGE: the open list for 1901-02 names the League's maximum wage (£4) and still fits at both sizes */
+    @Test
+    void theOpenListFor1901NamesTheMaximumWageAndFits() {
+        world.game.setContractsSeason(1900);
+        world.game.setGameDate(LocalDateTime.of(1901, 4, 20, 12, 0));
+        for (PlayerContract c : mine.getPlayerContracts()) {
+            c.setSeason(1900);
+            c.setEndDate(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(1900));
+        }
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "1901 " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                Label cap = screen.findActor("wage-cap");
+                assertNotNull(cap, where + ": the maximum wage line");
+                assertTrue(cap.getText().toString().contains(com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.data.ContractBand.ofShillings(80))), where + ": " + cap.getText());
             } finally {
                 stage.dispose();
             }

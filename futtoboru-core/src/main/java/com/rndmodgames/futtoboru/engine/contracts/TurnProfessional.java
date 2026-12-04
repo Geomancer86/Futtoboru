@@ -214,8 +214,10 @@ public final class TurnProfessional {
 
     private static void engage(SaveGame game, Club club, Player p, PlayerContract c, Terms t, LocalDateTime now) {
         c.setContractType(t.semi() ? ContractType.SEMI_PROFESSIONAL : ContractType.PROFESSIONAL);
-        c.setWeeklyWage(t.weekly());
-        c.setSummerWage(t.summer());
+        // RULE-WAGE: a League club pays no more than the maximum wage (the drafted terms already stop there)
+        BigDecimal cap = Signings.wageCap(game, club, now.toLocalDate());
+        c.setWeeklyWage(WageCap.clamp(t.weekly(), cap));
+        c.setSummerWage(WageCap.clamp(t.summer(), cap));
         c.setWeeklyExpenses(BigDecimal.ZERO);
         c.setTurnedPaid(now);
         if (!t.semi()) {

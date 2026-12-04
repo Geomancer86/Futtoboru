@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.TurnProfessional;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -70,6 +71,8 @@ public final class Signings {
     public static final String WAITING = "waiting";
     public static final String NO_PROFESSIONALS = "no_professionals";
     public static final String VOTED_DOWN = "voted_down";
+    /** RULE-WAGE: a wage above the League's maximum wage; nothing sent */
+    public static final String OVER_CAP = "over_cap";
 
     // refusal reasons (bundle keys signing_reason_<id>)
     public static final String REASON_WAGE = "wage";
@@ -187,7 +190,15 @@ public final class Signings {
         ContractBand band = ContractManager.bandOf(game, club, season);
         int asking = Math.max(MIN_ASK_SHILLINGS, ContractBand.shillings(ContractTerms.askingWage(p, band, day)));
         Wants w = wants(p, root);
-        return (int) Math.ceil(asking * w.greed() * standing(game, club, season) * distance(game, club, p, w));
+        int wanted = (int) Math.ceil(asking * w.greed() * standing(game, club, season) * distance(game, club, p, w));
+        // RULE-WAGE: no man asks a League club for more than it may pay him
+        return WageCap.clampShillings(wanted, WageCap.forClub(game, club, season));
+    }
+
+    /** RULE-WAGE: the League's maximum wage binding {@code club} for an offer made on {@code day}, or null. */
+    public static BigDecimal wageCap(SaveGame game, Club club, LocalDate day) {
+        return game == null || club == null || day == null ? null
+                : WageCap.forClub(game, club, CandidatePools.poolSeason(game, day));
     }
 
     // ------------------------------------------------------------------------------------------------ offers
@@ -328,6 +339,9 @@ public final class Signings {
         }
         if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
+        }
+        if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
+            return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
         }
         Offer last = lastOffer(game, club.getId(), p.getId());
         offer.setClub(club.getId());
@@ -560,8 +574,9 @@ public final class Signings {
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         if (o.isPaid()) {
             c.setContractType(o.isSemiProfessional() ? ContractType.SEMI_PROFESSIONAL : ContractType.PROFESSIONAL);
-            c.setWeeklyWage(Shortlists.pounds(o.getWeeklyPence()));
-            c.setSummerWage(Shortlists.pounds(o.getSummerPence()));
+            BigDecimal cap = WageCap.forClub(game, club, season); // RULE-WAGE: a safety net (send refuses above it)
+            c.setWeeklyWage(WageCap.clamp(Shortlists.pounds(o.getWeeklyPence()), cap));
+            c.setSummerWage(WageCap.clamp(Shortlists.pounds(o.getSummerPence()), cap));
             c.setSigningBonus(Shortlists.pounds(o.getSigningOnPence()));
             c.setJobFound(o.getJob());
             c.setJobWage(Shortlists.pounds(o.getJobPence()));
@@ -689,7 +704,8 @@ public final class Signings {
             if (pro) {
                 s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
                         : wantedShillings(game, club, best, day, root);
-                int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * AI_STRETCH);
+                int cap = WageCap.clampShillings((int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * AI_STRETCH),
+                        wageCap(game, club, day)); // RULE-WAGE: never past the League's maximum wage (D31)
                 if (s > cap) {
                     // more than the club will ever pay: it gives him up
                     Offer no = new Offer(club.getId(), best.getId(), Offer.PROFESSIONAL);

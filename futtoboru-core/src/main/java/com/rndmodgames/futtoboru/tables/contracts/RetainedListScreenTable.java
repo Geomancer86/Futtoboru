@@ -139,6 +139,16 @@ public class RetainedListScreenTable extends VisTable {
         bill.setName("bill-line");
         this.add(bill).left().row();
 
+        // RULE-WAGE: the League's maximum wage for next season, when one binds the club
+        java.math.BigDecimal cap = com.rndmodgames.futtoboru.engine.contracts.WageCap.forClub(save, currentClub,
+                season + 1);
+        if (cap != null) {
+            VisLabel capLine = new VisLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
+            capLine.setName("wage-cap");
+            capLine.setColor(UiTheme.color("text.secondary"));
+            this.add(capLine).left().row();
+        }
+
         VisLabel hint = new VisLabel(text("retained_open_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));

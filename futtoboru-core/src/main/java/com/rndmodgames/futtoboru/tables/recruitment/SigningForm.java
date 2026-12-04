@@ -66,6 +66,14 @@ public final class SigningForm {
         band.setColor(UiTheme.color("text.muted"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(band, "negotiation_help_band");
         t.add(band).left().colspan(4).row();
+        // RULE-WAGE: the League's maximum wage, when one binds the club
+        java.math.BigDecimal cap = Signings.wageCap(save, club, today.toLocalDate());
+        if (cap != null) {
+            VisLabel capLine = new VisLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
+            capLine.setName("wage-cap");
+            capLine.setColor(UiTheme.color("text.secondary"));
+            t.add(capLine).left().colspan(4).row();
+        }
 
         t.add(new VisLabel(text("signing_form_kind"))).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
