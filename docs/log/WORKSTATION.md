@@ -1192,3 +1192,7 @@
 - 2026-12-04 · NOTE · CAL-R1 merged by the D60 PM (batch with SCO-1890b, CHARITY-01, ERA-25); BOOK3PRO did RULE-WAGE + GRD-01 and holds RULE-FEE + PLACE-01; RAT-E1 waits on R-702
 - 2026-12-04 · DECISION · D63 world settings (WORLD_SETTINGS §11): 1-9 recommended, 10 GB-1 now; cards W-01..W-07 + W-13 on BOARD
 - 2026-12-04 · CLAIM · W-01, W-02 (D63)
+- 2026-12-04 · CLAIM · RAT-E1 (D62; R-702 folded on research, 337 evidence rows)
+- 2026-12-04 · MERGE · W-01 @ 39d9bead · WorldMode Historical / Living History / Sandbox at New Game (fixed per save, Historical leaves no mark), presets LIVING + SANDBOX, world-mode dial + why line, non-default badge; option B greyed in logic (no B row on screen yet). Branch deleted (D49).
+- 2026-12-04 · MERGE · W-02 @ 6337bc58 · EraProfile.Event activation / earliest / pressure / coded, parsed at load; 53 core events classified (50 from ACT-01, 3 by hand); validate.py checks; profile-level Historical identity guard 1888-1930 (season-level guard moves to W-03). Branch deleted (D49).
+- 2026-12-04 · CLAIM · W-03 (D63, Opus: saves)
