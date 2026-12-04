@@ -29,7 +29,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-SIDE: ECS side factors: fatigue/rust (TR-3a) and drink/illness form dips (VH-4b) reach the ECS engine, not only instant; CAL check | WORKSTATION | `ws/ENG-SIDE` | 2026-12-04 |
 | TAC-14: Tactics leftovers: danger-man-unmarked book trigger; captain's-book switches counted in ledger + familiarity | WORKSTATION | `ws/TAC-14` | 2026-12-04 |
 | FIX-RED: develop red on Jenkins: 4 fast-tier fails (EngineContextGuard TrainingTuning, WeeklyPaper tactic key, PenaltyKicks seed 3, HalfTimeOrdersLayout) + soak (reload != game, 131/132 league matches) | WORKSTATION | `ws/FIX-RED` | 2026-12-04 |
-| CMP-UI-01 (handed over by WS 4 Dec, D54 lane C): 'Compare with…' from any player mention or squad row: two men side by side in words + stars as the club's judges see them; UI only, no lever | BOOK3PRO | `b3/CMP-UI-01` | 2026-12-04 |
 | ERA-94: D60 P1: Pack A laws epoch 1891-1902 (referee control 1894, nets, 1902 area, keeper handling) in both engines + CAL | WORKSTATION | `ws/ERA-94` | 2026-12-04 |
 | MC-01: D60 P2 / D58 rails 1+2: competition country+authority fields; authorities.json replaces hard-coded IFAB | WORKSTATION | `ws/MC-01` | 2026-12-04 |
 | UX-02: D60 P4: sortable/filterable table helper, wired to the main list screens | WORKSTATION | `ws/UX-02` | 2026-12-04 |
