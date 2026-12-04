@@ -23,7 +23,7 @@ public final class AthleteComponent implements Component, HashedComponent {
     public final double strength01, balance01;
     /** Short-term capacity (stamina rating) and recovery (endurance rating), ~0.7..1.3. */
     public final double capacity, recovery;
-    /** Injury multiplier from age and condition, 1 = average. */
+    /** Injury multiplier from age, condition and fatigue (ENG-SIDE knock factor), 1 = average. */
     public final double fragility;
 
     /** Short-term stamina 0..1: sprints use it, walking refills it. */
@@ -64,6 +64,9 @@ public final class AthleteComponent implements Component, HashedComponent {
         double accel = lerp(p.accelMin, p.accelMax, acc);
         double fragility = (1 + Math.max(0, in.age() - p.fragilityAgeFrom) * p.fragilityPerYear)
                 * (1 + (p.fragilityAtZeroCondition - 1) * (1 - in.condition()));
+        if (in.knock() != 1.0) {
+            fragility *= in.knock(); // ENG-SIDE: TR-3a, a tired man is hurt a little more often (1: as before)
+        }
         AthleteComponent a = new AthleteComponent(in.position(), lerp(p.topSpeedMin, p.topSpeedMax, speed), accel,
                 accel * p.decelOverAccel, lerp(p.turnStandingMin, p.turnStandingMax, agility),
                 lerp(p.turnAtTopMin, p.turnAtTopMax, agility), strength, 0.5 * strength + 0.5 * agility,
