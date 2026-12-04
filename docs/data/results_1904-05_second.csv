@@ -253,7 +253,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bolton-wanderers,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bolton-wanderers,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bolton-wanderers,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-04-15,bolton-wanderers,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,bolton-wanderers,chesterfield-town,4,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bolton-wanderers,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bolton-wanderers,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -261,7 +261,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-city,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bradford-city,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bradford-city,bristol-city,2,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bradford-city,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-09-24,bradford-city,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,bradford-city,chesterfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bradford-city,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bradford-city,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -269,24 +269,24 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-city,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bristol-city,bolton-wanderers,3,4,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bristol-city,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,bristol-city,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-12-24,bristol-city,burslem-port-vale,4,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,bristol-city,chesterfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bristol-city,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,bristol-city,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,burslem-port-vale,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,burslem-port-vale,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,burslem-port-vale,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,burslem-port-vale,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,burslem-port-vale,bristol-city,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-09-05,burslem-port-vale,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
+1904-12-17,burslem-port-vale,bolton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
+1905-01-21,burslem-port-vale,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
+1905-04-22,burslem-port-vale,bristol-city,3,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,burslem-port-vale,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-03-04,burslem-port-vale,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,bradford-city,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,bristol-city,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,chesterfield-town,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-04-24,chesterfield-town,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,chesterfield-town,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,chesterfield-town,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,grimsby-town,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -294,7 +294,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,grimsby-town,bradford-city,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,grimsby-town,bristol-city,4,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,grimsby-town,burslem-port-vale,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1904-11-05,grimsby-town,burslem-port-vale,0,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,grimsby-town,chesterfield-town,3,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,grimsby-town,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,lincoln-city,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
@@ -302,6 +302,6 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,bolton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,lincoln-city,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,lincoln-city,bristol-city,1,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
-,lincoln-city,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
+1905-01-28,lincoln-city,burslem-port-vale,3,3,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League date:https://en.wikipedia.org/wiki/1904%E2%80%9305_Burslem_Port_Vale_F.C._season
 ,lincoln-city,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League
 ,lincoln-city,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League

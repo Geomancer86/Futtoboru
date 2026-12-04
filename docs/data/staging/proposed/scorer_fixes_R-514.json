@@ -6,11 +6,20 @@
     "homeId": "liverpool",
     "awayId": "middlesbrough",
     "teamId": "liverpool",
-    "oldNames": ["Chadwick", "Cox"],
-    "newNames": ["Raybould", "Raybould", "Raybould", "Chadwick", "Cox"],
+    "oldNames": [
+      "Chadwick",
+      "Cox"
+    ],
+    "newNames": [
+      "Raybould",
+      "Raybould",
+      "Raybould",
+      "Chadwick",
+      "Cox"
+    ],
     "reason": "raw wikitext: Raybould {{goal|2||15||53}} (three goals), Chadwick {{goal|50}}, Cox {{goal|67}} = 5-0; R-512 entered only 2 of 5 (minutes of the multi-goal template not entered)",
     "source": "https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season",
-    "applied": false
+    "applied": true
   },
   {
     "season": "1904-05",
@@ -20,9 +29,12 @@
     "awayId": "aston-villa",
     "oldTeamId": "everton",
     "newTeamId": "aston-villa",
-    "names": ["Billy Garraty", "George Johnson"],
+    "names": [
+      "Billy Garraty",
+      "George Johnson"
+    ],
     "reason": "Villa page (report avfchistory.co.uk/game/582) prints Villa's scorers in goals1 (Everton's slot) of Everton 3-2 Aston Villa, a Villa defeat; the page lists only Villa scorers (cf. Sheffield Wednesday 24 Sep 1904 on the same page), so the 2 names are Villa's goals, not Everton's (3)",
     "source": "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
-    "applied": false
+    "applied": true
   }
 ]

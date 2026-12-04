@@ -197,7 +197,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1904-04-30,newton-heath,leicester-fosse,5,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1903-04/ClubResults/1903-04.LeicesterFosse.html date:https://www.footballsite.co.uk/Statistics/Seasons/1903-04/ClubResults/1903-04.ManchesterUnited.html
 ,barnsley,blackpool,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,barnsley,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,barnsley,bradford-city,1,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-02-20,barnsley,bradford-city,1,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
 ,barnsley,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,barnsley,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,barnsley,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -207,7 +207,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barnsley,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackpool,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackpool,bolton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,blackpool,bradford-city,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-12-26,blackpool,bradford-city,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
 ,blackpool,bristol-city,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackpool,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,blackpool,chesterfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -225,42 +225,42 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bolton-wanderers,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bolton-wanderers,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-24,bradford-city,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
 ,bradford-city,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,chesterfield-town,2,6,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bradford-city,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-11-21,bradford-city,bolton-wanderers,3,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1903-09-19,bradford-city,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1903-12-28,bradford-city,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1904-03-12,bradford-city,chesterfield-town,2,6,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1904-04-09,bradford-city,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1904-02-27,bradford-city,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1903-12-05,bradford-city,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
 ,bradford-city,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bristol-city,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,bristol-city,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-01-16,bristol-city,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
+1904-04-23,bristol-city,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,bristol-city,chesterfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,bristol-city,stockport-county,6,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,bradford-city,5,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,chesterfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-11-07,burslem-port-vale,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1904-03-12,burslem-port-vale,blackpool,5,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1903-09-07,burslem-port-vale,bolton-wanderers,2,3,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1903-10-10,burslem-port-vale,bradford-city,5,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1903-12-26,burslem-port-vale,bristol-city,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1904-04-16,burslem-port-vale,chesterfield-town,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1904-02-13,burslem-port-vale,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
+1903-11-21,burslem-port-vale,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,burslem-port-vale,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,burslem-port-vale,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-12-05,burslem-port-vale,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,chesterfield-town,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,chesterfield-town,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,chesterfield-town,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,chesterfield-town,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-04-04,chesterfield-town,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season
 ,chesterfield-town,bristol-city,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,chesterfield-town,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-12-19,chesterfield-town,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,chesterfield-town,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,chesterfield-town,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,chesterfield-town,preston-north-end,0,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -270,7 +270,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,bolton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,grimsby-town,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,grimsby-town,bristol-city,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,grimsby-town,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-17,grimsby-town,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,grimsby-town,chesterfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,grimsby-town,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,grimsby-town,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -280,7 +280,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,lincoln-city,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,lincoln-city,bristol-city,2,6,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,lincoln-city,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-03-19,lincoln-city,burslem-port-vale,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,lincoln-city,chesterfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,lincoln-city,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,lincoln-city,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -290,7 +290,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,preston-north-end,bradford-city,4,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,preston-north-end,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,preston-north-end,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1903-10-03,preston-north-end,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,preston-north-end,chesterfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,preston-north-end,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,preston-north-end,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
@@ -300,7 +300,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,bolton-wanderers,3,2,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,stockport-county,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,stockport-county,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
-,stockport-county,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
+1904-04-02,stockport-county,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League date:https://en.wikipedia.org/wiki/1903%E2%80%9304_Burslem_Port_Vale_F.C._season
 ,stockport-county,chesterfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,stockport-county,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
 ,stockport-county,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League
