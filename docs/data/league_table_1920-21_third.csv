@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1920-21,1,crystal-palace,42,24,11,7,70,34,59,champions promoted,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,2,southampton,42,19,16,7,64,28,54,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,3,queens-park-rangers,42,22,9,11,61,32,53,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,4,swindon-town,42,21,10,11,73,49,52,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,5,swansea-town,42,18,15,9,56,45,51,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,6,watford,42,20,8,14,59,44,48,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,7,millwall-athletic,42,18,11,13,42,30,47,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,8,merthyr-town,42,15,15,12,60,49,45,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,9,luton-town,42,16,12,14,61,56,44,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,10,bristol-rovers,42,18,7,17,68,57,43,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,11,plymouth-argyle,42,11,21,10,35,34,43,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,12,portsmouth,42,12,15,15,46,48,39,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,13,grimsby-town,42,15,9,18,49,59,39,transferred to Third Division North,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,14,northampton-town,42,15,8,19,59,75,38,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,15,newport-county,42,14,9,19,43,64,37,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,16,norwich-city,42,10,16,16,44,53,36,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,17,southend-united,42,14,8,20,44,61,36,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,18,brighton-and-hove-albion,42,14,8,20,42,61,36,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,19,exeter-city,42,10,15,17,39,54,35,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,20,reading,42,12,7,23,42,59,31,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,21,brentford,42,9,12,21,42,67,30,re-elected,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
+1920-21,22,new-brompton,42,8,12,22,34,74,28,re-elected,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League
