@@ -1,0 +1,929 @@
+[
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-09-06",
+    "homeId": "west-bromwich-albion",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Campbell",
+      "Brady"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "William Campbell",
+      "Alec Brady"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-09-13",
+    "homeId": "everton",
+    "awayId": "wolverhampton-wanderers",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Milward",
+      "Milward",
+      "Chadwick"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Alf Milward",
+      "Alf Milward",
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-09-20",
+    "homeId": "bolton-wanderers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Milward",
+      "Milward",
+      "Latta"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Alf Milward",
+      "Alf Milward",
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-09-27",
+    "homeId": "accrington",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Milward"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-10-04",
+    "homeId": "everton",
+    "awayId": "derby-county",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Milward",
+      "Milward",
+      "Kirkwood",
+      "Brady",
+      "Chadwick"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Alf Milward",
+      "Alf Milward",
+      "David Kirkwood",
+      "Alexander Brady",
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-10-11",
+    "homeId": "aston-villa",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-10-18",
+    "homeId": "everton",
+    "awayId": "bolton-wanderers",
+    "teamId": "everton",
+    "oldNames": [
+      "Brady",
+      "Brady"
+    ],
+    "newNames": [
+      "Alexander Brady",
+      "Alexander Brady"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-10-25",
+    "homeId": "everton",
+    "awayId": "west-bromwich-albion",
+    "teamId": "everton",
+    "oldNames": [
+      "Holt",
+      "Latta"
+    ],
+    "newNames": [
+      "Johnny Holt",
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-11-01",
+    "homeId": "notts-county",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-11-08",
+    "homeId": "blackburn-rovers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick"
+    ],
+    "newNames": [
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-11-15",
+    "homeId": "everton",
+    "awayId": "sunderland",
+    "teamId": "everton",
+    "oldNames": [
+      "Robertson"
+    ],
+    "newNames": [
+      "Hope Robertson"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-11-29",
+    "homeId": "everton",
+    "awayId": "blackburn-rovers",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Brady"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Alexander Brady"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-12-06",
+    "homeId": "wolverhampton-wanderers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-12-13",
+    "homeId": "derby-county",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Wylie",
+      "Wylie",
+      "Wylie",
+      "Wylie",
+      "Geary",
+      "Brady"
+    ],
+    "newNames": [
+      "Thomas Wylie",
+      "Thomas Wylie",
+      "Thomas Wylie",
+      "Thomas Wylie",
+      "Fred Geary",
+      "Alexander Brady"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-12-26",
+    "homeId": "everton",
+    "awayId": "accrington",
+    "teamId": "everton",
+    "oldNames": [
+      "Milward",
+      "Milward",
+      "Chadwick"
+    ],
+    "newNames": [
+      "Alf Milward",
+      "Alf Milward",
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1890-12-27",
+    "homeId": "everton",
+    "awayId": "burnley",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick",
+      "Chadwick",
+      "Chadwick",
+      "Latta",
+      "Latta",
+      "Brady",
+      "Milward"
+    ],
+    "newNames": [
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Alex Latta",
+      "Alex Latta",
+      "Alexander Brady",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1891-01-01",
+    "homeId": "everton",
+    "awayId": "aston-villa",
+    "teamId": "everton",
+    "oldNames": [
+      "Brady",
+      "Brady",
+      "Geary",
+      "Chadwick",
+      "Milward"
+    ],
+    "newNames": [
+      "Alexander Brady",
+      "Alexander Brady",
+      "Fred Geary",
+      "Edgar Chadwick",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1891-01-03",
+    "homeId": "everton",
+    "awayId": "notts-county",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick",
+      "Chadwick",
+      "Milward",
+      "Geary"
+    ],
+    "newNames": [
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Alf Milward",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1890-91",
+    "competition": "football-league",
+    "date": "1891-03-14",
+    "homeId": "burnley",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-09-03",
+    "homeId": "everton",
+    "awayId": "nottingham-forest",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Milward"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-09-10",
+    "homeId": "aston-villa",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-09-17",
+    "homeId": "blackburn-rovers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Maxwell"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Alan Maxwell"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-09-24",
+    "homeId": "everton",
+    "awayId": "newton-heath",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Chadwick",
+      "Chadwick",
+      "Maxwell",
+      "Milward"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Alan Maxwell",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-10-01",
+    "homeId": "everton",
+    "awayId": "aston-villa",
+    "teamId": "everton",
+    "oldNames": [
+      "Maxwell"
+    ],
+    "newNames": [
+      "Alan Maxwell"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-10-08",
+    "homeId": "everton",
+    "awayId": "sunderland",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta"
+    ],
+    "newNames": [
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-10-19",
+    "homeId": "newton-heath",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Latta",
+      "Latta",
+      "Latta"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Alex Latta",
+      "Alex Latta",
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-10-22",
+    "homeId": "everton",
+    "awayId": "accrington",
+    "teamId": "everton",
+    "oldNames": [
+      "Milward"
+    ],
+    "newNames": [
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-10-29",
+    "homeId": "bolton-wanderers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta"
+    ],
+    "newNames": [
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-11-05",
+    "homeId": "derby-county",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Latta",
+      "Latta",
+      "Geary",
+      "Geary",
+      "Geary"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Alex Latta",
+      "Alex Latta",
+      "Fred Geary",
+      "Fred Geary",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-11-12",
+    "homeId": "everton",
+    "awayId": "stoke",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Milward"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-11-26",
+    "homeId": "everton",
+    "awayId": "sheffield-wednesday",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick",
+      "Chadwick",
+      "Milward"
+    ],
+    "newNames": [
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-12-10",
+    "homeId": "everton",
+    "awayId": "wolverhampton-wanderers",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick",
+      "Gordon",
+      "Geary"
+    ],
+    "newNames": [
+      "Edgar Chadwick",
+      "Patrick Gordon",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1892-12-17",
+    "homeId": "notts-county",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Geary"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-01-03",
+    "homeId": "sunderland",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Milward",
+      "Milward",
+      "Latta"
+    ],
+    "newNames": [
+      "Alf Milward",
+      "Alf Milward",
+      "Alex Latta"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-01-07",
+    "homeId": "everton",
+    "awayId": "notts-county",
+    "teamId": "everton",
+    "oldNames": [
+      "Milward",
+      "Latta",
+      "Maxwell",
+      "Geary",
+      "Geary",
+      "Chadwick"
+    ],
+    "newNames": [
+      "Alf Milward",
+      "Alex Latta",
+      "Alan Maxwell",
+      "Fred Geary",
+      "Fred Geary",
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-01-14",
+    "homeId": "everton",
+    "awayId": "west-bromwich-albion",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary"
+    ],
+    "newNames": [
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-01-28",
+    "homeId": "stoke",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Milward"
+    ],
+    "newNames": [
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-02-11",
+    "homeId": "everton",
+    "awayId": "preston-north-end",
+    "teamId": "everton",
+    "oldNames": [
+      "Maxwell",
+      "Maxwell",
+      "Latta",
+      "Gordon",
+      "Chadwick",
+      "Milward"
+    ],
+    "newNames": [
+      "Alan Maxwell",
+      "Alan Maxwell",
+      "Alex Latta",
+      "Patrick Gordon",
+      "Edgar Chadwick",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-02-13",
+    "homeId": "sheffield-wednesday",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick"
+    ],
+    "newNames": [
+      "Edgar Chadwick"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-02-25",
+    "homeId": "accrington",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Chadwick",
+      "Chadwick",
+      "Kelso"
+    ],
+    "newNames": [
+      "Edgar Chadwick",
+      "Edgar Chadwick",
+      "Bob Kelso"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-03-18",
+    "homeId": "wolverhampton-wanderers",
+    "awayId": "everton",
+    "teamId": "everton",
+    "oldNames": [
+      "Geary",
+      "Geary",
+      "Hartley",
+      "Elliott"
+    ],
+    "newNames": [
+      "Fred Geary",
+      "Fred Geary",
+      "Abe Hartley",
+      "Jack Elliott"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-04-01",
+    "homeId": "everton",
+    "awayId": "blackburn-rovers",
+    "teamId": "everton",
+    "oldNames": [
+      "Jones",
+      "Maxwell",
+      "Geary",
+      "McMillan"
+    ],
+    "newNames": [
+      "Robert Jones",
+      "Alan Maxwell",
+      "Fred Geary",
+      "James McMillan"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-04-03",
+    "homeId": "everton",
+    "awayId": "bolton-wanderers",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Geary"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Fred Geary"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  },
+  {
+    "season": "1892-93",
+    "competition": "football-league",
+    "date": "1893-04-15",
+    "homeId": "everton",
+    "awayId": "derby-county",
+    "teamId": "everton",
+    "oldNames": [
+      "Latta",
+      "Latta",
+      "Geary",
+      "Geary",
+      "Milward"
+    ],
+    "newNames": [
+      "Alex Latta",
+      "Alex Latta",
+      "Fred Geary",
+      "Fred Geary",
+      "Alf Milward"
+    ],
+    "reason": "page prints full names; R-464 row has surname only",
+    "source": "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+    "applied": true
+  }
+]
