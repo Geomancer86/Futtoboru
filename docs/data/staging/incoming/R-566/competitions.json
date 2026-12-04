@@ -1,0 +1,110 @@
+[
+  {
+    "id": "football-league-lancashire-subsidiary-group-a",
+    "name": "Football League Lancashire Section Subsidiary Group A",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-b",
+    "name": "Football League Lancashire Section Subsidiary Group B",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-c",
+    "name": "Football League Lancashire Section Subsidiary Group C",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-d",
+    "name": "Football League Lancashire Section Subsidiary Group D",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-a",
+    "name": "Football League Midland Section Subsidiary Group A",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-b",
+    "name": "Football League Midland Section Subsidiary Group B",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-c",
+    "name": "Football League Midland Section Subsidiary Group C",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-d",
+    "name": "Football League Midland Section Subsidiary Group D",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "midland-victory-league",
+    "name": "Midland Victory League",
+    "longName": "The Midland Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: four clubs, six games each (West Bromwich Albion, Derby County and Wolverhampton Wanderers level on 7 points, Aston Villa 3; RSSSF England 1918/19). No dates or origin text read."
+  },
+  {
+    "id": "northern-victory-league",
+    "name": "Northern Victory League",
+    "longName": "The Northern Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: eight clubs, 14 games each, Middlesbrough first with 21 points (RSSSF England 1918/19). No dates or origin text read."
+  }
+]

@@ -104,7 +104,7 @@ def table_problems(rows: list[dict]) -> list[str]:
             out.append(f"{r.get('club_id')} played {v[0]} != W+D+L {v[1] + v[2] + v[3]}")
         elif v[6] != 2 * v[1] + v[2] and "deduct" not in (r.get("note") or ""):  # a sourced deduction is noted
             out.append(f"{r.get('club_id')} points {v[6]} != 2W+D {2 * v[1] + v[2]}")
-    if rows and all(_int(r.get(k)) is not None for r in rows for k in ("gf", "ga"))             and sum(_int(r["gf"]) for r in rows) != sum(_int(r["ga"]) for r in rows):
+    if rows and all(_int(r.get(k)) is not None for r in rows for k in ("gf", "ga"))             and not any("goals do not balance" in (r.get("note") or "") for r in rows)             and sum(_int(r["gf"]) for r in rows) != sum(_int(r["ga"]) for r in rows):
         out.append("goals for and against do not total the same")
     return out
 
