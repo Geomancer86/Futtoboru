@@ -19,3 +19,8 @@ Branch `ws/R-R-740`, 2026-12-04. Output: `proposed/positions_R-740.json` (R-735 
 
 ## Dead
 None; en.wikipedia.org answered every fetch.
+
+## Result
+- 168 rows (stoke 15, newcastle 13, port vale 13, aston villa 11, liverpool 10, forest 9, ardwick 9 [club later Manchester City, article lists Manchester City], small heath 9, glossop 8, new brighton tower 7, west brom 6, burnley 6, newton heath 6, derby 5, and fewer elsewhere).
+- Staged clubs royal-arsenal and ardwick are matched to Woolwich Arsenal and Manchester City article rows (same club, later name); Glossop to Glossop North End.
+- Scratch measure (pack_gate.measure, 1898-99): men with a position 0% to 33.1% (168 of 507); L1 needs 60. About 320 men remain: no own article in staging (staged source is a season or championship page), or unfetched in the time box.
