@@ -735,9 +735,11 @@
       "walter-wigmore-1865-2",
       "mick-richardson-1874",
       "joe-raby-1873",
-      "james-bagshaw-1874"
+      "james-bagshaw-1874",
+      "thomas-jenkinson-1877",
+      "john-webster-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia James Bagshaw (footballer, born 1874): Gainsborough Trinity 1896-98. Source: https://en.wikipedia.org/wiki/James_Bagshaw_(footballer,_born_1874)"
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-441: Wikipedia James Bagshaw (footballer, born 1874): Gainsborough Trinity 1896-98. Source: https://en.wikipedia.org/wiki/James_Bagshaw_(footballer,_born_1874) R-444: Wikipedia infoboxes: Thomas Jenkinson (Gainsborough Trinity 1896-97, 0 apps), John Webster (1896-98, 47 apps). Not a full squad. Sources: https://en.wikipedia.org/wiki/Thomas_Jenkinson_(footballer,_born_1877), https://en.wikipedia.org/wiki/John_Webster_(footballer)"
   },
   {
     "club": "grimsby-town",
@@ -924,9 +926,12 @@
       "charlie-aston-1875",
       "jack-aston-1865",
       "george-johnson-1871",
-      "will-devey-1866"
+      "will-devey-1866",
+      "felix-mooney-1865",
+      "john-paddock-1865",
+      "arthur-griffin-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-444: Wikipedia infoboxes place these men at Walsall in 1896-97: Felix Mooney (1896-97, 0 apps), John Paddock (1896-97, 3 apps; the article's stats table prints 1992-93, a conflict not resolved), Arthur Griffin (1896-1900, 82 apps); ids reused (each staged record cites the same article). Not a full squad. Sources: https://en.wikipedia.org/wiki/Felix_Mooney, https://en.wikipedia.org/wiki/John_Paddock_(footballer), https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer)"
   },
   {
     "club": "west-bromwich-albion",

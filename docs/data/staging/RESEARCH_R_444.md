@@ -30,3 +30,16 @@ Wikipedia category pages come back truncated through the fetch tool (A to K), so
 
 ## Next
 1. Walsall/Luton/Burton still need a club-history page (no free XI found); try the Staffordshire Senior Cup and Bass Charity Vase articles.
+
+## Fold (R-444, 2026-12-03)
+- `incoming/R-444/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1897-98/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1894-95/squads.json: `leicester-fosse` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `walsall` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `gainsborough-trinity` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `luton-town` differs from the top-level record (top-level kept, sources/notes merged)

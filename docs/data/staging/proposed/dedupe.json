@@ -11514,5 +11514,16 @@
     "notes": "R-445: Wikipedia John Weir (b. 10 Jan 1865 Crossmyloof; Third Lanark 1884-87, Bootle 1887, Everton 1887-90, High Park 1890-91, Rossendale 1891-95, Rawtenstall 1895-96) cites Everton Results summaries that list him as \"James Weir\"; the 1889-90 Everton season page prints \"James Weir\", the staged record carries the same birth date 1865-01-10 and Born Crossmyloof. One man; the first name James is the sources' error. Not the 1864-born Jimmy Weir of Dumbarton and Sunderland Albion.",
     "core": true,
     "applied": true
+  },
+  {
+    "keep": "bob-donaldson-1868",
+    "drop": "bob-donaldson-luton-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Donaldson",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "PM (R-444 fold): same man; R-444 found his article places Bob Donaldson (b. 1868) at Luton 1897-98, and both ids sit in that squad (the drop is a placeholder).",
+    "applied": true
   }
 ]
