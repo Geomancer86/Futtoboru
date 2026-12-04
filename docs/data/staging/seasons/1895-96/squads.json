@@ -203,7 +203,17 @@
       "willie-maley-1868",
       "sandy-mcmahon-1870"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189511231.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189511231.html R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "peter-meehan-1865",
+        "from": "sunderland",
+        "to": "celtic",
+        "date": "1895-05",
+        "source": "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+      }
+    ]
   },
   {
     "club": "sunderland",
@@ -335,8 +345,17 @@
       "bob-kelso-1865",
       "william-stewart-1867"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601041.html R-60: 1895-96 squad table (First Division, 3rd on 39 points, manager Dick Molyneux), unioned with the R-40 Hearts-match XIs. Reused ids: john-hillman-1865, james-adams-1865, smart-arridge-1865, charlie-parry-1869, bob-kelso-1863, david-storrier-1865, dickie-boyle-1869, johnny-holt-1865, jack-elliott-1865, hugh-goldie-1865-2, alf-milward-1865, edgar-chadwick-1869, jack-bell-1868, tom-mcinnes-1869, abe-hartley-1865, william-williams-1865, alex-latta-1867, albert-flewitt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article.",
-    "ground": "goodison-park"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601041.html R-60: 1895-96 squad table (First Division, 3rd on 39 points, manager Dick Molyneux), unioned with the R-40 Hearts-match XIs. Reused ids: john-hillman-1865, james-adams-1865, smart-arridge-1865, charlie-parry-1869, bob-kelso-1863, david-storrier-1865, dickie-boyle-1869, johnny-holt-1865, jack-elliott-1865, hugh-goldie-1865-2, alf-milward-1865, edgar-chadwick-1869, jack-bell-1868, tom-mcinnes-1869, abe-hartley-1865, william-williams-1865, alex-latta-1867, albert-flewitt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. albert-flewitt-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1872",
+    "ground": "goodison-park",
+    "moves": [
+      {
+        "person": "albert-flewitt-1865",
+        "from": "lincoln-city",
+        "to": "everton",
+        "date": "1895-08",
+        "source": "https://en.wikipedia.org/wiki/Albert_Flewitt"
+      }
+    ]
   },
   {
     "club": "sheffield-wednesday",
@@ -426,7 +445,30 @@
       "john-whitehead-1865",
       "tom-wilkie-1865-2"
     ],
-    "notes": "R-60: 1895-96 squad table (Second Division champions, 106 goals, manager John McKenna; promoted through the test matches). Reused ids: george-allan-1865-3, bernard-battles-1865, frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, davy-hannah-1865, john-mccartney-1865, joe-mcque-1873, malcolm-mcvean-1871, jimmy-ross-1866, harry-storer-1865, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season"
+    "notes": "R-60: 1895-96 squad table (Second Division champions, 106 goals, manager John McKenna; promoted through the test matches). Reused ids: george-allan-1865-3, bernard-battles-1865, frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, davy-hannah-1865, john-mccartney-1865, joe-mcque-1873, malcolm-mcvean-1871, jimmy-ross-1866, harry-storer-1865, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. archie-goldie-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1874 | frank-becton-1873: infobox boundary",
+    "moves": [
+      {
+        "person": "fred-geary-1868",
+        "from": "everton",
+        "to": "liverpool",
+        "date": "1895-05",
+        "source": "https://en.wikipedia.org/wiki/Fred_Geary"
+      },
+      {
+        "person": "archie-goldie-1865",
+        "from": "clyde",
+        "to": "liverpool",
+        "date": "1895-06",
+        "source": "https://en.wikipedia.org/wiki/Archie_Goldie"
+      },
+      {
+        "person": "frank-becton-1873",
+        "from": "preston-north-end",
+        "to": "liverpool",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Frank_Becton"
+      }
+    ]
   },
   {
     "club": "newcastle-united",
@@ -450,7 +492,16 @@
       "willie-thompson-1865",
       "william-wardrope-1865"
     ],
-    "notes": "R-60: 1895-96 squad table (Second Division, 5th on 34 points). Initial-only entries skipped (W.A. Ward, C Quinn, O Reid). Reused ids: robert-mcdermid-1865-3, andy-aitken-1865, jack-carr-1865, james-collins-1865-3, willie-graham-1865, william-mckay-1865, james-stott-1865, willie-thompson-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season"
+    "notes": "R-60: 1895-96 squad table (Second Division, 5th on 34 points). Initial-only entries skipped (W.A. Ward, C Quinn, O Reid). Reused ids: robert-mcdermid-1865-3, andy-aitken-1865, jack-carr-1865, james-collins-1865-3, willie-graham-1865, william-mckay-1865, james-stott-1865, willie-thompson-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-stott-1865: infobox boundary",
+    "moves": [
+      {
+        "person": "jimmy-stott-1865",
+        "from": "grimsby-town",
+        "to": "newcastle-united",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Stott"
+      }
+    ]
   },
   {
     "club": "burslem-port-vale",
@@ -553,7 +604,16 @@
       "joe-fountain-1865",
       "bill-lewis-1865"
     ],
-    "notes": "R-60: 1895-96 appearance table (First Division, 15th on 20 points, relegated through the test matches: 0-4 on aggregate to Liverpool, 8-3 on aggregate v Manchester City). The page shows no nationalities (England used). Reused ids: fred-wheldon-1869, frank-mobley-1865, tommy-hands-1870, billy-ollis-1871, jack-hallam-1865, billy-walton-1865, ted-devey-1871, charlie-partridge-1865, billy-pratt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season"
+    "notes": "R-60: 1895-96 appearance table (First Division, 15th on 20 points, relegated through the test matches: 0-4 on aggregate to Liverpool, 8-3 on aggregate v Manchester City). The page shows no nationalities (England used). Reused ids: fred-wheldon-1869, frank-mobley-1865, tommy-hands-1870, billy-ollis-1871, jack-hallam-1865, billy-walton-1865, ted-devey-1871, charlie-partridge-1865, billy-pratt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "harry-haynes-1865",
+        "from": "wolverhampton-wanderers",
+        "to": "small-heath",
+        "date": "1895-07",
+        "source": "https://en.wikipedia.org/wiki/Harry_Haynes"
+      }
+    ]
   },
   {
     "club": "newton-heath",
@@ -597,7 +657,16 @@
       "ted-pheasant-1877",
       "walter-bunch-1865"
     ],
-    "notes": "R-60: the XI of the 1896 FA Cup final (lost 1-2 to The Wednesday, Crystal Palace, 18 April 1896), manager Jack Addenbrooke, captain Harry Wood (positions as the final page lists them). Sources: https://en.wikipedia.org/wiki/1896_FA_Cup_final R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-60: the XI of the 1896 FA Cup final (lost 1-2 to The Wednesday, Crystal Palace, 18 April 1896), manager Jack Addenbrooke, captain Harry Wood (positions as the final page lists them). Sources: https://en.wikipedia.org/wiki/1896_FA_Cup_final R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. billy-beats-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1871",
+    "moves": [
+      {
+        "person": "billy-beats-1865",
+        "from": "burslem-port-vale",
+        "to": "wolverhampton-wanderers",
+        "date": "1895-06",
+        "source": "https://en.wikipedia.org/wiki/Billy_Beats"
+      }
+    ]
   },
   {
     "club": "southampton",
@@ -625,7 +694,17 @@
       "lachie-thomson-southampton-1865",
       "joe-turner-1865-2"
     ],
-    "notes": "R-408: Southampton St Mary's 1895-96. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season."
+    "notes": "R-408: Southampton St Mary's 1895-96. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1895%E2%80%9396_Southampton_St._Mary%27s_F.C._season. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "willie-naughton-1870",
+        "from": "stoke",
+        "to": "southampton",
+        "date": "1895-04",
+        "source": "https://en.wikipedia.org/wiki/Willie_Naughton"
+      }
+    ]
   },
   {
     "club": "millwall-athletic",
@@ -634,7 +713,17 @@
       "charlie-leatherbarrow-1865",
       "fred-hollands-1870"
     ],
-    "notes": "R-408: Millwall Athletic 1895-96. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record)."
+    "notes": "R-408: Millwall Athletic 1895-96. Plus men whose Wikidata P54 start/end years cover the season (unverified, article per man cited on his record). R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "fred-hollands-1870",
+        "from": "southampton",
+        "to": "millwall-athletic",
+        "date": "1895-07",
+        "source": "https://en.wikipedia.org/wiki/Fred_Hollands"
+      }
+    ]
   },
   {
     "club": "luton-town",
@@ -682,7 +771,24 @@
       "jack-devey-1866",
       "john-cowan-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-crabtree-1871: text: in 1895; no month | john-campbell-1872: summer of 1895; no month",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jimmy-crabtree-1871",
+        "from": "burnley",
+        "to": "aston-villa",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Crabtree"
+      },
+      {
+        "person": "john-campbell-1872",
+        "from": "celtic",
+        "to": "aston-villa",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)"
+      }
+    ]
   },
   {
     "club": "blackburn-rovers",
@@ -766,7 +872,16 @@
       "james-haddow-1872",
       "john-leach-1866"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. don-lees-1873: infobox 1894-95 Lincoln, 1895-96 Darwen (Barnsley St Peter's listed between without years)",
+    "moves": [
+      {
+        "person": "don-lees-1873",
+        "from": "lincoln-city",
+        "to": "darwen",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Don_Lees"
+      }
+    ]
   },
   {
     "club": "derby-county",
@@ -869,7 +984,17 @@
       "john-allan-1872",
       "david-calderhead-1864"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-crone-1870: infobox boundary",
+    "ground": null,
+    "moves": [
+      {
+        "person": "robert-crone-1870",
+        "from": "burton-swifts",
+        "to": "notts-county",
+        "date": "1895",
+        "source": "https://en.wikipedia.org/wiki/Bob_Crone"
+      }
+    ]
   },
   {
     "club": "preston-north-end",
@@ -901,7 +1026,17 @@
       "robert-buchanan-1867",
       "samuel-mills-1871"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: released March 1895, moved to London April 1895",
+    "ground": null,
+    "moves": [
+      {
+        "person": "caesar-jenkyns-1866",
+        "from": "small-heath",
+        "to": "royal-arsenal",
+        "date": "1895-04",
+        "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns"
+      }
+    ]
   },
   {
     "club": "sheffield-united",

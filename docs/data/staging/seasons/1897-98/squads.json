@@ -156,7 +156,17 @@
       "sandy-mcmahon-1870",
       "davie-russell-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-reynolds-1865: infobox boundary",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jack-reynolds-1865",
+        "from": "aston-villa",
+        "to": "celtic",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+      }
+    ]
   },
   {
     "club": "rangers",
@@ -181,7 +191,17 @@
       "jimmy-oswald-1868",
       "neil-kerr-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: text: joined Rangers in 1897",
+    "ground": null,
+    "moves": [
+      {
+        "person": "bobby-neil-1865",
+        "from": "liverpool",
+        "to": "rangers",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Neil"
+      }
+    ]
   },
   {
     "club": "st-mirren",
@@ -566,7 +586,24 @@
       "joe-turner-1865-2",
       "jimmy-yates-1865-2"
     ],
-    "notes": "R-408: Southampton St Mary's 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season."
+    "notes": "R-408: Southampton St Mary's 1897-98. Men in the player statistics table / squad table of the season page (full or first-name forms as printed; initial-only, surname-only, nickname-only and ambiguous entries skipped; not a match-by-match squad): https://en.wikipedia.org/wiki/1897%E2%80%9398_Southampton_F.C._season. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: 1897 close season | bob-brown-1869: infobox boundary",
+    "ground": null,
+    "moves": [
+      {
+        "person": "tom-nicol-1870",
+        "from": "blackburn-rovers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Tom_Nicol"
+      },
+      {
+        "person": "bob-brown-1869",
+        "from": "burton-wanderers",
+        "to": "southampton",
+        "date": "1897",
+        "source": "https://en.wikipedia.org/wiki/Bob_Brown_(footballer,_born_1869)"
+      }
+    ]
   },
   {
     "club": "tottenham-hotspur",
@@ -913,7 +950,17 @@
       "jack-aston-1865",
       "caesar-jenkyns-1866"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "caesar-jenkyns-1866",
+        "from": "newton-heath",
+        "to": "walsall",
+        "date": "1897-11",
+        "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns"
+      }
+    ]
   },
   {
     "club": "west-bromwich-albion",
@@ -947,7 +994,17 @@
       "jack-miller-1865",
       "walter-bunch-1865"
     ],
-    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+    "notes": "R-409: men whose Wikidata P54 span for this club covers 1897-98 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "ground": null,
+    "moves": [
+      {
+        "person": "jack-chadburn-1873",
+        "from": "notts-county",
+        "to": "wolverhampton-wanderers",
+        "date": "1897-10",
+        "source": "https://en.wikipedia.org/wiki/Jack_Chadburn"
+      }
+    ]
   },
   {
     "club": "burton-swifts",
