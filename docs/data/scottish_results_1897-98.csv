@@ -1,0 +1,91 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1897-09-25,celtic,clyde,6,1,5000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1898-01-15,celtic,dundee,2,1,7000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1897-10-23,celtic,heart-of-midlothian,3,2,17000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-09-04,celtic,hibernian,4,1,17000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1898-01-29,celtic,partick-thistle,3,1,4500,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1898-04-11,celtic,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-12-18,celtic,st-bernards,5,1,8000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1898-02-12,celtic,st-mirren,3,0,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1897-12-04,celtic,third-lanark,4,0,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+1897-12-25,clyde,celtic,1,9,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,clyde,dundee,1,5,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-11-06,clyde,heart-of-midlothian,2,2,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,clyde,hibernian,2,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,clyde,partick-thistle,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-10-16,clyde,rangers,1,8,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,clyde,st-bernards,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,clyde,st-mirren,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,clyde,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-11-06,dundee,celtic,1,2,11000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,dundee,clyde,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-10-16,dundee,heart-of-midlothian,1,6,4000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,dundee,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,dundee,partick-thistle,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1898-02-12,dundee,rangers,2,1,11000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,dundee,st-bernards,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,dundee,st-mirren,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,dundee,third-lanark,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-11,heart-of-midlothian,celtic,0,0,14000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-12-04,heart-of-midlothian,clyde,8,1,2000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-10-30,heart-of-midlothian,dundee,2,0,4500,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-12-18,heart-of-midlothian,hibernian,3,2,7000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-12-25,heart-of-midlothian,partick-thistle,6,2,2000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-09-20,heart-of-midlothian,rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-10-09,heart-of-midlothian,st-bernards,5,1,5000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-09-25,heart-of-midlothian,st-mirren,2,4,5500,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-11-13,heart-of-midlothian,third-lanark,2,3,1500,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+1897-11-27,hibernian,celtic,1,2,12000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,hibernian,clyde,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,hibernian,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-18,hibernian,heart-of-midlothian,1,1,14000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,hibernian,partick-thistle,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-12-11,hibernian,rangers,0,5,9000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,hibernian,st-bernards,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,hibernian,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,hibernian,third-lanark,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-12-11,partick-thistle,celtic,3,6,8000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,partick-thistle,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,partick-thistle,dundee,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-04,partick-thistle,heart-of-midlothian,3,2,7000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,partick-thistle,hibernian,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-10-09,partick-thistle,rangers,1,5,8000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,partick-thistle,st-bernards,5,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,partick-thistle,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,partick-thistle,third-lanark,5,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-27,rangers,celtic,0,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-10-23,rangers,clyde,7,0,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-12-25,rangers,dundee,5,0,6000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-10-02,rangers,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-09-11,rangers,hibernian,1,0,15000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,rangers,partick-thistle,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1898-03-19,rangers,st-bernards,8,1,5000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-12-04,rangers,st-mirren,9,0,5000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1898-04-09,rangers,third-lanark,0,0,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+1897-09-20,st-bernards,celtic,0,2,3000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,st-bernards,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-bernards,dundee,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-11-20,st-bernards,heart-of-midlothian,1,5,4000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,st-bernards,hibernian,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-bernards,partick-thistle,9,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-04,st-bernards,rangers,2,4,7000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,st-bernards,st-mirren,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-bernards,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-10-02,st-mirren,celtic,0,0,12000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,st-mirren,clyde,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-mirren,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-11-27,st-mirren,heart-of-midlothian,3,1,7000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,st-mirren,hibernian,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-mirren,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-11-06,st-mirren,rangers,1,5,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,st-mirren,st-bernards,7,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,st-mirren,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-10-09,third-lanark,celtic,0,1,12000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Celtic_F.C._season
+,third-lanark,clyde,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,third-lanark,dundee,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-12-11,third-lanark,heart-of-midlothian,2,5,2000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season
+,third-lanark,hibernian,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,third-lanark,partick-thistle,5,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+1897-09-25,third-lanark,rangers,0,3,15000,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League date:https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season
+,third-lanark,st-bernards,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
+,third-lanark,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League
