@@ -3,7 +3,7 @@
 A Sonar-style quality gate for one season pack: gates G1 (completeness), G2 (accuracy and sources), G3 (rules).
 Each condition prints its measured value, the thresholds of L1/L2/L3, PASS/FAIL and the highest level reached.
 Reuses pack_ready.season_report for what it already measures; adds positions, exact births, placeholders, grounds
-and capacity, club towns, season economy and coded era rule events. Optional proposed files (R-601..R-604) are read
+and capacity, club towns, season economy and coded era rule events. Optional proposed files (R-701..R-704) are read
 when present; absence counts as 0%. Writes nothing.
 """
 from __future__ import annotations
@@ -115,7 +115,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         men += list((by_club.get(c) or {}).get("players") or [])
     uniq = list(dict.fromkeys(men))
     known = [people[m] for m in uniq if m in people]
-    pos_rows = {r.get("person") for r in _rows(proposed / "positions_R-601.json")
+    pos_rows = {r.get("person") for r in _rows(proposed / "positions_R-701.json")
                 if isinstance(r, dict) and r.get("season") in (season, None) and r.get("position")}
     with_pos = sum(1 for m in uniq if m in pos_rows or (people.get(m) or {}).get("position"))
     n = len(uniq)
@@ -124,7 +124,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     c14 = sum(1 for _c, _n, s in rep["squads"] if s >= 14)
 
     grounds = {g.get("id"): g for g in _rows(core / "grounds.json") + _rows(staging / "grounds.json") if isinstance(g, dict)}
-    gh = {r.get("ground") for r in _rows(proposed / "ground_history_R-603.json")
+    gh = {r.get("ground") for r in _rows(proposed / "ground_history_R-703.json")
           if isinstance(r, dict) and r.get("season") == season and isinstance(r.get("capacity"), (int, float))}
     gids = {c: (by_club.get(c) or {}).get("ground") for c in members}
     has_ground = sum(1 for g in gids.values() if g and g in grounds)
@@ -135,7 +135,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
     towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places))
 
-    # economy: sourced rows inside the season window (era money proposals, R-604), else inherited from the era baseline
+    # economy: sourced rows inside the season window (era money proposals, R-704), else inherited from the era baseline
     lo, hi = window(season)
     econ = 0
     for f in sorted(proposed.glob("era_money_R-*.json")) if proposed.exists() else []:
@@ -144,7 +144,7 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
         for e in evs if isinstance(evs, list) else []:
             if isinstance(e, dict) and lo <= _norm(e.get("effective") or e.get("announced")) <= hi:
                 econ += 1
-    econ += sum(1 for r in _rows(proposed / "economy_R-604.json") if isinstance(r, dict) and r.get("season") == season)
+    econ += sum(1 for r in _rows(proposed / "economy_R-704.json") if isinstance(r, dict) and r.get("season") == season)
 
     events = _rows(staging / "era" / "events.json") + _rows(core / "era" / "events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"

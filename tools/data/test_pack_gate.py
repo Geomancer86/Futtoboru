@@ -35,10 +35,10 @@ def _fixture(tmp_path: Path, positions=False, economy=False):
         {"id": "r3", "kind": "rule", "effective": "1895-01-01", "effects": []},
         {"id": "a1", "kind": "authority", "effective": "1892-10-01", "effects": []}])
     if positions:
-        _w(staging / "proposed" / "positions_R-601.json",
+        _w(staging / "proposed" / "positions_R-701.json",
            [{"person": m, "season": SEASON, "club": "blackburn-rovers", "position": "forward"} for m in men])
     if economy:
-        _w(staging / "proposed" / "economy_R-604.json", [{"season": SEASON, "club": "league", "item": "wage", "amount": "10s"}])
+        _w(staging / "proposed" / "economy_R-704.json", [{"season": SEASON, "club": "league", "item": "wage", "amount": "10s"}])
     return staging, core_root
 
 
