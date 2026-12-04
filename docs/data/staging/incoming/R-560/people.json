@@ -39,6 +39,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
+    "id": "alex-davidson-1865-dumbarton",
+    "firstName": "Alex",
+    "lastName": "Davidson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
+  },
+  {
+    "id": "alex-douglas-1865-queens-park",
+    "firstName": "Alex",
+    "lastName": "Douglas",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
     "id": "alex-hall-1865-motherwell",
     "firstName": "Alex",
     "lastName": "Hall",
@@ -75,6 +99,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
   },
   {
+    "id": "alex-henderson-1865-falkirk",
+    "firstName": "Alex",
+    "lastName": "Henderson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411141.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club falkirk."
+  },
+  {
     "id": "alex-malcolm-1865-heart-of-midlothian",
     "firstName": "Alex",
     "lastName": "Malcolm",
@@ -99,6 +135,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "alex-mccurdie-1865-kilmarnock",
+    "firstName": "Alex",
+    "lastName": "McCurdie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club kilmarnock."
+  },
+  {
+    "id": "alex-mcgregor-1865-queens-park",
+    "firstName": "Alex",
+    "lastName": "McGregor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
     "id": "alex-menzies-1865-dundee",
     "firstName": "Alex",
     "lastName": "Menzies",
@@ -109,6 +169,18 @@
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_Dundee_F.C._season"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
+  },
+  {
+    "id": "alex-millar-1865-kilmarnock",
+    "firstName": "Alex",
+    "lastName": "Millar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club kilmarnock."
   },
   {
     "id": "alex-mitchell-1865-dundee",
@@ -253,7 +325,8 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://www.londonhearts.com/scores/games/191401311.html"
+      "https://www.londonhearts.com/scores/games/191401311.html",
+      "https://www.londonhearts.com/scores/games/191410241.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
   },
@@ -383,6 +456,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "archibald-mcmillan-1865-ayr-united",
+    "firstName": "Archibald",
+    "lastName": "McMillan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club ayr-united."
+  },
+  {
     "id": "archie-harper-1865-aberdeen",
     "firstName": "Archie",
     "lastName": "Harper",
@@ -457,6 +542,18 @@
       "https://www.londonhearts.com/scores/games/191203021.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
+  },
+  {
+    "id": "bernard-connolly-1865-ayr-united",
+    "firstName": "Bernard",
+    "lastName": "Connolly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club ayr-united."
   },
   {
     "id": "bert-dainty-1865-dundee",
@@ -824,6 +921,43 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "daniel-fleming-1865-hibernian",
+    "firstName": "Daniel",
+    "lastName": "Fleming",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191412051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hibernian."
+  },
+  {
+    "id": "daniel-kelly-1865-hamilton-academical",
+    "firstName": "Daniel",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411281.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
+  },
+  {
+    "id": "daniel-mckellar-1865-kilmarnock",
+    "firstName": "Daniel",
+    "lastName": "McKellar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409051.html",
+      "https://www.londonhearts.com/scores/games/191502061.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club kilmarnock."
+  },
+  {
     "id": "dave-cargill-1865-dundee",
     "firstName": "Dave",
     "lastName": "Cargill",
@@ -1022,6 +1156,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club aberdeen."
   },
   {
+    "id": "dugald-morrison-1865-partick-thistle",
+    "firstName": "Dugald",
+    "lastName": "Morrison",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
+  },
+  {
     "id": "duncan-cameron-1865-st-mirren",
     "firstName": "Duncan",
     "lastName": "Cameron",
@@ -1069,6 +1215,18 @@
       "https://cairterscorner.com/2022/05/08/1913-14/"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
+  },
+  {
+    "id": "ernest-peake-1865-third-lanark",
+    "firstName": "Ernest",
+    "lastName": "Peake",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501231.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
   },
   {
     "id": "evelyn-duckworth-1865-queens-park",
@@ -1302,6 +1460,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "george-gibb-1865-third-lanark",
+    "firstName": "George",
+    "lastName": "Gibb",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408291.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
+  },
+  {
     "id": "george-hedley-1865-heart-of-midlothian",
     "firstName": "George",
     "lastName": "Hedley",
@@ -1313,6 +1483,18 @@
       "https://www.londonhearts.com/scores/games/190602031.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club heart-of-midlothian."
+  },
+  {
+    "id": "george-herbert-gane-1865-airdrieonians",
+    "firstName": "George Herbert",
+    "lastName": "Gane",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191412121.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club airdrieonians."
   },
   {
     "id": "george-jarvis-1865-st-mirren",
@@ -1389,6 +1571,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "george-milligan-1865-clyde",
+    "firstName": "George",
+    "lastName": "Milligan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411071.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club clyde."
+  },
+  {
     "id": "george-newlands-1865-airdrieonians",
     "firstName": "George",
     "lastName": "Newlands",
@@ -1399,6 +1593,30 @@
       "https://www.londonhearts.com/scores/games/191204061.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club airdrieonians."
+  },
+  {
+    "id": "george-ormond-1865-greenock-morton",
+    "firstName": "George",
+    "lastName": "Ormond",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501091.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club greenock-morton."
+  },
+  {
+    "id": "george-ramsay-1865-partick-thistle",
+    "firstName": "George",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
   },
   {
     "id": "george-ramsay-1865-rangers",
@@ -1457,7 +1675,8 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://www.londonhearts.com/scores/games/191404011.html"
+      "https://www.londonhearts.com/scores/games/191404011.html",
+      "https://www.londonhearts.com/scores/games/191410101.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
@@ -1710,6 +1929,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "isaac-walker-1865-third-lanark",
+    "firstName": "Isaac",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501231.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
+  },
+  {
     "id": "jack-newlands-1865-aberdeen",
     "firstName": "Jack",
     "lastName": "Newlands",
@@ -1733,6 +1964,18 @@
       "https://cairterscorner.com/2022/05/01/1909-10/"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
+  },
+  {
+    "id": "james-armstrong-1865-partick-thistle",
+    "firstName": "James",
+    "lastName": "Armstrong",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
   },
   {
     "id": "james-bauchop-1865-celtic",
@@ -1869,6 +2112,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
   },
   {
+    "id": "james-hamilton-riddell-1865-dumbarton",
+    "firstName": "James Hamilton",
+    "lastName": "Riddell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
+  },
+  {
     "id": "james-jackson-1865-dundee",
     "firstName": "James",
     "lastName": "Jackson",
@@ -1995,6 +2250,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club aberdeen."
   },
   {
+    "id": "james-miller-1865-airdrieonians",
+    "firstName": "James",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191412121.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club airdrieonians."
+  },
+  {
+    "id": "james-morton-1865-kilmarnock",
+    "firstName": "James",
+    "lastName": "Morton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club kilmarnock."
+  },
+  {
     "id": "james-munro-1865-port-glasgow-athletic",
     "firstName": "James",
     "lastName": "Munro",
@@ -2043,6 +2322,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
+    "id": "james-richardson-1865-ayr-united",
+    "firstName": "James",
+    "lastName": "Richardson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club ayr-united."
+  },
+  {
     "id": "james-scoular-1865-queens-park",
     "firstName": "James",
     "lastName": "Scoular",
@@ -2074,7 +2365,8 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://www.londonhearts.com/scores/games/191402281.html"
+      "https://www.londonhearts.com/scores/games/191402281.html",
+      "https://www.londonhearts.com/scores/games/191411281.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
   },
@@ -2103,6 +2395,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club airdrieonians."
   },
   {
+    "id": "james-thomson-1865-falkirk",
+    "firstName": "James",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411141.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club falkirk."
+  },
+  {
     "id": "james-walker-1865-clyde",
     "firstName": "James",
     "lastName": "Walker",
@@ -2113,6 +2417,18 @@
       "https://www.londonhearts.com/scores/games/190705041.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club clyde."
+  },
+  {
+    "id": "james-walker-1865-queens-park",
+    "firstName": "James",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
   },
   {
     "id": "james-williamson-1865-st-mirren",
@@ -2126,6 +2442,30 @@
       "https://cairterscorner.com/2022/05/08/1912-13/"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
+  },
+  {
+    "id": "james-wilson-1865-queens-park",
+    "firstName": "James",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
+    "id": "james-yates-1865-third-lanark",
+    "firstName": "James",
+    "lastName": "Yates",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408291.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
   },
   {
     "id": "jasper-mcluckie-1865-dundee",
@@ -2413,6 +2753,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club heart-of-midlothian."
   },
   {
+    "id": "john-black-1865-clyde",
+    "firstName": "John",
+    "lastName": "Black",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411071.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club clyde."
+  },
+  {
     "id": "john-blair-1865-motherwell",
     "firstName": "John",
     "lastName": "Blair",
@@ -2459,6 +2811,18 @@
       "https://www.londonhearts.com/scores/games/191303011.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club greenock-morton."
+  },
+  {
+    "id": "john-clark-1865-hibernian",
+    "firstName": "John",
+    "lastName": "Clark",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191412051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hibernian."
   },
   {
     "id": "john-clark-1865-st-mirren",
@@ -2657,6 +3021,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "john-hanlon-1865-hamilton-academical",
+    "firstName": "John",
+    "lastName": "Hanlon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411281.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
+  },
+  {
     "id": "john-hastie-1865-hamilton-academical",
     "firstName": "John",
     "lastName": "Hastie",
@@ -2731,6 +3107,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "john-kerr-1865-queens-park",
+    "firstName": "John",
+    "lastName": "Kerr",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
     "id": "john-liddell-1865-st-mirren",
     "firstName": "John",
     "lastName": "Liddell",
@@ -2754,6 +3142,18 @@
       "https://cairterscorner.com/2022/05/08/1910-11/"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
+  },
+  {
+    "id": "john-lyall-1865-ayr-united",
+    "firstName": "John",
+    "lastName": "Lyall",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club ayr-united."
   },
   {
     "id": "john-macdonald-1865-rangers",
@@ -2845,6 +3245,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
   },
   {
+    "id": "john-mcgregor-mcintyre-1865-partick-thistle",
+    "firstName": "John McGregor",
+    "lastName": "McIntyre",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
+  },
+  {
+    "id": "john-mckechnie-1865-queens-park",
+    "firstName": "John",
+    "lastName": "McKechnie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
     "id": "john-mclachlan-1865-dundee",
     "firstName": "John",
     "lastName": "McLachlan",
@@ -2858,6 +3282,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
+    "id": "john-mclaughlin-1865-greenock-morton",
+    "firstName": "John",
+    "lastName": "McLaughlin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501091.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club greenock-morton."
+  },
+  {
     "id": "john-millar-1865-hamilton-academical",
     "firstName": "John",
     "lastName": "Millar",
@@ -2865,7 +3301,8 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://www.londonhearts.com/scores/games/190812261.html"
+      "https://www.londonhearts.com/scores/games/190812261.html",
+      "https://www.londonhearts.com/scores/games/191411281.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
   },
@@ -2892,6 +3329,30 @@
       "https://www.londonhearts.com/scores/games/190904101.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club airdrieonians."
+  },
+  {
+    "id": "john-nevin-1865-ayr-united",
+    "firstName": "John",
+    "lastName": "Nevin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191409211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club ayr-united."
+  },
+  {
+    "id": "john-ramsay-1865-falkirk",
+    "firstName": "John",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411141.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club falkirk."
   },
   {
     "id": "john-richardson-1865-st-mirren",
@@ -3014,6 +3475,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
   {
+    "id": "john-thomas-butler-1865-third-lanark",
+    "firstName": "John Thomas",
+    "lastName": "Butler",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408291.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
+  },
+  {
     "id": "john-todd-1865-hamilton-academical",
     "firstName": "John",
     "lastName": "Todd",
@@ -3048,6 +3521,18 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Aberdeen_F.C._season"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club aberdeen."
+  },
+  {
+    "id": "john-waugh-1865-motherwell",
+    "firstName": "John",
+    "lastName": "Waugh",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410101.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
   {
     "id": "john-wyllie-1865-clyde",
@@ -3124,6 +3609,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "neil-harris-1865-partick-thistle",
+    "firstName": "Neil",
+    "lastName": "Harris",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
+  },
+  {
+    "id": "neil-mcdougall-turner-1865-raith-rovers",
+    "firstName": "Neil McDougall",
+    "lastName": "Turner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191408221.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club raith-rovers."
+  },
+  {
     "id": "norman-mccann-1865-dundee",
     "firstName": "Norman",
     "lastName": "McCann",
@@ -3134,6 +3643,18 @@
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Dundee_F.C._season"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
+  },
+  {
+    "id": "norman-murray-fairgray-1865-motherwell",
+    "firstName": "Norman Murray",
+    "lastName": "Fairgray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410101.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
   {
     "id": "paddy-burns-1865-dundee",
@@ -3180,7 +3701,8 @@
     "confidence": "placeholder",
     "sources": [
       "https://www.londonhearts.com/scores/games/191204131.html",
-      "https://www.londonhearts.com/scores/games/191312201.html"
+      "https://www.londonhearts.com/scores/games/191312201.html",
+      "https://www.londonhearts.com/scores/games/191411071.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club clyde."
   },
@@ -3220,6 +3742,18 @@
       "https://www.londonhearts.com/scores/games/190601201.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club falkirk."
+  },
+  {
+    "id": "patrick-travers-1865-dumbarton",
+    "firstName": "Patrick",
+    "lastName": "Travers",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
   },
   {
     "id": "patsy-gallacher-1865-celtic",
@@ -3513,6 +4047,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "robert-james-gibson-1865-third-lanark",
+    "firstName": "Robert James",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501231.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
+  },
+  {
+    "id": "robert-lennie-1865-hibernian",
+    "firstName": "Robert",
+    "lastName": "Lennie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191412051.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hibernian."
+  },
+  {
     "id": "robert-mackie-young-1865-motherwell",
     "firstName": "Robert Mackie",
     "lastName": "Young",
@@ -3535,6 +4093,18 @@
       "https://www.londonhearts.com/scores/games/190901161.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
+  },
+  {
+    "id": "robert-mcgrory-1865-dumbarton",
+    "firstName": "Robert",
+    "lastName": "McGrory",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
   },
   {
     "id": "robert-mckenzie-1865-queens-park",
@@ -3611,6 +4181,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "robert-penman-1865-motherwell",
+    "firstName": "Robert",
+    "lastName": "Penman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410101.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
+  },
+  {
     "id": "robert-pritchard-1865-hamilton-academical",
     "firstName": "Robert",
     "lastName": "Pritchard",
@@ -3647,6 +4229,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
   },
   {
+    "id": "robert-rhind-1865-queens-park",
+    "firstName": "Robert",
+    "lastName": "Rhind",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410241.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
     "id": "robert-shaw-1865-queens-park",
     "firstName": "Robert",
     "lastName": "Shaw",
@@ -3669,6 +4263,18 @@
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Rangers_F.C._season"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club rangers."
+  },
+  {
+    "id": "robert-stevenson-1865-greenock-morton",
+    "firstName": "Robert",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191501091.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club greenock-morton."
   },
   {
     "id": "roderick-mcpherson-1865-st-mirren",
@@ -3855,6 +4461,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
   },
   {
+    "id": "thomas-allan-1865-motherwell",
+    "firstName": "Thomas",
+    "lastName": "Allan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410101.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
+  },
+  {
     "id": "thomas-carr-1865-st-mirren",
     "firstName": "Thomas",
     "lastName": "Carr",
@@ -3865,6 +4483,18 @@
       "https://cairterscorner.com/2022/05/01/1906-07/"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club st-mirren."
+  },
+  {
+    "id": "thomas-cranston-1865-clyde",
+    "firstName": "Thomas",
+    "lastName": "Cranston",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411071.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club clyde."
   },
   {
     "id": "thomas-cunningham-1865-port-glasgow-athletic",
@@ -3891,6 +4521,18 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
   },
   {
+    "id": "thomas-glancy-1865-falkirk",
+    "firstName": "Thomas",
+    "lastName": "Glancy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411141.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club falkirk."
+  },
+  {
     "id": "thomas-gracie-1865-hamilton-academical",
     "firstName": "Thomas",
     "lastName": "Gracie",
@@ -3901,6 +4543,30 @@
       "https://www.londonhearts.com/scores/games/190812261.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
+  },
+  {
+    "id": "thomas-hamilton-1865-dumbarton",
+    "firstName": "Thomas",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
+  },
+  {
+    "id": "thomas-hamilton-1865-kilmarnock",
+    "firstName": "Thomas",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191502061.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club kilmarnock."
   },
   {
     "id": "thomas-howatt-1865-airdrieonians",
@@ -3949,6 +4615,18 @@
       "https://www.londonhearts.com/scores/games/190601021.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club third-lanark."
+  },
+  {
+    "id": "thomas-murray-1865-motherwell",
+    "firstName": "Thomas",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410101.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
   {
     "id": "thomas-murray-1865-partick-thistle",
@@ -4308,6 +4986,30 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club motherwell."
   },
   {
+    "id": "william-husband-1865-hamilton-academical",
+    "firstName": "William",
+    "lastName": "Husband",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411281.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club hamilton-academical."
+  },
+  {
+    "id": "william-loney-1865-partick-thistle",
+    "firstName": "William",
+    "lastName": "Loney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191411211.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
+  },
+  {
     "id": "william-macleod-1865-clyde",
     "firstName": "William",
     "lastName": "MacLeod",
@@ -4426,6 +5128,18 @@
       "https://www.londonhearts.com/scores/games/191401311.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
+  },
+  {
+    "id": "william-watson-1865-dumbarton",
+    "firstName": "William",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scores/games/191410031.html"
+    ],
+    "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dumbarton."
   },
   {
     "id": "william-watson-1865-motherwell",
