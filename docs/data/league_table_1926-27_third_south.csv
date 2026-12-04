@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1926-27,1,bristol-city,42,27,8,7,104,54,62,champions; promoted,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,2,plymouth-argyle,42,25,10,7,95,61,60,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,3,millwall-athletic,42,23,10,9,89,51,56,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,4,brighton-and-hove-albion,42,21,11,10,79,50,53,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,5,swindon-town,42,21,9,12,100,85,51,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,6,crystal-palace,42,18,9,15,84,81,45,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,7,afc-bournemouth,42,18,8,16,78,66,44,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,8,luton-town,42,15,14,13,68,66,44,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,9,newport-county,42,19,6,17,57,71,44,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,10,bristol-rovers,42,16,9,17,78,80,41,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,11,brentford,42,13,14,15,70,61,40,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,12,exeter-city,42,15,10,17,76,73,40,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,13,charlton-athletic,42,16,8,18,60,61,40,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,14,queens-park-rangers,42,15,9,18,65,71,39,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,15,coventry-city,42,15,7,20,71,86,37,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,16,norwich-city,42,12,11,19,59,71,35,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,17,merthyr-town,42,13,9,20,63,80,35,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,18,northampton-town,42,15,5,22,59,87,35,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,19,southend-united,42,14,6,22,64,77,34,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,20,new-brompton,42,11,10,21,54,72,32,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,21,watford,42,12,8,22,57,87,32,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-27,22,aberdare-athletic,42,9,7,26,62,101,25,re-election; not re-elected,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League

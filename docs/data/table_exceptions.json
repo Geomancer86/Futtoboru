@@ -32,5 +32,29 @@
     "clubs": ["fulham", "crystal-palace"],
     "reason": "The printed grid cells CRY v FUL 3-1 and FUL v CRY 3-1 give Fulham 14-10-18 40:58 against the printed 15-10-17 41:56 and Crystal Palace 13-10-19 40:54 against 12-10-20 38:54; both read raw twice, kept as printed.",
     "sources": ["https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1926-27",
+    "competition": "football-league",
+    "clubs": ["royal-arsenal", "west-ham-united"],
+    "reason": "The printed grid cell ARS v WHU 8-2 gives Arsenal 18-8-16 83:86 and West Ham United 19-7-16 86:76 against the printed table rows 17-9-16 77:86 and 19-8-15 86:70; the cell was read raw four times (section read: match_ARS_WHU=8–2), kept as printed. The dailyafc.com results page prints that Highbury match (16 October 1926) as 2-2, the score the table implies; the row stays undated because its page score differs from the grid.",
+    "sources": ["https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League", "https://dailyafc.com/results/1926-27/"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1926-27",
+    "competition": "football-league-second",
+    "clubs": ["south-shields", "nottingham-forest"],
+    "reason": "The printed grid cell SSH v NOT 1-0 gives South Shields 12-10-20 71:95 and Nottingham Forest 18-13-11 79:55 against the printed table rows 11-11-20 71:96 and 18-14-10 80:55; the cell was read raw five times (also by section), kept as printed.",
+    "sources": ["https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1926-27",
+    "competition": "football-league-third-north",
+    "clubs": ["chesterfield-fc", "new-brighton"],
+    "reason": "The printed grid cell CHF v NWB 3-4 gives Chesterfield 20-5-17 92:71 and New Brighton 19-10-13 82:67 against the printed table rows 21-5-16 92:68 and 18-10-14 79:67; the cell was read raw three times (also by section), kept as printed.",
+    "sources": ["https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"]
   }
 ]
