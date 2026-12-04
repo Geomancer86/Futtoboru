@@ -34,7 +34,9 @@ import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.tables.match.preview.OfficialsCard;
@@ -649,6 +651,28 @@ public class MatchResultScreenTable extends VisTable {
         card.add(resultLabel).center().padTop(UiTheme.space("xs")).row();
         card.add(CompetitionUi.dim(LanguageModLoader.format("match_date_time", matchDate, matchTime))).center()
             .padTop(UiTheme.space("xxs")).row();
+        // UX-D9b: both clubs as links (their pages), the ground / weather / gate in one line under the date
+        MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+        VisTable clubLinks = new VisTable();
+        clubLinks.setName("result-club-links");
+        VisLabel homeLink = EntityLink.toClub(menu, homeClub, homeClub.getName());
+        homeLink.setName("result-club-home");
+        VisLabel awayLink = EntityLink.toClub(menu, awayClub, awayClub.getName());
+        awayLink.setName("result-club-away");
+        float linkW = (cardInner() - UiTheme.space("md")) / 2f;
+        homeLink.setEllipsis(true);
+        awayLink.setEllipsis(true);
+        clubLinks.add(homeLink).width(linkW).right();
+        clubLinks.add(CompetitionUi.dim("·")).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
+        clubLinks.add(awayLink).width(linkW).left();
+        card.add(clubLinks).center().padTop(UiTheme.space("xs")).row();
+        Stadium playedAt = NeutralVenues.stadiumOf(match, game.getSession().getGame());
+        VisLabel groundLine = CompetitionUi.dim(groundLine(GroundArt.venueName(playedAt, homeClub),
+                weatherText(voicesIn), match.getAttendance() != null ? GameFormat.integer(match.getAttendance()) : null));
+        groundLine.setName("result-ground-line");
+        groundLine.setWrap(true);
+        groundLine.setAlignment(Align.center);
+        card.add(groundLine).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
         this.row().padTop(UiTheme.space("md"));
         this.add(card).width(column).row();
 
@@ -709,7 +733,7 @@ public class MatchResultScreenTable extends VisTable {
 
         // Goals (G-03): both sides in minute order, the half-time line between the halves
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
-        this.add(goalsTable(report)).padTop(UiTheme.space("xs")).row();
+        this.add(goalsTable(report, homeClub, awayClub)).padTop(UiTheme.space("xs")).row();
 
         // F-06: the ratings of both XIs, the man of the match highlighted. STAT-01: a match with stored events shows
         // each man's count from its log beside his mark instead; an instant match keeps the ratings alone
@@ -912,6 +936,51 @@ public class MatchResultScreenTable extends VisTable {
         return (first + " " + last).trim();
     }
 
+    /** UX-D9b: "Deepdale. Rain, ground soft. Gate 7,000." (weather and gate left out when unknown) */
+    static String groundLine(String venue, String weather, String attendance) {
+        String where = venue == null || venue.isBlank() ? LanguageModLoader.getValue("unknown") : venue;
+        if (weather != null && attendance != null) {
+            return LanguageModLoader.format("uxd9b_ground_line_wg", where, weather, attendance);
+        }
+        if (weather != null) {
+            return LanguageModLoader.format("uxd9b_ground_line_w", where, weather);
+        }
+        if (attendance != null) {
+            return LanguageModLoader.format("uxd9b_ground_line_g", where, attendance);
+        }
+        return where;
+    }
+
+    /** UX-D9b: the scorer's player on his club's books by surname (null when unknown or ambiguous) */
+    static Player scorerOf(Club club, String surname) {
+        if (club == null || club.getPlayers() == null || surname == null) {
+            return null;
+        }
+        Player found = null;
+        for (Player p : club.getPlayers()) {
+            if (p != null && surname.equals(MatchVoices.surname(p))) {
+                if (found != null) {
+                    return null;
+                }
+                found = p;
+            }
+        }
+        return found;
+    }
+
+    /** UX-D9b: one side's goal text; the whole entry opens the scorer's page when he is known on the books */
+    private VisLabel goalCell(String text, Club club, MatchReport.GoalLine goal) {
+        if (club == null || text.isEmpty()) {
+            return new VisLabel(text);
+        }
+        MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+        VisLabel cell = EntityLink.toPlayer(menu, scorerOf(club, goal.scorer()), text);
+        cell.setName("result-scorer");
+        cell.setEllipsis(true);
+        cell.setAlignment(goal.home() ? Align.right : Align.left);
+        return cell;
+    }
+
     /** MD-01i: "Rain, ground soft" from the voices' input, null when the weather is unknown */
     static String weatherText(MatchVoices.Input in) {
         Surface[] surfaces = Surface.values();
@@ -934,7 +1003,7 @@ public class MatchResultScreenTable extends VisTable {
     }
 
     /** Home scorers right of the centre column (running score), away scorers left of it. */
-    private VisTable goalsTable(MatchReport report) {
+    private VisTable goalsTable(MatchReport report, Club homeClub, Club awayClub) {
         VisTable table = new VisTable(true);
 
         if (report.getGoals().isEmpty()) {
@@ -955,9 +1024,9 @@ public class MatchResultScreenTable extends VisTable {
             String homeText = goal.home() ? (minute.isEmpty() ? scorer : scorer + "  " + minute) : "";
             String awayText = goal.home() ? "" : (minute.isEmpty() ? scorer : minute + "  " + scorer);
             String running = report.isMinutesKnown() ? goal.homeScore() + " - " + goal.awayScore() : "";
-            table.add(new VisLabel(homeText)).width(UiTheme.size("col.club")).right();
+            table.add(goalCell(homeText, goal.home() ? homeClub : null, goal)).width(UiTheme.size("col.club")).right();
             table.add(new VisLabel(running)).width(UiTheme.size("col.value")).center();
-            table.add(new VisLabel(awayText)).width(UiTheme.size("col.club")).left().row();
+            table.add(goalCell(awayText, goal.home() ? null : awayClub, goal)).width(UiTheme.size("col.club")).left().row();
         }
         if (report.isMinutesKnown() && !halfTimeShown) {
             addHalfTime(table, report);

@@ -785,6 +785,62 @@ class MatchResultTickerLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * UX-D9b: the result header names both clubs as links and carries the ground, weather and gate in one line; the
+     * scorers of both sides are links where the player is on the books; every wrapped label has a width (no vertical
+     * text) and nothing is clipped, at 1280x720 and 2560x1440.
+     */
+    @Test
+    void theResultHeaderCarriesTheClubLinksTheGroundLineAndLinkedScorersAndFits() {
+        boolean linked = application.getGameEngine() != null && application.getGameEngine().getMainMenuManager() != null;
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, false);
+                Actor homeLink = screen.findActor("result-club-home");
+                Actor awayLink = screen.findActor("result-club-away");
+                assertNotNull(homeLink, where);
+                assertNotNull(awayLink, where);
+                assertEquals(linked, homeLink instanceof com.rndmodgames.futtoboru.tables.widgets.EntityLink, where);
+                assertEquals(linked, awayLink instanceof com.rndmodgames.futtoboru.tables.widgets.EntityLink, where);
+                assertTrue(homeLink.getWidth() > 0 && awayLink.getWidth() > 0, where);
+                Label ground = screen.findActor("result-ground-line");
+                assertNotNull(ground, where);
+                String g = ground.getText().toString();
+                assertTrue(g.contains("7,000") || g.contains("7.000") || g.contains("7000"), where + ": the gate " + g);
+                assertTrue(ground.getWrap() && ground.getWidth() > 50, where + ": the line wraps with a width");
+                List<Actor> scorers = named(screen, "result-scorer");
+                assertEquals(3, scorers.size(), where + ": the three goals");
+                for (Actor s : scorers) {
+                    assertEquals(linked, s instanceof com.rndmodgames.futtoboru.tables.widgets.EntityLink, where);
+                }
+                for (Label l : collect(screen, Label.class)) {
+                    if (l.getWrap()) {
+                        assertTrue(l.getWidth() > 40, where + ": wrapped label without a width '" + l.getText() + "'");
+                    }
+                }
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void theScorerIsFoundBySurnameAndTheGroundLineDropsWhatIsUnknown() {
+        assertNotNull(MatchResultScreenTable.scorerOf(home, "Goodall"));
+        assertNull(MatchResultScreenTable.scorerOf(home, "Nobody"));
+        assertNull(MatchResultScreenTable.scorerOf(home, null));
+        home.getPlayers().get(1).getPerson().setLastname("Goodall"); // two Goodalls: not told apart, no link
+        assertNull(MatchResultScreenTable.scorerOf(home, "Goodall"));
+        assertEquals("Deepdale. Rain. Gate 7,000.", MatchResultScreenTable.groundLine("Deepdale", "Rain", "7,000"));
+        assertEquals("Deepdale. Rain.", MatchResultScreenTable.groundLine("Deepdale", "Rain", null));
+        assertEquals("Deepdale. Gate 7,000.", MatchResultScreenTable.groundLine("Deepdale", null, "7,000"));
+        assertEquals("Deepdale", MatchResultScreenTable.groundLine("Deepdale", null, null));
+    }
+
     /** MD-01i: no label on the screen is a bare dash */
     private static void assertNoBareDash(Group root, String where) {
         for (Label l : collect(root, Label.class)) {
