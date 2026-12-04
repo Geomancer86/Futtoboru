@@ -1,0 +1,392 @@
+[
+ {
+  "club": "middlesbrough-ironopolis",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "paradise-ground-middlesbrough",
+  "place": "middlesbrough",
+  "status": "professional",
+  "statusBasis": "Wikipedia (Ironopolis): 'once Ironopolis turned professional' 1889; players served notice 1894",
+  "notes": "Northern League 1890-93 (champions 1892-93); Football League Division Two 1893-94 (11th of 15). Lost the Paradise Ground at the end of 1893-94.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+  ]
+ },
+ {
+  "club": "newcastle-east-end",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "st-james-park-newcastle",
+  "place": "newcastle-upon-tyne",
+  "status": "professional",
+  "statusBasis": "Wikipedia (Newcastle United): 'In 1889, Newcastle East End became a professional team'",
+  "notes": "Lease of St James' Park taken May 1892; renamed Newcastle United 9 Dec 1892 (FA accepted 22 Dec). Northern League 1892-93; Division Two 1893-94 (refused Division One twice).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+  ]
+ },
+ {
+  "club": "stockton",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "victoria-ground-stockton",
+  "place": "stockton-on-tees",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Northern League 1892-93 (5th of 6) and 1893-94 (2nd of 8). Ground from the infobox, undated. Status not stated on the page (only the FA Amateur Cup is mentioned).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockton_F.C.",
+   "https://en.wikipedia.org/wiki/1892–93_Northern_Football_League",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "darlington",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "feethams",
+  "place": "darlington",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Northern League 1892-93 (6th) and 1893-94 (4th). Feethams from the formation in 1883. 'Turned professional in 1908' implies amateur before but the page does not say so for 1892-94.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darlington_F.C.",
+   "https://en.wikipedia.org/wiki/1892–93_Northern_Football_League",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "south-bank",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "normanby-road-south-bank",
+  "place": "south-bank",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Northern League 1893-94 (3rd of 8). Ground and town from the staged club and place records.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Bank_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "bishop-auckland",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "kingsway-bishop-auckland",
+  "place": "bishop-auckland",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Rejoined the Northern League in 1893 (5th of 8 in 1893-94); Kingsway 1892-2002; won the Durham Challenge Cup in 1892. Page prints 'one of the most successful amateur sides' with no year, so no status for 1892-94.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "whitby-town",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": null,
+  "place": "whitby",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Founded as Streaneshalch FC in October 1880; joined the Northern League in 1893 (6th of 8) and left two seasons later. Page gives only today's Turnbull Ground and no 1893-94 status ('amateur and semi-professional' with no year).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Whitby_Town_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "north-skelton-rovers",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": null,
+  "place": "north-skelton",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Joined the Northern League in 1893-94 (7th of 8) and entered the FA Amateur Cup; ground 'at North Skelton' with no name ('Bull's Head Hotel' facilities). Won the Cleveland Amateur League 1891-92. Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Skelton_Rovers_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "darlington-st-augustines",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "northern-league",
+  "ground": "chesnut-grove-darlington",
+  "place": "darlington",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Rejoined the Northern League in 1893 (8th of 8). 'Players agreed to play out the season for free' about 1890-91 (wages 301 pounds against gate income 320): not a 1893-94 status.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darlington_St_Augustine%27s_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+  ]
+ },
+ {
+  "club": "burton-wanderers",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": "derby-turn-burton",
+  "place": "burton-upon-trent",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League champions 1893-94 (despite a points deduction for an ineligible player); FA Cup second round 1893-94, 6,000 v Notts County 10 Feb 1894. Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+  ]
+ },
+ {
+  "club": "leicester-fosse",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": "filbert-street",
+  "place": "leicester",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League from 1891 (second in 1893-94, elected to Division Two 1894); Filbert Street from 1891. Page does not say when the club turned professional.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+  ]
+ },
+ {
+  "club": "loughborough",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": null,
+  "place": "loughborough",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League 3rd of 13 in 1892-93 and 3rd of 11 in 1893-94 (page). Ground for 1892-94 not stated (infobox Athletic Ground undated). Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loughborough_F.C."
+  ]
+ },
+ {
+  "club": "heanor-town",
+  "seasons": [
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": null,
+  "place": "heanor",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League for three seasons after winning the Derbyshire Senior League; FA Cup first round 1893-94 (lost 1-0 at Nottingham Forest). Ground not stated; page lists amateur bodies of 1890 and later but no club status.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+  ]
+ },
+ {
+  "club": "gainsborough-trinity",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": "northolme",
+  "place": "gainsborough",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Founder member of the Midland League in 1889; moved to the Northolme in 1884. Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+  ]
+ },
+ {
+  "club": "grantham-rovers",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "midland-league",
+  "ground": "harlaxton-road-grantham",
+  "place": "grantham",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League 1891-1897; Harlaxton Road undated. Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grantham_Rovers_F.C."
+  ]
+ },
+ {
+  "club": "long-eaton-rangers",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "alliance-remnant,midland-league",
+  "ground": "recreation-ground-long-eaton",
+  "place": "long-eaton",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Football Alliance 1889-90 (bottom, resigned); then the Midland League (second in 1890-91); withdrew before 1899-1900. Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+  ]
+ },
+ {
+  "club": "southport-central",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "lancashire-league",
+  "ground": null,
+  "place": "southport",
+  "status": "professional",
+  "statusBasis": "Wikipedia: 'Southport Central was founded in 1888 as a professional club, with plans to pay players' (1888); the page gives no ground for the era",
+  "notes": "Joined the newly formed Lancashire League; the page gives no year and does not mention 1892-94, so league membership in these seasons is not confirmed from it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Southport_F.C."
+  ]
+ },
+ {
+  "club": "south-shore",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "lancashire-league,fa-cup-qualifying",
+  "ground": "cow-gap-lane-south-shore",
+  "place": "south-shore",
+  "status": "professional",
+  "statusBasis": "Wikipedia: 1885-86 'the first in which the club paid its players' (half a crown a match)",
+  "notes": "Joined the Lancashire League ahead of 1891-92; Cow Gap Lane from 1885, South Shore area of Blackpool. Reached the 1893-94 FA Cup proper (non-League qualifier per the FA Cup page).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Shore_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_FA_Cup"
+  ]
+ },
+ {
+  "club": "fleetwood-rangers",
+  "seasons": [
+   "1892-93"
+  ],
+  "pool": "lancashire-league,fa-cup-qualifying",
+  "ground": "copse-ground-fleetwood",
+  "place": "fleetwood",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Lancashire League from 1889, near the top by 1891-92; first 1892-93 match at home to Liverpool, lost 4-1; also in the 1892-93 FA Cup qualifying (beat Ardwick in the preliminary round per the FA Cup page). Status not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fleetwood_Rangers_F.C.",
+   "https://en.wikipedia.org/wiki/1892–93_FA_Cup"
+  ]
+ },
+ {
+  "club": "stockport-county",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "lancashire-league,fa-cup-qualifying",
+  "ground": "green-lane-heaton-norris",
+  "place": "stockport",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Green Lane from 1889 to 1902; Lancashire League and local cups until the Football League in 1900; FA Cup proper 1893-94 as a non-League qualifier. No year for turning professional on the page.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockport_County_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_FA_Cup"
+  ]
+ },
+ {
+  "club": "luton-town",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "fa-cup-qualifying",
+  "ground": "dallow-lane-luton",
+  "place": "luton",
+  "status": "professional",
+  "statusBasis": "Wikipedia: began paying certain players in 1890; the following year (1891) 'the first club in southern England to be fully professional'",
+  "notes": "Dallow Lane (the former Luton Excelsior ground) until the move after a loss in 1896-97; FA Cup proper 1893-94 as a non-League qualifier; Southern League founder 1894-95.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luton_Town_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_FA_Cup"
+  ]
+ },
+ {
+  "club": "reading",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "fa-cup-qualifying",
+  "ground": "caversham-cricket-ground-reading",
+  "place": "reading",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Caversham Cricket Ground 1889-1896. Page: 'The switch to professionalism in 1895'; it does not state the earlier status, so 1892-94 is left unknown (the club was not professional before 1895 by implication). FA Cup proper 1893-94 (non-League qualifier).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reading_F.C.",
+   "https://en.wikipedia.org/wiki/1893–94_FA_Cup"
+  ]
+ },
+ {
+  "club": "northwich-victoria",
+  "seasons": [
+   "1892-93",
+   "1893-94"
+  ],
+  "pool": "fa-cup-qualifying",
+  "ground": "drill-field-northwich",
+  "place": "northwich",
+  "status": "professional",
+  "statusBasis": "Wikipedia: 1892 'turned professional' on joining the League Second Division; 'remained professional for one further season' (1893-94); amateur again in The Combination after 1894",
+  "notes": "Drill Field from 1874 to 2002. 19 Nov 1892 beat Liverpool 2-1 in the third qualifying round (first team to knock Liverpool out of the FA Cup); 7th in 1892-93.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+  ]
+ },
+ {
+  "club": "rotherham-town",
+  "seasons": [
+   "1892-93"
+  ],
+  "pool": "midland-league",
+  "ground": null,
+  "place": "rotherham",
+  "status": null,
+  "statusBasis": null,
+  "notes": "Midland League champions 1892-93, elected to Division Two 1893 (Midland League page). Club page (1878 article) not read; the fetched page was the 1899 club, so no ground or status.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+  ]
+ }
+]

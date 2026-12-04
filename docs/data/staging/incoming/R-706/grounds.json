@@ -1,0 +1,65 @@
+[
+ {
+  "id": "kingsway-bishop-auckland",
+  "name": "Kingsway",
+  "description": "Bishop Auckland's ground, shared with the town's cricket club.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+  ],
+  "notes": "R-706: Wikipedia: 'Between the years of 1892 and 2002 Bishop Auckland played their home matches at Kingsway', shared with the cricket club. Capacity and opening not read."
+ },
+ {
+  "id": "chesnut-grove-darlington",
+  "name": "Chesnut Grove",
+  "description": "Darlington St Augustine's ground, off Chesnut Street.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darlington_St_Augustine%27s_F.C."
+  ],
+  "notes": "R-706: Wikipedia: 'The club's ground was Chesnut Grove, off Chesnut Street'; undated on the page. Capacity not read."
+ },
+ {
+  "id": "cow-gap-lane-south-shore",
+  "name": "Cow Gap Lane",
+  "description": "South Shore's ground in the South Shore area of Blackpool.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Shore_F.C."
+  ],
+  "notes": "R-706: Wikipedia: the club moved to a ground at Cow Gap Lane in 1885. Capacity not read."
+ },
+ {
+  "id": "copse-ground-fleetwood",
+  "name": "The Copse",
+  "description": "Fleetwood Rangers' ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fleetwood_Rangers_F.C."
+  ],
+  "notes": "R-706: Wikipedia names the 'Copse Ground'; undated; the page does not say outright that it is in Fleetwood. Capacity not read."
+ },
+ {
+  "id": "harlaxton-road-grantham",
+  "name": "Harlaxton Road",
+  "description": "Grantham Rovers' ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grantham_Rovers_F.C."
+  ],
+  "notes": "R-706: Wikipedia: 'The club played on the Harlaxton Road'; undated. Capacity not read."
+ },
+ {
+  "id": "recreation-ground-long-eaton",
+  "name": "Recreation Ground (Long Eaton)",
+  "description": "Long Eaton Rangers' ground from the club's opening in 1885.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+  ],
+  "notes": "R-706: Wikipedia: the Recreation Ground in Long Eaton, used from the opening in 1885. Capacity not read."
+ },
+ {
+  "id": "caversham-cricket-ground-reading",
+  "name": "Caversham Cricket Ground",
+  "description": "Reading's ground 1889-1896, before Elm Park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reading_F.C."
+  ],
+  "notes": "R-706: Wikipedia: Reading played at Caversham Cricket Ground between 1889 and 1896; the first match at Elm Park was 5 September 1896. Capacity not read."
+ }
+]
