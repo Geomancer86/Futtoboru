@@ -283,7 +283,10 @@
     "inbox.letter.w": 720,
     "calendar.strip.w": 3,
     "calendar.day.h": 64,
-    "schedule.form.w": 340
+    "schedule.form.w": 340,
+    "tactics.label.w": 130,
+    "tactics.notches.w": 380,
+    "tactics.side.w": 260
   },
   "styles": {
     "button.primary": "blue",

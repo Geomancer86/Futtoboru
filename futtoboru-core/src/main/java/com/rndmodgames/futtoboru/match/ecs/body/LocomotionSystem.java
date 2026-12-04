@@ -326,7 +326,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             a.stamina += p.recoverPerS * a.recovery * (1 - power / aer) * (0.5 + 0.5 * a.reserve) * dt;
         }
         a.stamina = a.stamina < 0 ? 0 : (a.stamina > 1 ? 1 : a.stamina);
-        a.reserve = Math.max(0, a.reserve - p.reserveDrainPerS * power * fatigue / a.recovery * dt);
+        a.reserve = Math.max(0, a.reserve - p.reserveDrainPerS * power * fatigue / a.recovery * dt * a.drainScale);
     }
 
     /** Largest turn in one tick, rad: keeps the series below exact to ~1e-8 even at low tick rates. */

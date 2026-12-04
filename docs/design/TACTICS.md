@@ -149,7 +149,12 @@ Catalogue -> compiler (tactic x familiarity x cohesion x captain adherence x era
 -> engine (C14).
 - **ECS (default)**: per-phase knobs in `brains.json` (different per phase at last), utility multipliers, marking
   weight and duties, line height, chasers, loft and pass factors, allowed planned moves, set-piece trees, noise from
-  familiarity and cohesion, book triggers as logged commands (replay-safe).
+  familiarity and cohesion, book triggers as logged commands (replay-safe). Built in TAC-03: the adapter turns the
+  compiled tactic into `match.ecs.ai.TacticKnobs` (one entry per in-match order: an order takes over its setting's
+  step), carried on `TeamTacticsComponent` and hashed when not neutral; `brains.json` profiles may be keyed by a
+  passing step (`longShort`, `longRushes`); the one-back 1-3-6 is a shape step (never an AI committee's pick); the toss
+  setting decides the captain's call on both engines. The default tactic stays bit for bit (no engine version bump).
+  Effects per step: `TacticEcsEffectTest`. Not yet: allowed planned moves (no step names any), familiarity noise (TAC-08).
 - **Instant (Classic mode and fallback)**: attack/defence multipliers per setting, conditional factors (wind, mud), a
   variance term, half-specific factors, counters against the opponent's settings.
 - **Other legacy modes**: the same multipliers through `TeamStrength`.

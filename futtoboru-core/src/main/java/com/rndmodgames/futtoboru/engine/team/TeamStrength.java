@@ -41,6 +41,8 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
             return 1.05;
         case ONE_TWO_SEVEN:
             return 1.09;
+        case ONE_THREE_SIX: // TAC-03: six forwards, one back (placeholder)
+            return 1.05;
         default:
             return 1.0;
         }
@@ -52,6 +54,8 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
             return 0.94;
         case ONE_TWO_SEVEN:
             return 0.87;
+        case ONE_THREE_SIX: // TAC-03: one back caught square (placeholder)
+            return 0.90;
         default:
             return 1.0;
         }

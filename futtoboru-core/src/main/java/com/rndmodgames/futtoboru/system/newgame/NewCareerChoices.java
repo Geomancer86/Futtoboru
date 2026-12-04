@@ -77,6 +77,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** TAC-13: true when the new world lifts the era gates of tactic steps (a labelled anachronism; off by default) */
+    private boolean anachronism;
+
+    public boolean anachronism() {
+        return anachronism;
+    }
+
+    public NewCareerChoices anachronism(boolean on) {
+        this.anachronism = on;
+        return this;
+    }
+
     public RealismPreset preset() {
         return preset;
     }

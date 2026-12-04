@@ -23,6 +23,14 @@ public enum TeamShape {
 
     ONE_TWO_SEVEN("1-2-7", Position.GOALKEEPER, Position.FULL_BACK, Position.HALF_BACK, Position.HALF_BACK,
             Position.RIGHT_WING, Position.INSIDE_RIGHT, Position.CENTRE_FORWARD, Position.CENTRE_FORWARD,
+            Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING),
+
+    /**
+     * TAC-03: one back playing up for offside, three halves, six forwards (Shearman 1888 p.348: it "never took firm
+     * root"). Rare and risky: offered to the secretary, never picked by an AI committee ({@link #usualPick()}).
+     */
+    ONE_THREE_SIX("1-3-6", Position.GOALKEEPER, Position.FULL_BACK, Position.HALF_BACK, Position.HALF_BACK,
+            Position.HALF_BACK, Position.RIGHT_WING, Position.INSIDE_RIGHT, Position.CENTRE_FORWARD,
             Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING);
 
     /** Places on a team sheet. */
@@ -37,6 +45,11 @@ public enum TeamShape {
         }
         this.label = label;
         this.slots = List.of(slots);
+    }
+
+    /** TAC-03: false for a shape no committee of the day picked by itself (the one-back 1-3-6). */
+    public boolean usualPick() {
+        return this != ONE_THREE_SIX;
     }
 
     /** "2-3-5" (also the label of the ECS engine's shape). */

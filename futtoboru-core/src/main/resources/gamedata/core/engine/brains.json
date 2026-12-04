@@ -2,7 +2,7 @@
   "version": 1,
   "confidence": "placeholder",
   "sources": [],
-  "notes": "B-06H stage 1 (docs/design/MATCH_AI_HYBRID.md 3.1, 4): phase parameter sets (the shape knobs each team phase plays with) and brain profiles by slot line and club style. Stage 1 ships every phase set at the engine's pre-B-06H values and every profile at the design table's holds and hysteresis, stick 0.15, dribble hold 0.4 s and utility 1.0; the CAL pass tunes them (D30 placeholder).",
+  "notes": "B-06H stage 1 (docs/design/MATCH_AI_HYBRID.md 3.1, 4): phase parameter sets (the shape knobs each team phase plays with) and brain profiles by slot line and club style; TAC-03: a profile may also serve a passing game of tactics/options.json (style = its step id, e.g. longRushes), and a side's tactic adds its knob deltas to these phase sets (match.ecs.ai.TacticKnobs), so the phases differ by tactic. Stage 1 ships every phase set at the engine's pre-B-06H values and every profile at the design table's holds and hysteresis, stick 0.15, dribble hold 0.4 s and utility 1.0; the CAL pass tunes them (D30 placeholder).",
   "marking": {
     "lateralShare": 0.45,
     "duties": {
@@ -78,6 +78,39 @@
       "duty": {"trackBack": 0.0},
       "confidence": "placeholder", "sources": [],
       "notes": "The keeper slot: role KEEPER (his trees come with stage 2)."
+    },
+    "longshort-forward": {
+      "lines": ["FORWARD"], "style": "longShort",
+      "hold": {"ON_BALL": 0.4, "SUPPORT": 1.0, "RECEIVE": 0.5, "FIRST_DEFENDER": 0.6, "COVER": 0.8, "MARK": 1.5, "SHAPE": 0.5, "RECOVER": 1.0, "KEEPER": 0},
+      "hysteresis": {"onBallLeaveS": 0.25, "firstLeaveS": 0.3, "markLeaveM": 4.0, "markSwitchM": 3.0},
+      "stick": 0.15, "dribbleHoldS": 0.4,
+      "utility": {"pass": 1.0, "dribble": 0.9, "shot": 1.0, "cross": 1.1, "clear": 1.0, "loft": 1.2},
+      "plans": ["receive-turn-pass", "channel-run-cross", "carry-cutback"],
+      "duty": {"trackBack": 0.0},
+      "confidence": "placeholder", "sources": ["Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"],
+      "notes": "TAC-03: forwards of a side playing 'a judicious mixture of long and short' (Cobbold): the combination game with more long balls and crosses from the wing (character set by the CAL pass, D30)."
+    },
+    "longrushes-forward": {
+      "lines": ["FORWARD"], "style": "longRushes",
+      "hold": {"ON_BALL": 0.4, "SUPPORT": 1.0, "RECEIVE": 0.5, "FIRST_DEFENDER": 0.6, "COVER": 0.8, "MARK": 1.5, "SHAPE": 0.5, "RECOVER": 1.0, "KEEPER": 0},
+      "hysteresis": {"onBallLeaveS": 0.25, "firstLeaveS": 0.3, "markLeaveM": 4.0, "markSwitchM": 3.0},
+      "stick": 0.15, "dribbleHoldS": 0.3,
+      "utility": {"pass": 0.85, "dribble": 1.1, "shot": 1.1, "cross": 1.0, "clear": 1.0, "loft": 1.3},
+      "plans": ["channel-run-cross"],
+      "duty": {"trackBack": 0.0},
+      "confidence": "placeholder", "sources": ["1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"],
+      "notes": "TAC-03: forwards of a side playing long passing and rushes (Blackburn Olympic, 1883): fewer short passes, the long ball up and a rush at goal (character set by the CAL pass, D30)."
+    },
+    "longrushes-back": {
+      "lines": ["BACK", "HALF"], "style": "longRushes",
+      "hold": {"ON_BALL": 0.4, "SUPPORT": 1.0, "RECEIVE": 0.5, "FIRST_DEFENDER": 0.6, "COVER": 0.8, "MARK": 1.5, "SHAPE": 0.5, "RECOVER": 1.0, "KEEPER": 0},
+      "hysteresis": {"onBallLeaveS": 0.25, "firstLeaveS": 0.3, "markLeaveM": 4.0, "markSwitchM": 3.0},
+      "stick": 0.15, "dribbleHoldS": 0.4,
+      "utility": {"pass": 0.85, "dribble": 1.0, "shot": 1.0, "cross": 1.0, "clear": 1.2, "loft": 1.3},
+      "plans": [],
+      "duty": {"trackBack": 0.0},
+      "confidence": "placeholder", "sources": ["1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"],
+      "notes": "TAC-03: backs and halves of a long-passing side kick it long to the forwards (character set by the CAL pass, D30)."
     }
   }
 }

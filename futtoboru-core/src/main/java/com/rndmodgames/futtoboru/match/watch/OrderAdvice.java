@@ -72,6 +72,7 @@ public final class OrderAdvice {
             case TWO_THREE_FIVE -> 0;
             case TWO_TWO_SIX -> 1;
             case ONE_TWO_SEVEN -> 2;
+            case ONE_THREE_SIX -> 1; // TAC-03: one forward more, and one back fewer
         };
         boolean late = minute >= LATE;
         if (goalDiff > 0) {

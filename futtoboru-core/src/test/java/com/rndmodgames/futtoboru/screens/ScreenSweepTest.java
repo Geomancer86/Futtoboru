@@ -326,6 +326,10 @@ class ScreenSweepTest {
         case PLAYER_DETAIL:
             menu.setSelectedPlayer(club.getPlayers().get(0));
             break;
+        case COUNTRY:
+            // the country page opens from a nationality link, which sets the country (none set shows the person page)
+            menu.setSelectedCountry(game.getOwner().getCountry());
+            break;
         case CLUB_DETAIL:
             for (Club other : game.getAllClubs()) {
                 if (other != club) {

@@ -671,6 +671,8 @@ public class Futtoboru extends Game {
         setCurrentGame(loaded);
         // FIX-RED2: an older save's club without a committee gets the one its first day would have made
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(loaded, randomOf(this));
+        // TAC-10: a career from before the ledger gets one from the matches that still hold their sheets
+        com.rndmodgames.futtoboru.engine.report.TacticLedger.backfill(loaded, randomOf(this));
         this.jobManager = null;
         this.clubStaffManager = null;
         initializeJobSystem();

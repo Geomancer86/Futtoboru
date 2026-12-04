@@ -41,7 +41,8 @@ class TacticCoreTest {
     void everyStepHasAnEffectACounterAndASource() {
         assertTrue(CAT.settings().size() >= 12, "about 15 settings");
         for (Setting s : CAT.settings()) {
-            assertTrue(s.steps().size() >= 2 && s.steps().size() <= 4, s.id());
+            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 6 : 4; // TAC-03: shapes are formations, not notches
+            assertTrue(s.steps().size() >= 2 && s.steps().size() <= most, s.id());
             for (Step p : s.steps()) {
                 assertNotNull(p.instant(), p.ref());
                 assertNotNull(p.ecs(), p.ref());
@@ -162,6 +163,9 @@ class TacticCoreTest {
     void everyOldShapeAndStyleCompilesNeutralAndNoCounterFires() {
         List<TacticEffect> effects = new ArrayList<>();
         for (TeamShape shape : TeamShape.values()) {
+            if (!shape.usualPick()) {
+                continue; // TAC-03: the one-back 1-3-6 is new (an old sheet never had it) and not neutral
+            }
             for (ClubStyle style : ClubStyle.values()) {
                 TacticEffect e = TacticCompiler.compile(Tactic.fromLegacy("d", shape, style, null),
                         TacticContext.neutral(1888));

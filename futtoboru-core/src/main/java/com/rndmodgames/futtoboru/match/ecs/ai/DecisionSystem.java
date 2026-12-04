@@ -285,8 +285,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             TeamTacticsComponent tc = c.tactics[t];
             ph.confirm(c.poss, tick, c.confirmTicks);
             double fwd = tc.attackSign * c.ball.x;
+            TacticKnobs tk = tc.knobs(); // TAC-03: closing down and hustling the backs press in their half
             boolean pressWanted = fwd > 0 && (tc.instruction == TeamInstruction.PRESS
-                    || tc.talkEffect.extraChasers() > 0 || ph.stance == TeamPhaseComponent.STANCE_ATTACK);
+                    || tc.talkEffect.extraChasers() > 0 || ph.stance == TeamPhaseComponent.STANCE_ATTACK
+                    || !tk.neutral() && (tk.extraChasers() > 0 || tk.value(TacticKnobs.Knob.SCREEN_RUNS) > 0));
             ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
         }
     }
@@ -395,7 +397,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
-                + c.extraChasers[c.phaseOf(i)]; // S1-03: the phase's chasers; B-19 V8: as the relay told him
+                + c.chasersOf(i); // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
         if (!ourBall && c.rank < chasers && !passenger) {
             return Role.COVER.ordinal();
         }

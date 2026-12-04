@@ -210,32 +210,32 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1895-03-25,liverpool,sunderland,2,3,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
 1895-03-25,small-heath,sheffield-wednesday,0,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
 1895-03-25,stoke,west-bromwich-albion,1,1,5100,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
-,aston-villa,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,aston-villa,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,aston-villa,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-06,aston-villa,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Aston_Villa_F.C._season
+1895-04-24,aston-villa,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
+1895-04-15,aston-villa,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Wolves.html
 ,blackburn-rovers,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,bolton-wanderers,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-12,bolton-wanderers,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.NottinghamForest.html
 ,bolton-wanderers,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burnley,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,burnley,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-20,burnley,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Stoke_F.C._season
+1895-04-13,burnley,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Burnley.html
 ,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,everton,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,everton,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,liverpool,preston-north-end,2,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,liverpool,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,nottingham-forest,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,nottingham-forest,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,nottingham-forest,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,preston-north-end,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-03-30,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Small_Heath_F.C._season
+1895-04-13,everton,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
+1895-04-08,everton,wolverhampton-wanderers,2,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season att:https://www.bluecorrespondent.co.uk/1894-95/april1895.html
+1895-04-20,liverpool,preston-north-end,2,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
+1895-03-30,liverpool,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
+1894-09-22,nottingham-forest,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
+1895-04-06,nottingham-forest,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
+1895-04-13,nottingham-forest,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Wolves.html date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.NottinghamForest.html
+1895-04-12,preston-north-end,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season
 ,preston-north-end,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
 ,sheffield-united,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,sheffield-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,stoke,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,stoke,burnley,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,sunderland,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,sheffield-wednesday,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-13,sheffield-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Small_Heath_F.C._season
+1895-04-13,stoke,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Stoke_F.C._season
+1895-03-30,stoke,burnley,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Stoke_F.C._season
+1895-04-20,sunderland,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Everton_F.C._season
+1895-04-17,sheffield-wednesday,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://en.wikipedia.org/wiki/1894%E2%80%9395_Stoke_F.C._season
 ,sheffield-wednesday,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,west-bromwich-albion,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1895-04-15,west-bromwich-albion,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.NottinghamForest.html
 ,west-bromwich-albion,sheffield-wednesday,6,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
-,wolverhampton-wanderers,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-12-27,wolverhampton-wanderers,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League date:https://www.footballsite.co.uk/Statistics/Seasons/1894-95/ClubResults/1894-95.Wolves.html

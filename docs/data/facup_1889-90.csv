@@ -2,13 +2,13 @@ round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
 Q1,1889-10-05,boston,gainsborough-trinity,0,2,,,WP-FAC-Q
 Q1,1889-10-05,birtley,bishop-auckland,3,1,,,WP-FAC-Q
 Q1,1889-10-05,bishop-auckland-church-institute,stockton,0,9,,,WP-FAC-Q
-Q1,1889-10-05,chatham,crusaders,4,5,,,WP-FAC-Q
-Q1,1889-10-05,chesham,maidenhead,0,1,,,WP-FAC-Q
-Q1,1889-10-05,chester,over-wanderers,2,0,,,WP-FAC-Q
+Q1,1889-10-05,chatham-town,crusaders,4,5,,,WP-FAC-Q
+Q1,1889-10-05,chesham-town,maidenhead,0,1,,,WP-FAC-Q
+Q1,1889-10-05,chester,winsford-united,2,0,,,WP-FAC-Q
 Q1,1889-10-05,chester-st-oswalds,druids,4,0,,,WP-FAC-Q
 Q1,1889-10-05,clapton,london-caledonians,,,,,WP-FAC-Q walkover
 Q1,1889-10-05,darlington-st-augustines,darlington,5,0,,,WP-FAC-Q
-Q1,1889-10-05,denton,gorton-villa,1,5,,,WP-FAC-Q
+Q1,1889-10-05,denton-fc,gorton-villa,1,5,,,WP-FAC-Q
 Q1,1889-10-05,derby-junction,matlock-town,4,2,,,WP-FAC-Q
 Q1,1889-10-05,dulwich,old-st-pauls,0,9,,,WP-FAC-Q
 Q1,1889-10-05,gateshead-ner,elswick-rangers,1,0,,,WP-FAC-Q
@@ -17,7 +17,7 @@ Q1,1889-10-05,heanor-town,long-eaton-midland,7,1,,,WP-FAC-Q
 Q1,1889-10-05,jardines,notts-swifts,4,1,,,WP-FAC-Q
 Q1,1889-10-05,macclesfield-town,hartford-davenham-united,2,4,,,WP-FAC-Q
 Q1,1889-10-05,middlesbrough,south-bank,3,4,,,WP-FAC-Q
-Q1,1889-10-05,millwall-athletic,schorne-college,0,4,,,WP-FAC-Q
+Q1,1889-10-05,millwall-athletic,schorne-college-fc,0,4,,,WP-FAC-Q
 Q1,1889-10-05,newcastle-east-end,shankhouse,4,0,,,WP-FAC-Q
 Q1,1889-10-05,newcastle-west-end,port-clarence,9,1,,,WP-FAC-Q
 Q1,1889-10-05,old-brightonians,marlow,4,0,,,WP-FAC-Q
@@ -29,19 +29,19 @@ Q1,1889-10-05,redcar,clinton,1,0,,,WP-FAC-Q
 Q1,1889-10-05,rotherham-town,doncaster-rovers,2,1,,,WP-FAC-Q
 Q1,1889-10-05,royal-arsenal,lyndhurst,11,0,,,WP-FAC-Q
 Q1,1889-10-05,scarborough,sheffield-united,1,6,,,WP-FAC-Q
-Q1,1889-10-05,shrewsbury-town,nantwich,3,2,,,WP-FAC-Q
+Q1,1889-10-05,shrewsbury-town,nantwich-town,3,2,,,WP-FAC-Q
 Q1,1889-10-05,south-shore,workington,,,,,WP-FAC-Q walkover
-Q1,1889-10-05,whitburn,morpeth-harriers,7,1,,,WP-FAC-Q
+Q1,1889-10-05,whitburn-fc-england,morpeth-harriers,7,1,,,WP-FAC-Q
 Q1,1889-10-05,walsall,wellington-st-georges,3,0,,,WP-FAC-Q
 Q1,1889-10-05,watford-rovers,swindon-town,5,3,,,WP-FAC-Q
 Q1,1889-10-05,wednesbury-old-athletic,leek,1,0,,,WP-FAC-Q
 Q1r,1889-10-12,old-st-marks,norwich-ceyms,2,1,,,WP-FAC-Q
-Q1,1889-10-12,whitby,attercliffe,6,0,,,WP-FAC-Q listed as a replay date on the page
+Q1,1889-10-12,whitby-town,attercliffe-fc,6,0,,,WP-FAC-Q listed as a replay date on the page
 Q2,1889-10-26,chester,burslem-port-vale,1,0,,,WP-FAC-Q
 Q2,1889-10-26,clapton,rochester,3,0,,,WP-FAC-Q
-Q2,1889-10-26,south-bank,whitburn,3,0,,,WP-FAC-Q
+Q2,1889-10-26,south-bank,whitburn-fc-england,3,0,,,WP-FAC-Q
 Q2,1889-10-26,reading,old-st-pauls,3,4,,,WP-FAC-Q
-Q2,1889-10-26,sheffield,walkley,2,0,,,WP-FAC-Q
+Q2,1889-10-26,sheffield-fc,walkley,2,0,,,WP-FAC-Q
 Q2,1889-10-26,maidenhead,luton-town,1,2,,,WP-FAC-Q
 Q2,1889-10-26,old-etonians,old-brightonians,3,3,,,WP-FAC-Q
 Q2,1889-10-26,northwich-victoria,wrexham,3,1,,,WP-FAC-Q
@@ -49,7 +49,7 @@ Q2,1889-10-26,south-shore,witton,3,1,,,WP-FAC-Q
 Q2,1889-10-26,redcar,rotherham-town,1,8,,,WP-FAC-Q
 Q2,1889-10-26,long-eaton-rangers,staveley,1,3,,,WP-FAC-Q
 Q2,1889-10-26,derby-junction,belper-town,6,1,,,WP-FAC-Q
-Q2,1889-10-26,notts-rangers,beeston,3,2,,,WP-FAC-Q
+Q2,1889-10-26,notts-rangers,beeston-fc-nottinghamshire,3,2,,,WP-FAC-Q
 Q2,1889-10-26,casuals,swifts,3,8,,,WP-FAC-Q
 Q2,1889-10-26,lincoln-city,notts-olympic,2,1,,,WP-FAC-Q
 Q2,1889-10-26,higher-walton,blackburn-park-road,,,,,WP-FAC-Q walkover
@@ -64,12 +64,12 @@ Q2,1889-10-26,oldbury-town,small-heath,1,3,,,WP-FAC-Q
 Q2,1889-10-26,birtley,newcastle-west-end,1,2,,,WP-FAC-Q
 Q2,1889-10-26,stockton,gateshead-ner,5,0,,,WP-FAC-Q
 Q2,1889-10-26,gorton-villa,darwen,2,7,,,WP-FAC-Q
-Q2,1889-10-26,whitby,rotherham-swifts,1,5,,,WP-FAC-Q
-Q2,1889-10-26,schorne-college,watford-rovers,1,2,,,WP-FAC-Q
+Q2,1889-10-26,whitby-town,rotherham-swifts,1,5,,,WP-FAC-Q
+Q2,1889-10-26,schorne-college-fc,watford-rovers,1,2,,,WP-FAC-Q
 Q2,1889-10-26,beeston-st-johns,jardines,1,3,,,WP-FAC-Q
 Q2,1889-10-26,linfield,cliftonville,4,0,,,WP-FAC-Q
 Q2,1889-10-26,loughborough,derby-st-lukes,2,1,,,WP-FAC-Q declared void
-Q2,1889-10-26,sheffield-united,sheffield-heeley,1,0,,,WP-FAC-Q
+Q2,1889-10-26,sheffield-united,heeley,1,0,,,WP-FAC-Q
 Q2,1889-10-26,heanor-town,derby-midland,2,7,,,WP-FAC-Q
 Q2,1889-10-26,hartford-davenham-united,crewe-alexandra,0,4,,,WP-FAC-Q
 Q2,1889-10-26,thorpe,royal-arsenal,2,2,,,WP-FAC-Q
@@ -98,7 +98,7 @@ Q3,1889-11-16,chester-st-oswalds,chester,0,3,,,WP-FAC-Q
 Q3,1889-11-16,stockton,darlington-st-augustines,3,1,,,WP-FAC-Q
 Q3,1889-11-16,linfield,north-end-athletic,,,,,WP-FAC-Q walkover
 Q3,1889-11-16,rotherham-swifts,rotherham-town,0,0,,,WP-FAC-Q
-Q3,1889-11-16,sheffield-united,sheffield,3,0,,,WP-FAC-Q
+Q3,1889-11-16,sheffield-united,sheffield-fc,3,0,,,WP-FAC-Q
 Q3,1889-11-16,royal-arsenal,crusaders,5,2,,,WP-FAC-Q
 Q3,1889-11-16,old-st-pauls,luton-town,4,0,,,WP-FAC-Q
 Q3r,1889-11-25,gainsborough-trinity,jardines,4,1,,,WP-FAC-Q
@@ -121,20 +121,20 @@ R1,1890-01-18,blackburn-rovers,sunderland,4,2,,,WP-FAC
 R1,1890-01-18,sheffield-wednesday,swifts,6,1,,,WP-FAC
 R1,1890-01-18,bootle,sunderland-albion,1,3,,,WP-FAC Sunderland Albion disqualified (ineligible players Sawers and McKechnie): Bootle go through
 R1,1890-01-18,bolton-wanderers,distillery,10,2,,,WP-FAC
-R1,1890-01-18,accrington,west-bromwich-albion,3,1,,,WP-FAC match void; replayed
+R1,1890-01-18,accrington,west-bromwich-albion,3,1,3400,,WP-FAC match void; replayed att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season
 R1,1890-01-18,south-shore,aston-villa,2,4,,,WP-FAC
 R1,1890-01-18,wolverhampton-wanderers,old-carthusians,2,0,,,WP-FAC
 R1,1890-01-18,derby-midland,nottingham-forest,3,0,,,WP-FAC
 R1,1890-01-18,lincoln-city,chester,2,0,,,WP-FAC
-R1,1890-01-18,everton,derby-county,11,2,,,WP-FAC
+R1,1890-01-18,everton,derby-county,11,2,10000,,WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season
 R1,1890-01-18,newcastle-west-end,grimsby-town,1,2,,,WP-FAC
 R1,1890-01-18,birmingham-st-georges,notts-county,4,4,,,WP-FAC
 R1,1890-01-18,small-heath,clapton,3,1,,,WP-FAC
-R1,1890-01-18,sheffield-united,burnley,2,1,,,WP-FAC
-R1r,1890-01-25,accrington,west-bromwich-albion,3,0,,,WP-FAC
+R1,1890-01-18,sheffield-united,burnley,2,1,2000,,WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season
+R1r,1890-01-25,accrington,west-bromwich-albion,3,0,5300,,WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season
 R1r,1890-01-25,notts-county,birmingham-st-georges,6,2,,,WP-FAC
 R2,1890-02-01,preston-north-end,lincoln-city,4,0,,,WP-FAC
-R2,1890-02-01,stoke,everton,4,2,,,WP-FAC
+R2,1890-02-01,stoke,everton,4,2,5000,,WP-FAC att:press-1890-gate-stoke-everton-0201
 R2,1890-02-01,notts-county,aston-villa,4,1,,,WP-FAC
 R2,1890-02-01,blackburn-rovers,grimsby-town,3,0,,,WP-FAC
 R2,1890-02-01,sheffield-wednesday,accrington,2,1,,,WP-FAC
@@ -150,4 +150,4 @@ R3r,1890-02-22,wolverhampton-wanderers,stoke,8,0,,,WP-FAC
 R3r2,1890-03-03,sheffield-wednesday,notts-county,2,1,,,WP-FAC
 SF,1890-03-08,blackburn-rovers,wolverhampton-wanderers,1,0,,,WP-FAC
 SF,1890-03-08,sheffield-wednesday,bolton-wanderers,2,1,,,WP-FAC
-F,1890-03-29,blackburn-rovers,sheffield-wednesday,6,1,,Kennington Oval,WP-FAC
+F,1890-03-29,blackburn-rovers,sheffield-wednesday,6,1,20000,Kennington Oval,WP-FAC att:https://en.wikipedia.org/wiki/List_of_FA_Cup_finals

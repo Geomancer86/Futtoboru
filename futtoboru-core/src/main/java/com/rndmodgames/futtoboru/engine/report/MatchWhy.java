@@ -329,7 +329,7 @@ public final class MatchWhy {
     private static int boldness(TeamShape shape) {
         return switch (shape) {
             case ONE_TWO_SEVEN -> 2;
-            case TWO_TWO_SIX -> 1;
+            case TWO_TWO_SIX, ONE_THREE_SIX -> 1;
             default -> 0;
         };
     }

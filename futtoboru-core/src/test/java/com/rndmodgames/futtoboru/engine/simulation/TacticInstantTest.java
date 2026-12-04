@@ -46,7 +46,8 @@ class TacticInstantTest {
     /** A sheet for {@code club}, with the match's shape and style as an old sheet had them. */
     private static TeamSheet oldSheet(Club club, int i, boolean home) {
         TeamSheet s = MatchEngineContractTests.sheet(club);
-        TeamShape[] shapes = TeamShape.values();
+        // the shapes an old sheet could have (TAC-03's one-back 1-3-6 came later)
+        TeamShape[] shapes = {TeamShape.TWO_THREE_FIVE, TeamShape.TWO_TWO_SIX, TeamShape.ONE_TWO_SEVEN};
         s.reshape(shapes[(i / 4 + (home ? 0 : 1)) % shapes.length]);
         s.setStyle((i / 3 + (home ? 1 : 0)) % 2 == 0 ? ClubStyle.DRIBBLING : ClubStyle.COMBINATION);
         return s;

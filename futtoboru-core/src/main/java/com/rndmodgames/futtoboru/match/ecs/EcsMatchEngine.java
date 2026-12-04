@@ -201,9 +201,9 @@ public final class EcsMatchEngine {
             return Team.values()[s.play().kickedOffFirst];
         }
 
-        /** E-23: the side that won the toss (the other kicks off). */
+        /** E-23: the side that won the toss (the other kicks off, unless he took the kick-off: TAC-03). */
         public Team tossWinner() {
-            return kickingOff().other();
+            return s.tossWinner();
         }
 
         /** E-23: the end the toss winner chose to defend. */
@@ -481,7 +481,7 @@ public final class EcsMatchEngine {
 
     /** The world at kick-off and what {@link #runHalf} needs. */
     private record Setup(MatchWorld world, Entity ballEntity, BallComponent ball, PlayStateComponent play,
-            int[] teamOf, int[] slotOf, MatchEventDetector events) {
+            int[] teamOf, int[] slotOf, MatchEventDetector events, Team tossWinner) {
     }
 
     private Setup setUp(EcsMatchInput input, RandomSource rng) {
@@ -506,7 +506,9 @@ public final class EcsMatchEngine {
                     .setSlope(input.slopeGrade());
             world.engine().getSystem(ActionSystem.class).setSlope(input.slopeGrade());
         }
-        Team kickingOff = tossWinner.other();
+        // TAC-03: a winner who took the kick-off kicks off; the loser chose the ends
+        Team kickingOff = call != null && call.choice() == EcsMatchInput.Toss.Choice.KICK_OFF ? tossWinner
+                : tossWinner.other();
         MatchEnds ends = new MatchEnds(winnerDefends == PitchEnd.WEST ? tossWinner : kickingOff);
         BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
                 kickingOff);
@@ -536,7 +538,7 @@ public final class EcsMatchEngine {
         MatchEventDetector events = new MatchEventDetector(world, pitch, ballEntity, play, day,
                 input.halfMinutes(), params.ballDryMassKg);
         events.logToss(tossWinner, winnerDefends);
-        return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events);
+        return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events, tossWinner);
     }
 
     /**
@@ -555,7 +557,8 @@ public final class EcsMatchEngine {
         double sign;
         if (!wind.across() && call != null && call.choice() == EcsMatchInput.Toss.Choice.WIND_FIRST) {
             sign = winnerDefends.opposite().sign();
-        } else if (!wind.across() && call != null && call.choice() == EcsMatchInput.Toss.Choice.WIND_LATER) {
+        } else if (!wind.across() && call != null && (call.choice() == EcsMatchInput.Toss.Choice.WIND_LATER
+                || call.choice() == EcsMatchInput.Toss.Choice.KICK_OFF)) { // TAC-03: the loser took the wind first
             sign = winnerDefends.sign();
         } else {
             sign = rng.fork("wind").nextBoolean() ? 1 : -1;
@@ -576,6 +579,6 @@ public final class EcsMatchEngine {
         for (int k = 0; k < order.length; k++) {
             order[k] = s.penaltyOrder().get(k);
         }
-        return new AiSetup.Side(s.sheet().shape(), s.style(), order, s.sheet().lineup());
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order, s.sheet().lineup(), s.tactics());
     }
 }

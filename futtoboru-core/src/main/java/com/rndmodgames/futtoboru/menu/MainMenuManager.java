@@ -115,6 +115,9 @@ public class MainMenuManager {
     // G-04 retained list
     private com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable retainedListScreenTable = null;
 
+    // TAC-04 the tactic sheet
+    private com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable tacticSheetScreenTable = null;
+
     // AGM-01b the annual meeting
     private com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable annualMeetingScreenTable = null;
     private com.rndmodgames.futtoboru.tables.season.SeasonPageScreenTable seasonPageScreenTable = null;
@@ -221,6 +224,11 @@ public class MainMenuManager {
         // G-04 retained list
         retainedListScreenTable = new com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable(game);
         retainedListScreenTable.setMenuManager(this);
+
+        // TAC-04 the tactic sheet
+        tacticSheetScreenTable = new com.rndmodgames.futtoboru.tables.tactics.TacticSheetScreenTable(
+                (com.rndmodgames.futtoboru.game.Futtoboru) game);
+        tacticSheetScreenTable.setMenuManager(this);
 
         // BUG-12 the committee's proposed signings
         signingProposalScreenTable = new com.rndmodgames.futtoboru.tables.contracts.SigningProposalScreenTable(game);
@@ -711,6 +719,17 @@ public class MainMenuManager {
             parentTable.add(retainedListScreenTable).grow();
             break;
 
+        case TACTICS:
+            // TAC-04: the tactic sheet (from the team sheet's tactics card or the match hub's orders)
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            tacticSheetScreenTable.setCurrentClub(currentClub);
+            tacticSheetScreenTable.updateDynamicComponents();
+            parentTable.add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(tacticSheetScreenTable)).grow();
+            break;
+
         case SIGNING_PROPOSAL:
             // BUG-12: the men the committee would sign on 1 May (from its letter)
             signingProposalScreenTable.updateDynamicComponents();
@@ -1176,6 +1195,10 @@ public class MainMenuManager {
 
         case RETAINED_LIST:
             retainedListScreenTable.updateDynamicComponents();
+            break;
+
+        case TACTICS:
+            tacticSheetScreenTable.updateDynamicComponents();
             break;
 
         case SIGNING_PROPOSAL:

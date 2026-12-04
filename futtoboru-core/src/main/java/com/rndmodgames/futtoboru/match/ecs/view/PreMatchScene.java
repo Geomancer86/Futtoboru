@@ -48,6 +48,8 @@ public final class PreMatchScene {
 
     private final PitchGeometry pitch;
     private final Team kickingOff;
+    /** TAC-03: the toss winner (the side not kicking off, unless the winner took the kick-off). */
+    private final Team tossWinner;
     private final MatchEnds ends;
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
@@ -67,12 +69,18 @@ public final class PreMatchScene {
      * @param ends       the ends of the first half as the engine set them
      */
     public PreMatchScene(PitchGeometry pitch, MatchEnds ends, Team kickingOff) {
+        this(pitch, ends, kickingOff, kickingOff == null ? null : kickingOff.other());
+    }
+
+    /** TAC-03: with the toss winner as the engine has it (a winner may take the kick-off himself). */
+    public PreMatchScene(PitchGeometry pitch, MatchEnds ends, Team kickingOff, Team tossWinner) {
         if (pitch == null || ends == null || kickingOff == null) {
             throw new IllegalArgumentException("pitch, ends and kickingOff are required");
         }
         this.pitch = pitch;
         this.ends = ends;
         this.kickingOff = kickingOff;
+        this.tossWinner = tossWinner != null ? tossWinner : kickingOff.other();
     }
 
     /**
@@ -115,7 +123,7 @@ public final class PreMatchScene {
 
     /** The side that won the toss: 1888 laws, the loser kicks off. */
     public Team tossWinner() {
-        return kickingOff.other();
+        return tossWinner;
     }
 
     /** The side that kicks off. */
