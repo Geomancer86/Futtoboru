@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.RegionModifier;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.Place;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.data.BirthDates;
@@ -101,6 +102,8 @@ public class DatabaseLoader {
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
     /** P2-14: every ground by data id (a club's season ground object, else one built from grounds.json) */
     private HashMap<String, Stadium> groundsByDataId = new HashMap<>();
+    /** PLACE-01: every place by data id (empty until a pack ships places.json) */
+    private HashMap<String, Place> placesByDataId = new HashMap<>();
 
     //
     private List<Profession> professions = new ArrayList<>();
@@ -388,6 +391,9 @@ public class DatabaseLoader {
         IdAllocator dataIds = new IdAllocator(data.getDataIdAllocator().peek());
 
         loadContinents(data);
+        for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
+            placesByDataId.put(p.id(), Place.of(p));
+        }
         loadCountries(data);
         loadNames(data);
         loadAuthorities(data, dataIds);
@@ -441,6 +447,7 @@ public class DatabaseLoader {
         continentsByDataId = new HashMap<>();
         playerProfessionsByDataId = new HashMap<>();
         groundsByDataId = new HashMap<>();
+        placesByDataId = new HashMap<>();
         professions = new ArrayList<>();
         selectableProfessions = new ArrayList<>();
         playerProfessions = new LinkedHashMap<>();
@@ -766,6 +773,11 @@ public class DatabaseLoader {
                 LocalDateTime.parse(season.str("start")).toLocalDate());
     }
 
+    /** @return a place by data id (aliases followed), or null (PLACE-01) */
+    public Place getPlaceByDataId(String dataId) {
+        return dataId == null ? null : placesByDataId.get(canonical(GameData.PLACE, dataId));
+    }
+
     /** @return a ground by data id (aliases followed), or null (P2-14: a match's neutral venue) */
     public Stadium getGroundByDataId(String dataId) {
         return dataId == null ? null : groundsByDataId.get(canonical(GameData.GROUND, dataId));
@@ -1018,6 +1030,7 @@ public class DatabaseLoader {
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
             club.setCountry(countriesByDataId.get(clubRecord.ref("country")));
+            club.setPlace(placesByDataId.get(clubRecord.ref("place")));
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));

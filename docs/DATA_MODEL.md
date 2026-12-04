@@ -310,6 +310,28 @@ exactly as before. D42: no historical values go into `gamedata/core` before 16 D
 - Checked by `tools/data/validate.py` and `GameData` alike (specs `ground_capacity`, `ground_work`, `ground_record`,
   `ground_closed`; rules `check_ground_fact`, `check_ground_history`).
 
+## Places (PLACE-01, D61 F7)
+
+A pack may ship `places.json`: towns, cities, villages and districts with their population by year. Kind `place`, runtime
+numbers in `ids.json` as for any kind. No core pack has the file before the promotion of 16 Dec (D42: staging holds the
+researched figures, `docs/data/staging/places.json`; its single `population` object becomes one entry of the list
+below when it is promoted). Nothing in gameplay reads the data yet beyond the club link.
+
+    { "id": "preston", "name": "Preston", "kind": "town", "area": "lancashire", "country": "england",
+      "aliases": ["Preston, Lancashire"], "lat": 53.759, "lon": -2.699,
+      "population": [ { "year": 1881, "population": 96500, "confidence": "high", "sources": [...] }, ... ],
+      "confidence": "high", "sources": [...], "notes": "..." }
+
+- `kind`: `city`, `town`, `village` or `district` (a part of a larger town, e.g. Bootle in Liverpool's area).
+  `country` is a country id (required); `area` an `areas.json` id (the county or rate area, optional); `aliases` other
+  spellings; `lat` / `lon` optional (within +-90 / +-180).
+- `population`: optional list, `year` strictly rising, `population` > 0, `confidence` (data scale) and `sources`.
+  `Place.populationFor(year)` gives the latest figure on or before that year, and nothing for an earlier year or a
+  place with no list (callers cope; no figure is interpolated).
+- Every place and every population entry needs `sources` or `"confidence": "placeholder"` (D30). Unknown fields are
+  errors. Checked by `tools/data/validate.py` and `GameData` alike (specs `place`, `place_population`; rules
+  `check_place`).
+- A club may carry `"place": "<place id>"` (optional, must resolve): `Club.getPlace()`; `DatabaseLoader.getPlaceByDataId`.
 ## Season calendar and neutral grounds (P2-14, D30 A9)
 Two optional blocks in `seasons/<id>/season.json`; the rules the generated schedule follows (D17: never the real
 fixture list). A season without them keeps the latest earlier season's, one year on; no data at all = the code

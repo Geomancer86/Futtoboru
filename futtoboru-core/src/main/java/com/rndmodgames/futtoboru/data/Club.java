@@ -48,6 +48,7 @@ public class Club implements Serializable {
     private Country country;
     private State state;
     private City city;
+    private Place place;
     
     /**
      * Club Ground
@@ -339,6 +340,15 @@ public class Club implements Serializable {
 
     public void setCity(City city) {
         this.city = city;
+    }
+
+    /** PLACE-01: the town the club belongs to (places.json), or null when the data names none */
+    public Place getPlace() {
+        return place;
+    }
+
+    public void setPlace(Place place) {
+        this.place = place;
     }
 
     public Stadium getStadium() {
