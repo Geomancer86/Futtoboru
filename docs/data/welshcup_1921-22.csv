@@ -1,0 +1,124 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP0,,porth,cardiff-bohemians,8,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,lovells-athletic,chepstow,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,new-tredegar,abercarn,2,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,llanhileth,rhymney,3,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,cross-keys,blackwood-town,,,,,https://www.rsssf.org/tablesw/wal1922.html;printed o/w (walkover); Blackwood Town advance
+RP0,,llanrwst,colwyn-bay,0,5,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,conwy,caernarvon,1,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,bangor-athletic,buckley-united,7,0,,,https://www.rsssf.org/tablesw/wal1922.html;printed inconsistency kept: loser plays in a later printed round (buckley-united)
+RP0,,llandudno-fc,northern-nomads,3,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,courtaulds,flint-town,1,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,eclusham-white-star,oak-alyn-rovers,2,4,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Esclusham White Stars', read as Esclusham White Stars (Eclusham White Star)"
+RP0,,coedpoeth,dawley,2,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,oakengates,garth-and-trevor-united,11,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,newtown-albion,caersws,4,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,forden,montgomery,1,5,,,https://www.rsssf.org/tablesw/wal1922.html;printed inconsistency kept: winner is not in the following printed rounds (montgomery)
+RP0,,bala-comrades,corwen,5,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0,,machynlleth,portmadoc,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0r,,lovells-athletic,chepstow,1,5,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0r,,conwy,caernarvon,3,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP0r,,machynlleth,portmadoc,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,rhyl-1900,holyhead,4,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,ogwen-valley,bangor-athletic,1,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,colwyn-bay,llandudno-fc,2,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,holywell,conwy,5,1,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Conwyy', read as Conway"
+RP2,,buckley-united,ewloe-green,1,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,sealand-tenants,shotton-institute,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,flint-town,connahs-quay,1,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,summerhill-united,gresford,2,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,gwenfro,rhosrobin,0,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,broughton-dsands,brymbo-green,2,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,brymbo-institute,mynydd-isa,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,oakengates,oswestry-town,3,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,chirk,whitchurch,6,2,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Whitechurch', read as Whitchurch"
+RP2,,rhos,oak-alyn-rovers,5,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,rhosymedre-druids,coedpoeth,7,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,welshpool,llanfyllin,3,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,llandrindod-wells-fc,rhayader,2,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,newtown-albion,llanidloes,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,ruthin,denbigh,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,dolgellau,bala-comrades,4,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,barmouth,tywyn-rovers,3,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,porth,cardiff-corinthians,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,bargoed,cardiff-camerons,2,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,barry-town,cardiff-amateurs,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,cardiff-riverside,cardiff-albions,2,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,bridgend,pembroke-dock,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,chepstow,abertillery,1,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,new-tredegar,blackwood-town,3,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,llanhileth,oakdale,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,rhiwderin,ebbw-vale,1,10,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,llanbradach,treherbert,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,caerphilly,gilfach,9,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,mid-rhondda,mardy,5,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,cwmbach,aberaman,0,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,milford-town,caerau,1,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2,,saltney,shotton-town,,,,,https://www.rsssf.org/tablesw/wal1922.html;printed o/w (walkover); Shotton Town advance
+RP2,,aberystwyth-university-college,portmadoc,4,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r,,buckley-united,ewloe-green,1,3,,,https://www.rsssf.org/tablesw/wal1922.html;printed: Ewloe Green disqualified for using an ineligible player; advance=buckley-united;page note [Ewloe disqualified for using ineligible player]
+RP2r,,sealand-tenants,shotton-institute,3,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r,,brymbo-institute,mynydd-isa,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r,,ruthin,denbigh,0,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r,,llanbradach,treherbert,1,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r,,aberystwyth-university-college,portmadoc,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP2r2,,brymbo-institute,mynydd-isa,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,oakengates,chirk,4,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,brymbo-green,rhosrobin,3,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,bangor-athletic,rhyl-1900,3,1,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Bangor', read as bangor-athletic by progression"
+RP3,,rhos,rhosymedre-druids,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,shotton-town,sealand-tenants,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,dolgellau,denbigh,2,3,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,connahs-quay,buckley-united,4,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,holywell,llandudno-fc,5,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,brymbo-institute,summerhill-united,1,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,llanidloes,newtown,1,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,welshpool,llandrindod-wells-fc,3,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,portmadoc,barmouth,5,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,bargoed,porth,1,1,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Porth Athletic', read as porth by progression"
+RP3,,cardiff-albions,barry-town,3,5,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,ystalafera,caerau,0,4,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,bridgend,gorseinon,4,1,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Bridsgend', read as Bridgend"
+RP3,,abertillery,new-tredegar,3,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,oakdale,ebbw-vale,0,6,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3,,caerphilly,aberaman,1,2,,,https://www.rsssf.org/tablesw/wal1922.html;printed '?!' (Caerphilly progressed); advance=caerphilly;page note [?!; Caerphilly progressed]
+RP3,,mid-rhondda,treherbert,3,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3r,,oakengates,chirk,2,1,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3r,,rhos,rhosymedre-druids,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3r,,llanidloes,newtown,5,0,,,https://www.rsssf.org/tablesw/wal1922.html
+RP3r,,bargoed,porth,0,2,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Porth Athletic', read as porth by progression"
+RP3r2,,rhos,rhosymedre-druids,4,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,denbigh,portmadoc,2,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,bangor-athletic,holywell,3,2,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Bangor', read as bangor-athletic by progression"
+R1,,oakengates,rhos,3,3,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,brymbo-green,shotton-town,4,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,welshpool,llanidloes,4,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,connahs-quay,summerhill-united,7,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,mid-rhondda,porth,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,caerau,barry-town,2,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,abertillery,bridgend,2,3,,,https://www.rsssf.org/tablesw/wal1922.html
+R1,,caerphilly,ebbw-vale,0,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R1r,,oakengates,rhos,0,5,,,https://www.rsssf.org/tablesw/wal1922.html
+R1r,,mid-rhondda,porth,4,0,,,https://www.rsssf.org/tablesw/wal1922.html
+R1r,,caerau,barry-town,2,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R2,,bangor-athletic,denbigh,3,0,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Bangor', read as bangor-athletic by progression"
+R2,,brymbo-green,rhos,3,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R2,,welshpool,connahs-quay,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R2,,caerau,mid-rhondda,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+R2,,bridgend,ebbw-vale,2,1,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,aberdare-athletic,swansea-town,2,3,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,ton-pentre,caerau,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,bridgend,pontypridd,0,0,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,cardiff-city,newport-county,7,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,llanelli,merthyr-town,1,2,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,shrewsbury-town,wrexham,1,3,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,brymbo-green,wellington-town,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+R3,,bangor-athletic,connahs-quay,1,4,,,"https://www.rsssf.org/tablesw/wal1922.html;printed 'Bangor', read as bangor-athletic by progression"
+R3r,,bridgend,pontypridd,1,3,,,https://www.rsssf.org/tablesw/wal1922.html
+QF,,cardiff-city,merthyr-town,5,0,,,https://www.rsssf.org/tablesw/wal1922.html
+QF,,ton-pentre,swansea-town,1,0,,,https://www.rsssf.org/tablesw/wal1922.html
+QF,,brymbo-green,pontypridd,1,5,,,https://www.rsssf.org/tablesw/wal1922.html
+QF,,wrexham,connahs-quay,3,1,,,https://www.rsssf.org/tablesw/wal1922.html
+SF,,wrexham,ton-pentre,0,2,,Shrewsbury,https://www.rsssf.org/tablesw/wal1922.html
+SF,,cardiff-city,pontypridd,3,0,,Aberdare,https://www.rsssf.org/tablesw/wal1922.html
+F,1922-05-04,ton-pentre,cardiff-city,0,2,8000,"Taff Vale Park, Pontypridd","https://www.rsssf.org/tablesw/wal1922.html;date, venue and crowd as printed on the round header"

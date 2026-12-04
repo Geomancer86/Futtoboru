@@ -1,0 +1,119 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP1,,llandudno-fc,llanrwst,5,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,rhos,wellington-st-george,2,3,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,eclusham-white-star,graessers-monsanto,4,0,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Esclusham White Stars', read as Esclusham White Stars (Eclusham White Star)"
+RP1,,ruabon,johnstown,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,rhosymedre,gresford,1,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,wrexham-comrades,powells-athletic,1,4,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,wrexham-civil-service,rhosrobin,0,9,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,coedpoeth,buckley-united,3,3,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,tryddyn-lodge,brymbo-institute,1,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,buckley-comrades,new-broughton,0,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,stansty,summerhill,3,4,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,brymbo-green,llay-hall,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,gwersyllt,broughton-ds,2,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,dolgellau,portmadoc,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,newtown,montgomery,2,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,cardiff-corinthians,rhymney,4,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,oakdale,chepstow,0,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,pontllanfraith,porth-athletic,0,5,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,bargoed,treherbert,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,mardy,barry-town,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,cardiff-harlequins,abercarn,1,5,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1,,cardiff-albion,caerphilly,0,5,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1r,,coedpoeth,buckley-united,0,9,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1r,,gwersyllt,broughton-ds,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP1r,,mardy,barry-town,0,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,holyhead,conwy,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,llandudno-fc,bangor-railway,,,,,https://www.rsssf.org/tablesw/wal1921.html;printed w/o (walkover); Llandudno advance
+RP2,,bangor-athletic,caernarvon,4,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,ogwen-valley,colwyn-bay,0,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,holywell,shotton,2,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,pentre,rhyl-1900,1,4,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,denbigh,connahs-quay,2,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,chester,chirk,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,crichtons-athletic,bagillt,6,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,gwersyllt,buckley-united,14,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,brymbo-institute,rhosrobin,1,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,new-broughton,powells-athletic,1,1,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Powell's', read as powells-athletic by progression"
+RP2,,brymbo-green,summerhill,4,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,ruabon,wellington-st-george,1,6,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Wellington Town', read as wellington-st-george by progression"
+RP2,,oswestry-town,gresford,0,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,eclusham-white-star,northern-nomads,5,1,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Esclusham White Stars', read as Esclusham White Stars (Eclusham White Star)"
+RP2,,tywyn-rovers,dolgellau,2,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,aberystwyth-town,barmouth,,,,,https://www.rsssf.org/tablesw/wal1921.html;printed o/w (walkover); Barmouth advance
+RP2,,aberystwyth-university-college,machynlleth,3,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,bala-comrades,corwen,1,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,llandrindod-wells-fc,builth-wells,5,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,llanidloes,rhayader,6,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,newtown,caersws,8,1,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,llanfyllin,welshpool,2,3,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,caerphilly,abercarn,6,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,chepstow,ton-pentre,0,6,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,bargoed,cardiff-corinthians,1,4,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,porth-athletic,barry-town,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,milford-town,ystalafera,4,2,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Mlford', read as Milford;printed 'Ystayfera', read as Ystalafera"
+RP2,,aberdare-athletic,aberaman-athletic,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,pembroke-dock,bridgend,0,4,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2,,mid-rhondda,caerau,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r,,denbigh,connahs-quay,0,6,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r,,chester,chirk,2,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r,,brymbo-institute,rhosrobin,3,3,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r,,new-broughton,powells-athletic,2,3,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Powell's', read as powells-athletic by progression"
+RP2r,,tywyn-rovers,dolgellau,0,3,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r,,porth-athletic,barry-town,1,1,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Barry Twon', read as Barry Town"
+RP2r,,mid-rhondda,caerau,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r2,,chester,chirk,0,2,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r2,,brymbo-institute,rhosrobin,7,0,,,https://www.rsssf.org/tablesw/wal1921.html
+RP2r2,,porth-athletic,barry-town,1,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,colwyn-bay,bangor-athletic,2,4,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,llandudno-fc,holyhead,1,1,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Holyhead Railway Institute', read as holyhead by progression"
+R1,,connahs-quay,crichtons-athletic,5,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,rhyl-1900,holywell,6,4,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,eclusham-white-star,gresford,0,1,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Esclusham White Stars', read as Esclusham White Stars (Eclusham White Star)"
+R1,,wellington-st-george,chirk,4,1,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,brymbo-institute,powells-athletic,2,2,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Powell's', read as powells-athletic by progression"
+R1,,gwersyllt,brymbo-green,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,corwen,aberystwyth-university-college,1,4,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,dolgellau,barmouth,0,2,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Barmouth Comrades', read as barmouth by progression"
+R1,,welshpool,llandrindod-wells-fc,1,3,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,newtown,llanidloes,0,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,ton-pentre,cardiff-corinthians,5,3,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,caerphilly,barry-town,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,mid-rhondda,bridgend,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R1,,milford-town,aberdare-athletic,0,7,,,https://www.rsssf.org/tablesw/wal1921.html
+R1r,,llandudno-fc,holyhead,1,3,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Holyhead Railway Institute', read as holyhead by progression"
+R1r,,brymbo-institute,powells-athletic,1,0,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Powell's', read as powells-athletic by progression"
+R1r,,gwersyllt,brymbo-green,3,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,rhyl-1900,holyhead-railway-institute,2,0,,,https://www.rsssf.org/tablesw/wal1921.html;page note [to be replayed; ineligible Rhyl player]
+R2,,connahs-quay,bangor-athletic,2,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,wellington-st-george,brymbo-institute,4,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,barmouth,aberystwyth-university-college,2,3,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Barmouth Comrades', read as barmouth by progression"
+R2,,llandrindod-wells-fc,llanidloes,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,caerphilly,mid-rhondda,1,1,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,ton-pentre,aberdare-athletic,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R2,,gresford,gwersyllt,3,1,,,https://www.rsssf.org/tablesw/wal1921.html;page note [to be replayed after protest on ground]
+R2r,,rhyl-1900,holyhead,2,0,,,"https://www.rsssf.org/tablesw/wal1921.html;printed 'Holyhead Railway Institute', read as holyhead by progression"
+R2r,,connahs-quay,bangor-athletic,4,3,,,https://www.rsssf.org/tablesw/wal1921.html
+R2r,,llandrindod-wells-fc,llanidloes,1,6,,,https://www.rsssf.org/tablesw/wal1921.html
+R2r,,caerphilly,mid-rhondda,0,3,,,https://www.rsssf.org/tablesw/wal1921.html
+R2r,,ton-pentre,aberdare-athletic,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R2r,,gresford,gwersyllt,0,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R2r2,,gresford,gwersyllt,4,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,pontypridd,cardiff-city-res,3,1,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,newport-county,ebbw-vale,4,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,ton-pentre,llanelli,8,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,mid-rhondda,swansea-town,1,0,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,merthyr-town,wellington-st-george,6,1,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,gresford,connahs-quay,4,2,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,rhyl-1900,wrexham,1,6,,,https://www.rsssf.org/tablesw/wal1921.html
+R3,,aberystwyth-university-college,llanidloes,2,5,,,https://www.rsssf.org/tablesw/wal1921.html
+QF,,wrexham,gresford,3,1,,,https://www.rsssf.org/tablesw/wal1921.html
+QF,,ton-pentre,mid-rhondda,1,1,,,https://www.rsssf.org/tablesw/wal1921.html
+QF,,newport-county,merthyr-town,0,1,,,https://www.rsssf.org/tablesw/wal1921.html
+QF,,pontypridd,llanidloes,2,0,,,https://www.rsssf.org/tablesw/wal1921.html
+QFr,,ton-pentre,mid-rhondda,2,1,,,https://www.rsssf.org/tablesw/wal1921.html
+SF,,ton-pentre,pontypridd,0,2,,Mid Rhondda,https://www.rsssf.org/tablesw/wal1921.html
+SF,,merthyr-town,wrexham,1,2,,Wrexham,https://www.rsssf.org/tablesw/wal1921.html
+F,1921-04-16,wrexham,pontypridd,1,1,7000,"Ninian Park, Cardiff","https://www.rsssf.org/tablesw/wal1921.html;date, venue and crowd as printed on the round header"
+Fr,1921-04-28,wrexham,pontypridd,3,1,8000,"Gay Meadow, Shrewsbury","https://www.rsssf.org/tablesw/wal1921.html;date, venue and crowd as printed on the round header"
