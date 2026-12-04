@@ -1152,4 +1152,4 @@
 - 2026-12-04 · CLAIM · PACK-GATE · D61 F10 pack_gate.py Sonar-style gate report (research)
 - 2026-12-04 · CLAIM · PROMO-01 · D61 F1 chained dry-run promotion 1889-90..1893-94, -1865 id rename at promotion (research)
 - 2026-12-04 · CLAIM · RATINGS-D · D61 F2 design: ratings from evidence (develop, docs)
-- 2026-12-04 · CLAIM · ACT-01 · D61 F6/F9 prep: activation classes spec + rule-event triage (research)
+- 2026-12-04 · CLAIM · ACT-01 · D61 F6/F9 prep: activation classes spec + rule-event triage (research)- 2026-12-04 · MERGE · MC-05 @ 8550de95e · governing bodies screen (IFAB > national FAs > leagues), competitions grouped/filtered by country with governing body column, league-created letter names each league Branch deleted (D49).
