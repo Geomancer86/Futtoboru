@@ -23,3 +23,11 @@ League clubs as in R-583/R-579; Gateshead = `south-shields`; Hartlepools = `hart
 1. 1939-40 abandoned season pack (3 rounds of fixtures) if wanted.
 2. Third Division and more First/Second Division dates from club pages that print them.
 3. Link check for `bromley` and `apsley`.
+
+## Fold (R-588, 2026-12-04)
+- `incoming/R-588/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
