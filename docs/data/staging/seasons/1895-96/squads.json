@@ -447,7 +447,7 @@
     "club": "liverpool",
     "ground": "anfield",
     "players": [
-      "george-allan-1865-3",
+      "george-allan-1865",
       "bernard-battles-1865",
       "frank-becton-1873",
       "harry-bradshaw-1873",
@@ -835,7 +835,7 @@
       "kelly-houlker-1872",
       "peter-turnbull-1875",
       "ted-killean-1874",
-      "tom-brandon-1869",
+      "tom-brandon-1867",
       "thomas-cleghorn-1871"
     ],
     "notes": "R-409: men whose Wikidata P54 span for this club covers 1895-96 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."

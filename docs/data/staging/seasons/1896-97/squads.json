@@ -418,7 +418,7 @@
       "harry-bradshaw-1873",
       "fred-geary-1868",
       "david-hannah-1867",
-      "george-allan-1865-3",
+      "george-allan-1865",
       "william-donnelly-1865-2",
       "johnny-holmes-1865",
       "charlie-jowett-1865",
@@ -426,8 +426,7 @@
       "matthew-mcqueen-1865",
       "robert-neill-1865",
       "jimmy-ross-1866",
-      "tom-wilkie-1865-2",
-      "george-allan-1865"
+      "tom-wilkie-1865-2"
     ],
     "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189703061.html, https://londonhearts.com/scores/games/189704241.html R-62: 1896-97 Liverpool squad table (First Division, 5th on 33 points; 21 men). Not copied from another season: only men the page places in 1896-97.  Reused ids (same club already had the man): george-allan-1865-3, frank-becton-1865, harry-bradshaw-1873, thomas-cleghorn-1865-2, william-donnelly-1865-3, billy-dunlop-1865-2, fred-geary-1865, archie-goldie-1865, davy-hannah-1865, johnny-holmes-1865, john-mccartney-1865, andrew-mccowie-1865, joe-mcque-1873, matt-mcqueen-1865, malcolm-mcvean-1871, bill-michael-1865, jimmy-ross-1866, harry-storer-1865, tom-wilkie-1865-2. Sources: https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season R-61: men capped in the 1896-97 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: infobox boundary (loan to Liverpool 1895 not a move); staged man carries the 1865 placeholder, Wikipedia gives born 1875",
     "ground": "anfield",
@@ -819,7 +818,7 @@
       "john-campbell-1865-2",
       "kelly-houlker-1872",
       "ted-killean-1874",
-      "tom-brandon-1869",
+      "tom-brandon-1867",
       "thomas-wilmington-1875",
       "tom-booth-1874",
       "tom-nicol-1870"

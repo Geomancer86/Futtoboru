@@ -24,3 +24,8 @@ Davie Russell: Wikipedia infobox (raw): Hearts 1890-92, Preston 1892-93, Hearts 
 ## Next
 1. Davie Russell: a Celtic-side page with birth (thecelticwiki) to decide against the Hearts profile (b. 1863).
 2. John Divers: Celtic 1896-97 v Hibernian 1893-97; a Hibernian or Celtic history page with months.
+
+## Fold (R-465, 2026-12-03)
+- `incoming/R-465/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

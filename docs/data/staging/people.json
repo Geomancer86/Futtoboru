@@ -295,9 +295,10 @@
       "https://www.national-football-teams.com/club/661/1890/Blackburn_Rovers.html",
       "https://www.national-football-teams.com/club/661/1891/Blackburn_Rovers.html",
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)",
+      "https://query.wikidata.org/"
     ],
-    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Apr 1896 v England (Celtic Park) for Blackburn Rovers."
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Apr 1896 v England (Celtic Park) for Blackburn Rovers. Merged duplicate tom-brandon-1869. R-409: Wikidata P54 span blackburn-rovers 1893-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Brandon_(footballer,_born_1867))."
   },
   {
     "id": "jim-smith-1863",
@@ -1037,9 +1038,10 @@
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)",
-      "https://www.wikidata.org/wiki/Q10490343"
+      "https://www.wikidata.org/wiki/Q10490343",
+      "https://query.wikidata.org/"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Greenock. Alexander Stewart; year only; Greenock Morton 1889-92 and Burnley, later Everton and Nottingham Forest. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Greenock. Alexander Stewart; year only; Greenock Morton 1889-92 and Burnley, later Everton and Nottingham Forest. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Merged duplicate alec-stewart-1868. R-409: Wikidata P54 span notts-county 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alec_Stewart_(footballer,_born_1868))."
   },
   {
     "id": "thomas-white-1865",
@@ -29350,9 +29352,10 @@
       "https://londonhearts.com/scores/games/189709111.html",
       "https://londonhearts.com/scores/games/189710231.html",
       "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)"
+      "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)",
+      "https://londonhearts.com/scores/games/189904171.html"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Apr 1897 v England (Crystal Palace) for Liverpool."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Apr 1897 v England (Crystal Palace) for Liverpool. Merged duplicate george-allan-1865-3. R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: george-allan-1865, george-allan-1865-2. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "adam-henderson-1865",
@@ -33152,18 +33155,6 @@
       "https://en.wikipedia.org/wiki/Bobby_Marshall_(footballer,_born_1876)"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: robert-marshall-1865, robert-marshall-1865-2, robert-w-marshall-1865. Country is the club's (not sourced; many of these men were Scots)."
-  },
-  {
-    "id": "george-allan-1865-3",
-    "firstName": "George",
-    "lastName": "Allan",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189904171.html"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: george-allan-1865, george-allan-1865-2. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "thomas-robertson-1865-2",
@@ -455772,19 +455763,6 @@
     "notes": "R-409: Wikidata P54 span lincoln-city 1895-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alec_Smith_(footballer,_born_1873))."
   },
   {
-    "id": "alec-stewart-1868",
-    "firstName": "Alec",
-    "lastName": "Stewart",
-    "born": "1868-01-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "R-409: Wikidata P54 span notts-county 1897-1898 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Alec_Stewart_(footballer,_born_1868))."
-  },
-  {
     "id": "alf-dean-1877",
     "firstName": "Alf",
     "lastName": "Dean",
@@ -457269,19 +457247,6 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-409: Wikidata P54 span notts-county 1896-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Boucher)."
-  },
-  {
-    "id": "tom-brandon-1869",
-    "firstName": "Tom",
-    "lastName": "Brandon",
-    "born": "1869-02-26",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "R-409: Wikidata P54 span blackburn-rovers 1893-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tom_Brandon_(footballer,_born_1867))."
   },
   {
     "id": "tom-hutchinson-1872",

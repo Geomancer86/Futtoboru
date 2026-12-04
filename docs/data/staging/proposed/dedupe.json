@@ -11525,5 +11525,165 @@
     ],
     "notes": "PM (R-444 fold): same man; R-444 found his article places Bob Donaldson (b. 1868) at Luton 1897-98, and both ids sit in that squad (the drop is a placeholder).",
     "applied": true
+  },
+  {
+    "keep": "alec-stewart-1865",
+    "drop": "alec-stewart-1868",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+    ],
+    "notes": "R-465: One page, Alexander Stewart b. 1868 Greenock (year only): Greenock Morton 1889-92, Burnley, Everton, Nottingham Forest 1893-97, Notts County 1897-98. The 1865 id holds Burnley 1889-92, Everton 1892-93, Forest 1893-97 and country scotland; the 1868 id is only the Notts County 1897-98 entry (Wikidata year 1868-01-01, country england is the club's). Keep the 1865 id (Scottish, sources and club path); neither record prints a full birth date, the year 1868 is the page's.",
+    "applied": true
+  },
+  {
+    "keep": "tom-brandon-1867",
+    "drop": "tom-brandon-1869",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
+    ],
+    "notes": "R-465: One page, b. 3 Oct 1867 Kilbirnie (cites Mitchell, The men who made Scotland): St Mirren 1887-89, Blackburn Rovers 1889-91, Sheffield Wednesday 1892-93, Nelson 1893, Blackburn Rovers 1893-1900, St Mirren 1900-01. The 1869 id (Blackburn 1893-1900) cites that same article and its span equals the page's second Blackburn spell; there is no second Brandon at Blackburn. The page does not print 1869-02-26 (Wikidata only): keep the id with the printed birth.",
+    "applied": true
+  },
+  {
+    "keep": "robert-robinson-kelso-1865",
+    "drop": "bob-kelso-1863",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-465: One page, Robert Robison Kelso b. 2 Oct 1865 Cardross: Renton 1886-88, Everton 1888-89, Preston North End 1889-91, Everton 1891-96, Dundee 1896-98 (one reference spells Robinson). Core id bob-kelso-1863 (born 1863, unsourced) sits in Everton 1888-89 (core) with staged Preston 1889-91 (move 1889-05) and Everton 1891-96; those spans equal the page's. The keep id holds Renton 1891-92 and Dundee 1896-98. Keep the id with the printed birth; the core drop stays a proposal.",
+    "core": true
+  },
+  {
+    "keep": "george-allan-1865",
+    "drop": "george-allan-1865-3",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)"
+    ],
+    "notes": "R-465: One page, b. 23 Aug 1875 Linlithgow: Leith Athletic 1894-95, Liverpool 1895-97 and 1898-99, Celtic 1897-98 (the 1897 Scotland cap v England is on the keep id). The 1865-3 placeholder is the Leith to Liverpool 1895-09 move plus Liverpool 1895-96, 1896-97 and 1898-99 (London Hearts 17 Apr 1899), which are the page's Liverpool spells exactly; no other George Allan is on the page. Keep the id with the printed birth.",
+    "applied": true
+  },
+  {
+    "keep": "davie-russell-1871",
+    "drop": "davie-russell-1865-3",
+    "confidence": "probable",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Russell",
+      "https://londonhearts.com/scores/newopp/p00003511.htm",
+      "https://londonhearts.com/scores/games/189609051.html",
+      "https://londonhearts.com/scores/games/189610241.html"
+    ],
+    "notes": "R-465: Wikipedia Davie Russell (b. 9 Jan 1871 Shotts) infobox: Broxburn, Hearts 1890-92, Preston 1892-93, Hearts 1893-96, Celtic 1896-98, Preston 1898-99, Celtic 1899-1902. Both ids sit in the same Celtic squads (1896-98, 1899-1902), and the Celtic XIs of 5 Sep and 24 Oct 1896 and 15 May 1897 print one Davie Russell, so the Celtic years are one man. Not certain: the 1865-3 id also carries Preston 1893-94 and 1894-95 (the page has Hearts 1893-96) and a Wikidata birth 1868-04-06 the page does not print; and the Hearts site's own player page p00003511 gives a David Kennedy Russell b. 6 Jul 1863 with Forest 1890-91 and Celtic 1896-1902, i.e. it ties the Celtic man to the Forest man (david-russell-1862), against the Wikipedia page. Left probable; an unresolved source conflict, not a ruling."
+  },
+  {
+    "keep": "robert-glen-1865-3",
+    "drop": "robert-glen-1865-3",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "rangers"
+      }
+    ],
+    "notes": "R-465: Not removed. The Wikipedia 1896-97 Rangers season page prints Robert Glen in its appearances table (1 app, 0 goals); the article infobox 'Rangers 1897-98' is year resolution only (joined 1897), so the late 1896-97 appearance stands."
+  },
+  {
+    "keep": "william-orr-1865",
+    "drop": "william-orr-1865",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://londonhearts.com/scores/games/189705151.html",
+      "https://en.wikipedia.org/wiki/Willie_Orr"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-465: Not removed. London Hearts prints William Orr in the Celtic XI of the Hearts 3 Celtic 2 friendly, 15 May 1897 (inside 1896-97); the article's 'Celtic from 1897' is year resolution, so the May 1897 arrival belongs to 1896-97."
+  },
+  {
+    "keep": "adam-henderson-1865",
+    "drop": "adam-henderson-1865",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://londonhearts.com/scores/games/189705151.html",
+      "https://en.wikipedia.org/wiki/Adam_Henderson_(footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-465: Not removed. Printed in the Celtic XI of the 15 May 1897 friendly (scorer); 'Celtic 1897' on the page is year resolution."
+  },
+  {
+    "keep": "john-campbell-1872",
+    "drop": "john-campbell-1872",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://londonhearts.com/scores/games/189705151.html",
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1871)"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-465: Not removed. Printed in the Celtic XI of the 15 May 1897 friendly; the page has Aston Villa to Celtic in 1897 without a month, so May 1897 is consistent. (He stays also on Aston Villa 1896-97, which the page does not contradict.)"
+  },
+  {
+    "keep": "hugh-goldie-1865-3",
+    "drop": "hugh-goldie-1865-3",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://londonhearts.com/scores/games/189705151.html",
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-465: Not removed. Printed in the Celtic XI of the 15 May 1897 friendly; the page has Everton 1895-97, Celtic 1897-99 (years only), consistent with a May 1897 arrival."
+  },
+  {
+    "keep": "john-divers-1865",
+    "drop": "john-divers-1865",
+    "mode": "remove-squad-entries-only",
+    "confidence": "rejected",
+    "sources": [
+      "https://londonhearts.com/scores/games/189609051.html",
+      "https://londonhearts.com/scores/games/189610241.html",
+      "https://en.wikipedia.org/wiki/John_Divers_(footballer,_born_1874)"
+    ],
+    "squads": [
+      {
+        "season": "1896-97",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-465: Not removed, conflict unresolved. London Hearts prints John Divers in the Celtic XIs of 5 Sep and 24 Oct 1896; the Wikipedia infobox says Hibernian 1893-97, Celtic 1897-98 (no months). Two contemporaneous printed XIs against a year-only infobox: the page does not decide. The same infobox also contradicts the staged Celtic 1893-95 entries and the 1895 cap for Celtic."
   }
 ]
