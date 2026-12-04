@@ -1,0 +1,195 @@
+[
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. fred-wheldon-1869: 4 June 1896",
+    "moves": [
+      {
+        "person": "fred-wheldon-1869",
+        "from": "small-heath",
+        "to": "aston-villa",
+        "date": "1896-06",
+        "source": "https://en.wikipedia.org/wiki/Fred_Wheldon"
+      }
+    ]
+  },
+  {
+    "club": "newton-heath",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. caesar-jenkyns-1866: summer of 1896; no month printed | billy-draycott-1865: staged man carries the 1865 placeholder, Wikipedia gives born 1869 | harry-stafford-1869: infobox 1890-96 Crewe, 1896-1903 Newton Heath",
+    "moves": [
+      {
+        "person": "caesar-jenkyns-1866",
+        "from": "royal-arsenal",
+        "to": "newton-heath",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns"
+      },
+      {
+        "person": "billy-draycott-1865",
+        "from": "burton-wanderers",
+        "to": "newton-heath",
+        "date": "1896-05",
+        "source": "https://en.wikipedia.org/wiki/Billy_Draycott"
+      },
+      {
+        "person": "harry-stafford-1869",
+        "from": "crewe-alexandra",
+        "to": "newton-heath",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Harry_Stafford"
+      }
+    ]
+  },
+  {
+    "club": "southampton",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. harry-haynes-1865: 1896 close season; no month | george-clawley-1865: summer of 1896; no month; staged man carries the 1865 placeholder, Wikipedia gives born 1875",
+    "moves": [
+      {
+        "person": "harry-haynes-1865",
+        "from": "small-heath",
+        "to": "southampton",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Harry_Haynes"
+      },
+      {
+        "person": "george-clawley-1865",
+        "from": "stoke",
+        "to": "southampton",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/George_Clawley"
+      }
+    ]
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. albert-flewitt-1865: infobox boundary (text: five months after August 1895; month not printed)",
+    "moves": [
+      {
+        "person": "albert-flewitt-1865",
+        "from": "everton",
+        "to": "west-bromwich-albion",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Albert_Flewitt"
+      },
+      {
+        "person": "alf-dean-1877",
+        "from": "walsall",
+        "to": "west-bromwich-albion",
+        "date": "1896-05",
+        "source": "https://en.wikipedia.org/wiki/Alf_Dean"
+      }
+    ]
+  },
+  {
+    "club": "blackburn-rovers",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. tom-nicol-1870: text: the following November (1896 implied); month-only not used",
+    "moves": [
+      {
+        "person": "tom-nicol-1870",
+        "from": "burnley",
+        "to": "blackburn-rovers",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Tom_Nicol"
+      }
+    ]
+  },
+  {
+    "club": "walsall",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. dickie-baugh-1864: text: in 1896",
+    "moves": [
+      {
+        "person": "dickie-baugh-1864",
+        "from": "wolverhampton-wanderers",
+        "to": "walsall",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Dickie_Baugh"
+      }
+    ]
+  },
+  {
+    "club": "notts-county",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. george-kinsey-1866: infobox boundary",
+    "moves": [
+      {
+        "person": "george-kinsey-1866",
+        "from": "derby-county",
+        "to": "notts-county",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/George_Kinsey"
+      }
+    ]
+  },
+  {
+    "club": "ardwick",
+    "ground": "hyde-road",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. william-townley-1866: infobox boundary",
+    "moves": [
+      {
+        "person": "william-townley-1866",
+        "from": "darwen",
+        "to": "ardwick",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/William_Townley"
+      }
+    ]
+  },
+  {
+    "club": "tottenham-hotspur",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. charles-ambler-1868: summer of 1896; no month",
+    "moves": [
+      {
+        "person": "charles-ambler-1868",
+        "from": "royal-arsenal",
+        "to": "tottenham-hotspur",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Charles_Ambler_(footballer)"
+      }
+    ]
+  },
+  {
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. gardner-hannah-1871: infobox boundary",
+    "moves": [
+      {
+        "person": "gardner-hannah-1871",
+        "from": "blackburn-rovers",
+        "to": "lincoln-city",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Gardner_Hannah"
+      }
+    ]
+  },
+  {
+    "club": "liverpool",
+    "ground": "anfield",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: infobox boundary (loan to Liverpool 1895 not a move); staged man carries the 1865 placeholder, Wikipedia gives born 1875",
+    "moves": [
+      {
+        "person": "bobby-neil-1865",
+        "from": "hibernian",
+        "to": "liverpool",
+        "date": "1896",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Neil"
+      }
+    ]
+  }
+]

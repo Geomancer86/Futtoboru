@@ -1,0 +1,122 @@
+[
+  {
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-jamieson-1865: infobox boundary only",
+    "moves": [
+      {
+        "person": "jimmy-jamieson-1865",
+        "from": "everton",
+        "to": "sheffield-wednesday",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Jamieson"
+      }
+    ]
+  },
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-southworth-1866: infobox boundary only",
+    "moves": [
+      {
+        "person": "jack-southworth-1866",
+        "from": "blackburn-rovers",
+        "to": "everton",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jack_Southworth"
+      }
+    ]
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. harry-haynes-1865: text: February 1893 (season 1892-93); staged man carries the 1865 placeholder, Wikipedia gives born 1873",
+    "moves": [
+      {
+        "person": "harry-haynes-1865",
+        "from": "walsall",
+        "to": "wolverhampton-wanderers",
+        "date": "1893-02",
+        "source": "https://en.wikipedia.org/wiki/Harry_Haynes"
+      }
+    ]
+  },
+  {
+    "club": "sunderland",
+    "ground": "newcastle-road",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "peter-meehan-1865",
+        "from": "hibernian",
+        "to": "sunderland",
+        "date": "1893-06",
+        "source": "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+      }
+    ]
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-reynolds-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1869",
+    "moves": [
+      {
+        "person": "jack-reynolds-1865",
+        "from": "west-bromwich-albion",
+        "to": "aston-villa",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+      }
+    ]
+  },
+  {
+    "club": "burton-swifts",
+    "ground": null,
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. alexander-rowan-1865: infobox boundary; staged man carries the 1865 placeholder, Wikipedia gives born 1867",
+    "moves": [
+      {
+        "person": "alexander-rowan-1865",
+        "from": "sheffield-wednesday",
+        "to": "burton-swifts",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Alexander_Rowan"
+      }
+    ]
+  },
+  {
+    "club": "liverpool",
+    "ground": "anfield",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. ",
+    "moves": [
+      {
+        "person": "harry-bradshaw-1873",
+        "from": "northwich-victoria",
+        "to": "liverpool",
+        "date": "1893-10",
+        "source": "https://en.wikipedia.org/wiki/Harry_Bradshaw_(footballer,_born_1873)"
+      }
+    ]
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [],
+    "notes": "R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. peter-dowds-1871: infobox boundary",
+    "moves": [
+      {
+        "person": "peter-dowds-1871",
+        "from": "aston-villa",
+        "to": "stoke",
+        "date": "1893",
+        "source": "https://en.wikipedia.org/wiki/Peter_Dowds"
+      }
+    ]
+  }
+]
