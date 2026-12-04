@@ -21,9 +21,11 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.schedule.FixtureTags;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.Postponements;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.FixtureTagBadge;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -177,13 +179,22 @@ final class MonthView {
     /** a strip in the entry's colour and its short text ("H Bury", "A Wolves 2-1", "Training week away") */
     private static VisTable entryLine(CalendarData.Entry entry, Consumer<Match> onMatch) {
         VisTable line = new VisTable();
-        line.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+        line.left();
+        VisTable top = new VisTable();
+        top.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
         VisLabel label = new VisLabel(shortText(entry), UiTheme.style("label.small"));
         label.setWrap(true);
         label.setAlignment(Align.left);
         label.setColor(lineColor(entry));
-        line.add(label).growX().minWidth(UiTheme.space("none"));
+        top.add(label).growX().minWidth(UiTheme.space("none"));
+        line.add(top).growX().minWidth(UiTheme.space("none")).row();
+        // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, indented past the colour strip
+        List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
+        if (!tags.isEmpty()) {
+            line.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none"))
+                    .padLeft(UiTheme.size("calendar.strip.w") + UiTheme.space("xs"));
+        }
         UiTooltips.tipText(line, longText(entry));
         if (entry.match() != null && onMatch != null) {
             line.setTouchable(Touchable.enabled);
@@ -214,10 +225,8 @@ final class MonthView {
         case REPLY_DUE:
             return FriendlyArranger.fill(text("calendar_deadline_reply"), entry.opponent() != null ? entry.opponent() : "");
         default:
+            // SCHED-TAGS: the derby/cup mark is a themed badge now (FixtureTagBadge), not inline text here
             String line = FriendlyArranger.fill(text("calendar_chip"), side(entry), opponent(entry));
-            if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(entry.match())) {
-                line += " " + text("calendar_derby_mark");
-            }
             return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
                     : line;
         }
@@ -380,6 +389,11 @@ final class MonthView {
             who.setEllipsis(true);
             who.setColor(lineColor(entry));
             lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+            // SCHED-TAGS: the big-match marks (Derby, Cup) on the upcoming-fixtures card
+            List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
+            if (!tags.isEmpty()) {
+                lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
+            }
             String where = neutralGround(entry.match(), save);
             VisLabel state = new VisLabel(where != null ? where : stateText(entry.match()),
                     UiTheme.style("label.small"));
