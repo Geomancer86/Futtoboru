@@ -1,6 +1,7 @@
 """R-410: `--pack-ready` for 1893-94..1897-98 (members from season.json, reference tables checked in code)."""
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -1036,3 +1037,244 @@ def test_r568_scottish_cup_rows_are_sane():
             assert r["home_id"] != r["away_id"]
             if r["date"]:
                 assert f"{y2}-01-01" <= r["date"] <= f"{y2}-04-30", r
+
+
+# ---- R-569 ----
+# Irish League 1919-20 to 1924-25 and the Free State League of Ireland 1921-22 to 1924-25 (Wikipedia grids, undated).
+# Printed table: "club W D L GF GA", in table order.
+IRISH_TABLES_R569 = {
+    "1919-20": "belfast-celtic 10 3 1 27 6;distillery 7 6 1 26 9;glentoran 8 3 3 29 10;shelbourne 3 7 4 16 21;linfield 4 4 6 8 11;"
+               "glenavon 3 4 7 21 28;cliftonville 2 5 7 11 22;bohemians 2 2 10 7 38",
+    "1920-21": "glentoran 7 0 1 20 6;glenavon 5 2 1 14 8;linfield 3 3 2 8 6;cliftonville 1 1 6 5 15;distillery 1 0 7 7 19",
+    "1921-22": "linfield 7 3 0 18 6;glentoran 5 3 2 14 7;distillery 5 1 4 18 17;glenavon 3 2 5 11 14;queens-island 3 2 5 9 16;cliftonville 1 1 8 3 13",
+    "1922-23": "linfield 7 2 1 20 5;queens-island 5 2 3 17 21;glentoran 4 3 3 14 9;distillery 4 2 4 12 13;cliftonville 2 2 6 11 19;glenavon 2 1 7 12 19",
+    "1923-24": "queens-island 12 4 2 48 18;distillery 7 6 5 32 30;linfield 8 4 6 31 27;glenavon 5 10 3 27 30;glentoran 9 1 8 32 23;"
+               "cliftonville 6 6 6 24 24;barn 6 4 8 23 29;larne 6 4 8 33 44;ards 5 4 9 19 30;newry-town 2 5 11 25 39",
+    "1924-25": "glentoran 17 3 2 53 18;queens-island 13 6 3 48 23;belfast-celtic 11 5 6 36 31;portadown 10 5 7 42 35;glenavon 11 2 9 45 36;"
+               "linfield 10 2 10 34 31;ards 8 2 12 39 41;larne 7 4 11 30 47;barn 6 4 12 29 40;cliftonville 6 4 12 21 32;"
+               "distillery 6 4 12 31 40;newry-town 5 3 14 33 67",
+}
+# grid-derived W D L GF GA where the page's grid and its own table disagree (the table is kept in the staged event)
+IRISH_GRID_BREAKS_R569 = {"1920-21": {"linfield": [2, 4, 2, 8, 7], "distillery": [1, 1, 6, 8, 19]}}
+
+FAI_TABLES_R569 = {
+    "1921-22": "st-jamess-gate 11 1 2 31 8;bohemians 10 1 3 35 13;shelbourne 8 2 4 31 21;olympia 5 4 5 20 21;jacobs 4 4 6 23 27;"
+               "frankfort 3 5 6 22 32;dublin-united 5 0 9 25 39;ymca-dublin 0 3 11 17 43",
+    "1922-23": "shamrock-rovers 18 3 1 77 19;shelbourne 15 4 3 72 14;bohemians 14 4 4 72 23;shelbourne-united 12 3 7 43 37;"
+               "st-jamess-gate 11 3 8 49 35;athlone-town 11 3 8 46 33;jacobs 6 8 8 38 34;pioneers 8 3 11 38 65;"
+               "midland-athletic 7 2 13 30 68;dublin-united 4 3 15 30 70;olympia 2 7 13 13 57;rathmines-athletic 2 1 19 21 74",
+    "1923-24": "bohemians 16 0 2 56 20;shelbourne 13 2 3 55 21;jacobs 11 2 5 36 21;athlone-town 8 5 5 34 24;st-jamess-gate 9 2 7 38 27;"
+               "shelbourne-united 8 3 7 30 31;shamrock-rovers 7 3 8 35 32;brooklyn 4 2 12 23 37;pioneers 2 1 15 15 60;midland-athletic 2 0 16 13 62",
+    "1924-25": "shamrock-rovers 13 5 0 67 12;bohemians 11 6 1 40 11;shelbourne 12 3 3 55 20;fordsons 10 1 7 35 32;jacobs 8 1 9 36 35;"
+               "st-jamess-gate 5 7 6 30 36;athlone-town 5 4 9 15 32;brooklyn 4 3 11 24 57;bray-unknowns 3 3 12 21 44;pioneers 2 1 15 21 65",
+}
+FAI_GRID_BREAKS_R569 = {"1921-22": {"st-jamess-gate": [10, 1, 3, 29, 10], "dublin-united": [6, 0, 8, 27, 37]}}
+# awarded scoreless results (goals empty in the CSV): (season, home, away) -> "D" draw, "H"/"A" win to that side
+FAI_AWARDS_R569 = {
+    ("1922-23", "olympia", "athlone-town"): "D",
+    ("1922-23", "rathmines-athletic", "dublin-united"): "A",
+    ("1924-25", "athlone-town", "bohemians"): "A",
+    ("1924-25", "bohemians", "athlone-town"): "H",
+}
+
+
+def _grid_table_r569(season, rows, awards):
+    calc = {k: v[:] for k, v in pack_ready.table_from_results(rows).items()}
+    for r in rows:
+        if r["home_goals"] == "":
+            res = awards[(season, r["home_id"], r["away_id"])]
+            for club, outcome in ((r["home_id"], res), (r["away_id"], {"D": "D", "H": "A", "A": "H"}[res])):
+                x = calc.setdefault(club, [0] * 7)
+                x[0] += 1
+                if outcome == "D":
+                    x[2] += 1
+                    x[6] += 1
+                elif outcome == "H":
+                    x[1] += 1
+                    x[6] += 2
+                else:
+                    x[3] += 1
+    return calc
+
+
+def _check_league_r569(prefix, season, tables, breaks, awards):
+    results = _rows(DATA / f"{prefix}_{season}.csv")
+    n = len(tables[season].split(";"))
+    assert len(results) == n * (n - 1)
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    assert all(r["home_id"] != r["away_id"] for r in results)
+    calc = _grid_table_r569(season, results, awards)
+    assert set(calc) == {item.split()[0] for item in tables[season].split(";")}
+    for item in tables[season].split(";"):
+        club, w, d, lo, gf, ga = item.split()
+        printed = [int(w), int(d), int(lo), int(gf), int(ga)]
+        assert calc[club][0] == 2 * (n - 1), club
+        if club in breaks.get(season, {}):
+            assert calc[club][1:6] == breaks[season][club], club
+            assert calc[club][1:6] != printed
+        else:
+            assert calc[club][1:6] == printed, club
+    assert sum(x[4] for x in calc.values()) == sum(x[5] for x in calc.values())
+
+
+@pytest.mark.parametrize("season", list(IRISH_TABLES_R569))
+def test_r569_irish_league_grid_reproduces_the_printed_table(season):
+    """R-569: Irish League 1919-20..1924-25: every club's W D L GF GA from the grid equals the Wikipedia table, bar the pinned 1920-21 break."""
+    _check_league_r569("irish_results", season, IRISH_TABLES_R569, IRISH_GRID_BREAKS_R569, {})
+
+
+def test_r569_irish_league_points():
+    """R-569: 1919-20 Belfast Celtic 23, 1923-24 Queen's Island 28 on the grid (26 printed: 2 deducted, reason not given), 1924-25 Glentoran 37, 1920-21 Linfield 8 on the grid (9 printed)."""
+    pts = {}
+    for season in ("1919-20", "1920-21", "1923-24", "1924-25"):
+        t = pack_ready.table_from_results(_rows(DATA / f"irish_results_{season}.csv"))
+        pts[season] = {c: v[6] for c, v in t.items()}
+    assert pts["1919-20"]["belfast-celtic"] == 23 and pts["1924-25"]["glentoran"] == 37
+    assert pts["1923-24"]["queens-island"] == 28
+    assert pts["1923-24"]["distillery"] == pts["1923-24"]["linfield"] == pts["1923-24"]["glenavon"] == 20
+    assert pts["1920-21"]["linfield"] == 8 and pts["1920-21"]["distillery"] == 3
+    r = next(x for x in _rows(DATA / "irish_results_1920-21.csv") if x["home_id"] == "linfield" and x["away_id"] == "distillery")
+    assert (r["home_goals"], r["away_goals"]) == ("1", "1") and "kept as printed" in r["source"]
+
+
+@pytest.mark.parametrize("season", list(FAI_TABLES_R569))
+def test_r569_league_of_ireland_grid_reproduces_the_printed_table(season):
+    """R-569: League of Ireland 1921-22..1924-25: grid = printed table, bar the pinned 1921-22 Dublin United v St James's Gate cell; awarded results applied."""
+    _check_league_r569("fai_results", season, FAI_TABLES_R569, FAI_GRID_BREAKS_R569, FAI_AWARDS_R569)
+
+
+def test_r569_league_of_ireland_awarded_rows_have_no_goals_and_a_note():
+    for season, home, away in FAI_AWARDS_R569:
+        r = next(x for x in _rows(DATA / f"fai_results_{season}.csv") if x["home_id"] == home and x["away_id"] == away)
+        assert r["home_goals"] == "" and r["away_goals"] == "" and "awarded" in r["source"]
+    rows = _rows(DATA / "fai_results_1921-22.csv")
+    r = next(x for x in rows if x["home_id"] == "dublin-united" and x["away_id"] == "st-jamess-gate")
+    assert (r["home_goals"], r["away_goals"]) == ("2", "0") and "kept as printed" in r["source"]
+    assert all(x["home_goals"] != "" for x in rows)
+
+
+def _fk(a, b):
+    return frozenset((a, b))
+
+
+def _check_cup_r569(prefix, season, winner, sf_clubs, n, advanced, breaks=()):
+    """Group rows by round and tie; the last row of a tie decides it (abandoned rows ending in 'a' are skipped); `advanced` names
+    the club that went through when the row has no goals or the goals do not decide it."""
+    rows = _rows(DATA / f"{prefix}_{season}.csv")
+    assert len(rows) == n
+    by = {}
+    for r in rows:
+        base = re.sub(r"(r\d*|a)$", "", r["round"])
+        by.setdefault(base, {}).setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+    won = {}
+    for base, ties in by.items():
+        w = set()
+        for key, t in ties.items():
+            last = [x for x in t if not x["round"].endswith("a")][-1]
+            if (base, key) in advanced:
+                w.add(advanced[(base, key)])
+                continue
+            assert last["home_goals"] != "", (season, base, sorted(key))
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            assert hg != ag, (season, base, sorted(key))
+            w.add(last["home_id"] if hg > ag else last["away_id"])
+        won[base] = w
+    present = [b for b in ["R1", "R2", "R3", "QF", "SF", "F"] if b in by]
+    for i, a in enumerate(present[:-1]):
+        nxt = set().union(*[c for b in present[i + 1:] for c in by[b]])  # a bye puts a winner into a later round
+        assert won[a] - set(breaks) <= nxt, (season, a, won[a] - nxt)
+    if sf_clubs:
+        assert set().union(*by["SF"]) == sf_clubs
+    if winner:
+        assert won["F"] == {winner}
+    assert all(r["date"] for r in rows if r["round"] in ("F", "Fr"))
+    return rows, by
+
+
+def test_r569_irish_cup_1919_20_ends_with_the_expulsion_and_has_no_final():
+    rows = _rows(DATA / "irishcup_1919-20.csv")
+    assert len(rows) == 11 and not [r for r in rows if r["round"] in ("F", "Fr")]
+    r = rows[-1]
+    assert (r["round"], r["home_id"], r["away_id"], r["home_goals"], r["away_goals"]) == ("SFr", "belfast-celtic", "glentoran", "0", "0")
+    assert "expelled" in r["source"] and "Shelbourne declared winners" in r["source"]
+    sf = {frozenset((x["home_id"], x["away_id"])): x for x in rows if x["round"] == "SF"}
+    assert set().union(*sf) == {"belfast-celtic", "glentoran", "shelbourne", "glenavon"}
+    x = sf[_fk("shelbourne", "glenavon")]
+    assert (x["home_goals"], x["away_goals"]) == ("3", "0")
+    qf = [x for x in rows if x["round"].startswith("QF")]
+    assert {x["home_id"] for x in qf} | {x["away_id"] for x in qf} == {"bohemians", "belfast-celtic", "glentoran", "cliftonville"}
+
+
+def test_r569_irish_cup_1920_21_final_and_the_refused_replay():
+    rows, by = _check_cup_r569("irishcup", "1920-21", "glentoran", {"glentoran", "brantwood", "glenavon", "shelbourne"}, 14,
+                               {("SF", _fk("glenavon", "shelbourne")): "glenavon"}, breaks=("bohemians",))
+    fin = [r for r in rows if r["round"] == "F"][0]
+    assert (fin["date"], fin["home_id"], fin["away_id"], fin["home_goals"], fin["away_goals"], fin["attendance"]) == \
+        ("1921-03-26", "glentoran", "glenavon", "2", "0", "")
+    sfr = [r for r in rows if r["round"] == "SFr"][0]
+    assert sfr["date"] == "1921-03-17" and sfr["home_goals"] == "" and "refused" in sfr["source"]
+    # the page's replay row names Bohemians the winner, but its quarter-finals list Shelbourne (raw wikitext re-read, kept as printed)
+    r1r = [r for r in rows if r["round"] == "R1r"][0]
+    assert (r1r["home_id"], r1r["away_id"], r1r["home_goals"], r1r["away_goals"]) == ("shelbourne", "bohemians", "0", "1")
+    assert "shelbourne" in {c for k in by["QF"] for c in k} and "bohemians" not in {c for k in by["QF"] for c in k}
+
+
+IRISH_CUP_R569 = {  # season: (winner, semi-finalists, rows, advancing club where the goals do not decide the tie)
+    "1921-22": ("linfield", {"glenavon", "linfield-rangers", "linfield", "queens-island"}, 9, {}),
+    "1922-23": ("linfield", {"glentoran", "glenavon", "linfield", "distillery"}, 11, {("QF", _fk("dunmurry", "distillery")): "distillery"}),
+    "1923-24": ("queens-island", {"crusaders-fc", "queens-island", "willowfield", "larne"}, 16, {}),
+    "1924-25": ("distillery", {"distillery", "glenavon", "glentoran", "crusaders-fc"}, 19, {}),
+}
+
+
+@pytest.mark.parametrize("season", list(IRISH_CUP_R569))
+def test_r569_irish_cup_progression(season):
+    """R-569: the winner of each tie plays the next round (byes aside); finals dated, crowds as in the staged final events."""
+    winner, sf, n, adv = IRISH_CUP_R569[season]
+    rows, _ = _check_cup_r569("irishcup", season, winner, sf, n, adv)
+    fin = [r for r in rows if r["round"] == "F"]
+    assert len(fin) == 1
+    assert (fin[0]["date"], fin[0]["attendance"]) == {
+        "1921-22": ("1922-03-25", "5000"), "1922-23": ("1923-03-31", ""),
+        "1923-24": ("1924-03-29", "10000"), "1924-25": ("1925-03-21", "20000")}[season]
+
+
+FAI_CUP_R569 = {
+    "1921-22": ("st-jamess-gate", {"st-jamess-gate", "shelbourne", "shamrock-rovers", "bohemians"}, 13, {}),
+    "1922-23": ("alton-united", {"alton-united", "fordsons", "shelbourne", "jacobs"}, 19, {("R1", _fk("fordsons", "rathmines-athletic")): "fordsons"}),
+    "1923-24": ("athlone-town", {"bohemians", "athlone-town", "fordsons", "st-jamess-gate"}, 13, {}),
+    "1924-25": ("shamrock-rovers", {"shelbourne", "athlone-town", "shamrock-rovers", "bray-unknowns"}, 12, {}),
+}
+
+
+@pytest.mark.parametrize("season", list(FAI_CUP_R569))
+def test_r569_fai_cup_progression_dates_and_crowds(season):
+    """R-569: FAI Cup 1921-22..1924-25: each tie winner plays the next round (byes aside), every row dated, final crowds as in the staged events."""
+    winner, sf, n, adv = FAI_CUP_R569[season]
+    rows, _ = _check_cup_r569("faicup", season, winner, sf, n, adv)
+    assert all(r["date"] for r in rows)
+    crowds = {r["round"]: r["attendance"] for r in rows if r["round"] in ("F", "Fr")}
+    assert crowds == {"1921-22": {"F": "", "Fr": "10000"}, "1922-23": {"F": "14000"}, "1923-24": {"F": "18000"}, "1924-25": {"F": "23000"}}[season]
+    assert {r["date"] for r in rows if r["round"] in ("F", "Fr")} <= {"1922-03-17", "1922-04-08", "1923-03-17", "1924-03-17", "1925-03-17"}
+
+
+def test_r569_fai_cup_first_cup_facts():
+    """R-569: first FAI Cup: 14 Jan 1922 first ties, eleven entrants; the abandoned Alton tie of 1923 refixed; one W.O. row in 1922-23."""
+    rows = _rows(DATA / "faicup_1921-22.csv")
+    assert min(r["date"] for r in rows) == "1922-01-14"
+    assert len({r["home_id"] for r in rows} | {r["away_id"] for r in rows}) == 11
+    rows = _rows(DATA / "faicup_1922-23.csv")
+    ab = [r for r in rows if r["round"] == "R1a"]
+    assert len(ab) == 1 and "abandoned" in ab[0]["source"] and (ab[0]["home_goals"], ab[0]["away_goals"]) == ("4", "0")
+    wo = [r for r in rows if r["home_goals"] == ""]
+    assert len(wo) == 1 and wo[0]["home_id"] == "fordsons" and wo[0]["away_id"] == "rathmines-athletic"
+    assert len({r["home_id"] for r in rows} | {r["away_id"] for r in rows}) == 16
+
+
+def test_r569_irish_free_state_competitions_are_staged():
+    root = Path(__file__).resolve().parents[2] / "docs" / "data" / "staging"
+    found = set()
+    for p in (root / "competitions.json", root / "incoming" / "R-569" / "competitions.json"):
+        if p.exists():
+            found |= {c["id"] for c in json.loads(p.read_text(encoding="utf-8"))}
+    assert {"league-of-ireland", "fai-cup"} <= found

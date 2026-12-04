@@ -1,0 +1,12 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-united,glenavon,0,1,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+R1,,cliftonville,dunmurry-recreation,1,0,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+R1,,distillery,glentoran,0,2,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+R1,,linfield,belfast-celtic,0,1,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+R1,,shelbourne,st-jamess-gate,1,0,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup; Bohemians drew a bye
+QF,,bohemians,belfast-celtic,0,2,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+QF,,glentoran,cliftonville,0,0,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup; Glenavon and Shelbourne drew byes
+QFr,,cliftonville,glentoran,0,2,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+SF,,belfast-celtic,glentoran,1,1,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+SF,,shelbourne,glenavon,3,0,,,https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup
+SFr,,belfast-celtic,glentoran,0,0,,"Solitude, Belfast","https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup; printed 0-0 with a footnote marker; crowd trouble stopped the replay, both clubs expelled, Shelbourne declared winners; no final played; day not printed (event press-1920-irish-cup-belfast-celtic-glentoran-expelled is month level)"

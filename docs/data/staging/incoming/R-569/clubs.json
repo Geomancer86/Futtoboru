@@ -1,0 +1,79 @@
+[
+  {
+    "id": "brantwood",
+    "name": "Brantwood",
+    "country": "ireland",
+    "origin": "other",
+    "founded": 1901,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brantwood_F.C.",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Irish_Cup"
+    ],
+    "notes": "R-569: Belfast; Wikipedia gives founded 1901, Intermediate League champions 1920-21 (Steel & Sons Cup the same season), Dunmore Park 1920-30. Irish Cup 1920-21 (beat Queen's Island 2-1 in round one, bye in the quarter-finals, lost the semi-final 3-4 to Glentoran) and 1922-23 (quarter-final v Glentoran, a goalless draw and two 2-2 replays before Glentoran won the third replay 4-1). The club page does not mention these Cup ties; the cup pages link it."
+  },
+  {
+    "id": "forth-river",
+    "name": "Forth River",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Irish_Cup"
+    ],
+    "notes": "R-569: Forth River, as printed on the Irish Cup pages (1920-21: beat Distillery 1-0 in round one, lost the quarter-final 1-2 to Glentoran; 1921-22 quarter-final lost 1-3 to Linfield Rangers). Placeholder: the club page returned 404; name as printed, no town or year stated. confidence placeholder."
+  },
+  {
+    "id": "dunmurry-recreation",
+    "name": "Dunmurry Recreation",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup"
+    ],
+    "notes": "R-569: Dunmurry Recreation, as printed on the 1919-20 Irish Cup page (lost the first round 0-1 to Cliftonville). Placeholder: no club page read; name as printed, no town or year stated. Not merged with `dunmurry` (the 1922-23 page prints 'Dunmurry'). confidence placeholder."
+  },
+  {
+    "id": "dunmurry",
+    "name": "Dunmurry",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Irish_Cup"
+    ],
+    "notes": "R-569: Dunmurry, as printed on the 1922-23 Irish Cup page (quarter-final v Distillery, 3-2 on the page, Distillery awarded the tie after a protest). Placeholder: no club page read; name as printed, no town or year stated; may be the same club as `dunmurry-recreation` but no page says so. confidence placeholder."
+  },
+  {
+    "id": "west-ham-belfast",
+    "name": "West Ham (Belfast)",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-569: 'West Ham (Belfast)', as printed on the 1921-22 FAI Cup page: the club from the Falls and District League of Belfast, drew 0-0 with Shelbourne in the first round and lost the replay 1-2 (21 January 1922). Placeholder: no club page read; name as printed. Not linked to any English West Ham record. confidence placeholder."
+  },
+  {
+    "id": "sligo-celtic",
+    "name": "Sligo Celtic",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_FAI_Cup"
+    ],
+    "notes": "R-569: Sligo Celtic, as printed on the 1922-23 FAI Cup page (first round v Dublin United: 3-3, 0-0, then 1-3 in the second replay). Placeholder: no club page read; name as printed, no year stated. Not linked to Sligo Rovers (founded 1928). confidence placeholder."
+  },
+  {
+    "id": "clifton-fai",
+    "name": "Clifton",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup"
+    ],
+    "notes": "R-569: 'Clifton', as printed on the 1923-24 FAI Cup page (first round, lost 0-2 to Shelbourne United, dated 3 February 1924). Placeholder: no club page read; town not stated, so it is not linked to `clifton-association` (Bristol). confidence placeholder."
+  },
+  {
+    "id": "cork-bohemians",
+    "name": "Cork Bohemians",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_FAI_Cup"
+    ],
+    "notes": "R-569: Cork Bohemians, as printed on the 1924-25 FAI Cup page (first round, lost 3-5 to Athlone Town on 10 January 1925). Placeholder: no club page read; name as printed (Cork from the name only). confidence placeholder."
+  }
+]
