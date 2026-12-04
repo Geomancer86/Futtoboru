@@ -780,7 +780,29 @@ public class TeamSheetEditor extends VisTable {
         return box;
     }
 
-    /** Every squad man, by line and position, then name; "-" for an empty place. */
+    /** the attribute scale's four cuts between the five words ({@code perceive_band_1..5}) */
+    private static final double[] FIT_CUTS = { 7, 11, 15, 19 };
+    private static final String[] FIT_WORDS = { "perceive_band_1", "perceive_band_2", "perceive_band_3",
+            "perceive_band_4", "perceive_band_5" };
+
+    /** Playtest bug 7: how well a man suits a place, as a rating (exact stars: the club's own man) */
+    static PerceptionStars.Rating slotStars(Player p, Position place) {
+        return PerceptionStars.exact((float) TeamRatings.inSlot(p, place));
+    }
+
+    /** Playtest bug 7: "Tom Smith (CF) - good (4 stars)" for the place; "- Injured" last for a man who cannot play */
+    static String slotChoiceLabel(Player p, Position place) {
+        String pos = p.getPosition() != null
+                ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
+        if (!TeamSheets.isAvailable(p)) {
+            return name(p) + pos + " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
+        }
+        String word = LanguageModLoader.getValue(
+                FIT_WORDS[PerceptionStars.band(TeamRatings.inSlot(p, place), FIT_CUTS) - 1]);
+        return name(p) + pos + " - " + PerceptionStars.withText(word, slotStars(p, place));
+    }
+
+    /** Every squad man, best for the place first, then by name; "-" for an empty place. */
     private VisSelectBox<Choice> manBox(int slot, Map<Long, Player> squad) {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
         // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
@@ -788,18 +810,17 @@ public class TeamSheetEditor extends VisTable {
         if (current != null && !men.contains(current)) {
             men.add(current);
         }
-        men.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+        // playtest bug 7: best for THIS place first (men who cannot play last), each with his word and stars here
+        Position place = sheet.position(slot);
+        men.sort(Comparator.comparing((Player p) -> !TeamSheets.isAvailable(p))
+                .thenComparing(Comparator.comparingDouble((Player p) -> -TeamRatings.inSlot(p, place)))
+                .thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         Array<Choice> items = new Array<>();
         Choice none = new Choice(null, "-");
         items.add(none);
         Choice selected = none;
         for (Player p : men) {
-            String pos = p.getPosition() != null
-                    ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
-            String out = TeamSheets.isAvailable(p) ? ""
-                    : " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
-            Choice c = new Choice(p.getId(), name(p) + pos + out);
+            Choice c = new Choice(p.getId(), slotChoiceLabel(p, place));
             items.add(c);
             if (p.getId().equals(sheet.getPlayerId(slot))) {
                 selected = c;

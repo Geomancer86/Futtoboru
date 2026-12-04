@@ -199,6 +199,7 @@ public class SecondElevenCard extends VisTable {
             cell.add(new WrapLabel(needWord(m.score()))).left().row();
             cell.add(PerceptionCard.stars(needStars(m.score()))).left();
             needs.add(cell).left();
+            needs.add(pickHimButton(m.player())).left();
             needs.row();
         }
         if (list.isEmpty()) {
@@ -232,6 +233,30 @@ public class SecondElevenCard extends VisTable {
                 opponentName(last)) : LanguageModLoader.getValue("second_xi_no_result"));
         lastLine.setColor(UiTheme.color("text.secondary"));
         add(lastLine).left().padTop(UiTheme.space("xs"));
+    }
+
+    /** Playtest bug 7: "Pick him next match" beside a man who wants minutes: into the first eleven at his position */
+    private VisTextButton pickHimButton(Player p) {
+        VisTextButton pick = new VisTextButton(LanguageModLoader.getValue("second_xi_pick_him"));
+        pick.setName("pickHim" + p.getId());
+        UiTooltips.tip(pick, "tip_second_xi_pick_him");
+        if (com.rndmodgames.futtoboru.engine.team.PickNext.slotFor(TeamSheets.peek(club), p,
+                TeamSheets.squadById(club)) < 0) {
+            pick.setDisabled(true);
+        }
+        pick.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (com.rndmodgames.futtoboru.engine.team.PickNext.pick(club, p) >= 0 && onChange != null) {
+                    if (com.badlogic.gdx.Gdx.app != null) {
+                        com.badlogic.gdx.Gdx.app.postRunnable(onChange);
+                    } else {
+                        onChange.run();
+                    }
+                }
+            }
+        });
+        return pick;
     }
 
     /** D46: a word over its stars */
@@ -313,16 +338,18 @@ public class SecondElevenCard extends VisTable {
                 men.add(p);
             }
         }
-        men.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheets::nameOf).thenComparing(Player::getId));
+        // playtest bug 7: best for this place first, each with his word and stars there
+        com.rndmodgames.futtoboru.data.Position place = chosen.position(slot);
+        men.sort(Comparator.comparing((Player p) -> !TeamSheets.isAvailable(p))
+                .thenComparing(Comparator.comparingDouble(
+                        (Player p) -> -com.rndmodgames.futtoboru.engine.team.TeamRatings.inSlot(p, place)))
+                .thenComparing(TeamSheets::nameOf).thenComparing(Player::getId));
         Array<TeamSheetEditor.Choice> items = new Array<>();
         TeamSheetEditor.Choice none = new TeamSheetEditor.Choice(null, "-");
         items.add(none);
         TeamSheetEditor.Choice selected = none;
         for (Player p : men) {
-            String pos = p.getPosition() != null
-                    ? " (" + LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())) + ")" : "";
-            TeamSheetEditor.Choice c = new TeamSheetEditor.Choice(p.getId(), TeamSheets.nameOf(p) + pos);
+            TeamSheetEditor.Choice c = new TeamSheetEditor.Choice(p.getId(), TeamSheetEditor.slotChoiceLabel(p, place));
             items.add(c);
             if (p.getId().equals(chosen.getPlayerId(slot))) {
                 selected = c;
