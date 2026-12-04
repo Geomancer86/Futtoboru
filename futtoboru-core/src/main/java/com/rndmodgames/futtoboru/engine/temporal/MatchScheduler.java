@@ -165,6 +165,9 @@ public class MatchScheduler {
             if (scheduled.getHomeClubId() == null || scheduled.getAwayClubId() == null) {
                 continue; // the opponent is not decided yet: no tickets until it is
             }
+            if (com.rndmodgames.futtoboru.engine.cup.CupRounds.undrawn(game.getCurrentGame(), scheduled)) {
+                continue; // FIX-CUPBOT: a bye placed by the first draw is paired again at its round's draw
+            }
             // U-08 / P2-12: only the home club sells tickets and books the gate, for friendlies, league and cup
             // matches alike: the visitors play at its ground. Before P2-12 the away club of a league or cup match
             // sold tickets too (against its own ground's capacity), so each gate was booked twice and the away club

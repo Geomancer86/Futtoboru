@@ -80,8 +80,10 @@ class CupEntrySeasonTests extends BaseTest {
         assertTrue(run.save.getGameDate().isAfter(LocalDateTime.of(1890, 1, 31, 0, 0)), "played into 1890");
         assertNotNull(next, "the 1889-90 FA Cup was opened");
         assertNull(next.getDataId(), "made by the game, not read from data (D17)");
-        assertNotEquals(new HashSet<>(run.cupEdition.getParticipantClubsIds()),
-                new HashSet<>(next.getParticipantClubsIds()), "not a copy of 1888-89's entrants");
+        // FIX-CUPBOT: 1888-89 already takes every League club (the data's 32 plus the three out of the real
+        // qualifying rounds), so in this small world the entrants may match; the exemptions must not be copied
+        assertNotEquals(new HashSet<>(run.cupEdition.getExemptClubsIds()),
+                new HashSet<>(next.getExemptClubsIds()), "not a copy of 1888-89's entry");
         // AI parity: every club of the world with an XI and a ground is in (League, Alliance and the rest alike)
         Set<Long> entrants = new HashSet<>(next.getParticipantClubsIds());
         int eligible = 0;

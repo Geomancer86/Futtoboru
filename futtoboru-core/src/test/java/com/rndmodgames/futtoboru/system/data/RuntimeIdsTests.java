@@ -142,7 +142,8 @@ class RuntimeIdsTests {
         assertEquals("fa-cup-1888-89", cupEdition.getDataId(), "the cup script should open the data edition");
         assertEquals(1, faCup.getEditions().size(), "no second 1888-89 edition");
         assertNotNull(cupEdition.getStartDate(), "the cup script should have opened the edition");
-        assertEquals(32, cupEdition.getParticipantClubsIds().size());
+        // FIX-CUPBOT: the data's 32 and the three League clubs it leaves out, in a qualifying round
+        assertEquals(35, cupEdition.getParticipantClubsIds().size());
         List<Match> bracket = new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(game.getIdAllocator())
                 .generateCompleteBracket(cupEdition.getParticipantClubsIds(), faCup.getId(), cupEdition.getId(),
                         game.getGameDate().plusWeeks(2), 2);
