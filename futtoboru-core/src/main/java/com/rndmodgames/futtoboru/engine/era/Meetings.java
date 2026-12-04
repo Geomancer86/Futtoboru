@@ -449,7 +449,7 @@ public final class Meetings {
             out.add(new Voter(m.id(), m.weight(), null));
         }
         if (out.isEmpty() && body.memberClubs() != null) {
-            for (Club club : memberClubs(game, body.memberClubs(), date)) {
+            for (Club club : memberClubs(game, body.memberClubs(), body.country(), date)) {
                 out.add(new Voter("club:" + club.getId(), 1, club));
             }
         }
@@ -461,7 +461,12 @@ public final class Meetings {
         return out;
     }
 
-    private static List<Club> memberClubs(SaveGame game, String prefix, LocalDate date) {
+    /** GBH-01: a body with a country only seats the clubs of that country (a club of no country has no seat). */
+    private static boolean inCountry(Club c, String country) {
+        return country == null || c.getCountry() != null && country.equals(c.getCountry().getDataId());
+    }
+
+    private static List<Club> memberClubs(SaveGame game, String prefix, String country, LocalDate date) {
         Set<Long> ids = new HashSet<>();
         boolean all = "*".equals(prefix);
         if (!all) {
@@ -484,7 +489,7 @@ public final class Meetings {
         List<Club> out = new ArrayList<>();
         Set<Long> seen = new HashSet<>();
         for (Club c : game.getAllClubs()) {
-            if (c != null && c.getId() != null && (all || ids.contains(c.getId())) && seen.add(c.getId())) {
+            if (c != null && c.getId() != null && (all || ids.contains(c.getId())) && inCountry(c, country) && seen.add(c.getId())) {
                 out.add(c);
             }
         }

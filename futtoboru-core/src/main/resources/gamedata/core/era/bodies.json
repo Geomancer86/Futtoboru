@@ -1,5 +1,5 @@
 {
-  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club in the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar.",
+  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar.",
   "bodies": [
     {
       "id": "ifab",
@@ -26,6 +26,7 @@
       "meets": "06-01",
       "from": "1863-10-26",
       "memberClubs": "*",
+      "country": "england",
       "seats": 40,
       "majority": 0.667,
       "confidence": "placeholder",
