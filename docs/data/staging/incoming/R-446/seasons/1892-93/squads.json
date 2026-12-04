@@ -1,0 +1,79 @@
+[
+  {
+    "club": "clarence",
+    "players": [
+      "jimmy-small-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "cliftonville",
+    "players": [
+      "john-clugston-1865",
+      "james-williamson-1869",
+      "robert-stewart-1868",
+      "alexander-crawford-1869",
+      "jimmy-small-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": [
+      {
+        "person": "jimmy-small-1865",
+        "from": "clarence",
+        "to": "cliftonville",
+        "date": "1893-04",
+        "source": "https://www.englandfootballonline.com/"
+      }
+    ]
+  },
+  {
+    "club": "distillery",
+    "ground": "grosvenor-park",
+    "players": [
+      "olphie-stanfield-1869"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "glentoran",
+    "players": [
+      "george-forbes-1868"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "linfield",
+    "ground": "ulsterville-avenue",
+    "players": [
+      "william-gordon-1871",
+      "robert-torrans-1865",
+      "nathaniel-mckeown-1868",
+      "sam-johnston-1866",
+      "samuel-torrans-1869",
+      "george-gaffikin-1868",
+      "jack-peden-1863",
+      "robert-milne-1870"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "bertrand-fyfe-st-mirren-1865",
+      "john-white-st-mirren-1865",
+      "alex-smith-st-mirren-1865",
+      "dan-mcphee-1865",
+      "john-fleming-1865",
+      "harry-hamilton-1865",
+      "william-paul-st-mirren-1865",
+      "robert-mcfarlane-1865-2"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1892-92/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "moves": []
+  }
+]
