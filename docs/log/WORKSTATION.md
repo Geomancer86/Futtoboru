@@ -1174,3 +1174,4 @@
 - 2026-12-04 · CLAIM · PACKS-CI · Jenkins job Futtoboru Packs (nightly pack gate + promotion dry run)
 - 2026-12-04 · READY · D61 cards for BOOK3PRO: RULE-WAGE, RULE-FEE, RULE-DIV, GRD-01, PLACE-01, RAT-E1 (BOARD section)
 - 2026-12-04 · DROP · FIX-RED2 (D61 PM session) · duplicate of the D60 PM session's FIX-RED2 claim (e1d93873a); my lane stopped before pushing, theirs owns the 3 reds- 2026-12-04 · MERGE · FIX-RED2 @ 0215861fb · 3 reds from TRAVEL-01 interplay (tests only): ContractsTests ignores one-off fare records, InjuryGameTests restores fatigue between runs, EcsSideFactorsTest marks journey made; settled 1888 golden unchanged Branch deleted (D49).
+- 2026-12-04 · MERGE · DISMISS-CHECK @ a4deb2eb6 · cause TRAVEL-01: AI friendlies booked away fares (~£300-700/club/season); friendlies exempt (guarantee covers fare): soak debt 11-15/35, dismissals 4/season (was 7-14); DismissalRateBotTest (slow, <=5) Branch deleted (D49).
