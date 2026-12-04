@@ -147,3 +147,9 @@ barrow 1, aberdare-athletic 1, durham-city 2, bradford-park-avenue 4, halifax-to
 - swansea-town: Leonard Thompson ~ several staged ['leonard-thompson-1901', 'leonard-thompson-swansea-town-1901'] at this club: not added
 - southampton: Alec Campbell ~ several staged ['alec-campbell-1865', 'alec-campbell-southampton-1865'] at this club: not added
 - southampton: Bill Henderson ~ several staged ['bill-henderson-1865', 'bill-henderson-southampton-1865'] at this club: not added
+
+## Fold (R-580, 2026-12-04)
+- `incoming/R-580/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 259 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 84 new, 0 identical, 0 differing, 2 squads unioned
+- No conflicts.

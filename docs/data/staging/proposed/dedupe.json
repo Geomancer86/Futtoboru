@@ -17103,5 +17103,16 @@
     ],
     "notes": "PM scan: same last name and same full birth date 1892-01-14 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "billy-watson-1890",
+    "drop": "billy-watson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4913446"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1890-09-11 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
