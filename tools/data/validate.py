@@ -232,7 +232,12 @@ SPECS = {
                     "reElectionUntil": ("int", False), "annualMeetingAfterDays": ("int", False),
                     "annualMeetingConfidence": ("enum:confidence", False),
                     # GD-PACK2: the level of the competition in the pyramid (1 = top); wins over the rule file
-                    "level": ("int", False)},
+                    "level": ("int", False),
+                    # MC-01 (D58): the country and the authority (authorities.json id) that run it
+                    "country": ("ref:country", False), "authority": ("str", False)},
+    "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
+                  "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
+                  "founded": ("datetime", True), "sources": ("strs", True)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              "notes": ("str", False),
@@ -516,7 +521,7 @@ SPECS = {
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),
-    "names.json": ("names", None), "competitions.json": ("competition", "competition"),
+    "names.json": ("names", None), "authorities.json": ("authority", None), "competitions.json": ("competition", "competition"),
     "clubs.json": ("club", "club"), "grounds.json": ("ground", "ground"), "people.json": ("person", "person"),
     "recruitment/rules.json": ("rule", "rule"), "recruitment/wages.json": ("wage", "wage"),
     "recruitment/origins.json": ("origin", "origin"), "recruitment/origin_clubs.json": ("origin_club", "origin-club"),
