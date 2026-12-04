@@ -1173,3 +1173,4 @@
 - 2026-12-04 · MERGE (research) · R-568 @ 66f13755 · Scottish 1919-22 (validate 0 errors, validate.py 0); branch deleted (D49). CLAIM R-569 Irish League + Free State 1919-25.
 - 2026-12-04 · MERGE (research) · R-566 @ fd525ea6 · Pack D wartime 1916-19 (validate 0 errors); branch deleted (D49). Next: fold held R-564, R-565.
 - 2026-12-04 · MERGE (research) · R-564 @ cc766c4c · Pack D 1919-21 (validate 0 errors, validate.py 0, pytest subset 144); branch deleted (D49).
+- 2026-12-04 · MERGE (research) · R-565 @ e35d52b7 · Pack D 1921-23 (validate 0 errors, validate.py 0, pytest subset 148); branch deleted (D49).

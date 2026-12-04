@@ -634164,5 +634164,28 @@
       "https://thecityground.com/re_election.php"
     ],
     "notes": "Leeds United, formed 17 October 1919 after Leeds City were disbanded, were elected to the Football League on 31 May 1920 (Wikipedia Leeds United page: \"On 31 May 1920, Leeds United were elected to the Football League\"). The 1919-20 League page says Lincoln City \"was not re-elected to Second Division and Leeds United was elected to replace it\" and that Cardiff City took the second available place; the City Ground list says Lincoln (21st, ninth election) was replaced by Cardiff City. The division is not stated on the Leeds United page; the 1920-21 results place Leeds United in the Second Division. Staged club leeds-united already carries the date in its notes; this is the news event."
+  },
+  {
+    "id": "fa-1921-ban-women-football-members-grounds",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1921-12-05",
+    "effective": "1921-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1921-ban-women-football-members-grounds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick,_Kerr_Ladies_F.C."
+    ],
+    "notes": "R-565: the Football Association banned women's football at its members' grounds on 5 December 1921 (Dick, Kerr Ladies page). The page quotes the resolution: football 'is quite unsuitable for females and should not be encouraged' and the clubs belonging to the Association are to 'refuse the use of their grounds for such matches'. Context printed on the same page: Dick, Kerr Ladies drew 53,000 to Goodison Park on Boxing Day 1920 (the page's result is not in its text). The page does not say 'League grounds'; it speaks of the grounds of FA member clubs."
   }
 ]
