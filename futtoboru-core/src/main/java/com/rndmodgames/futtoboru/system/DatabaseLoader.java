@@ -733,6 +733,7 @@ public class DatabaseLoader {
      * no club plays at (the neutral cup grounds) gets one built from grounds.json with its data number.
      */
     private void loadGrounds(GameData data) {
+        int startYear = startSeasonYear(data); // GRD-01: a ground's capacity is that of the save's start season
         for (Club club : clubs) {
             if (club.getStadium() != null && club.getStadium().getDataId() != null) {
                 groundsByDataId.putIfAbsent(club.getStadium().getDataId(), club.getStadium());
@@ -747,7 +748,7 @@ public class DatabaseLoader {
             stadium.setDataId(g.id());
             stadium.setName(g.str("name"));
             stadium.setBuiltYear(g.integer("opened"));
-            stadium.setCapacity(g.integer("capacity"));
+            stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
             stadium.setValue(g.decimal("value"));
             stadium.setDescription(g.str("description"));
             stadium.setUrlSource(g.first("sources"));
@@ -756,6 +757,13 @@ public class DatabaseLoader {
             stadium.setAnnualRent(g.decimal("annualRent"));
             groundsByDataId.put(g.id(), stadium);
         }
+    }
+
+    /** GRD-01: the start year of the start season (the year of its start date); 1888 when the pack names none */
+    private static int startSeasonYear(GameData data) {
+        DataRecord season = data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
+        return season == null ? 1888 : com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(
+                LocalDateTime.parse(season.str("start")).toLocalDate());
     }
 
     /** @return a ground by data id (aliases followed), or null (P2-14: a match's neutral venue) */
@@ -1023,7 +1031,7 @@ public class DatabaseLoader {
                 stadium.setDataId(g.id());
                 stadium.setName(g.str("name"));
                 stadium.setBuiltYear(g.integer("opened"));
-                stadium.setCapacity(g.integer("capacity"));
+                stadium.setCapacity(com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(g, startYear));
                 stadium.setValue(g.decimal("value"));
                 stadium.setDescription(g.str("description"));
                 stadium.setUrlSource(g.first("sources"));
