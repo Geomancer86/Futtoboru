@@ -1,0 +1,12 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,glentoran,3,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+R1,,bohemians,shelbourne,0,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+R1,,linfield,distillery,5,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+R1,,reginald,dublin-university,4,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+QF,,belfast-celtic,derry-celtic,1,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+QF,,cliftonville,reginald,6,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+SF,,cliftonville,linfield,2,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+SF,,shelbourne,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+SFr,,cliftonville,linfield,3,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup
+F,1907-03-23,cliftonville,shelbourne,0,0,12900,"Celtic Park, Belfast","https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup;season page prints no attendance, 12,900 from the staged final event"
+Fr,1907-04-20,cliftonville,shelbourne,1,0,10000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup;goal Beattie 85 (Cliftonville) not copied

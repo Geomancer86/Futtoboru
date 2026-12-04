@@ -1,0 +1,48 @@
+[
+  {
+    "id": "press-1914-scottish-league-table-division-one-1913-14",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-01",
+    "effective": "1914-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-scottish-league-table-division-one-1913-14",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Division_One"
+    ],
+    "notes": "R-546: Scottish League Division One 1913-14, twenty clubs, table as printed on the Wikipedia page (checked in code: all 20 rows W D L GF GA rebuilt from the 380-match results file; Pts = 2 per win + 1 per draw). Champions Celtic, six points ahead of Rangers; Heart of Midlothian and Morton level on 54 (Hearts third). 1 Celtic P38 W30 D5 L3 81-14 65 pts; 2 Rangers P38 W27 D5 L6 79-31 59 pts; 3 Heart of Midlothian P38 W23 D8 L7 70-29 54 pts; 4 Greenock Morton P38 W26 D2 L10 76-51 54 pts; 5 Falkirk P38 W20 D9 L9 69-51 49 pts; 6 Airdrieonians P38 W18 D12 L8 72-43 48 pts; 7 Dundee P38 W19 D5 L14 64-53 43 pts; 8 Third Lanark P38 W13 D10 L15 42-51 36 pts; 9 Clyde P38 W11 D11 L16 44-44 33 pts; 10 Ayr United P38 W13 D7 L18 56-72 33 pts; 11 Raith Rovers P38 W13 D6 L19 56-57 32 pts; 12 Kilmarnock P38 W11 D9 L18 48-68 31 pts; 13 Hibernian P38 W12 D6 L20 58-75 30 pts; 14 Aberdeen P38 W10 D10 L18 38-55 30 pts; 15 Partick Thistle P38 W10 D9 L19 37-51 29 pts; 16 Queen's Park P38 W10 D9 L19 52-84 29 pts; 17 Motherwell P38 W11 D6 L21 46-65 28 pts; 18 Hamilton Academical P38 W11 D6 L21 49-66 28 pts; 19 Dumbarton P38 W10 D7 L21 45-87 27 pts; 20 St Mirren P38 W8 D6 L24 38-73 22 pts. Division Two is not covered here (not read). Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1915-scottish-league-table-division-one-1914-15",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-04-27",
+    "effective": "1915-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-scottish-league-table-division-one-1914-15",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tabless/scot15.html"
+    ],
+    "notes": "R-546: Scottish League Division One 1914-15, twenty clubs, table as printed by RSSSF (checked in code: all 20 rows W D L GF GA rebuilt from the dated 380-match results file). Champions Celtic 65 pts, Heart of Midlothian 61, Rangers 50; the last match in the list is 27 April 1915 (Third Lanark 1-2 Hamilton Academical). RSSSF notes the Hearts squad enlisted on 5 August 1914 and that Hearts were unbeaten for 20 matches from 10 October 1914 until a 4-3 defeat by Rangers on 20 February 1915. 1 Celtic P38 W30 D5 L3 91-25 65 pts; 2 Heart of Midlothian P38 W27 D7 L4 83-32 61 pts; 3 Rangers P38 W23 D4 L11 74-47 50 pts; 4 Greenock Morton P38 W18 D12 L8 74-48 48 pts; 5 Ayr United P38 W20 D8 L10 55-40 48 pts; 6 Falkirk P38 W16 D7 L15 48-48 39 pts; 7 Hamilton Academical P38 W16 D6 L16 60-55 38 pts; 8 Partick Thistle P38 W15 D8 L15 56-58 38 pts; 9 St Mirren P38 W14 D8 L16 56-65 36 pts; 10 Airdrieonians P38 W14 D7 L17 54-60 35 pts; 11 Hibernian P38 W12 D11 L15 59-66 35 pts; 12 Kilmarnock P38 W15 D4 L19 55-59 34 pts; 13 Dumbarton P38 W13 D8 L17 51-66 34 pts; 14 Aberdeen P38 W11 D11 L16 39-52 33 pts; 15 Dundee P38 W12 D9 L17 43-61 33 pts; 16 Third Lanark P38 W10 D12 L16 51-57 32 pts; 17 Clyde P38 W12 D6 L20 44-59 30 pts; 18 Motherwell P38 W10 D10 L18 49-66 30 pts; 19 Raith Rovers P38 W9 D10 L19 53-68 28 pts; 20 Queen's Park P38 W4 D5 L29 27-90 13 pts. The Scottish Cup was not played in 1914-15 (RSSSF: no competition 1915-19). Division Two is not covered here (not read)."
+  }
+]

@@ -1,0 +1,15 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,glentoran,bohemians,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+R1r,,bohemians,glentoran,4,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+QF,,belfast-celtic,reginald,,,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup;walkover advanced: Belfast Celtic (bold in source)
+QF,,bohemians,linfield,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+QF,,distillery,derry-celtic,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+QF,,shelbourne,cliftonville,1,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+QFr,,bohemians,linfield,2,1,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+QFr,,shelbourne,cliftonville,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+SF,,bohemians,belfast-celtic,2,2,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+SF,,shelbourne,distillery,0,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+SFr,,bohemians,belfast-celtic,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+SFr,,shelbourne,distillery,2,0,,,https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup
+F,1908-03-21,bohemians,shelbourne,1,1,8000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup;season page prints no attendance, 8,000 from the staged final event; goals Sloan (Bohemians), Lacey (Shelbourne) not copied"
+Fr,1908-03-28,bohemians,shelbourne,3,1,9000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup;season page prints no attendance, 9,000 from the staged final event; goals R. Hooper 2, W. Hooper; Owens (Shelbourne) not copied"
