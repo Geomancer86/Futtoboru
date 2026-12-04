@@ -34,6 +34,8 @@ public class EntityLink extends VisLabel {
     private boolean hover;
     private boolean focused;
     private final String token;
+    /** CMP-UI-01: the "Compare with..." action of a player mention (right-click, or C while focused); null = none */
+    private Runnable compare;
 
     /** @param open what a click does; the {@code to*} factories build the usual ones */
     public EntityLink(String text, Runnable open) {
@@ -51,6 +53,10 @@ public class EntityLink extends VisLabel {
             public void clicked(InputEvent event, float x, float y) {
                 if (getStage() != null) {
                     getStage().setKeyboardFocus(EntityLink.this);
+                }
+                if (compare != null && getButton() == Input.Buttons.RIGHT) {
+                    compare.run();
+                    return;
                 }
                 activate();
             }
@@ -86,6 +92,10 @@ public class EntityLink extends VisLabel {
                     activate();
                     return true;
                 }
+                if (focused && compare != null && keycode == Input.Keys.C) {
+                    compare.run();
+                    return true;
+                }
                 return false;
             }
         });
@@ -98,6 +108,21 @@ public class EntityLink extends VisLabel {
                 }
             }
         });
+    }
+
+    /** CMP-UI-01: makes this a player mention with a compare action */
+    public EntityLink withCompare(Runnable compare) {
+        this.compare = compare;
+        return this;
+    }
+
+    /** CMP-UI-01: runs the compare action (what right-click and C do); false when this mention has none */
+    public boolean compare() {
+        if (compare == null) {
+            return false;
+        }
+        compare.run();
+        return true;
     }
 
     /** runs the click action; also what Enter and Space do */
@@ -123,7 +148,22 @@ public class EntityLink extends VisLabel {
         if (menu == null || player == null) {
             return plain(text);
         }
-        return new EntityLink(text, () -> openPlayer(menu, player));
+        return mention(menu, menu.futtoboru(), player, text);
+    }
+
+    /**
+     * CMP-UI-01: a player mention: a click opens his page; right-click, or C while it has focus, is "Compare with...".
+     * {@code menu} may be null (then a click does nothing and no man was viewed before); {@code game} null = no compare.
+     */
+    public static EntityLink mention(MainMenuManager menu, com.rndmodgames.futtoboru.game.Futtoboru game,
+            Player player, String text) {
+        EntityLink link = new EntityLink(text, () -> openPlayer(menu, player));
+        return link.withCompare(() -> {
+            if (game != null && link.getStage() != null) {
+                com.rndmodgames.futtoboru.tables.recruitment.CompareDialog.open(link.getStage(), game, player,
+                        menu != null ? menu.lastViewedBesides(player) : null);
+            }
+        });
     }
 
     /** a link that opens {@code person}'s page (the generic person page, LINK-02); null menu or person makes plain text */

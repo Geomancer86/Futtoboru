@@ -28,7 +28,7 @@ public class PlayerLink extends EntityLink {
         if (menu == null || player == null) {
             return new VisLabel(text == null ? "" : text);
         }
-        return new PlayerLink(text, () -> EntityLink.openPlayer(menu, player));
+        return EntityLink.mention(menu, menu.futtoboru(), player, text);
     }
 
     /** the one navigation: select the player, show his detail page (Back returns to where the click came from) */
