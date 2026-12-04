@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1911-12,1,derby-county,38,23,8,7,74,28,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,2,chelsea,38,24,6,8,64,34,54,promoted,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,3,burnley,38,22,8,8,77,41,52,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,4,clapton-orient,38,21,3,14,61,44,45,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,5,wolverhampton-wanderers,38,16,10,12,57,33,42,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,6,barnsley,38,15,12,11,45,42,42,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,7,hull-city,38,17,8,13,54,51,42,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,8,fulham,38,16,7,15,66,58,39,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,9,grimsby-town,38,15,9,14,48,55,39,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,10,leicester-fosse,38,15,7,16,49,66,37,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,11,bradford-park-avenue,38,13,9,16,44,45,35,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,12,small-heath,38,14,6,18,55,59,34,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,13,bristol-city,38,14,6,18,41,60,34,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,14,blackpool,38,13,8,17,32,52,34,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,15,nottingham-forest,38,13,7,18,46,48,33,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,16,stockport-county,38,11,11,16,47,54,33,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,17,huddersfield-town,38,13,6,19,50,64,32,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,18,glossop-north-end,38,8,12,18,42,56,28,,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,19,leeds-city,38,10,8,20,50,78,28,re-elected,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League
+1911-12,20,gainsborough-trinity,38,5,13,20,30,64,23,failed re-election,SRC:https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League

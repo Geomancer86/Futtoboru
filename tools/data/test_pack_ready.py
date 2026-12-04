@@ -175,3 +175,46 @@ def test_a_season_with_no_table_says_so(tmp_path):
     rep = pack_ready.season_report("1914-15", tmp_path / "data" / "staging", tmp_path / "core_root")
     assert all(pack_ready._table_state(d) == "not staged yet" for d in rep["divisions"])
     assert any("no league_table row" in b for b in rep["blockers"])
+
+
+@pytest.mark.parametrize("season", ["1910-11", "1911-12"])
+@pytest.mark.parametrize("suffix", ["_first", "_second"])
+def test_r538_twenty_clubs_reproduce_the_reference_table(season, suffix):
+    """R-538: 1910-11 and 1911-12, 20 clubs per division; the 380 results rebuild every printed table row."""
+    table = _rows(DATA / f"league_table_{season}{suffix}.csv")
+    results = _rows(DATA / f"results_{season}{suffix}.csv")
+    assert pack_ready.table_problems(table) == []
+    assert len(table) == 20 and len(results) == 20 * 19
+    assert len({(r["home_id"], r["away_id"]) for r in results}) == len(results)
+    calc = pack_ready.table_from_results(results)
+    for r in table:
+        want = [int(r[k]) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
+        assert calc[r["club_id"]] == want, r["club_id"]
+    y1 = int(season[:4])
+    dated = [r["date"] for r in results if r["date"]]
+    assert dated and all(f"{y1}-09-01" <= d <= f"{y1 + 1}-04-30" for d in dated)
+
+
+@pytest.mark.parametrize("season", ["1910-11", "1911-12"])
+def test_r538_facup_progression_is_exact(season):
+    rows = _rows(DATA / f"facup_{season}.csv")
+    base = ["R1", "R2", "R3", "R4", "SF", "F"]
+    sizes = dict(zip(base, (32, 16, 8, 4, 2, 1)))
+    prev_winners = None
+    for rnd in base:
+        ties = {}
+        for r in rows:
+            if r["round"] in (rnd, rnd + "R"):
+                ties.setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+        assert len(ties) == sizes[rnd], rnd
+        clubs = set().union(*ties)
+        if prev_winners is not None:
+            assert clubs == prev_winners, rnd
+        winners = set()
+        for t in ties.values():
+            last = t[-1]
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            assert hg != ag, (rnd, last["home_id"])
+            winners.add(last["home_id"] if hg > ag else last["away_id"])
+        prev_winners = winners
+    assert all(r["home_goals"].isdigit() and r["away_goals"].isdigit() for r in rows)
