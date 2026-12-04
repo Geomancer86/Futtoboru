@@ -517,6 +517,14 @@ SPECS = {
     "stature_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                        "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
+    # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
+    "charity_cup": {"id": ("str", True), "name": ("str", True), "region": ("str", True), "charity": ("str", True),
+                    "founded": ("int", False), "clubs": ("refs:club", True), "startMonth": ("int", True),
+                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "charity_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                       "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     # TR-1 (D30): one training tuning number for an era; `text` carries a name (a district) where the value is not a number
     "training_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "text": ("str", False), "from": ("int", True), "to": ("int", False),
@@ -563,6 +571,8 @@ PACK_FILES = {
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
     "club/stature.json": ("stature_tuning", None),
+    "cups/charity_cups.json": ("charity_cup", None),
+    "cups/charity_tuning.json": ("charity_tuning", None),
     "training/tuning.json": ("training_tuning", None),
     "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
@@ -1169,6 +1179,34 @@ def check_stature_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
 
 
+CHARITY_TUNING_GROUPS = ("dates", "entry", "effects", "tickets")
+
+
+def check_charity_tuning(data, where: str, rep: Report):
+    """CHARITY-01: as check_vice_tuning, for the charity cup and season-ticket groups."""
+    check_vice_tuning(data, where, rep, CHARITY_TUNING_GROUPS)
+
+
+def check_charity_cups(data, where: str, rep: Report):
+    """CHARITY-01: ids once; at least two clubs, each once; a month from March to June; a source or `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"cup `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        clubs = r.get("clubs")
+        if isinstance(clubs, list):
+            if len(clubs) < 2:
+                rep.error(f"{w}.clubs", "a cup needs at least two clubs")
+            if len(set(clubs)) != len(clubs):
+                rep.error(f"{w}.clubs", "a club is listed twice")
+        if isinstance(r.get("startMonth"), int) and not 3 <= r["startMonth"] <= 6:
+            rep.error(f"{w}.startMonth", "late in the season: a month from 3 to 6")
+        if isinstance(r.get("from"), int) and isinstance(r.get("to"), int) and r["to"] < r["from"]:
+            rep.error(w, f"`to` {r['to']} is before `from` {r['from']}")
+
+
 def check_training_tuning(data, where: str, rep: Report):
     """TR-1: as check_vice_tuning, for the training groups."""
     check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
@@ -1471,6 +1509,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
+               "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,

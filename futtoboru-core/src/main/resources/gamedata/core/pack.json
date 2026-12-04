@@ -17,6 +17,8 @@
     "clubs.json",
     "competitions.json",
     "committee/rules.json",
+    "cups/charity_cups.json",
+    "cups/charity_tuning.json",
     "continents.json",
     "contracts/advice.json",
     "morale/rules.json",

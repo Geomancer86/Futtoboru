@@ -1,0 +1,65 @@
+[
+ {
+  "id": "birmingham-charity-cup",
+  "name": "Birmingham Charity Cup",
+  "region": "Birmingham and the Black Country",
+  "charity": "the Birmingham hospitals and dispensaries",
+  "clubs": [
+   "aston-villa",
+   "small-heath",
+   "wolverhampton-wanderers",
+   "west-bromwich-albion",
+   "birmingham-st-georges",
+   "walsall"
+  ],
+  "startMonth": 4,
+  "from": 1888,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Birmingham_Charity_Cup"
+  ],
+  "notes": "CHARITY-01. The cup is sourced (staging R-455: finals Villa v Wolves 6 Apr 1889, 3 May 1890, 9 May 1891, 7 May 1892, 29 Apr 1893: late April and May). The roster (the clubs of our game that sat in its area) and the named charity are game estimates; the real entry is wider."
+ },
+ {
+  "id": "wharncliffe-charity-cup",
+  "name": "Wharncliffe Charity Cup",
+  "region": "Sheffield and South Yorkshire",
+  "charity": "the Sheffield hospitals",
+  "clubs": [
+   "sheffield-wednesday",
+   "heeley",
+   "notts-county",
+   "grimsby-town"
+  ],
+  "startMonth": 4,
+  "from": 1888,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+  ],
+  "notes": "CHARITY-01. The cup is sourced (staging R-455/R-442/R-448: 1888-89 final Staveley 1-0 at Olive Grove; a final on 24 Apr 1893, so April). Our game has only Wednesday and Heeley of the Sheffield clubs, so the roster adds two neighbours as a game estimate; the named charity is an estimate."
+ },
+ {
+  "id": "lancashire-charity-cup",
+  "name": "Lancashire Charity Cup",
+  "region": "Lancashire",
+  "charity": "the Lancashire infirmaries",
+  "clubs": [
+   "preston-north-end",
+   "blackburn-rovers",
+   "bolton-wanderers",
+   "accrington",
+   "burnley",
+   "everton",
+   "bootle",
+   "south-shore",
+   "witton",
+   "halliwell"
+  ],
+  "startMonth": 4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 placeholder (D30): local charity cups on Saturdays late in the season were common, but no Lancashire cup of this name is staged yet. The name, roster and charity are a game estimate until researched (a Liverpool, Lancashire or Manchester charity cup may replace it)."
+ }
+]

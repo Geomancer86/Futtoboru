@@ -869,6 +869,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(application).left().pad(UiTheme.space("xs")).row();
         }
 
+        // CHARITY-01: a local charity cup's invitation (Accept / Decline)
+        VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (charity != null) {
+            messageDetailTable.add(charity).left().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {

@@ -75,6 +75,9 @@ public class SaveGame implements Serializable {
      */
     private List<Competition> allCups = new ArrayList<>();
     private List<Competition> allLeagues = new ArrayList<>();
+
+    /** CHARITY-01: the charity cups of the seasons played (their Competitions are in {@link #allCups}); null in an older save. */
+    private List<com.rndmodgames.futtoboru.data.CharityRecord> charityRecords;
     
     private Boolean isSaved = false; // default to unsaved game
     
@@ -926,6 +929,14 @@ public class SaveGame implements Serializable {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /** CHARITY-01: the charity cup records, made on first use (an older save has none). */
+    public List<com.rndmodgames.futtoboru.data.CharityRecord> getCharityRecords() {
+        if (charityRecords == null) {
+            charityRecords = new ArrayList<>();
+        }
+        return charityRecords;
     }
 
     public List<Competition> getAllCups() {

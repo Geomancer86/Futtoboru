@@ -236,6 +236,9 @@ public class Match implements Serializable {
     /** POST-01: why it was last called off ("frost" or "flood"); null: never postponed. */
     private String postponedWhy;
 
+    /** CHARITY-01: the charity a charity cup match's gate goes to (its name); null: an ordinary match. */
+    private String charity;
+
     /** WEATHER-01: played on a frozen or waterlogged ground the secretary chose to play on: more knocks, a smaller gate. */
     private Boolean groundRisk;
 
@@ -848,6 +851,14 @@ public class Match implements Serializable {
 
     public void setPostponements(Integer postponements) {
         this.postponements = postponements;
+    }
+
+    public String getCharity() {
+        return charity;
+    }
+
+    public void setCharity(String charity) {
+        this.charity = charity;
     }
 
     public String getPostponedWhy() {
