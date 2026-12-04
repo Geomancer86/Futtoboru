@@ -1061,3 +1061,4 @@
 - 2026-12-03 · MERGE (research) · R-476 @ d79f44a0 · footballsite has no crowds (nothing filled); branch deleted (D49). CLAIM R-477 FA Cup crowds 1888-93.
 - 2026-12-03 · MERGE (research) · R-477 @ d706ce7e · no FA Cup crowds on Wikipedia; branch deleted (D49). CLAIM R-478 Blue Correspondent gates into CSVs.
 - 2026-12-03 · MERGE (research) · R-478 @ 73205613 · 1 crowd filled, 10 conflicts listed (validate.py 0 errors); branch deleted (D49). 1888-93 facts slot held: free sources at ceiling, D57 split change asked of the producer.
+- 2026-12-03 · MERGE (research) · R-475 @ 890fc887 · Scottish Cup 1888-93 CSVs, 977 ties (validate.py 0 errors); branch deleted (D49). CLAIM R-479 Irish/Welsh Cup rounds; second facts slot still held (D57 call pending).

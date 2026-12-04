@@ -41,3 +41,7 @@ Clubs with no record (slug of the printed name, no club created): 10th-argyll-rv
 - A second source for scores (RSSSF Scottish Cup pages, fitbastats, Mathers 2017) to proofread the tool-converted tables, mainly R1/R2 scores.
 - Resolve the Northern / Carfin Shamrock tie and the Clydesdale replay.
 - Club records for the minor clubs above (the Scottish Cup entrants of the 1880s), starting with those reaching the fourth round or later.
+
+## Fold (R-475, 2026-12-03)
+- `incoming/R-475/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
