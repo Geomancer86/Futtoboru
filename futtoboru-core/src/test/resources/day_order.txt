@@ -68,6 +68,7 @@ attributes.snapshots
 expenses.weekly
 friendlies.ai
 gate.ai
+gate.committee
 clubs.matches
 autosave
 ui.refresh?

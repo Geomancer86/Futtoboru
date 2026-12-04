@@ -1074,6 +1074,10 @@ public class FuttoboruGameEngine {
                 .arrangeAiFriendlies());
         // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
         step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
+        // PRICE-AI: when the player hands the gate to his committee, it prices his coming home matches for his chosen
+        // goal before the day's selling (opt-in only; AI clubs keep their own GATE-02 pricing)
+        step("gate.committee", () -> com.rndmodgames.futtoboru.engine.finances.AdmissionDelegate.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate()));
 
         step("clubs.matches", () -> {
             for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {
