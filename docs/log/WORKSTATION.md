@@ -1134,3 +1134,4 @@
 - 2026-12-04 · MERGE · TAC-14 @ 4b156e94f · danger-man book trigger; captain's-book switches counted in ledger + familiarity Branch deleted (D49).
 - 2026-12-04 · MERGE · ENG-SIDE @ 8da62780a · fatigue/rust, drink/illness form and constitution knock reach ECS; settled = bit-identical; 1888-89 contract 4.43 g/g Branch deleted (D49).
 - 2026-12-04 · MERGE · MC-01 @ 7b599fe5a · authorities.json (IFAB, FA, SFA, FAW, IFA, Football League); competitions carry country + authority Branch deleted (D49).
+- 2026-12-04 · MERGE · RIV-01 @ b0553ef6a · RIV-01b derby days: derby-week letter, heavier committee weight on derby results (AI same), 'Play for the town' word, The Derby paper section Branch deleted (D49).
