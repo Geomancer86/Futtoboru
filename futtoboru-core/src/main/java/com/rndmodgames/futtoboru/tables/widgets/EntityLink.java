@@ -206,7 +206,30 @@ public class EntityLink extends VisLabel {
         return new EntityLink(text, () -> openCountry(menu, country));
     }
 
+    /** MC-05: a link that opens a governing body's page; a null menu or authority makes plain text */
+    public static VisLabel toAuthority(MainMenuManager menu, com.rndmodgames.futtoboru.data.Authority authority,
+            String text) {
+        if (menu == null || authority == null) {
+            return plain(text);
+        }
+        return new EntityLink(text, () -> openAuthority(menu, authority));
+    }
+
     // -------------------------------------------------------------------------------------------- the navigations
+
+    /** MC-05: shows a governing body's page ({@code null}: the tree of all of them) */
+    public static void openAuthority(MainMenuManager menu, com.rndmodgames.futtoboru.data.Authority authority) {
+        if (menu == null) {
+            return;
+        }
+        openAuthority(menu::setSelectedAuthority, menu::setActiveMainScreen, authority);
+    }
+
+    public static void openAuthority(Consumer<com.rndmodgames.futtoboru.data.Authority> select,
+            Consumer<GameScreenId> show, com.rndmodgames.futtoboru.data.Authority authority) {
+        select.accept(authority);
+        show.accept(GameScreenId.AUTHORITIES);
+    }
 
     public static void openPlayer(MainMenuManager menu, Player player) {
         if (menu == null || player == null) {

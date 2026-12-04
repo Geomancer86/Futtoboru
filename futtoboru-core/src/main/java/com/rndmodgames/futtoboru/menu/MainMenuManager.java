@@ -143,6 +143,9 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.data.Person selectedPerson = null;
     private com.rndmodgames.futtoboru.data.Country selectedCountry = null;
     private com.rndmodgames.futtoboru.tables.country.CountryScreenTable countryScreenTable = null;
+    // MC-05: the governing body a link opened (null = the tree of all of them)
+    private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
+    private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
 
     // Reference to top menu table for button state updates (v1.0)
     private com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable topMenuTable = null;
@@ -171,6 +174,8 @@ public class MainMenuManager {
         // UI-LINKS-A (LINK-03): the read-only country page, reached from any nationality link
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
+        authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
+        authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
         authorityScreenTable.setMenuManager(this);
         inboxScreenTable = new InboxScreenTable(game);
@@ -345,6 +350,9 @@ public class MainMenuManager {
         }
         if (screen == GameScreenId.PERSON_DETAILS) {
             selectedPerson = null; // UI-LINKS-A: the menu entry always shows the player's own page
+        }
+        if (screen == GameScreenId.AUTHORITIES) {
+            selectedAuthority = null; // MC-05: the button on the Authority screen opens the whole tree
         }
         setActiveMainScreen(screen);
     }
@@ -779,6 +787,12 @@ public class MainMenuManager {
                     selectedPerson != null ? selectedPerson : currentGame.getOwner());
             parentTable.add(personDetailsScreenTable).grow();
 
+            break;
+
+        // MC-05: the governing bodies
+        case AUTHORITIES:
+            authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
+            parentTable.add(authoritiesScreenTable).grow();
             break;
 
         // UI-LINKS-A (LINK-03): the read-only country page (a nationality link set the country)
@@ -1352,6 +1366,10 @@ public class MainMenuManager {
             trainingScreenTable.updateDynamicComponents();
             break;
 
+        case AUTHORITIES:
+            authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
+            break;
+
         case COUNTRY:
             // UI-LINKS-A (LINK-03): keep the country page in step with the day (clubs promoted, renamed, etc.)
             if (selectedCountry != null) {
@@ -1672,6 +1690,15 @@ public class MainMenuManager {
     /** UI-LINKS-A (LINK-03): the country a nationality link opened (shown by {@link GameScreenId#COUNTRY}). */
     public void setSelectedCountry(com.rndmodgames.futtoboru.data.Country country) {
         this.selectedCountry = country;
+    }
+
+    /** MC-05: the governing body a link opened (shown by {@link GameScreenId#AUTHORITIES}); null shows the tree. */
+    public void setSelectedAuthority(com.rndmodgames.futtoboru.data.Authority authority) {
+        this.selectedAuthority = authority;
+    }
+
+    public com.rndmodgames.futtoboru.data.Authority getSelectedAuthority() {
+        return selectedAuthority;
     }
 
     public com.rndmodgames.futtoboru.data.Country getSelectedCountry() {

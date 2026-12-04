@@ -373,15 +373,17 @@ public class MessageManager {
             return null;
         }
         
+        // MC-05: the league's own formal name ("English Football League"), not England's
+        String formal = com.rndmodgames.futtoboru.engine.season.LeagueLetters.formalName(getCurrentGame(), league);
         Message message = new Message();
         message.setCategory(MessageCategory.LEAGUE);
         message.setMessageType("LEAGUE_CREATION");
         message.setPriority(MessagePriority.NORMAL);
-        message.setTitle(LanguageModLoader.getValue("msg_league_created_title"));
+        message.setTitle(LanguageModLoader.format("msg_league_created_title", formal));
 
         // Build message content with club list
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_created_text",
+        content.append(LanguageModLoader.format("msg_league_created_text", formal,
                 league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0));
         content.append("\n\n");
         
