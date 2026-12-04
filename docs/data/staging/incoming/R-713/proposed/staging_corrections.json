@@ -1,0 +1,948 @@
+[
+ {
+  "kind": "person",
+  "id": "joe-toner-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-03-30",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2899870"
+  ],
+  "notes": "R-713: Wikidata P54 statement royal-arsenal 1919-1926 (full statement, exact label 'Joe Toner'), one birth value 1894-03-30"
+ },
+ {
+  "kind": "person",
+  "id": "joe-toner-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2899870"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "fred-pagnam-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-09-04",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2901468"
+  ],
+  "notes": "R-713: Wikidata P54 statement royal-arsenal 1919-1921 (full statement, exact label 'Fred Pagnam'), one birth value 1891-09-04"
+ },
+ {
+  "kind": "person",
+  "id": "fred-pagnam-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2901468"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ernest-williamson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-05-24",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2903097"
+  ],
+  "notes": "R-713: Wikidata P54 statement royal-arsenal 1914-1923 (full statement, exact label 'Ernest Williamson'), one birth value 1890-05-24"
+ },
+ {
+  "kind": "person",
+  "id": "ernest-williamson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2903097"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ted-vizard-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-06-07",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q869503"
+  ],
+  "notes": "R-713: Wikidata P54 statement bolton-wanderers 1910-1931 (full statement, exact label 'Ted Vizard'), one birth value 1889-06-07"
+ },
+ {
+  "kind": "person",
+  "id": "ted-vizard-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q869503"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-herbert-bolton-wanderers-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-08-12",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912700"
+  ],
+  "notes": "R-713: Wikidata P54 statement bolton-wanderers 1919-1921 (full statement, exact label 'Billy Herbert'), one birth value 1888-08-12"
+ },
+ {
+  "kind": "person",
+  "id": "billy-herbert-bolton-wanderers-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912700"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "frank-drabble-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-07-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5486293"
+  ],
+  "notes": "R-713: Wikidata P54 statement bolton-wanderers 1919-1920 (full statement, exact label 'Frank Drabble'), one birth value 1888-07-08"
+ },
+ {
+  "kind": "person",
+  "id": "frank-drabble-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5486293"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "richard-cragg-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-01-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7324945"
+  ],
+  "notes": "R-713: Wikidata P54 statement burnley 1919-1920 (full statement, exact label 'Richard Cragg'), one birth value 1891-01-21"
+ },
+ {
+  "kind": "person",
+  "id": "richard-cragg-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7324945"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "george-thompson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545180"
+  ],
+  "notes": "R-713: Wikidata P54 statement burnley 1914-1921 (full statement, exact label 'George Thompson'), one birth value 1895-01-01"
+ },
+ {
+  "kind": "person",
+  "id": "george-thompson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5545180"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-cock-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-11-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3805562"
+  ],
+  "notes": "R-713: Wikidata P54 statement chelsea 1919-1923 (full statement, exact label 'Jack Cock'), one birth value 1893-11-14"
+ },
+ {
+  "kind": "person",
+  "id": "jack-cock-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3805562"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "buchanan-sharp-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-11-02",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4982586"
+  ],
+  "notes": "R-713: Wikidata P54 statement chelsea 1919-1923 (full statement, exact label 'Buchanan Sharp'), one birth value 1894-11-02"
+ },
+ {
+  "kind": "person",
+  "id": "buchanan-sharp-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4982586"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "harry-wilding-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-06-27",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5673360"
+  ],
+  "notes": "R-713: Wikidata P54 statement chelsea 1919-1928 (full statement, exact label 'Harry Wilding'), one birth value 1894-06-27"
+ },
+ {
+  "kind": "person",
+  "id": "harry-wilding-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5673360"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "john-browning-chelsea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-11-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6223603"
+  ],
+  "notes": "R-713: Wikidata P54 statement chelsea 1919-1920 (full statement, exact label 'John Browning'), one birth value 1888-11-29"
+ },
+ {
+  "kind": "person",
+  "id": "john-browning-chelsea-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6223603"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-murphy-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-05-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913079"
+  ],
+  "notes": "R-713: Wikidata P54 statement ardwick 1918-1926 (full statement, exact label 'Billy Murphy'), one birth value 1893-05-23"
+ },
+ {
+  "kind": "person",
+  "id": "billy-murphy-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913079"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "dick-crawshaw-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-09-21",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5272794"
+  ],
+  "notes": "R-713: Wikidata P54 statement ardwick 1919-1922 (full statement, exact label 'Dick Crawshaw'), one birth value 1898-09-21"
+ },
+ {
+  "kind": "person",
+  "id": "dick-crawshaw-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5272794"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "max-woosnam-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-09-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1894347"
+  ],
+  "notes": "R-713: Wikidata P54 statement ardwick 1919-1925 (full statement, exact label 'Max Woosnam'), one birth value 1892-09-06"
+ },
+ {
+  "kind": "person",
+  "id": "max-woosnam-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1894347"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joby-godfrey-ardwick-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-01-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6206886"
+  ],
+  "notes": "R-713: Wikidata P54 statement ardwick 1919-1920 (full statement, exact label 'Joby Godfrey'), one birth value 1894-01-08"
+ },
+ {
+  "kind": "person",
+  "id": "joby-godfrey-ardwick-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6206886"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-broad-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-07-31",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819254"
+  ],
+  "notes": "R-713: Wikidata P54 statement ardwick 1919-1921 (full statement, exact label 'Tommy Broad'), one birth value 1887-07-31"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-broad-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819254"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joe-kasher-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-01-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6210615"
+  ],
+  "notes": "R-713: Wikidata P54 statement sunderland 1919-1922 (full statement, exact label 'Joe Kasher'), one birth value 1894-01-14"
+ },
+ {
+  "kind": "person",
+  "id": "joe-kasher-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6210615"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-allen-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-05-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819166"
+  ],
+  "notes": "R-713: Wikidata P54 statement sunderland 1919-1920 (full statement, exact label 'Tommy Allen'), one birth value 1897-05-01"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-allen-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819166"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "david-mclean-bradford-park-avenue-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-12-13",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3018424"
+  ],
+  "notes": "R-713: Wikidata P54 statement bradford-park-avenue 1919-1922 (full statement, exact label 'David McLean'), one birth value 1887-12-13"
+ },
+ {
+  "kind": "person",
+  "id": "david-mclean-bradford-park-avenue-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3018424"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "wally-dickinson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-12-22",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7963336"
+  ],
+  "notes": "R-713: Wikidata P54 statement bradford-park-avenue 1919-1922 (full statement, exact label 'Wally Dickinson'), one birth value 1895-12-22"
+ },
+ {
+  "kind": "person",
+  "id": "wally-dickinson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7963336"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-goldthorpe-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-06-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10402233"
+  ],
+  "notes": "R-713: Wikidata P54 statement bradford-city 1919-1920 (full statement, exact label 'Ernie Goldthorpe'), one birth value 1898-06-08"
+ },
+ {
+  "kind": "person",
+  "id": "ernie-goldthorpe-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10402233"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "horace-norton-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-09-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19519909"
+  ],
+  "notes": "R-713: Wikidata P54 statement bradford-city 1919-1920 (full statement, exact label 'Horace Norton'), one birth value 1896-09-15"
+ },
+ {
+  "kind": "person",
+  "id": "horace-norton-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19519909"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-mayson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-12-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819663"
+  ],
+  "notes": "R-713: Wikidata P54 statement everton 1919-1920 (full statement, exact label 'Tommy Mayson'), one birth value 1886-12-08"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-mayson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819663"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "charlie-moore-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-06-03",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3436435"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1919-1921 (full statement, exact label 'Charlie Moore'), one birth value 1898-06-03"
+ },
+ {
+  "kind": "person",
+  "id": "charlie-moore-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3436435"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-meehan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-08-01",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819697"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1917-1920 (full statement, exact label 'Tommy Meehan'), one birth value 1896-08-01"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-meehan-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819697"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "frank-hodges-newton-heath-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-01-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5487275"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1919-1921 (full statement, exact label 'Frank Hodges'), one birth value 1891-01-20"
+ },
+ {
+  "kind": "person",
+  "id": "frank-hodges-newton-heath-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5487275"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-mew-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-03-30",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4309756"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1912-1926 (full statement, exact label 'Jack Mew'), one birth value 1889-03-30"
+ },
+ {
+  "kind": "person",
+  "id": "jack-mew-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4309756"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-silcock-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-01-15",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2262276"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1919-1934 (full statement, exact label 'Jack Silcock'), one birth value 1898-01-15"
+ },
+ {
+  "kind": "person",
+  "id": "jack-silcock-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2262276"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "fred-hopkin-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-09-23",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10379931"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1919-1921 (full statement, exact label 'Fred Hopkin'), one birth value 1895-09-23"
+ },
+ {
+  "kind": "person",
+  "id": "fred-hopkin-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10379931"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "james-robinson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-01-08",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10453702"
+  ],
+  "notes": "R-713: Wikidata P54 statement newton-heath 1919-1922 (full statement, exact label 'James Robinson'), one birth value 1898-01-08"
+ },
+ {
+  "kind": "person",
+  "id": "james-robinson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10453702"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "robert-pender-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1891-11-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20712600"
+  ],
+  "notes": "R-713: Wikidata P54 statement middlesbrough 1919-1920 (full statement, exact label 'Robert Pender'), one birth value 1891-11-05"
+ },
+ {
+  "kind": "person",
+  "id": "robert-pender-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20712600"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joe-davison-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-07-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209405"
+  ],
+  "notes": "R-713: Wikidata P54 statement middlesbrough 1919-1923 (full statement, exact label 'Joe Davison'), one birth value 1897-07-06"
+ },
+ {
+  "kind": "person",
+  "id": "joe-davison-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209405"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "william-bradbury-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1884",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10465207"
+  ],
+  "notes": "R-713: Wikidata P54 statement oldham-athletic 1919-1921 (full statement, exact label 'William Bradbury'), one birth value 1884-01-01"
+ },
+ {
+  "kind": "person",
+  "id": "william-bradbury-oldham-athletic-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10465207"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "bill-hooper-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-11-14",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16010006"
+  ],
+  "notes": "R-713: Wikidata P54 statement oldham-athletic 1919-1920 (full statement, exact label 'Bill Hooper'), one birth value 1894-11-14"
+ },
+ {
+  "kind": "person",
+  "id": "bill-hooper-oldham-athletic-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16010006"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "george-wall-oldham-athletic-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-02-20",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2028098"
+  ],
+  "notes": "R-713: Wikidata P54 statement oldham-athletic 1919-1921 (full statement, exact label 'George Wall'), one birth value 1885-02-20"
+ },
+ {
+  "kind": "person",
+  "id": "george-wall-oldham-athletic-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2028098"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "danny-shea-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-11-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5220817"
+  ],
+  "notes": "R-713: Wikidata P54 statement blackburn-rovers 1913-1920 (full statement, exact label 'Danny Shea'), one birth value 1887-11-06"
+ },
+ {
+  "kind": "person",
+  "id": "danny-shea-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5220817"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "roy-faulkner-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-08-05",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7372794"
+  ],
+  "notes": "R-713: Wikidata P54 statement blackburn-rovers 1919-1920 (full statement, exact label 'Roy Faulkner'), one birth value 1897-08-05"
+ },
+ {
+  "kind": "person",
+  "id": "roy-faulkner-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7372794"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "joe-duckworth-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1898-04-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209604"
+  ],
+  "notes": "R-713: Wikidata P54 statement blackburn-rovers 1919-1920 (full statement, exact label 'Joe Duckworth'), one birth value 1898-04-29"
+ },
+ {
+  "kind": "person",
+  "id": "joe-duckworth-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209604"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "jack-swann-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-07-10",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6115407"
+  ],
+  "notes": "R-713: Wikidata P54 statement huddersfield-town 1919-1921 (full statement, exact label 'Jack Swann'), one birth value 1893-07-10"
+ },
+ {
+  "kind": "person",
+  "id": "jack-swann-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6115407"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "sam-taylor-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1893-09-17",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7408239"
+  ],
+  "notes": "R-713: Wikidata P54 statement huddersfield-town 1919-1921 (full statement, exact label 'Sam Taylor'), one birth value 1893-09-17"
+ },
+ {
+  "kind": "person",
+  "id": "sam-taylor-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7408239"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "billy-halligan-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1886-02-18",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10493196"
+  ],
+  "notes": "R-713: Wikidata P54 statement preston-north-end 1919-1920 (full statement, exact label 'Billy Halligan'), one birth value 1886-02-18"
+ },
+ {
+  "kind": "person",
+  "id": "billy-halligan-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10493196"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-roberts-preston-north-end-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-11-29",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819810"
+  ],
+  "notes": "R-713: Wikidata P54 statement preston-north-end 1919-1924 (full statement, exact label 'Tommy Roberts'), one birth value 1895-11-29"
+ },
+ {
+  "kind": "person",
+  "id": "tommy-roberts-preston-north-end-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819810"
+  ],
+  "notes": "R-713: birth now sourced (Wikidata), placeholder -> unverified"
+ }
+]
