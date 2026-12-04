@@ -33,8 +33,9 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * "the continual chopping and changing of playing men out of their proper positions" (1889); backs who "play together
  * as it were by instinct" (Shearman 1888); combined marking fails "when players are new to one another" (Walters).
  *
- * <p><b>Data only (TAC-07):</b> nothing here feeds a match; {@link #reading} is the read-only accessor TAC-08 will use.
- * No draws: the update is a pure function of the played match, so results stay bit-identical.
+ * <p>TAC-08: {@link #reading} and {@link #pairsBySlot} feed the match engines (through
+ * {@code engine.team.Understanding}); a club that never played is {@link #seed}ed at its first match. No draws: the
+ * update is a pure function of the played match.
  *
  * <p>The value of a pair grows concavely ({@code v += (100 - v)(1 - e^(-RATE w))}, w = the match's weight for the
  * pair), so most of it comes early: about 5-6 full matches as neighbours "know each other", 12-15 "by instinct". It
@@ -528,6 +529,68 @@ public final class Cohesion {
             lines.put(e.getKey(), e.getValue()[0] / e.getValue()[1]);
         }
         return new Reading(lines, sideCount > 0 ? sideSum / sideCount : 0, fresh);
+    }
+
+    /** TAC-08: true when the club has a matrix in the save (it has played, or was seeded). */
+    public static boolean hasBook(SaveGame game, Club club) {
+        if (game == null || club == null || club.getId() == null) {
+            return false;
+        }
+        String text = game.getCohesion().get(String.valueOf(club.getId()));
+        return text != null && !text.isEmpty();
+    }
+
+    /**
+     * TAC-08: the start of a club that has never played in this game: every pair of {@code ids} (its first eleven)
+     * at {@code value} (the 1888 clubs had played together before the League). Nothing happens when the club already
+     * has a matrix. No draws.
+     */
+    public static void seed(SaveGame game, Club club, List<Long> ids, double value) {
+        if (game == null || club == null || club.getId() == null || ids == null || hasBook(game, club)) {
+            return;
+        }
+        Book book = new Book();
+        double v = Math.max(0, Math.min(100, value));
+        for (int i = 0; i < ids.size(); i++) {
+            for (int j = i + 1; j < ids.size(); j++) {
+                Long a = ids.get(i);
+                Long b = ids.get(j);
+                if (a != null && b != null && !a.equals(b)) {
+                    book.pairs.put(Pair.of(a, b), new double[] { Math.round(v * 10) / 10.0, 0 });
+                }
+            }
+        }
+        store(game, club, book, TeamSheets.squadById(club).keySet());
+    }
+
+    /**
+     * TAC-08: the understanding of each pair of {@code sheet}'s places, 0..1, as {@code [i * SLOTS + j]} (symmetric,
+     * 0 on the diagonal and for an empty place): the pair's value times both men's {@link #fit} in their places.
+     */
+    public static double[] pairsBySlot(SaveGame game, Club club, TeamSheet sheet) {
+        int n = TeamShape.SLOTS;
+        double[] out = new double[n * n];
+        if (game == null || club == null || sheet == null) {
+            return out;
+        }
+        Book book = load(game, club);
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        TeamShape shape = sheet.getShape();
+        for (int i = 0; i < n; i++) {
+            for (int j = i + 1; j < n; j++) {
+                Long a = sheet.getPlayerId(i);
+                Long b = sheet.getPlayerId(j);
+                if (a == null || b == null || a.equals(b)) {
+                    continue;
+                }
+                double v = book.value(Pair.of(a, b)) * fit(squad.get(a), shape.slot(i))
+                        * fit(squad.get(b), shape.slot(j))
+                        / 100.0;
+                out[i * n + j] = v;
+                out[j * n + i] = v;
+            }
+        }
+        return out;
     }
 
     /** @return the word for an understanding 0..100 */

@@ -233,8 +233,9 @@ public final class SavePruning {
                     continue;
                 }
                 if (m.getEngineSnapshot() != null || m.getOrders() != null || m.getTickProfile() != null
-                        || m.getEngineVersion() != null) {
+                        || m.getEngineVersion() != null || m.getUnderstanding() != null) {
                     m.setEngineSnapshot(null);
+                    m.setUnderstanding(null); // TAC-08: the readings go with the replay inputs
                     m.setOrders(null);
                     m.setTickProfile(null);
                     m.setEngineVersion(null);

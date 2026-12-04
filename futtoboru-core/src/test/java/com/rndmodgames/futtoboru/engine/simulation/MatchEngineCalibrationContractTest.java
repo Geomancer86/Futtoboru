@@ -32,6 +32,19 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12));
     }
 
+    /**
+     * TAC-08 (advisory: printed, no bands asserted until the CAL pass after TAC-11): the same fixtures with familiarity
+     * and cohesion as a season grows them from a new game's start (each club seeded at its first match).
+     */
+    @Test
+    void instantResultWithFamiliarityAndCohesionAdvisory() throws Exception {
+        MatchEngineCalibration.Report plain = MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12);
+        MatchEngineCalibration.Report season = MatchEngineCalibration.runSeason(new InstantMatchEngine(), 1888, 12);
+        System.out.println("TAC-08 advisory, instant: before " + plain + "\n  after " + season);
+        assertTrue(season.matches() == plain.matches() && season.goals() > 3 && season.goals() < 6,
+                "a sane season: " + season);
+    }
+
     /** MATCH-02: every captain an AI captain, choosing his word at the interval by the score: still inside the bands. */
     @Test
     void instantResultWithAiIntervalWordsLandsInsideTheBands() throws Exception {
@@ -91,6 +104,19 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     @Tag("slow")
     void ecsAdapterLandsInsideTheBands() throws Exception {
         assertInsideBands(MatchEngineCalibration.runSeeds(new EcsMatchEngineAdapter(), ECS_SEEDS, 1));
+    }
+
+    /**
+     * TAC-08 (advisory, slow: printed, no bands asserted until the CAL pass after TAC-11): the ECS seasons with
+     * familiarity and cohesion grown match by match (each seed one season in date order, sequential).
+     */
+    @Test
+    @Tag("slow")
+    void ecsAdapterWithFamiliarityAndCohesionAdvisory() throws Exception {
+        MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeedsSeason(new EcsMatchEngineAdapter(),
+                ECS_SEEDS, 1);
+        System.out.println("TAC-08 advisory, ECS with readings: " + p);
+        assertTrue(p.pooled().goals() > 3 && p.pooled().goals() < 6, "a sane season: " + p);
     }
 
     /**

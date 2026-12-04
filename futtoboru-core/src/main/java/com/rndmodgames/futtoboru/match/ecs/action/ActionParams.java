@@ -130,6 +130,15 @@ public final class ActionParams {
      * CAL-C: 0.45 again after "team and era" (with wetBallGain 0.3: wet days gave the home side 75 % of their matches).
      */
     public double awayNoiseGain = 0.45;
+    /**
+     * TAC-08 (placeholder D30): a pass or cross between two men under the cohesion neutral point: the input noise x
+     * (1 + gain x deficit), combination play feeling all of it, any other passing game {@code understandingOtherShare}.
+     */
+    public double understandingPassGain = 0.6;
+    /** TAC-08: a pass between men over the neutral point: the noise x (1 - lift x surplus). */
+    public double understandingPassLift = 0.1;
+    /** TAC-08: share of the pass gain a dribbling side feels. */
+    public double understandingOtherShare = 0.5;
 
     // ---- headers (BKP §1.5) -------------------------------------------------------------------------------------
 
@@ -274,6 +283,8 @@ public final class ActionParams {
                 && spinSigmaWorst >= 0, "noise");
         req(fatigueGain >= 0 && pressureGain >= 0 && wetBallGain >= 0 && awkwardGain >= 0 && stumbleGain >= 0
                 && pressureRadiusM > 0 && awayNoiseGain >= 0, "noise gains");
+        req(understandingPassGain >= 0 && understandingPassLift >= 0 && understandingPassLift < 1
+                && understandingOtherShare >= 0, "understanding (TAC-08)");
         req(headRestitution >= 0 && headDriveMax >= headDriveMin && headDriveMin >= 0, "header");
         req(laceStrikeShare >= 0 && laceStrikeShare <= 1 && laceCutChance >= 0 && laceCutChance <= 1
                 && laceCutWetFactor >= 0, "lace");

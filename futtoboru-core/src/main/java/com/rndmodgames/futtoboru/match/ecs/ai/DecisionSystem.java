@@ -201,6 +201,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         phases(tick);
+        understanding(tick);
         spots.update(tick); // B-09 / B-10: each side's support spots, goalmouth runs, the man on the ball
         c.plans.housekeeping(!play.inPlay() || c.poss.held); // S3-03: a dead or held ball ends every plan
         if (play.fullTime()) {
@@ -228,6 +229,37 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 think(i, tick); // E-19e: a man far from the ball decides on fewer thinks (same rule as perception)
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
+        }
+    }
+
+    /**
+     * TAC-08: at the start of each confusion window a side under the familiarity neutral point with the tactic in force
+     * (an ordered one at its own, C8) may lose its places for a spell: one draw per side and window on the side's own
+     * {@code ai:understanding} fork, the chance its deficit x the rate, the best leader on the field protecting. A side
+     * without readings draws nothing. No allocation.
+     */
+    private void understanding(long tick) {
+        if (tick % c.understandingWindowTicks != 0) {
+            return;
+        }
+        for (int t = 0; t < 2; t++) {
+            TeamTacticsComponent tc = c.tactics[t];
+            TeamUnderstanding u = tc.understanding();
+            if (u.neutral()) {
+                continue;
+            }
+            double roll = c.understandingRng[t].nextDouble();
+            double deficit = u.familiarityDeficit(tc.familiarityNow());
+            if (deficit <= 0) {
+                continue;
+            }
+            double chance = c.p.understandingSpellRate * deficit
+                    * (1 - c.p.understandingLeadProtect * c.bestLeadership(t));
+            if (roll < chance) {
+                tc.confusedFrom = tick;
+                tc.confusedUntil = tick + c.understandingSpellTicks;
+                tc.spells++;
+            }
         }
     }
 

@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.40"; // CAL-E: 1891+ penalty only for intentional fouls, cover tightens from 1890 (1888-90 unchanged)
+    public static final String ENGINE_VERSION = "ecs-0.41"; // TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line)
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -507,6 +507,12 @@ public final class EcsMatchEngine {
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
+        // TAC-08: each side's familiarity and cohesion (neutral: nothing changes, nothing drawn)
+        AiSetup.understanding(world, input.home().understanding(), input.away().understanding());
+        world.engine().getSystem(ActionSystem.class).setUnderstanding(Team.HOME, input.home().understanding(),
+                input.home().style() == com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle.COMBINATION);
+        world.engine().getSystem(ActionSystem.class).setUnderstanding(Team.AWAY, input.away().understanding(),
+                input.away().style() == com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle.COMBINATION);
         world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
                 .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din
 

@@ -85,12 +85,15 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
      *                     field takes the kick. Empty: the nearest outfielder takes it, as before the order existed.
      */
     public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
-            java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
+            java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
+            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
 
         public Side {
             if (sheet == null || style == null) {
                 throw new IllegalArgumentException("sheet and style are required");
             }
+            understanding = understanding != null ? understanding
+                    : com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL;
             tactics = tactics == null ? java.util.List.of() : java.util.List.copyOf(tactics);
             penaltyOrder = penaltyOrder == null ? java.util.List.of() : java.util.List.copyOf(penaltyOrder);
             for (int s : penaltyOrder) {
@@ -100,9 +103,20 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
             }
         }
 
+        /** Without understanding readings (TAC-08: neutral). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+                java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
+            this(sheet, style, penaltyOrder, tactics, null);
+        }
+
         /** The default tactic (TAC-03: every knob neutral). */
         public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder) {
-            this(sheet, style, penaltyOrder, null);
+            this(sheet, style, penaltyOrder, null, null);
+        }
+
+        /** TAC-08: the same side with its understanding (familiarity and cohesion readings; null: neutral). */
+        public Side withUnderstanding(com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u) {
+            return new Side(sheet, style, penaltyOrder, tactics, u);
         }
 
         /**
@@ -110,7 +124,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
          * tactic, entry k with order k in force; a shorter list repeats entry 0).
          */
         public Side withTactics(java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
-            return new Side(sheet, style, penaltyOrder, tactics);
+            return new Side(sheet, style, penaltyOrder, tactics, understanding);
         }
 
         /** A side with no penalty order (the nearest outfielder takes a penalty kick). */

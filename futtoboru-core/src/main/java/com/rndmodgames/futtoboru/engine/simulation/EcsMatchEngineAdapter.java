@@ -351,8 +351,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
                 size.lengthM() / 2, size.widthM() / 2);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
-                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics),
-                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics),
+                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.understanding),
+                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.understanding),
                 fixture.neutral(), home.attendance);
     }
 
@@ -375,6 +375,18 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     /** TAC-03: the toss step a frozen sheet's tactic plays (null: the captain decides). */
     static String tossStep(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
         return sheet == null ? null : compiled(sheet, fixture).step("toss");
+    }
+
+    /**
+     * TAC-08: the side's familiarity and cohesion for the ECS engine from the fixture's readings (every bench order at
+     * its own familiarity, C8); neutral when the fixture has none.
+     */
+    static com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understandingOf(
+            com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding u = fixture == null ? null
+                : fixture.understandingOf(sheet);
+        return u == null ? com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding.NEUTRAL
+                : u.ecs(TacticCatalogue.loadDefault().understanding());
     }
 
     /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
@@ -518,9 +530,13 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final List<Integer> penaltyOrder;
         /** TAC-03: the sheet's tactic for the engine, by order ({@link #tacticsOf}). */
         final List<TacticKnobs> tactics;
+        /** TAC-08: the side's familiarity and cohesion for the engine (neutral without readings). */
+        final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
-                List<Integer> penaltyOrder, List<TacticKnobs> tactics) {
+                List<Integer> penaltyOrder, List<TacticKnobs> tactics,
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
+            this.understanding = understanding;
             this.sheet = sheet;
             this.style = style;
             this.personIds = personIds;
@@ -543,9 +559,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
             return new Eleven[] {
                     new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
-                            home.tactics),
+                            home.tactics, home.understanding),
                     new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
-                            away.tactics) };
+                            away.tactics, away.understanding) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -563,7 +579,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
-                    tacticsOf(gameSheet.getTactic(), compiled(gameSheet, fixture), TacticCatalogue.loadDefault()));
+                    tacticsOf(gameSheet.getTactic(), compiled(gameSheet, fixture), TacticCatalogue.loadDefault()),
+                    understandingOf(gameSheet, fixture));
         }
     }
 

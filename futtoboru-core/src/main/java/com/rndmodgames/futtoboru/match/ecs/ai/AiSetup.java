@@ -59,6 +59,15 @@ public final class AiSetup {
         }
     }
 
+    /** TAC-08: each side's understanding (null: neutral), after {@link #install}, before the first tick. */
+    public static void understanding(MatchWorld world, TeamUnderstanding home, TeamUnderstanding away) {
+        ImmutableArray<Entity> teams = world.engine().getEntitiesFor(Families.all(TeamTacticsComponent.class));
+        for (int k = 0; k < teams.size(); k++) {
+            TeamTacticsComponent tc = teams.get(k).getComponent(TeamTacticsComponent.class);
+            tc.setUnderstanding(tc.team == Team.HOME ? home : away);
+        }
+    }
+
     /**
      * Call after the players (with bodies), the ball, the officials and {@link PlayStateComponent#attach}, before the
      * first tick.

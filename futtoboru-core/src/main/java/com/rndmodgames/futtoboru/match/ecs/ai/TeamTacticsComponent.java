@@ -65,6 +65,17 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
     /** TAC-03: a style order was put in force: the brain profiles follow the ordered style, not the passing game. */
     public boolean styleOrdered;
+    /** TAC-08: how well the side knows its tactics and its men each other (an input, fixed before kick-off). */
+    private TeamUnderstanding understanding = TeamUnderstanding.NEUTRAL;
+    /** TAC-08: the shape and style at kick-off (a change plays the ordered tactic's own familiarity, C8). */
+    private final Shape kickOffShape;
+    private final TeamStyle kickOffStyle;
+    /** TAC-08: the tick a confusion spell ends ("the men lost their places for a spell"); hashed when not neutral. */
+    public long confusedUntil = Long.MIN_VALUE;
+    /** TAC-08: the tick the current spell began (its drift pattern). */
+    public long confusedFrom = Long.MIN_VALUE;
+    /** TAC-08: the confusion spells so far. */
+    public int spells;
 
     private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
 
@@ -93,6 +104,8 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         this.lineup = small != null ? small : Lineup.of(shape);
         this.size = lineup.size();
         this.slotOf = new int[size];
+        this.kickOffShape = shape;
+        this.kickOffStyle = style;
         setEnds(ends);
         for (int k = 0; k < size; k++) {
             slotOf[k] = k;
@@ -139,6 +152,27 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             t[k] = v != null ? v : byOrder[0] != null ? byOrder[0] : TacticKnobs.NEUTRAL;
         }
         tacticByOrder = t;
+    }
+
+    /** TAC-08: sets the side's understanding (null: neutral). Before kick-off only. */
+    public void setUnderstanding(TeamUnderstanding u) {
+        understanding = u != null ? u : TeamUnderstanding.NEUTRAL;
+    }
+
+    /** TAC-08: the side's understanding ({@link TeamUnderstanding#NEUTRAL} when none was given). */
+    public TeamUnderstanding understanding() {
+        return understanding;
+    }
+
+    /** TAC-08: familiarity with the tactic in force now (an ordered tactic plays at its own, C8). */
+    public double familiarityNow() {
+        boolean changed = shape != kickOffShape || style != kickOffStyle || instruction != TeamInstruction.NONE;
+        return understanding.familiarity(shape, style, instruction, changed);
+    }
+
+    /** TAC-08: true while a confusion spell holds at {@code tick}. */
+    public boolean confused(long tick) {
+        return tick < confusedUntil;
     }
 
     /** TAC-03: the tactic in force now (the picked one with the order in force). */
@@ -372,6 +406,11 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
             h.mix("tac.instruction", instruction.ordinal());
+        }
+        if (!understanding.neutral()) { // TAC-08: a side without readings hashes as before
+            understanding.hashInto(h);
+            h.mix("und.confusedUntil", confusedUntil);
+            h.mix("und.confusedFrom", confusedFrom);
         }
         TacticKnobs tk = knobs();
         if (!tk.neutral()) { // TAC-03: the default tactic hashes as before
