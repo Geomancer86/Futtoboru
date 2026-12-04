@@ -82,6 +82,16 @@ class CommitteeHolidaySaveTest extends BaseTest {
         String text = letter.getPlainTextMessage();
         assertTrue(text.contains("Preston"), "the results are told: " + text);
         assertFalse(text.contains("holiday_"), "every key is in the bundle: " + text);
+        // the season closed while he was away: the final table, all 22 games (the live counters reset that day)
+        assertTrue(text.contains("from 22 games"), "the final table of 1888-89: " + text);
+
+        // a second, short holiday leaves its own letter (MessageManager drops a same type + title letter)
+        CommitteeHoliday again = application.getGameEngine().startHoliday(CommitteeHoliday.Until.DATE, now.plusDays(2));
+        again.run();
+        Message second = again.letter();
+        assertNotNull(second);
+        assertTrue(game.getAllMessages().contains(second), "the second letter is in the inbox too");
+        assertTrue(game.getAllMessages().contains(letter), "and the first stays");
     }
 
     private static SaveGame load() throws IOException {

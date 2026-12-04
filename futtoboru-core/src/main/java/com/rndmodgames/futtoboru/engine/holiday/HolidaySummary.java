@@ -10,6 +10,8 @@ import java.util.Map;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
@@ -43,9 +45,20 @@ public final class HolidaySummary {
     String table;
     int rollovers;
 
+    /** editions already closed (final table written) when the holiday began */
+    private final Set<CompetitionEdition> closedAtStart = new HashSet<>();
+
     HolidaySummary(SaveGame game) {
         this.from = game.getGameDate().toLocalDate();
         Club c = game.getCurrentClub();
+        League atStart = c != null ? Leagues.of(game, c) : null;
+        if (atStart != null && atStart.getEditions() != null) {
+            for (CompetitionEdition e : atStart.getEditions()) {
+                if (e != null && e.getFinalStandings() != null && !e.getFinalStandings().isEmpty()) {
+                    closedAtStart.add(e);
+                }
+            }
+        }
         this.club = c != null ? c.getId() : null;
         this.balance = c != null ? c.getClubBalance() : null;
         this.squad = squadOf(c);
@@ -96,6 +109,33 @@ public final class HolidaySummary {
                             String.valueOf(i + 1), String.valueOf(standings.size()),
                             String.valueOf(c.getPoints() != null ? c.getPoints() : 0),
                             String.valueOf(c.getMatchesPlayed()));
+                }
+            }
+        }
+        if (c.getMatchesPlayed() == null || c.getMatchesPlayed() == 0) {
+            finalTable(Leagues.of(game, c));
+        }
+    }
+
+    /**
+     * A season that closed while he was away: its final table, not the last live reading (the live counters reset on
+     * the day of the last match, so the snapshot missed that match: sitting-3 save, "33 points from 21 games").
+     */
+    private void finalTable(League league) {
+        if (league == null || league.getEditions() == null) {
+            return;
+        }
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e == null || closedAtStart.contains(e) || e.getFinalStandings() == null) {
+                continue;
+            }
+            for (LeagueStandingRow row : e.getFinalStandings()) {
+                if (row != null && club.equals(row.getClubId())) {
+                    table = LanguageModLoader.format("holiday_summary_table", league.getName(),
+                            String.valueOf(row.getPosition() != null ? row.getPosition() : 0),
+                            String.valueOf(e.getFinalStandings().size()),
+                            String.valueOf(row.getPoints() != null ? row.getPoints() : 0),
+                            String.valueOf(row.getPlayed() != null ? row.getPlayed() : 0));
                 }
             }
         }
@@ -174,7 +214,9 @@ public final class HolidaySummary {
         m.setCategory(MessageCategory.SYSTEM);
         m.setMessageType(MSG_HOLIDAY);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.getValue("holiday_summary_title"));
+        // the dates in the title: MessageManager drops a second letter of the same type and title (a later holiday)
+        m.setTitle(LanguageModLoader.getValue("holiday_summary_title") + " (" + GameFormat.mediumDate(from) + " - "
+                + GameFormat.mediumDate(game.getGameDate().toLocalDate()) + ")");
         m.setPlainTextMessage(String.join("\n", lines(game, end)));
         m.setActionData(club);
         m.setIsRead(false);
