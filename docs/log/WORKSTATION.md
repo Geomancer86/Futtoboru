@@ -1184,3 +1184,4 @@
 - 2026-12-04 · MERGE (research) · R-575 @ d6d77460 · 1,150 men 1923-25, 21 merges (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-577 Pack E 1926-28, R-578 FA Cup non-league id check 1919-26.
 - 2026-12-04 · MERGE (research) · R-576 @ b84ab48b · 140 men 1921-23 (one nickname entry removed; validate 0 errors, age check 0); branch deleted (D49). CLAIM R-579 Pack E 1928-30.
 - 2026-12-04 · MERGE (research) · R-578 @ 8e559327 · FA Cup non-league ids 1919-26 checked; 18 `dissolved` fields moved to notes (validate 18 → 0 errors); branch deleted (D49). CLAIM R-580 Pack E 1925-26 start squads.
+- 2026-12-04 · MERGE (research) · R-577 @ 84c944d9 · Pack E 1926-28 (ARS v WHU decided 2-2 by dailyafc; validate 0 errors, validate.py 0, pytest subset 236); branch deleted (D49). CLAIM R-581 Pack E 1930-32.

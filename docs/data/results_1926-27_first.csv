@@ -313,7 +313,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1926-11-20,royal-arsenal,sunderland,2,3,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League date:https://dailyafc.com/results/1926-27/
 1926-12-18,royal-arsenal,tottenham-hotspur,2,4,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League date:https://dailyafc.com/results/1926-27/
 1927-04-16,royal-arsenal,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League date:https://dailyafc.com/results/1926-27/
-,royal-arsenal,west-ham-united,8,2,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
+1926-10-16,royal-arsenal,west-ham-united,2,2,,"SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League NOTE PM (R-577 fold): 2-2 per https://dailyafc.com/results/1926-27/ (printed 16 Oct 1926), which reproduces both printed table rows; the Wikipedia grid cell prints 8-2 (R-471/R-493 rule) date:https://dailyafc.com/results/1926-27/"
 1926-12-27,sheffield-united,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League date:https://www.thevillablog.co.uk/results/1926-27/
 ,sheffield-united,blackburn-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League
 ,sheffield-united,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League

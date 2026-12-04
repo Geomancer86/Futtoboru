@@ -36,3 +36,14 @@ Cup-only non-league clubs: an existing id is reused where the staged record is a
 1. Pack E 1928-29 onwards (same method; use `&section=N` reads from the start, they were far steadier than whole-page reads).
 2. Second Division dates from more club season pages (Wolves, Swansea, Southampton, Chelsea...), Third Division dates from club pages that print them.
 3. FA Cup qualifying rounds 1926-27 and 1927-28.
+
+## Fold (R-577, 2026-12-04)
+- `incoming/R-577/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `st-albans-city` differs from the top-level record (top-level kept, sources/notes merged)

@@ -638278,5 +638278,113 @@
       "https://en.wikipedia.org/wiki/1924%E2%80%9325_Scottish_Division_Three"
     ],
     "notes": "R-570: Scottish League 1924-25, divisions as printed (Wikipedia season pages; checked in code: every row P = W+D+L, Pts = 2 per win + 1 per draw computed by the page; wins = losses in each division). Division One (champions Rangers): 1 rangers P38 W25 D10 L3 76-26 60; 2 airdrieonians P38 W25 D7 L6 85-31 57; 3 hibernian P38 W22 D8 L8 78-43 52; 4 celtic P38 W18 D8 L12 77-44 44; 5 cowdenbeath P38 W16 D10 L12 76-65 42; 6 st-mirren P38 W18 D5 L15 66-63 41; 7 partick-thistle P38 W14 D10 L14 60-61 38; 8 dundee P38 W14 D8 L16 47-54 36; 9 raith-rovers P38 W14 D8 L16 53-61 36; 10 heart-of-midlothian P38 W12 D11 L15 64-68 35; 11 st-johnstone P38 W12 D11 L15 57-72 35; 12 kilmarnock P38 W12 D9 L17 53-64 33; 13 hamilton-academical P38 W15 D3 L20 50-63 33; 14 greenock-morton P38 W12 D9 L17 46-69 33; 15 aberdeen P38 W11 D10 L17 46-56 32; 16 falkirk P38 W12 D8 L18 44-54 32; 17 queens-park P38 W11 D9 L18 50-72 31; 18 motherwell P38 W10 D10 L18 54-63 30; 19 ayr-united P38 W11 D8 L19 43-65 30; 20 third-lanark P38 W11 D8 L19 53-84 30. Division Two (champions Dundee United): 1 dundee-united P38 W20 D10 L8 58-44 50; 2 clydebank P38 W20 D8 L10 65-42 48; 3 clyde P38 W20 D7 L11 72-39 47; 4 alloa-athletic P38 W17 D11 L10 57-41 45; 5 arbroath P38 W16 D10 L12 47-46 42; 6 boness P38 W16 D9 L13 71-48 41; 7 broxburn-united P38 W16 D9 L13 48-54 41; 8 dumbarton P38 W15 D10 L13 45-44 40; 9 east-fife P38 W17 D5 L16 66-58 39; 10 kings-park P38 W15 D8 L15 54-46 38; 11 stenhousemuir P38 W15 D7 L16 51-58 37; 12 arthurlie P38 W14 D8 L16 56-60 36; 13 dunfermline-athletic P38 W14 D7 L17 62-57 35; 14 albion-rovers P38 W15 D5 L18 58-64 35; 15 armadale P38 W15 D5 L18 55-62 35; 16 bathgate P38 W12 D10 L16 58-74 34; 17 st-bernards P38 W14 D4 L20 52-71 32; 18 east-stirlingshire P38 W11 D8 L19 58-72 30; 19 johnstone P38 W12 D4 L22 53-85 28; 20 forfar-athletic P38 W10 D7 L21 46-67 27. Division Three: 1 nithsdale-wanderers P30 W18 D7 L5 81-40 43; 2 queen-of-the-south P30 W17 D6 L7 67-32 40; 3 solway-star P30 W15 D10 L5 41-28 40; 4 vale-of-leven P30 W17 D4 L9 61-43 38; 5 lochgelly-united P30 W15 D4 L11 59-41 34; 6 leith-athletic P30 W13 D5 L12 48-42 31; 7 helensburgh P30 W12 D7 L11 68-60 31; 8 peebles-rovers P30 W12 D7 L11 64-57 31; 9 royal-albert P30 W9 D8 L13 48-61 26; 10 clackmannan P30 W10 D6 L14 35-48 26; 11 galston P30 W10 D6 L14 39-70 26; 12 dykehead P29 W7 D11 L11 30-47 25; 13 beith P30 W9 D6 L15 62-74 24; 14 brechin-city P29 W9 D4 L16 51-61 22; 15 mid-annandale P30 W7 D7 L16 47-70 21; 16 montrose P30 W8 D4 L18 39-66 20. Division One: the printed rows of St Mirren, Dundee, Heart of Midlothian, St Johnstone and Queen's Park differ from the page's results grid by one result each in W/D/L and goals (page inconsistency, grid kept in the CSV). Division Two has no results grid. Division Three: Dumbarton Harp resigned after 17 matches and their record was expunged (no row); one fixture, Dykehead v Brechin City, was not played (29 games each); Nithsdale Wanderers champions, Nithsdale Wanderers and Queen of the South promoted. Dated to the season (no closing day printed). Club ids as staged or printed-name placeholders."
+  },
+  {
+    "id": "fa-1927-cup-final-cardiff-city-arsenal",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1927-04-23",
+    "effective": "1927-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1927-cup-final-cardiff-city-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup"
+    ],
+    "notes": "1927 FA Cup final, 23 April 1927, Wembley, referee William F. Bunnell (Lancashire), attendance 91,206: Cardiff City 1-0 Arsenal, Hughie Ferguson 74'. Cardiff (manager Fred Stewart): Tom Farquharson; Jimmy Nelson, Tom Watson; Fred Keenor (captain), Tom Sloan, Billy Hardy; Ernie Curtis, Sam Irving, Hughie Ferguson, Len Davies, George McLachlan. Arsenal (manager Herbert Chapman): Dan Lewis; Tom Parker, Andy Kennedy; Alf Baker, Jack Butler, Bob John; Joe Hulme, Charles Buchan (captain), Jimmy Brain, Billy Blyth, Syd Hoar. Ferguson's weak shot slipped from Lewis's hands and the keeper knocked it into his own net with an elbow; Lewis blamed his new, greasy woollen jersey (the page ties Arsenal's later habit of washing goalkeeper jerseys to it). Cardiff's win is the only time the Cup has been won by a team based outside England (page: it had been widely called the English Cup). 'Abide with Me' was sung before the match, the first time it was formally performed at a final (page). The first cup final broadcast on BBC radio (commentary George Allison and Derek McCulloch; a further 15,000 listened in Cathays Park, Cardiff, as the page prints). Cardiff's route: R3 2-1 Aston Villa (h), R4 2-0 Darlington (a), R5 2-0 Bolton Wanderers (a), QF 0-0 Chelsea (a) and 3-2 (h replay), SF 3-0 Reading (Molineux). Arsenal's route (docs/data/facup_1926-27.csv): R3 3-2 Sheffield United (a), R4 2-2 Port Vale (a) and 1-0 (h), R5 2-0 Liverpool, QF 2-1 Wolverhampton Wanderers, SF 2-1 Southampton (Stamford Bridge)."
+  },
+  {
+    "id": "press-1927-first-league-match-radio-commentary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-01-22",
+    "effective": "1927-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-first-league-match-radio-commentary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teddy_Wakelam",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Arsenal_F.C._season",
+      "https://dailyafc.com/results/1926-27/"
+    ],
+    "notes": "First live radio commentary of a League match: Arsenal v Sheffield United at Highbury, a 1-1 draw. The Teddy Wakelam page prints the match (Arsenal v Sheffield United 1-1, commentary by Wakelam and C. A. Lewis 'on British radio') and that it came 'a week after' his rugby debut on 15 January 1927 but prints no date for the football commentary; the date 22 January 1927 is the date the Wikipedia 1926-27 Arsenal season page and dailyafc.com print for Arsenal's only 1-1 home League match with Sheffield United. The Radio Times printed a numbered field diagram for listeners; the page says 'Back to Square One' is believed to come from it (that diagram is tied on the page to the 15 January rugby match, not the football one). Whether the BBC alone carried it is not stated on the page read."
+  },
+  {
+    "id": "press-1928-dixie-dean-60-league-goals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-05-05",
+    "effective": "1928-05-05",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-dixie-dean-60-league-goals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dixie_Dean",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "1927-28 First Division: Everton won the title (20-13-9, 102-66, as printed on the Wikipedia League page) and their centre-forward Dixie Dean scored 60 League goals, a record for a top-flight season that the Dean page says still stands (63 goals in 41 appearances in all competitions: 60 League, 3 FA Cup; Everton scored 102 League goals). The page prints no date or opponent for the 60th goal, so the date is the season end (the last League day was Sat 5 May 1928 on the club season pages read) with season certainty."
+  },
+  {
+    "id": "fa-1928-cup-final-blackburn-rovers-huddersfield-town",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1928-04-21",
+    "effective": "1928-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1928-cup-final-blackburn-rovers-huddersfield-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_FA_Cup"
+    ],
+    "notes": "1928 FA Cup final, 21 April 1928, Wembley, referee T. G. Bryan, attendance 92,041: Blackburn Rovers 3-1 Huddersfield Town; Roscamp 1' and 82', McLean 22' for Blackburn, Jackson 55' for Huddersfield (as printed on the Wikipedia FA Cup page). Semi-finals: Blackburn Rovers 1-0 Arsenal (24 March, Filbert Street, Leicester); Huddersfield Town 2-2 Sheffield United (24 March, Old Trafford), 0-0 (26 March, Goodison Park) and 1-0 (second replay, 2 April, Maine Road). Rounds in docs/data/facup_1927-28.csv."
   }
 ]
