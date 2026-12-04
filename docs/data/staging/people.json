@@ -82765,12 +82765,13 @@
     "id": "billy-watson-1865-2",
     "firstName": "Billy",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1893-12-31",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.statscrew.com/worldfootball/roster/t-HUDTO460/y-1925"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -92202,13 +92203,14 @@
     "id": "george-hobson-1865",
     "firstName": "George",
     "lastName": "Hobson",
-    "born": "1865",
+    "born": "1903-06-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season",
       "https://en.wikipedia.org/wiki/1924%E2%80%9325_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season",
+      "https://www.statscrew.com/worldfootball/roster/t-HUDTO460/y-1925"
     ],
     "notes": "R-106: named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1924%E2%80%9325_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
   },
@@ -92327,12 +92329,13 @@
     "id": "elvet-collins-1865",
     "firstName": "Elvet",
     "lastName": "Collins",
-    "born": "1865",
+    "born": "1902-10-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1925_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1925_FA_Cup_final",
+      "https://www.statscrew.com/worldfootball/roster/t-CARCI622/y-1925"
     ],
     "notes": "R-106: named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
   },
@@ -92442,12 +92445,13 @@
     "id": "alfie-hagan-1865",
     "firstName": "Alfie",
     "lastName": "Hagan",
-    "born": "1865",
+    "born": "1895-11-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1925_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1925_FA_Cup_final",
+      "https://www.statscrew.com/worldfootball/roster/t-CARCI622/y-1925"
     ],
     "notes": "R-106: named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
   },
@@ -92602,12 +92606,13 @@
     "id": "jack-page-1865",
     "firstName": "Jack",
     "lastName": "Page",
-    "born": "1865",
+    "born": "1886-03-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1925_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1925_FA_Cup_final",
+      "https://www.statscrew.com/worldfootball/roster/t-CARCI622/y-1925"
     ],
     "notes": "R-106: named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
   },
@@ -93056,12 +93061,13 @@
     "id": "sam-cookson-1896",
     "firstName": "Sam",
     "lastName": "Cookson",
-    "born": "1896",
+    "born": "1896-11-22",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1926_FA_Cup_final",
-      "https://www.wikidata.org/wiki/Q7407342"
+      "https://www.wikidata.org/wiki/Q7407342",
+      "https://www.statscrew.com/worldfootball/roster/t-MANCI369/y-1925"
     ],
     "notes": "R-106: birth 1896 from Wikidata (https://www.wikidata.org/wiki/Q7407342, exact name + club in his club list); year only (Wikidata gives 1 January); named on https://en.wikipedia.org/wiki/1926_FA_Cup_final. Nationality defaults to England unless a page prints one."
   },
@@ -491398,12 +491404,13 @@
     "id": "norman-rodgers-blackburn-rovers-1865",
     "firstName": "Norman",
     "lastName": "Rodgers",
-    "born": "1865",
+    "born": "1891-01-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
-      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)"
+      "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
+      "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -491424,14 +491431,15 @@
     "id": "joe-hodkinson-blackburn-rovers-1865",
     "firstName": "Joe",
     "lastName": "Hodkinson",
-    "born": "1865",
+    "born": "1889-05-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -492161,14 +492169,15 @@
     "id": "louis-weller-everton-1865",
     "firstName": "Louis",
     "lastName": "Weller",
-    "born": "1865",
+    "born": "1887-05-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-EVEFC735/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at everton in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -492217,14 +492226,15 @@
     "id": "william-brown-everton-1865",
     "firstName": "William",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1897-05-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-EVEFC735/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at everton in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -492572,13 +492582,14 @@
     "id": "tom-curry-1865",
     "firstName": "Tom",
     "lastName": "Curry",
-    "born": "1865",
+    "born": "1894-09-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-NEWUN757/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at newcastle-united in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493189,14 +493200,17 @@
     "id": "fred-pagnam-1865",
     "firstName": "Fred",
     "lastName": "Pagnam",
-    "born": "1865",
+    "born": "1891-09-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/4034 (and 4035-4075, the 1919-20 Liverpool league pages read)",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://en.wikipedia.org/wiki/Fred_Pagnam",
+      "https://www.wikidata.org/wiki/Q2901468",
+      "https://www.statscrew.com/worldfootball/roster/t-ARSFC764/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at royal-arsenal in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -493802,13 +493816,14 @@
     "id": "sammy-richardson-1865",
     "firstName": "Sammy",
     "lastName": "Richardson",
-    "born": "1865",
+    "born": "1894-08-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1919.htm",
       "https://www.lfchistory.net/games/3424 (and 3425-3465, the 1920-21 Liverpool league pages read)",
-      "https://www.bounder.friardale.co.uk/Results/1920.htm"
+      "https://www.bounder.friardale.co.uk/Results/1920.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-WESAL204/y-1919"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at west-bromwich-albion in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -508669,12 +508684,13 @@
     "id": "david-raitt-everton-1865",
     "firstName": "David",
     "lastName": "Raitt",
-    "born": "1865",
+    "born": "1894-12-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1922.htm",
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-EVEFC735/y-1925"
     ],
     "notes": "R-573: full name as printed on a fetched page placing him at everton in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-575: full name as printed on a fetched page placing him at everton in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -508747,12 +508763,13 @@
     "id": "alex-mackie-royal-arsenal-1865",
     "firstName": "Alex",
     "lastName": "Mackie",
-    "born": "1865",
+    "born": "1903-02-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1922.htm",
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-ARSFC764/y-1925"
     ],
     "notes": "R-573: full name as printed on a fetched page placing him at royal-arsenal in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-575: full name as printed on a fetched page placing him at royal-arsenal in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -508975,12 +508992,13 @@
     "id": "jack-crisp-blackburn-rovers-1865",
     "firstName": "Jack",
     "lastName": "Crisp",
-    "born": "1865",
+    "born": "1896-11-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.bounder.friardale.co.uk/Results/1922.htm",
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1925"
     ],
     "notes": "R-573: full name as printed on a fetched page placing him at blackburn-rovers in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-575: full name as printed on a fetched page placing him at blackburn-rovers in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -509173,11 +509191,12 @@
     "id": "arthur-andrews-sunderland-1865",
     "firstName": "Arthur",
     "lastName": "Andrews",
-    "born": "1865",
+    "born": "1901-01-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-SUNAF825/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at sunderland in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -509209,11 +509228,12 @@
     "id": "billy-clunas-sunderland-1865",
     "firstName": "Billy",
     "lastName": "Clunas",
-    "born": "1865",
+    "born": "1899-04-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-SUNAF825/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at sunderland in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -509739,11 +509759,12 @@
     "id": "harry-dutton-west-bromwich-albion-1865",
     "firstName": "Harry",
     "lastName": "Dutton",
-    "born": "1865",
+    "born": "1898-01-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1923.htm"
+      "https://www.bounder.friardale.co.uk/Results/1923.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-WESAL204/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at west-bromwich-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -510245,11 +510266,12 @@
     "id": "norman-watson-leicester-fosse-1865",
     "firstName": "Norman",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1899-12-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.bounder.friardale.co.uk/Results/1924.htm"
+      "https://www.bounder.friardale.co.uk/Results/1924.htm",
+      "https://www.statscrew.com/worldfootball/roster/t-LEICI134/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at leicester-fosse in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -512824,11 +512846,12 @@
     "id": "archie-rawlings-liverpool-1865",
     "firstName": "Archie",
     "lastName": "Rawlings",
-    "born": "1865",
+    "born": "1891-10-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)"
+      "https://www.lfchistory.net/games/3550 (and the 1923-24 Liverpool league pages 3551, 3560, 3570, 3575, 3580, 3585, 3590 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-LIVFC212/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at liverpool in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513200,11 +513223,12 @@
     "id": "jimmy-porter-bury-1865",
     "firstName": "Jimmy",
     "lastName": "Porter",
-    "born": "1865",
+    "born": "1901-07-31",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-BURFC527/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at bury in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513249,11 +513273,12 @@
     "id": "wally-amos-bury-1865",
     "firstName": "Wally",
     "lastName": "Amos",
-    "born": "1865",
+    "born": "1899-09-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-BURFC527/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at bury in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513322,11 +513347,12 @@
     "id": "tommy-urwin-newcastle-united-1865",
     "firstName": "Tommy",
     "lastName": "Urwin",
-    "born": "1865",
+    "born": "1896-02-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-NEWUN757/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at newcastle-united in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513370,11 +513396,12 @@
     "id": "bernie-harris-sheffield-united-1865",
     "firstName": "Bernie",
     "lastName": "Harris",
-    "born": "1865",
+    "born": "1901-03-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-SHEUN282/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at sheffield-united in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513742,11 +513769,12 @@
     "id": "jack-armand-leeds-united-1865",
     "firstName": "Jack",
     "lastName": "Armand",
-    "born": "1865",
+    "born": "1898-08-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-LEEUN127/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at leeds-united in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -513790,11 +513818,12 @@
     "id": "dickie-baugh-west-bromwich-albion-1865",
     "firstName": "Dickie",
     "lastName": "Baugh",
-    "born": "1865",
+    "born": "1896-03-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-WESAL204/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at west-bromwich-albion in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -514073,11 +514102,12 @@
     "id": "jim-barrett-west-ham-united-1865",
     "firstName": "Jim",
     "lastName": "Barrett",
-    "born": "1865",
+    "born": "1907-01-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)"
+      "https://www.lfchistory.net/games/3592 (and the 1924-25 Liverpool league pages 3593-3633 read)",
+      "https://www.statscrew.com/worldfootball/roster/t-WESUN209/y-1925"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at west-ham-united in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518760,11 +518790,12 @@
     "id": "james-jackson-liverpool-1865",
     "firstName": "James",
     "lastName": "Jackson",
-    "born": "1865",
+    "born": "1900-12-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-LIVFC212/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at liverpool in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518874,11 +518905,12 @@
     "id": "alex-kane-west-ham-united-1865",
     "firstName": "Alex",
     "lastName": "Kane",
-    "born": "1865",
+    "born": "1897-10-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-WESUN209/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at west-ham-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518886,11 +518918,12 @@
     "id": "alf-earl-west-ham-united-1865",
     "firstName": "Alf",
     "lastName": "Earl",
-    "born": "1865",
+    "born": "1903-03-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-WESUN209/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at west-ham-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518948,11 +518981,12 @@
     "id": "albert-virr-everton-1865",
     "firstName": "Albert",
     "lastName": "Virr",
-    "born": "1865",
+    "born": "1902-08-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-EVEFC735/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at everton in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -518960,11 +518994,12 @@
     "id": "louis-page-burnley-1865",
     "firstName": "Louis",
     "lastName": "Page",
-    "born": "1865",
+    "born": "1899-03-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BURFC518/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at burnley in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519103,11 +519138,12 @@
     "id": "john-stoneham-sunderland-1865",
     "firstName": "John",
     "lastName": "Stoneham",
-    "born": "1865",
+    "born": "1892-06-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-SUNAF825/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sunderland in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519127,11 +519163,12 @@
     "id": "george-henderson-sunderland-1865",
     "firstName": "George",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1902-01-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-SUNAF825/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sunderland in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519139,11 +519176,12 @@
     "id": "billy-death-sunderland-1865",
     "firstName": "Billy",
     "lastName": "Death",
-    "born": "1865",
+    "born": "1900-11-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-SUNAF825/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sunderland in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519163,11 +519201,12 @@
     "id": "edward-rooke-west-bromwich-albion-1865",
     "firstName": "Edward",
     "lastName": "Rooke",
-    "born": "1865",
+    "born": "1899-11-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-WESAL204/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at west-bromwich-albion in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519175,11 +519214,12 @@
     "id": "len-darnell-west-bromwich-albion-1865",
     "firstName": "Len",
     "lastName": "Darnell",
-    "born": "1865",
+    "born": "1905-09-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-WESAL204/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at west-bromwich-albion in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519200,11 +519240,12 @@
     "id": "norman-wilson-bury-1865",
     "firstName": "Norman",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1901-07-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BURFC527/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at bury in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519256,11 +519297,12 @@
     "id": "walter-brayshaw-blackburn-rovers-1865",
     "firstName": "Walter",
     "lastName": "Brayshaw",
-    "born": "1865",
+    "born": "1898-06-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at blackburn-rovers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519268,11 +519310,12 @@
     "id": "tommy-mitchell-blackburn-rovers-1865",
     "firstName": "Tommy",
     "lastName": "Mitchell",
-    "born": "1865",
+    "born": "1905-06-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at blackburn-rovers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519319,11 +519362,12 @@
     "id": "willie-wilson-newcastle-united-1865",
     "firstName": "Willie",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1900-09-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-NEWUN757/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at newcastle-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519331,11 +519375,12 @@
     "id": "bert-chandler-newcastle-united-1865",
     "firstName": "Bert",
     "lastName": "Chandler",
-    "born": "1865",
+    "born": "1897-01-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-NEWUN757/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at newcastle-united in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519368,11 +519413,12 @@
     "id": "george-jakeman-aston-villa-1865",
     "firstName": "George",
     "lastName": "Jakeman",
-    "born": "1865",
+    "born": "1899-04-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-ASTVI909/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at aston-villa in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519417,11 +519463,12 @@
     "id": "ernie-thornborough-bolton-wanderers-1865",
     "firstName": "Ernie",
     "lastName": "Thornborough",
-    "born": "1865",
+    "born": "1902-01-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BOLWA350/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at bolton-wanderers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -519477,11 +519524,12 @@
     "id": "albert-picken-bolton-wanderers-1865",
     "firstName": "Albert",
     "lastName": "Picken",
-    "born": "1865",
+    "born": "1904-08-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.lfchistory.net/games/3634"
+      "https://www.lfchistory.net/games/3634",
+      "https://www.statscrew.com/worldfootball/roster/t-BOLWA350/y-1925"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at bolton-wanderers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
@@ -524514,11 +524562,12 @@
     "id": "james-mccrae-newton-heath-1865",
     "firstName": "James",
     "lastName": "McCrae",
-    "born": "1865",
+    "born": "1894-09-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.mufcinfo.com/manupag/season/1925-1926"
+      "https://www.mufcinfo.com/manupag/season/1925-1926",
+      "https://www.statscrew.com/worldfootball/roster/t-MANUN373/y-1925"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at newton-heath in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },

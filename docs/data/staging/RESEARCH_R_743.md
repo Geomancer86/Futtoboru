@@ -24,3 +24,8 @@ Branch `ws/R-R-743`, 2026-12-04. Output: `proposed/positions_R-743.json` (R-735 
 ## Gate (pack_gate.measure on a scratch copy with the sidecar)
 - 1919-20 men with a position: 0% -> 17.8%.
 - 1925-26 men with a position: 0% -> 1.2%.
+
+## Fold (R-743, 2026-12-04)
+- `incoming/R-743/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-743.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
