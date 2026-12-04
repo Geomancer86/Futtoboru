@@ -616494,5 +616494,1765 @@
       "https://da.wikipedia.org/wiki/Fodboldturneringen"
     ],
     "notes": "Fodboldturneringen (Copenhagen football tournament, 1889-90 to 1902-03) 1897-98: champion KB (Kjobenhavns Boldklub) [kjobenhavns-boldklub], 3rd title, as printed in the da Wikipedia champions list (1891-92 and 1899-1900 have no winner declared; earlier winners AB 1889-90, KB 1890-91, AB 1892-93). No tables, dates or results printed; season placeholder date. The page does not name the organiser (the KBU, later DBU, page prints nothing for 1893-98)."
+  },
+  {
+    "id": "press-1894-r452-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1893-94/april1894.html"
+    ],
+    "notes": "Lancashire Senior Cup final 1893-94: Everton beat Bolton Wanderers, 2-1 (Everton). Venue as printed: Hyde Road, Manchester. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Everton [everton]; Bolton Wanderers [bolton-wanderers]. Liverpool Mercury (Everton Chronicles, report headed 16 April 1894) says the match was played \"on Saturday\" at Ardwick, Manchester, \"the attendance was only about 8,000\" (against 7,000 on the cup page); no calendar day is printed, so none is staged."
+  },
+  {
+    "id": "press-1895-r452-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1894-95/april1895.html"
+    ],
+    "notes": "Lancashire Senior Cup final 1894-95: Preston North End beat Everton, 2-0 (Preston North End). Venue as printed: Ewood Park, Blackburn. Crowd as printed: 8,000. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Preston North End [preston-north-end]; Everton [everton]. Reports headed 1 April 1895 (Liverpool Mercury, Athletic News) say the final was played \"on Saturday\" at Blackburn (Ewood Park per Athletic News), about 8,000 present; the Yorkshire Herald says 10,000. No calendar day is printed."
+  },
+  {
+    "id": "press-1896-r452-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1895-96: Blackburn Rovers beat Bury, 1-1, replay 2-0 (Blackburn Rovers). Venue as printed: Burnden Park, Bolton. Crowd as printed: 13,000 (first game); 17,529 (replay). Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Blackburn Rovers [blackburn-rovers]; Bury [bury]. The cup page prints one venue for both games. No dates found."
+  },
+  {
+    "id": "press-1897-r452-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup"
+    ],
+    "notes": "Lancashire Senior Cup final 1896-97: Everton beat Manchester City, 2-0 (Everton). Venue as printed: Ewood Park, Blackburn. Crowd as printed: 8,000. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Everton [everton]; Manchester City [ardwick]. Manchester City is staged as `ardwick` (the club renamed in 1894; unchecked pairing)."
+  },
+  {
+    "id": "press-1898-r452-lancashire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-lancashire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season"
+    ],
+    "notes": "Lancashire Senior Cup final 1897-98: Newton Heath beat Blackburn Rovers, 2-1 (Newton Heath). Venue as printed: Goodison Park, Liverpool. Crowd as printed: 5,000. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Newton Heath [newton-heath]; Blackburn Rovers [blackburn-rovers]. The Newton Heath 1897-98 season page confirms the 2-1 win over Blackburn Rovers and prints no date, venue or crowd."
+  },
+  {
+    "id": "press-1894-r452-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1893-94: Wolverhampton Wanderers and West Bromwich Albion drew 3-3 (trophy shared); no runner-up. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; West Bromwich Albion [west-bromwich-albion]. Cup page note: \"Trophy shared.\""
+  },
+  {
+    "id": "press-1895-r452-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1894-95: West Bromwich Albion beat Aston Villa, 1-0 (West Bromwich Albion), after a 0-0 first match. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: West Bromwich Albion [west-bromwich-albion]; Aston Villa [aston-villa]. Cup page: replay; first match 0-0."
+  },
+  {
+    "id": "press-1896-r452-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1895-96: Aston Villa beat Sheffield United, 3-0 (Aston Villa). Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Aston Villa [aston-villa]; Sheffield United [sheffield-united]."
+  },
+  {
+    "id": "press-1897-r452-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1896-97: Walsall beat Wolverhampton Wanderers, 2-1 (Walsall). Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Walsall [walsall]; Wolverhampton Wanderers [wolverhampton-wanderers]. Walsall is staged as `walsall` (Walsall Town Swifts merged in 1888)."
+  },
+  {
+    "id": "press-1898-r452-birmingham-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-birmingham-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Senior_Cup"
+    ],
+    "notes": "Birmingham Senior Cup final 1897-98: Walsall beat Wolverhampton Wanderers, 3-0 (Walsall). Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Walsall [walsall]; Wolverhampton Wanderers [wolverhampton-wanderers]."
+  },
+  {
+    "id": "press-1894-r452-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1893-94: Aston Villa beat Wolverhampton Wanderers, score printed \"2 1\" (Aston Villa). Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Aston Villa [aston-villa]; Wolverhampton Wanderers [wolverhampton-wanderers]. The cup page prints the score as \"2 1\" with no dash; read here as 2-1, unverified."
+  },
+  {
+    "id": "press-1895-r452-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1894-95: Burton Wanderers beat Wolverhampton Wanderers, 2-0 (Burton Wanderers). Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Burton Wanderers [burton-wanderers]; Wolverhampton Wanderers [wolverhampton-wanderers]."
+  },
+  {
+    "id": "press-1896-r452-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1895-96: Aston Villa beat Stoke, 5-0 (Aston Villa). Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Aston Villa [aston-villa]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1897-r452-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1896-97: Wolverhampton Wanderers beat Stoke, 2-0 (Wolverhampton Wanderers). Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Wolverhampton Wanderers [wolverhampton-wanderers]; Stoke [stoke]."
+  },
+  {
+    "id": "press-1898-r452-staffordshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-staffordshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_Senior_Cup"
+    ],
+    "notes": "Staffordshire Senior Cup final 1897-98: Burslem Port Vale beat West Bromwich Albion, 1-0 (Burslem Port Vale). Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Burslem Port Vale [burslem-port-vale]; West Bromwich Albion [west-bromwich-albion]."
+  },
+  {
+    "id": "press-1894-r452-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1893-94: Mexborough beat Sheffield United reserves; score not printed. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Mexborough [mexborough]; Sheffield United reserves [sheffield-united]. Cup page note: \"League format\". Venue and crowd not printed. The page lists reserve sides; \"reserves\" are staged under the parent club."
+  },
+  {
+    "id": "press-1895-r452-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1894-95: The Wednesday reserves beat Sheffield United reserves; score not printed. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: The Wednesday reserves [sheffield-wednesday]; Sheffield United reserves [sheffield-united]. Cup page note: \"League format\". Venue and crowd not printed. The page lists reserve sides; \"reserves\" are staged under the parent club."
+  },
+  {
+    "id": "press-1896-r452-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1895-96: Mexborough beat Sheffield United reserves; score not printed. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Mexborough [mexborough]; Sheffield United reserves [sheffield-united]. Cup page note: \"League format\". Venue and crowd not printed. The page lists reserve sides; \"reserves\" are staged under the parent club."
+  },
+  {
+    "id": "press-1897-r452-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1896-97: Sheffield United reserves beat Wath, 3-0 (Sheffield United reserves). Venue as printed: Olive Grove. Crowd not printed. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Sheffield United reserves [sheffield-united]; Wath [wath-upon-dearne]. Wath staged as `wath-upon-dearne` (unchecked pairing). The page lists reserve sides; \"reserves\" are staged under the parent club."
+  },
+  {
+    "id": "press-1898-r452-sheffield-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-sheffield-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_Senior_Cup"
+    ],
+    "notes": "Sheffield Challenge Cup (Sheffield and Hallamshire Senior Cup) final 1897-98: Sheffield United reserves beat The Wednesday reserves, 3-1 (Sheffield United reserves). Venue as printed: Bramall Lane. Crowd as printed: 2,000. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Sheffield United reserves [sheffield-united]; The Wednesday reserves [sheffield-wednesday]. The page lists reserve sides; \"reserves\" are staged under the parent club."
+  },
+  {
+    "id": "press-1895-r452-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1894-95: Mexborough beat Chesterfield; score not printed. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Mexborough [mexborough]; Chesterfield [chesterfield-town]. Cup page note: \"League format, played under the auspices of the Sheffield & District Football League\". Chesterfield staged as `chesterfield-town` (the original club; unchecked pairing)."
+  },
+  {
+    "id": "press-1896-r452-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1895-96: Sheffield United reserves beat Barnsley St. Peters; score not printed. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Sheffield United reserves [sheffield-united]; Barnsley St. Peters [barnsley]. Cup page note: \"League format\". Barnsley St. Peter's staged as `barnsley` (unchecked pairing)."
+  },
+  {
+    "id": "press-1897-r452-wharncliffe-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-wharncliffe-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wharncliffe_Charity_Cup"
+    ],
+    "notes": "Wharncliffe Charity Cup final 1896-97: Sheffield United reserves beat The Wednesday reserves; score not printed. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Sheffield United reserves [sheffield-united]; The Wednesday reserves [sheffield-wednesday]. Cup page note: \"League format\"."
+  },
+  {
+    "id": "press-1894-r452-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1893-94/april1894.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1893-94: Everton beat Liverpool, 4-0 (Everton). Venue as printed: Police Athletic Ground. Crowd not printed on the cup page. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Everton [everton]; Liverpool [liverpool]. CONFLICT: the Liverpool Courier (Everton Chronicles, report headed 1 May 1894, \"last evening\") prints Everton Combination 3, Liverpool Reserves 0, Police Athletic ground, Fairfield, \"before 4,000 specatators\"; the cup page prints 4-0. No calendar day is printed, none staged."
+  },
+  {
+    "id": "press-1895-r452-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-29",
+    "effective": "1895-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1894-95/april1895.html",
+      "https://bluecorrespondent.co.uk/1894-95/may1895.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1894-95: Everton beat Liverpool, 3-0 (Everton). Venue as printed: Goodison Park. Clubs: Everton [everton]; Liverpool [liverpool]. Match date 1895-04-29: Liverpool Daily Post of Saturday 20 April 1895 announced the match \"on Monday, the 29th inst\" at Goodison Park, kick-off 6 p.m.; its report headed \"Liverpool Cup Final\" is dated Tuesday 30 April 1895 and a note of 4 May 1895 says \"Monday evening\". Score and crowd were not in the pages read (score from the cup page)."
+  },
+  {
+    "id": "press-1896-r452-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1895-96/april1896.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1895-96: Everton beat Chester, 4-0 (Everton). Venue as printed: Goodison Park. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Everton [everton]; Chester [chester]. Chester Observer report headed 4 April 1896: played \"on Saturday\", \"the Cestrians retired beaten by 4 goals to nil\", crowd \"estimated at not more than 500\". The report weekday is not a printed match date, so none is staged."
+  },
+  {
+    "id": "press-1897-r452-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1896-97/april1897.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1896-97: Rock Ferry beat Everton, 2-1 (Rock Ferry). Venue as printed: Goodison Park. Crowd as printed: about 3,000 persons (Liverpool Mercury). Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Rock Ferry [rock-ferry]; Everton [everton]. Liverpool Mercury report headed 30 April 1897: \"Everton Reserves 1, Rock Ferry 2\", played \"last evening\"; no calendar day is printed, none staged."
+  },
+  {
+    "id": "press-1898-r452-liverpool-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-23",
+    "effective": "1898-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-liverpool-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1897-98/april1898.html"
+    ],
+    "notes": "Liverpool Senior Cup final 1897-98: Everton beat New Brighton Tower, 3-0 (Everton). Venue as printed: Goodison Park. Crowd about 2,000 (Liverpool Mercury; \"a very fair audience\" in the Echo). Clubs: Everton [everton]; New Brighton Tower [new-brighton-tower]. Match date 1898-04-23: Liverpool Football Echo report headed \"April 23, 1898\" (\"Liverpool Cup Final\", \"today at Goodison Park\"); the Glasgow Herald of 25 April says \"on Saturday\". The Mercury (25 April 1898) prints \"Everton Reserves 3, New Brighton Tower 0\"."
+  },
+  {
+    "id": "press-1894-r452-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-07",
+    "effective": "1894-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1893-94: Bury beat Heywood Central, 4-2 (Bury). Venue as printed: Hyde Road (Ardwick AFC). Crowd as printed: around 5000. Clubs: Bury [bury]; Heywood Central [heywood-central]. Date as printed: Saturday 7 April 1894."
+  },
+  {
+    "id": "press-1895-r452-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-08",
+    "effective": "1895-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1894-95: Bolton Wanderers beat Bury, 0-0, replay 3-2 (Bolton Wanderers). Venue as printed: Bank Street (Newton Heath FC), first game; Hyde Road (Manchester City FC), replay. Crowd as printed: around 7000 (first game); around 4000 (replay). Clubs: Bolton Wanderers [bolton-wanderers]; Bury [bury]. Dates as printed: Saturday 30 March 1895 (first game); Monday 8 April 1895 (replay, the staged date)."
+  },
+  {
+    "id": "press-1896-r452-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-11",
+    "effective": "1896-04-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1895-96: Bury beat Manchester City, 2-1 (Bury). Venue as printed: Bank Street (Newton Heath FC). Crowd as printed: around 12000. Clubs: Bury [bury]; Manchester City [ardwick]. Date as printed: Saturday 11 April 1896. Manchester City staged as `ardwick` (unchecked pairing)."
+  },
+  {
+    "id": "press-1897-r452-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-03",
+    "effective": "1897-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1896-97: Bury beat Bolton Wanderers, 3-1 (Bury). Venue as printed: Hyde Road (Manchester City FC). Crowd as printed: around 10000. Clubs: Bury [bury]; Bolton Wanderers [bolton-wanderers]. Date as printed: Saturday 3 April 1897."
+  },
+  {
+    "id": "press-1898-r452-manchester-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-18",
+    "effective": "1898-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-manchester-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Senior_Cup"
+    ],
+    "notes": "Manchester Senior Cup final 1897-98: Stockport County beat Manchester City, 2-1 in the replay (Stockport County); the first game on Saturday 9 April 1898 at Fallowfield Stadium (Manchester Athletics Club), printed \"VOID 0-4\" (crowd around 25000), was declared void. Replay venue: Bank Street (Newton Heath FC); crowd not printed. Clubs: Stockport County [stockport-county]; Manchester City [ardwick]. Date as printed: Monday 18 April 1898 (replay, the staged date). The page does not say why the first game was void."
+  },
+  {
+    "id": "press-1894-r452-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1893-94: Bulwell United beat Newstead Byron, 1-0 (Bulwell United). Venue as printed: Hucknall. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Bulwell United [bulwell-united]; Newstead Byron [newstead-byron]."
+  },
+  {
+    "id": "press-1895-r452-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1894-95: Newark beat Notts County Reserves, 2-0 (Newark). Venue as printed: Bulwell. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Newark [newark-fc]; Notts County Reserves [notts-county]. Newark staged as `newark-fc` (unchecked pairing). Reserves are staged under the parent club."
+  },
+  {
+    "id": "press-1896-r452-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1895-96: Nottingham Forest Reserves beat Newstead Byron, 2-1 (Nottingham Forest Reserves). Venue as printed: Bulwell. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Nottingham Forest Reserves [nottingham-forest]; Newstead Byron [newstead-byron]. Reserves are staged under the parent club."
+  },
+  {
+    "id": "press-1897-r452-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1896-97: Nottingham Forest Reserves beat Hucknall St John's, 2-0 (Nottingham Forest Reserves). Venue as printed: Trent Bridge. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Nottingham Forest Reserves [nottingham-forest]; Hucknall St John's [hucknall-st-johns]. Reserves are staged under the parent club."
+  },
+  {
+    "id": "press-1898-r452-nottinghamshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-nottinghamshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
+    ],
+    "notes": "Nottinghamshire Senior Cup final 1897-98: Hucknall St John's beat Nottingham Forest Reserves, 1-0 (Hucknall St John's). Venue as printed: Bulwell. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Hucknall St John's [hucknall-st-johns]; Nottingham Forest Reserves [nottingham-forest]. Reserves are staged under the parent club."
+  },
+  {
+    "id": "press-1895-r452-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1894-95: Ilkeston Town beat Blackwell, 3-0 (Ilkeston Town). Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Ilkeston Town [ilkeston-town-1882]; Blackwell [no staged club]. Cup page prints \"Ilkeston Town (1880s)\"; staged as `ilkeston-town-1882` (unchecked pairing)."
+  },
+  {
+    "id": "press-1896-r452-derbyshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-derbyshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derbyshire_Senior_Cup"
+    ],
+    "notes": "Derbyshire Senior Cup final 1895-96: Ilkeston Town beat Blackwell, 2-1 (Ilkeston Town), after a 0-0 first match. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Ilkeston Town [ilkeston-town-1882]; Blackwell [no staged club]. Cup page: replay; first match 0-0."
+  },
+  {
+    "id": "press-1894-r452-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1893-94: Macclesfield beat Chester, 2-1 in the replay (Macclesfield), after a 1-1 first match. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Macclesfield [macclesfield-town]; Chester [chester]."
+  },
+  {
+    "id": "press-1895-r452-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1894-95: Chester beat Macclesfield, 2-1 (Chester). Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Chester [chester]; Macclesfield [macclesfield-town]."
+  },
+  {
+    "id": "press-1896-r452-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1895-96: Macclesfield beat Crewe Alexandra, 2-0 (Macclesfield). Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Macclesfield [macclesfield-town]; Crewe Alexandra [crewe-alexandra]."
+  },
+  {
+    "id": "press-1897-r452-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "Cheshire Senior Cup final 1896-97: Chester beat Northwich Victoria, 2-1 in the replay (Chester), after a 1-1 first match. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Chester [chester]; Northwich Victoria [northwich-victoria]."
+  },
+  {
+    "id": "press-1898-r452-cheshire-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-cheshire-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup",
+      "https://bluecorrespondent.co.uk/1897-98/april1898.html"
+    ],
+    "notes": "Cheshire Senior Cup final 1897-98: New Brighton Tower beat Nantwich, 1-0 (New Brighton Tower). Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: New Brighton Tower [new-brighton-tower]; Nantwich [nantwich-town]. Nantwich staged as `nantwich-town` (unchecked pairing). The Liverpool Football Echo of 23 April 1898 says the Tower beat Nantwich \"last Saturday\" (no score, venue or crowd)."
+  },
+  {
+    "id": "press-1894-r452-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1893-94: Sunderland 'A' won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Sunderland 'A' [sunderland]. Sunderland 'A' staged under `sunderland` (reserve side)."
+  },
+  {
+    "id": "press-1895-r452-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1894-95: Stockton won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Stockton [stockton]."
+  },
+  {
+    "id": "press-1896-r452-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1895-96: Tow Law won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Tow Law [tow-law]."
+  },
+  {
+    "id": "press-1897-r452-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1896-97: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Darlington [darlington]."
+  },
+  {
+    "id": "press-1898-r452-durham-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-durham-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "notes": "Durham Challenge Cup final 1897-98: Stockton won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Stockton [stockton]."
+  },
+  {
+    "id": "press-1893-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1893: Shankhouse won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the season ending 1893). Clubs: Shankhouse [shankhouse]. The Wikipedia table lists the single year 1893, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1894-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1894: Shankhouse won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Shankhouse [shankhouse]. The Wikipedia table lists the single year 1894, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1895-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1895: Shankhouse won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Shankhouse [shankhouse]. The Wikipedia table lists the single year 1895, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1896-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1896: Willington Athletic won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Willington Athletic [willington-athletic]. The Wikipedia table lists the single year 1896, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1897-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1897: Willington Athletic won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Willington Athletic [willington-athletic]. The Wikipedia table lists the single year 1897, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed."
+  },
+  {
+    "id": "press-1898-r452-northumberland-senior-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-northumberland-senior-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "notes": "Northumberland Senior Cup final 1898: Newcastle United 'A' won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Newcastle United 'A' [newcastle-united]. The Wikipedia table lists the single year 1898, not a season (as in R-442, which staged 1888-1892 by year); runner-up, score, date and venue are not printed. Newcastle United 'A' staged under `newcastle-united` (reserve side)."
+  },
+  {
+    "id": "press-1894-r452-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-12-09",
+    "effective": "1893-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1893-94: Rangers beat Cowlairs, 1-0 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 3,000. Clubs: Rangers [rangers]; Cowlairs [cowlairs]. Match date 1893-12-09: Wikipedia citation title \"Glasgow Rangers v Cowlairs 1-0 (Glasgow Cup Final: December 9, 1893)\". The date is quoted from a Wikipedia citation title only; the cited site (playupliverpool.com) is dead and was not fetched."
+  },
+  {
+    "id": "press-1895-r452-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1894-95: Celtic beat Rangers, 2-0 (Celtic). Venue as printed: Cathkin Park. Crowd as printed: 20,000. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Celtic [celtic]; Rangers [rangers]. The Wikipedia citation is a Dundee Courier \"Glasgow Cup Final.\" report via thecelticwiki with no printed match day; one fetch summary suggested 17 November 1894 but a second read of the page showed no date, so none is staged."
+  },
+  {
+    "id": "press-1896-r452-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-11-16",
+    "effective": "1895-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1895-96: Celtic beat Queen's Park, 6-3 (Celtic). Venue as printed: Ibrox Park. Crowd as printed: 25,000. Clubs: Celtic [celtic]; Queen's Park [queens-park]. Match date 1895-11-16: Wikipedia citation title \"Celtic v Queen's Park, Saturday 16th November 1895\" (QPFC.com)."
+  },
+  {
+    "id": "press-1897-r452-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-11-14",
+    "effective": "1896-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1896-97: Rangers beat Celtic, 1-1, replay 2-1 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 15,000 (first game). Clubs: Rangers [rangers]; Celtic [celtic]. Match date 1896-11-14 (first game): Wikipedia citation title \"Glasgow Rangers v Celtic 1-1 (Glasgow Cup Final: November 14, 1896)\". The replay has no printed date. The date is quoted from a Wikipedia citation title only; the cited site (playupliverpool.com) is dead and was not fetched."
+  },
+  {
+    "id": "press-1898-r452-glasgow-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-11-27",
+    "effective": "1897-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-glasgow-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Cup"
+    ],
+    "notes": "Glasgow Cup final 1897-98: Rangers beat Queen's Park, 4-0 (Rangers). Venue as printed: Cathkin Park. Crowd as printed: 15,000. Clubs: Rangers [rangers]; Queen's Park [queens-park]. Match date 1897-11-27: Wikipedia citation title \"Queen's Park v Rangers, Saturday 27th November 1897\" (QPFC.com)."
+  },
+  {
+    "id": "press-1894-r452-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-05-12",
+    "effective": "1894-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Glasgow Merchants Charity Cup) final 1893-94: Celtic beat Queen's Park, 2-1 (Celtic). Venue as printed: 1st Ibrox Park. Crowd as printed: 12,000. Clubs: Celtic [celtic]; Queen's Park [queens-park]. Match date 1894-05-12: Wikipedia citation title \"Queen's Park v Celtic, Saturday 12th May 1894\" (QPFC.com)."
+  },
+  {
+    "id": "press-1895-r452-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Glasgow Merchants Charity Cup) final 1894-95: Celtic beat Rangers, 4-0 (Celtic). Venue as printed: 1st Cathkin Park. Crowd as printed: 10,000. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Celtic [celtic]; Rangers [rangers]. The only dated citation is a Dundee Courier report of 27 May 1895 (a report date, not a match date), so no day is staged."
+  },
+  {
+    "id": "press-1896-r452-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-05-16",
+    "effective": "1896-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Glasgow Merchants Charity Cup) final 1895-96: Celtic beat Queen's Park, 2-1 after extra time (Celtic). Venue as printed: 1st Ibrox Park. Crowd as printed: 12,000. Clubs: Celtic [celtic]; Queen's Park [queens-park]. Match date 1896-05-16: Wikipedia citation title \"Queen's Park v Celtic, Saturday 16th May 1896\" (QPFC.com)."
+  },
+  {
+    "id": "press-1897-r452-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Glasgow Merchants Charity Cup) final 1896-97: Rangers beat Third Lanark, 6-1 (Rangers). Venue as printed: 2nd Hampden Park. Crowd as printed: 10,000. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Rangers [rangers]; Third Lanark [third-lanark]."
+  },
+  {
+    "id": "press-1898-r452-glasgow-charity-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-glasgow-charity-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+    ],
+    "notes": "Glasgow Charity Cup (Glasgow Merchants Charity Cup) final 1897-98: Third Lanark beat Rangers, 1-0 (Third Lanark). Venue as printed: 1st Cathkin Park. Crowd as printed: 8,000. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Third Lanark [third-lanark]; Rangers [rangers]."
+  },
+  {
+    "id": "press-1894-r452-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-05-12",
+    "effective": "1894-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1893-94: Heart of Midlothian beat Leith Athletic, 4-2 (Heart of Midlothian). Venue as printed: Tynecastle Park. Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Match date 1894-05-12 (Hearts 1893-94 season page: Final, Hearts 4-2 Leith Athletic at Tynecastle Park; crowd not printed). Cup page note: the 1st round tie with Hibernian was disputed."
+  },
+  {
+    "id": "press-1895-r452-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1894-95: Bo'ness beat Adventurers, 4-0 (Bo'ness). Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Bo'ness [no staged club]; Adventurers [no staged club]. Venue and crowd not printed. The Hearts 1894-95 season page lists no Shield match."
+  },
+  {
+    "id": "press-1896-r452-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1895-96: Mossend beat Polton Vale, 4-1 (Mossend), after a protested first game. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Mossend [mossend-swifts]; Polton Vale [no staged club]. Venue and crowd not printed. Mossend staged as `mossend-swifts` (unchecked pairing; the Hearts 1893-94 page names \"Mossend Swifts\" in the Shield). The Hearts 1895-96 page lists no Shield match."
+  },
+  {
+    "id": "press-1897-r452-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield"
+    ],
+    "notes": "East of Scotland Shield final 1896-97: St Bernard's beat Cowdenbeath, 3-2 (St Bernard's), after a replay. Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: St Bernard's [st-bernards]; Cowdenbeath [cowdenbeath]. Venue and crowd not printed. The Hearts 1896-97 page lists no Shield match."
+  },
+  {
+    "id": "press-1898-r452-east-of-scotland-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-03-19",
+    "effective": "1898-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-east-of-scotland-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_of_Scotland_Shield",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Heart_of_Midlothian_F.C._season"
+    ],
+    "notes": "East of Scotland Shield final 1897-98: Heart of Midlothian beat Leith Athletic, 2-0 in the replay (Heart of Midlothian). Venue as printed: Old Logie Green (both games). Clubs: Heart of Midlothian [heart-of-midlothian]; Leith Athletic [leith-athletic]. Hearts 1897-98 season page: Final 26 February 1898, Hearts 2-2 Leith Athletic; Final 19 March 1898, Hearts 2-0 (the staged date). Crowd not printed."
+  },
+  {
+    "id": "press-1894-r452-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-r452-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1893-94: Cliftonville beat Celtic, 2-1 (Cliftonville). Venue as printed: Grosvenor Park, Belfast. Match date not printed (the staged date is 1 January 1894 only as a year marker for the season ending 1894). Clubs: Cliftonville [cliftonville]; Celtic [belfast-celtic]. Celtic (Belfast) staged as `belfast-celtic` (unchecked pairing)."
+  },
+  {
+    "id": "press-1895-r452-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-r452-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1894-95: Celtic beat Distillery, 3-1 (Celtic). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1895 only as a year marker for the season ending 1895). Clubs: Celtic [belfast-celtic]; Distillery [distillery]. Celtic (Belfast) staged as `belfast-celtic` (unchecked pairing)."
+  },
+  {
+    "id": "press-1896-r452-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-r452-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1895-96: Distillery beat Linfield, 5-0 (Distillery). Venue as printed: Solitude, Belfast. Match date not printed (the staged date is 1 January 1896 only as a year marker for the season ending 1896). Clubs: Distillery [distillery]; Linfield [linfield]."
+  },
+  {
+    "id": "press-1897-r452-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-r452-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1896-97: Distillery beat Linfield, 2-2, replay 3-1 (Distillery). Venue as printed: Solitude, Belfast (both matches). Match date not printed (the staged date is 1 January 1897 only as a year marker for the season ending 1897). Clubs: Distillery [distillery]; Linfield [linfield]."
+  },
+  {
+    "id": "press-1898-r452-county-antrim-shield-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-r452-county-antrim-shield-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+    ],
+    "notes": "County Antrim Shield final 1897-98: Cliftonville beat Linfield, 2-0 (Cliftonville). Venue as printed: Grosvenor Park, Belfast. Match date not printed (the staged date is 1 January 1898 only as a year marker for the season ending 1898). Clubs: Cliftonville [cliftonville]; Linfield [linfield]."
   }
 ]

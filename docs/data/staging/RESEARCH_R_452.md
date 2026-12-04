@@ -65,3 +65,8 @@ Unchecked pairings flagged in the events: Manchester City = `ardwick` (Lancashir
 1. Rosebery Charity Cup finals 1894-98 from the Hearts season pages (dates printed), plus Birmingham Charity Cup and Lanarkshire/Fife/Renfrewshire cups.
 2. Lancashire Cup 1896-98 and Liverpool Cup 1895/1897 reports from Everton Chronicles April/May pages beyond offset 100000, and Newton Heath/Bury club histories.
 3. Wolves/Villa/Stoke/Derby/Crewe club histories for Birmingham, Staffordshire, Derbyshire and Cheshire finals (dates and venues).
+
+## Fold (R-452, 2026-12-03)
+- `incoming/R-452/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 76 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
