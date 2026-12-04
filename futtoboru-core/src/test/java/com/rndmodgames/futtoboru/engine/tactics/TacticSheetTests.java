@@ -124,7 +124,10 @@ class TacticSheetTests {
         TacticSheetView.choose(t, CAT.step("effort", "allOut"), CAT);
         TacticSheetView.choose(t, CAT.step("backs", "playUp"), CAT);
         assertTrue(TacticSheetView.captainSays(game, club, sheet, t, CAT).size() <= TacticSheetView.COMMENT_LINES);
-        assertNull(TacticSheetView.familiarityKey(club, t), "TAC-06 fills the familiarity slot");
+        assertFalse(TacticSheetView.familiarity(null, club, t).stars().seen(), "no game, no opinion");
+        TacticSheetView.Rated fam = TacticSheetView.familiarity(game, club, t);
+        assertNotNull(fam.wordKey(), "TAC-06: a word for a tactic never played");
+        assertTrue(fam.stars().seen());
     }
 
     // ---------------------------------------------------------------------------------------------- library

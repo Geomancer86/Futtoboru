@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.team.Cohesion;
+import com.rndmodgames.futtoboru.engine.team.Familiarity;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -25,8 +26,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * setting plays, the era gate of a step, <b>Fit</b> (do these men suit the passing game, from the same style marks the
  * instant result reads, {@link TeamRatings#style}), <b>Complexity</b> (how much there is to remember: the settings
  * changed from the default and the place notes) and the captain's comment (a few plain rules: combined marking with
- * backs who hardly know each other "would be a gamble", read from {@link Cohesion#reading}). Familiarity is TAC-06's;
- * until it lands the sheet shows a dash. No UI code and no draws, so it is tested headless. The cuts are
+ * backs who hardly know each other "would be a gamble", read from {@link Cohesion#reading}) and the familiarity (TAC-06,
+ * {@link Familiarity#reading}). No UI code and no draws, so it is tested headless. The cuts are
  * <b>placeholders</b> (D30).
  */
 public final class TacticSheetView {
@@ -183,11 +184,16 @@ public final class TacticSheetView {
     }
 
     /**
-     * TAC-06's slot: the club's familiarity with the tactic as a word key, or null while there is none (the sheet
-     * shows a dash).
+     * TAC-06: the club's familiarity with the tactic ({@link Familiarity#reading}, any tactic: a new one starts from
+     * what the club knows of its shape, passing game and defensive system) in a word and exact stars; with no game, no
+     * opinion (the sheet shows a dash).
      */
-    public static String familiarityKey(Club club, Tactic tactic) {
-        return null;
+    public static Rated familiarity(SaveGame game, Club club, Tactic tactic) {
+        if (game == null || club == null || club.getId() == null) {
+            return new Rated(null, PerceptionStars.NONE, 0);
+        }
+        double overall = Familiarity.reading(game, club, tactic).overall();
+        return new Rated(Familiarity.word(overall).key(), Familiarity.stars(overall), overall);
     }
 
     // ------------------------------------------------------------------------------------------- the captain

@@ -219,8 +219,8 @@ class TacticSheetScreenTest extends BaseTest {
                     Label l = find(sheet, n);
                     assertFalse(l.getText().toString().isBlank(), n);
                 }
-                assertEquals("-", ((Label) find(sheet, TacticSheetScreenTable.FAMILIARITY)).getText().toString(),
-                        "TAC-06's slot shows a dash");
+                assertNotEquals("-", ((Label) find(sheet, TacticSheetScreenTable.FAMILIARITY)).getText().toString(),
+                        "TAC-06 fills the familiarity slot");
                 for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
                     find(sheet, TacticSheetScreenTable.PLACE + slot);
                 }

@@ -460,9 +460,9 @@ public class TacticSheetScreenTable extends VisTable {
         col.setName(SIDE);
         float w = UiTheme.size("tactics.side.w");
         TeamSheet sheet = sheet();
-        String famKey = TacticSheetView.familiarityKey(club, t);
-        rated(col, "tac_sheet_familiarity", famKey != null ? LanguageModLoader.getValue(famKey)
-                : LanguageModLoader.getValue("tac_sheet_no_value"), null, FAMILIARITY, "tip_tac_sheet_familiarity");
+        TacticSheetView.Rated fam = TacticSheetView.familiarity(save, club, t);
+        rated(col, "tac_sheet_familiarity", fam.wordKey() != null ? LanguageModLoader.getValue(fam.wordKey())
+                : LanguageModLoader.getValue("tac_sheet_no_value"), fam, FAMILIARITY, "tip_tac_sheet_familiarity");
         TacticSheetView.Rated fit = TacticSheetView.fit(club, sheet, t, catalogue);
         rated(col, "tac_sheet_fit", LanguageModLoader.getValue(fit.wordKey()), fit, FIT, "tip_tac_sheet_fit");
         TacticSheetView.Rated cx = TacticSheetView.complexityRating(t, catalogue);
