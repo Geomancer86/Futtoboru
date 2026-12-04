@@ -355,20 +355,20 @@ public class TeamSheetEditor extends VisTable {
         main.add(eleven).growX().top().left();
         main.row();
         main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
-        // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over
+        add(main).top().left();
+        add(tactics).top().left().padLeft(UiTheme.space("sm"));
+        // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over. Its table
+        // is ~850 px wide, so it sits under both columns (beside the tactics it pushed them past a 1280x720 window)
         if (editable) {
-            main.row();
-            main.add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
+            row();
+            add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
                 sheet = TeamSheets.standing(club);
                 rebuild();
                 if (onChange != null) {
                     onChange.run();
                 }
-            }).withGame(game)).growX().top().left().padTop(UiTheme.space("sm"));
+            }).withGame(game)).colspan(2).top().left().padTop(UiTheme.space("sm"));
         }
-
-        add(main).top().left();
-        add(tactics).top().left().padLeft(UiTheme.space("sm"));
     }
 
     /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
