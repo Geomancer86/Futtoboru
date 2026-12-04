@@ -1,0 +1,187 @@
+[
+ {
+  "club": "stoke",
+  "place": "stoke-upon-trent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+  ],
+  "notes": "page prints Stoke-on-Trent; Victoria Ground (Stoke, since 1878); place id is the town of Stoke-upon-Trent"
+ },
+ {
+  "club": "notts-county",
+  "place": "nottingham",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notts_County_F.C."
+  ],
+  "notes": "Nottingham; Trent Bridge from 1883"
+ },
+ {
+  "club": "burton-swifts",
+  "place": "burton-upon-trent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+  ],
+  "notes": "Burton upon Trent; Peel Croft"
+ },
+ {
+  "club": "burton-united",
+  "place": "burton-upon-trent",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burton_United_F.C."
+  ],
+  "notes": "Burton upon Trent; Peel Croft"
+ },
+ {
+  "club": "newcastle-united",
+  "place": "newcastle-upon-tyne",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+  ],
+  "notes": "Newcastle upon Tyne; St James' Park leased by East End from May 1892"
+ },
+ {
+  "club": "royal-arsenal",
+  "place": "plumstead",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arsenal_F.C."
+  ],
+  "notes": "founded by Royal Arsenal workers in Woolwich; played at Plumstead Common, the Manor Ground, Plumstead and (1890-93) the Invicta Ground; place is Plumstead as the ground is printed"
+ },
+ {
+  "club": "chelsea",
+  "place": "fulham",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chelsea_F.C."
+  ],
+  "notes": "Stamford Bridge, Fulham (page: based in Fulham, West London); founded 1905"
+ },
+ {
+  "club": "hull-city",
+  "place": "kingston-upon-hull",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+  ],
+  "notes": "Kingston upon Hull; Anlaby Road ground from 1906"
+ },
+ {
+  "club": "clapton-orient",
+  "place": "clapton",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clapton_Orient_F.C."
+  ],
+  "notes": "Millfields Road, Clapton c.1905-1930; the name Clapton Orient (1898) represents the area; moved to Leyton in 1937"
+ },
+ {
+  "club": "oldham-athletic",
+  "place": "oldham",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
+  ],
+  "notes": "Oldham; Boundary Park"
+ },
+ {
+  "club": "huddersfield-town",
+  "place": "huddersfield",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C."
+  ],
+  "notes": "Huddersfield; Leeds Road site bought 1908"
+ },
+ {
+  "club": "hartlepools-united",
+  "place": "hartlepool",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+  ],
+  "notes": "page: club represented West Hartlepool and old Hartlepool; Victoria Ground; the staged place Hartlepool is used"
+ },
+ {
+  "club": "tranmere-rovers",
+  "place": "birkenhead",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+  ],
+  "notes": "Birkenhead; Prenton Park from 1912"
+ },
+ {
+  "club": "nelson",
+  "place": "nelson-lancashire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nelson_F.C."
+  ],
+  "notes": "Nelson, Lancashire; Seedhill 1889-1971"
+ },
+ {
+  "club": "barrow",
+  "place": "barrow-in-furness",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+  ],
+  "notes": "Barrow-in-Furness; Holker Street since 1909"
+ },
+ {
+  "club": "millwall-athletic",
+  "place": "isle-of-dogs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Millwall_F.C."
+  ],
+  "notes": "Isle of Dogs (Millwall area) 1885-1910, name Millwall Athletic from April 1889; The Den in New Cross from 1910; the page names no New Cross place record, so Isle of Dogs is used"
+ },
+ {
+  "club": "afc-bournemouth",
+  "place": "bournemouth",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AFC_Bournemouth"
+  ],
+  "notes": "Dean Court, Kings Park, Boscombe, a suburb of Bournemouth; Bournemouth & Boscombe Athletic from 1923"
+ },
+ {
+  "club": "new-brompton",
+  "place": "gillingham",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gillingham_F.C."
+  ],
+  "notes": "New Brompton, a settlement adjacent to Gillingham, Kent; Priestfield; renamed Gillingham 1912"
+ },
+ {
+  "club": "southend-united",
+  "place": "southend-on-sea",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Southend_United_F.C."
+  ],
+  "notes": "Southend-on-Sea, Essex; the Kursaal after WWI until 1934"
+ },
+ {
+  "club": "crystal-palace",
+  "place": "selhurst",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+  ],
+  "notes": "Selhurst Park from 1924 (page: based in Selhurst, South London)"
+ },
+ {
+  "club": "merthyr-town",
+  "place": "merthyr-tydfil",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merthyr_Town_F.C."
+  ],
+  "notes": "Merthyr Tydfil; Penydarren Park"
+ },
+ {
+  "club": "brentford",
+  "place": "brentford",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brentford_F.C."
+  ],
+  "notes": "Brentford; Griffin Park from 1904"
+ },
+ {
+  "club": "queens-park-rangers",
+  "place": "shepherds-bush",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+   "https://en.wikipedia.org/wiki/Shepherd%27s_Bush"
+  ],
+  "notes": "Loftus Road settled 1917 (1917-1931 listing); Shepherd's Bush per the Shepherd's Bush page"
+ }
+]
