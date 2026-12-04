@@ -1137,3 +1137,4 @@
 - 2026-12-04 · MERGE (research) · R-531 @ fb4141e3 · 84 Scottish men 1898-1905 (validate 0 errors); branch deleted (D49). CLAIM R-534 Pack C 1905-06 start squads.
 - 2026-12-04 · MERGE (research) · R-532 @ 63f7e8c6 · 20 minor-league clubs, 26 corrections (validate 0 errors); branch deleted (D49). CLAIM R-535 Pack C 1906-08.
 - 2026-12-04 · MERGE (research) · R-534 @ f09103ac · 1905-06 start squads, all 40 clubs ≥ 11 (validate 0 errors); branch deleted (D49). CLAIM R-536 1905-06 births + dedupes.
+- 2026-12-04 · MERGE (research) · R-533 @ c15c5de5 · Pack C 1905-06 foundation, pack_ready → 1914-15 (validate 0 errors, validate.py 0, pytest 281); branch deleted (D49).

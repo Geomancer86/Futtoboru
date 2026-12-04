@@ -624522,5 +624522,64 @@
       "https://en.wikipedia.org/wiki/List_of_Czech_football_champions"
     ],
     "notes": "Bohemian championship (Mistrovstvi Cech) 1902, local Prague competition (RSSSF: 'most tables refer to local competitions in Prague'): two groups, no points table: group A winner CAFC Vinohrady A, runner-up AC Sparta; group B winner AFK Karlin, runner-up CAFC Vinohrady B; third place CAFC Vinohrady B 5-0 AC Sparta; final CAFC Vinohrady A 2-2 AFK Karlin, replay CAFC Vinohrady A 5-1 AFK Karlin (dates not printed); CAFC Vinohrady champion. Printed champion list agrees (RSSSF Czech champions: 1898-1901 Slavia, 1902 CAFC Vinohrady; 1903-05 no championship, 1906-08 only cup competitions). Sparta [sparta-prague] is AC Sparta Praha."
+  },
+  {
+    "id": "fa-1905-cup-strongest-side",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1905-11-18",
+    "effective": "1905-11-18",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1905-cup-strongest-side",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533: the 1905-06 FA Cup page prints: after Crystal Palace beat Chelsea 7-1 in the third qualifying round, while Chelsea fielded reserves in a League match, the FA changed its rules so that clubs must field their strongest side in the Cup. The third qualifying round was Saturday 18 November 1905 (printed calendar); the day of the FA decision is not printed, so the date is a placeholder (the match day, the earliest it can be) and the certainty is year. News only: effects empty."
+  },
+  {
+    "id": "fa-1905-cup-qualifying-cut",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1905-09-23",
+    "effective": "1905-09-23",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1905-cup-qualifying-cut",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533: the 1905-06 FA Cup page prints that the FA reduced the places for non-League clubs in the qualifying rounds, temporarily suspended three qualifying rounds and abolished the Intermediate Round (staged from 1900-01, fa-1901-cup-intermediate-round), so that up to 24 non-League clubs could still reach round 1 proper; eleven Southern League clubs had byes, 64 clubs in round 1 proper. No day or meeting is printed: the date is a placeholder (the preliminary round, Saturday 23 September 1905, the first printed match day) and the certainty is year. News only: effects empty (the cup format lives in the season pack)."
+  },
+  {
+    "id": "press-1905-chelsea-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-03-10",
+    "effective": "1905-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-chelsea-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C."
+    ],
+    "notes": "R-533: Chelsea F.C. page: \"founded on 10 March 1905 at The Rising Sun pub (now The Butcher's Hook)\" across Fulham Road from the ground, by the businessman Gus Mears, who founded his own club to use Stamford Bridge after Fulham turned down his offer to lease it. Elected to the Football League that May (staged era event league-1905-annual-meeting-expansion-twenty-clubs)."
   }
 ]

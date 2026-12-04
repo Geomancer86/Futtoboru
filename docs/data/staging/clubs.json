@@ -76541,5 +76541,23 @@
       "https://en.wikipedia.org/wiki/Shildon_A.F.C."
     ],
     "notes": "R-532: Shildon, County Durham. Wikipedia (Shildon A.F.C.): 'Shildon Athletic' re-formed in 1903 to take the Northern League place of Stockton St John's, which had resigned; North Eastern League 1907; changed name to Shildon in 1923. The same page prints Shildon Town (established 1890; folded from the Northern League Division Two in 1900) and says the 1903 club 're-formed': whether Athletic is the same entity as Town is not stated, so no link and no founding set. Not staged `shildon-united`. R-529 rows 1903-04 and 1904-05 (Northern League)."
+  },
+  {
+    "id": "new-crusaders",
+    "name": "New Crusaders",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (New Crusaders 3-6 Plymouth Argyle, 13 January 1906). No club page read: town, founding and history not researched; no link to any modern club claimed. confidence placeholder."
+  },
+  {
+    "id": "worcester-city",
+    "name": "Worcester City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (Worcester City 0-6 Watford, 13 January 1906). No club page read: founding and history not researched; no claim that this is the club that later used the name. confidence placeholder."
   }
 ]

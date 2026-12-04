@@ -35,3 +35,11 @@ Manchester City `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal
 1. Dates for the 15 clubs without a page (other date source, e.g. club season pages on a free archive).
 2. Pack C 1906-07: same method; clubs Bristol City and Manchester United promoted.
 3. Squads and stadium capacities for the 1905-06 newcomers (Chelsea, Hull, Leeds, Orient).
+
+## Fold (R-533, 2026-12-04)
+- `incoming/R-533/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905-06/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905-06/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
