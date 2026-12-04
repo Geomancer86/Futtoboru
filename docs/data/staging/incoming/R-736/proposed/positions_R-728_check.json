@@ -1,0 +1,1157 @@
+{
+ "_comment": "R-736 quality check of R-728 positions: each row checked against the Wikidata item (statements read through the query service via the fetch tool; the four double-birth items also read from Special:EntityData). ok rows take the item url as source; fail rows are dropped. Rule checks: dated P54 for the staged club covering the season, label equals staged name, one birth value, birth year agrees with staged (or staged is the 1865 placeholder), P413 maps to the written position.",
+ "rows": [
+  {
+   "person": "charlie-hare-1865-2",
+   "club": "aston-villa",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5084987",
+   "verdict": "ok",
+   "reason": "item Q5084987: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1870-03-16 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "will-devey-1866",
+   "club": "aston-villa",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q8002785",
+   "verdict": "ok",
+   "reason": "item Q8002785: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1865-04-12 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-munro-1865",
+   "club": "bolton-wanderers",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6200892",
+   "verdict": "ok",
+   "reason": "item Q6200892: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1870-01-23 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "tom-nicol-1870",
+   "club": "burnley",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7817040",
+   "verdict": "ok",
+   "reason": "item Q7817040: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1870-02-24 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-hill-1865",
+   "club": "burnley",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q10482200",
+   "verdict": "ok",
+   "reason": "item Q10482200: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "claude-lambie-1868",
+   "club": "burnley",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5128921",
+   "verdict": "ok",
+   "reason": "item Q5128921: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "george-king-1870",
+   "club": "burnley",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q5541342",
+   "verdict": "ok",
+   "reason": "item Q5541342: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "james-mullineux-1872",
+   "club": "burnley",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q6140138",
+   "verdict": "ok",
+   "reason": "item Q6140138: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "alfred-geddes-1865",
+   "club": "west-bromwich-albion",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q19560554",
+   "verdict": "ok",
+   "reason": "item Q19560554: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "henry-boyd-1868",
+   "club": "west-bromwich-albion",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5718474",
+   "verdict": "ok",
+   "reason": "item Q5718474: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868-05-06 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "nat-walton-1867",
+   "club": "blackburn-rovers",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6967900",
+   "verdict": "fail",
+   "reason": "item Q6967900 carries two birth values (1866 and 1867-05-28, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "bill-sawers-1871",
+   "club": "blackburn-rovers",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4910764",
+   "verdict": "ok",
+   "reason": "item Q4910764: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1871-06-13 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "coombe-hall-1871",
+   "club": "blackburn-rovers",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q16029325",
+   "verdict": "ok",
+   "reason": "item Q16029325: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1871-09-17 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "william-townley-1866",
+   "club": "blackburn-rovers",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q1364003",
+   "verdict": "ok",
+   "reason": "item Q1364003: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1866-02-14 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "albert-smith-1869",
+   "club": "nottingham-forest",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4711233",
+   "verdict": "ok",
+   "reason": "item Q4711233: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1869-04-28 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "arthur-shaw-1865",
+   "club": "nottingham-forest",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4800269",
+   "verdict": "ok",
+   "reason": "item Q4800269: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1869-08-01 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alex-higgins-1863",
+   "club": "nottingham-forest",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4717180",
+   "verdict": "ok",
+   "reason": "item Q4717180: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1863-11-07 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alexander-barbour-1862",
+   "club": "nottingham-forest",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4718306",
+   "verdict": "ok",
+   "reason": "item Q4718306: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1862-06-07 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "fred-forman-1873",
+   "club": "derby-county",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5495167",
+   "verdict": "ok",
+   "reason": "item Q5495167: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1873-11-08 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-oswald-1868",
+   "club": "notts-county",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6201008",
+   "verdict": "ok",
+   "reason": "item Q6201008: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868-01-03 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "tom-mcinnes-1869",
+   "club": "notts-county",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7816825",
+   "verdict": "ok",
+   "reason": "item Q7816825: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1869-03-22 (or 1865 placeholder), P413 maps to forward. namesake item Q7816826 (b. 1873, Forest) is a different man with no Notts County statement"
+  },
+  {
+   "person": "andrew-mcgregor-1865",
+   "club": "notts-county",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4757953",
+   "verdict": "ok",
+   "reason": "item Q4757953: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1867 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "harry-walkerdine-1870",
+   "club": "notts-county",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10552265",
+   "verdict": "ok",
+   "reason": "item Q10552265: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1870-01-21 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alf-farman-1869",
+   "club": "newton-heath",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4481276",
+   "verdict": "fail",
+   "reason": "item Q4481276 carries two birth values (1869-04 and 1869-01-04, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "willie-stewart-1870",
+   "club": "newton-heath",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4271676",
+   "verdict": "ok",
+   "reason": "item Q4271676: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872-02-11 (or 1865 placeholder), P413 maps to half-back. P413 \"wing half\" and \"defender\"; half-back kept"
+  },
+  {
+   "person": "james-colville-1865",
+   "club": "newton-heath",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q1680184",
+   "verdict": "ok",
+   "reason": "item Q1680184: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "tom-bayley-1868",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q7814911",
+   "verdict": "ok",
+   "reason": "item Q7814911: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868-08 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "fred-jones-1865",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5495593",
+   "verdict": "ok",
+   "reason": "item Q5495593: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1867-01 (or 1865 placeholder), P413 maps to full-back. P413 \"defender\" and \"full-back\"; full-back kept"
+  },
+  {
+   "person": "bernard-pumfrey-1873",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q4893551",
+   "verdict": "ok",
+   "reason": "item Q4893551: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1873-05-01 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "josiah-roberts-1865",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q6290608",
+   "verdict": "ok",
+   "reason": "item Q6290608: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "george-short-1866",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5544540",
+   "verdict": "ok",
+   "reason": "item Q5544540: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1866 (or 1865 placeholder), P413 maps to full-back. P413 is \"utility player\" and \"full-back\"; full-back mapping kept"
+  },
+  {
+   "person": "fred-speller-1863",
+   "club": "small-heath",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5496318",
+   "verdict": "ok",
+   "reason": "item Q5496318: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1863 (or 1865 placeholder), P413 maps to full-back. P413 \"defender\" and \"full-back\"; full-back kept"
+  },
+  {
+   "person": "arthur-mccabe-1865",
+   "club": "sheffield-united",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10553379",
+   "verdict": "ok",
+   "reason": "item Q10553379: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-ackroyd-1868",
+   "club": "grimsby-town",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6218109",
+   "verdict": "ok",
+   "reason": "item Q6218109: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "joe-davies-1870",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6209389",
+   "verdict": "fail",
+   "reason": "item Q6209389 carries two birth values (1870 and 1866, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "tom-forrester-1865",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7815845",
+   "verdict": "ok",
+   "reason": "item Q7815845: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1865 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-mcvicker-1868",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q16066707",
+   "verdict": "ok",
+   "reason": "item Q16066707: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868-04-29 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "bob-milarvie-1864",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4933406",
+   "verdict": "ok",
+   "reason": "item Q4933406: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1864 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "hugh-morris-1865",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5932035",
+   "verdict": "ok",
+   "reason": "item Q5932035: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-yates-1865-2",
+   "club": "ardwick",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10394703",
+   "verdict": "fail",
+   "reason": "item Q10394703 carries two birth values (1871 and 1869-11-02, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "jesse-stanley-1865",
+   "club": "northwich-victoria",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q6186872",
+   "verdict": "fail",
+   "reason": "Wikidata birth 1870 but staged born is 1869 (not the 1865 placeholder); birth year disagrees"
+  },
+  {
+   "person": "billy-meredith-1874",
+   "club": "northwich-victoria",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q444611",
+   "verdict": "ok",
+   "reason": "item Q444611: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1874-07-30 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "james-mcewen-1872",
+   "club": "bootle",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q2309179",
+   "verdict": "ok",
+   "reason": "item Q2309179: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872-10-16 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "isaac-moore-1865",
+   "club": "lincoln-city",
+   "season": "1892-93",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q6076799",
+   "verdict": "ok",
+   "reason": "item Q6076799: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1867-04-08 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "herbert-simpson-1863",
+   "club": "lincoln-city",
+   "season": "1892-93",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q16030203",
+   "verdict": "ok",
+   "reason": "item Q16030203: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1863-09-29 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "billy-bennett-1872",
+   "club": "crewe-alexandra",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4912189",
+   "verdict": "ok",
+   "reason": "item Q4912189: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1872-04-01 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-pearson-1868",
+   "club": "crewe-alexandra",
+   "season": "1892-93",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q255431",
+   "verdict": "ok",
+   "reason": "item Q255431: dated P54 for the club covers 1892-93, label equals staged name, one birth value, birth year agrees with staged 1868-01-25 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "charlie-hare-1865-2",
+   "club": "aston-villa",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5084987",
+   "verdict": "ok",
+   "reason": "item Q5084987: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870-03-16 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "howard-spencer-1875",
+   "club": "aston-villa",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q2319091",
+   "verdict": "ok",
+   "reason": "item Q2319091: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1875-08-23 (or 1865 placeholder), P413 maps to full-back. P413 \"defender\" and \"full-back\"; full-back kept"
+  },
+  {
+   "person": "john-baird-1865",
+   "club": "aston-villa",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q16031155",
+   "verdict": "ok",
+   "reason": "item Q16031155: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870-02-25 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "will-devey-1866",
+   "club": "aston-villa",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q8002785",
+   "verdict": "ok",
+   "reason": "item Q8002785: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1865-04-12 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "willie-groves-1869",
+   "club": "aston-villa",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4150433",
+   "verdict": "ok",
+   "reason": "item Q4150433: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-11-09 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "billy-dunlop-1865",
+   "club": "sunderland",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4912500",
+   "verdict": "ok",
+   "reason": "item Q4912500: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "tommy-hyslop-1874",
+   "club": "sunderland",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7819550",
+   "verdict": "ok",
+   "reason": "item Q7819550: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1874-09-22 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "fred-forman-1873",
+   "club": "derby-county",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5495167",
+   "verdict": "ok",
+   "reason": "item Q5495167: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-11-08 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-allan-1872",
+   "club": "derby-county",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6218705",
+   "verdict": "ok",
+   "reason": "item Q6218705: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "thomas-towie-1865",
+   "club": "derby-county",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q16198137",
+   "verdict": "ok",
+   "reason": "item Q16198137: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-11-21 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "watty-keay-1865",
+   "club": "derby-county",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7975063",
+   "verdict": "ok",
+   "reason": "item Q7975063: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871-01-16 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "william-townley-1866",
+   "club": "blackburn-rovers",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q1364003",
+   "verdict": "ok",
+   "reason": "item Q1364003: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1866-02-14 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "coombe-hall-1871",
+   "club": "blackburn-rovers",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q16029325",
+   "verdict": "ok",
+   "reason": "item Q16029325: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871-09-17 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-murray-1865",
+   "club": "blackburn-rovers",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q16031804",
+   "verdict": "ok",
+   "reason": "item Q16031804: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1865-04-24 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "tom-nicol-1870",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7817040",
+   "verdict": "ok",
+   "reason": "item Q7817040: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870-02-24 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-hill-1865",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q10482200",
+   "verdict": "ok",
+   "reason": "item Q10482200: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "george-king-1870",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q5541342",
+   "verdict": "ok",
+   "reason": "item Q5541342: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "james-mullineux-1872",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q6140138",
+   "verdict": "ok",
+   "reason": "item Q6140138: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "peter-turnbull-1875",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7177415",
+   "verdict": "ok",
+   "reason": "item Q7177415: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1875 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "william-mcnab-1865",
+   "club": "burnley",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10483195",
+   "verdict": "ok",
+   "reason": "item Q10483195: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "james-mcewen-1872",
+   "club": "everton",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q2309179",
+   "verdict": "ok",
+   "reason": "item Q2309179: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872-10-16 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "albert-smith-1869",
+   "club": "nottingham-forest",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4711233",
+   "verdict": "ok",
+   "reason": "item Q4711233: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-04-28 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "alex-higgins-1863",
+   "club": "nottingham-forest",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4717180",
+   "verdict": "ok",
+   "reason": "item Q4717180: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1863-11-07 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alexander-barbour-1862",
+   "club": "nottingham-forest",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4718306",
+   "verdict": "ok",
+   "reason": "item Q4718306: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1862-06-07 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "arthur-shaw-1865",
+   "club": "nottingham-forest",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4800269",
+   "verdict": "ok",
+   "reason": "item Q4800269: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-08-01 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alfred-geddes-1865",
+   "club": "west-bromwich-albion",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q19560554",
+   "verdict": "ok",
+   "reason": "item Q19560554: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "henry-boyd-1868",
+   "club": "west-bromwich-albion",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5718474",
+   "verdict": "ok",
+   "reason": "item Q5718474: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-05-06 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "david-black-1865-2",
+   "club": "wolverhampton-wanderers",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q10449393",
+   "verdict": "ok",
+   "reason": "item Q10449393: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-03-29 (or 1865 placeholder), P413 maps to half-back. birth day differs (staged 1868-03-29, Wikidata 1868-03-22), year agrees"
+  },
+  {
+   "person": "george-woodhall-1864",
+   "club": "wolverhampton-wanderers",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5546507",
+   "verdict": "ok",
+   "reason": "item Q5546507: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1863-09-05 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "harry-haynes-1865",
+   "club": "wolverhampton-wanderers",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q5669587",
+   "verdict": "ok",
+   "reason": "item Q5669587: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-04-21 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "tommy-dunn-1865",
+   "club": "wolverhampton-wanderers",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q2440972",
+   "verdict": "ok",
+   "reason": "item Q2440972: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-06-02 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "hugh-morris-1865",
+   "club": "sheffield-united",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5932035",
+   "verdict": "ok",
+   "reason": "item Q5932035: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "arthur-mccabe-1865",
+   "club": "sheffield-united",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10553379",
+   "verdict": "ok",
+   "reason": "item Q10553379: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "jimmy-yates-1865-2",
+   "club": "sheffield-united",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q10394703",
+   "verdict": "fail",
+   "reason": "item Q10394703 carries two birth values (1871 and 1869-11-02, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "charles-baker-1870",
+   "club": "stoke",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5075382",
+   "verdict": "ok",
+   "reason": "item Q5075382: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870-02-10 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-smith-1866-2",
+   "club": "sheffield-wednesday",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6258336",
+   "verdict": "ok",
+   "reason": "item Q6258336: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1866 (or 1865 placeholder), P413 maps to forward. P413 \"inside forward\" and \"forward\""
+  },
+  {
+   "person": "john-miller-1870",
+   "club": "sheffield-wednesday",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q3413117",
+   "verdict": "ok",
+   "reason": "item Q3413117: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "james-sharp-1869",
+   "club": "preston-north-end",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q16066741",
+   "verdict": "ok",
+   "reason": "item Q16066741: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "alf-farman-1869",
+   "club": "newton-heath",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4481276",
+   "verdict": "fail",
+   "reason": "item Q4481276 carries two birth values (1869-04 and 1869-01-04, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "john-graham-1873",
+   "club": "newton-heath",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q1700264",
+   "verdict": "ok",
+   "reason": "item Q1700264: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "willie-stewart-1870",
+   "club": "newton-heath",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q4271676",
+   "verdict": "ok",
+   "reason": "item Q4271676: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872-02-11 (or 1865 placeholder), P413 maps to half-back. P413 \"wing half\" and \"defender\"; half-back kept"
+  },
+  {
+   "person": "william-campbell-1865-3",
+   "club": "newton-heath",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q8006498",
+   "verdict": "ok",
+   "reason": "item Q8006498: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1865-10-25 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "arthur-littleford-1868",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q4799533",
+   "verdict": "ok",
+   "reason": "item Q4799533: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "bernard-pumfrey-1873",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q4893551",
+   "verdict": "ok",
+   "reason": "item Q4893551: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-05-01 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "bill-purves-1865",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q10461738",
+   "verdict": "ok",
+   "reason": "item Q10461738: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "charles-izon-1870",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5079318",
+   "verdict": "ok",
+   "reason": "item Q5079318: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "ernie-moore-1869",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5394645",
+   "verdict": "ok",
+   "reason": "item Q5394645: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "fred-speller-1863",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5496318",
+   "verdict": "ok",
+   "reason": "item Q5496318: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1863 (or 1865 placeholder), P413 maps to full-back. P413 \"defender\" and \"full-back\"; full-back kept"
+  },
+  {
+   "person": "george-short-1866",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5544540",
+   "verdict": "ok",
+   "reason": "item Q5544540: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1866 (or 1865 placeholder), P413 maps to full-back. P413 is \"utility player\" and \"full-back\"; full-back mapping kept"
+  },
+  {
+   "person": "gilbert-smith-1869",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q5561210",
+   "verdict": "ok",
+   "reason": "item Q5561210: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "john-lee-1869",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6244374",
+   "verdict": "ok",
+   "reason": "item Q6244374: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "walter-jackson-1870",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q7965243",
+   "verdict": "ok",
+   "reason": "item Q7965243: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "william-reynolds-1870",
+   "club": "small-heath",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q8017499",
+   "verdict": "ok",
+   "reason": "item Q8017499: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "willie-graham-1865",
+   "club": "newcastle-united",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q8021538",
+   "verdict": "ok",
+   "reason": "item Q8021538: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1866-01 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "ralph-aitken-1863",
+   "club": "newcastle-united",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q1611999",
+   "verdict": "ok",
+   "reason": "item Q1611999: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1863-02-16 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "jack-l-jones-1869",
+   "club": "grimsby-town",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6113547",
+   "verdict": "ok",
+   "reason": "item Q6113547: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-ackroyd-1868",
+   "club": "grimsby-town",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6218109",
+   "verdict": "ok",
+   "reason": "item Q6218109: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "albert-flewitt-1865",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4710208",
+   "verdict": "ok",
+   "reason": "item Q4710208: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872-02-10 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "herbert-wiltshire-1871",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q16066765",
+   "verdict": "ok",
+   "reason": "item Q16066765: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "joe-raby-1873",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q15998567",
+   "verdict": "ok",
+   "reason": "item Q15998567: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-07-03 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "mick-richardson-1874",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q10557361",
+   "verdict": "ok",
+   "reason": "item Q10557361: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1874 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "slotch-shaw-1865",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q7541419",
+   "verdict": "ok",
+   "reason": "item Q7541419: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1865 (or 1865 placeholder), P413 maps to half-back."
+  },
+  {
+   "person": "jack-chadburn-1873",
+   "club": "lincoln-city",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q6111622",
+   "verdict": "ok",
+   "reason": "item Q6111622: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-02-12 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "charles-booth-1865",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5075679",
+   "verdict": "ok",
+   "reason": "item Q5075679: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-08-15 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "arthur-elliott-1865",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q16066728",
+   "verdict": "ok",
+   "reason": "item Q16066728: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "billy-heath-1865-2",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4912694",
+   "verdict": "ok",
+   "reason": "item Q4912694: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-12-31 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "charlie-williams-1873",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "goalkeeper",
+   "item": "https://www.wikidata.org/wiki/Q2658342",
+   "verdict": "ok",
+   "reason": "item Q2658342: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1873-11-19 (or 1865 placeholder), P413 maps to goalkeeper."
+  },
+  {
+   "person": "arthur-worrall-1869",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4800751",
+   "verdict": "ok",
+   "reason": "item Q4800751: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1869-09-08 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "charles-ambler-1868",
+   "club": "royal-arsenal",
+   "season": "1893-94",
+   "position": "goalkeeper",
+   "item": "https://www.wikidata.org/wiki/Q5075104",
+   "verdict": "ok",
+   "reason": "item Q5075104: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-08-13 (or 1865 placeholder), P413 maps to goalkeeper."
+  },
+  {
+   "person": "david-copeland-1865",
+   "club": "walsall",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q5232555",
+   "verdict": "ok",
+   "reason": "item Q5232555: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1875-04-02 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "tom-bayley-1868",
+   "club": "walsall",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q7814911",
+   "verdict": "ok",
+   "reason": "item Q7814911: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-08 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "billy-bennett-1872",
+   "club": "crewe-alexandra",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4912189",
+   "verdict": "ok",
+   "reason": "item Q4912189: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872-04-01 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "john-pearson-1868",
+   "club": "crewe-alexandra",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q255431",
+   "verdict": "ok",
+   "reason": "item Q255431: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-01-25 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "joseph-sandham-1865",
+   "club": "crewe-alexandra",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6286820",
+   "verdict": "ok",
+   "reason": "item Q6286820: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1871 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "bob-milarvie-1864",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q4933406",
+   "verdict": "ok",
+   "reason": "item Q4933406: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1864 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "joe-davies-1870",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q6209389",
+   "verdict": "fail",
+   "reason": "item Q6209389 carries two birth values (1870 and 1866, both normal rank); rule needs one birth value"
+  },
+  {
+   "person": "john-mcvicker-1868",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "full-back",
+   "item": "https://www.wikidata.org/wiki/Q16066707",
+   "verdict": "ok",
+   "reason": "item Q16066707: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1868-04-29 (or 1865 placeholder), P413 maps to full-back."
+  },
+  {
+   "person": "tom-forrester-1865",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q7815845",
+   "verdict": "ok",
+   "reason": "item Q7815845: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1865 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "walter-bowman-1865",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q2543724",
+   "verdict": "ok",
+   "reason": "item Q2543724: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1870-08-11 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "william-egan-1872",
+   "club": "ardwick",
+   "season": "1893-94",
+   "position": "forward",
+   "item": "https://www.wikidata.org/wiki/Q8008498",
+   "verdict": "ok",
+   "reason": "item Q8008498: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1872 (or 1865 placeholder), P413 maps to forward."
+  },
+  {
+   "person": "billy-meredith-1874",
+   "club": "northwich-victoria",
+   "season": "1893-94",
+   "position": "half-back",
+   "item": "https://www.wikidata.org/wiki/Q444611",
+   "verdict": "ok",
+   "reason": "item Q444611: dated P54 for the club covers 1893-94, label equals staged name, one birth value, birth year agrees with staged 1874-07-30 (or 1865 placeholder), P413 maps to half-back."
+  }
+ ]
+}
