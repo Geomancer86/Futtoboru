@@ -27,3 +27,19 @@ Counts are staged squad lengths (every listed man has a printed source; 1865 pla
 1. St Mirren: stmirrenprogrammes.co.uk (linked from Wikipedia); Abercorn: fchd.info/ABERCORN.HTM and the cairterscorner.com club history (cited by Wikipedia, not fetched).
 2. Wikipedia "Category: X F.C. players" article by article for Cowlairs, Vale of Leven, Cambuslang, Abercorn (63 players, no years on the club page).
 3. Historical Kits Renton/Cowlairs pages and valeofleven.org.uk Tontine Park.
+
+## Fold (R-443, 2026-12-03)
+- `incoming/R-443/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `abercorn` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `abercorn` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `abercorn` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)

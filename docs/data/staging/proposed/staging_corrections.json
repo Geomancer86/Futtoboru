@@ -183327,5 +183327,15 @@
     ],
     "notes": "R-444: the Wikipedia infobox places Harry Munro at Gainsborough Trinity 1892-99 (89 apps); no birth printed, year stays the 1865 placeholder.",
     "applied": true
+  },
+  {
+    "id": "bob-barr-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865)"
+    ],
+    "applied": true
   }
 ]

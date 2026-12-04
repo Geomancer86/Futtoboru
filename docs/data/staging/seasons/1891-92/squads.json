@@ -461,9 +461,10 @@
       "frank-watt-1865",
       "jock-drummond-1870",
       "peter-turnbull-1865",
-      "robert-scott-1865-2"
+      "robert-scott-1865-2",
+      "sandy-tait-1865"
     ],
-    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html",
+    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html R-443: Sandy Tait (Alexander Gilchrist Tait, b. 3 Dec 1871): loan spell with Rangers 1891-92, 6 League apps, debut 12 Sep 1891 at Vale of Leven (Wikipedia); the Rangers 1891-92 season page lists a surname-only Tait DF 6 apps - https://en.wikipedia.org/wiki/Sandy_Tait. Year-level club span on the man's own article, not an appearance record.",
     "moves": [
       {
         "person": "tom-dunbar-1865",
@@ -494,9 +495,10 @@
       "jack-taylor-1872",
       "william-thomson-1865",
       "thomas-mcmillan-1865",
-      "john-daniel-taylor-1865"
+      "john-daniel-taylor-1865",
+      "duncan-stewart-1860"
     ],
-    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html"
+    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html R-443: Duncan Stewart: Dumbarton 1887-1892 (Wikipedia infobox; year span) - https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860). Year-level club span on the man's own article, not an appearance record."
   },
   {
     "club": "newton-heath",
@@ -661,9 +663,10 @@
       "patrick-gallacher-1865",
       "joseph-cullen-1865",
       "alex-brady-1865",
-      "paddy-gallacher-1865"
+      "paddy-gallacher-1865",
+      "michael-dunbar-1865"
     ],
-    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
+    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-443: Michael Dunbar (b. 30 Oct 1863 Glasgow): Celtic 1888-1893 per his Wikipedia infobox (year span) - https://en.wikipedia.org/wiki/Michael_Dunbar. Year-level club span on the man's own article, not an appearance record.",
     "moves": [
       {
         "person": "hughie-clifford-1873",
@@ -746,9 +749,10 @@
       "peter-mclaren-1865",
       "john-bonnar-1865",
       "neil-munro-1865",
-      "harry-miller-1865"
+      "harry-miller-1865",
+      "bob-barr-1865"
     ],
-    "notes": "Abercorn line-ups on the London Hearts pages (21 Sep 1891, 12 Mar 1892); surname-only entries (Hubbard, Buchanan, Wylie) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109211.html, https://londonhearts.com/scores/games/189203121.html."
+    "notes": "Abercorn line-ups on the London Hearts pages (21 Sep 1891, 12 Mar 1892); surname-only entries (Hubbard, Buchanan, Wylie) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109211.html, https://londonhearts.com/scores/games/189203121.html. R-443: Bob Barr: Abercorn 1889-1894 (Wikipedia) - https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865). Year-level club span on the man's own article, not an appearance record."
   },
   {
     "club": "vale-of-leven",
