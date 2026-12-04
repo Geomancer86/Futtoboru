@@ -162,7 +162,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1892-04-02,darwen,burnley,2,6,3000,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
 1892-04-02,sunderland,stoke,4,1,3000,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
 1892-04-02,wolverhampton-wanderers,preston-north-end,3,0,6000,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
-1892-04-02,bolton-wanderers,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League (score); date from the stevesfootballstats.uk table snapshots (the match row is missing there)
+1892-04-02,bolton-wanderers,aston-villa,1,2,10000,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League (score); date from the stevesfootballstats.uk table snapshots (the match row is missing there) att:https://www.stevesfootballstats.uk/football_league_1891-92.html
 1892-04-04,west-bromwich-albion,darwen,12,0,1109,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
 1892-04-09,notts-county,sunderland,1,0,10000,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
 1892-04-11,west-bromwich-albion,stoke,2,2,10000,SRC:https://stevesfootballstats.uk/football_league_1891-92.html
