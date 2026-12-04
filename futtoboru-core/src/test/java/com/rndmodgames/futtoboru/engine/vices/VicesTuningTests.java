@@ -45,6 +45,7 @@ class VicesTuningTests extends BaseTest {
         m.put("constitution", Constitution.codeDefaults());
         m.put("temperament", Temperament.codeDefaults());
         m.put("treatments", Treatments.codeDefaults());
+        m.put("vices-form", com.rndmodgames.futtoboru.engine.vices.VicesForm.codeDefaults());
         return m;
     }
 

@@ -271,11 +271,17 @@ public final class Shortlists {
      * {@code otherIncome} on a {@link #ONE_OFF} record so the balance change is explained by the books.
      */
     public static void receive(Club club, BigDecimal money, LocalDateTime now) {
+        receive(club, money, now, null);
+    }
+
+    /** The same, tagged (VH-4b: {@code FINE}) so the finance screen can name it. */
+    public static void receive(Club club, BigDecimal money, LocalDateTime now, String tag) {
         if (club == null || money == null || money.signum() <= 0) {
             return;
         }
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setOtherIncome(money);
+        e.setTag(tag);
         e.calculateTotal();
         club.addExpense(e);
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;

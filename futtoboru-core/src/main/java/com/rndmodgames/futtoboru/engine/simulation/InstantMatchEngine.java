@@ -264,6 +264,9 @@ public final class InstantMatchEngine implements MatchEngine {
             // TR-3a: ... and so do his fatigue and his rust (a tired side, or one short of work)
             this.condition = Training.sideFactor(onField, TrainingRules.of(DatabaseLoader.getInstance()))
                     * com.rndmodgames.futtoboru.engine.training.Fatigue.sideFactor(onField,
+                            kickOff != null ? kickOff.toLocalDate() : null)
+                    // VH-4b: a drinker's off Saturday, a man just up from illness (no draw; 1 for a sober, well side)
+                    * com.rndmodgames.futtoboru.engine.vices.VicesForm.sideFactor(onField,
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);

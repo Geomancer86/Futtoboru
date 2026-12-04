@@ -424,6 +424,7 @@ public final class Treatments {
         }
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
+        e.setTag(com.rndmodgames.futtoboru.engine.vices.VicesForm.TAG_MEDICAL);
         e.calculateTotal();
         club.addExpense(e);
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;

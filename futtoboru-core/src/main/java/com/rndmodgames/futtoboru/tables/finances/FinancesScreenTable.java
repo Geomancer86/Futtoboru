@@ -132,6 +132,14 @@ public class FinancesScreenTable extends VisTable {
         sourceOfEconomy(tickets, club); // FILLER-MARK: where the season-ticket price comes from
         tickets.setWrap(true);
         this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
+        // VH-4b: what illness, hurt and drink did to the books, in words (doctor's bills, fines, wages to men abed)
+        String vices = vicesLine(club);
+        if (vices != null) {
+            VisLabel v = Cards.tinted(vices, "text.secondary");
+            v.setName("finance-vices");
+            v.setWrap(true);
+            this.add(v).left().growX().padLeft(gap).padRight(gap).row();
+        }
 
         // ======================================== EXPENDITURE
         section(LanguageModLoader.getValue("finances_expenditure_season"));
@@ -339,6 +347,30 @@ public class FinancesScreenTable extends VisTable {
             t.add();
         }
         t.row();
+    }
+
+    /** VH-4b: "Doctor's and bone-setter's bills £x; fines collected £y; n men abed still on the wage (£z a week)", or null */
+    String vicesLine(Club club) {
+        BigDecimal medical = com.rndmodgames.futtoboru.engine.vices.VicesForm.medicalSince(club, getCurrentSeasonStart());
+        BigDecimal fines = com.rndmodgames.futtoboru.engine.vices.VicesForm.finesSince(club, getCurrentSeasonStart());
+        java.time.LocalDate day = currentGame != null && currentGame.getGameDate() != null
+                ? currentGame.getGameDate().toLocalDate() : null;
+        BigDecimal abedWage = day == null ? BigDecimal.ZERO
+                : com.rndmodgames.futtoboru.engine.vices.VicesForm.wagesToMenAbed(club, day);
+        if (medical.signum() == 0 && fines.signum() == 0 && abedWage.signum() == 0) {
+            return null;
+        }
+        StringBuilder out = new StringBuilder();
+        if (medical.signum() > 0) {
+            out.append(LanguageModLoader.format("finances_vices_medical", Money.format(medical)));
+        }
+        if (fines.signum() > 0) {
+            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_fines", Money.format(fines)));
+        }
+        if (abedWage.signum() > 0) {
+            out.append(out.length() > 0 ? " " : "").append(LanguageModLoader.format("finances_vices_abed", Money.format(abedWage)));
+        }
+        return out.toString();
     }
 
     /** a row of the expense breakdown: the category dim, the amount right (dim when nothing was spent) */

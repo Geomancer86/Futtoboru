@@ -162,6 +162,9 @@ public final class InjuryManager {
                     continue;
                 }
                 p.setInjury(null);
+                if (injury.getKindEnum() != null && injury.getKindEnum().isIllness()) {
+                    p.setBackFromIllnessOn(today); // VH-4b: he plays below himself for a week or two
+                }
                 p.setFitAgainOn(today); // RES-01: back from injury, he needs minutes in the second eleven
                 if (messages != null && club == game.getCurrentClub()) {
                     // FLU-01: a man up from influenza is told apart from one over an injury
