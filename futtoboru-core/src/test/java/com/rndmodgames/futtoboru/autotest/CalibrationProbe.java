@@ -58,6 +58,7 @@ public final class CalibrationProbe {
         int injuries;
         double xi;
         int xiSides;
+        final java.util.List<CalibrationRealism.Game> games = new java.util.ArrayList<>();
 
         double goalsPerGame() {
             return matches == 0 ? 0 : (double) goals / matches;
@@ -114,6 +115,8 @@ public final class CalibrationProbe {
     }
 
     private static void tally(Acc a, SaveGame g, Match m) {
+        a.games.add(new CalibrationRealism.Game(String.valueOf(m.getHomeClubId()), String.valueOf(m.getAwayClubId()),
+                m.getHomeGoals(), m.getAwayGoals(), m.getAttendance() == null ? 0 : m.getAttendance()));
         a.matches++;
         a.goals += m.getHomeGoals() + m.getAwayGoals();
         if (m.getHomeGoals() > m.getAwayGoals()) {
@@ -230,6 +233,15 @@ public final class CalibrationProbe {
                     .append(a.logged == 0 ? "n/a" : f(per(a.sendings, a.logged))).append(" | inj/m ")
                     .append(f(per(a.injuries, a.matches))).append(" | ")
                     .append(real == null ? "no band" : out.length() == 0 ? "all in" : "OUT:" + out).append('\n');
+            // CAL-R1 advisory readings: table spread, scoreline distribution, attendance median (never fails)
+            try {
+                boolean second = k[1].equals("second");
+                boolean known = !k[1].equals("other");
+                sb.append(CalibrationRealism.line(a.games, known ? CalibrationRealism.readGames(docs, year, second) : null,
+                        known ? CalibrationRealism.readSpread(docs, year, second) : null)).append('\n');
+            } catch (IOException | RuntimeException ex) {
+                sb.append("  realism (advisory): no data (").append(ex).append(")\n");
+            }
         }
         return sb.toString();
     }
