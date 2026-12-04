@@ -132,3 +132,24 @@ Liverpool: own men not re-added (24 and 27 already staged). All other participan
 - 1911-12 barnsley: Wilf Bartrop ~ staged Wilfred (wilfred-bartrop-1865) at this club: not added
 - 1911-12 huddersfield-town: William Bartlett ~ staged Bill (bill-bartlett-1865) at this club: not added
 - 1911-12 huddersfield-town: Ronald Brebner taken as the same man as ron brebner (ron-brebner-huddersfield-town-1865), same club, earlier season
+
+## Fold (R-545, 2026-12-04)
+- `incoming/R-545/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 384 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 32 new, 0 identical, 8 differing, 8 squads unioned
+- `seasons/1911-12/squads.json`: 33 new, 0 identical, 6 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1910-11/squads.json: `bradford-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1910-11/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911-12/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
