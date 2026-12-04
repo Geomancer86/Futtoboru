@@ -37737,9 +37737,9 @@
     "id": "press-1899-welsh-cup-final-druids",
     "kind": "authority",
     "authority": "press",
-    "announced": "1899-04-30",
-    "effective": "1899-04-30",
-    "dateCertainty": "season",
+    "announced": "1899-04-15",
+    "effective": "1899-04-15",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37752,17 +37752,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1899.html"
     ],
-    "notes": "R-105: Welsh Cup 1898-99 final: Druids beat Wrexham 1-0 after a 2-2 draw (Hand Field, Chirk (both games)). Replay won 1-0. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,000 (first game), 3,500 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1898-99 final: Druids beat Wrexham 1-0 after a 2-2 draw (Hand Field, Chirk (both games)). Replay won 1-0. R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 4,000 (first game), 3,500 (replay). Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1899-04-15; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1900-welsh-cup-final-aberystwyth-town",
     "kind": "authority",
     "authority": "press",
-    "announced": "1900-04-30",
-    "effective": "1900-04-30",
-    "dateCertainty": "season",
+    "announced": "1900-04-16",
+    "effective": "1900-04-16",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37775,17 +37776,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1900.html"
     ],
-    "notes": "R-105: Welsh Cup 1899-00 final: Aberystwyth beat Druids 3-0 (the Cunnings, Newtown). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1899-00 final: Aberystwyth beat Druids 3-0 (the Cunnings, Newtown). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 3,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1900-04-16; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1901-welsh-cup-final-oswestry-united",
     "kind": "authority",
     "authority": "press",
-    "announced": "1901-04-30",
-    "effective": "1901-04-30",
-    "dateCertainty": "season",
+    "announced": "1901-04-08",
+    "effective": "1901-04-08",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37798,17 +37800,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1901.html"
     ],
-    "notes": "R-105: Welsh Cup 1900-01 final: Oswestry United beat Druids 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1900-01 final: Oswestry United beat Druids 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 7,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1901-04-08; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1902-welsh-cup-final-wellington-town",
     "kind": "authority",
     "authority": "press",
-    "announced": "1902-04-30",
-    "effective": "1902-04-30",
-    "dateCertainty": "season",
+    "announced": "1902-03-31",
+    "effective": "1902-03-31",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37821,17 +37824,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1902.html"
     ],
-    "notes": "R-105: Welsh Cup 1901-02 final: Wellington Town beat Wrexham 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1901-02 final: Wellington Town beat Wrexham 1-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,000. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1902-03-31; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1903-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1903-04-30",
-    "effective": "1903-04-30",
-    "dateCertainty": "season",
+    "announced": "1903-04-13",
+    "effective": "1903-04-13",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37844,17 +37848,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1903.html"
     ],
-    "notes": "R-105: Welsh Cup 1902-03 final: Wrexham beat Aberaman Athletic 8-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,500. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1902-03 final: Wrexham beat Aberaman Athletic 8-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 5,500. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1903-04-13; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1904-welsh-cup-final-druids",
     "kind": "authority",
     "authority": "press",
-    "announced": "1904-04-30",
-    "effective": "1904-04-30",
-    "dateCertainty": "season",
+    "announced": "1904-04-04",
+    "effective": "1904-04-04",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37867,17 +37872,18 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1904.html"
     ],
-    "notes": "R-105: Welsh Cup 1903-04 final: Druids beat Aberdare Athletic 3-2 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,500. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1903-04 final: Druids beat Aberdare Athletic 3-2 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,500. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1904-04-04; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1905-welsh-cup-final-wrexham",
     "kind": "authority",
     "authority": "press",
-    "announced": "1905-04-30",
-    "effective": "1905-04-30",
-    "dateCertainty": "season",
+    "announced": "1905-04-24",
+    "effective": "1905-04-24",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "wales"
@@ -37890,9 +37896,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.rsssf.org/tablesw/wal1905.html"
     ],
-    "notes": "R-105: Welsh Cup 1904-05 final: Wrexham beat Aberdare Athletic 3-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,191. Day, scorers and line-ups are not on the list page (the page has no separate article for this final). "
+    "notes": "R-105: Welsh Cup 1904-05 final: Wrexham beat Aberdare Athletic 3-0 (the Racecourse Ground, Wrexham). R-110: re-read against https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals: winner, score, replay and venue agree; attendance 6,191. Day, scorers and line-ups are not on the list page (the page has no separate article for this final).  PM (R-516): RSSSF prints the deciding final on 1905-04-24; the earlier 30 Apr was a season placeholder."
   },
   {
     "id": "press-1906-welsh-cup-final-wellington-town",
@@ -618942,5 +618949,51 @@
       "https://www.rsssf.org/tabless/scot1905.html"
     ],
     "notes": "Scottish League 1904-05, both tables as printed (RSSSF and Wikipedia season pages; checked in code: every row P = W+D+L and Pts = 2 per win + 1 per draw except the printed adjustment said below; sum of wins = sum of losses in each division; Division One wins 149 losses 149 draws 66 GF 580 GA 580; Division Two wins 109 losses 109 draws 46 GF 424 GA 424). Division One (champions Celtic): 1 Celtic P26 W18 D5 L3 68-31 41 pts; 2 Rangers P26 W19 D3 L4 83-28 41 pts; 3 Third Lanark P26 W14 D7 L5 60-28 35 pts; 4 Airdrieonians P26 W11 D5 L10 38-45 27 pts; 5 Hibernian P26 W9 D8 L9 39-39 26 pts; 6 Partick Thistle P26 W12 D2 L12 36-56 26 pts; 7 Dundee P26 W10 D5 L11 38-32 25 pts; 8 Heart of Midlothian P26 W11 D3 L12 43-44 25 pts; 9 Kilmarnock P26 W9 D5 L12 29-45 23 pts; 10 St Mirren P26 W9 D4 L13 33-36 22 pts; 11 Port Glasgow Athletic P26 W8 D5 L13 30-48 21 pts; 12 Queen's Park P26 W6 D8 L12 28-45 20 pts; 13 Greenock Morton P26 W7 D4 L15 27-50 18 pts; 14 Motherwell P26 W6 D2 L18 28-53 14 pts. Division Two (champions Clyde): 1 Clyde P22 W13 D6 L3 38-22 32 pts; 2 Falkirk P22 W12 D4 L6 32-25 28 pts; 3 Hamilton Academical P22 W12 D3 L7 40-24 27 pts; 4 Leith Athletic P22 W10 D4 L8 36-26 24 pts; 5 Arthurlie P22 W9 D5 L8 37-41 23 pts; 5 Ayr P22 W11 D1 L10 46-37 23 pts; 7 Aberdeen P22 W7 D7 L8 36-26 21 pts; 8 Albion Rovers P22 W8 D4 L10 38-53 20 pts; 9 East Stirlingshire P22 W7 D5 L10 37-38 19 pts; 9 Raith Rovers P22 W9 D1 L12 30-34 19 pts; 11 Abercorn P22 W8 D1 L13 31-45 17 pts; 12 St Bernard's P22 W3 D5 L14 23-53 11 pts. Celtic and Rangers finished level on 41 points; playoff on 6 May 1905 at Hampden Park, Celtic 2-1 Rangers, and Celtic were declared champions (RSSSF). Clyde champions; Falkirk and Aberdeen marked promoted to the 1905-06 Division One by the page. Shared positions as printed."
+  },
+  {
+    "id": "press-1899-irish-league-table-1898-99",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-21",
+    "effective": "1899-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-irish-league-table-1898-99",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_League"
+    ],
+    "notes": "Irish League 1898-99, table as printed by the season page (checked in code: it reproduces from the 30-match results grid in irish_results_1898-99.csv, every row P = W+D+L and Pts = 2W+D; GF = GA = 106 over 30 matches). Champions Distillery: 1 Distillery P10 W7 D1 L2 23-17 15 pts; 2 Linfield P10 W7 D1 L2 21-8 15 pts; 3 Cliftonville P10 W6 D0 L4 19-12 12 pts; 4 Glentoran P10 W6 D0 L4 17-12 12 pts; 5 Celtic P10 W2 D2 L6 15-25 6 pts; 6 North Staffordshire Regiment P10 W0 D0 L10 11-32 0 pts (withdrew). Distillery and Linfield level on 15; play-off Distillery 2-0 Linfield, 21 January 1899, Solitude. Same date as the earlier champions event of this season."
+  },
+  {
+    "id": "press-1900-irish-league-table-1899-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-20",
+    "effective": "1900-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-irish-league-table-1899-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+    ],
+    "notes": "Irish League 1899-1900, table as printed by the season page (checked in code: it reproduces from the 27-match results grid in irish_results_1899-1900.csv, every row P = W+D+L and Pts = 2W+D; GF = GA = 95 over 27 matches). Champions Celtic (Belfast Celtic): 1 Celtic P9 W6 D1 L2 19-11 13 pts; 2 Linfield P9 W4 D4 L1 21-10 12 pts; 3 Distillery P10 W4 D4 L2 17-13 12 pts; 4 Cliftonville P10 W3 D4 L3 19-22 10 pts; 5 Royal Scots P7 W2 D1 L4 10-17 5 pts (withdrew; three home fixtures against Celtic, Glentoran and Linfield unplayed); 6 Glentoran P9 W0 D2 L7 9-22 2 pts. Linfield ahead of Distillery on goal difference on equal points. Same date as the earlier champions event of this season."
   }
 ]

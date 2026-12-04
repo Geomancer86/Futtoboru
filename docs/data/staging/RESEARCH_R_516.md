@@ -37,3 +37,8 @@ Files (rows): `docs/data/irish_results_1898-99..1904-05.csv` (30, 27, 30, 56, 56
 - Club records for the Irish and Welsh cup slugs above (method of R-494); dating the seven Welsh final events from RSSSF (conflict 10).
 - Dating the Irish League rows from club season pages (Linfield, Glentoran, Distillery, Cliftonville, Belfast Celtic pages) as R-473 did for 1890-93; Irish Cup early-round dates (RSSSF Ireland pages not reached).
 - Second source for the Wikipedia Irish League grids (RSSSF `tablesi/iri1899..` pages not read).
+
+## Fold (R-516, 2026-12-04)
+- `incoming/R-516/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
