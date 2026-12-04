@@ -128,22 +128,25 @@ public class FuttoboruGameEngine {
         return resultRecorder;
     }
     
-    private com.rndmodgames.futtoboru.system.data.EraProfile eraProfile;
     private com.rndmodgames.futtoboru.engine.era.EraEventScheduler eraScheduler;
+    /** the profile {@link #eraScheduler} announces from (W-03: rebuilt when the game's schedule changes it) */
+    private com.rndmodgames.futtoboru.system.data.EraProfile eraSchedulerProfile;
 
     private com.rndmodgames.futtoboru.engine.era.EraEventScheduler eraScheduler() {
-        if (eraScheduler == null) {
-            eraScheduler = new com.rndmodgames.futtoboru.engine.era.EraEventScheduler(era(), messageManager);
+        com.rndmodgames.futtoboru.system.data.EraProfile era = era();
+        if (eraScheduler == null || eraSchedulerProfile != era) {
+            eraScheduler = new com.rndmodgames.futtoboru.engine.era.EraEventScheduler(era, messageManager);
+            eraSchedulerProfile = era;
         }
         return eraScheduler;
     }
 
-    /** The era events and baseline (H-06) of the loaded game data, core + mods ({@code EraRules}, G-11). */
+    /**
+     * The era events and baseline (H-06) of the loaded game data, core + mods, as the game being played has them
+     * ({@code EraRules.profile()}, G-11; W-03: its own schedule, if any).
+     */
     public com.rndmodgames.futtoboru.system.data.EraProfile era() {
-        if (eraProfile == null) {
-            eraProfile = com.rndmodgames.futtoboru.engine.era.EraRules.profile();
-        }
-        return eraProfile;
+        return com.rndmodgames.futtoboru.engine.era.EraRules.profile();
     }
 
     /** The rules, ball, kit and league parameters in force on {@code date} (G-11). */

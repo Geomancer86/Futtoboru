@@ -300,6 +300,55 @@ public final class EraProfile {
         return new Resolved(date, values, applied);
     }
 
+    // ------------------------------------------------------------------------------------- W-03: the game's schedule
+
+    /** {@link #withSchedule(Map, LocalDate)} with no V event held out: only the schedule's own entries apply. */
+    public EraProfile withSchedule(Map<String, LocalDate> schedule) {
+        return withSchedule(schedule, null);
+    }
+
+    /**
+     * W-03 (WORLD_SETTINGS section 8): this profile as one game's world has it. An event with a date in
+     * {@code schedule} takes effect on that date (its announcement moves by the same number of days); an event mapped
+     * to {@code null} is held out (pending: not applied, not announced). With {@code holdVotesAfter} set (Living
+     * History, Sandbox: the career's start), every V event without an entry whose sourced date is after it is held
+     * out too, until a vote (W-05) or a pick (W-11) gives it a date. Unknown ids are ignored. An empty schedule and a
+     * null {@code holdVotesAfter} resolve exactly as this profile (Historical).
+     *
+     * @param schedule       event id to its date in force, or to null for held out (null map: empty)
+     * @param holdVotesAfter V events sourced after this date wait for the schedule; null: none wait
+     */
+    public EraProfile withSchedule(Map<String, LocalDate> schedule, LocalDate holdVotesAfter) {
+        Map<String, LocalDate> s = schedule == null ? Map.of() : schedule;
+        List<Event> out = new ArrayList<>(events.size());
+        for (Event e : events) {
+            if (s.containsKey(e.id())) {
+                LocalDate date = s.get(e.id());
+                if (date != null) {
+                    out.add(moved(e, date));
+                }
+                continue; // null: held out
+            }
+            if (holdVotesAfter != null && "V".equals(e.activation()) && e.effective().isAfter(holdVotesAfter)) {
+                continue; // a votable law not passed yet
+            }
+            out.add(e);
+        }
+        out.sort(Comparator.comparing(Event::effective)); // stable: the shipped order within a day
+        return new EraProfile(baselineDate, baseline, Collections.unmodifiableList(out));
+    }
+
+    private static Event moved(Event e, LocalDate effective) {
+        if (effective.equals(e.effective())) {
+            return e;
+        }
+        long shift = ChronoUnit.DAYS.between(e.effective(), effective);
+        return new Event(e.id(), e.kind(), e.authority(), e.announced().plusDays(shift), effective, e.countries(),
+                e.competitions(), e.effects(), e.messageKey(), e.requires(), e.messageArgs(), e.priority(),
+                e.mandatory(), e.newsOnly(), e.confidence(), e.sources(), e.activation(), e.earliest(), e.pressure(),
+                e.coded());
+    }
+
     /** Events announced after {@code after} (exclusive) and up to {@code upTo} (inclusive), in announcement order. */
     public List<Event> announcedBetween(LocalDate after, LocalDate upTo) {
         List<Event> out = new ArrayList<>();

@@ -280,6 +280,13 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
     private java.util.Map<String, String> world = new java.util.TreeMap<>();
+    /**
+     * W-03: the game's era schedule, event id to its date in force ({@code yyyy-mm-dd}) or {@code pending} (held out);
+     * empty in Historical and older saves (optional, no version step). Read through {@code engine.era.EraSchedule}.
+     */
+    private java.util.Map<String, String> eraSchedule = new java.util.TreeMap<>();
+    /** W-03: how each scheduled event came into force, id to "{@code yyyy-mm-dd how}" (historical, vote, sandbox). */
+    private java.util.Map<String, String> eraLedger = new java.util.TreeMap<>();
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -446,6 +453,30 @@ public class SaveGame implements Serializable {
 
     public void setWorld(java.util.Map<String, String> world) {
         this.world = world;
+    }
+
+    /** W-03: the era schedule (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getEraSchedule() {
+        if (eraSchedule == null) {
+            eraSchedule = new java.util.TreeMap<>();
+        }
+        return eraSchedule;
+    }
+
+    public void setEraSchedule(java.util.Map<String, String> eraSchedule) {
+        this.eraSchedule = eraSchedule;
+    }
+
+    /** W-03: the era ledger (never null; empty in Historical and older saves) */
+    public java.util.Map<String, String> getEraLedger() {
+        if (eraLedger == null) {
+            eraLedger = new java.util.TreeMap<>();
+        }
+        return eraLedger;
+    }
+
+    public void setEraLedger(java.util.Map<String, String> eraLedger) {
+        this.eraLedger = eraLedger;
     }
 
     /** DELEG-01: the standing delegation policies of every club (never null; empty in older saves) */
