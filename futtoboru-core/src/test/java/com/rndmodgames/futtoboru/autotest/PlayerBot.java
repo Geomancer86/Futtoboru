@@ -238,6 +238,15 @@ public final class PlayerBot {
         return new PlayerBot(app, seed, strategy);
     }
 
+    /**
+     * SAVE-FIX-ECS: the bot takes over a loaded career (LoadGameDialog's Load: {@code startLoadedGame}) and plays on
+     * from it, as the player does after a load.
+     */
+    public static PlayerBot loaded(Futtoboru app, SaveGame game, long seed) {
+        app.startLoadedGame(game);
+        return new PlayerBot(app, seed, new Strategy());
+    }
+
     /** ECS-CAREER: {@code -Dbot.engine=ecs}, the bot's career plays on the ECS engine (pinned to instant otherwise). */
     public static boolean onEcs() {
         return MatchEngine.ECS.equals(System.getProperty("bot.engine"));
