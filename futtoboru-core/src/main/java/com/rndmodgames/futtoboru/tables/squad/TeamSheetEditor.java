@@ -244,6 +244,11 @@ public class TeamSheetEditor extends VisTable {
             tactics.add(warnings).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
+        // TAC-07: how well these men know each other in these places (words and stars; no effect on results yet)
+        if (game != null) {
+            tactics.add(new UnderstandingCard(game, club, sheet)).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
 
         // the places
         VisTable eleven = card("team_sheet_selected_heading");
