@@ -859,3 +859,180 @@ def test_r563_run_prints_the_wartime_report(tmp_path, capsys):
     assert pack_ready.run("1915-16", st, core_root) == 0
     out = capsys.readouterr().out
     assert "== 1915-16: READY ==" in out and "1915-16 0 blockers" in out
+
+
+# ---- R-568 ----
+SCOT_TABLES_R568 = {  # printed Wikipedia Division One tables: club W D L GF GA (42 games)
+    "1919-20": """rangers 31 9 2 106 25
+celtic 29 10 3 89 31
+motherwell 23 11 8 74 53
+dundee 22 6 14 79 65
+clydebank 20 8 14 79 65
+greenock-morton 16 13 13 71 48
+airdrieonians 17 10 15 57 43
+third-lanark 16 11 15 56 62
+kilmarnock 20 3 19 59 73
+ayr-united 15 10 17 72 69
+dumbarton 13 13 16 57 65
+st-mirren 15 8 19 63 81
+partick-thistle 13 12 17 51 62
+queens-park 14 10 18 67 73
+heart-of-midlothian 14 9 19 57 72
+clyde 14 9 19 64 71
+aberdeen 11 13 18 46 64
+hibernian 13 7 22 60 79
+raith-rovers 11 10 21 61 83
+falkirk 10 11 21 45 74
+hamilton-academical 11 7 24 56 86
+albion-rovers 10 8 24 43 77""",
+    "1920-21": """rangers 35 6 1 91 24
+celtic 30 6 6 89 31
+heart-of-midlothian 20 10 12 74 49
+dundee 19 11 12 54 48
+motherwell 19 10 13 75 51
+partick-thistle 17 12 13 53 39
+clyde 21 3 18 63 62
+third-lanark 19 6 17 74 61
+greenock-morton 15 14 13 66 58
+airdrieonians 17 9 16 71 64
+kilmarnock 17 8 17 62 68
+aberdeen 14 14 14 53 54
+hibernian 16 9 17 58 57
+hamilton-academical 14 12 16 44 57
+ayr-united 14 12 16 62 69
+raith-rovers 16 5 21 54 58
+falkirk 11 12 19 54 72
+albion-rovers 11 12 19 57 68
+queens-park 11 11 20 45 80
+clydebank 7 14 21 47 72
+dumbarton 10 4 28 41 89
+st-mirren 7 4 31 43 92""",
+    "1921-22": """celtic 27 13 2 83 20
+rangers 28 10 4 83 26
+raith-rovers 19 13 10 66 43
+dundee 19 11 12 57 40
+falkirk 16 17 9 48 38
+partick-thistle 20 8 14 57 53
+hibernian 16 14 12 55 44
+st-mirren 17 12 13 71 61
+third-lanark 17 12 13 58 52
+clyde 16 12 14 60 51
+albion-rovers 17 10 15 55 51
+greenock-morton 16 10 16 58 57
+motherwell 16 7 19 63 58
+ayr-united 13 12 17 55 63
+aberdeen 13 9 20 48 54
+airdrieonians 12 11 19 46 56
+kilmarnock 13 9 20 56 83
+hamilton-academical 9 16 17 51 62
+heart-of-midlothian 11 10 21 50 60
+dumbarton 10 10 22 46 81
+queens-park 9 10 23 38 82
+clydebank 6 8 28 34 103""",
+}
+# Printed rows the grid does not reproduce: club -> (W, D, L, GF, GA) from the grid. The printed 1919-20 goals do not
+# balance (GF 1412, GA 1421: Clydebank 79-65 against 78-54 in the grid, Kilmarnock GA 73 against 74); the printed 1920-21
+# Celtic row (GF 89, GA 31) against 86-35 in the grid (printed GF 1330, GA 1323); in 1921-22 one cell (St Mirren 1-2 Raith
+# Rovers, re-read in the raw wikitext) differs from the printed Raith (19 W 13 D, GF 66) and St Mirren (12 D 13 L, GA 61) rows.
+SCOT_GRID_GAPS_R568 = {
+    "1919-20": {"clydebank": (20, 8, 14, 78, 54), "kilmarnock": (20, 3, 19, 59, 74)},
+    "1920-21": {"celtic": (30, 6, 6, 86, 35)},
+    "1921-22": {"raith-rovers": (20, 12, 10, 67, 43), "st-mirren": (17, 11, 14, 71, 62)},
+}
+
+
+@pytest.mark.parametrize("season", list(SCOT_TABLES_R568))
+def test_r568_scottish_division_one_grid_reproduces_the_printed_table(season):
+    """R-568: 22 clubs, 462 matches; every printed row is rebuilt from the grid except the listed known gaps."""
+    results = _rows(DATA / f"scottish_results_{season}.csv")
+    assert len(results) == 462 and len({(r["home_id"], r["away_id"]) for r in results}) == 462
+    calc = pack_ready.table_from_results(results)
+    table = SCOT_TABLES_R568[season].splitlines()
+    assert len(table) == 22 and set(calc) == {line.split()[0] for line in table}
+    gaps = SCOT_GRID_GAPS_R568.get(season, {})
+    for line in table:
+        club, w, d, lo, gf, ga = line.split()
+        assert int(w) + int(d) + int(lo) == 42
+        if club in gaps:
+            assert calc[club][1:6] == list(gaps[club]), club
+        else:
+            assert calc[club] == [42, int(w), int(d), int(lo), int(gf), int(ga), 2 * int(w) + int(d)], club
+    y1 = int(season[:4])
+    dated = [r["date"] for r in results if r["date"]]
+    assert 80 <= len(dated) <= 84 and all(f"{y1}-08-01" <= d <= f"{y1 + 1}-05-31" for d in dated)
+
+
+@pytest.mark.parametrize("season,champion,points", [("1919-20", "rangers", 71), ("1920-21", "rangers", 76), ("1921-22", "celtic", 67)])
+def test_r568_scottish_division_one_champions_match_the_staged_events(season, champion, points):
+    calc = pack_ready.table_from_results(_rows(DATA / f"scottish_results_{season}.csv"))
+    best = max(calc, key=lambda c: calc[c][6])
+    assert best == champion and calc[champion][6] == points
+
+
+DIV2_R568 = ("alloa-athletic 26 8 4 81 32|cowdenbeath 19 9 10 57 30|armadale 20 5 13 64 48|vale-of-leven 17 10 11 54 43|"
+             "bathgate 16 11 11 56 41|boness 16 7 15 56 49|broxburn-united 14 11 13 43 43|dunfermline-athletic 14 10 14 56 42|"
+             "st-bernards 15 8 15 50 49|east-fife 15 8 15 54 54|stenhousemuir 14 10 14 50 51|johnstone 14 10 14 46 59|"
+             "st-johnstone 12 11 15 41 52|forfar-athletic 11 12 15 43 51|east-stirlingshire 12 10 16 43 60|arbroath 11 11 16 45 56|"
+             "kings-park 10 12 16 47 65|lochgelly-united 11 9 18 46 54|dundee-hibernian 10 8 20 47 65|clackmannan 9 8 21 40 75")
+
+
+def test_r568_scottish_division_two_1921_22_printed_table_is_consistent():
+    """R-568: the Wikipedia page prints no grid for Division Two 1921-22 (no free source); the printed table must balance."""
+    rows = [x.split() for x in DIV2_R568.split("|")]
+    assert len(rows) == 20
+    for club, w, d, lo, gf, ga in rows:
+        assert int(w) + int(d) + int(lo) == 38, club
+    assert sum(int(r[4]) for r in rows) == sum(int(r[5]) for r in rows) == 1019
+    assert sum(int(r[1]) for r in rows) == sum(int(r[3]) for r in rows) == 286
+    assert not (DATA / "scottish_results_1921-22_second.csv").exists()
+
+
+CUP_R568 = {  # season: (ties per base round, winner, final date, final crowd, rows)
+    "1919-20": ({"R1": 17, "R2": 16, "R3": 8, "QF": 4, "SF": 2, "F": 1}, "kilmarnock", "1920-04-17", "95000", 61),
+    "1920-21": ({"R1": 12, "R2": 16, "R3": 8, "QF": 4, "SF": 2, "F": 1}, "partick-thistle", "1921-04-16", "28294", 69),
+    "1921-22": ({"R1": 32, "R2": 16, "R3": 8, "QF": 4, "SF": 2, "F": 1}, "greenock-morton", "1922-04-15", "", 77),
+}
+
+
+@pytest.mark.parametrize("season", list(CUP_R568))
+def test_r568_scottish_cup_progression_and_final(season):
+    """R-568: RSSSF dated list; each tie's winner is in the next round (one known break: the 1919-20 Dundee v Airdrieonians replay is missing)."""
+    import re
+    sizes, winner, fdate, crowd, nrows = CUP_R568[season]
+    rows = _rows(DATA / f"scottishcup_{season}.csv")
+    assert len(rows) == nrows
+    ties = {}
+    for r in rows:
+        base = re.sub(r"r\d?$", "", r["round"])
+        ties.setdefault(base, {}).setdefault(frozenset((r["home_id"], r["away_id"])), []).append(r)
+    assert {k: len(v) for k, v in ties.items()} == sizes
+    won = {}
+    for base, d in ties.items():
+        w = set()
+        for t in d.values():
+            last = t[-1]
+            if last["home_goals"] == "":  # walkover (1919-20 Albion Rovers v Huntingtower)
+                continue
+            hg, ag = int(last["home_goals"]), int(last["away_goals"])
+            if hg == ag:
+                assert (season, last["home_id"], last["away_id"]) == ("1919-20", "dundee", "airdrieonians")
+                w.add("dundee")
+            else:
+                w.add(last["home_id"] if hg > ag else last["away_id"])
+        won[base] = w
+    order = ["R1", "R2", "R3", "QF", "SF", "F"]
+    for a, b in zip(order, order[1:]):
+        nxt = set().union(*ties[b])
+        assert won[a] <= nxt, (a, won[a] - nxt)
+    assert won["F"] == {winner}
+    final = ties["F"][next(iter(ties["F"]))][0]
+    assert final["date"] == fdate and final["attendance"] == crowd
+
+
+def test_r568_scottish_cup_rows_are_sane():
+    for season in CUP_R568:
+        y2 = int(season[:4]) + 1
+        for r in _rows(DATA / f"scottishcup_{season}.csv"):
+            assert r["home_id"] != r["away_id"]
+            if r["date"]:
+                assert f"{y2}-01-01" <= r["date"] <= f"{y2}-04-30", r
