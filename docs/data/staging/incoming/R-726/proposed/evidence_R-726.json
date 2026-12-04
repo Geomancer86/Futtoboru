@@ -1,0 +1,47 @@
+[
+  {
+    "person": "ned-mettam-1868",
+    "season": "1892-93",
+    "club": "lincoln-city",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)"
+    ]
+  },
+  {
+    "person": "harry-hammond-1868",
+    "season": "1892-93",
+    "club": "sheffield-united",
+    "leagueApps": 18,
+    "leagueGoals": 18,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)"
+    ]
+  },
+  {
+    "person": "bob-kelso-1865",
+    "season": "1892-93",
+    "club": "everton",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Page prints 14 appearances for the season, competition not split (not entered as league apps).",
+    "source": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals)"
+    ]
+  }
+]
