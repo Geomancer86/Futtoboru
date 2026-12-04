@@ -1144,3 +1144,4 @@
 - 2026-12-04 · MERGE · UX-01 @ 690b6f45a · forward navigation + breadcrumb (last 4 pages, entity subjects), Alt+arrows and mouse 4/5 Branch deleted (D49).
 - 2026-12-04 · CLAIM · UX-03 · D60 P4: tooltip pass over screens lacking tips
 - 2026-12-04 · CLAIM · PRESS-01 · D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds
+- 2026-12-04 · MERGE · TRAVEL-01 @ cc537239 · away travel plans (rail distance, 6 plans, cost, journey fatigue, late line, hub strip, standing policy; AI same); GameData/validate.py spec conflicts with STATURE resolved keeping both
