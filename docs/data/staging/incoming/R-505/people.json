@@ -1,0 +1,430 @@
+[
+  {
+    "id": "george-goodchild-1875",
+    "firstName": "George",
+    "lastName": "Goodchild",
+    "born": "1875",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Goodchild_(footballer)"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1897-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-griffiths-1875",
+    "firstName": "Harry",
+    "lastName": "Griffiths",
+    "born": "1875-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Griffiths_(footballer,_born_1875)",
+      "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1898-1900; top scorer 1898-99 on footballfacts. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-lavery-1877",
+    "firstName": "John",
+    "lastName": "Lavery",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Lavery_(footballer,_born_1877)"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-mainman-1877",
+    "firstName": "Harry",
+    "lastName": "Mainman",
+    "born": "1877-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Mainman"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1898-1900. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-knibbs-burton-swifts-1865",
+    "firstName": "Thomas",
+    "lastName": "Knibbs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Knibbs"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1898-1899; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "fred-waterson-1877",
+    "firstName": "Fred",
+    "lastName": "Waterson",
+    "born": "1877",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Waterson"
+    ],
+    "notes": "R-505: infobox Burton Swifts 1896-1901. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "frank-burton-burton-swifts-1865",
+    "firstName": "Frank",
+    "lastName": "Burton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    ],
+    "notes": "R-505: footballfacts All-time Goalscorers row 1898-01; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-greer-1872",
+    "firstName": "Billy",
+    "lastName": "Greer",
+    "born": "1872-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Greer_(footballer)"
+    ],
+    "notes": "R-505: infobox Darwen 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "oliver-pilkington-darwen-1865",
+    "firstName": "Oliver",
+    "lastName": "Pilkington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/darwen/darwen.php"
+    ],
+    "notes": "R-505: footballfacts Top Goalscorers row 1898-99; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "billy-joy-1863",
+    "firstName": "Billy",
+    "lastName": "Joy",
+    "born": "1863-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Joy"
+    ],
+    "notes": "R-505: infobox Darwen 1897-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "robert-fish-1871",
+    "firstName": "Robert",
+    "lastName": "Fish",
+    "born": "1871-05-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Fish_(footballer)"
+    ],
+    "notes": "R-505: infobox Darwen 1891-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-clifford-1874",
+    "firstName": "Thomas",
+    "lastName": "Clifford",
+    "born": "1874-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Clifford_(footballer)"
+    ],
+    "notes": "R-505: infobox Glossop 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "willie-orr-1875",
+    "firstName": "Willie",
+    "lastName": "Orr",
+    "born": "1875-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr_(footballer,_born_1875)"
+    ],
+    "notes": "R-505: infobox Glossop 1898-1901. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jack-pryce-1874",
+    "firstName": "Jack",
+    "lastName": "Pryce",
+    "born": "1874-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pryce"
+    ],
+    "notes": "R-505: infobox Glossop North End 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-nichols-loughborough-1865",
+    "firstName": "John",
+    "lastName": "Nichols",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Nichols_(Worcestershire_cricketer)"
+    ],
+    "notes": "R-505: article: played for Loughborough in 1898-99 (FA Cup debut Oct 1898); no birth read. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-vail-1873",
+    "firstName": "Tommy",
+    "lastName": "Vail",
+    "born": "1873",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Vail",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-505: infobox Walsall 1898-1899; Small Heath page: Walsall's Scottish centre-forward. Birth from the cited article. Nationality from the cited page."
+  },
+  {
+    "id": "dickie-jones-1874",
+    "firstName": "Dickie",
+    "lastName": "Jones",
+    "born": "1874",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dickie_Jones_(footballer,_born_1874)"
+    ],
+    "notes": "R-505: infobox Barnsley 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "walter-hepworth-1878",
+    "firstName": "Walter",
+    "lastName": "Hepworth",
+    "born": "1878-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Hepworth"
+    ],
+    "notes": "R-505: infobox Barnsley 1896-1900. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-mccartney-barnsley-1865",
+    "firstName": "John",
+    "lastName": "McCartney",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-505: Small Heath 1898-99 page: \"Barnsley's John McCartney\" in the 1899 match report; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-hewitt-1878",
+    "firstName": "George",
+    "lastName": "Hewitt",
+    "born": "1878",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hewitt_(footballer)"
+    ],
+    "notes": "R-505: infobox Luton Town 1898-1899. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-kemplay-luton-town-1865",
+    "firstName": "James",
+    "lastName": "Kemplay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._seasons"
+    ],
+    "notes": "R-505: List of Luton Town seasons: top scorer 1898-99; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "james-cockshutt-1872",
+    "firstName": "James",
+    "lastName": "Cockshutt",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cockshutt",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-505: infobox Grimsby Town 1898-1900; Small Heath page names him. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tom-stewart-grimsby-town-1865",
+    "firstName": "Tom",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Stewart_(Scottish_footballer)"
+    ],
+    "notes": "R-505: infobox Grimsby Town 1898-1899 (1 appearance); no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality from the cited page."
+  },
+  {
+    "id": "tommy-galbraith-1875",
+    "firstName": "Tommy",
+    "lastName": "Galbraith",
+    "born": "1875-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Galbraith",
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._seasons"
+    ],
+    "notes": "R-505: infobox Leicester Fosse 1898-1900; top scorer 1898-99 on the seasons list. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "eddie-gettins-1883",
+    "firstName": "Eddie",
+    "lastName": "Gettins",
+    "born": "1883",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Gettins",
+      "https://footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php"
+    ],
+    "notes": "R-505: infobox Gainsborough Trinity 1898-1903; footballfacts All-time Goalscorers 1898-03. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "george-hall-gainsborough-trinity-1865",
+    "firstName": "George",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/gainsborough-trinity/gainsborough-trinity.php"
+    ],
+    "notes": "R-505: footballfacts All-time Appearances row 1897-06; no birth printed. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alex-mcconnell-1875",
+    "firstName": "Alex",
+    "lastName": "McConnell",
+    "born": "1875",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_McConnell",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: infobox Woolwich Arsenal 1897-1899. Birth from the cited article. Nationality from the cited page."
+  },
+  {
+    "id": "john-mcavoy-1878",
+    "firstName": "John",
+    "lastName": "McAvoy",
+    "born": "1878",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McAvoy_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: infobox Woolwich Arsenal 1898-1900. Birth from the cited article. Nationality from the cited page."
+  },
+  {
+    "id": "fergus-hunt-1876",
+    "firstName": "Fergus",
+    "lastName": "Hunt",
+    "born": "1876",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fergus_Hunt",
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: infobox Woolwich Arsenal 1897-1900. Birth from the cited article. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "craig-mcgeoch-royal-arsenal-1865",
+    "firstName": "Craig",
+    "lastName": "McGeoch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 25-99 apps: 1897-1899. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality from the cited page."
+  },
+  {
+    "id": "david-hannah-royal-arsenal-1865",
+    "firstName": "David",
+    "lastName": "Hannah",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 25-99 apps: 1897-1899. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality from the cited page."
+  },
+  {
+    "id": "james-moir-royal-arsenal-1865",
+    "firstName": "James",
+    "lastName": "Moir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 25-99 apps: 1898-1900. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality from the cited page."
+  },
+  {
+    "id": "herbert-shaw-royal-arsenal-1865",
+    "firstName": "Herbert",
+    "lastName": "Shaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 25-99 apps: 1898-1900. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernest-cottrell-royal-arsenal-1865",
+    "firstName": "Ernest",
+    "lastName": "Cottrell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 1-24 apps: 1898-1901. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "thomas-hamilton-royal-arsenal-1865",
+    "firstName": "Thomas",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances)"
+    ],
+    "notes": "R-505: list of Arsenal players 1-24 apps: 1898-1900. No birth printed, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  }
+]
