@@ -344,20 +344,20 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     }
 
     /**
-     * PITCH-01b: the pitch of the fixture's ground ({@link com.rndmodgames.futtoboru.match.ecs.view.GroundPitches},
+     * PITCH-01b: the pitch of the fixture's ground ({@link com.rndmodgames.futtoboru.engine.grounds.GroundPitches},
      * PITCH-01a's file): size, slope and turf. The engine plays on it and the viewer draws it, so both are the same
-     * size. {@link com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch#DEFAULT} for a ground with no entry.
+     * size. {@link com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch#DEFAULT} for a ground with no entry.
      */
-    public static com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch pitchOf(MatchFixture fixture) {
+    public static com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch pitchOf(MatchFixture fixture) {
         com.rndmodgames.futtoboru.data.Stadium ground = groundOf(fixture);
-        com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch p = ground == null ? null
-                : com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.shared().pitch(ground.getDataId());
-        return p == null ? com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch.DEFAULT : p;
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = ground == null ? null
+                : com.rndmodgames.futtoboru.engine.grounds.GroundPitches.shared().pitch(ground.getDataId());
+        return p == null ? com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch.DEFAULT : p;
     }
 
     /** PITCH-01b: the engine's ground for the fixture: its pitch's size under the Laws and kit of its season. */
     public static com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitchParams(MatchFixture fixture) {
-        com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch p = pitchOf(fixture);
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p = pitchOf(fixture);
         int year = fixture.kickOff() == null ? 1888 : Math.max(1888, seasonStartYear(fixture.kickOff()));
         return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forSeason(year, p.lengthYd(), p.widthYd());
     }
@@ -366,7 +366,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * PITCH-01b: the ground's fall along the pitch, m per m, positive toward the EAST goal. The viewer draws the town
      * end on the right (+x, EAST), so a pitch that "slopes to the town end" falls toward EAST.
      */
-    static double slopeGrade(com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch p) {
+    static double slopeGrade(com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch p) {
         double grade = p.signedFallM() / (p.lengthYd() * com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.YARD);
         return Math.max(-EcsMatchInput.MAX_SLOPE_GRADE, Math.min(EcsMatchInput.MAX_SLOPE_GRADE, grade));
     }
@@ -378,8 +378,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * PITCH-01b: the wear at which a cell of this turf plays bare: {@link #BARE_WEAR} on ordinary grass, sooner on
      * rough turf that wears faster, later on a cricket or lawn square ({@code GroundPitches.Surface} wear, placeholder).
      */
-    static double bareAt(com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Surface turf) {
-        double grass = com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Surface.GRASS.wear();
+    static double bareAt(com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Surface turf) {
+        double grass = com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Surface.GRASS.wear();
         return BARE_WEAR / (0.5 + 0.5 * turf.wear() / grass);
     }
 
@@ -416,7 +416,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** As {@link #input(MatchFixture, Eleven, Eleven)} with the ground's bare cells {@code bare} (null: A-10 layout). */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, boolean[] bare) {
-        com.rndmodgames.futtoboru.match.ecs.view.GroundPitches.Pitch pitch = pitchOf(fixture);
+        com.rndmodgames.futtoboru.engine.grounds.GroundPitches.Pitch pitch = pitchOf(fixture);
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams size = pitchParams(fixture);
         // A-10: the day's surface with the home ground's patches (hollows, crowns); PITCH-01b: the cells WEAR-01's turf
         // has worn bare are the worn ones (bare earth turns to mud on a wet day), and the ground's own size and slope

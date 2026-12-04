@@ -1,7 +1,7 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.rndmodgames.futtoboru.data.Stadium;
-import com.rndmodgames.futtoboru.match.ecs.view.GroundPitches;
+import com.rndmodgames.futtoboru.engine.grounds.GroundPitches;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
