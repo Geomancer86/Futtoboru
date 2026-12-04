@@ -70,7 +70,7 @@ public final class CommitteeHolidayDialog extends VisDialog {
         dateField.setText(today.plusDays(28).toString());
         VisTable dateRow = new VisTable(true);
         dateRow.add(dateField).width(UiTheme.size("newcareer.field.w")).left();
-        dateRow.add(new VisLabel(LanguageModLoader.getValue("holiday_date_hint"))).left();
+        dateRow.add(new com.rndmodgames.futtoboru.ui.WrapLabel(LanguageModLoader.getValue("holiday_date_hint"))).left();
         body.add(dateRow).left().padLeft(UiTheme.space("lg")).row();
 
         error.setName(ERROR);

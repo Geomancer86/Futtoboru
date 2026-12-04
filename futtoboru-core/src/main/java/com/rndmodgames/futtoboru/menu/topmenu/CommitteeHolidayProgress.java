@@ -33,7 +33,7 @@ public final class CommitteeHolidayProgress extends VisDialog {
     private final CommitteeHoliday holiday;
     private final SaveGame game;
     private final Consumer<CommitteeHoliday> onDone;
-    private final VisLabel line = new VisLabel("");
+    private final VisLabel line = new com.rndmodgames.futtoboru.ui.WrapLabel("");
     private final VisProgressBar bar;
     private final VisTextButton stop = new VisTextButton(LanguageModLoader.getValue("holiday_stop"));
     private boolean done;
