@@ -91,8 +91,11 @@ public final class CommitteeManager {
     static final int MONEY_IN_HAND_WEIGHT = 1;
     /** FAN-02: what a warm or a cross crowd adds or takes from a week's confidence (placeholder, D30) */
     static final int SUPPORTERS_WEIGHT = 1;
-    /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
-    static final int NEW_MAN_DAYS = 56;
+    /**
+     * FIX-AGM, DISMISS-1891: a secretary this many days in post or fewer (a little under half a season) is not judged
+     * on the season's review nor turned away at the annual meeting: his own weeks already moved the confidence.
+     */
+    public static final int NEW_MAN_DAYS = 150;
     static final int PRAISE_AT = 80;
     static final int PRAISE_EVERY_DAYS = 56;
     static final int LEAGUE_GAMES_BEFORE_PLACE_COUNTS = 4;
@@ -820,7 +823,7 @@ public final class CommitteeManager {
      * fall on him: before this, an AI club that dismissed its secretary in March judged the new man on the old man's
      * season at the review and again at the annual meeting, three weeks after engaging him.
      */
-    static boolean newMan(ClubCommittee c, LocalDateTime today) {
+    public static boolean newMan(ClubCommittee c, LocalDateTime today) {
         return c.getSecretarySince() != null && today != null
                 && ChronoUnit.DAYS.between(c.getSecretarySince(), today) <= NEW_MAN_DAYS;
     }
