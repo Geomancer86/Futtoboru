@@ -1,0 +1,13 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,distillery,0,2,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+R1,,bellevue,shelbourne,1,4,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+R1,,derry-celtic,royal-inniskilling-fusiliers,3,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+R1,,glentoran,cliftonville,3,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+R1,,richmond-rovers,bohemians,1,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+R1r,,bohemians,richmond-rovers,6,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+QF,,derry-celtic,linfield,3,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+QF,,distillery,cameron-highlanders,1,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+QF,,shelbourne,bohemians,2,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+SF,,distillery,derry-celtic,1,0,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+SF,,shelbourne,glentoran,4,1,,,https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup
+F,1905-03-11,distillery,shelbourne,3,0,12000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup;season page prints attendance 13,000; Irish Cup list and staged event 12,000"

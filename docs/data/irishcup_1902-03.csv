@@ -1,0 +1,13 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,cliftonville,distillery,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1,,derry-celtic,north-end,5,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1,,dublin-celtic,bohemians,0,7,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1,,glentoran,ulster,6,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1,,linfield,belfast-celtic,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1,,tritonville,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+R1r,,distillery,cliftonville,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+QF,,bohemians,shelbourne,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+QF,,glentoran,linfield,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+SF,,bohemians,derry-celtic,6,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+SF,,distillery,linfield,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup
+F,1903-03-14,distillery,bohemians,3,1,6000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup;season page prints attendance 8,000; Irish Cup list and staged event 6,000"
