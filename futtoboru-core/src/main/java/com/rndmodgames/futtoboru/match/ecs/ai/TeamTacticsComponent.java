@@ -63,6 +63,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      * before kick-off (an input); the one in force is hashed through {@link #knobs()} when not neutral.
      */
     private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
+    /**
+     * TAC-05: the captain's book plans by order, by book slot ({@link CaptainBook#PLAN} = {@link #tacticByOrder});
+     * null entries: no such plan (a switch to it keeps the tactic). Fixed before kick-off.
+     */
+    private final TacticKnobs[][] bookTactics = new TacticKnobs[CaptainBook.SLOTS][];
+    /** TAC-05: the book slot in force (the plan until the captain switches), and one held for the era's moment. */
+    private int bookSlot = CaptainBook.PLAN;
+    private int pendingBookSlot = -1;
     /** TAC-03: a style order was put in force: the brain profiles follow the ordered style, not the passing game. */
     public boolean styleOrdered;
     /** TAC-08: how well the side knows its tactics and its men each other (an input, fixed before kick-off). */
@@ -166,7 +174,9 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /** TAC-08: familiarity with the tactic in force now (an ordered tactic plays at its own, C8). */
     public double familiarityNow() {
-        boolean changed = shape != kickOffShape || style != kickOffStyle || instruction != TeamInstruction.NONE;
+        // TAC-05: a book plan in force is a change too (it plays at its shape and style's own familiarity)
+        boolean changed = shape != kickOffShape || style != kickOffStyle || instruction != TeamInstruction.NONE
+                || bookSlot != CaptainBook.PLAN;
         return understanding.familiarity(shape, style, instruction, changed);
     }
 
@@ -175,9 +185,41 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return tick < confusedUntil;
     }
 
-    /** TAC-03: the tactic in force now (the picked one with the order in force). */
+
+    /**
+     * TAC-05: sets a plan of the captain's book ({@link CaptainBook#CHASING} / {@link CaptainBook#HOLDING}) by order,
+     * as {@link #setTactics}; null: no such plan. Before kick-off only.
+     */
+    public void setBookTactics(int slot, TacticKnobs[] byOrder) {
+        if (slot <= CaptainBook.PLAN || slot >= CaptainBook.SLOTS) {
+            return;
+        }
+        if (byOrder == null || byOrder.length == 0) {
+            bookTactics[slot] = null;
+            return;
+        }
+        TacticKnobs[] t = new TacticKnobs[TeamInstruction.values().length];
+        for (int k = 0; k < t.length; k++) {
+            TacticKnobs v = k < byOrder.length ? byOrder[k] : null;
+            t[k] = v != null ? v : byOrder[0] != null ? byOrder[0] : TacticKnobs.NEUTRAL;
+        }
+        bookTactics[slot] = t;
+    }
+
+    /** TAC-05: the book slot in force ({@link CaptainBook#PLAN} until the captain switches). */
+    public int bookSlot() {
+        return bookSlot;
+    }
+
+    /** Read only (view): the book slot held for the era's moment, -1 none. */
+    public int pendingBookSlot() {
+        return pendingBookSlot;
+    }
+
+    /** TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force). */
     public TacticKnobs knobs() {
-        return tacticByOrder[instruction.ordinal()];
+        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
+        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
     }
 
     /** TAC-03: the tactic picked before the match (no order). */
@@ -215,6 +257,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case STYLE -> pendingStyle = TeamStyle.values()[c.arg()];
             case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
+            case TACTIC -> pendingBookSlot = c.arg();
         }
     }
 
@@ -253,6 +296,13 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             style = pendingStyle;
             pendingStyle = null;
             styleOrdered = true;
+        }
+        if (pendingBookSlot >= 0) { // TAC-05: a plan of the book is a new shape and passing game: the era's moment
+            bookSlot = pendingBookSlot;
+            pendingBookSlot = -1;
+            if (bookSlot != CaptainBook.PLAN && bookTactics[bookSlot] != null) {
+                styleOrdered = false; // the plan's own passing game drives the brains
+            }
         }
         if (pendingInstruction != null) {
             instruction = pendingInstruction;
@@ -406,6 +456,9 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
             h.mix("tac.instruction", instruction.ordinal());
+        }
+        if (bookSlot != CaptainBook.PLAN) { // TAC-05: a match whose book never switched hashes as before
+            h.mix("tac.book", bookSlot);
         }
         if (!understanding.neutral()) { // TAC-08: a side without readings hashes as before
             understanding.hashInto(h);

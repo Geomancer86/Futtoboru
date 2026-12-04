@@ -207,6 +207,11 @@ public class TacticSheetScreenTable extends VisTable {
         add(settings(t)).top().left();
         add(side(t)).top().left().padLeft(UiTheme.space("sm"));
         row();
+        // TAC-05: the captain's book (the standing sheet's: written at once, not part of the tactic being edited)
+        VisTable book = new CaptainsBookPanel(club, this::sheet, today(), this::rebuild);
+        book.setBackground(CompetitionUi.card());
+        book.pad(UiTheme.space("xs"));
+        add(book).left().colspan(2).padTop(UiTheme.space("xs")).row();
         VisLabel line = new VisLabel(status);
         line.setName(STATUS);
         line.setWrap(true);

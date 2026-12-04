@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.match.ecs.EcsMatchInput;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
 import com.rndmodgames.futtoboru.match.ecs.TickProfile;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
+import com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook;
 import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
@@ -84,7 +85,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * game. The offset maps the rated scale back onto the engine's: the measured gap between the two populations
      * (League best elevens 13.2, generated best elevens 9.9). Relative strength between men and clubs is kept.
      */
-    static final double RATED_SCALE_OFFSET = 3.3;
+    public static final double RATED_SCALE_OFFSET = 3.3;
 
     /** B-14: a man's condition (0..100) before training first counts it (the training rules' default start). */
     static final double CONDITION_START = TrainingRules.DEFAULTS.value("condition-start");
@@ -351,8 +352,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), groundSeed(fixture),
                 size.lengthM() / 2, size.widthM() / 2);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
-                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.understanding),
-                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.understanding),
+                new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.book,
+                        home.understanding),
+                new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book,
+                        away.understanding),
                 fixture.neutral(), home.attendance);
     }
 
@@ -530,11 +533,13 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final List<Integer> penaltyOrder;
         /** TAC-03: the sheet's tactic for the engine, by order ({@link #tacticsOf}). */
         final List<TacticKnobs> tactics;
+        /** TAC-05: the sheet's captain's book for the engine ({@link #bookOf}). */
+        final CaptainBook book;
         /** TAC-08: the side's familiarity and cohesion for the engine (neutral without readings). */
         final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
-                List<Integer> penaltyOrder, List<TacticKnobs> tactics,
+                List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
                 com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
             this.understanding = understanding;
             this.sheet = sheet;
@@ -543,6 +548,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             this.attendance = attendance;
             this.penaltyOrder = penaltyOrder;
             this.tactics = tactics;
+            this.book = book;
         }
 
         /**
@@ -559,9 +565,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
             return new Eleven[] {
                     new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
-                            home.tactics, home.understanding),
+                            home.tactics, home.book, home.understanding),
                     new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
-                            away.tactics, away.understanding) };
+                            away.tactics, away.book, away.understanding) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -580,8 +586,64 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), compiled(gameSheet, fixture), TacticCatalogue.loadDefault()),
-                    understandingOf(gameSheet, fixture));
+                    bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture));
         }
+    }
+
+    /**
+     * TAC-05: the frozen sheet's captain's book as the engine plays it: each trigger by name (a step becomes its
+     * in-match order, {@link TacticInstructions}; a step with no order and the hurt-man calls are left out: the engine
+     * puts a passenger on the wing by itself), the armband man's slot, the chasing and holding plans from the club's
+     * library compiled for the fixture's season, and the day's ground. {@link CaptainBook#NONE} for an empty book: the
+     * captain's own B-17 reading, bit for bit as before.
+     */
+    static CaptainBook bookOf(com.rndmodgames.futtoboru.data.TeamSheet sheet, Club club, MatchFixture fixture) {
+        com.rndmodgames.futtoboru.data.CaptainsBook book = sheet == null ? null : sheet.getCaptainsBook();
+        if (book == null || book.isEmpty()) {
+            return CaptainBook.NONE;
+        }
+        List<CaptainBook.Rule> rules = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.BookTrigger t : book.getTriggers()) {
+            if (t == null || !t.isValid()) {
+                continue;
+            }
+            CaptainBook.When when = CaptainBook.When.valueOf(t.getWhen().name());
+            switch (t.getThen()) {
+                case CHASING -> rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.CHASING, null));
+                case HOLDING -> rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.HOLDING, null));
+                case STEP -> {
+                    TeamInstruction order = TacticInstructions.instruction(t.getSetting(), t.getStep());
+                    if (order != TeamInstruction.NONE) {
+                        rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.ORDER, order));
+                    }
+                }
+                default -> { }
+            }
+        }
+        if (rules.isEmpty()) {
+            return CaptainBook.NONE;
+        }
+        MatchWeather weather = fixture != null ? fixture.weather() : null;
+        boolean heavy = weather != null
+                && weather.surface() == com.rndmodgames.futtoboru.match.ecs.Surface.MUDDY;
+        boolean frozen = weather != null
+                && weather.surface() == com.rndmodgames.futtoboru.match.ecs.Surface.FROZEN;
+        Long captain = sheet.getCaptainId();
+        return new CaptainBook(captain != null ? sheet.slotOf(captain) : -1, rules,
+                planOf(club, book.getChasingId(), fixture), planOf(club, book.getHoldingId(), fixture), heavy, frozen);
+    }
+
+    /** TAC-05: a library tactic as a plan of the book, null when the club has no tactic with that id. */
+    static CaptainBook.Plan planOf(Club club, String tacticId, MatchFixture fixture) {
+        com.rndmodgames.futtoboru.data.Tactic t = club == null ? null
+                : com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.find(club, tacticId);
+        if (t == null) {
+            return null;
+        }
+        TacticEffect effect = TacticCompiler.compile(t, TacticContext.of(fixture != null ? fixture.kickOff() : null)
+                .withAnachronism(fixture != null && fixture.anachronism()));
+        return new CaptainBook.Plan(shapeOf(t.getShape()), styleOf(t.legacyStyle()),
+                tacticsOf(t, effect, TacticCatalogue.loadDefault()));
     }
 
     /** Every rating moved by {@code shift} (clamped to 3..23); age and condition kept. */
@@ -657,7 +719,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** A rating on the 3..23 scale; average when the player has none. */
     /** B-06H IQ-06: his Football sense; derived (no dice) where the player has none yet. */
-    static double footballIq(Player p) {
+    public static double footballIq(Player p) {
         Float iq = p.getFootballIq();
         if (iq != null && !iq.isNaN()) {
             return iq;

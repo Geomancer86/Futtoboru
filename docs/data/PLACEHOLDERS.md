@@ -64,7 +64,7 @@ In the game's words: a guess 412 (`placeholder`, no source yet), an estimate 86 
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1013 marked lines in 313 files.
+1019 marked lines in 315 files.
 
 | File | Lines |
 |---|---|
@@ -187,12 +187,13 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/SecondDivision.java` | 39, 41, 45, 61 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/TestMatches.java` | 44, 51, 67, 427, 483 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 333, 462 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 334, 465 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/InstantMatchEngine.java` | 44, 49, 75, 81 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/IntervalWords.java` | 24 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/IntervalWords.java` | 29 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/MatchToss.java` | 43 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/MatchWeather.java` | 14, 31, 36, 47, 50 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/PenaltyKicks.java` | 22, 56, 58, 60, 64 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/CaptainsBooks.java` | 46 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticCatalogue.java` | 136 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticContext.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/tactics/TacticEra.java` | 36 |
@@ -232,6 +233,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/AiParams.java` | 38, 78, 84, 89, 93, 121, 132, 137, 150, 159, 180, 202, 225, 238, 244, 249, 314, 321, 327, 328, 342, 349, 355, 360, 366, 371, 390, 396, 404, 413, 432, 441, 475, 483 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/brain/MarkingDuties.java` | 15 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/Captain.java` | 11 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/CaptainBook.java` | 20, 39, 41, 43, 45 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/KeeperRole.java` | 24 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/OffBallRole.java` | 16, 18, 20 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/ecs/ai/OnBallRole.java` | 74, 76 |

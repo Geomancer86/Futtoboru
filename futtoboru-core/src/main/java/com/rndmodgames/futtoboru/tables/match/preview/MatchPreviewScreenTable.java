@@ -574,6 +574,10 @@ public class MatchPreviewScreenTable extends VisTable {
         standingAnswer.setWrap(true);
         card.add(standingAnswer).left().width(UiTheme.size("col.xwide")).row();
 
+        // TAC-05: the captain's book (the standing order above is its half-time line)
+        card.add(new com.rndmodgames.futtoboru.tables.tactics.CaptainsBookPanel(club, () -> sheet,
+                game.getSession().getGame().getGameDate(), this::updateDynamicComponents)).colspan(2).left().row();
+
         for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
             VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
             w.setColor(UiTheme.color("state.critical"));
