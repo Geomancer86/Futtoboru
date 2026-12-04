@@ -192,9 +192,29 @@ def build_season(season: str, evidence: list[dict], positions: dict, people: dic
     return out
 
 
+def merged_evidence(prop: Path) -> list[dict]:
+    """evidence_R-702.json plus every later evidence_R-*.json (R-715 caps/honours ...), one row per (person, club, season):
+    a later file fills fields that are null or missing in the earlier row; lists (honours, source) are unioned."""
+    files = [prop / "evidence_R-702.json"] + sorted(p for p in prop.glob("evidence_R-*.json") if p.name != "evidence_R-702.json")
+    out: dict = {}
+    for f in files:
+        for r in _rows(_load(f, [])):
+            k = (r.get("person"), r.get("club"), r.get("season"))
+            if k not in out:
+                out[k] = dict(r)
+                continue
+            cur = out[k]
+            for field, v in r.items():
+                if isinstance(v, list):
+                    cur[field] = list(cur.get(field) or []) + [x for x in v if x not in (cur.get(field) or [])]
+                elif cur.get(field) is None and v is not None:
+                    cur[field] = v
+    return list(out.values())
+
+
 def run(seasons: list[str] | None, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
     prop = staging / "proposed"
-    evidence = _rows(_load(prop / "evidence_R-702.json", []))
+    evidence = merged_evidence(prop)
     pos_rows = _rows(_load(prop / "positions_1892-94.json", [])) + _rows(_load(prop / "positions_1892-94_scot.json", []))
     people = {p.get("id"): p for p in _rows(_load(core_root / "core" / "people.json", [])) + _rows(_load(staging / "people.json", []))}
     by_season: dict = {}

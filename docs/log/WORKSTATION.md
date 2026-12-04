@@ -1294,3 +1294,4 @@
 - 2026-12-04 · MERGE (research) · R-714 @ ede3af1d · Gordon removed from Hearts 1892-93, Smellie merged (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-715 ratings evidence gaps (RAT-E1).
 - 2026-12-04 · MERGE (research) · R-712 @ 6256e460 · 1925-26 gate 61/88 (validate 0 errors, age check 0); branch deleted (D49).
 - 2026-12-04 · MERGE (research) · R-713 · gate 1919-20 7 short, 1898-99 7 short (validate 0 errors, age check 0); branch deleted (D49). CLAIM R-716 (short-form births), R-717 (remaining short clubs).
+- 2026-12-04 · MERGE (research) · R-715 @ 0abb65ec · caps 27, honours 53; ratings tool merges all evidence files (+test); ratings rerun 1892-93 139, 1893-94 165 (validate 0 errors); branch deleted (D49).

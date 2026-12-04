@@ -10,3 +10,8 @@ Branch `ws/R-R-715`, 2026-12-04. File: `proposed/evidence_R-715.json` (63 rows, 
 - League apps/goals: not filled. Everton 1892-93: the Wikipedia page prints total appearances only, and national-football-teams.com prints one unlabelled "M/G" (same numbers as the totals, no competition); nothing split by me. Liverpool 1892-93 and Villa 1892-93 unchanged. evertonresults.com 404.
 - caps: only English men at rowed clubs and Parry; Scotland (Anglo-Scots were not capped before 1896, Scottish clubs are not rowed) and Wales/Ireland others not tried; English men whose last cap was before 1890 (e.g. Calderhead) are not caught because only the 1890-94 line-ups were read. Arthur Henfrey (Notts 1893-94, 0 apps) skipped: identity with the capped Corinthians man not shown.
 - No source dead-listed was used; no curl.
+
+## Fold (R-715, 2026-12-04)
+- `incoming/R-715/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-715.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

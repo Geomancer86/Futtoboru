@@ -87,3 +87,16 @@ def test_pack_gate_ratings_metric(tmp_path):
     (staging / "proposed" / rfe.OUT_NAME).write_text(json.dumps({"rows": [{"person": "m0", "season": S}]}), encoding="utf-8")
     assert pack_gate.THRESHOLDS["G2.ratings"]["L2"] == 80
     assert pack_gate.measure(S, staging, tmp_path / "core")["G2.ratings"] == 0.0
+
+
+def test_later_evidence_files_fill_nulls_and_union_lists(tmp_path):
+    """R-715 (2026-12-04): caps/honours in evidence_R-715.json join the R-702 row of the same (person, club, season)."""
+    (tmp_path / "evidence_R-702.json").write_text(json.dumps([
+        {"person": "a", "club": "everton", "season": "1892-93", "leagueApps": 20, "caps": None, "source": ["s1"]}]), encoding="utf-8")
+    (tmp_path / "evidence_R-715.json").write_text(json.dumps([
+        {"person": "a", "club": "everton", "season": "1892-93", "caps": 4, "honours": [{"kind": "cup-finalist", "year": 1893}],
+         "source": ["s2"]},
+        {"person": "b", "club": "stoke", "season": "1892-93", "caps": 2, "source": ["s3"]}]), encoding="utf-8")
+    rows = {r["person"]: r for r in rfe.merged_evidence(tmp_path)}
+    assert rows["a"]["leagueApps"] == 20 and rows["a"]["caps"] == 4 and rows["a"]["source"] == ["s1", "s2"]
+    assert rows["a"]["honours"] == [{"kind": "cup-finalist", "year": 1893}] and rows["b"]["caps"] == 2
