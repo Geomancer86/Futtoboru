@@ -50,6 +50,7 @@ public final class TestMatchReport {
         CompetitionEdition best = null;
         for (CompetitionEdition e : fl.getEditions()) {
             if (e != null && e.getTestMatches() != null && !e.getTestMatches().getTies().isEmpty()
+                    && !e.getTestMatches().isAutomatic() // RULE-DIV: automatic promotion played no matches
                     && (best == null || e.getTestMatches().getYear() != null && best.getTestMatches().getYear() != null
                             && e.getTestMatches().getYear() > best.getTestMatches().getYear())) {
                 best = e;
