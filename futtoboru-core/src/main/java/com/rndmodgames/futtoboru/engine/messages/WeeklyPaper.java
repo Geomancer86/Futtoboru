@@ -38,6 +38,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.engine.report.MatchFacts;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
+import com.rndmodgames.futtoboru.engine.report.TacticLedger;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -70,6 +71,8 @@ public final class WeeklyPaper {
     /** rows of another league's table in the paper (ALL-01f) */
     static final int OTHER_TOP = 3;
     public static final int TOP_SCORERS = 3;
+    /** TAC-10: systems listed in the League's column on the systems of play */
+    static final int SYSTEMS_SHOWN = 4;
     /** A win by this many goals is a big win. */
     public static final int BIG_WIN = 4;
 
@@ -225,6 +228,7 @@ public final class WeeklyPaper {
         house(out, week, facts);
         table(out, league, own);
         leading(out, league);
+        systems(out, league);
         otherLeagues(out, league);
         out.append(news);
         talkingPoints(out, week, facts);
@@ -308,6 +312,36 @@ public final class WeeklyPaper {
             sb.append(' ').append(t("paper_scorers", String.join(", ", names)));
         }
         return sb.toString();
+    }
+
+    /**
+     * TAC-10: the League's column on the systems of play: on the first Monday of the month, which shape and passing
+     * game are doing best this season, from every club's tactics ledger (League matches only; a system needs
+     * {@link TacticLedger#MIN_SYSTEM} team-matches before it is printed). Nothing is printed when no system qualifies.
+     */
+    private void systems(StringBuilder out, League league) {
+        if (monday.getDayOfMonth() > 7) {
+            return;
+        }
+        List<TacticLedger.SystemLine> lines = TacticLedger.leagueSystems(game, league,
+                TacticLedger.seasonOf(monday.minusDays(1)));
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_systems", league.getName());
+        out.append(t("paper_systems_lead", systemName(lines.get(0)))).append('\n');
+        for (int i = 0; i < lines.size() && i < SYSTEMS_SHOWN; i++) {
+            TacticLedger.SystemLine s = lines.get(i);
+            out.append(t("paper_systems_row", systemName(s), s.matches(), s.won(), s.drawn(), s.lost(),
+                    s.goalsFor(), s.goalsAgainst())).append('\n');
+        }
+    }
+
+    /** "the 2-3-5 with the combination game" */
+    private String systemName(TacticLedger.SystemLine s) {
+        String key = TacticLedger.passingLabelKey(s.passing());
+        return t("paper_system_name", s.shape(), key != null ? t(key) : s.passing());
     }
 
     private void table(StringBuilder out, League league, Club own) {

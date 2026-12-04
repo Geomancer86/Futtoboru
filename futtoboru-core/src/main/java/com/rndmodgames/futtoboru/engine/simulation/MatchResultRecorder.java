@@ -151,6 +151,10 @@ public class MatchResultRecorder {
         moveToPlayed(match, homeClub);
         moveToPlayed(match, awayClub);
         wearTurf(match, homeClub);
+        // TAC-10: the tactics ledger takes the match, before cohesion moves (data only, no draw: results unchanged)
+        com.rndmodgames.futtoboru.engine.report.TacticLedger.afterMatch(game, match,
+                com.rndmodgames.futtoboru.engine.report.TacticLedger.weatherOf(Futtoboru.randomOf(gameInstance), match,
+                        homeClub));
         // TAC-07: both sides' men learn each other (data only, no draw: results unchanged)
         com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, match);
         // TAC-06: both clubs learn the tactics they played, by minutes in force (data only, no draw)

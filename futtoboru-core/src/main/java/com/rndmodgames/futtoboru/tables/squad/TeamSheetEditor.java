@@ -253,6 +253,18 @@ public class TeamSheetEditor extends VisTable {
         if (game != null) {
             tactics.add(new UnderstandingCard(game, club, sheet)).left().padTop(UiTheme.space("xs"));
             tactics.row();
+            // TAC-10: the record of each system the club has played
+            VisTextButton ledger = new VisTextButton(LanguageModLoader.getValue("ledger_open"));
+            ledger.setName("ledgerOpen");
+            UiTooltips.tip(ledger, "tip_ledger_open");
+            ledger.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    openLedger();
+                }
+            });
+            tactics.add(ledger).left().padTop(UiTheme.space("xs"));
+            tactics.row();
         }
 
         // the places
@@ -385,6 +397,22 @@ public class TeamSheetEditor extends VisTable {
                         changed();
                     }
                 });
+    }
+
+    /** TAC-10: the club's tactics ledger in a window of its own. */
+    private void openLedger() {
+        if (getStage() == null || game == null) {
+            return;
+        }
+        com.kotcrab.vis.ui.widget.VisDialog dialog = new com.kotcrab.vis.ui.widget.VisDialog(
+                LanguageModLoader.getValue("ledger_heading"));
+        dialog.setModal(true);
+        float width = Math.min(960, getStage().getWidth() - 40);
+        float height = Math.min(620, getStage().getHeight() - 120);
+        dialog.getContentTable().add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(new TacticLedgerView(game, club)))
+                .width(width).height(height);
+        dialog.button(LanguageModLoader.getValue("ledger_close"));
+        UiDialogs.show(getStage(), dialog);
     }
 
     private void info(String title, String text) {

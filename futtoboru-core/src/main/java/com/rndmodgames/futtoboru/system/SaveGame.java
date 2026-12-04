@@ -804,6 +804,17 @@ public class SaveGame implements Serializable {
         return familiarity;
     }
 
+    /** TAC-10: each club's tactics ledger, packed, by club id (engine/report/TacticLedger). Optional in saves, no bump. */
+    private java.util.Map<String, String> tacticLedger = new java.util.TreeMap<>();
+
+    /** TAC-10: the clubs' tactics ledgers, packed text by club id (never null; read through engine/report/TacticLedger) */
+    public java.util.Map<String, String> getTacticLedger() {
+        if (tacticLedger == null) {
+            tacticLedger = new java.util.TreeMap<>();
+        }
+        return tacticLedger;
+    }
+
     /** @return the recent secretaries' moves between clubs (never null) */
     public List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> getSecretaryMoves() {
         if (secretaryMoves == null) {
