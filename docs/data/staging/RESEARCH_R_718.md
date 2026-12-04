@@ -25,3 +25,8 @@ Capacity, 1892-93: everton (goodison-park), nottingham-forest, wolverhampton-wan
 - Athletic Ground Cobridge: a 1,000-capacity grandstand, undated. Clifton Grove: no figure. Manor Ground: 33,000 undated infobox (note only).
 - Drill Field, John O'Gaunt's: earlier lanes (R-23, R-07) found only a modern figure or none.
 No capacity row written.
+
+## Fold (R-718, 2026-12-04)
+- `incoming/R-718/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -104,8 +104,14 @@ def is_placeholder(p: dict) -> bool:
     return p.get("confidence") == "placeholder" or b == "1865"
 
 
-def town_present(club: str, name: str, places: list[dict]) -> bool:
-    """A place whose id equals the club id, or whose id or name opens the club id or name (`blackburn`)."""
+def town_present(club: str, name: str, places: list[dict], club_towns: dict | None = None) -> bool:
+    """A sourced club→place row in proposed/club_towns.json whose place exists, or else a place whose id equals the club
+    id, or whose id or name opens the club id or name (`blackburn`). Clubs carry no town field, so `notts-county` →
+    `nottingham` or `royal-arsenal` → `plumstead` can only come from the sidecar (R-718, 2026-12-04)."""
+    if club_towns and club in club_towns:
+        ids = {str(pl.get("id", "")) for pl in places}
+        if club_towns[club] in ids:
+            return True
     nm = (name or "").lower()
     for pl in places:
         pid = str(pl.get("id", ""))
@@ -153,7 +159,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
 
     places = _rows(staging / "places.json") + _rows(core / "places.json")
     clubs = {c.get("id"): c for c in _rows(core / "clubs.json") + _rows(staging / "clubs.json") if isinstance(c, dict)}
-    towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places))
+    club_towns = {r.get("club"): r.get("place") for r in _rows(proposed / "club_towns.json")
+                  if isinstance(r, dict) and r.get("club") and r.get("place") and r.get("sources")}
+    towns = sum(1 for c in members if town_present(c, (clubs.get(c) or {}).get("name", ""), places, club_towns))
 
     # economy (ECON-01): sourced when the staged economy_provenance.json sidecar of the season have no inherited or missing
     # core item (wage min/max, league admission, prize money) on the league standing, else inherit

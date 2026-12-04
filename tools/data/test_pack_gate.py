@@ -130,3 +130,12 @@ def test_rows_reads_wrapped_sidecars(tmp_path):
     g = tmp_path / "plain.json"
     g.write_text(json.dumps([{"person": "b"}]), encoding="utf-8")
     assert pack_gate._rows(g) == [{"person": "b"}]
+
+
+def test_club_town_sidecar_links_a_club_to_its_place():
+    """R-718: notts-county's town is `nottingham`; the name-prefix match cannot see it, the sourced sidecar can."""
+    places = [{"id": "nottingham", "name": "Nottingham"}, {"id": "blackburn", "name": "Blackburn"}]
+    assert not pack_gate.town_present("notts-county", "Notts County", places)
+    assert pack_gate.town_present("notts-county", "Notts County", places, {"notts-county": "nottingham"})
+    assert not pack_gate.town_present("notts-county", "Notts County", places, {"notts-county": "lenton"})  # place must exist
+    assert pack_gate.town_present("blackburn-rovers", "Blackburn Rovers", places, {})
