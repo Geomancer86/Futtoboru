@@ -1144,3 +1144,4 @@
 - 2026-12-04 · MERGE (research) · R-538 @ 6aa9ee0b · Pack C 1910-12 foundation (validate 0 errors, validate.py 0, pytest subset 68); branch deleted (D49). CLAIM R-541 1914-15 + Scottish 1905-07.
 - 2026-12-04 · MERGE (research) · R-539 @ 0ed46cca · squads 1906-08 (~275 men; validate 0 errors, age check 0 after removing one wrong reuse); branch deleted (D49). CLAIM R-542 squads 1908-10.
 - 2026-12-04 · MERGE (research) · R-540 @ 7fca3154 · Pack C 1912-14 (1912-13 Second results gap; validate 0 errors, validate.py 0, pytest subset 68); branch deleted (D49). CLAIM R-543 1912-13 Second hunt + Scottish 1907-10.
+- 2026-12-04 · MERGE (research) · R-541 @ e17abf3f · 1914-15 + Scottish 1905-07 (one derived score flagged; validate 0 errors, validate.py 0, pytest subset 75); branch deleted (D49). CLAIM R-544 Scottish 1910-13.

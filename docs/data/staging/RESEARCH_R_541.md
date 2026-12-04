@@ -40,3 +40,11 @@ Staged events: `press-1906-scottish-league-tables-1905-06`, `press-1907-scottish
 - 1914-15: 91 First and 156 Second rows undated (clubs with no footballsite page: Bradford, Blackburn, Bolton, Boro, Notts, Oldham, Sheffield, Wednesday, Albion; Derby, Preston, Barnsley, Birmingham, Hull, Huddersfield, Orient, Blackpool, Bury, Bristol City, Stockport, Lincoln, Grimsby). FA Cup qualifying rounds, crowds.
 - Scottish: 158 and 211 league rows undated (other clubs' season pages), Division Two results, the two grid cells.
 - Next: Scottish Division One 1907-08 and 1908-09 (same method), Scottish Cup 1907-09.
+
+## Fold (R-541, 2026-12-04)
+- `incoming/R-541/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
