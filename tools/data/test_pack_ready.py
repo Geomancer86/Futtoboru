@@ -16,9 +16,9 @@ NEW = ["1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
 
 
 def test_seasons_cover_1889_to_1915():
-    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1914-15" and len(pack_ready.SEASONS) == 26
-    assert pack_ready.SEASONS[15:17] == ["1904-05", "1905-06"] and pack_ready.SEASONS[-2] == "1913-14"
-    assert len(set(pack_ready.SEASONS)) == 26
+    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1924-25" and len(pack_ready.SEASONS) == 36  # R-563: Pack D
+    assert pack_ready.SEASONS[15:17] == ["1904-05", "1905-06"] and pack_ready.SEASONS[25] == "1914-15"
+    assert len(set(pack_ready.SEASONS)) == 36
     for a, b in zip(pack_ready.SEASONS, pack_ready.SEASONS[1:]):  # consecutive seasons, e.g. 1899-1900 then 1900-01
         assert int(b[:4]) == int(a[:4]) + 1
     assert pack_ready.SEASONS[8] == "1897-98" and pack_ready.SEASONS[9:11] == ["1898-99", "1899-1900"]
@@ -756,3 +756,106 @@ def test_r551_decided_conflicts_are_in_the_files():
     assert sum(int(x["gf"]) for x in table.values()) == sum(int(x["ga"]) for x in table.values())
     d = next(x for x in _rows(DATA / "results_1914-15_second.csv") if x["home_id"] == "derby-county" and x["away_id"] == "grimsby-town")
     assert (d["home_goals"], d["away_goals"]) == ("1", "1") and "derived" not in d["source"]
+
+
+# ---- R-563 ----
+def test_r563_seasons_run_to_1924_25_and_the_war_seasons_are_marked():
+    assert pack_ready.SEASONS[-1] == "1924-25" and pack_ready.SEASONS[-11:-6] == ["1914-15", "1915-16", "1916-17", "1917-18", "1918-19"]
+    assert pack_ready.WARTIME == ["1915-16", "1916-17", "1917-18", "1918-19"]
+
+
+def _wt():
+    return _rows(DATA / "wartime_tables_1915-16.csv")
+
+
+def _tournaments():
+    out = {}
+    for r in _wt():
+        out.setdefault(r["tournament"], []).append(r)
+    return out
+
+
+def test_r563_wartime_tables_add_up():
+    t = _tournaments()
+    assert len(t) == 12 and {len(v) for v in t.values()} == {6, 7, 12, 14, 20}
+    for k, rows in t.items():
+        assert pack_ready.table_problems(rows) == [], k  # P = W+D+L, Pts = 2W+D, goals for = against
+    assert t["lancashire-principal"][0]["club_id"] == "ardwick" and t["midland-principal"][0]["club_id"] == "nottingham-forest"
+    assert t["london-principal"][0]["club_id"] == "chelsea" and t["south-western"][0]["club_id"] == "portsmouth"
+
+
+def _grid(rows):
+    st = {}
+    for r in rows:
+        h, a, x, y = r["home_id"], r["away_id"], int(r["home_goals"]), int(r["away_goals"])
+        for c, f, g in ((h, x, y), (a, y, x)):
+            s = st.setdefault(c, [0, 0, 0, 0, 0])
+            s[3] += f
+            s[4] += g
+            s[0 if f > g else 1 if f == g else 2] += 1
+    return st
+
+
+def test_r563_scottish_grid_reproduces_the_printed_table():
+    rows = _rows(DATA / "scottish_results_1915-16.csv")
+    assert len(rows) == 379  # Morton v Hearts is blank on the page; both clubs have 37 games
+    st = _grid(rows)
+    for r in _tournaments()["scottish-league"]:
+        assert st[r["club_id"]] == [int(r[k]) for k in ("won", "drawn", "lost", "gf", "ga")], r["club_id"]
+    assert not [r for r in rows if r["home_id"] == "greenock-morton" and r["away_id"] == "heart-of-midlothian"]
+
+
+def test_r563_belfast_district_grid_matches_except_two_noted_rows():
+    rows = _rows(DATA / "irish_results_1915-16.csv")
+    assert len(rows) == 30
+    st = _grid(rows)
+    off = []
+    for r in _tournaments()["belfast-district"]:
+        if st[r["club_id"]] != [int(r[k]) for k in ("won", "drawn", "lost", "gf", "ga")]:
+            off.append(r["club_id"])
+            assert "grid gives" in r["note"]
+    assert sorted(off) == ["cliftonville", "glentoran"]
+
+
+def _mini(tmp_path, season, editions, table=None, clubs=("a", "b")):
+    """A throwaway staging + core layout for a wartime season."""
+    st = tmp_path / "docs" / "data" / "staging"
+    (st / "seasons" / season).mkdir(parents=True, exist_ok=True)
+    core = tmp_path / "core" / "core"
+    core.mkdir(parents=True, exist_ok=True)
+    (core / "clubs.json").write_text(json.dumps([{"id": c} for c in clubs]), encoding="utf8")
+    (st / "clubs.json").write_text("[]", encoding="utf8")
+    (st / "seasons" / season / "season.json").write_text(json.dumps({"id": season, "editions": editions}), encoding="utf8")
+    if table:
+        (tmp_path / "docs" / "data" / f"wartime_tables_{season}.csv").write_text(table, encoding="utf8")
+    return st, tmp_path / "core"
+
+
+def test_r563_wartime_season_reports_its_editions_not_a_football_league_blocker(tmp_path):
+    ed = [{"id": "x-1915-16", "competition": "x", "name": "X", "participants": ["a", "b"], "sources": []}]
+    st, core_root = _mini(tmp_path, "1915-16", ed)
+    rep = pack_ready.season_report("1915-16", st, core_root)
+    assert rep["wartime"] and rep["blockers"] == []
+    text = "\n".join(pack_ready.render(rep))
+    assert "wartime season: 1 edition(s)" in text and "READY" in text
+
+
+def test_r563_wartime_blockers_missing_editions_unknown_club_and_bad_table(tmp_path):
+    st, core_root = _mini(tmp_path, "1916-17", [], clubs=("a",))
+    rep = pack_ready.season_report("1916-17", st, core_root)
+    assert "season.json has no wartime editions" in rep["blockers"]
+    ed = [{"id": "x-1916-17", "competition": "x", "name": "X", "participants": ["a", "zzz"], "sources": []}]
+    head = "season,tournament,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source\n"
+    st, core_root = _mini(tmp_path, "1916-17", ed, table=head + "1916-17,t,1,a,2,1,0,0,3,0,2,,\n1916-17,t,2,zzz,2,0,0,1,0,3,0,,\n",
+                          clubs=("a",))
+    rep = pack_ready.season_report("1916-17", st, core_root)
+    assert any(b.startswith("clubs unknown to staging too: zzz") for b in rep["blockers"])
+    assert any("does not add up" in b for b in rep["blockers"])  # played 2 != W+D+L 1
+
+
+def test_r563_run_prints_the_wartime_report(tmp_path, capsys):
+    ed = [{"id": "x-1915-16", "competition": "x", "name": "X", "participants": ["a", "b"], "sources": []}]
+    st, core_root = _mini(tmp_path, "1915-16", ed)
+    assert pack_ready.run("1915-16", st, core_root) == 0
+    out = capsys.readouterr().out
+    assert "== 1915-16: READY ==" in out and "1915-16 0 blockers" in out

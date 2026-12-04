@@ -14,7 +14,10 @@ import season_rules
 SEASONS = ["1889-90", "1890-91", "1891-92", "1892-93", "1893-94", "1894-95", "1895-96", "1896-97", "1897-98",
            "1898-99", "1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05",
            "1905-06", "1906-07", "1907-08", "1908-09", "1909-10", "1910-11", "1911-12", "1912-13", "1913-14",
-           "1914-15"]  # R-501: Pack B; R-533: Pack C to 1914-15
+           "1914-15", "1915-16", "1916-17", "1917-18", "1918-19", "1919-20", "1920-21", "1921-22", "1922-23", "1923-24",
+           "1924-25"]  # R-501: Pack B; R-533: Pack C to 1914-15; R-563: Pack D 1915-16 to 1924-25
+# R-563: the war seasons have no Football League and no FA Cup: the pack is the regional wartime editions of season.json
+WARTIME = ["1915-16", "1916-17", "1917-18", "1918-19"]
 # From 1892-93 there are two Leagues (the Second Division is a competition of its own); before, one. The seasons come
 # from each staged season.json (R-410): a `football-league-second` edition means two divisions; this dict is the fallback.
 DIVISIONS = {"1892-93": [("football-league", "_first"), ("football-league-second", "_second")]}
@@ -132,7 +135,65 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
     return out
 
 
+def wartime_report(season: str, staging: Path, core_root: Path) -> dict:
+    """R-563: 1915-19 report the wartime editions of season.json (every competition that ran), not a `football-league`."""
+    data = staging.parent
+    core = core_root / "core"
+    rep: dict = {"season": season, "blockers": [], "notes": [], "wartime": True, "divisions": []}
+    blockers, notes = rep["blockers"], rep["notes"]
+    sj_path = next((p for p in (staging / "seasons" / season / "season.json", core / "seasons" / season / "season.json")
+                    if p.exists()), None)
+    sj = _json(sj_path, None) if sj_path else None
+    rep["season_json"] = sj_path is not None
+    editions = [e for e in (sj or {}).get("editions") or [] if isinstance(e, dict)]
+    if sj is None:
+        blockers.append("no season.json (staging or core)")
+    elif not editions:
+        blockers.append("season.json has no wartime editions")
+    tables: dict[str, list[dict]] = {}
+    for f in sorted(data.glob(f"wartime_tables_{season}.csv")):
+        for r in _csv(f):
+            tables.setdefault(r.get("tournament", ""), []).append(r)
+    core_clubs = {c.get("id") for c in _json(core / "clubs.json", []) if isinstance(c, dict)}
+    stg_clubs = {c.get("id") for c in _json(staging / "clubs.json", []) if isinstance(c, dict)}
+    members: list[str] = []
+    for e in editions:
+        parts = list(e.get("participants") or [])
+        members += [c for c in parts if c not in members]
+        rep["divisions"].append({"label": e.get("competition"), "members": parts, "results": 0, "results_file": "", "table_rows": 0,
+                                 "table_problems": [], "mismatches": [], "edition": e.get("id")})
+        if not parts:
+            blockers.append(f"edition `{e.get('id')}` has no participants")
+    for k, rows in tables.items():
+        problems = table_problems(rows)
+        if problems:
+            blockers.append(f"wartime table `{k}` does not add up ({len(problems)}, e.g. {problems[0]})")
+        have = sorted(r["club_id"] for r in rows)
+        if not any(sorted(d["members"]) == have for d in rep["divisions"]):
+            blockers.append(f"wartime table `{k}` clubs match no edition's participants")
+    rep["members"] = members
+    rep["missing_in_core"] = sorted(c for c in members if c not in core_clubs)
+    unknown = [c for c in rep["missing_in_core"] if c not in stg_clubs]
+    if rep["missing_in_core"]:
+        blockers.append("clubs not in core: " + ", ".join(
+            c + (" (staged)" if c in stg_clubs else " (NOT EVEN STAGED)") for c in rep["missing_in_core"]))
+    if unknown:
+        blockers.append("clubs unknown to staging too: " + ", ".join(unknown))
+    rep["history_json"] = any((b / "seasons" / season / "history.json").exists() for b in (staging, core))
+    if not rep["history_json"]:
+        notes.append("no history.json (decisions of the year: reference only)")
+    if not tables:
+        notes.append(f"docs/data/wartime_tables_{season}.csv missing (final tables of the wartime competitions)")
+    rep["facup_csv"] = False
+    rep.update({"squads": [], "sourced_pct": 0, "placeholders": 0, "below11": [], "below14": [], "double_squad": 0,
+                "double_squad_all": 0, "open_dedupe": 0, "held": 0})
+    notes.append("wartime season: no Football League or FA Cup edition expected; squads are not required (guest players)")
+    return rep
+
+
 def season_report(season: str, staging: Path, core_root: Path) -> dict:
+    if season in WARTIME:
+        return wartime_report(season, staging, core_root)
     data = staging.parent
     core = core_root / "core"
     rep: dict = {"season": season, "blockers": [], "notes": []}
@@ -293,6 +354,16 @@ def _table_state(d: dict) -> str:
 def render(rep: dict) -> list[str]:
     s = rep["season"]
     out = [f"== {s}: {'READY' if not rep['blockers'] else str(len(rep['blockers'])) + ' blocker(s)'} =="]
+    if rep.get("wartime"):  # R-563: the wartime editions, no League/FA Cup lines
+        out.append(f"  wartime season: {len(rep['divisions'])} edition(s): " + ", ".join(
+            f"{d['edition']} ({len(d['members'])} clubs)" for d in rep["divisions"]))
+        out.append(f"  season.json {'yes' if rep['season_json'] else 'NO'}, history.json {'yes' if rep['history_json'] else 'no'}")
+        out.append(f"  clubs missing in core: {', '.join(rep['missing_in_core']) or 'none'}")
+        for b in rep["blockers"]:
+            out.append(f"  BLOCKER {b}")
+        for n in rep["notes"]:
+            out.append(f"  note    {n}")
+        return out
     for d in rep["divisions"]:
         out.append(f"  {d['label']}: {len(d['members'])} members known, {d['results']} results "
                    f"({d['results_file']}), table {_table_state(d)}")
