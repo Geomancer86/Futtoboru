@@ -104,7 +104,7 @@ public final class PlayerBot {
         /** the bot's old plan, a country inn before a cup tie it can afford */
         BALANCED(List.of("rest", "walking", "sprints", "ball-practice", "walking", "rest"), "normal", "country-retreat", List.of()),
         /** the cup week's sprints and ball work on hard, the spa before a cup tie */
-        HARD(List.of("walking", "sprints", "ball-practice", "sprints", "skipping", "rest"), "hard", "spa", List.of("roads", "ball"));
+        HARD(List.of("walking", "sprints", "ball-practice", "walking", "skipping", "rest"), "hard", "spa", List.of("roads", "ball", "baths", "table"));
 
         public final List<String> days;
         public final String intensity;
@@ -161,6 +161,8 @@ public final class PlayerBot {
         public int unemployedDays;
         public int trainingPlans;
         public int weeksAway;
+        /** TR-6b: the outcomes of the bot's week-away bookings (BOOKED, LOST, NO_MONEY...) */
+        public final java.util.Map<String, Integer> bookTries = new java.util.TreeMap<>();
         public int offersMade;
         public int asksMet;
         public int signed;
@@ -1049,14 +1051,24 @@ public final class PlayerBot {
                 }
             }
         }
+        com.rndmodgames.futtoboru.engine.training.Training.Booking got = null;
         Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today(), engine().trainingContext().rules());
         if (strategy.training.week != null && tie != null
                 && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
-                && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0
-                && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, strategy.training.week,
-                        game().getGameDate(), engine().trainingContext().rules()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
-            actions.weeksAway++;
-            decide("training");
+                && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0) {
+            // TR-6b: the tier asked for, then a cheaper one when the house is full or the committee votes it down
+            got = com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, strategy.training.week,
+                    game().getGameDate(), engine().trainingContext().rules());
+            actions.bookTries.merge(got.name(), 1, Integer::sum);
+            if (got == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
+                actions.weeksAway++;
+                decide("training");
+            }
+        } else if (strategy.training.week != null && tie != null
+                && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null) {
+            actions.bookTries.merge("POOR", 1, Integer::sum);
+        } else if (strategy.training.week != null && tie == null) {
+            actions.bookTries.merge("NO_TIE", 1, Integer::sum);
         }
     }
 

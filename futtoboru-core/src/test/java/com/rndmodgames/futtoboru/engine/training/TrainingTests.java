@@ -239,6 +239,7 @@ class TrainingTests extends BaseTest {
         setTrainer(game, preston, StaffJudgement.MAX);
         Player p = preston.getPlayers().get(0);
         p.setInjury(null);
+        p.setConstitution(50.0); // VH-3a: the pin is for a man of ordinary constitution (days out x1)
         com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
         m.setId(987654L);
         m.setHomeClubId(preston.getId());
