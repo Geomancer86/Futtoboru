@@ -43,6 +43,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UX-03: D60 P4: tooltip pass over screens lacking tips | WORKSTATION | `ws/UX-03` | 2026-12-04 |
 | PRESS-01: D60 P5: press relations (talk to the papers, per-paper relation) + new monthly committee motion kinds | WORKSTATION | `ws/PRESS-01` | 2026-12-04 |
 | WEATHER-01: D60 P5: weather calls - home club's play-or-postpone decision, referee inspection, consequences of playing on an unfit ground, drainage ground work | WORKSTATION | `ws/WEATHER-01` | 2026-12-04 |
+| CHARITY-01: D60 P5: local charity cups (data, competition, entry letter, gate to charity) + season-ticket extras | WORKSTATION | `ws/CHARITY-01` | 2026-12-04 |
 | TR-2 (D60 P3, lever pulled forward): training week grid Mon-Sat x morning/afternoon, templates as presets, two-a-day cost/gain, match-day rule, words + stars forecast per day, TRAIN-AUTO fills it; AI grids by profile; default grids reproduce today's weeks | BOOK3PRO | `b3/TR-2` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
