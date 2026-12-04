@@ -86,6 +86,14 @@ class PenaltyKicksTests {
         TeamSheet home = MatchEngineContractTests.sheet(HOME);
         TeamSheet away = MatchEngineContractTests.sheet(AWAY);
         Map<Long, Player> squad = TeamSheets.squadById(HOME);
+        // VH-4b: a drinker's off Saturday dips the side's form by the week of the match (VicesForm.wobble), so the 1891
+        // and 1888 matches would differ in form, not only by the kicks (seed 3 moved); sober sides keep the comparison
+        // about the kicks' own stream
+        for (Club c : List.of(HOME, AWAY)) {
+            for (Player p : TeamSheets.squadById(c).values()) {
+                p.setDrinkHabit(0.0);
+            }
+        }
         Long chosen = home.getPlayerId(0); // the man in the first place: not the best from the spot by choice
         home.setPenaltyTakerId(chosen);
         Long chosenPerson = squad.get(chosen).getPerson().getId();

@@ -6,10 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -65,14 +61,11 @@ class WeeklyPaperTests {
     private Club burnley;
 
     @BeforeAll
-    static void loadBundles() throws IOException {
+    static void loadBundles() {
         for (String name : BUNDLES) {
-            Properties p = new Properties();
-            try (InputStream in = WeeklyPaperTests.class.getResourceAsStream("/mods/language/" + name
-                    + ".properties")) {
-                assertNotNull(in, name);
-                p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-            }
+            // BUNDLE-FRAG: the bundle as the game sees it (base bundle plus the language fragments)
+            Properties p = com.rndmodgames.localization.BundleFragments.builtIn(name.substring("BaseBundle_".length()));
+            assertNotNull(p, name);
             bundles.put(name, p);
         }
     }

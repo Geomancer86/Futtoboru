@@ -37,6 +37,8 @@ public final class TrainingTuning {
     private static volatile boolean manual;
     private static volatile int season = Integer.MIN_VALUE;
     private static volatile long stamp;
+    /** The game data of the context the day was last set from (RF-02: taken from the context, not looked up). */
+    private static volatile GameData source;
 
     private TrainingTuning() {
     }
@@ -44,6 +46,18 @@ public final class TrainingTuning {
     /** @return the season start year of a day: from July the year itself, before it the year before */
     public static int seasonOf(LocalDate day) {
         return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+    }
+
+    /**
+     * Sets the day the era follows and the database its numbers come from (the training context's: RF-02, no static
+     * lookup). A null database keeps the one set last.
+     */
+    public static void setDay(LocalDate day, DatabaseLoader database) {
+        GameData data = database != null ? database.getGameData() : null;
+        if (data != null) {
+            source = data;
+        }
+        setDay(day);
     }
 
     /** Sets the day the era follows (null: not known, the code defaults apply). */
@@ -100,6 +114,7 @@ public final class TrainingTuning {
     /** Forgets what was installed or loaded and the day (the code defaults apply again). */
     public static synchronized void reset() {
         cachedFor = null;
+        source = null;
         manual = false;
         byName = Map.of();
         season = Integer.MIN_VALUE;
@@ -107,8 +122,7 @@ public final class TrainingTuning {
     }
 
     private static Map<String, List<Entry>> table() {
-        DatabaseLoader loader = DatabaseLoader.getInstance();
-        GameData data = loader != null ? loader.getGameData() : null;
+        GameData data = source;
         if (!manual && data != null && data != cachedFor) {
             synchronized (TrainingTuning.class) {
                 if (!manual && data != cachedFor) {

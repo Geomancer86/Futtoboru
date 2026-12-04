@@ -137,7 +137,9 @@ class HalfTimeOrdersLayoutTest extends BaseTest {
                             assertTrue(w[2] <= g[2] + EPS, where + ": the word of " + c + " past the panel");
                         }
                     }
-                    assertTrue(grid.buttons().get(TeamInstruction.NONE.ordinal() + 5).isChecked(),
+                    // found by its choice, not a fixed offset: TAC-03 added the 1-3-6 shape ahead of the instructions
+                    assertTrue(grid.buttons().get(grid.choices().indexOf(new OrderMenu.Choice(MatchCommand.Kind.INSTRUCTION,
+                            TeamInstruction.NONE.ordinal()))).isChecked(),
                             "the instruction in force reads as such");
                     assertFalse(grid.note().getText().length() == 0, where + ": the note");
                     assertTrue(given.isEmpty(), "opening the panel gives no order");
