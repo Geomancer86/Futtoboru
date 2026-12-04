@@ -22,6 +22,8 @@ WARTIME = ["1915-16", "1916-17", "1917-18", "1918-19"]
 # from each staged season.json (R-410): a `football-league-second` edition means two divisions; this dict is the fallback.
 DIVISIONS = {"1892-93": [("football-league", "_first"), ("football-league-second", "_second")]}
 FA_CUP = "fa-cup"
+THIRDS = [("football-league-third", "_third"), ("football-league-third-north", "_third_north"),
+          ("football-league-third-south", "_third_south")]
 
 
 def _json(path: Path, default):
@@ -82,7 +84,9 @@ def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     """(competition, file suffix) per League of a season: from the season.json editions, else the fallback dict."""
     comps = {e.get("competition") for e in (sj or {}).get("editions") or [] if isinstance(e, dict)}
     if "football-league-second" in comps:
-        return [("football-league", "_first"), ("football-league-second", "_second")]
+        # R-571: the Third Division(s) of 1920-21 and later are Leagues of their own, each with its reference files
+        thirds = [(c, x) for c, x in THIRDS if c in comps]
+        return [("football-league", "_first"), ("football-league-second", "_second")] + thirds
     if sj is not None and "football-league" in comps:
         return [("football-league", "")]
     if season in DIVISIONS:
@@ -109,6 +113,27 @@ def table_problems(rows: list[dict]) -> list[str]:
     return out
 
 
+def table_exceptions(data: Path, season: str, comp: str) -> list[dict]:
+    """R-571: the printed exceptions of one League edition from `docs/data/table_exceptions.json`: `takeover` (the
+    `from` club's matches count for the `into` club's printed row) and `conflict` (the printed table and the printed
+    grid disagree for `clubs`: a note, not a blocker). Each entry has season, competition, clubs, reason, sources."""
+    raw = _json(data / "table_exceptions.json", [])
+    if not isinstance(raw, list):
+        return []
+    return [e for e in raw if isinstance(e, dict) and e.get("season") == season and e.get("competition") == comp
+            and e.get("kind") in ("takeover", "conflict")]
+
+
+def apply_exceptions(calc: dict[str, list[int]], exceptions: list[dict]) -> None:
+    """Fold each takeover's `from` club into its `into` club in the computed table (in place)."""
+    for e in exceptions:
+        if e.get("kind") == "takeover" and e.get("from") in calc:
+            src = calc.pop(e["from"])
+            dst = calc.setdefault(e["into"], [0] * 7)
+            for i in range(7):
+                dst[i] += src[i]
+
+
 def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[str, int] | None = None) -> dict:
     """Reference CSVs of one division: results present, count, table present, table reproduced."""
     res_name = f"results_{season}{suffix}.csv"
@@ -122,15 +147,24 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
         table_rows += [r for r in _csv(f) if r.get("season") == season]
     members = [r["club_id"] for r in sorted(table_rows, key=lambda r: _int(r.get("pos")) or 0)]
     out = {"label": label, "results_file": res_name, "results": len(results), "members": members,
-           "table_rows": len(table_rows), "mismatches": []}
+           "table_rows": len(table_rows), "mismatches": [], "exception_notes": []}
     out["table_problems"] = table_problems(table_rows)
     if results and table_rows:
         calc = table_from_results(results)
+        exc = table_exceptions(data, season, label)
+        apply_exceptions(calc, exc)
+        pinned = {c for e in exc if e.get("kind") == "conflict" for c in e.get("clubs") or []}
+        for e in exc:
+            out["exception_notes"].append(f"{label} {season}: printed {e['kind']} "
+                                          f"({', '.join(e.get('clubs') or [])}): {e.get('reason', '')}")
         for r in table_rows:
             want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
             got = list(calc.get(r["club_id"], [0] * 7))
             got[6] += (adj or {}).get(r["club_id"], 0)  # sourced points deduction (history.json `adjustment`)
-            if want != got:
+            if want != got and r["club_id"] in pinned:
+                out["exception_notes"].append(f"{label} {season}: printed conflict kept, {r['club_id']} table {want} "
+                                              f"vs results {got}")
+            elif want != got:
                 out["mismatches"].append(f"{r['club_id']} table {want} vs results {got}")
     return out
 
@@ -230,6 +264,7 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
         if d["mismatches"]:
             blockers.append(f"{d['label']}: results do not reproduce the table ({len(d['mismatches'])} clubs, "
                             f"e.g. {d['mismatches'][0]})")
+        notes += d["exception_notes"]
     rep["members"] = members
 
     # clubs: core, staging
