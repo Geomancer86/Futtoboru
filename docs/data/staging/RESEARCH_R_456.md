@@ -23,3 +23,9 @@ Not found (no dated colours for any season of 1888-93, so no row): preston-north
 1. Club-history sites that print season-by-season kits (Wikipedia is silent for ~35 clubs): a "historical kits" source that is not bot-blocked; no colours were taken from kit images.
 2. A shared `kit` shape (H-03 / HISTORY_DATA_PROPOSAL) so these notes can become structured rows per season.
 3. Wikipedia "History of <club>" articles for Preston, Blackburn, Bolton, Wolves, Derby (the main articles say little for 1888-93).
+
+## Fold (R-456, 2026-12-03)
+- `incoming/R-456/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/core_corrections.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
