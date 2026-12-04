@@ -1,0 +1,55 @@
+[
+ {
+  "id": "rapiditas-rotterdam",
+  "name": "Rapiditas Rotterdam",
+  "fullName": "Rapiditas (Rotterdamsche cricket- en voetbalclub)",
+  "founded": 1887,
+  "country": "netherlands",
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Rapiditas_(Rotterdam)",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_Netherlands_Football_League_Championship"
+  ],
+  "notes": "Founded 10 May 1887 in Rotterdam (nl Wikipedia infobox, a cricket and football club). Played the first class of the NVB western district from 1894 (break 1899-1900) to 1905; dissolved 30 June 1906. Staged here from the 1894-95 to 1897-98 Eerste Klasse West tables (R-447)."
+ },
+ {
+  "id": "victoria-rotterdam",
+  "name": "Victoria Rotterdam",
+  "country": "netherlands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Netherlands_Football_League_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Netherlands_Football_League_Championship"
+  ],
+  "notes": "Rotterdam club in the Eerste Klasse West 1893-94 to 1896-97 (6th of 6 in 1893-94, marked not participating the next season, back in 1895-96 and 1896-97). Founding and fate not found (nl Wikipedia page not at the tried titles). Distinct from staged victoria-wageningen."
+ },
+ {
+  "id": "celeritas-ned",
+  "name": "Celeritas",
+  "country": "netherlands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Netherlands_Football_League_Championship"
+  ],
+  "notes": "Last of seven in the 1897-98 Eerste Klasse West (4 points) and marked not participating the next season. Home city, founding and fate not found (nl Wikipedia page not at the tried titles)."
+ },
+ {
+  "id": "go-ahead-wageningen",
+  "name": "Go Ahead Wageningen",
+  "country": "netherlands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Netherlands_Football_League_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Netherlands_Football_League_Championship"
+  ],
+  "notes": "Printed as Go Ahead Wageningen in the Eerste Klasse West 1893-94 to 1895-96 (marked not participating after 1895-96) and the Eerste Klasse East 1897-98 (2nd of 3). Not the staged go-ahead-deventer (founded 1902): the tables name Wageningen. Founding not found (en Wikipedia page Go_Ahead_Wageningen is 404)."
+ },
+ {
+  "id": "vitesse-arnhem",
+  "name": "Vitesse",
+  "fullName": "Vitesse Arnhem",
+  "founded": 1892,
+  "country": "netherlands",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitesse_Arnhem",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Netherlands_Football_League_Championship"
+  ],
+  "notes": "R-447: en Wikipedia lead prints \"Founded on 14 May 1892\" as AVC (Arnhemse Voetbal en Cricketclub) Vitesse, in Arnhem; an 1887 predecessor \"Arnhemsche cricket- en voetbalvereeniging Vitesse\" played on the Rijnkade. Won the Gelderland competition 1895 and 1896; lost the national championship final in 1898 and 1899. 1897-98 East group winner (3 matches, 7 points)."
+ }
+]
