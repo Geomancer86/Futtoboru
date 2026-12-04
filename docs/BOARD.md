@@ -26,6 +26,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TAC-08: Tactics Core TAC-08 (pulled forward past D57): familiarity + cohesion effects on both engines (execution + variance, cap 6%%) + CAL pass | WORKSTATION | `ws/TAC-08` | 2026-12-04 |
 | TAC-12: Tactics Core TAC-12 (pulled forward past D57): nightly tactic-matrix sweep + dominant-strategy alarm | WORKSTATION | `ws/TAC-12` | 2026-12-04 |
 | TR-1 (training audit, TR-1): training's hard-coded placeholders (AwayVenues, MethodArrivals, TRN-03a regimes, Fatigue, SessionLead, TrainingProfiles) into one gameplay data file with era ranges + validator/pytest, values unchanged | BOOK3PRO | `b3/TR-1` | 2026-12-04 |
+| TR-8 (training audit, TR-8): sourced 1885-95 training costs (inn/resort board, rail fares, baths, rubbing, trainer's wage, training table) and method arrival years into docs/data/staging (research only, D42) with a replace table for the 16 Dec push | BOOK3PRO | `b3/TR-8` | 2026-12-04 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
