@@ -1,0 +1,67 @@
+[
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "john-mcintyre-abercorn-1865",
+      "william-clark-abercorn-1865",
+      "john-k-black-abercorn-1865",
+      "james-fulton-abercorn-1865",
+      "george-buchanan-abercorn-1865",
+      "john-goudie-abercorn-1865",
+      "john-paterson-abercorn-1865",
+      "alex-inglis-abercorn-1865",
+      "archie-mcauley-abercorn-1865",
+      "william-fulton-abercorn-1865",
+      "alex-martin-abercorn-1865",
+      "john-allander-abercorn-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Source: https://cairterscorner.com/the-natural-order/abercornfc-the-death-of-a-paisley-football-club/ (photo caption, first Scottish League side 1890).",
+    "moves": []
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "tom-dunbar-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Tom Dunbar: https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer) (Celtic 1890-91, 4 apps; loan to St Mirren 1890).",
+    "moves": []
+  },
+  {
+    "club": "linfield",
+    "ground": "ulsterville-avenue",
+    "players": [
+      "robert-milne-1870"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "moves": []
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "john-bowles-st-mirren-1865",
+      "harry-brandon-st-mirren-1865",
+      "james-brandon-1865",
+      "john-deans-st-mirren-1865",
+      "tom-dunbar-1865",
+      "joseph-foran-st-mirren-1865",
+      "richard-hunter-1865",
+      "thomas-johnstone-1865",
+      "william-mcbain-1865",
+      "john-paterson-1865",
+      "alex-smith-st-mirren-1865"
+    ],
+    "notes": "R-446: only the men added by this lane (fold unions them into the staged squad). Source: Cairter's Corner season page https://cairterscorner.com/2022/04/26/1890-91/ (appearance table, full names as printed; nickname forms kept as printed).",
+    "moves": [
+      {
+        "person": "tom-dunbar-1865",
+        "from": "celtic",
+        "to": "st-mirren",
+        "date": "1890",
+        "source": "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+      }
+    ]
+  }
+]
