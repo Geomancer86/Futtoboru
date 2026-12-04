@@ -258,9 +258,11 @@
       "andrew-mccreadie-1863",
       "david-crawford-1865",
       "jimmy-oswald-1868",
-      "neil-kerr-1871"
+      "neil-kerr-1871",
+      "robert-neil-rangers-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: text: joined Rangers in 1897 R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-glen-1865-3: infobox: Renton 1893-97, Rangers 1897-98 | neil-kerr-1871: infobox: Falkirk 1896-97, Rangers 1897-98; month from a reference title (Falkirk to Rangers, 11 September 1897)",
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-458: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bobby-neil-1865: text: joined Rangers in 1897 R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. robert-glen-1865-3: infobox: Renton 1893-97, Rangers 1897-98 | neil-kerr-1871: infobox: Falkirk 1896-97, Rangers 1897-98; month from a reference title (Falkirk to Rangers, 11 September 1897) R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
     "ground": null,
     "moves": [
       {
@@ -301,9 +303,17 @@
       "hugh-morgan-1865",
       "alex-wylie-1865",
       "james-may-1865",
-      "alexander-chalmers-1865"
+      "alexander-chalmers-1865",
+      "peter-bennie-st-mirren-1865",
+      "walter-bruce-1865-2",
+      "william-mccrone-st-mirren-1865",
+      "johnny-mullen-st-mirren-1865",
+      "archie-richmond-st-mirren-1865",
+      "george-spence-st-mirren-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709251.html, https://londonhearts.com/scores/games/189711271.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709251.html, https://londonhearts.com/scores/games/189711271.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1897-98/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "dundee",
@@ -325,9 +335,20 @@
       "george-philip-1865",
       "alexander-robertson-hall-1865-2",
       "robert-stormont-1865",
-      "richard-allan-1865"
+      "richard-allan-1865",
+      "barney-battles-dundee-1865",
+      "joe-devlin-dundee-1865",
+      "george-ferguson-dundee-1865",
+      "robert-fleming-dundee-1865",
+      "bill-fullerton-dundee-1865",
+      "david-hannah-dundee-1865",
+      "john-low-dundee-1865",
+      "john-madden-dundee-1865",
+      "bob-mcculloch-dundee-1865",
+      "jake-pollock-dundee-1865",
+      "thomas-stewart-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189710161.html, https://londonhearts.com/scores/games/189710301.html, https://londonhearts.com/scores/games/189802051.html, https://londonhearts.com/scores/games/189803051.html, https://londonhearts.com/scores/games/189804271.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-battles-1865: text: joined Dundee in April 1897 (Liverpool loan 1896 between, not staged as a move) | william-longair-1865: infobox: Burnley 1896-97, Dundee 1897-98",
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189710161.html, https://londonhearts.com/scores/games/189710301.html, https://londonhearts.com/scores/games/189802051.html, https://londonhearts.com/scores/games/189803051.html, https://londonhearts.com/scores/games/189804271.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. bernard-battles-1865: text: joined Dundee in April 1897 (Liverpool loan 1896 between, not staged as a move) | william-longair-1865: infobox: Burnley 1896-97, Dundee 1897-98 R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1897%E2%80%9398_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
     "ground": null,
     "moves": [
       {
@@ -1180,5 +1201,23 @@
       "percy-turner-1879"
     ],
     "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/."
+  },
+  {
+    "club": "dumbarton",
+    "ground": null,
+    "players": [
+      "john-docherty-1865",
+      "samuel-skinner-dumbarton-1865",
+      "daniel-thomson-1865",
+      "james-richmond-dumbarton-1865",
+      "william-thomson-1865",
+      "daniel-coll-dumbarton-1865",
+      "alexander-gillies-dumbarton-1865",
+      "hugh-murphy-dumbarton-1865",
+      "thomas-reid-dumbarton-1865",
+      "willie-speedie-dumbarton-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1897%E2%80%9398_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
   }
 ]

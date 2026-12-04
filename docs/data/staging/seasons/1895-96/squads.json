@@ -110,9 +110,21 @@
       "george-farquhar-hurry-1865",
       "andrew-campbell-brown-1865",
       "michael-murray-1865-3",
-      "james-milliken-1865"
+      "james-milliken-1865",
+      "david-bell-1865",
+      "david-brown-st-mirren-1865",
+      "george-cooke-st-mirren-1865",
+      "john-douglas-1865",
+      "william-finlay-st-mirren-1865",
+      "thomas-ghee-st-mirren-1865",
+      "john-hunter-1865",
+      "charlie-hurry-st-mirren-1865",
+      "hugh-morgan-1865",
+      "johnny-mullen-st-mirren-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189510261.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189510261.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1895-96/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "clyde",
@@ -162,9 +174,12 @@
       "david-crawford-1865",
       "robert-burns-1865-2",
       "james-yuille-1865",
-      "james-mcallan-1865"
+      "james-mcallan-1865",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189605021.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189605021.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Rangers_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "third-lanark",
@@ -271,9 +286,23 @@
       "david-thomas-mcdonald-1865",
       "alexander-lowson-keillor-1865",
       "george-reid-1865",
-      "william-thomson-1865"
+      "william-thomson-1865",
+      "alex-black-dundee-1865",
+      "bill-coventry-dundee-1865",
+      "charles-james-craig-1865",
+      "charles-dickson-1865",
+      "frank-ferrier-dundee-1865",
+      "willie-ford-dundee-1865",
+      "alexander-gilligan-1865",
+      "tom-lonie-dundee-1865",
+      "john-low-dundee-1865",
+      "george-philip-1865",
+      "william-richardson-1865",
+      "wilf-toman-dundee-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "dumbarton",
@@ -289,9 +318,21 @@
       "john-gillan-1865",
       "william-nash-1865",
       "hugh-mcilhany-1865",
-      "samuel-woods-1865"
+      "samuel-woods-1865",
+      "robert-colquhoun-dumbarton-1865",
+      "john-mcnicol-dumbarton-1865",
+      "henry-mitchell-dumbarton-1865",
+      "robert-hendry-dumbarton-1865",
+      "james-gracie-1865",
+      "james-hartley-1865",
+      "henry-malloy-dumbarton-1865",
+      "thomas-reid-dumbarton-1865",
+      "albert-saunderson-dumbarton-1865",
+      "hugh-weir-dumbarton-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189602151.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189602151.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1895%E2%80%9396_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "leith-athletic",

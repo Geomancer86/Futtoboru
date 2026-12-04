@@ -55,9 +55,15 @@
       "charles-burgess-1865",
       "john-espie-1865",
       "joseph-clark-1865",
-      "william-mcarthur-1865"
+      "william-mcarthur-1865",
+      "joe-devlin-dundee-1865",
+      "james-dundas-1865",
+      "alex-epsie-dundee-1865",
+      "stuart-hall-dundee-1865",
+      "james-robertson-dundee-1865",
+      "tom-stormont-dundee-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189608151.html, https://londonhearts.com/scores/games/189609191.html, https://londonhearts.com/scores/games/189702271.html, https://londonhearts.com/scores/games/189704031.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-hillman-1871: text: moved to Dundee June 1896 | robert-robinson-kelso-1865: infobox: Everton 1891-96, Dundee 1896-98; duplicate of bob-kelso-1863 (same article) | robert-stormont-1865: text: Dundee May 1896 | david-willocks-1865: infobox: Burton Swifts 1894-96, Dundee 1896-98 | charles-burgess-1865: infobox: Sunderland 1896 then Dundee 1896-98 | william-mcarthur-1865: infobox: Leicester Fosse 1894-96, Dundee 1896-97",
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189608151.html, https://londonhearts.com/scores/games/189609191.html, https://londonhearts.com/scores/games/189702271.html, https://londonhearts.com/scores/games/189704031.html R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jack-hillman-1871: text: moved to Dundee June 1896 | robert-robinson-kelso-1865: infobox: Everton 1891-96, Dundee 1896-98; duplicate of bob-kelso-1863 (same article) | robert-stormont-1865: text: Dundee May 1896 | david-willocks-1865: infobox: Burton Swifts 1894-96, Dundee 1896-98 | charles-burgess-1865: infobox: Sunderland 1896 then Dundee 1896-98 | william-mcarthur-1865: infobox: Leicester Fosse 1894-96, Dundee 1896-97 R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
     "ground": null,
     "moves": [
       {
@@ -163,9 +169,18 @@
       "alex-wylie-1865",
       "robert-haig-1865",
       "alexander-mcbain-1865",
-      "james-colquhoun-1865"
+      "james-colquhoun-1865",
+      "thomas-ghee-st-mirren-1865",
+      "donald-greenlees-1865",
+      "harry-hamilton-1865",
+      "john-leonard-st-mirren-1865",
+      "james-mcblane-1865",
+      "johnny-mullen-st-mirren-1865",
+      "archie-richmond-st-mirren-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189608291.html, https://londonhearts.com/scores/games/189610171.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189608291.html, https://londonhearts.com/scores/games/189610171.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1896-97/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "celtic",
@@ -227,9 +242,10 @@
       "alex-miller-1865-2",
       "david-crawford-1865",
       "jimmy-jackson-1865-2",
-      "robert-glen-1865-3"
+      "robert-glen-1865-3",
+      "alex-smith-rangers-1865"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189609121.html, https://londonhearts.com/scores/games/189609211.html, https://londonhearts.com/scores/games/189701011.html R-50: the men named in the Rangers XI of the 1897 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1897_Scottish_Cup_final R-61: men capped in the 1896-97 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season, https://en.wikipedia.org/wiki/1897_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-millar-1871: infobox: Sunderland 1890-96, Rangers 1896-1900 (article name James Miller) | matthew-dickie-1865: infobox: Renton 1894-96, Rangers 1896-1904 | andrew-mccreadie-1863: infobox: Sunderland 1894-96, Rangers 1896-98 | tommy-hyslop-1865: infobox: Stoke 1894-96, Rangers 1896-98 | peter-turnbull-1865: infobox: Blackburn 1895-96, Rangers 1896-98 | jimmy-oswald-1868: infobox: St Bernard's 1893-95, Rangers 1895-99",
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189609121.html, https://londonhearts.com/scores/games/189609211.html, https://londonhearts.com/scores/games/189701011.html R-50: the men named in the Rangers XI of the 1897 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1897_Scottish_Cup_final R-61: men capped in the 1896-97 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season, https://en.wikipedia.org/wiki/1897_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders. R-463: player moves only (the fold unions them); sources are the Wikipedia articles named on each move. jimmy-millar-1871: infobox: Sunderland 1890-96, Rangers 1896-1900 (article name James Miller) | matthew-dickie-1865: infobox: Renton 1894-96, Rangers 1896-1904 | andrew-mccreadie-1863: infobox: Sunderland 1894-96, Rangers 1896-98 | tommy-hyslop-1865: infobox: Stoke 1894-96, Rangers 1896-98 | peter-turnbull-1865: infobox: Blackburn 1895-96, Rangers 1896-98 | jimmy-oswald-1868: infobox: St Bernard's 1893-95, Rangers 1895-99 R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
     "ground": null,
     "moves": [
       {
@@ -1290,5 +1306,38 @@
       "william-jones-1876"
     ],
     "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/."
+  },
+  {
+    "club": "dumbarton",
+    "ground": null,
+    "players": [
+      "john-docherty-1865",
+      "andrew-mauchlen-dumbarton-1865",
+      "james-mcgregor-dumbarton-1865",
+      "john-mcnicol-dumbarton-1865",
+      "john-rodger-dumbarton-1865",
+      "samuel-skinner-dumbarton-1865",
+      "daniel-thomson-1865",
+      "john-gillan-1865",
+      "robert-hendry-dumbarton-1865",
+      "leitch-keir-1861",
+      "alex-miller-1865",
+      "henry-mitchell-dumbarton-1865",
+      "william-boyle-1865",
+      "hugh-craig-1865",
+      "john-fraser-dumbarton-1865",
+      "james-gracie-1865",
+      "lewis-mackie-dumbarton-1865",
+      "henry-malloy-dumbarton-1865",
+      "hugh-mcilhany-1865",
+      "thomas-reid-dumbarton-1865",
+      "albert-saunderson-dumbarton-1865",
+      "john-seaton-1865",
+      "willie-speedie-dumbarton-1865",
+      "william-thomson-1865",
+      "hugh-weir-dumbarton-1865"
+    ],
+    "notes": "R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1896%E2%80%9397_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
   }
 ]

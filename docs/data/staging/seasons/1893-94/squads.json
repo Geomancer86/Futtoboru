@@ -39,9 +39,16 @@
       "alex-miller-1865",
       "robert-ferrier-1865",
       "william-andrews-1865",
-      "jack-taylor-1872"
+      "jack-taylor-1872",
+      "john-mcleod-1866",
+      "james-mcgregor-dumbarton-1865",
+      "william-nash-1865",
+      "albert-saunderson-dumbarton-1865",
+      "robert-hendry-dumbarton-1865",
+      "david-mcleod-dumbarton-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309301.html, https://londonhearts.com/scores/games/189404281.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309301.html, https://londonhearts.com/scores/games/189404281.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dumbarton_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
   },
   {
     "club": "dundee",
@@ -60,9 +67,20 @@
       "alex-craig-1865",
       "david-mcinroy-1865",
       "james-dundas-1865",
-      "james-brown-1865-2"
+      "james-brown-1865-2",
+      "jim-buttar-dundee-1865",
+      "william-craik-dundee-1865",
+      "bill-ferrier-dundee-1865",
+      "bill-graham-dundee-1865",
+      "william-maxwell-dundee-1865",
+      "bill-mckie-dundee-1865",
+      "george-mcnaughton-dundee-1865",
+      "george-reid-1865",
+      "john-ritchie-dundee-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310211.html, https://londonhearts.com/scores/games/189312161.html, https://londonhearts.com/scores/games/189403171.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310211.html, https://londonhearts.com/scores/games/189312161.html, https://londonhearts.com/scores/games/189403171.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://en.wikipedia.org/wiki/1893%E2%80%9394_Dundee_F.C._season (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "ground": null,
+    "moves": []
   },
   {
     "club": "heart-of-midlothian",
@@ -252,9 +270,18 @@
       "james-mclean-1865",
       "alex-wylie-1865",
       "david-bell-1865",
-      "alex-smith-1865-2"
+      "alex-smith-1865-2",
+      "robert-allison-st-mirren-1865",
+      "archie-brash-st-mirren-1865",
+      "bertrand-fyfe-st-mirren-1865",
+      "harry-hamilton-1865",
+      "robert-mcfarlane-1865-2",
+      "johnny-mullen-st-mirren-1865",
+      "john-white-st-mirren-1865",
+      "james-wilson-st-mirren-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308261.html, https://londonhearts.com/scores/games/189311181.html, https://londonhearts.com/scores/games/189311251.html, https://londonhearts.com/scores/games/189402031.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308261.html, https://londonhearts.com/scores/games/189311181.html, https://londonhearts.com/scores/games/189311251.html, https://londonhearts.com/scores/games/189402031.html R-499: only the men added by this lane (fold unions them into the staged squad). Source(s): https://cairterscorner.com/2022/04/26/1893-94/ (player table / appearance table, full names as printed; surname-only and initial-only entries skipped). Not a full squad.",
+    "moves": []
   },
   {
     "club": "sunderland",
