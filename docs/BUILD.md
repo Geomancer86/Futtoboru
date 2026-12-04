@@ -173,6 +173,48 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 - Differences from DarkBlade, and why: Maven profiles instead of Gradle `fastTest`/`slowTest` tasks; tag `slow`, not
   `lento` (the repo is in English); smoke is a failsafe IT against the jar, not an autotest script (we have none yet).
 
+## Tactic sweep (TAC-12, nightly, advisory)
+
+Fans will mass-test the tactics within days, so the developers do it first. `TacticSweepTests` (tag `sweep`, left out of
+every tier above, including `-Psoak`) plays, for every catalogue step of `gamedata/core/tactics/options.json` (the
+shapes too) and on both engines, paired seeded matches **step vs default** between two equal generated squads, each
+pairing in both home/away orders; then a round-robin of the sourced presets (`presets.json`). Steps that need an
+engine that does not exist yet, or that the 1888 laws forbid, are listed as not swept. It reads whatever develop plays
+and changes nothing.
+
+```
+./mvnw -B test -pl futtoboru-core -Dtest=TacticSweepTests -Dsurefire.failIfNoSpecifiedTests=false
+# cut-down: ... -Dsweep.engines=instant -Dsweep.settings=backs,height -Dsweep.instantPairs=60 -Dsweep.presetPairs=20
+```
+
+Jenkins runs it in the nightly (cron) daily verdict only (stage "Tactic sweep", parameter `TACTIC_SWEEP`, 60-minute
+timeout, UNSTABLE on an exception, never red) and archives `target/tactic-sweep.txt` and `target/tactic-sweep.html`.
+
+| Property | Default | Meaning |
+|---|---|---|
+| `sweep.instantPairs` / `sweep.ecsPairs` | 1000 / 16 | pairings per step (each is 2 matches) on the instant / ECS engine |
+| `sweep.presetPairs` / `sweep.ecsPresetPairs` | 200 / 6 | pairings per preset pair |
+| `sweep.luckBand` | 0.25 | points per match (3-1-0) that luck alone can give over a season (0.25 is about 9 points in 38 matches) |
+| `sweep.goalPower` | 0.12 | goals per match the sweep must be able to see before it calls an unmoved step USELESS (else UNDERPOWERED) |
+| `sweep.engines` | `instant,ecs` | which engines |
+| `sweep.settings` | all | comma list of setting ids to limit the run |
+| `sweep.seed`, `sweep.threads`, `sweep.out` | 1888, all cores, `target` | seed base, parallel matches, report folder |
+
+Reading the report: per step, `ppm diff` is the points per match of the step side minus the default side, with a 95%
+interval; `win%` the step's win share; `dGF`, `dGA`, `dGD2` the shift in goals for, goals against and squared goal
+difference against a default-vs-default control (the control's points difference must be about 0). Flags:
+
+- **DOMINANT**: beats the default by more than the luck band, the interval is above 0, and no counter of the catalogue
+  (`counters` in `options.json`) beats it when played against it. **DOMINANT_COUNTERED**: the same, but a counter beats it
+  (that is what a counter is for; no action).
+- **TRAP**: loses to the default by more than the band with the interval below 0.
+- **USELESS**: the catalogue states an effect (instant multipliers or variance, ECS knobs or plans, a shape) and nothing
+  moved (no interval of points, goals for, goals against or goal-difference spread excludes 0) with enough matches that
+  the points interval is narrower than the band. **UNDERPOWERED**: nothing seen, but too few matches to say (raise the pairs).
+
+A DOMINANT step is a design bug (balance it in options.json after the engine lanes land); the ECS runs are small, so
+read an ECS flag as a pointer and confirm it with more pairs. The statistics are unit tested in `TacticSweepStatsTest`.
+
 ## Release checklist (tags)
 1. Run `python tools/data/validate.py`; it rewrites `docs/data/PLACEHOLDERS.md` and prints the unsourced total. Commit the file.
 2. Copy that total into the tag message (e.g. `v0.7.0-alpha: 317 unsourced data numbers`) and into the `Placeholders` line of `docs/STATUS.md`.

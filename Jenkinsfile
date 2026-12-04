@@ -45,6 +45,7 @@ pipeline {
         string(name: 'ECS_SOAK_SEASONS', defaultValue: '2', description: 'Daily: seasons per ECS soak seed')
         string(name: 'E19_SEEDS', defaultValue: '1888,1889', description: 'Daily: E19-SOAK whole-season ECS soak seeds (comma list; each played twice)')
         string(name: 'ECS4_SOAK_SEEDS', defaultValue: '1888', description: 'Nightly (cron) only: ECS-SOAK2 four-season ECS soak seeds, 1888-89 to 1891-92 (comma list; each played twice; empty skips it)')
+        booleanParam(name: 'TACTIC_SWEEP', defaultValue: true, description: 'Nightly (cron) only: TAC-12 developer tactic sweep (TacticSweepTests, tag sweep, advisory; about 30-45 min). Counts: -Dsweep.* in the stage, docs/BUILD.md')
         booleanParam(
             name: 'BISECT_ON_RED',
             defaultValue: true,
@@ -333,6 +334,37 @@ pipeline {
                         if (fileExists(f)) {
                             def line = readFile(f).readLines()[0]
                             currentBuild.description = currentBuild.description ? "${currentBuild.description}; ${line}" : line
+                        }
+                    }
+                }
+            }
+        }
+
+        // TAC-12: the developer tactic sweep (design section 5.5): every catalogue step against the default on both engines, plus
+        // the sourced presets round-robin, with intervals and flags (DOMINANT / TRAP / USELESS). Only in the nightly (cron)
+        // daily verdict, never a daily run started by hand, never the fast/full tiers (tag sweep). Advisory: an exception marks
+        // the build UNSTABLE, a flag never does; the report is archived.
+        stage('Tactic sweep') {
+            when {
+                expression { env.TIER == 'daily' && env.NIGHTLY == 'true' && params.TACTIC_SWEEP && isUnix() }
+            }
+            steps {
+                timeout(time: 60, unit: 'MINUTES') {
+                    catchError(buildResult: 'UNSTABLE', stageResult: 'UNSTABLE') {
+                        sh '''
+                            ./mvnw -B -ntp test -pl futtoboru-core -Dtest=TacticSweepTests -Dsurefire.failIfNoSpecifiedTests=false -Dsweep.instantPairs=1000 -Dsweep.ecsPairs=16 -Dsweep.presetPairs=200 -Dsweep.ecsPresetPairs=6
+                        '''
+                    }
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'futtoboru-core/target/tactic-sweep.txt, futtoboru-core/target/tactic-sweep.html', allowEmptyArchive: true
+                    script {
+                        def f = 'futtoboru-core/target/tactic-sweep.txt'
+                        if (fileExists(f)) {
+                            def line = readFile(f).readLines()[0]
+                            currentBuild.description = currentBuild.description ? "${currentBuild.description}; ${line.take(160)}" : line.take(160)
                         }
                     }
                 }
