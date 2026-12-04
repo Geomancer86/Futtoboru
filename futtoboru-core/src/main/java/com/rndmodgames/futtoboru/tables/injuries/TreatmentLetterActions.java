@@ -93,7 +93,7 @@ public final class TreatmentLetterActions {
             box.add(new VisLabel(LanguageModLoader.format("treat_out",
                     Treatments.daysText(Treatments.daysLeft(tr, o, today))))).left();
             box.add(new VisLabel(LanguageModLoader.getValue(Treatments.riskKey(e.risk())))).left();
-            box.add(new StarRating(PerceptionStars.whole(Treatments.safetyStars(e.risk())))).left();
+            box.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(PerceptionStars.whole(Treatments.safetyStars(e.risk())))).left();
             box.row();
             VisLabel why = new VisLabel(Treatments.whyLine(tr, o));
             why.setColor(UiTheme.color("text.secondary"));

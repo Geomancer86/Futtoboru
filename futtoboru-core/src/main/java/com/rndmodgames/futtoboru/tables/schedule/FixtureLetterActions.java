@@ -66,6 +66,7 @@ public final class FixtureLetterActions {
         Match match = matchOf(game, matchId);
         boolean visitor = match != null && FixtureOffers.isVisitor(match, game.getCurrentClub());
         VisTextButton counter = new VisTextButton(LanguageModLoader.getValue("fixture_counter_button"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(counter, "tip_ux_fixture_counter");
         counter.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

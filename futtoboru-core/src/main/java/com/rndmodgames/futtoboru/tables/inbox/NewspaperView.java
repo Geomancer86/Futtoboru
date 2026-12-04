@@ -170,7 +170,7 @@ final class NewspaperView {
         word.setName("paper-reliability-word");
         word.setColor(UiTheme.color(palette == null ? "text.primary" : palette + ".ink"));
         row.add(word).left().padRight(UiTheme.space("xs"));
-        StarRating stars = new StarRating(judged);
+        StarRating stars = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(judged);
         stars.setName("paper-reliability-stars");
         row.add(stars).left().padRight(UiTheme.space("xs"));
         VisLabel why = new VisLabel(LanguageModLoader.format("paper_reliability_why",

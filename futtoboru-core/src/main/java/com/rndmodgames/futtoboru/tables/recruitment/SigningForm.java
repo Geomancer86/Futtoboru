@@ -153,6 +153,7 @@ public final class SigningForm {
         }
         VisTable buttons = new VisTable(true);
         VisTextButton send = new VisTextButton(text("signing_send"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(send, "tip_ux_signing_send");
         send.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -296,7 +297,7 @@ public final class SigningForm {
             l.setColor(UiTheme.color(st.halves() >= 6 ? "state.positive" : "state.warning"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_versus");
             v.add(l).left();
-            v.add(new StarRating(st.rating())).left().row();
+            v.add(PerceptionCard.stars(st.rating())).left().row();
         }
         NegotiationView.Means m = NegotiationView.means(save, club, draft.getWeeklyPence());
         if (m != null) {
@@ -358,7 +359,7 @@ public final class SigningForm {
         l.setColor(UiTheme.color(risk.halves() >= 6 ? "text.secondary" : "state.warning"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "rec_read_vote_tip");
         v.add(l).left();
-        v.add(new StarRating(risk.rating())).left();
+        v.add(PerceptionCard.stars(risk.rating())).left();
         return v;
     }
 

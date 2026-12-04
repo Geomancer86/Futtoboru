@@ -372,6 +372,7 @@ public class MatchResultScreenTable extends VisTable {
         card.add(intervalPanel).growX().padTop(UiTheme.space("sm")).row();
         card.add(tickerControls()).center().padTop(UiTheme.space("md")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(skip, "tip_ux_ticker_skip");
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

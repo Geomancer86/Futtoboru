@@ -184,6 +184,7 @@ public class ArrangeFriendlyTable extends VisTable {
             }
         });
         VisTextButton clearButton = new VisTextButton(text("friendly_clear"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(clearButton, "tip_ux_friendly_clear");
         clearButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

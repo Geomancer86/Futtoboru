@@ -206,6 +206,7 @@ public class JobBoardScreenTable extends VisTable {
                 continue;
             } else {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(applyButton, "tip_ux_jobs_apply");
                 final Long jobId = job.getId();
                 applyButton.addCaptureListener(new InputListener() {
                     @Override

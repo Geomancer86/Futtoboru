@@ -266,6 +266,7 @@ public class CandidatesScreenTable extends VisTable {
                 name.setColor(UiTheme.color("accent"));
             }
             VisTextButton report = new VisTextButton(text("candidates_report"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(report, "tip_ux_candidates_report");
             report.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -357,6 +358,7 @@ public class CandidatesScreenTable extends VisTable {
                 actions.add(listed).left();
             } else {
                 VisTextButton add = new VisTextButton(text("candidates_add"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(add, "tip_ux_candidates_add");
                 add.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {

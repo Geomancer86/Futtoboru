@@ -98,7 +98,7 @@ public final class DisciplineLetterActions {
                     : LanguageModLoader.getValue("drink_out_none"))).left();
             if (choice == DrinkHabits.Choice.PLEDGE || choice == DrinkHabits.Choice.RETREAT) {
                 box.add(new VisLabel(LanguageModLoader.getValue(DrinkHabits.riskKey(o.relapseSeason())))).left();
-                box.add(new StarRating(DrinkHabits.riskStars(o.relapseSeason()))).left();
+                box.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(DrinkHabits.riskStars(o.relapseSeason()))).left();
             } else {
                 box.add(new VisLabel("")).left();
                 box.add(new VisLabel("")).left();

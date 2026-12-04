@@ -98,7 +98,7 @@ public final class DeskOverview extends VisTable {
         who.add(new VisLabel(LanguageModLoader.getValue("desk_overview_handled_by"))).left();
         who.add(new VisLabel(name)).left();
         if (row.judging() != null && row.judging().seen()) {
-            who.add(new StarRating(row.judging())).left().padLeft(UiTheme.space("xs"));
+            who.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(row.judging())).left().padLeft(UiTheme.space("xs"));
         }
         card.add(who).left().row();
         if (row.trustWhy() != null) {
@@ -126,6 +126,7 @@ public final class DeskOverview extends VisTable {
             boolean his = row.delegate() != null && o.key().equals(row.delegate().key());
             VisTextButton hand = new VisTextButton(o.name());
             hand.setName(HAND_NAME + row.ruleId() + "-" + o.key());
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(hand, his ? "tip_ux_desk_hand_his" : "tip_ux_desk_hand");
             hand.setDisabled(his);
             hand.addListener(new ChangeListener() {
                 @Override
@@ -141,7 +142,7 @@ public final class DeskOverview extends VisTable {
             com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars = DeskRows.judging(game,
                     club != null ? club.getId() : null, o, row.ruleId());
             if (stars.seen()) {
-                man.add(new StarRating(stars)).left();
+                man.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(stars)).left();
             }
             men.add(man).left().padRight(UiTheme.space("xs"));
             if (++n % PER_LINE == 0) {
@@ -152,6 +153,7 @@ public final class DeskOverview extends VisTable {
         card.add(actions).left().row();
         VisTextButton myself = new VisTextButton(LanguageModLoader.getValue("desk_overview_answer_myself"));
         myself.setName(MYSELF_NAME + row.ruleId());
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(myself, "tip_ux_desk_myself");
         myself.setDisabled(row.policy() == null);
         myself.addListener(new ChangeListener() {
             @Override

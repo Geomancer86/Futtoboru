@@ -936,7 +936,7 @@ public final class MatchWatchView {
                 words.setColor(UiTheme.color("ticker.ink.soft"));
                 tip(words, "watch_order_judged_tip");
                 orderJudgement.add(words).left().padRight(UiTheme.space("xs"));
-                orderJudgement.add(new com.rndmodgames.futtoboru.tables.recruitment.StarRating(OrderAdvice.stars(band)))
+                orderJudgement.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(OrderAdvice.stars(band)))
                         .left();
             }
         }
@@ -1043,7 +1043,7 @@ public final class MatchWatchView {
                 finish();
             }
         });
-        controls.add(resultButton).colspan(4).growX().row();
+        controls.add(tip(resultButton, "tip_ux_watch_result")).colspan(4).growX().row();
         // WATCH-QOL: the keys, so the speed and jump keys are found without the menu
         dressKeysHint(keysHint, themedDock() ? "text.secondary" : "ticker.ink.soft");
         controls.add(keysHint).colspan(4).growX().padTop(UiTheme.space("xxs"));
@@ -1971,7 +1971,7 @@ public final class MatchWatchView {
                 closeStats();
             }
         });
-        statsPanel.add(go).growX();
+        statsPanel.add(tip(go, "tip_ux_watch_stats_close")).growX();
         if (statsPanel.getStage() == null) {
             stage.addActor(statsPanel);
         }
@@ -2055,6 +2055,7 @@ public final class MatchWatchView {
         for (TeamTalk talk : talks) {
             String key = "watch_talk_" + talk.name().toLowerCase();
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(key), UiTheme.style("button.toggle"));
+            tip(b, "tip_ux_watch_talk_" + talk.name().toLowerCase());
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
@@ -2240,6 +2241,7 @@ public final class MatchWatchView {
                 words = LanguageModLoader.getValue(labelsText(frame.labelMode()));
             }
             VisTextButton b = new VisTextButton(PauseMenu.buttonText(words, row.hint()));
+            tip(b, "tip_ux_watch_pausemenu_" + row.id());
             if (rowSpeed > 0) {
                 b.setProgrammaticChangeEvents(false);
                 b.setChecked(rowSpeed == speed);

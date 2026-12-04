@@ -171,6 +171,7 @@ public final class CompareDialog extends VisDialog {
         body.add(judged(b)).left().top().width(UiTheme.size("col.wide")).row();
         getButtonsTable().clearChildren();
         VisTextButton another = new VisTextButton(LanguageModLoader.getValue("compare_choose_another"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(another, "tip_ux_compare_another");
         another.setName(CHOOSE_ANOTHER);
         another.addListener(new ChangeListener() {
             @Override
@@ -217,6 +218,7 @@ public final class CompareDialog extends VisDialog {
 
     private void addClose() {
         VisTextButton close = new VisTextButton(LanguageModLoader.getValue("compare_close"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(close, "tip_ux_compare_close");
         close.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
