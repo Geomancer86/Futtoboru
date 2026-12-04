@@ -1,0 +1,137 @@
+[
+  {
+    "id": "babcock-and-wilcox",
+    "name": "Babcock & Wilcox",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Babcock & Wilcox, as printed in the CSV sources (rows: scottishcup _1935-3 (1); scottishcup _1936-3 (1); scottishcup _1937-3 (1); scottishcup _1938-3 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "blairgowrie",
+    "name": "Blairgowrie",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Blairgowrie, as printed in the CSV sources (rows: scottishcup _1933-3 (1); scottishcup _1935-3 (1); scottishcup _1937-3 (1); scottishcup _1938-3 (3)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "boness-united",
+    "name": "Bo'ness United",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Bo'ness United, as printed in the CSV sources (rows: scottishcup _1937-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "chirnside-united",
+    "name": "Chirnside United",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Chirnside United, as printed in the CSV sources (rows: scottishcup _1934-3 (1); scottishcup _1935-3 (2); scottishcup _1937-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "creetown",
+    "name": "Creetown",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Creetown, as printed in the CSV sources (rows: scottishcup _1934-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "duns",
+    "name": "Duns",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Duns, as printed in the CSV sources (rows: scottishcup _1936-3 (3); scottishcup _1938-3 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "girvan",
+    "name": "Girvan",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Girvan, as printed in the CSV sources (rows: scottishcup _1938-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "larbert",
+    "name": "Larbert",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Larbert, as printed in the CSV sources (rows: scottishcup _1936-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "larbert-amateurs",
+    "name": "Larbert Amateurs",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Larbert Amateurs, as printed in the CSV sources (rows: scottishcup _1937-3 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "murrayfield",
+    "name": "Murrayfield",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Murrayfield, as printed in the CSV sources (rows: scottishcup _1936-3 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "penicuik",
+    "name": "Penicuik",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Penicuik, as printed in the CSV sources (rows: scottishcup _1937-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "rosyth-dockyard",
+    "name": "Rosyth Dockyard",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Rosyth Dockyard, as printed in the CSV sources (rows: scottishcup _1933-3 (1); scottishcup _1934-3 (2)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "vale-ocuba",
+    "name": "Vale Ocuba",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Vale Ocuba, as printed in the CSV sources (rows: scottishcup _1933-3 (1); scottishcup _1934-3 (1); scottishcup _1935-3 (1); scottishcup _1936-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wick-academy",
+    "name": "Wick Academy",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Wick Academy, as printed in the CSV sources (rows: scottishcup _1933-3 (1); scottishcup _1935-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  },
+  {
+    "id": "wigtown",
+    "name": "Wigtown",
+    "country": "scotland",
+    "sources": [
+      "https://www.rsssf.org/tabless/scotcuphistfull.html"
+    ],
+    "notes": "R-593: Wigtown, as printed in the CSV sources (rows: scottishcup _1935-3 (1)). Placeholder: no club page found or read that states this side; record is the name as printed, no town or founding year stated. confidence placeholder."
+  }
+]
