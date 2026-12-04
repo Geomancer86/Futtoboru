@@ -71,7 +71,7 @@ public class UnderstandingCard extends VisTable {
     }
 
     private void line(String label, double value, String name) {
-        add(new VisLabel(label)).left().width(UiTheme.size("col.number"));
+        add(new VisLabel(label)).left().width(UiTheme.size("col.long"));
         VisLabel word = new VisLabel(LanguageModLoader.getValue(Cohesion.word(value).key()));
         word.setName(name);
         VisTable cell = new VisTable();
