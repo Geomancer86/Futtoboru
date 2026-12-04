@@ -1215,3 +1215,5 @@
 - 2026-12-04 · MERGE · GBH-01 @ be2b9400 · D31 fix: FA seated every club in the world incl. Scottish (since SCO-1890); bodies gain optional country, fa = england. Branch deleted.
 - 2026-12-04 · NOTE · triple merge: local fast tier 3282 tests, 1 fail (WrapLabelGuard, fixed) + pytest placeholder register stale (regenerated); guards + fix tests green after.
 - 2026-12-04 · DECISION · D64 governing bodies (all recommended; Q5 widened to splits + mergers + new higher leagues)
+- 2026-12-04 · DECISION · D65 generated fill counts at L1/L2 (pilot gates; free sources exhausted)
+- 2026-12-04 · CLAIM · GATE-GEN (D65)
